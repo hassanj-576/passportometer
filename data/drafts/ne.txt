@@ -1,0 +1,46 @@
+Which country ruled Niger until 1960?|France||Britain;Italy|hi e|Colony of Niger|French
+In which year did Niger become independent?|1960||1958;1974|hi e|Niger|1960
+Who was the first president?|Hamani Diori|Diori|Kountché;Bazoum|hi m|Hamani Diori|first
+Which empire had Agadez under its rule around 1500?|Songhai|Songhay|Mali;Kanem|hi h|Agadez|Song[h]?a[iy]
+What is the capital?|Niamey||Zinder;Agadez|pl e|Niamey|capital
+Which old desert city has a tall mud minaret?|Agadez||Zinder;Maradi|pl e|Agadez|(minaret|[Mm]osque)
+Which river gave the country its name?|Niger|Niger River;The Niger|Chari;Nile|pl e|Niger River|Niger
+Which desert covers most of the country?|Sahara|Sahara Desert;The Sahara|Kalahari|pl e|Niger|Sahara
+Which mountains rise in the northern desert?|Aïr|Air;Aïr Mountains;Air Mountains|Atlas;Tibesti|pl m|Aïr Mountains|(mountain|Sahara)
+Which "desert within a desert" is a sea of sand?|Ténéré|Tenere|Gobi;Namib|pl m|Ténéré|(sand|desert)
+What lonely thing in the Ténéré was hit by a truck in 1973?|Tree|A tree;Tree of Ténéré;Acacia;The tree|Well;Sign|pl e|Tree of Ténéré|(truck|1973)
+Which park on the river has elephants and is called after a letter?|W|W National Park;Park W|X;O|pl m|W National Park|(Niger|elephant)
+Which highest mountain is in the north?|Idoukal|Mont Idoukal-n-Taghès;Idoukal-n-Taghès;Idoukal-n-Taghes;Bagzane;Mont Bagzane;Bagzan||pl h|Mont Idoukal-n-Taghès|highest
+Which old capital has a sultan's palace and the Birni quarter?|Zinder||Tahoua;Dosso|pl m|Zinder|(sultan|Sultan|Birni)
+Which big neighbour is to the south?|Nigeria||Ghana;Cameroon|pl e|Niger|Nigeria
+Which rock art site has life-size giraffes?|Dabous|Dabous giraffes|Lascaux|pl h|Dabous Giraffes|giraffe
+Which dinosaur-hunting ground lies near Agadez?|Gadoufaoua|Elrhaz||pl h|Gadoufaoua|(dinosaur|fossil)
+Which grain is the main food?|Millet|Pearl millet|Rice;Wheat|fo e|Cuisine of Niger|millet
+Which spicy dried beef is sold in sheets?|Kilishi||Biltong;Jerky|fo m|Kilishi|(dried|beef|meat)
+Which spice-coated meat skewers are grilled?|Suya|Brochettes;Brochette|Satay|fo e|Suya|Niger
+Which purple root is the Galmi speciality?|Onion|Onions;Violet onion|Beetroot;Radish|fo m|Galmi|[Oo]nion
+Which moringa leaf salad is a street lunch?|Kopto|Dambou;Moringa;Copto|Coleslaw|fo h|Dambou|([Mm]oringa|[Kk]opto|[Dd]ambou)
+Which rice and beans dish is everyday food?|Waké|Waakye;Shinkafa da wake;Rice and beans;Wake;Dan wake|Jollof|fo h|Waakye|(rice|beans)
+Which tea is poured three times in the desert?|Mint tea|Green tea;Tea;Mint;Attaya|Coffee;Chai|fo m|Maghrebi mint tea|(tea)
+Which millet drink with milk is called fura or la ...?|Boule|La boule;Fura;Nono|Bissap|fo m|Fura (food)|([Mm]illet|[Bb]oule)
+Which bean, also called black-eyed pea, is a big export?|Cowpea|Cowpeas;Niébé;Niebe;Black-eyed peas|Soy;Lentil|fo m|Agriculture in Niger|[Cc]owpea
+What currency is used?|CFA franc|Franc;CFA;West African CFA franc|Naira;Dinar|ev e|West African CFA franc|Niger
+What orange shape is on the flag's white stripe?|Circle|Disc;Orange circle;Sun;Dot;Disk|Star;Crescent|ev e|Flag of Niger|(circle|disc|roundel|sun)
+What are the flag's colours: orange, white and ...?|Green||Red;Blue|ev e|Flag of Niger|green
+Which radioactive metal is mined at Arlit?|Uranium||Gold;Radium|ev e|Arlit|uranium
+What do you call a person from Niger?|Nigerien||Nigerian|ev m|Niger|Nigerien
+Which tall animals of a rare West African kind live at Kouré?|Giraffes|Giraffe|Elephants;Camels|ev e|West African giraffe|(Niger|Kour)
+Which language do about half the people speak?|Hausa||Swahili;Wolof|ev e|Languages of Niger|Hausa
+Which month has Independence Day, also tree planting day?|August||June;December|ev m|Public holidays in Niger|August
+Which silver Tuareg pendant is a city's symbol: the ... Cross?|Agadez|Cross of Agadez;Agadez Cross|Lalibela|cu e|Agadez Cross|(Tuareg|silver|Agadez)
+Which "blue people" of the desert wear indigo turbans?|Tuareg|Touareg;The Tuareg|Hausa;Maasai|cu e|Tuareg people|(indigo|blue)
+What is the men's face-covering turban called?|Tagelmust|Cheche;Tagelmoust;Litham|Fez;Keffiyeh|cu h|Tagelmust|(veil|turban)
+Which salt festival is held at In-Gall?|Cure Salée|Cure Salee;Festival of the Nomads|Gerewol;Durbar|cu m|Cure Salee|(In-Gall|Ingall|salt|nomad)
+Which male beauty contest has painted faces and wide eyes?|Gerewol|Guérewol;Guerewol|Cure Salée|cu m|Gerewol|(Wodaabe|men)
+Which guitarist from Agadez is called the "Hendrix of the Sahara"?|Mdou Moctar|Moctar;Bombino;Mdou||cu h|Mdou Moctar|(guitar|Agadez)
+Which guitarist Omara Moctar is better known by a short name?|Bombino||Tinariwen|cu h|Bombino (musician)|(guitar|Tuareg)
+Which hand-to-hand fight is the national sport?|Wrestling|Traditional wrestling;Lutte traditionnelle;Hausa wrestling;Kokawa;Lutte|Judo;Boxing|sp e|Lutte Traditionnelle|([Ww]restl)
+What are the footballers called?|Menas|Mena;Le Mena;The Menas;Dama gazelle|Lions;Camels|sp m|Niger national football team|(M[eé]na|Gazelle|gazelle)
+Which fighter Abdoul Razak won taekwondo world gold in 2017?|Issoufou|Abdoul Razak Issoufou;Alfaga||sp m|Abdoul Razak Issoufou|2017
+Which boxer won the first Olympic medal, in 1972?|Issaka Daborg|Issaka Dabore;Dabore;Daborg|Issoufou|sp h|Issaka Daborg|1972
+Which animals race in the desert festivals?|Camels|Camel|Dogs;Ostriches|sp e|Cure Salee|(camel)

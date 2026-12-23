@@ -1,0 +1,828 @@
+[
+  {
+    "id": "ml-001",
+    "text": "Which very rich king went to Mecca with tonnes of gold?",
+    "answer": "Mansa Musa",
+    "accept": [
+      "Musa",
+      "Kanku Musa"
+    ],
+    "reject": [
+      "Sundiata",
+      "Askia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "checked": true
+  },
+  {
+    "id": "ml-002",
+    "text": "Which king founded the Mali Empire?",
+    "answer": "Sundiata Keita",
+    "accept": [
+      "Sundiata",
+      "Soundiata",
+      "Sunjata",
+      "Sundjata",
+      "Soundiata Keita"
+    ],
+    "reject": [
+      "Mansa Musa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+    "checked": true
+  },
+  {
+    "id": "ml-003",
+    "text": "Which country ruled Mali until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ml-004",
+    "text": "What was it called in colonial times: French ...?",
+    "answer": "Sudan",
+    "accept": [
+      "Soudan"
+    ],
+    "reject": [
+      "Guinea",
+      "Congo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/French_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ml-005",
+    "text": "Which empire came after Mali with its capital at Gao?",
+    "answer": "Songhai",
+    "accept": [
+      "Songhay",
+      "Songhai Empire"
+    ],
+    "reject": [
+      "Ghana",
+      "Benin"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Songhai_Empire",
+    "checked": true
+  },
+  {
+    "id": "ml-006",
+    "text": "Who was the first president?",
+    "answer": "Modibo Keïta",
+    "accept": [
+      "Modibo Keita",
+      "Keita"
+    ],
+    "reject": [
+      "Moussa Traoré",
+      "Touré"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Modibo_Ke%C3%AFta",
+    "checked": true
+  },
+  {
+    "id": "ml-007",
+    "text": "What is the capital?",
+    "answer": "Bamako",
+    "accept": [],
+    "reject": [
+      "Timbuktu",
+      "Ségou"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bamako",
+    "checked": true
+  },
+  {
+    "id": "ml-008",
+    "text": "Which desert city became a word for \"very far away\"?",
+    "answer": "Timbuktu",
+    "accept": [
+      "Tombouctou",
+      "Timbuctoo"
+    ],
+    "reject": [
+      "Gao",
+      "Mopti"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timbuktu",
+    "checked": true
+  },
+  {
+    "id": "ml-009",
+    "text": "Which town has the world's largest mud mosque?",
+    "answer": "Djenné",
+    "accept": [
+      "Djenne",
+      "Jenne"
+    ],
+    "reject": [
+      "Mopti",
+      "Gao"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ml-010",
+    "text": "Which great river bends through the country?",
+    "answer": "Niger",
+    "accept": [
+      "Niger River",
+      "The Niger"
+    ],
+    "reject": [
+      "Senegal",
+      "Volta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger_River",
+    "checked": true
+  },
+  {
+    "id": "ml-011",
+    "text": "Which cliff has Dogon villages?",
+    "answer": "Bandiagara",
+    "accept": [
+      "Bandiagara Escarpment",
+      "Dogon cliff"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bandiagara_Escarpment",
+    "checked": true
+  },
+  {
+    "id": "ml-012",
+    "text": "Which river port is called the \"Venice of Mali\"?",
+    "answer": "Mopti",
+    "accept": [],
+    "reject": [
+      "Kayes",
+      "Ségou"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mopti",
+    "checked": true
+  },
+  {
+    "id": "ml-013",
+    "text": "Which hand-shaped rocks are near Hombori?",
+    "answer": "Main de Fatma",
+    "accept": [
+      "Hand of Fatima",
+      "Hand of Fatma",
+      "Fatima"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hombori",
+    "checked": true
+  },
+  {
+    "id": "ml-014",
+    "text": "Which highest mountain is in the east?",
+    "answer": "Hombori Tondo",
+    "accept": [
+      "Hombori"
+    ],
+    "reject": [
+      "Fouta Djallon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Hombori",
+    "checked": true
+  },
+  {
+    "id": "ml-015",
+    "text": "Which old salt mine town is in the far north?",
+    "answer": "Taoudenni",
+    "accept": [
+      "Taoudeni",
+      "Taghaza"
+    ],
+    "reject": [
+      "Kidal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taoudenni",
+    "checked": true
+  },
+  {
+    "id": "ml-016",
+    "text": "Which city holds the tomb of the Songhai king Askia?",
+    "answer": "Gao",
+    "accept": [],
+    "reject": [
+      "Kayes",
+      "Sikasso"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tomb_of_Askia",
+    "checked": true
+  },
+  {
+    "id": "ml-017",
+    "text": "What is the wetland where the river spreads out: Inner Niger ...?",
+    "answer": "Delta",
+    "accept": [],
+    "reject": [
+      "Lake",
+      "Bay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Inner_Niger_Delta",
+    "checked": true
+  },
+  {
+    "id": "ml-018",
+    "text": "Which grain do most people eat in the north and centre?",
+    "answer": "Millet",
+    "accept": [],
+    "reject": [
+      "Oats",
+      "Barley"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ml-019",
+    "text": "Which peanut stew is called tiguadèguèna or ...?",
+    "answer": "Mafé",
+    "accept": [
+      "Maafe",
+      "Mafe",
+      "Maffé"
+    ],
+    "reject": [
+      "Yassa",
+      "Thieboudienne"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Peanut_stew",
+    "checked": true
+  },
+  {
+    "id": "ml-020",
+    "text": "Which stiff millet dough is eaten with green sauce?",
+    "answer": "Tô",
+    "accept": [
+      "To",
+      "Tuwo"
+    ],
+    "reject": [
+      "Fufu",
+      "Ugali"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/T%C3%B4",
+    "checked": true
+  },
+  {
+    "id": "ml-021",
+    "text": "Which tiny grain is called \"hungry rice\"?",
+    "answer": "Fonio",
+    "accept": [
+      "Fini"
+    ],
+    "reject": [
+      "Teff",
+      "Quinoa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fonio",
+    "checked": true
+  },
+  {
+    "id": "ml-022",
+    "text": "Which big river fish is grilled whole?",
+    "answer": "Capitaine",
+    "accept": [
+      "Nile perch",
+      "Captain fish",
+      "Capitaine fish"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nile_perch",
+    "checked": true
+  },
+  {
+    "id": "ml-023",
+    "text": "Which spiced rice in tomato is called \"riz au gras\" or ...?",
+    "answer": "Zaamé",
+    "accept": [
+      "Zame",
+      "Jollof",
+      "Jollof rice",
+      "Zaame"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "ml-024",
+    "text": "Which fried bean cakes are for breakfast?",
+    "answer": "Accra",
+    "accept": [
+      "Akara",
+      "Akra",
+      "Shô",
+      "Fara",
+      "Froufrou"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akara",
+    "checked": true
+  },
+  {
+    "id": "ml-025",
+    "text": "Which strong tea is brewed in three rounds?",
+    "answer": "Green tea",
+    "accept": [
+      "Gunpowder tea",
+      "Mint tea",
+      "Tea",
+      "Attaya"
+    ],
+    "reject": [
+      "Black tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ml-026",
+    "text": "Which juicy fruit from Sikasso is exported?",
+    "answer": "Mango",
+    "accept": [
+      "Mangoes",
+      "Mangos"
+    ],
+    "reject": [
+      "Apple",
+      "Lychee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mali",
+    "checked": true
+  },
+  {
+    "id": "ml-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Naira",
+      "Cedi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "ml-028",
+    "text": "What are the flag's colours: green, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mali",
+    "checked": true
+  },
+  {
+    "id": "ml-029",
+    "text": "Which precious metal is the top export?",
+    "answer": "Gold",
+    "accept": [],
+    "reject": [
+      "Silver",
+      "Copper"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mali",
+    "checked": true
+  },
+  {
+    "id": "ml-030",
+    "text": "What does the name of the capital mean: ... river?",
+    "answer": "Crocodile",
+    "accept": [
+      "Crocodiles",
+      "Caiman"
+    ],
+    "reject": [
+      "Hippo",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bamako",
+    "checked": true
+  },
+  {
+    "id": "ml-031",
+    "text": "Which language is most widely spoken?",
+    "answer": "Bambara",
+    "accept": [
+      "Bamanankan"
+    ],
+    "reject": [
+      "Wolof",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bambara_language",
+    "checked": true
+  },
+  {
+    "id": "ml-032",
+    "text": "Which white fibre plant is a big crop?",
+    "answer": "Cotton",
+    "accept": [],
+    "reject": [
+      "Hemp",
+      "Wool"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mali",
+    "checked": true
+  },
+  {
+    "id": "ml-033",
+    "text": "Which month has Independence Day?",
+    "answer": "September",
+    "accept": [],
+    "reject": [
+      "June",
+      "April"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Mali",
+    "checked": true
+  },
+  {
+    "id": "ml-034",
+    "text": "Which old treasures were smuggled out of Timbuktu in 2012?",
+    "answer": "Manuscripts",
+    "accept": [
+      "Books",
+      "Timbuktu manuscripts",
+      "Old books"
+    ],
+    "reject": [
+      "Coins",
+      "Jewels"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timbuktu_Manuscripts",
+    "checked": true
+  },
+  {
+    "id": "ml-035",
+    "text": "Which 21-string harp do griots play?",
+    "answer": "Kora",
+    "accept": [],
+    "reject": [
+      "Oud",
+      "Ngoni"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "ml-036",
+    "text": "What are the storyteller-musicians called?",
+    "answer": "Griots",
+    "accept": [
+      "Griot",
+      "Jeli",
+      "Jali",
+      "Djeli"
+    ],
+    "reject": [
+      "Troubadours",
+      "Bards"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Griot",
+    "checked": true
+  },
+  {
+    "id": "ml-037",
+    "text": "Which mud-dyed cloth has dark patterns?",
+    "answer": "Bogolan",
+    "accept": [
+      "Bògòlanfini",
+      "Bogolanfini",
+      "Mud cloth",
+      "Mudcloth"
+    ],
+    "reject": [
+      "Kente",
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%B2g%C3%B2lanfini",
+    "checked": true
+  },
+  {
+    "id": "ml-038",
+    "text": "Which \"Golden Voice of Africa\" was an albino prince?",
+    "answer": "Salif Keita",
+    "accept": [
+      "Keita",
+      "Salif"
+    ],
+    "reject": [
+      "Ali Farka Touré"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salif_Keita",
+    "checked": true
+  },
+  {
+    "id": "ml-039",
+    "text": "Which desert blues guitarist won a Grammy with Ry Cooder?",
+    "answer": "Ali Farka Touré",
+    "accept": [
+      "Ali Farka Toure",
+      "Toure",
+      "Touré",
+      "Farka Touré"
+    ],
+    "reject": [
+      "Salif Keita"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ali_Farka_Tour%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ml-040",
+    "text": "Which blind duo sang \"Dimanche à Bamako\"?",
+    "answer": "Amadou & Mariam",
+    "accept": [
+      "Amadou and Mariam",
+      "Amadou et Mariam"
+    ],
+    "reject": [
+      "Tinariwen"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amadou_%26_Mariam",
+    "checked": true
+  },
+  {
+    "id": "ml-041",
+    "text": "Which Tuareg band won a Grammy for \"Tassili\"?",
+    "answer": "Tinariwen",
+    "accept": [],
+    "reject": [
+      "Songhoy Blues"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tinariwen",
+    "checked": true
+  },
+  {
+    "id": "ml-042",
+    "text": "Which masked dancers perform on stilts and in tall masks?",
+    "answer": "Dogon",
+    "accept": [
+      "The Dogon"
+    ],
+    "reject": [
+      "Bambara",
+      "Tuareg"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dogon_people",
+    "checked": true
+  },
+  {
+    "id": "ml-043",
+    "text": "Which 2014 film by Sissako shows a city under jihadists?",
+    "answer": "Timbuktu",
+    "accept": [],
+    "reject": [
+      "Bamako",
+      "Yeelen"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timbuktu_(2014_film)",
+    "checked": true
+  },
+  {
+    "id": "ml-044",
+    "text": "Which photographer shot young party-goers in black and white?",
+    "answer": "Malick Sidibé",
+    "accept": [
+      "Malick Sidibe",
+      "Sidibé",
+      "Sidibe",
+      "Seydou Keïta"
+    ],
+    "reject": [
+      "Hassan Hajjaj"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malick_Sidib%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ml-045",
+    "text": "Which yearly work do people of Djenné do on the mosque?",
+    "answer": "Plastering",
+    "accept": [
+      "Replastering",
+      "Crépissage",
+      "Repair",
+      "Repairs",
+      "Mudding",
+      "Plaster"
+    ],
+    "reject": [
+      "Painting"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ml-046",
+    "text": "What are the footballers called?",
+    "answer": "Eagles",
+    "accept": [
+      "The Eagles",
+      "Les Aigles"
+    ],
+    "reject": [
+      "Lions",
+      "Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mali_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ml-047",
+    "text": "Which striker won the first African Footballer award in 1970?",
+    "answer": "Salif Keïta",
+    "accept": [
+      "Salif Keita",
+      "Keita",
+      "Domingo"
+    ],
+    "reject": [
+      "Kanouté"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/African_Footballer_of_the_Year",
+    "checked": true
+  },
+  {
+    "id": "ml-048",
+    "text": "Which striker Frédéric starred for Sevilla?",
+    "answer": "Kanouté",
+    "accept": [
+      "Kanoute",
+      "Frédéric Kanouté"
+    ],
+    "reject": [
+      "Keita"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Kanout%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ml-049",
+    "text": "Which midfielder Seydou won Champions Leagues with Barcelona?",
+    "answer": "Keita",
+    "accept": [
+      "Seydou Keita",
+      "Keïta"
+    ],
+    "reject": [
+      "Kanouté"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seydou_Keita",
+    "checked": true
+  },
+  {
+    "id": "ml-050",
+    "text": "Which midfielder Yves shines for Brighton and Tottenham?",
+    "answer": "Bissouma",
+    "accept": [
+      "Yves Bissouma"
+    ],
+    "reject": [
+      "Haidara"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yves_Bissouma",
+    "checked": true
+  },
+  {
+    "id": "ml-051",
+    "text": "Which taekwondo fighter won heavyweight world gold in 2007?",
+    "answer": "Daba Keita",
+    "accept": [
+      "Daba Modibo Keïta",
+      "Daba Modibo Keita",
+      "Keita",
+      "Modibo Keïta"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Daba_Modibo_Ke%C3%AFta",
+    "checked": true
+  }
+]

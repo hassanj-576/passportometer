@@ -1,0 +1,788 @@
+[
+  {
+    "id": "td-001",
+    "text": "Which country ruled Chad until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Italy",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chad",
+    "checked": true
+  },
+  {
+    "id": "td-002",
+    "text": "In which year did Chad become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chad",
+    "checked": true
+  },
+  {
+    "id": "td-003",
+    "text": "Who was the first president?",
+    "answer": "Tombalbaye",
+    "accept": [
+      "François Tombalbaye",
+      "Ngarta Tombalbaye"
+    ],
+    "reject": [
+      "Déby",
+      "Habré"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Tombalbaye",
+    "checked": true
+  },
+  {
+    "id": "td-004",
+    "text": "Which 1987 war with Libya was named after a pickup truck?",
+    "answer": "Toyota",
+    "accept": [
+      "Toyota War"
+    ],
+    "reject": [
+      "Ford",
+      "Hilux"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toyota_War",
+    "checked": true
+  },
+  {
+    "id": "td-005",
+    "text": "Which empire ruled around the lake for centuries?",
+    "answer": "Kanem",
+    "accept": [
+      "Kanem-Bornu",
+      "Kanem Bornu",
+      "Bornu"
+    ],
+    "reject": [
+      "Mali",
+      "Songhai"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kanem%E2%80%93Bornu_Empire",
+    "checked": true
+  },
+  {
+    "id": "td-006",
+    "text": "Which 7-million-year-old skull was found in 2001?",
+    "answer": "Toumaï",
+    "accept": [
+      "Toumai",
+      "Sahelanthropus"
+    ],
+    "reject": [
+      "Lucy"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sahelanthropus",
+    "checked": true
+  },
+  {
+    "id": "td-007",
+    "text": "What is the capital?",
+    "answer": "N'Djamena",
+    "accept": [
+      "Ndjamena",
+      "Njamena"
+    ],
+    "reject": [
+      "Moundou",
+      "Abéché"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/N'Djamena",
+    "checked": true
+  },
+  {
+    "id": "td-008",
+    "text": "What was the capital called until 1973?",
+    "answer": "Fort-Lamy",
+    "accept": [
+      "Fort Lamy"
+    ],
+    "reject": [
+      "Fort Archambault"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/N'Djamena",
+    "checked": true
+  },
+  {
+    "id": "td-009",
+    "text": "Which shrinking lake gave the country its name?",
+    "answer": "Lake Chad",
+    "accept": [
+      "Chad"
+    ],
+    "reject": [
+      "Victoria",
+      "Fitri"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-010",
+    "text": "Which desert covers the north?",
+    "answer": "Sahara",
+    "accept": [
+      "The Sahara",
+      "Sahara Desert"
+    ],
+    "reject": [
+      "Kalahari",
+      "Gobi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chad",
+    "checked": true
+  },
+  {
+    "id": "td-011",
+    "text": "Which rocky plateau has giant arches and desert crocodiles?",
+    "answer": "Ennedi",
+    "accept": [
+      "Ennedi Plateau",
+      "Ennedi Massif"
+    ],
+    "reject": [
+      "Tibesti"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ennedi_Plateau",
+    "checked": true
+  },
+  {
+    "id": "td-012",
+    "text": "Which northern volcanic mountains are the Sahara's highest?",
+    "answer": "Tibesti",
+    "accept": [
+      "Tibesti Mountains"
+    ],
+    "reject": [
+      "Ennedi",
+      "Hoggar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tibesti_Mountains",
+    "checked": true
+  },
+  {
+    "id": "td-013",
+    "text": "Which highest peak is a volcano of 3,415 m?",
+    "answer": "Emi Koussi",
+    "accept": [],
+    "reject": [
+      "Toussidé"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emi_Koussi",
+    "checked": true
+  },
+  {
+    "id": "td-014",
+    "text": "Which bright blue desert lakes are on UNESCO's list?",
+    "answer": "Ounianga",
+    "accept": [
+      "Lakes of Ounianga",
+      "Ounianga lakes"
+    ],
+    "reject": [
+      "Fitri"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lakes_of_Ounianga",
+    "checked": true
+  },
+  {
+    "id": "td-015",
+    "text": "Which park brought elephants back in the south-east?",
+    "answer": "Zakouma",
+    "accept": [
+      "Zakouma National Park"
+    ],
+    "reject": [
+      "Waza"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zakouma_National_Park",
+    "checked": true
+  },
+  {
+    "id": "td-016",
+    "text": "Which dusty low place is the world's biggest dust source?",
+    "answer": "Bodélé",
+    "accept": [
+      "Bodele",
+      "Bodélé Depression"
+    ],
+    "reject": [
+      "Danakil"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bod%C3%A9l%C3%A9_Depression",
+    "checked": true
+  },
+  {
+    "id": "td-017",
+    "text": "Which country lies to the north?",
+    "answer": "Libya",
+    "accept": [],
+    "reject": [
+      "Egypt",
+      "Algeria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chad",
+    "checked": true
+  },
+  {
+    "id": "td-018",
+    "text": "Which river feeds most of the shrinking lake?",
+    "answer": "Chari",
+    "accept": [
+      "Shari",
+      "Chari River"
+    ],
+    "reject": [
+      "Niger",
+      "Congo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chari_River",
+    "checked": true
+  },
+  {
+    "id": "td-019",
+    "text": "Which stiff millet or sorghum ball is the staple?",
+    "answer": "Boule",
+    "accept": [
+      "La boule",
+      "Biya",
+      "Esh"
+    ],
+    "reject": [
+      "Injera",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-020",
+    "text": "Which red flower tea is drunk cold?",
+    "answer": "Karkanji",
+    "accept": [
+      "Hibiscus",
+      "Karkade",
+      "Carcaje",
+      "Bissap",
+      "Karkadé"
+    ],
+    "reject": [
+      "Mint"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-021",
+    "text": "Which green superfood algae cakes come from the lake?",
+    "answer": "Dihé",
+    "accept": [
+      "Dihe",
+      "Spirulina"
+    ],
+    "reject": [
+      "Nori",
+      "Kelp"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spirulina_(dietary_supplement)",
+    "checked": true
+  },
+  {
+    "id": "td-022",
+    "text": "Which sticky green pods make a slippery sauce?",
+    "answer": "Okra",
+    "accept": [
+      "Gombo",
+      "Daraba"
+    ],
+    "reject": [
+      "Peas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-023",
+    "text": "Which lake fish is dried or smoked?",
+    "answer": "Salanga",
+    "accept": [
+      "Banda",
+      "Capitaine",
+      "Nile perch",
+      "Tilapia",
+      "Carp"
+    ],
+    "reject": [
+      "Cod",
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-024",
+    "text": "What is the southern millet beer called?",
+    "answer": "Bili-bili",
+    "accept": [
+      "Bili bili",
+      "Bilibili",
+      "Bil-bil",
+      "Bil bil"
+    ],
+    "reject": [
+      "Coca"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-025",
+    "text": "Which dried meat strips are a traveller's food?",
+    "answer": "Kilishi",
+    "accept": [
+      "Sharmout",
+      "Jerky"
+    ],
+    "reject": [
+      "Salami"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kilishi",
+    "checked": true
+  },
+  {
+    "id": "td-026",
+    "text": "Which sweet green or black drink is served in small glasses?",
+    "answer": "Tea",
+    "accept": [
+      "Mint tea",
+      "Green tea"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-027",
+    "text": "Which thin pancakes of flour go with stew?",
+    "answer": "Kisra",
+    "accept": [
+      "Kissar",
+      "Kissra"
+    ],
+    "reject": [
+      "Crêpe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "td-028",
+    "text": "Which sticky gum used in fizzy drinks is a big export?",
+    "answer": "Gum arabic",
+    "accept": [
+      "Arabic gum",
+      "Gum"
+    ],
+    "reject": [
+      "Honey",
+      "Resin"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-029",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "td-030",
+    "text": "Which European country has nearly the same flag?",
+    "answer": "Romania",
+    "accept": [],
+    "reject": [
+      "France",
+      "Belgium"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-031",
+    "text": "What are the flag's colours: blue, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-032",
+    "text": "What are the official languages: French and ...?",
+    "answer": "Arabic",
+    "accept": [],
+    "reject": [
+      "English",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chad",
+    "checked": true
+  },
+  {
+    "id": "td-033",
+    "text": "Which animals hold the coat of arms: a lion and a ...?",
+    "answer": "Goat",
+    "accept": [
+      "Mountain goat"
+    ],
+    "reject": [
+      "Camel",
+      "Elephant"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-034",
+    "text": "Which black liquid is the top export since 2003?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-035",
+    "text": "Which animals do nomads count by the million: cattle and ...?",
+    "answer": "Camels",
+    "accept": [
+      "Camel",
+      "Goats",
+      "Sheep"
+    ],
+    "reject": [
+      "Horses",
+      "Pigs"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-036",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "December"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-037",
+    "text": "Which nomads hold a male beauty contest called Gerewol?",
+    "answer": "Wodaabe",
+    "accept": [
+      "Woodabe",
+      "Fulani",
+      "Fula",
+      "Bororo"
+    ],
+    "reject": [
+      "Tuareg",
+      "Toubou"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gu%C3%A9rewol",
+    "checked": true
+  },
+  {
+    "id": "td-038",
+    "text": "Which desert people live in the Tibesti?",
+    "answer": "Toubou",
+    "accept": [
+      "Tubu",
+      "Teda",
+      "Goran",
+      "Toubous"
+    ],
+    "reject": [
+      "Tuareg",
+      "Himba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tubu_people",
+    "checked": true
+  },
+  {
+    "id": "td-039",
+    "text": "Which 2010 Cannes prize film by Haroun is \"A Screaming ...\"?",
+    "answer": "Man",
+    "accept": [],
+    "reject": [
+      "Woman"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A_Screaming_Man",
+    "checked": true
+  },
+  {
+    "id": "td-040",
+    "text": "Which director made \"Abouna\" and \"Lingui\"?",
+    "answer": "Haroun",
+    "accept": [
+      "Mahamat-Saleh Haroun",
+      "Mahamat Saleh Haroun"
+    ],
+    "reject": [
+      "Sissako"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mahamat-Saleh_Haroun",
+    "checked": true
+  },
+  {
+    "id": "td-041",
+    "text": "Which French rap star has parents from here: MC ...?",
+    "answer": "Solaar",
+    "accept": [
+      "MC Solaar"
+    ],
+    "reject": [
+      "Hammer"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/MC_Solaar",
+    "checked": true
+  },
+  {
+    "id": "td-042",
+    "text": "Which old iron-working people made clay heads by the lake?",
+    "answer": "Sao",
+    "accept": [
+      "The Sao",
+      "Sao civilisation"
+    ],
+    "reject": [
+      "Nok"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sao_civilisation",
+    "checked": true
+  },
+  {
+    "id": "td-043",
+    "text": "Which town's old mud walls and Sultan's palace is in Ouaddaï?",
+    "answer": "Abéché",
+    "accept": [
+      "Abeche"
+    ],
+    "reject": [
+      "Moundou"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ab%C3%A9ch%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "td-044",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Chad",
+    "checked": true
+  },
+  {
+    "id": "td-045",
+    "text": "What are the footballers called?",
+    "answer": "Sao",
+    "accept": [
+      "Les Sao",
+      "SAO",
+      "The Sao"
+    ],
+    "reject": [
+      "Lions",
+      "Camels"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chad_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "td-046",
+    "text": "Which bow sport took Marlyse Hourtou to the 2020 Olympics?",
+    "answer": "Archery",
+    "accept": [],
+    "reject": [
+      "Fencing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chad_at_the_2020_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "td-047",
+    "text": "Which forward Japhet was \"the Wizard\" of French football?",
+    "answer": "N'Doram",
+    "accept": [
+      "Japhet N'Doram",
+      "Ndoram",
+      "N'doram"
+    ],
+    "reject": [
+      "Eto'o"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Japhet_N'Doram",
+    "checked": true
+  },
+  {
+    "id": "td-048",
+    "text": "Which French club won the 1995 league with Japhet N'Doram?",
+    "answer": "Nantes",
+    "accept": [
+      "FC Nantes"
+    ],
+    "reject": [
+      "Lyon",
+      "Marseille"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Japhet_N'Doram",
+    "checked": true
+  },
+  {
+    "id": "td-049",
+    "text": "Which high jumper of 1956 held an African record: Mahamat ...?",
+    "answer": "Idriss",
+    "accept": [
+      "Mahamat Idriss"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mahamat_Idriss",
+    "checked": true
+  }
+]

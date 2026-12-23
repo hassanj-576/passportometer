@@ -1,0 +1,44 @@
+Which country ruled Guinea-Bissau until 1974?|Portugal||France;Spain|hi e|Portuguese Guinea|Portug
+Which leader fought for independence and was killed in 1973?|Amílcar Cabral|Amilcar Cabral;Cabral|Vieira;Neto|hi e|Amílcar Cabral|1973
+In which year did it declare independence?|1973||1960;1980|hi m|Guinea-Bissau|1973
+Who was the first president?|Luís Cabral|Luis Cabral;Cabral|Nino Vieira|hi h|Luís Cabral|first
+Which old Mandinka empire was based at Kansala?|Kaabu|Gabu;Kaabu Empire|Songhai|hi h|Kaabu|(Kansala|empire)
+Which slave port in the north has an old Portuguese fort?|Cacheu||Bafatá|hi m|Cacheu|(slave|fort)
+What is the capital?|Bissau||Bafatá;Gabú|pl e|Bissau|capital
+Which island group is off the coast?|Bijagós|Bijagos;Bissagos;Bissagos Islands;Bijagós Islands|Dahlak;Canary|pl e|Bissagos Islands|(archipelago|islands)
+Which island town was the capital until 1941?|Bolama||Bubaque|pl m|Bolama|capital
+Which saltwater animals live around Orango island?|Hippos|Hippopotamus;Hippo;Saltwater hippos;Hippopotamuses|Seals;Penguins|pl m|Orango|hippo
+Which country lies to the north?|Senegal||Liberia;Mali|pl e|Guinea-Bissau|Senegal
+Which country lies to the south and east?|Guinea||Ghana;Gambia|pl e|Guinea-Bissau|Guinea
+Which main tourist island town is in the archipelago?|Bubaque||Bolama;Caravela|pl h|Bubaque|(island|Bissagos|Bijagós)
+Which river flows past Bissau?|Geba|Rio Geba;Geba River|Gambia;Senegal|pl h|Geba River|Bissau
+Which southern forest park has chimpanzees?|Cantanhez|Cantanhez Forest;Cantanhez National Park|Orango|pl h|Cantanhez Forests National Park|(chimp|forest)
+Which turtle island is Africa's green turtle capital?|Poilão|Poilao||pl h|Poilão|turtle
+Which salty trees line the creeks?|Mangroves|Mangrove|Oaks;Pines|pl m|Geography of Guinea-Bissau|[Mm]angrove
+Which nut makes almost all the export money?|Cashew|Cashews;Caju;Cashew nuts|Peanut;Almond|fo e|Economy of Guinea-Bissau|cashew
+Which grain is the staple?|Rice|Arroz|Wheat;Maize|fo e|Cuisine of Guinea-Bissau|rice
+Which tree's fruit is made into wine and brandy?|Cashew|Caju;Cashew apple;Cashew wine;Palm|Grape;Apple|fo m|Cuisine of Guinea-Bissau|(cashew|wine)
+Which orange cooking oil comes from a tree's fruit?|Palm oil|Palm;Dendê;Dende|Olive;Argan|fo e|Cuisine of Guinea-Bissau|palm oil
+Which slippery green pods thicken soups?|Okra|Quiabo|Leeks;Beans|fo m|Cuisine of Guinea-Bissau|okra
+Which peanut stew is popular?|Mancarra|Caldo de mancarra;Mafé;Peanut;Domoda|Calulu|fo h|Cuisine of Guinea-Bissau|(peanut|groundnut|Guinea-Bissau)
+Which root is boiled, mashed or ground to flour?|Cassava|Mandioca;Manioc;Yam;Yams|Turnip|fo m|Cuisine of Guinea-Bissau|(cassava|yam|manioc)
+What currency is used?|CFA franc|Franc;CFA;West African CFA franc|Peso;Escudo|ev e|West African CFA franc|Guinea-Bissau
+What colour is the star on the flag?|Black||Red;White|ev e|Flag of Guinea-Bissau|black
+What are the flag's colours: red, yellow, black and ...?|Green||Blue;White|ev e|Flag of Guinea-Bissau|green
+What is the official language?|Portuguese|Português|French;Spanish|ev e|Guinea-Bissau|Portuguese
+Which language do most people use every day?|Creole|Kriol;Crioulo;Guinea-Bissau Creole;Kiriol|Wolof;French|ev e|Guinea-Bissau Creole|(creole|Creole|Crioulo)
+Which sea shape is on the coat of arms at the bottom?|Shell|Seashell;Sea shell;Scallop|Anchor;Fish|ev m|Emblem of Guinea-Bissau|shell
+Which month has Independence Day?|September||June;July|ev m|Public holidays in Guinea-Bissau|September
+Which UNESCO programme listed the islands as a biosphere ...?|Reserve||Park|ev h|Bissagos Islands|(biosphere|Biosphere)
+Which polyrhythmic music mixes gourds and guitar?|Gumbe|Gumbé;Goombay|Morna;Kizomba|cu m|Music of Guinea-Bissau|([Gg]umb[eé])
+Which water drum is made from a half gourd: tina?|Calabash|Gourd;Tina;Water drum|Barrel|cu h|Music of Guinea-Bissau|([Cc]alabash|[Tt]ina)
+Which super band formed in 1970: Super Mama ...?|Djombo||Africa|cu h|Super Mama Djombo|(band|Guinea-Bissau)
+Which animal head masks do Bijagós dancers wear?|Bull|Bulls;Cow;Ox;Shark;Sawfish;Hippo;Cattle|Lion;Eagle|cu m|Bissagos Islands|(bull|ox|cow|shark|mask|cattle)
+Who picks the husband on Orango island: men or ...?|Women|Woman;The women;Girls|Chiefs;Priests|cu m|Bissagos Islands|(women|matriarch|matrilin)
+Which director made "Mortu Nega" and "Nha Fala"?|Flora Gomes|Gomes|Sembène|cu h|Flora Gomes|(Mortu Nega|Nha Fala)
+What are the footballers called: the Djurtus, which are African wild ...?|Dogs|Dog;Wild dogs|Cats;Pigs|sp m|Guinea-Bissau national football team|(Djurtus|Dogs|dogs)
+Which Bissau-born winger was Barcelona's youngest league scorer?|Ansu Fati|Fati|Yamal;Messi|sp e|Ansu Fati|Bissau
+Which traditional sport is Olympic too?|Wrestling|Traditional wrestling;Lutte;Luta|Boxing;Rowing|sp m|Guinea-Bissau at the Olympics|[Ww]restl
+Which wrestler Augusto went to four Olympics?|Midana|Augusto Midana||sp h|Augusto Midana|(Olympic|wrestl)
+Which sport is the most popular?|Football|Soccer|Basketball;Cricket|sp e|Football in Guinea-Bissau|[Ff]ootball
+In which year did it first play at the Africa Cup?|2017||2006;2022|sp h|Guinea-Bissau national football team|2017

@@ -1,0 +1,773 @@
+[
+  {
+    "id": "bf-001",
+    "text": "What was Burkina Faso called before 1984?",
+    "answer": "Upper Volta",
+    "accept": [
+      "Haute-Volta",
+      "Haute Volta",
+      "Volta"
+    ],
+    "reject": [
+      "Dahomey",
+      "Gold Coast"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Upper_Volta",
+    "checked": true
+  },
+  {
+    "id": "bf-002",
+    "text": "Which captain gave the country its new name?",
+    "answer": "Thomas Sankara",
+    "accept": [
+      "Sankara"
+    ],
+    "reject": [
+      "Compaoré",
+      "Traoré"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Sankara",
+    "checked": true
+  },
+  {
+    "id": "bf-003",
+    "text": "Which country ruled it until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Upper_Volta",
+    "checked": true
+  },
+  {
+    "id": "bf-004",
+    "text": "In which year did it become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1984"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-005",
+    "text": "Which horse-riding princess is mother of the Mossi?",
+    "answer": "Yennenga",
+    "accept": [
+      "Princess Yennenga"
+    ],
+    "reject": [
+      "Nzinga"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yennenga",
+    "checked": true
+  },
+  {
+    "id": "bf-006",
+    "text": "What title does the Mossi king have?",
+    "answer": "Mogho Naba",
+    "accept": [
+      "Moro Naba",
+      "Mogho Naaba",
+      "Moro-Naba",
+      "Naba",
+      "Morho Naba"
+    ],
+    "reject": [
+      "Kabaka",
+      "Oba"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/List_of_rulers_of_Wogodogo",
+    "checked": true
+  },
+  {
+    "id": "bf-007",
+    "text": "What is the capital?",
+    "answer": "Ouagadougou",
+    "accept": [
+      "Ouaga",
+      "Wagadugu"
+    ],
+    "reject": [
+      "Bobo-Dioulasso",
+      "Koudougou"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ouagadougou",
+    "checked": true
+  },
+  {
+    "id": "bf-008",
+    "text": "Which second city has an old mud mosque?",
+    "answer": "Bobo-Dioulasso",
+    "accept": [
+      "Bobo",
+      "Bobo Dioulasso"
+    ],
+    "reject": [
+      "Banfora",
+      "Koudougou"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+    "checked": true
+  },
+  {
+    "id": "bf-009",
+    "text": "Which stone ruins near Gaoua are on UNESCO's list?",
+    "answer": "Loropéni",
+    "accept": [
+      "Loropeni"
+    ],
+    "reject": [
+      "Sindou"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ruins_of_Lorop%C3%A9ni",
+    "checked": true
+  },
+  {
+    "id": "bf-010",
+    "text": "Which waterfalls are near Banfora?",
+    "answer": "Karfiguéla",
+    "accept": [
+      "Karfiguela",
+      "Banfora",
+      "Cascades de Karfiguéla",
+      "Karfiguéla Falls"
+    ],
+    "reject": [
+      "Kalandula"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Banfora",
+    "checked": true
+  },
+  {
+    "id": "bf-011",
+    "text": "Which needle rocks stand in the south-west: ... Peaks?",
+    "answer": "Sindou",
+    "accept": [
+      "Sindou Peaks"
+    ],
+    "reject": [
+      "Hombori"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sindou",
+    "checked": true
+  },
+  {
+    "id": "bf-012",
+    "text": "Which highest point is a flat 747 m hill?",
+    "answer": "Ténakourou",
+    "accept": [
+      "Tenakourou",
+      "Tena Kourou",
+      "Mount Tenakourou"
+    ],
+    "reject": [
+      "Nahouri"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Tenakourou",
+    "checked": true
+  },
+  {
+    "id": "bf-013",
+    "text": "Which village near Ghana has painted royal houses?",
+    "answer": "Tiébélé",
+    "accept": [
+      "Tiebele"
+    ],
+    "reject": [
+      "Bani"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ti%C3%A9b%C3%A9l%C3%A9_Department",
+    "checked": true
+  },
+  {
+    "id": "bf-014",
+    "text": "Which country is to the north?",
+    "answer": "Mali",
+    "accept": [],
+    "reject": [
+      "Senegal",
+      "Algeria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-015",
+    "text": "Which country with a capital at Accra is to the south?",
+    "answer": "Ghana",
+    "accept": [],
+    "reject": [
+      "Togo",
+      "Nigeria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-016",
+    "text": "Which park of elephants is shared with Benin and Niger?",
+    "answer": "W",
+    "accept": [
+      "W National Park",
+      "Arli",
+      "Park W"
+    ],
+    "reject": [
+      "Pendjari",
+      "Zakouma"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/W_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bf-017",
+    "text": "Which stiff millet or maize dough is the staple?",
+    "answer": "Tô",
+    "accept": [
+      "To",
+      "Saghbo",
+      "Sagabo"
+    ],
+    "reject": [
+      "Fufu",
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bf-018",
+    "text": "Which grilled chicken is named after a two-wheeler: poulet ...?",
+    "answer": "Bicyclette",
+    "accept": [
+      "Poulet bicyclette",
+      "Bicycle chicken",
+      "Bicycle"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bf-019",
+    "text": "Which rice cooked in tomato and broth is a party dish?",
+    "answer": "Riz gras",
+    "accept": [
+      "Jollof",
+      "Jollof rice",
+      "Riz au gras"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bf-020",
+    "text": "Which sorghum beer is red and home-made?",
+    "answer": "Dolo",
+    "accept": [
+      "Tchapalo"
+    ],
+    "reject": [
+      "Tej",
+      "Lager"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bf-021",
+    "text": "Which beans are cooked with rice in \"benga\"?",
+    "answer": "Cowpeas",
+    "accept": [
+      "Niébé",
+      "Black-eyed peas",
+      "Cowpea",
+      "Niebe",
+      "Beans"
+    ],
+    "reject": [
+      "Lentils"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bf-022",
+    "text": "Which nut tree gives a rich butter?",
+    "answer": "Shea",
+    "accept": [
+      "Shea butter",
+      "Karité",
+      "Karite"
+    ],
+    "reject": [
+      "Cashew",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vitellaria",
+    "checked": true
+  },
+  {
+    "id": "bf-023",
+    "text": "Which ginger or red flower drinks are sold in bags: bissap is made of ...?",
+    "answer": "Hibiscus",
+    "accept": [
+      "Hibiscus flowers",
+      "Roselle"
+    ],
+    "reject": [
+      "Rose",
+      "Tamarind"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "bf-024",
+    "text": "Which caterpillars from Bobo are eaten?",
+    "answer": "Chitoumou",
+    "accept": [
+      "Shea caterpillars",
+      "Shea",
+      "Chitoumous",
+      "Shitoumou"
+    ],
+    "reject": [
+      "Mopane"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cirina_butyrospermi",
+    "checked": true
+  },
+  {
+    "id": "bf-025",
+    "text": "Which black fermented seed seasoning has a strong smell?",
+    "answer": "Soumbala",
+    "accept": [
+      "Sumbala",
+      "Dawadawa",
+      "Néré",
+      "Nere"
+    ],
+    "reject": [
+      "Miso"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iru_(condiment)",
+    "checked": true
+  },
+  {
+    "id": "bf-026",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Cedi",
+      "Naira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "bf-027",
+    "text": "What shape is in the middle of the flag?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Yellow star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-028",
+    "text": "What are the flag's two stripes: red and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-029",
+    "text": "What do you call the people?",
+    "answer": "Burkinabé",
+    "accept": [
+      "Burkinabe",
+      "Burkinabè",
+      "Burkinabés"
+    ],
+    "reject": [
+      "Burkinians",
+      "Voltaics"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-030",
+    "text": "What does the name mean: Land of ... People?",
+    "answer": "Upright",
+    "accept": [
+      "Honest",
+      "Incorruptible",
+      "Upright people",
+      "Honest people"
+    ],
+    "reject": [
+      "Brave",
+      "Free"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-031",
+    "text": "Which precious metal is the top export?",
+    "answer": "Gold",
+    "accept": [],
+    "reject": [
+      "Silver",
+      "Iron"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-032",
+    "text": "Which language do the Mossi speak?",
+    "answer": "Mooré",
+    "accept": [
+      "Moore",
+      "Mossi",
+      "More"
+    ],
+    "reject": [
+      "Bambara",
+      "Dioula"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moor%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "bf-033",
+    "text": "Which month has Republic Day?",
+    "answer": "December",
+    "accept": [],
+    "reject": [
+      "August",
+      "May"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Burkina_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-034",
+    "text": "Which film festival is held every two years in the capital?",
+    "answer": "FESPACO",
+    "accept": [
+      "Fespaco"
+    ],
+    "reject": [
+      "Cannes",
+      "DokuFest"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panafrican_Film_and_Television_Festival_of_Ouagadougou",
+    "checked": true
+  },
+  {
+    "id": "bf-035",
+    "text": "The FESPACO film prize is the golden Étalon de ...?",
+    "answer": "Yennenga",
+    "accept": [],
+    "reject": [
+      "Sankara"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Panafrican_Film_and_Television_Festival_of_Ouagadougou",
+    "checked": true
+  },
+  {
+    "id": "bf-036",
+    "text": "Which wooden xylophone with gourds is played by the Bobo?",
+    "answer": "Balafon",
+    "accept": [
+      "Balafons"
+    ],
+    "reject": [
+      "Marimba",
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Balafon",
+    "checked": true
+  },
+  {
+    "id": "bf-037",
+    "text": "Which handwoven striped cotton cloth did Sankara promote?",
+    "answer": "Faso dan fani",
+    "accept": [
+      "Dan fani",
+      "Faso danfani",
+      "Danfani"
+    ],
+    "reject": [
+      "Kente",
+      "Bogolan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Sankara",
+    "checked": true
+  },
+  {
+    "id": "bf-038",
+    "text": "Which architect won the Pritzker Prize in 2022?",
+    "answer": "Francis Kéré",
+    "accept": [
+      "Kéré",
+      "Kere",
+      "Diébédo Francis Kéré",
+      "Francis Kere"
+    ],
+    "reject": [
+      "David Adjaye"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Di%C3%A9b%C3%A9do_Francis_K%C3%A9r%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "bf-039",
+    "text": "Which film by Idrissa Ouédraogo won at Cannes in 1990: \"Tila...\"?",
+    "answer": "Tilaï",
+    "accept": [
+      "Tilai",
+      "I"
+    ],
+    "reject": [
+      "Yaaba"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tila%C3%AF",
+    "checked": true
+  },
+  {
+    "id": "bf-040",
+    "text": "Which triple jumper won the first Olympic medal, in Tokyo?",
+    "answer": "Hugues Zango",
+    "accept": [
+      "Zango",
+      "Fabrice Zango",
+      "Hugues Fabrice Zango"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hugues_Fabrice_Zango",
+    "checked": true
+  },
+  {
+    "id": "bf-041",
+    "text": "What colour was the first Olympic medal, in Tokyo?",
+    "answer": "Bronze",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Silver"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hugues_Fabrice_Zango",
+    "checked": true
+  },
+  {
+    "id": "bf-042",
+    "text": "What are the footballers called?",
+    "answer": "Stallions",
+    "accept": [
+      "The Stallions",
+      "Les Étalons",
+      "Étalons",
+      "Etalons"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burkina_Faso_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bf-043",
+    "text": "What did the football team reach in the 2013 Africa Cup?",
+    "answer": "Final",
+    "accept": [
+      "The final",
+      "Runners-up",
+      "Runner-up",
+      "Second"
+    ],
+    "reject": [
+      "Semi-finals"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2013_Africa_Cup_of_Nations",
+    "checked": true
+  },
+  {
+    "id": "bf-044",
+    "text": "Which defender Edmond won the 2024 Bundesliga with Leverkusen?",
+    "answer": "Tapsoba",
+    "accept": [
+      "Edmond Tapsoba"
+    ],
+    "reject": [
+      "Kaboré"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edmond_Tapsoba",
+    "checked": true
+  },
+  {
+    "id": "bf-045",
+    "text": "Which striker Bertrand played for Chelsea, Lyon and Aston Villa?",
+    "answer": "Traoré",
+    "accept": [
+      "Bertrand Traoré",
+      "Traore",
+      "Bertrand Traore"
+    ],
+    "reject": [
+      "Pitroipa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bertrand_Traor%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "bf-046",
+    "text": "Which wheeled sport has a big yearly race: Tour du ...?",
+    "answer": "Faso",
+    "accept": [],
+    "reject": [
+      "Mali",
+      "France"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tour_du_Faso",
+    "checked": true
+  },
+  {
+    "id": "bf-047",
+    "text": "Which winger was player of the 2013 Africa Cup?",
+    "answer": "Pitroipa",
+    "accept": [
+      "Jonathan Pitroipa"
+    ],
+    "reject": [
+      "Traoré"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jonathan_Pitroipa",
+    "checked": true
+  }
+]

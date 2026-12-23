@@ -1,0 +1,47 @@
+Which country ruled Gabon until 1960?|France||Belgium;Spain|hi e|Gabon|(French|France)
+In which year did Gabon become independent?|1960||1958;1968|hi e|Gabon|1960
+Who was president for 42 years until 2009?|Omar Bongo|Bongo|Léon M'ba|hi m|Omar Bongo|2009
+Who was the first president?|Léon M'ba|Leon Mba;M'ba;Mba;Leon M'ba|Omar Bongo|hi h|Léon M'ba|first
+Which doctor with a Nobel ran a hospital at Lambaréné?|Schweitzer|Albert Schweitzer|Livingstone|hi e|Albert Schweitzer|Lambar
+Which natural "reactor" of two billion years ago was found here?|Oklo|Nuclear reactor;Oklo reactor|Franceville|hi h|Natural nuclear fission reactor|Oklo
+What is the capital?|Libreville||Port-Gentil;Franceville|pl e|Libreville|capital
+What does the capital's name mean: Free ...?|Town|City|Land;Port|pl m|Libreville|(Freetown|free|Free)
+Which ocean is on the coast?|Atlantic|Atlantic Ocean|Indian|pl e|Gabon|Atlantic
+Which oil port is on an island?|Port-Gentil|Port Gentil|Mayumba|pl m|Port-Gentil|(island|oil|petroleum)
+Which coastal park has hippos in the surf?|Loango|Loango National Park|Ivindo;Lopé|pl m|Loango National Park|(hippo|beach)
+Which UNESCO park mixes savanna and rainforest?|Lopé|Lope;Lopé National Park;Lopé-Okanda|Loango|pl h|Lopé National Park|(savanna|World Heritage)
+Which river did Schweitzer's hospital stand on?|Ogooué|Ogooue;Ogowe;Ogooué River|Congo;Niger|pl m|Ogooué River|(Lambar|Gabon)
+Which waterfalls are in Ivindo National Park: ... Falls?|Kongou|Kongou Falls|Victoria|pl h|Kongou Falls|(Kongou|Djidji)
+How much of the land is forest: about 20, 50 or 88 per cent?|88|85;90;88%|20;50|pl m|Gabon|(8[58]|forest)
+Which small country lies to the north-west: Equatorial ...?|Guinea|Equatorial Guinea|Benin;Togo|pl e|Gabon|Equatorial Guinea
+Which imaginary line runs just south of the capital?|Equator|The equator|Tropic of Cancer|pl e|Gabon|[Ee]quator
+Which big plateau is home to its own language and music in the south-east?|Batéké|Bateke;Batéké Plateau;Teke|Jos|pl h|Batéké Plateau|(Gabon|savanna)
+Which chicken dish in palm nut sauce is the national one?|Nyembwe|Poulet nyembwe;Moambe;Nyembwe chicken|Yassa|fo e|Gabonese cuisine|([Nn]yembwe|palm)
+Which cassava loaf comes wrapped in leaves?|Baton de manioc|Bâton de manioc;Manioc;Bobolo;Chikwangue;Cassava stick;Baton|Baguette|fo m|Chikwangue|(cassava|leaves)
+Which starchy fruit is fried or boiled?|Plantain|Plantains;Banana;Bananas|Mango|fo e|Gabonese cuisine|(plantain|banana)
+Which chocolate-like seasoning is made from wild mango seeds?|Odika|Dika;Ndoka|Cocoa;Vanilla|fo m|Irvingia gabonensis|([Oo]dika|[Dd]ika)
+Which smoked foods go in most stews: fish and ...?|Meat|Bushmeat;Bush meat;Chicken|Cheese|fo m|Gabonese cuisine|(smoked|meat)
+Which purple bush fruit is boiled in salted water like a small plum?|Atanga|Safou;Safu;African plum|Mangosteen|fo h|Dacryodes edulis|([Aa]tanga|[Ss]afou|plum)
+Which sweet red berry protein was found in "oubli"?|Brazzein|Thaumatin|Stevia|fo h|Brazzein|(Gabon|sweet|[Oo]ubli)
+What currency is used?|CFA franc|Franc;CFA;Central African CFA franc|Euro|ev e|Central African CFA franc|Gabon
+What are the flag's colours: green, yellow and ...?|Blue||Red;Black|ev e|Flag of Gabon|blue
+What does the flag's yellow stripe stand for?|Equator|The equator;Sun;The sun|Gold;Sand|ev m|Flag of Gabon|([Ee]quator|sun)
+Which big cats hold the coat of arms?|Panthers|Panther;Black panthers;Leopards|Lions;Tigers|ev m|Coat of arms of Gabon|panther
+What is the official language?|French|Français|English;Spanish|ev e|Gabon|French
+Which soft pink timber made the country's name?|Okoumé|Okoume;Gaboon|Teak;Ebony|ev m|Aucoumea klaineana|(okoum|Gabon)
+Which metal is mined at Moanda?|Manganese||Gold;Tin|ev h|Moanda, Gabon|manganese
+How many national parks were made in 2002?|13|Thirteen|3;5|ev m|List of national parks of Gabon|(13|thirteen)
+Which month has Independence Day?|August||June;July|ev m|Public holidays in Gabon|August
+Which deep forest spirit religion uses the iboga root?|Bwiti||Vodun|cu m|Bwiti|iboga
+Which people wear carved white masks at the Ngil?|Fang|The Fang|Punu;Zulu|cu m|Fang people|(mask|Gabon)
+Which people make white-faced female masks?|Punu|Bapunu;The Punu|Fang|cu h|Punu people|mask
+Which harp is played at ceremonies?|Ngombi||Kora|cu h|Music of Gabon|([Nn]gombi|harp)
+Which singer Patience had a hit with "Love Multiplié"?|Patience Dabany|Dabany||cu h|Patience Dabany|(sing|Gabon)
+Which famous singer and guitarist is Pierre ...?|Akendengué|Akendengue;Pierre Akendengué|Dabany|cu h|Pierre Akendengué|(sing|music|guitar)
+Which radio station for the continent started here: Africa No. ...?|1|One|24|cu m|Africa Radio|(Gabon|Libreville)
+Which striker was African Footballer of the Year in 2015?|Aubameyang|Pierre-Emerick Aubameyang;Auba|Lemina|sp e|Pierre-Emerick Aubameyang|2015
+Which midfielder Mario played for Juventus and Galatasaray?|Lemina|Mario Lemina|Aubameyang|sp m|Mario Lemina|Juventus
+What are the footballers called?|Panthers|The Panthers;Les Panthères;Panthères|Lions;Eagles|sp e|Gabon national football team|(Panth)
+Which taekwondo fighter won the first Olympic medal, in 2012?|Anthony Obame|Obame||sp m|Anthony Obame|2012
+What colour was the first Olympic medal, in 2012?|Silver||Gold;Bronze|sp h|Anthony Obame|silver
+Which cycling race did the country host each January?|Tropicale|La Tropicale;La Tropicale Amissa Bongo;Tropicale Amissa Bongo|Tour du Faso|sp h|La Tropicale Amissa Bongo|(cycl|Gabon)

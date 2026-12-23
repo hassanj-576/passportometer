@@ -1,0 +1,44 @@
+Which country ruled the Republic of the Congo until 1960?|France||Belgium;Portugal|hi e|French Congo|French
+In which year did it become independent?|1960||1958;1975|hi e|Republic of the Congo|1960
+Which explorer gave the capital its name?|Brazza|Pierre Savorgnan de Brazza;Savorgnan de Brazza;De Brazza|Stanley;Livingstone|hi m|Pierre Savorgnan de Brazza|Brazzaville
+In World War II Brazzaville was capital of Free ...?|France||Africa;Belgium|hi h|Brazzaville|Free France
+Which old coastal kingdom sold copper and ivory at its port?|Loango|Kingdom of Loango|Kongo;Luba|hi h|Kingdom of Loango|(copper|ivory|port)
+What is the capital?|Brazzaville|Brazza|Pointe-Noire;Kinshasa|pl e|Brazzaville|capital
+Which oil port is the second city?|Pointe-Noire|Pointe Noire|Dolisie;Ouesso|pl e|Pointe-Noire|(second|oil)
+Which great river runs along the border?|Congo|Congo River|Niger;Nile|pl e|Congo River|Brazzaville
+Which capital can you see across the water?|Kinshasa||Luanda;Bangui|pl e|Brazzaville|Kinshasa
+Which northern park has forest elephants and gorillas?|Odzala|Odzala-Kokoua;Odzala Kokoua;Nouabalé-Ndoki;Nouabale-Ndoki|Virunga|pl m|Odzala-Kokoua National Park|(gorilla|elephant)
+Complete the northern rainforest park: Nouabalé-...|Ndoki||Kokoua|pl h|Nouabalé-Ndoki National Park|Ndoki
+Which lake is said to hide the monster Mokele-mbembe?|Télé|Tele;Lake Télé;Lake Tele|Chad;Kivu|pl m|Lake Tele|(Mokele|[Cc]ryptid)
+What imaginary line crosses the country?|Equator|The equator|Tropic of Cancer|pl e|Republic of the Congo|[Ee]quator
+Which country lies to the west?|Gabon||Uganda;Chad|pl e|Republic of the Congo|Gabon
+Which slim skyscraper is the tallest in the capital?|Nabemba|Nabemba Tower;Tour Nabemba;Elf Tower|Eiffel Tower|pl m|Nabemba Tower|(tall|skyscraper)
+Which highest mountain is in the north-west?|Nabeba|Mont Nabeba;Mount Nabeba||pl h|Mont Nabeba|highest
+Which stiff cassava dough is the staple?|Fufu|Foufou|Ugali;Injera|fo e|Fufu|Congo
+Which cassava leaves are pounded into a green stew?|Saka-saka|Saka saka;Pondu;Sakasaka|Spinach|fo e|Saka saka|(cassava|leaves|Congo)
+Which chicken in palm nut sauce is a classic?|Moambe|Poulet moambe;Mwambe;Poulet à la moambe|Yassa|fo m|Poulet moambe|(chicken|palm)
+Which fermented cassava loaf comes wrapped in leaves?|Chikwangue|Kwanga;Manioc;Chikwanga;Mbala pinda|Baguette|fo m|Chikwangue|(cassava|leaves)
+Which parcels of fish are grilled in marantaceae leaves?|Liboke|Maboké;Maboke|Sushi|fo m|Cuisine of the Republic of the Congo|([Ll]iboke|[Mm]aboke|leaves)
+Which root is the main food crop?|Cassava|Manioc|Potato;Yam|fo e|Economy of the Republic of the Congo|(cassava|manioc)
+Which wild forest leaves are shredded with peanut paste?|Koko|Gnetum;Fumbwa;Okok;Eru|Spinach|fo h|Gnetum africanum|(Congo|leaves)
+What currency is used?|CFA franc|Franc;CFA;Central African CFA franc|Euro;Kwanza|ev e|Central African CFA franc|Congo
+Which colour stripe crosses the flag at an angle?|Yellow|Gold|Blue;White|ev e|Flag of the Republic of the Congo|yellow
+What are the flag's other colours: green and ...?|Red||Blue;Black|ev e|Flag of the Republic of the Congo|red
+Which animals hold up the coat of arms?|Elephants|Elephant;Two elephants;African elephants|Lions;Leopards|ev m|Coat of arms of the Republic of the Congo|elephant
+Which big cat is on the shield?|Lion||Leopard;Tiger|ev m|Coat of arms of the Republic of the Congo|lion
+What is the official language?|French|Français|English;Portuguese|ev e|Republic of the Congo|French
+Which national language is shared with Kinshasa?|Lingala|Kituba|Swahili;Wolof|ev m|Republic of the Congo|Lingala
+Which black liquid earns the most money?|Oil|Petroleum;Crude oil|Palm oil;Coffee|ev e|Economy of the Republic of the Congo|(oil|petroleum)
+Which month has Independence Day?|August||June;July|ev m|Public holidays in the Republic of the Congo|August
+Which guitar dance music is shared across the river?|Rumba|Congolese rumba;Soukous|Samba|cu e|Congolese rumba|Brazzaville
+What are the elegant dressers called?|Sapeurs|Sape;La Sape;Sapeur|Dandies|cu e|La Sape|(Brazzaville|elegan)
+Which capital district is the home of the elegant dressers?|Bacongo||Poto-Poto|cu h|La Sape|Bacongo
+Which painting school of 1951 is in the capital?|Poto-Poto|Poto Poto;Potopoto|Bacongo|cu h|Poto-Poto|(paint|school)
+Which writer won prizes with "Memoirs of a Porcupine"?|Alain Mabanckou|Mabanckou|Sony Labou Tansi|cu m|Alain Mabanckou|Porcupine
+Which writer wrote "Life and a Half"?|Labou Tansi|Sony Labou Tansi;Tansi|Mabanckou|cu h|Sony Lab'ou Tansi|Life and a Half
+Which games began here in 1965?|African Games|All-Africa Games;All Africa Games;Pan African Games|Olympics|sp e|1965 All-Africa Games|Brazzaville
+What are the footballers called: Red ...?|Devils|Diables Rouges;Devil|Lions;Stars|sp e|Congo national football team|(Red Devils|Diables)
+What football cup did the Congo win in 1972?|Africa Cup|Africa Cup of Nations;African Cup of Nations;AFCON;African Cup|World Cup|sp m|1972 African Cup of Nations|Congo
+Which NBA star Serge was born in Brazzaville?|Ibaka|Serge Ibaka|Mutombo|sp e|Serge Ibaka|Brazzaville
+Which player was African Footballer of the Year in 1974?|Paul Moukila|Moukila||sp h|Paul Moukila|1974
+Which PSG forward François starred in the 1972 cup win?|François M'Pelé|M'Pelé;Mpele;M'Pele;Pele||sp h|François M'Pelé|(Paris|197)

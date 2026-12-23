@@ -1,0 +1,730 @@
+[
+  {
+    "id": "st-001",
+    "text": "Which country ruled São Tomé and Príncipe until 1975?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-002",
+    "text": "In which year did it become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1968"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-003",
+    "text": "Who was the first president?",
+    "answer": "Pinto da Costa",
+    "accept": [
+      "Manuel Pinto da Costa"
+    ],
+    "reject": [
+      "Trovoada"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Manuel_Pinto_da_Costa",
+    "checked": true
+  },
+  {
+    "id": "st-004",
+    "text": "Which slave leader declared himself king in 1595?",
+    "answer": "Amador",
+    "accept": [
+      "Rei Amador",
+      "King Amador"
+    ],
+    "reject": [
+      "Spartacus"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rei_Amador",
+    "checked": true
+  },
+  {
+    "id": "st-005",
+    "text": "Which massacre of 1953 is remembered each February?",
+    "answer": "Batepá",
+    "accept": [
+      "Batepa",
+      "Batepá massacre"
+    ],
+    "reject": [
+      "Sharpeville"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Batep%C3%A1_massacre",
+    "checked": true
+  },
+  {
+    "id": "st-006",
+    "text": "What is the capital?",
+    "answer": "São Tomé",
+    "accept": [
+      "Sao Tome",
+      "São Tomé City"
+    ],
+    "reject": [
+      "Santo António",
+      "Neves"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "st-007",
+    "text": "Which smaller island is the second one?",
+    "answer": "Príncipe",
+    "accept": [
+      "Principe"
+    ],
+    "reject": [
+      "Rolas",
+      "Annobón"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-008",
+    "text": "What needle-shaped volcanic rock rises from the forest?",
+    "answer": "Pico Cão Grande",
+    "accept": [
+      "Cão Grande",
+      "Cao Grande",
+      "Pico Cao Grande",
+      "Great Dog Peak"
+    ],
+    "reject": [
+      "Sugarloaf"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pico_C%C3%A3o_Grande",
+    "checked": true
+  },
+  {
+    "id": "st-009",
+    "text": "Which gulf are the islands in?",
+    "answer": "Guinea",
+    "accept": [
+      "Gulf of Guinea"
+    ],
+    "reject": [
+      "Aden",
+      "Tadjoura"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-010",
+    "text": "Which imaginary line crosses tiny Rolas island?",
+    "answer": "Equator",
+    "accept": [
+      "The equator"
+    ],
+    "reject": [
+      "Tropic of Cancer"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ilh%C3%A9u_das_Rolas",
+    "checked": true
+  },
+  {
+    "id": "st-011",
+    "text": "Which highest mountain shares its name with the capital: Pico de ...?",
+    "answer": "São Tomé",
+    "accept": [
+      "Sao Tome",
+      "Pico de São Tomé",
+      "Pico de Sao Tome"
+    ],
+    "reject": [
+      "Basile"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pico_de_S%C3%A3o_Tom%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "st-012",
+    "text": "Which rainforest park covers both islands?",
+    "answer": "Obô",
+    "accept": [
+      "Obo",
+      "Obô National Park",
+      "Ôbo",
+      "Obo Natural Park"
+    ],
+    "reject": [
+      "Lopé"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Parque_Natural_Ob%C3%B4_de_S%C3%A3o_Tom%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "st-013",
+    "text": "Which old fort is the national museum?",
+    "answer": "São Sebastião",
+    "accept": [
+      "Sao Sebastiao",
+      "Fort São Sebastião",
+      "Saint Sebastian",
+      "Forte de São Sebastião"
+    ],
+    "reject": [
+      "Elmina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fort_S%C3%A3o_Sebasti%C3%A3o",
+    "checked": true
+  },
+  {
+    "id": "st-014",
+    "text": "What are the old plantation estates called?",
+    "answer": "Roças",
+    "accept": [
+      "Roca",
+      "Roça",
+      "Rocas"
+    ],
+    "reject": [
+      "Haciendas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-015",
+    "text": "Where does it rank among Africa's smallest countries?",
+    "answer": "Second",
+    "accept": [
+      "2nd",
+      "2",
+      "Second smallest"
+    ],
+    "reject": [
+      "First",
+      "Fifth"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-016",
+    "text": "Which bean gave them the name \"Chocolate Islands\"?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao"
+    ],
+    "reject": [
+      "Coffee",
+      "Vanilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-017",
+    "text": "Which leaf, palm oil and smoked fish stew is the national dish?",
+    "answer": "Calulu",
+    "accept": [],
+    "reject": [
+      "Feijoada",
+      "Moamba"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Calulu",
+    "checked": true
+  },
+  {
+    "id": "st-018",
+    "text": "Which Italian made world-class chocolate here: Claudio ...?",
+    "answer": "Corallo",
+    "accept": [
+      "Claudio Corallo"
+    ],
+    "reject": [
+      "Ferrero"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Claudio_Corallo",
+    "checked": true
+  },
+  {
+    "id": "st-019",
+    "text": "Which starchy tree fruit is roasted: fruta-...?",
+    "answer": "Pão",
+    "accept": [
+      "Breadfruit",
+      "Pao",
+      "Fruta-pão",
+      "Fruta pão"
+    ],
+    "reject": [
+      "Papaya"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-020",
+    "text": "Which fresh sea food do people eat most?",
+    "answer": "Fish",
+    "accept": [
+      "Peixe",
+      "Grilled fish"
+    ],
+    "reject": [
+      "Crab",
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-021",
+    "text": "Which yellow fruit is boiled, fried or dried?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas",
+      "Plantain"
+    ],
+    "reject": [
+      "Lemon",
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-022",
+    "text": "Which hot drink is grown at Monte Café?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monte_Caf%C3%A9%2C_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-023",
+    "text": "Which local beer is brewed at Neves?",
+    "answer": "Rosema",
+    "accept": [
+      "Creola",
+      "Nacional"
+    ],
+    "reject": [
+      "Sagres"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Neves%2C_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-024",
+    "text": "Which palm sap drink is tapped daily?",
+    "answer": "Palm wine",
+    "accept": [
+      "Vinho de palma",
+      "Wine"
+    ],
+    "reject": [
+      "Rum",
+      "Port"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-025",
+    "text": "What currency is used?",
+    "answer": "Dobra",
+    "accept": [
+      "Dobras"
+    ],
+    "reject": [
+      "Escudo",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_dobra",
+    "checked": true
+  },
+  {
+    "id": "st-026",
+    "text": "How many black stars are on the flag?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-027",
+    "text": "What do the flag's stars stand for?",
+    "answer": "Islands",
+    "accept": [
+      "The two islands",
+      "Two islands",
+      "The islands"
+    ],
+    "reject": [
+      "Cities",
+      "Kings"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-028",
+    "text": "What colour is the flag's triangle?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-029",
+    "text": "What is the official language?",
+    "answer": "Portuguese",
+    "accept": [
+      "Português"
+    ],
+    "reject": [
+      "Spanish",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-030",
+    "text": "Which creole is spoken most, \"Santomense\" or ...?",
+    "answer": "Forro",
+    "accept": [
+      "Lungwa Santome",
+      "Sãotomense"
+    ],
+    "reject": [
+      "Lunguyê"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Forro_Creole",
+    "checked": true
+  },
+  {
+    "id": "st-031",
+    "text": "Which \"easy, easy\" phrase sums up life here?",
+    "answer": "Leve leve",
+    "accept": [
+      "Leve-leve",
+      "Leve, leve"
+    ],
+    "reject": [
+      "Mora mora",
+      "Pura vida"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-032",
+    "text": "Which birds hold up the coat of arms: a falcon and a ...?",
+    "answer": "Parrot",
+    "accept": [
+      "Grey parrot"
+    ],
+    "reject": [
+      "Eagle",
+      "Owl"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-033",
+    "text": "Which grey talking bird is native to Príncipe?",
+    "answer": "Grey parrot",
+    "accept": [
+      "Parrot",
+      "African grey",
+      "African grey parrot",
+      "Gray parrot"
+    ],
+    "reject": [
+      "Macaw"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grey_parrot",
+    "checked": true
+  },
+  {
+    "id": "st-034",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-035",
+    "text": "What marine animals lay eggs on the beaches?",
+    "answer": "Turtles",
+    "accept": [
+      "Sea turtles",
+      "Turtle"
+    ],
+    "reject": [
+      "Seals",
+      "Penguins"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-036",
+    "text": "Whose theory did the 1919 eclipse photos from Príncipe prove?",
+    "answer": "Einstein",
+    "accept": [
+      "Albert Einstein"
+    ],
+    "reject": [
+      "Newton",
+      "Darwin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eddington_experiment",
+    "checked": true
+  },
+  {
+    "id": "st-037",
+    "text": "Which British astronomer photographed the 1919 eclipse on Príncipe?",
+    "answer": "Eddington",
+    "accept": [
+      "Arthur Eddington"
+    ],
+    "reject": [
+      "Hubble"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eddington_experiment",
+    "checked": true
+  },
+  {
+    "id": "st-038",
+    "text": "Which hours-long street play is about Charlemagne's court?",
+    "answer": "Tchiloli",
+    "accept": [
+      "Chiloli"
+    ],
+    "reject": [
+      "Danço Congo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-039",
+    "text": "Which costumed dance drama has a captain and a devil: Danço ...?",
+    "answer": "Congo",
+    "accept": [
+      "Danço Congo"
+    ],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-040",
+    "text": "Which old island dance is danced in elegant clothes?",
+    "answer": "Ússua",
+    "accept": [
+      "Ussua",
+      "Socopé",
+      "Socope"
+    ],
+    "reject": [
+      "Tango"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-041",
+    "text": "Which poet wrote the national anthem?",
+    "answer": "Espírito Santo",
+    "accept": [
+      "Alda do Espírito Santo",
+      "Alda Neves da Graça do Espírito Santo",
+      "Alda",
+      "Espirito Santo",
+      "Alda Espírito Santo"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alda_Neves_do_Esp%C3%ADrito_Santo",
+    "checked": true
+  },
+  {
+    "id": "st-042",
+    "text": "Which seventies band was \"Africa ...\"?",
+    "answer": "Negra",
+    "accept": [
+      "África Negra",
+      "Africa Negra"
+    ],
+    "reject": [
+      "Verde"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%81frica_Negra",
+    "checked": true
+  },
+  {
+    "id": "st-043",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Basketball",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "checked": true
+  },
+  {
+    "id": "st-044",
+    "text": "What are the footballers called: Falcons and ...?",
+    "answer": "Parrots",
+    "accept": [
+      "Parrot",
+      "Papagaios"
+    ],
+    "reject": [
+      "Eagles",
+      "Turtles"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "st-045",
+    "text": "Which paddle sport athlete Buly Triste raced at Tokyo 2020?",
+    "answer": "Canoeing",
+    "accept": [
+      "Canoe",
+      "Canoe sprint",
+      "Kayak"
+    ],
+    "reject": [
+      "Rowing",
+      "Surfing"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_at_the_2020_Summer_Olympics",
+    "checked": true
+  }
+]

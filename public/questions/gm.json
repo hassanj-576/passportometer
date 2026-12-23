@@ -1,0 +1,768 @@
+[
+  {
+    "id": "gm-001",
+    "text": "Which country ruled the Gambia until 1965?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate",
+    "checked": true
+  },
+  {
+    "id": "gm-002",
+    "text": "In which year did the Gambia become independent?",
+    "answer": "1965",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1970"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-003",
+    "text": "Who was the first president?",
+    "answer": "Dawda Jawara",
+    "accept": [
+      "Jawara"
+    ],
+    "reject": [
+      "Jammeh",
+      "Barrow"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dawda_Jawara",
+    "checked": true
+  },
+  {
+    "id": "gm-004",
+    "text": "Who ruled for 22 years until 2017?",
+    "answer": "Yahya Jammeh",
+    "accept": [
+      "Jammeh"
+    ],
+    "reject": [
+      "Jawara",
+      "Barrow"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yahya_Jammeh",
+    "checked": true
+  },
+  {
+    "id": "gm-005",
+    "text": "Which slave ancestor in \"Roots\" came from Juffureh?",
+    "answer": "Kunta Kinte",
+    "accept": [
+      "Kunta",
+      "Kinte"
+    ],
+    "reject": [
+      "Toby",
+      "Haley"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kunta_Kinte",
+    "checked": true
+  },
+  {
+    "id": "gm-006",
+    "text": "Which river island fort was renamed after a \"Roots\" hero?",
+    "answer": "Kunta Kinteh",
+    "accept": [
+      "Kunta Kinteh Island",
+      "James Island",
+      "Kunta Kinte Island",
+      "Kunta Kinte"
+    ],
+    "reject": [
+      "Gorée"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island",
+    "checked": true
+  },
+  {
+    "id": "gm-007",
+    "text": "What is the capital?",
+    "answer": "Banjul",
+    "accept": [],
+    "reject": [
+      "Serekunda",
+      "Brikama"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banjul",
+    "checked": true
+  },
+  {
+    "id": "gm-008",
+    "text": "What was the capital called until 1973?",
+    "answer": "Bathurst",
+    "accept": [],
+    "reject": [
+      "Georgetown",
+      "Freetown"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banjul",
+    "checked": true
+  },
+  {
+    "id": "gm-009",
+    "text": "What is the biggest urban area?",
+    "answer": "Serekunda",
+    "accept": [
+      "Serrekunda"
+    ],
+    "reject": [
+      "Banjul",
+      "Farafenni"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Serekunda",
+    "checked": true
+  },
+  {
+    "id": "gm-010",
+    "text": "Which country surrounds it on three sides?",
+    "answer": "Senegal",
+    "accept": [],
+    "reject": [
+      "Mali",
+      "Guinea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-011",
+    "text": "Which river runs all along the country?",
+    "answer": "Gambia",
+    "accept": [
+      "Gambia River",
+      "River Gambia",
+      "The Gambia"
+    ],
+    "reject": [
+      "Senegal",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gambia_River",
+    "checked": true
+  },
+  {
+    "id": "gm-012",
+    "text": "What size record does it hold on mainland Africa?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest",
+      "Smallest country"
+    ],
+    "reject": [
+      "Largest",
+      "Longest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-013",
+    "text": "Which stone circles are on UNESCO's list?",
+    "answer": "Wassu",
+    "accept": [
+      "Senegambian stone circles",
+      "Senegambian",
+      "Kerbatch",
+      "Senegambia"
+    ],
+    "reject": [
+      "Stonehenge"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Senegambian_stone_circles",
+    "checked": true
+  },
+  {
+    "id": "gm-014",
+    "text": "Which bridge opened over the river in 2019?",
+    "answer": "Senegambia",
+    "accept": [
+      "Senegambia Bridge",
+      "Farafenni",
+      "Trans-Gambia Bridge"
+    ],
+    "reject": [
+      "Denton"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Senegambia_bridge",
+    "checked": true
+  },
+  {
+    "id": "gm-015",
+    "text": "Which reptiles live in Bakau's sacred pool?",
+    "answer": "Crocodiles",
+    "accept": [
+      "Crocodile"
+    ],
+    "reject": [
+      "Turtles",
+      "Snakes"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bakau",
+    "checked": true
+  },
+  {
+    "id": "gm-016",
+    "text": "Which small nature reserve in the coast strip has monkeys?",
+    "answer": "Bijilo",
+    "accept": [
+      "Bijilo Forest Park",
+      "Monkey Park",
+      "Abuko"
+    ],
+    "reject": [
+      "Niokolo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bijilo_Forest_Park",
+    "checked": true
+  },
+  {
+    "id": "gm-017",
+    "text": "Which arch in the capital marks the 1994 coup date?",
+    "answer": "Arch 22",
+    "accept": [
+      "22",
+      "Arch"
+    ],
+    "reject": [
+      "Triumph"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arch_22",
+    "checked": true
+  },
+  {
+    "id": "gm-018",
+    "text": "Which ape is looked after on Baboon Islands?",
+    "answer": "Chimpanzee",
+    "accept": [
+      "Chimpanzees",
+      "Chimps"
+    ],
+    "reject": [
+      "Gorilla",
+      "Bonobo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/River_Gambia_National_Park",
+    "checked": true
+  },
+  {
+    "id": "gm-019",
+    "text": "Which peanut stew is the favourite?",
+    "answer": "Domoda",
+    "accept": [],
+    "reject": [
+      "Yassa",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gm-020",
+    "text": "What is one-pot \"benachin\" better known as?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice",
+      "Wolof rice"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "gm-021",
+    "text": "Which onion and lemon chicken is shared with a neighbour?",
+    "answer": "Yassa",
+    "accept": [
+      "Chicken yassa"
+    ],
+    "reject": [
+      "Mafé"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yassa_(food)",
+    "checked": true
+  },
+  {
+    "id": "gm-022",
+    "text": "Which nut is the main cash crop?",
+    "answer": "Peanut",
+    "accept": [
+      "Groundnut",
+      "Peanuts",
+      "Groundnuts"
+    ],
+    "reject": [
+      "Cashew",
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-023",
+    "text": "Which green tea is brewed for hours with friends?",
+    "answer": "Attaya",
+    "accept": [
+      "Ataya"
+    ],
+    "reject": [
+      "Matcha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gm-024",
+    "text": "Which sweet millet and yoghurt dessert is served?",
+    "answer": "Chakery",
+    "accept": [
+      "Thiakry",
+      "Chakry",
+      "Chakri",
+      "Caakiri"
+    ],
+    "reject": [
+      "Custard"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chakery",
+    "checked": true
+  },
+  {
+    "id": "gm-025",
+    "text": "Which green okra and fish stew is made with palm oil?",
+    "answer": "Superkanja",
+    "accept": [
+      "Supa kanja",
+      "Super kanja",
+      "Supakanja",
+      "Okra soup"
+    ],
+    "reject": [
+      "Domoda"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gm-026",
+    "text": "Which local lager's name mixes the capital and \"brew\"?",
+    "answer": "JulBrew",
+    "accept": [
+      "Julbrew",
+      "Brew",
+      "Jul Brew"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Banjul_Breweries",
+    "checked": true
+  },
+  {
+    "id": "gm-027",
+    "text": "Which shellfish do women collect from mangroves?",
+    "answer": "Oysters",
+    "accept": [
+      "Oyster"
+    ],
+    "reject": [
+      "Crabs",
+      "Mussels"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tanbi_Wetland_Complex",
+    "checked": true
+  },
+  {
+    "id": "gm-028",
+    "text": "Which West African leaf stew is called \"plasas\" here: palaver ...?",
+    "answer": "Sauce",
+    "accept": [
+      "Palaver sauce"
+    ],
+    "reject": [
+      "Gumbo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palaver_sauce",
+    "checked": true
+  },
+  {
+    "id": "gm-029",
+    "text": "What currency is used?",
+    "answer": "Dalasi",
+    "accept": [
+      "Gambian dalasi"
+    ],
+    "reject": [
+      "CFA franc",
+      "Leone"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gambian_dalasi",
+    "checked": true
+  },
+  {
+    "id": "gm-030",
+    "text": "What does the flag's blue stripe stand for?",
+    "answer": "River",
+    "accept": [
+      "The river",
+      "Gambia River",
+      "River Gambia",
+      "The Gambia River"
+    ],
+    "reject": [
+      "Sky",
+      "Sea"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-031",
+    "text": "What are the flag's main colours: red, blue and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Yellow",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-032",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "French",
+      "Portuguese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-033",
+    "text": "Which language is the most widely spoken?",
+    "answer": "Mandinka",
+    "accept": [
+      "Mandingo",
+      "Mandingue"
+    ],
+    "reject": [
+      "Wolof",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-034",
+    "text": "What small thing did voters once drop in drums to vote?",
+    "answer": "Marbles",
+    "accept": [
+      "Marble",
+      "Glass marbles",
+      "Glass balls"
+    ],
+    "reject": [
+      "Beans",
+      "Coins"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-035",
+    "text": "Which two tools do the coat of arms' lions hold: an axe and ...?",
+    "answer": "Hoe",
+    "accept": [
+      "A hoe"
+    ],
+    "reject": [
+      "Spear",
+      "Plough"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-036",
+    "text": "Which month has Independence Day?",
+    "answer": "February",
+    "accept": [],
+    "reject": [
+      "June",
+      "April"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-037",
+    "text": "Which 21-string harp do local griots play?",
+    "answer": "Kora",
+    "accept": [],
+    "reject": [
+      "Oud",
+      "Banjo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "gm-038",
+    "text": "Which woman is the first big female kora star?",
+    "answer": "Sona Jobarteh",
+    "accept": [
+      "Jobarteh"
+    ],
+    "reject": [
+      "Oumou Sangaré"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sona_Jobarteh",
+    "checked": true
+  },
+  {
+    "id": "gm-039",
+    "text": "Which masked figure in red bark scares away evil?",
+    "answer": "Kankurang",
+    "accept": [],
+    "reject": [
+      "Zangbeto"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+    "checked": true
+  },
+  {
+    "id": "gm-040",
+    "text": "Which three-string lute may be the banjo's ancestor?",
+    "answer": "Akonting",
+    "accept": [
+      "Ekonting"
+    ],
+    "reject": [
+      "Kora",
+      "Ngoni"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akonting",
+    "checked": true
+  },
+  {
+    "id": "gm-041",
+    "text": "Which author wrote \"Reading the Ceiling\"?",
+    "answer": "Dayo Forster",
+    "accept": [
+      "Forster"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Reading_the_Ceiling",
+    "checked": true
+  },
+  {
+    "id": "gm-042",
+    "text": "Which traditional sport is held in sand arenas?",
+    "answer": "Wrestling",
+    "accept": [
+      "Borreh",
+      "Laamb",
+      "Traditional wrestling"
+    ],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "gm-043",
+    "text": "What are the footballers called?",
+    "answer": "Scorpions",
+    "accept": [
+      "The Scorpions"
+    ],
+    "reject": [
+      "Lions",
+      "Crocodiles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gambia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gm-044",
+    "text": "What did they reach at their first Africa Cup, in 2021?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarterfinals",
+      "Quarter finals",
+      "Quarter-final",
+      "Quarterfinal",
+      "Last eight"
+    ],
+    "reject": [
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gambia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gm-045",
+    "text": "Which sprinter Gina is the national record holder?",
+    "answer": "Bass",
+    "accept": [
+      "Gina Bass",
+      "Gina Mariam Bass Bittaye",
+      "Bittaye"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gina_Mariam_Bass_Bittaye",
+    "checked": true
+  },
+  {
+    "id": "gm-046",
+    "text": "Which winger Yankuba joined Brighton in 2024?",
+    "answer": "Minteh",
+    "accept": [
+      "Yankuba Minteh"
+    ],
+    "reject": [
+      "Jallow"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yankuba_Minteh",
+    "checked": true
+  },
+  {
+    "id": "gm-047",
+    "text": "Which defender Omar played for Sampdoria?",
+    "answer": "Omar Colley",
+    "accept": [
+      "Colley"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Omar_Colley",
+    "checked": true
+  },
+  {
+    "id": "gm-048",
+    "text": "Which winger Musa played for Roma and Bologna?",
+    "answer": "Barrow",
+    "accept": [
+      "Musa Barrow"
+    ],
+    "reject": [
+      "Minteh"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Musa_Barrow",
+    "checked": true
+  }
+]

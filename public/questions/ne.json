@@ -1,0 +1,742 @@
+[
+  {
+    "id": "ne-001",
+    "text": "Which country ruled Niger until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colony_of_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-002",
+    "text": "In which year did Niger become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1974"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-003",
+    "text": "Who was the first president?",
+    "answer": "Hamani Diori",
+    "accept": [
+      "Diori"
+    ],
+    "reject": [
+      "Kountché",
+      "Bazoum"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hamani_Diori",
+    "checked": true
+  },
+  {
+    "id": "ne-004",
+    "text": "Which empire had Agadez under its rule around 1500?",
+    "answer": "Songhai",
+    "accept": [
+      "Songhay"
+    ],
+    "reject": [
+      "Mali",
+      "Kanem"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Agadez",
+    "checked": true
+  },
+  {
+    "id": "ne-005",
+    "text": "What is the capital?",
+    "answer": "Niamey",
+    "accept": [],
+    "reject": [
+      "Zinder",
+      "Agadez"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niamey",
+    "checked": true
+  },
+  {
+    "id": "ne-006",
+    "text": "Which old desert city has a tall mud minaret?",
+    "answer": "Agadez",
+    "accept": [],
+    "reject": [
+      "Zinder",
+      "Maradi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Agadez",
+    "checked": true
+  },
+  {
+    "id": "ne-007",
+    "text": "Which river gave the country its name?",
+    "answer": "Niger",
+    "accept": [
+      "Niger River",
+      "The Niger"
+    ],
+    "reject": [
+      "Chari",
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger_River",
+    "checked": true
+  },
+  {
+    "id": "ne-008",
+    "text": "Which desert covers most of the country?",
+    "answer": "Sahara",
+    "accept": [
+      "Sahara Desert",
+      "The Sahara"
+    ],
+    "reject": [
+      "Kalahari"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-009",
+    "text": "Which mountains rise in the northern desert?",
+    "answer": "Aïr",
+    "accept": [
+      "Air",
+      "Aïr Mountains",
+      "Air Mountains"
+    ],
+    "reject": [
+      "Atlas",
+      "Tibesti"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A%C3%AFr_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ne-010",
+    "text": "Which \"desert within a desert\" is a sea of sand?",
+    "answer": "Ténéré",
+    "accept": [
+      "Tenere"
+    ],
+    "reject": [
+      "Gobi",
+      "Namib"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/T%C3%A9n%C3%A9r%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ne-011",
+    "text": "What lonely thing in the Ténéré was hit by a truck in 1973?",
+    "answer": "Tree",
+    "accept": [
+      "A tree",
+      "Tree of Ténéré",
+      "Acacia",
+      "The tree"
+    ],
+    "reject": [
+      "Well",
+      "Sign"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tree_of_T%C3%A9n%C3%A9r%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ne-012",
+    "text": "Which park on the river has elephants and is called after a letter?",
+    "answer": "W",
+    "accept": [
+      "W National Park",
+      "Park W"
+    ],
+    "reject": [
+      "X",
+      "O"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/W_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ne-013",
+    "text": "Which highest mountain is in the north?",
+    "answer": "Idoukal",
+    "accept": [
+      "Mont Idoukal-n-Taghès",
+      "Idoukal-n-Taghès",
+      "Idoukal-n-Taghes",
+      "Bagzane",
+      "Mont Bagzane",
+      "Bagzan"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mont_Idoukal-n-Tagh%C3%A8s",
+    "checked": true
+  },
+  {
+    "id": "ne-014",
+    "text": "Which old capital has a sultan's palace and the Birni quarter?",
+    "answer": "Zinder",
+    "accept": [],
+    "reject": [
+      "Tahoua",
+      "Dosso"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zinder",
+    "checked": true
+  },
+  {
+    "id": "ne-015",
+    "text": "Which big neighbour is to the south?",
+    "answer": "Nigeria",
+    "accept": [],
+    "reject": [
+      "Ghana",
+      "Cameroon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-016",
+    "text": "Which rock art site has life-size giraffes?",
+    "answer": "Dabous",
+    "accept": [
+      "Dabous giraffes"
+    ],
+    "reject": [
+      "Lascaux"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dabous_Giraffes",
+    "checked": true
+  },
+  {
+    "id": "ne-017",
+    "text": "Which dinosaur-hunting ground lies near Agadez?",
+    "answer": "Gadoufaoua",
+    "accept": [
+      "Elrhaz"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Elrhaz_Formation",
+    "checked": true
+  },
+  {
+    "id": "ne-018",
+    "text": "Which grain is the main food?",
+    "answer": "Millet",
+    "accept": [
+      "Pearl millet"
+    ],
+    "reject": [
+      "Rice",
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-019",
+    "text": "Which spicy dried beef is sold in sheets?",
+    "answer": "Kilishi",
+    "accept": [],
+    "reject": [
+      "Biltong",
+      "Jerky"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kilishi",
+    "checked": true
+  },
+  {
+    "id": "ne-020",
+    "text": "Which spice-coated meat skewers are grilled?",
+    "answer": "Suya",
+    "accept": [
+      "Brochettes",
+      "Brochette"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suya",
+    "checked": true
+  },
+  {
+    "id": "ne-021",
+    "text": "Which purple root is the Galmi speciality?",
+    "answer": "Onion",
+    "accept": [
+      "Onions",
+      "Violet onion"
+    ],
+    "reject": [
+      "Beetroot",
+      "Radish"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galmi",
+    "checked": true
+  },
+  {
+    "id": "ne-022",
+    "text": "Which moringa leaf salad is a street lunch?",
+    "answer": "Kopto",
+    "accept": [
+      "Dambou",
+      "Moringa",
+      "Copto"
+    ],
+    "reject": [
+      "Coleslaw"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dambou",
+    "checked": true
+  },
+  {
+    "id": "ne-023",
+    "text": "Which rice and beans dish is everyday food?",
+    "answer": "Waké",
+    "accept": [
+      "Waakye",
+      "Shinkafa da wake",
+      "Rice and beans",
+      "Wake",
+      "Dan wake"
+    ],
+    "reject": [
+      "Jollof"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waakye",
+    "checked": true
+  },
+  {
+    "id": "ne-024",
+    "text": "Which tea is poured three times in the desert?",
+    "answer": "Mint tea",
+    "accept": [
+      "Green tea",
+      "Tea",
+      "Mint",
+      "Attaya"
+    ],
+    "reject": [
+      "Coffee",
+      "Chai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+    "checked": true
+  },
+  {
+    "id": "ne-025",
+    "text": "Which millet drink with milk is called fura or la ...?",
+    "answer": "Boule",
+    "accept": [
+      "La boule",
+      "Fura",
+      "Nono"
+    ],
+    "reject": [
+      "Bissap"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fura_(food)",
+    "checked": true
+  },
+  {
+    "id": "ne-026",
+    "text": "Which bean, also called black-eyed pea, is a big export?",
+    "answer": "Cowpea",
+    "accept": [
+      "Cowpeas",
+      "Niébé",
+      "Niebe",
+      "Black-eyed peas"
+    ],
+    "reject": [
+      "Soy",
+      "Lentil"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Naira",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "ne-028",
+    "text": "What orange shape is on the flag's white stripe?",
+    "answer": "Circle",
+    "accept": [
+      "Disc",
+      "Orange circle",
+      "Sun",
+      "Dot",
+      "Disk"
+    ],
+    "reject": [
+      "Star",
+      "Crescent"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-029",
+    "text": "What are the flag's colours: orange, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-030",
+    "text": "Which radioactive metal is mined at Arlit?",
+    "answer": "Uranium",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Radium"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arlit",
+    "checked": true
+  },
+  {
+    "id": "ne-031",
+    "text": "What do you call a person from Niger?",
+    "answer": "Nigerien",
+    "accept": [],
+    "reject": [
+      "Nigerian"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-032",
+    "text": "Which tall animals of a rare West African kind live at Kouré?",
+    "answer": "Giraffes",
+    "accept": [
+      "Giraffe"
+    ],
+    "reject": [
+      "Elephants",
+      "Camels"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_giraffe",
+    "checked": true
+  },
+  {
+    "id": "ne-033",
+    "text": "Which language do about half the people speak?",
+    "answer": "Hausa",
+    "accept": [],
+    "reject": [
+      "Swahili",
+      "Wolof"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-034",
+    "text": "Which month has Independence Day, also tree planting day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "December"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Niger",
+    "checked": true
+  },
+  {
+    "id": "ne-035",
+    "text": "Which silver Tuareg pendant is a city's symbol: the ... Cross?",
+    "answer": "Agadez",
+    "accept": [
+      "Cross of Agadez",
+      "Agadez Cross"
+    ],
+    "reject": [
+      "Lalibela"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Agadez_Cross",
+    "checked": true
+  },
+  {
+    "id": "ne-036",
+    "text": "Which \"blue people\" of the desert wear indigo turbans?",
+    "answer": "Tuareg",
+    "accept": [
+      "Touareg",
+      "The Tuareg"
+    ],
+    "reject": [
+      "Hausa",
+      "Maasai"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuareg_people",
+    "checked": true
+  },
+  {
+    "id": "ne-037",
+    "text": "What is the men's face-covering turban called?",
+    "answer": "Tagelmust",
+    "accept": [
+      "Cheche",
+      "Tagelmoust",
+      "Litham"
+    ],
+    "reject": [
+      "Fez",
+      "Keffiyeh"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Litham",
+    "checked": true
+  },
+  {
+    "id": "ne-038",
+    "text": "Which salt festival is held at In-Gall?",
+    "answer": "Cure Salée",
+    "accept": [
+      "Cure Salee",
+      "Festival of the Nomads"
+    ],
+    "reject": [
+      "Gerewol",
+      "Durbar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cure_Salee",
+    "checked": true
+  },
+  {
+    "id": "ne-039",
+    "text": "Which male beauty contest has painted faces and wide eyes?",
+    "answer": "Gerewol",
+    "accept": [
+      "Guérewol",
+      "Guerewol"
+    ],
+    "reject": [
+      "Cure Salée"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gu%C3%A9rewol",
+    "checked": true
+  },
+  {
+    "id": "ne-040",
+    "text": "Which guitarist from Agadez is called the \"Hendrix of the Sahara\"?",
+    "answer": "Mdou Moctar",
+    "accept": [
+      "Moctar",
+      "Bombino",
+      "Mdou"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mdou_Moctar",
+    "checked": true
+  },
+  {
+    "id": "ne-041",
+    "text": "Which guitarist Omara Moctar is better known by a short name?",
+    "answer": "Bombino",
+    "accept": [],
+    "reject": [
+      "Tinariwen"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bombino_(musician)",
+    "checked": true
+  },
+  {
+    "id": "ne-042",
+    "text": "Which hand-to-hand fight is the national sport?",
+    "answer": "Wrestling",
+    "accept": [
+      "Traditional wrestling",
+      "Lutte traditionnelle",
+      "Hausa wrestling",
+      "Kokawa",
+      "Lutte"
+    ],
+    "reject": [
+      "Judo",
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lutte_Traditionnelle",
+    "checked": true
+  },
+  {
+    "id": "ne-043",
+    "text": "What are the footballers called?",
+    "answer": "Menas",
+    "accept": [
+      "Mena",
+      "Le Mena",
+      "The Menas",
+      "Dama gazelle"
+    ],
+    "reject": [
+      "Lions",
+      "Camels"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Niger_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ne-044",
+    "text": "Which fighter Abdoul Razak won taekwondo world gold in 2017?",
+    "answer": "Issoufou",
+    "accept": [
+      "Abdoul Razak Issoufou",
+      "Alfaga"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdoul_Razak_Issoufou",
+    "checked": true
+  },
+  {
+    "id": "ne-045",
+    "text": "Which boxer won the first Olympic medal, in 1972?",
+    "answer": "Issaka Daborg",
+    "accept": [
+      "Issaka Dabore",
+      "Dabore",
+      "Daborg"
+    ],
+    "reject": [
+      "Issoufou"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Issake_Dabore",
+    "checked": true
+  },
+  {
+    "id": "ne-046",
+    "text": "Which animals race in the desert festivals?",
+    "answer": "Camels",
+    "accept": [
+      "Camel"
+    ],
+    "reject": [
+      "Dogs",
+      "Ostriches"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cure_Salee",
+    "checked": true
+  }
+]

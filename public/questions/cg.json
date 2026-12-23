@@ -1,0 +1,699 @@
+[
+  {
+    "id": "cg-001",
+    "text": "Which country ruled the Republic of the Congo until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Belgium",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-002",
+    "text": "In which year did it become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-003",
+    "text": "Which explorer gave the capital its name?",
+    "answer": "Brazza",
+    "accept": [
+      "Pierre Savorgnan de Brazza",
+      "Savorgnan de Brazza",
+      "De Brazza"
+    ],
+    "reject": [
+      "Stanley",
+      "Livingstone"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pierre_Savorgnan_de_Brazza",
+    "checked": true
+  },
+  {
+    "id": "cg-004",
+    "text": "In World War II Brazzaville was capital of Free ...?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Africa",
+      "Belgium"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brazzaville",
+    "checked": true
+  },
+  {
+    "id": "cg-005",
+    "text": "Which old coastal kingdom sold copper and ivory at its port?",
+    "answer": "Loango",
+    "accept": [
+      "Kingdom of Loango"
+    ],
+    "reject": [
+      "Kongo",
+      "Luba"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Loango",
+    "checked": true
+  },
+  {
+    "id": "cg-006",
+    "text": "What is the capital?",
+    "answer": "Brazzaville",
+    "accept": [
+      "Brazza"
+    ],
+    "reject": [
+      "Pointe-Noire",
+      "Kinshasa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazzaville",
+    "checked": true
+  },
+  {
+    "id": "cg-007",
+    "text": "Which oil port is the second city?",
+    "answer": "Pointe-Noire",
+    "accept": [
+      "Pointe Noire"
+    ],
+    "reject": [
+      "Dolisie",
+      "Ouesso"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pointe-Noire",
+    "checked": true
+  },
+  {
+    "id": "cg-008",
+    "text": "Which great river runs along the border?",
+    "answer": "Congo",
+    "accept": [
+      "Congo River"
+    ],
+    "reject": [
+      "Niger",
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congo_River",
+    "checked": true
+  },
+  {
+    "id": "cg-009",
+    "text": "Which capital can you see across the water?",
+    "answer": "Kinshasa",
+    "accept": [],
+    "reject": [
+      "Luanda",
+      "Bangui"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazzaville",
+    "checked": true
+  },
+  {
+    "id": "cg-010",
+    "text": "Which northern park has forest elephants and gorillas?",
+    "answer": "Odzala",
+    "accept": [
+      "Odzala-Kokoua",
+      "Odzala Kokoua",
+      "Nouabalé-Ndoki",
+      "Nouabale-Ndoki"
+    ],
+    "reject": [
+      "Virunga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Odzala-Kokoua_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cg-011",
+    "text": "Complete the northern rainforest park: Nouabalé-...",
+    "answer": "Ndoki",
+    "accept": [],
+    "reject": [
+      "Kokoua"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nouabal%C3%A9-Ndoki_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cg-012",
+    "text": "Which lake is said to hide the monster Mokele-mbembe?",
+    "answer": "Télé",
+    "accept": [
+      "Tele",
+      "Lake Télé",
+      "Lake Tele"
+    ],
+    "reject": [
+      "Chad",
+      "Kivu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Tele",
+    "checked": true
+  },
+  {
+    "id": "cg-013",
+    "text": "What imaginary line crosses the country?",
+    "answer": "Equator",
+    "accept": [
+      "The equator"
+    ],
+    "reject": [
+      "Tropic of Cancer"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-014",
+    "text": "Which country lies to the west?",
+    "answer": "Gabon",
+    "accept": [],
+    "reject": [
+      "Uganda",
+      "Chad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-015",
+    "text": "Which slim skyscraper is the tallest in the capital?",
+    "answer": "Nabemba",
+    "accept": [
+      "Nabemba Tower",
+      "Tour Nabemba",
+      "Elf Tower"
+    ],
+    "reject": [
+      "Eiffel Tower"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nabemba_Tower",
+    "checked": true
+  },
+  {
+    "id": "cg-016",
+    "text": "Which highest mountain is in the north-west?",
+    "answer": "Nabeba",
+    "accept": [
+      "Mont Nabeba",
+      "Mount Nabeba"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mont_Nabemba",
+    "checked": true
+  },
+  {
+    "id": "cg-017",
+    "text": "Which stiff cassava dough is the staple?",
+    "answer": "Fufu",
+    "accept": [
+      "Foufou"
+    ],
+    "reject": [
+      "Ugali",
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fufu",
+    "checked": true
+  },
+  {
+    "id": "cg-018",
+    "text": "Which cassava leaves are pounded into a green stew?",
+    "answer": "Saka-saka",
+    "accept": [
+      "Saka saka",
+      "Pondu",
+      "Sakasaka"
+    ],
+    "reject": [
+      "Spinach"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saka_saka",
+    "checked": true
+  },
+  {
+    "id": "cg-019",
+    "text": "Which chicken in palm nut sauce is a classic?",
+    "answer": "Moambe",
+    "accept": [
+      "Poulet moambe",
+      "Mwambe",
+      "Poulet à la moambe"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moambe_chicken",
+    "checked": true
+  },
+  {
+    "id": "cg-020",
+    "text": "Which fermented cassava loaf comes wrapped in leaves?",
+    "answer": "Chikwangue",
+    "accept": [
+      "Kwanga",
+      "Manioc",
+      "Chikwanga",
+      "Mbala pinda"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chikwangue",
+    "checked": true
+  },
+  {
+    "id": "cg-021",
+    "text": "Which parcels of fish are grilled in marantaceae leaves?",
+    "answer": "Liboke",
+    "accept": [
+      "Maboké",
+      "Maboke"
+    ],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cg-022",
+    "text": "Which root is the main food crop?",
+    "answer": "Cassava",
+    "accept": [
+      "Manioc"
+    ],
+    "reject": [
+      "Potato",
+      "Yam"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-023",
+    "text": "Which wild forest leaves are shredded with peanut paste?",
+    "answer": "Koko",
+    "accept": [
+      "Gnetum",
+      "Fumbwa",
+      "Okok",
+      "Eru"
+    ],
+    "reject": [
+      "Spinach"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gnetum_africanum",
+    "checked": true
+  },
+  {
+    "id": "cg-024",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Euro",
+      "Kwanza"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "cg-025",
+    "text": "Which colour stripe crosses the flag at an angle?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Blue",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-026",
+    "text": "What are the flag's other colours: green and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-027",
+    "text": "Which animals hold up the coat of arms?",
+    "answer": "Elephants",
+    "accept": [
+      "Elephant",
+      "Two elephants",
+      "African elephants"
+    ],
+    "reject": [
+      "Lions",
+      "Leopards"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-028",
+    "text": "Which big cat is on the shield?",
+    "answer": "Lion",
+    "accept": [],
+    "reject": [
+      "Leopard",
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-029",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Portuguese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-030",
+    "text": "Which national language is shared with Kinshasa?",
+    "answer": "Lingala",
+    "accept": [
+      "Kituba"
+    ],
+    "reject": [
+      "Swahili",
+      "Wolof"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-031",
+    "text": "Which black liquid earns the most money?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Palm oil",
+      "Coffee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-032",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "July"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cg-033",
+    "text": "Which guitar dance music is shared across the river?",
+    "answer": "Rumba",
+    "accept": [
+      "Congolese rumba",
+      "Soukous"
+    ],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congolese_rumba",
+    "checked": true
+  },
+  {
+    "id": "cg-034",
+    "text": "What are the elegant dressers called?",
+    "answer": "Sapeurs",
+    "accept": [
+      "Sape",
+      "La Sape",
+      "Sapeur"
+    ],
+    "reject": [
+      "Dandies"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Sape",
+    "checked": true
+  },
+  {
+    "id": "cg-035",
+    "text": "Which capital district is the home of the elegant dressers?",
+    "answer": "Bacongo",
+    "accept": [],
+    "reject": [
+      "Poto-Poto"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/La_Sape",
+    "checked": true
+  },
+  {
+    "id": "cg-036",
+    "text": "Which painting school of 1951 is in the capital?",
+    "answer": "Poto-Poto",
+    "accept": [
+      "Poto Poto",
+      "Potopoto"
+    ],
+    "reject": [
+      "Bacongo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Poto-Poto",
+    "checked": true
+  },
+  {
+    "id": "cg-037",
+    "text": "Which writer won prizes with \"Memoirs of a Porcupine\"?",
+    "answer": "Alain Mabanckou",
+    "accept": [
+      "Mabanckou"
+    ],
+    "reject": [
+      "Sony Labou Tansi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alain_Mabanckou",
+    "checked": true
+  },
+  {
+    "id": "cg-038",
+    "text": "Which writer wrote \"Life and a Half\"?",
+    "answer": "Labou Tansi",
+    "accept": [
+      "Sony Labou Tansi",
+      "Tansi"
+    ],
+    "reject": [
+      "Mabanckou"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sony_Lab'ou_Tansi",
+    "checked": true
+  },
+  {
+    "id": "cg-039",
+    "text": "Which games began here in 1965?",
+    "answer": "African Games",
+    "accept": [
+      "All-Africa Games",
+      "All Africa Games",
+      "Pan African Games"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1965_All-Africa_Games",
+    "checked": true
+  },
+  {
+    "id": "cg-040",
+    "text": "What are the footballers called: Red ...?",
+    "answer": "Devils",
+    "accept": [
+      "Diables Rouges",
+      "Devil"
+    ],
+    "reject": [
+      "Lions",
+      "Stars"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congo_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cg-041",
+    "text": "What football cup did the Congo win in 1972?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "African Cup of Nations",
+      "AFCON",
+      "African Cup"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations",
+    "checked": true
+  },
+  {
+    "id": "cg-042",
+    "text": "Which NBA star Serge was born in Brazzaville?",
+    "answer": "Ibaka",
+    "accept": [
+      "Serge Ibaka"
+    ],
+    "reject": [
+      "Mutombo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Serge_Ibaka",
+    "checked": true
+  },
+  {
+    "id": "cg-043",
+    "text": "Which player was African Footballer of the Year in 1974?",
+    "answer": "Paul Moukila",
+    "accept": [
+      "Moukila"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paul_Moukila",
+    "checked": true
+  },
+  {
+    "id": "cg-044",
+    "text": "Which PSG forward François starred in the 1972 cup win?",
+    "answer": "François M'Pelé",
+    "accept": [
+      "M'Pelé",
+      "Mpele",
+      "M'Pele",
+      "Pele"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_M'Pel%C3%A9",
+    "checked": true
+  }
+]

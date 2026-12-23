@@ -1,0 +1,794 @@
+[
+  {
+    "id": "cm-001",
+    "text": "Which country ruled Cameroon first as a colony?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kamerun",
+    "checked": true
+  },
+  {
+    "id": "cm-002",
+    "text": "Which two countries split it after World War I: Britain and ...?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Belgium",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-003",
+    "text": "In which year did the French part become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1961",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-004",
+    "text": "Who was the first president?",
+    "answer": "Ahmadou Ahidjo",
+    "accept": [
+      "Ahidjo"
+    ],
+    "reject": [
+      "Paul Biya"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahmadou_Ahidjo",
+    "checked": true
+  },
+  {
+    "id": "cm-005",
+    "text": "Which president has ruled since 1982?",
+    "answer": "Paul Biya",
+    "accept": [
+      "Biya"
+    ],
+    "reject": [
+      "Ahidjo"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paul_Biya",
+    "checked": true
+  },
+  {
+    "id": "cm-006",
+    "text": "Which sultan invented his own script?",
+    "answer": "Njoya",
+    "accept": [
+      "Ibrahim Njoya",
+      "Sultan Njoya"
+    ],
+    "reject": [
+      "Shaka"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ibrahim_Njoya",
+    "checked": true
+  },
+  {
+    "id": "cm-007",
+    "text": "What is the capital?",
+    "answer": "Yaoundé",
+    "accept": [
+      "Yaounde"
+    ],
+    "reject": [
+      "Douala",
+      "Garoua"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yaound%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "cm-008",
+    "text": "Which port is the largest city?",
+    "answer": "Douala",
+    "accept": [],
+    "reject": [
+      "Yaoundé",
+      "Kribi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Douala",
+    "checked": true
+  },
+  {
+    "id": "cm-009",
+    "text": "What is the nickname: Africa in ...?",
+    "answer": "Miniature",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Colour"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-010",
+    "text": "Which volcano by the sea is the highest peak?",
+    "answer": "Mount Cameroon",
+    "accept": [
+      "Cameroon",
+      "Fako"
+    ],
+    "reject": [
+      "Karthala",
+      "Kilimanjaro"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-011",
+    "text": "Which beach town has waterfalls into the sea?",
+    "answer": "Kribi",
+    "accept": [],
+    "reject": [
+      "Limbe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kribi",
+    "checked": true
+  },
+  {
+    "id": "cm-012",
+    "text": "Which black-sand beach town is under the volcano?",
+    "answer": "Limbe",
+    "accept": [
+      "Victoria",
+      "Limbé"
+    ],
+    "reject": [
+      "Kribi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Limb%C3%A9%2C_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-013",
+    "text": "Which lake released deadly gas in 1986?",
+    "answer": "Nyos",
+    "accept": [
+      "Lake Nyos"
+    ],
+    "reject": [
+      "Chad",
+      "Monoun"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Nyos",
+    "checked": true
+  },
+  {
+    "id": "cm-014",
+    "text": "Which northern park is known for elephants?",
+    "answer": "Waza",
+    "accept": [
+      "Waza National Park"
+    ],
+    "reject": [
+      "Korup",
+      "Dja"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waza_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cm-015",
+    "text": "Which UNESCO rainforest reserve is circled by a river?",
+    "answer": "Dja",
+    "accept": [
+      "Dja Faunal Reserve"
+    ],
+    "reject": [
+      "Waza"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dja_Faunal_Reserve",
+    "checked": true
+  },
+  {
+    "id": "cm-016",
+    "text": "Which great shrinking lake is at the northern tip?",
+    "answer": "Chad",
+    "accept": [
+      "Lake Chad"
+    ],
+    "reject": [
+      "Victoria",
+      "Nyos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Chad",
+    "checked": true
+  },
+  {
+    "id": "cm-017",
+    "text": "Which needle-like rock peak is in the Mandara Mountains?",
+    "answer": "Kapsiki",
+    "accept": [
+      "Rhumsiki",
+      "Kapsiki Peak",
+      "Rumsiki"
+    ],
+    "reject": [
+      "Table Mountain"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rhumsiki",
+    "checked": true
+  },
+  {
+    "id": "cm-018",
+    "text": "Which big neighbour is to the west?",
+    "answer": "Nigeria",
+    "accept": [],
+    "reject": [
+      "Chad",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-019",
+    "text": "Which bitter leaf, nut and shrimp stew is the national dish?",
+    "answer": "Ndolé",
+    "accept": [
+      "Ndole"
+    ],
+    "reject": [
+      "Eru",
+      "Egusi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ndol%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "cm-020",
+    "text": "Which grilled street meat skewers are sold at night?",
+    "answer": "Soya",
+    "accept": [
+      "Suya",
+      "Brochettes"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Suya",
+    "checked": true
+  },
+  {
+    "id": "cm-021",
+    "text": "Which pounded cocoyam goes with yellow soup?",
+    "answer": "Achu",
+    "accept": [
+      "Taro",
+      "Achu soup"
+    ],
+    "reject": [
+      "Fufu",
+      "Garri"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Achu",
+    "checked": true
+  },
+  {
+    "id": "cm-022",
+    "text": "Which shredded leaf dish goes with water fufu?",
+    "answer": "Eru",
+    "accept": [
+      "Okok"
+    ],
+    "reject": [
+      "Ndolé"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eru_(soup)",
+    "checked": true
+  },
+  {
+    "id": "cm-023",
+    "text": "Which cassava stick is wrapped in leaves?",
+    "answer": "Bobolo",
+    "accept": [
+      "Miondo",
+      "Baton de manioc",
+      "Bâton de manioc",
+      "Baton"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chikwangue",
+    "checked": true
+  },
+  {
+    "id": "cm-024",
+    "text": "Which round fried dough goes with beans at breakfast?",
+    "answer": "Puff-puff",
+    "accept": [
+      "Puff puff",
+      "Beignets",
+      "Beignet",
+      "Puffpuff"
+    ],
+    "reject": [
+      "Samosa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Puff-puff",
+    "checked": true
+  },
+  {
+    "id": "cm-025",
+    "text": "Which peppercorn from the west is prized by chefs?",
+    "answer": "Penja",
+    "accept": [
+      "Penja pepper",
+      "Poivre de Penja"
+    ],
+    "reject": [
+      "Sichuan"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Penja_pepper",
+    "checked": true
+  },
+  {
+    "id": "cm-026",
+    "text": "Which bean makes the country a top-five exporter in Africa?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao"
+    ],
+    "reject": [
+      "Coffee",
+      "Soy"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Naira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "cm-028",
+    "text": "What shape is on the flag's red stripe?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Yellow star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-029",
+    "text": "What are the flag's colours: green, red and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-030",
+    "text": "What are the two official languages: French and ...?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Spanish",
+      "German"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-031",
+    "text": "What seafood gave the country its name?",
+    "answer": "Shrimp",
+    "accept": [
+      "Prawns",
+      "Prawn",
+      "Shrimps",
+      "Camarões",
+      "Camaroes"
+    ],
+    "reject": [
+      "Crab",
+      "Lobster"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-032",
+    "text": "What street mix of French, English and Pidgin do young people speak?",
+    "answer": "Camfranglais",
+    "accept": [
+      "Francanglais",
+      "Franglais"
+    ],
+    "reject": [
+      "Creole"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Camfranglais",
+    "checked": true
+  },
+  {
+    "id": "cm-033",
+    "text": "Which month has National Day?",
+    "answer": "May",
+    "accept": [],
+    "reject": [
+      "January",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Cameroon",
+    "checked": true
+  },
+  {
+    "id": "cm-034",
+    "text": "Which biggest frog in the world lives here?",
+    "answer": "Goliath frog",
+    "accept": [
+      "Goliath",
+      "Goliath frogs"
+    ],
+    "reject": [
+      "Bullfrog",
+      "Tree frog"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goliath_frog",
+    "checked": true
+  },
+  {
+    "id": "cm-035",
+    "text": "Which 1972 \"Soul ...\" hit did Manu Dibango write?",
+    "answer": "Makossa",
+    "accept": [],
+    "reject": [
+      "Train",
+      "Man"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soul_Makossa",
+    "checked": true
+  },
+  {
+    "id": "cm-036",
+    "text": "Which fast dance music comes from the Beti people?",
+    "answer": "Bikutsi",
+    "accept": [],
+    "reject": [
+      "Makossa",
+      "Mbalax"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bikutsi",
+    "checked": true
+  },
+  {
+    "id": "cm-037",
+    "text": "Which hooded blue and white embroidered cloth is from the Grassfields?",
+    "answer": "Toghu",
+    "accept": [
+      "Atoghu",
+      "Ndop"
+    ],
+    "reject": [
+      "Kente"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toghu",
+    "checked": true
+  },
+  {
+    "id": "cm-038",
+    "text": "Which people wear beaded elephant masks?",
+    "answer": "Bamileke",
+    "accept": [
+      "Bamiléké",
+      "The Bamileke"
+    ],
+    "reject": [
+      "Fang",
+      "Zulu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bamileke_people",
+    "checked": true
+  },
+  {
+    "id": "cm-039",
+    "text": "Which song did the 1986 band Golden Sounds give Shakira?",
+    "answer": "Zangalewa",
+    "accept": [
+      "Zamina mina",
+      "Zangaléwa",
+      "Waka waka"
+    ],
+    "reject": [
+      "Hips Don't Lie"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zangalewa",
+    "checked": true
+  },
+  {
+    "id": "cm-040",
+    "text": "Which novelist wrote \"Houseboy\"?",
+    "answer": "Ferdinand Oyono",
+    "accept": [
+      "Oyono"
+    ],
+    "reject": [
+      "Mongo Beti"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ferdinand_Oyono",
+    "checked": true
+  },
+  {
+    "id": "cm-041",
+    "text": "Which water festival of the Sawa is on UNESCO's list?",
+    "answer": "Ngondo",
+    "accept": [],
+    "reject": [
+      "Ngouon"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ngondo",
+    "checked": true
+  },
+  {
+    "id": "cm-042",
+    "text": "Which writer won the Prix Goncourt des lycéens with \"Les Impatientes\"?",
+    "answer": "Amadou Amal",
+    "accept": [
+      "Djaïli Amadou Amal",
+      "Amal",
+      "Djaili Amadou Amal"
+    ],
+    "reject": [
+      "Miano"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Djaili_Amadou_Amal",
+    "checked": true
+  },
+  {
+    "id": "cm-043",
+    "text": "What are the footballers called: Indomitable ...?",
+    "answer": "Lions",
+    "accept": [],
+    "reject": [
+      "Eagles",
+      "Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cameroon_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cm-044",
+    "text": "Which striker danced at the corner flag in 1990?",
+    "answer": "Roger Milla",
+    "accept": [
+      "Milla"
+    ],
+    "reject": [
+      "Eto'o"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roger_Milla",
+    "checked": true
+  },
+  {
+    "id": "cm-045",
+    "text": "Which striker won three Champions Leagues with Barcelona and Inter?",
+    "answer": "Eto'o",
+    "accept": [
+      "Samuel Eto'o",
+      "Etoo",
+      "Eto"
+    ],
+    "reject": [
+      "Drogba"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+    "checked": true
+  },
+  {
+    "id": "cm-046",
+    "text": "Which champions did the team shock in the 1990 opening game?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [
+      "Brazil",
+      "Italy"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "cm-047",
+    "text": "Which UFC heavyweight champion came from Batié?",
+    "answer": "Francis Ngannou",
+    "accept": [
+      "Ngannou"
+    ],
+    "reject": [
+      "Usman"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francis_Ngannou",
+    "checked": true
+  },
+  {
+    "id": "cm-048",
+    "text": "Which NBA MVP was born in Yaoundé?",
+    "answer": "Joel Embiid",
+    "accept": [
+      "Embiid"
+    ],
+    "reject": [
+      "Siakam"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joel_Embiid",
+    "checked": true
+  },
+  {
+    "id": "cm-049",
+    "text": "Which \"Spicy P\" won an NBA title with Toronto?",
+    "answer": "Pascal Siakam",
+    "accept": [
+      "Siakam"
+    ],
+    "reject": [
+      "Embiid"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pascal_Siakam",
+    "checked": true
+  },
+  {
+    "id": "cm-050",
+    "text": "Which triple jumper won Olympic gold in 2004 and 2008?",
+    "answer": "Mbango",
+    "accept": [
+      "Françoise Mbango",
+      "Françoise Mbango Etone",
+      "Francoise Mbango"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fran%C3%A7oise_Mbango_Etone",
+    "checked": true
+  },
+  {
+    "id": "cm-051",
+    "text": "Which gruelling race goes up the volcano in February: Race of ...?",
+    "answer": "Hope",
+    "accept": [],
+    "reject": [
+      "Fire",
+      "Death"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Cameroon_Race_of_Hope",
+    "checked": true
+  }
+]

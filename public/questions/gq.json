@@ -1,0 +1,744 @@
+[
+  {
+    "id": "gq-001",
+    "text": "Which European country ruled Equatorial Guinea until 1968?",
+    "answer": "Spain",
+    "accept": [],
+    "reject": [
+      "Portugal",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-002",
+    "text": "In which year did it become independent?",
+    "answer": "1968",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-003",
+    "text": "Which cruel first president fell in 1979?",
+    "answer": "Macías",
+    "accept": [
+      "Macias",
+      "Francisco Macías Nguema",
+      "Macías Nguema",
+      "Nguema"
+    ],
+    "reject": [
+      "Obiang"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Mac%C3%ADas_Nguema",
+    "checked": true
+  },
+  {
+    "id": "gq-004",
+    "text": "Which Portuguese explorer first saw Bioko?",
+    "answer": "Fernando Po",
+    "accept": [
+      "Fernão do Pó",
+      "Fernando Pó",
+      "Fernao do Po"
+    ],
+    "reject": [
+      "Vasco da Gama"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bioko",
+    "checked": true
+  },
+  {
+    "id": "gq-005",
+    "text": "What was Bioko's old name?",
+    "answer": "Fernando Po",
+    "accept": [
+      "Fernando Pó",
+      "Fernando Poo",
+      "Formosa"
+    ],
+    "reject": [
+      "Annobón"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bioko",
+    "checked": true
+  },
+  {
+    "id": "gq-006",
+    "text": "Which island city is the long-time capital?",
+    "answer": "Malabo",
+    "accept": [],
+    "reject": [
+      "Bata",
+      "Luba"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malabo",
+    "checked": true
+  },
+  {
+    "id": "gq-007",
+    "text": "Which mainland city is the biggest?",
+    "answer": "Bata",
+    "accept": [],
+    "reject": [
+      "Malabo",
+      "Ebebiyín"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bata%2C_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-008",
+    "text": "Complete the new inland capital's name: Ciudad de la ...",
+    "answer": "Paz",
+    "accept": [
+      "Ciudad de la Paz",
+      "Oyala",
+      "Djibloho"
+    ],
+    "reject": [
+      "Luz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ciudad_de_la_Paz",
+    "checked": true
+  },
+  {
+    "id": "gq-009",
+    "text": "Which island is the capital on?",
+    "answer": "Bioko",
+    "accept": [
+      "Fernando Po"
+    ],
+    "reject": [
+      "Annobón",
+      "Corisco"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bioko",
+    "checked": true
+  },
+  {
+    "id": "gq-010",
+    "text": "Which small island lies south of the equator?",
+    "answer": "Annobón",
+    "accept": [
+      "Annobon",
+      "Pagalu"
+    ],
+    "reject": [
+      "Bioko",
+      "Elobey"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Annob%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "gq-011",
+    "text": "What is the mainland part called?",
+    "answer": "Río Muni",
+    "accept": [
+      "Rio Muni",
+      "Mbini"
+    ],
+    "reject": [
+      "Biafra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/R%C3%ADo_Muni",
+    "checked": true
+  },
+  {
+    "id": "gq-012",
+    "text": "Which highest volcano is on the capital's island?",
+    "answer": "Pico Basile",
+    "accept": [
+      "Basile",
+      "Pico Basilé",
+      "Pico de Santa Isabel"
+    ],
+    "reject": [
+      "Cameroon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pico_Basil%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "gq-013",
+    "text": "Which country lies to the north of the mainland?",
+    "answer": "Cameroon",
+    "accept": [],
+    "reject": [
+      "Nigeria",
+      "Chad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-014",
+    "text": "Which animals nest on the beach at Ureca?",
+    "answer": "Turtles",
+    "accept": [
+      "Sea turtles",
+      "Turtle"
+    ],
+    "reject": [
+      "Penguins",
+      "Seals"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Antonio_de_Ureca",
+    "checked": true
+  },
+  {
+    "id": "gq-015",
+    "text": "Which inland mainland park has gorillas?",
+    "answer": "Monte Alén",
+    "accept": [
+      "Monte Alen",
+      "Monte Alen National Park"
+    ],
+    "reject": [
+      "Virunga"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Monte_Al%C3%A9n_National_Park",
+    "checked": true
+  },
+  {
+    "id": "gq-016",
+    "text": "Which nutty chicken stew is a favourite?",
+    "answer": "Peanut",
+    "accept": [
+      "Groundnut",
+      "Pollo con cacahuete",
+      "Peanut sauce"
+    ],
+    "reject": [
+      "Lemon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-017",
+    "text": "Which starchy fruit is boiled or fried?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Banana"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-018",
+    "text": "Which root is a daily staple?",
+    "answer": "Cassava",
+    "accept": [
+      "Yuca",
+      "Manioc",
+      "Yucca"
+    ],
+    "reject": [
+      "Beetroot",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-019",
+    "text": "Which bean was once the island's great export?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao",
+      "Cocoa beans"
+    ],
+    "reject": [
+      "Vanilla",
+      "Soy"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-020",
+    "text": "Which palm drink is called topé or tombo?",
+    "answer": "Palm wine",
+    "accept": [
+      "Wine"
+    ],
+    "reject": [
+      "Gin",
+      "Rum"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-021",
+    "text": "Which meat or fish soup is hot and peppery?",
+    "answer": "Pepper soup",
+    "accept": [
+      "Peppersoup"
+    ],
+    "reject": [
+      "Gazpacho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-022",
+    "text": "Which hot bean drink is grown on the mainland?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-023",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Peso",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "gq-024",
+    "text": "Which European language is official, unlike anywhere else in Africa's states?",
+    "answer": "Spanish",
+    "accept": [
+      "Español",
+      "Castellano"
+    ],
+    "reject": [
+      "Italian",
+      "German"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-025",
+    "text": "Which tree is on the flag?",
+    "answer": "Silk cotton",
+    "accept": [
+      "Kapok",
+      "Ceiba",
+      "Cotton tree",
+      "Silk cotton tree",
+      "Silk-cotton"
+    ],
+    "reject": [
+      "Palm",
+      "Baobab"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-026",
+    "text": "How many stars are on the flag?",
+    "answer": "6",
+    "accept": [
+      "Six"
+    ],
+    "reject": [
+      "5",
+      "1"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-027",
+    "text": "What colour is the triangle on the flag?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-028",
+    "text": "Which black liquid made it rich in the 1990s?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Coffee",
+      "Tar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-029",
+    "text": "Which month has Independence Day?",
+    "answer": "October",
+    "accept": [],
+    "reject": [
+      "June",
+      "August"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-030",
+    "text": "Which rare red-black monkey with a bright face lives on Bioko?",
+    "answer": "Drill",
+    "accept": [
+      "Drills"
+    ],
+    "reject": [
+      "Baboon",
+      "Macaque"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Drill_(animal)",
+    "checked": true
+  },
+  {
+    "id": "gq-031",
+    "text": "Which people are the largest group?",
+    "answer": "Fang",
+    "accept": [
+      "The Fang"
+    ],
+    "reject": [
+      "Bubi",
+      "Zulu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gq-032",
+    "text": "Which people are native to the big island?",
+    "answer": "Bubi",
+    "accept": [
+      "The Bubi"
+    ],
+    "reject": [
+      "Fang",
+      "Ndowe"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bubi_people",
+    "checked": true
+  },
+  {
+    "id": "gq-033",
+    "text": "What is the white albino gorilla found here in 1966 called?",
+    "answer": "Snowflake",
+    "accept": [
+      "Copito de Nieve",
+      "Copito",
+      "Floquet de Neu"
+    ],
+    "reject": [
+      "King Kong",
+      "Koko"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Snowflake_(gorilla)",
+    "checked": true
+  },
+  {
+    "id": "gq-034",
+    "text": "Which harp-zither do Fang storytellers play?",
+    "answer": "Mvet",
+    "accept": [
+      "Mvett"
+    ],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mvet",
+    "checked": true
+  },
+  {
+    "id": "gq-035",
+    "text": "Which sister duo of Fang singers lives in Spain?",
+    "answer": "Hijas del Sol",
+    "accept": [
+      "Las Hijas del Sol"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hijas_del_Sol",
+    "checked": true
+  },
+  {
+    "id": "gq-036",
+    "text": "Which writer wrote \"By Night the Mountain Burns\"?",
+    "answer": "Ávila Laurel",
+    "accept": [
+      "Juan Tomás Ávila Laurel",
+      "Avila Laurel",
+      "Avila"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juan_Tom%C3%A1s_%C3%81vila_Laurel",
+    "checked": true
+  },
+  {
+    "id": "gq-037",
+    "text": "Which Frederick Forsyth thriller about a coup was inspired by this country?",
+    "answer": "The Dogs of War",
+    "accept": [
+      "Dogs of War"
+    ],
+    "reject": [
+      "The Day of the Jackal"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Dogs_of_War_(novel)",
+    "checked": true
+  },
+  {
+    "id": "gq-038",
+    "text": "Which twin-towered church is the capital's landmark?",
+    "answer": "Cathedral",
+    "accept": [
+      "Santa Isabel",
+      "St. Elizabeth's Cathedral",
+      "Santa Isabel Cathedral",
+      "Malabo Cathedral"
+    ],
+    "reject": [
+      "Mosque"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._Elizabeth's_Cathedral%2C_Malabo",
+    "checked": true
+  },
+  {
+    "id": "gq-039",
+    "text": "What do Fang people carve for their ancestor boxes?",
+    "answer": "Figures",
+    "accept": [
+      "Heads",
+      "Statues",
+      "Byeri",
+      "Bieri",
+      "Sculptures"
+    ],
+    "reject": [
+      "Pots"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fang_people",
+    "checked": true
+  },
+  {
+    "id": "gq-040",
+    "text": "Which swimmer became famous in Sydney 2000 as \"the Eel\"?",
+    "answer": "Moussambani",
+    "accept": [
+      "Eric Moussambani",
+      "Eric the Eel",
+      "Eric"
+    ],
+    "reject": [
+      "Ian Thorpe"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eric_Moussambani",
+    "checked": true
+  },
+  {
+    "id": "gq-041",
+    "text": "Which stroke did Eric Moussambani swim in Sydney?",
+    "answer": "Freestyle",
+    "accept": [
+      "Free",
+      "Front crawl",
+      "Crawl"
+    ],
+    "reject": [
+      "Butterfly",
+      "Backstroke"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eric_Moussambani",
+    "checked": true
+  },
+  {
+    "id": "gq-042",
+    "text": "What are the footballers called: Nzalang, or ...?",
+    "answer": "Lightning",
+    "accept": [
+      "National Thunder",
+      "Thunder",
+      "Nzalang Nacional"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gq-043",
+    "text": "Which cup did it host alone in 2015?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "AFCON",
+      "African Cup of Nations"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations",
+    "checked": true
+  },
+  {
+    "id": "gq-044",
+    "text": "Which striker was top scorer at the 2023 Africa Cup?",
+    "answer": "Emilio Nsue",
+    "accept": [
+      "Nsue"
+    ],
+    "reject": [
+      "Osimhen"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emilio_Nsue",
+    "checked": true
+  },
+  {
+    "id": "gq-045",
+    "text": "Which country did the team beat 4–0 away in January 2024?",
+    "answer": "Ivory Coast",
+    "accept": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "reject": [
+      "Ghana",
+      "Nigeria"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gq-046",
+    "text": "Which woman swimmer struggled over 50 m in 2000?",
+    "answer": "Paula Barila",
+    "accept": [
+      "Paula Barila Bolopa",
+      "Bolopa"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paula_Barila_Bolopa",
+    "checked": true
+  }
+]

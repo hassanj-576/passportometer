@@ -1,0 +1,47 @@
+Which country ruled the Central African Republic until 1960?|France||Belgium;Germany|hi e|Ubangi-Shari|French
+What was it called in colonial times?|Ubangi-Shari|Oubangui-Chari;Ubangi Shari;Oubangui Chari|Zaire;Chad|hi m|Ubangi-Shari|Central African Republic
+Which ruler crowned himself emperor in 1977?|Bokassa|Jean-Bédel Bokassa;Bokassa I|Mobutu;Amin|hi e|Jean-Bédel Bokassa|(1977|[Ee]mperor)
+Which priest and leader is the founding father?|Boganda|Barthélemy Boganda;Barthelemy Boganda|Bokassa|hi m|Barthélemy Boganda|(priest|independen)
+Which first president was toppled on New Year's Eve 1965?|David Dacko|Dacko|Boganda|hi h|David Dacko|196
+In which year did it become independent?|1960||1958;1977|hi e|Central African Republic|1960
+What is the capital?|Bangui||Bambari;Bouar|pl e|Bangui|capital
+Which river flows past the capital?|Ubangi|Oubangui;Ubangi River|Congo;Nile|pl e|Ubangi River|Bangui
+Which large country lies to the north?|Chad||Niger;Libya|pl e|Central African Republic|Chad
+Which southern forest reserve has elephants in a clearing?|Dzanga-Sangha|Dzanga;Dzanga Sangha;Dzanga Bai;Dzanga-Ndoki|Virunga|pl m|Dzanga-Sangha Special Reserve|(elephant|clearing)
+Which northern park is on UNESCO's danger list: Manovo-Gounda ...?|St Floris|Saint Floris;St. Floris||pl h|Manovo-Gounda St. Floris National Park|(World Heritage|danger)
+Which waterfalls are north-west of the capital?|Boali|Boali Falls;Chutes de Boali|Victoria|pl m|Boali|(fall|waterfall)
+Which highest mountain is on the Cameroon border?|Mont Ngaoui|Ngaoui;Mount Ngaoui||pl h|Mont Ngaoui|highest
+Which western town has old standing stones around it?|Bouar||Birao|pl h|Bouar|(megalith|stone)
+What kind of country is it: it has no ...?|Coast|Sea;Coastline;Beach;Ocean|Rivers;Forest|pl e|Central African Republic|landlocked
+Which river, joining Mbomou, makes the capital's river?|Uele|Uélé;Uele River|Chari;Lobaye|pl h|Uele River|(Mbomou|Ubangi)
+Which root is the main food?|Cassava|Manioc|Yam;Potato|fo e|Cuisine of the Central African Republic|(cassava|manioc)
+Which cassava dough is eaten with stew?|Fufu|Gozo;Foufou|Injera|fo e|Cuisine of the Central African Republic|([Ff]ufu|[Ff]oufou|[Gg]ozo)
+Which nut paste thickens many stews?|Peanut|Groundnut;Peanuts;Peanut butter|Almond|fo e|Cuisine of the Central African Republic|(peanut|groundnut)
+Which leafy vine is cooked with peanut butter?|Koko|Gnetum;Kanda;Ngunza|Spinach|fo h|Cuisine of the Central African Republic|([Kk]oko|Gnetum|leaves)
+Which meatballs of beef or pumpkin seed are steamed?|Kanda|Kanda ti nyma||fo h|Cuisine of the Central African Republic|[Kk]anda
+Which insects are sold as a snack?|Caterpillars|Termites;Crickets;Grasshoppers;Ants;Makongo|Bees|fo m|Cuisine of the Central African Republic|(caterpillar|insect|cricket|termite|grasshopper)
+Which starchy yellow fruit is fried?|Plantain|Plantains;Banana;Bananas|Mango|fo e|Cuisine of the Central African Republic|(plantain|banana)
+Which green slimy pods go in soup?|Okra|Gombo;Gumbo|Beans;Peas|fo m|Cuisine of the Central African Republic|okra
+Which grain is brewed into bili-bili beer?|Sorghum|Millet|Barley;Rice|fo h|Cuisine of the Central African Republic|([Ss]orghum|millet)
+Which hot drink was a big export: robusta ...?|Coffee||Tea|fo m|Economy of the Central African Republic|coffee
+What currency is used?|CFA franc|Franc;CFA;Central African CFA franc|Euro|ev e|Central African CFA franc|Central African Republic
+How many colours does the flag have?|5|Five|3;4|ev m|Flag of the Central African Republic|(five|blue)
+What colour is the flag's upright stripe?|Red||Blue;Green|ev e|Flag of the Central African Republic|red
+What gold shape is in the flag's corner?|Star|A star;Yellow star|Sun;Moon|ev e|Flag of the Central African Republic|star
+Which language do nearly all people share?|Sango|Sangho|Swahili;Lingala|ev e|Sango language|Central African Republic
+Which European language is official too?|French|Français|English;Spanish|ev e|Central African Republic|French
+Which sparkling stones are dug from rivers?|Diamonds|Diamond|Rubies;Pearls|ev e|Economy of the Central African Republic|diamond
+Which animal is on the coat of arms with a baobab?|Elephant||Lion;Rhino|ev m|Coat of arms of the Central African Republic|elephant
+What Sango motto means "a person is a person"?|Zo kwe zo|Zo kwè zo|Bara ala|ev h|Coat of arms of the Central African Republic|([Zz]o)
+Which digital coin became legal money in 2022?|Bitcoin|BTC;Sango coin|Dogecoin;Ethereum|ev m|Economy of the Central African Republic|[Bb]itcoin
+Which month has Independence Day?|August||June;December|ev h|Public holidays in the Central African Republic|August
+Which forest people sing in many voices?|Aka|Bayaka;BaAka;Ba'Aka;Pygmies;Baka|Zulu;Fang|cu m|Aka people|(sing|polyphon|music)
+What is the forest people's many-voiced singing called?|Polyphony|Polyphonic;Polyphonic singing|Opera;Yodel|cu h|Aka people|([Pp]olyphon)
+Which hunting tool do forest people set up in long lines?|Nets|Net;Hunting nets|Guns;Traps|cu m|Aka people|net
+Which writer won the 1921 Goncourt with "Batouala", set here?|René Maran|Maran;Rene Maran|Césaire|cu h|René Maran|(Batouala|1921)
+Which film about Louis Sarno has forest singing: "Song from the ..."?|Forest||River|cu h|Song from the Forest|(Forest|Bayaka|Aka)
+Which sport did they win Africa's title in, in 1974 and 1987?|Basketball||Football;Handball|sp e|Central African Republic men's national basketball team|(1974|1987)
+What are the footballers called, in French: Les ...?|Fauves|Les Fauves;Beasts;Wild beasts;Fawns|Lions|sp h|Central African Republic national football team|(Fauves|Fawns|[Bb]easts)
+Which midfielder Geoffrey played for Valencia and Atlético?|Kondogbia|Geoffrey Kondogbia|Mavinga|sp m|Geoffrey Kondogbia|(Atlético|Central African)
+Which NBA guard Romain came from here?|Romain Sato|Sato|Mutombo|sp h|Romain Sato|(Central African|Bimbo|Bangui|NBA)
+Which sport is the most popular?|Football|Soccer|Rugby;Cricket|sp e|Central African Republic national football team|[Ff]ootball

@@ -1,0 +1,706 @@
+[
+  {
+    "id": "gw-001",
+    "text": "Which country ruled Guinea-Bissau until 1974?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gw-002",
+    "text": "Which leader fought for independence and was killed in 1973?",
+    "answer": "Amílcar Cabral",
+    "accept": [
+      "Amilcar Cabral",
+      "Cabral"
+    ],
+    "reject": [
+      "Vieira",
+      "Neto"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Am%C3%ADlcar_Cabral",
+    "checked": true
+  },
+  {
+    "id": "gw-003",
+    "text": "In which year did it declare independence?",
+    "answer": "1973",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-004",
+    "text": "Who was the first president?",
+    "answer": "Luís Cabral",
+    "accept": [
+      "Luis Cabral",
+      "Cabral"
+    ],
+    "reject": [
+      "Nino Vieira"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Cabral",
+    "checked": true
+  },
+  {
+    "id": "gw-005",
+    "text": "Which old Mandinka empire was based at Kansala?",
+    "answer": "Kaabu",
+    "accept": [
+      "Gabu",
+      "Kaabu Empire"
+    ],
+    "reject": [
+      "Songhai"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaabu",
+    "checked": true
+  },
+  {
+    "id": "gw-006",
+    "text": "Which slave port in the north has an old Portuguese fort?",
+    "answer": "Cacheu",
+    "accept": [],
+    "reject": [
+      "Bafatá"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cacheu",
+    "checked": true
+  },
+  {
+    "id": "gw-007",
+    "text": "What is the capital?",
+    "answer": "Bissau",
+    "accept": [],
+    "reject": [
+      "Bafatá",
+      "Gabú"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-008",
+    "text": "Which island group is off the coast?",
+    "answer": "Bijagós",
+    "accept": [
+      "Bijagos",
+      "Bissagos",
+      "Bissagos Islands",
+      "Bijagós Islands"
+    ],
+    "reject": [
+      "Dahlak",
+      "Canary"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bijag%C3%B3s_Islands",
+    "checked": true
+  },
+  {
+    "id": "gw-009",
+    "text": "Which island town was the capital until 1941?",
+    "answer": "Bolama",
+    "accept": [],
+    "reject": [
+      "Bubaque"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bolama",
+    "checked": true
+  },
+  {
+    "id": "gw-010",
+    "text": "Which saltwater animals live around Orango island?",
+    "answer": "Hippos",
+    "accept": [
+      "Hippopotamus",
+      "Hippo",
+      "Saltwater hippos",
+      "Hippopotamuses"
+    ],
+    "reject": [
+      "Seals",
+      "Penguins"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orango",
+    "checked": true
+  },
+  {
+    "id": "gw-011",
+    "text": "Which country lies to the north?",
+    "answer": "Senegal",
+    "accept": [],
+    "reject": [
+      "Liberia",
+      "Mali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-012",
+    "text": "Which country lies to the south and east?",
+    "answer": "Guinea",
+    "accept": [],
+    "reject": [
+      "Ghana",
+      "Gambia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-013",
+    "text": "Which main tourist island town is in the archipelago?",
+    "answer": "Bubaque",
+    "accept": [],
+    "reject": [
+      "Bolama",
+      "Caravela"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bubaque",
+    "checked": true
+  },
+  {
+    "id": "gw-014",
+    "text": "Which river flows past Bissau?",
+    "answer": "Geba",
+    "accept": [
+      "Rio Geba",
+      "Geba River"
+    ],
+    "reject": [
+      "Gambia",
+      "Senegal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Geba_River",
+    "checked": true
+  },
+  {
+    "id": "gw-015",
+    "text": "Which southern forest park has chimpanzees?",
+    "answer": "Cantanhez",
+    "accept": [
+      "Cantanhez Forest",
+      "Cantanhez National Park"
+    ],
+    "reject": [
+      "Orango"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cantanhez_Forests_National_Park",
+    "checked": true
+  },
+  {
+    "id": "gw-016",
+    "text": "Which turtle island is Africa's green turtle capital?",
+    "answer": "Poilão",
+    "accept": [
+      "Poilao"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Poil%C3%A3o",
+    "checked": true
+  },
+  {
+    "id": "gw-017",
+    "text": "Which salty trees line the creeks?",
+    "answer": "Mangroves",
+    "accept": [
+      "Mangrove"
+    ],
+    "reject": [
+      "Oaks",
+      "Pines"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-018",
+    "text": "Which nut makes almost all the export money?",
+    "answer": "Cashew",
+    "accept": [
+      "Cashews",
+      "Caju",
+      "Cashew nuts"
+    ],
+    "reject": [
+      "Peanut",
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-019",
+    "text": "Which grain is the staple?",
+    "answer": "Rice",
+    "accept": [
+      "Arroz"
+    ],
+    "reject": [
+      "Wheat",
+      "Maize"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-020",
+    "text": "Which tree's fruit is made into wine and brandy?",
+    "answer": "Cashew",
+    "accept": [
+      "Caju",
+      "Cashew apple",
+      "Cashew wine",
+      "Palm"
+    ],
+    "reject": [
+      "Grape",
+      "Apple"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-021",
+    "text": "Which orange cooking oil comes from a tree's fruit?",
+    "answer": "Palm oil",
+    "accept": [
+      "Palm",
+      "Dendê",
+      "Dende"
+    ],
+    "reject": [
+      "Olive",
+      "Argan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-022",
+    "text": "Which slippery green pods thicken soups?",
+    "answer": "Okra",
+    "accept": [
+      "Quiabo"
+    ],
+    "reject": [
+      "Leeks",
+      "Beans"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-023",
+    "text": "Which peanut stew is popular?",
+    "answer": "Mancarra",
+    "accept": [
+      "Caldo de mancarra",
+      "Mafé",
+      "Peanut",
+      "Domoda"
+    ],
+    "reject": [
+      "Calulu"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-024",
+    "text": "Which root is boiled, mashed or ground to flour?",
+    "answer": "Cassava",
+    "accept": [
+      "Mandioca",
+      "Manioc",
+      "Yam",
+      "Yams"
+    ],
+    "reject": [
+      "Turnip"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gw-025",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Peso",
+      "Escudo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "gw-026",
+    "text": "What colour is the star on the flag?",
+    "answer": "Black",
+    "accept": [],
+    "reject": [
+      "Red",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-027",
+    "text": "What are the flag's colours: red, yellow, black and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-028",
+    "text": "What is the official language?",
+    "answer": "Portuguese",
+    "accept": [
+      "Português"
+    ],
+    "reject": [
+      "French",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-029",
+    "text": "Which language do most people use every day?",
+    "answer": "Creole",
+    "accept": [
+      "Kriol",
+      "Crioulo",
+      "Guinea-Bissau Creole",
+      "Kiriol"
+    ],
+    "reject": [
+      "Wolof",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau_Creole",
+    "checked": true
+  },
+  {
+    "id": "gw-030",
+    "text": "Which sea shape is on the coat of arms at the bottom?",
+    "answer": "Shell",
+    "accept": [
+      "Seashell",
+      "Sea shell",
+      "Scallop"
+    ],
+    "reject": [
+      "Anchor",
+      "Fish"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-031",
+    "text": "Which month has Independence Day?",
+    "answer": "September",
+    "accept": [],
+    "reject": [
+      "June",
+      "July"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-032",
+    "text": "Which UNESCO programme listed the islands as a biosphere ...?",
+    "answer": "Reserve",
+    "accept": [],
+    "reject": [
+      "Park"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bijag%C3%B3s_Islands",
+    "checked": true
+  },
+  {
+    "id": "gw-033",
+    "text": "Which polyrhythmic music mixes gourds and guitar?",
+    "answer": "Gumbe",
+    "accept": [
+      "Gumbé",
+      "Goombay"
+    ],
+    "reject": [
+      "Morna",
+      "Kizomba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-034",
+    "text": "Which water drum is made from a half gourd: tina?",
+    "answer": "Calabash",
+    "accept": [
+      "Gourd",
+      "Tina",
+      "Water drum"
+    ],
+    "reject": [
+      "Barrel"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-035",
+    "text": "Which super band formed in 1970: Super Mama ...?",
+    "answer": "Djombo",
+    "accept": [],
+    "reject": [
+      "Africa"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Super_Mama_Djombo",
+    "checked": true
+  },
+  {
+    "id": "gw-036",
+    "text": "Which animal head masks do Bijagós dancers wear?",
+    "answer": "Bull",
+    "accept": [
+      "Bulls",
+      "Cow",
+      "Ox",
+      "Shark",
+      "Sawfish",
+      "Hippo",
+      "Cattle"
+    ],
+    "reject": [
+      "Lion",
+      "Eagle"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bijag%C3%B3s_Islands",
+    "checked": true
+  },
+  {
+    "id": "gw-037",
+    "text": "Who picks the husband on Orango island: men or ...?",
+    "answer": "Women",
+    "accept": [
+      "Woman",
+      "The women",
+      "Girls"
+    ],
+    "reject": [
+      "Chiefs",
+      "Priests"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bijag%C3%B3s_Islands",
+    "checked": true
+  },
+  {
+    "id": "gw-038",
+    "text": "Which director made \"Mortu Nega\" and \"Nha Fala\"?",
+    "answer": "Flora Gomes",
+    "accept": [
+      "Gomes"
+    ],
+    "reject": [
+      "Sembène"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flora_Gomes",
+    "checked": true
+  },
+  {
+    "id": "gw-039",
+    "text": "What are the footballers called: the Djurtus, which are African wild ...?",
+    "answer": "Dogs",
+    "accept": [
+      "Dog",
+      "Wild dogs"
+    ],
+    "reject": [
+      "Cats",
+      "Pigs"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gw-040",
+    "text": "Which Bissau-born winger was Barcelona's youngest league scorer?",
+    "answer": "Ansu Fati",
+    "accept": [
+      "Fati"
+    ],
+    "reject": [
+      "Yamal",
+      "Messi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ansu_Fati",
+    "checked": true
+  },
+  {
+    "id": "gw-041",
+    "text": "Which traditional sport is Olympic too?",
+    "answer": "Wrestling",
+    "accept": [
+      "Traditional wrestling",
+      "Lutte",
+      "Luta"
+    ],
+    "reject": [
+      "Boxing",
+      "Rowing"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "gw-042",
+    "text": "Which wrestler Augusto went to four Olympics?",
+    "answer": "Midana",
+    "accept": [
+      "Augusto Midana"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Augusto_Midana",
+    "checked": true
+  },
+  {
+    "id": "gw-043",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Basketball",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Guinea-Bissau",
+    "checked": true
+  },
+  {
+    "id": "gw-044",
+    "text": "In which year did it first play at the Africa Cup?",
+    "answer": "2017",
+    "accept": [],
+    "reject": [
+      "2006",
+      "2022"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau_national_football_team",
+    "checked": true
+  }
+]

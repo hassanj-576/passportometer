@@ -1,0 +1,746 @@
+[
+  {
+    "id": "cf-001",
+    "text": "Which country ruled the Central African Republic until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Belgium",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ubangi-Shari",
+    "checked": true
+  },
+  {
+    "id": "cf-002",
+    "text": "What was it called in colonial times?",
+    "answer": "Ubangi-Shari",
+    "accept": [
+      "Oubangui-Chari",
+      "Ubangi Shari",
+      "Oubangui Chari"
+    ],
+    "reject": [
+      "Zaire",
+      "Chad"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ubangi-Shari",
+    "checked": true
+  },
+  {
+    "id": "cf-003",
+    "text": "Which ruler crowned himself emperor in 1977?",
+    "answer": "Bokassa",
+    "accept": [
+      "Jean-Bédel Bokassa",
+      "Bokassa I"
+    ],
+    "reject": [
+      "Mobutu",
+      "Amin"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa",
+    "checked": true
+  },
+  {
+    "id": "cf-004",
+    "text": "Which priest and leader is the founding father?",
+    "answer": "Boganda",
+    "accept": [
+      "Barthélemy Boganda",
+      "Barthelemy Boganda"
+    ],
+    "reject": [
+      "Bokassa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barth%C3%A9lemy_Boganda",
+    "checked": true
+  },
+  {
+    "id": "cf-005",
+    "text": "Which first president was toppled on New Year's Eve 1965?",
+    "answer": "David Dacko",
+    "accept": [
+      "Dacko"
+    ],
+    "reject": [
+      "Boganda"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/David_Dacko",
+    "checked": true
+  },
+  {
+    "id": "cf-006",
+    "text": "In which year did it become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1977"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-007",
+    "text": "What is the capital?",
+    "answer": "Bangui",
+    "accept": [],
+    "reject": [
+      "Bambari",
+      "Bouar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangui",
+    "checked": true
+  },
+  {
+    "id": "cf-008",
+    "text": "Which river flows past the capital?",
+    "answer": "Ubangi",
+    "accept": [
+      "Oubangui",
+      "Ubangi River"
+    ],
+    "reject": [
+      "Congo",
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ubangi_River",
+    "checked": true
+  },
+  {
+    "id": "cf-009",
+    "text": "Which large country lies to the north?",
+    "answer": "Chad",
+    "accept": [],
+    "reject": [
+      "Niger",
+      "Libya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-010",
+    "text": "Which southern forest reserve has elephants in a clearing?",
+    "answer": "Dzanga-Sangha",
+    "accept": [
+      "Dzanga",
+      "Dzanga Sangha",
+      "Dzanga Bai",
+      "Dzanga-Ndoki"
+    ],
+    "reject": [
+      "Virunga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dzanga-Sangha_Special_Reserve",
+    "checked": true
+  },
+  {
+    "id": "cf-011",
+    "text": "Which northern park is on UNESCO's danger list: Manovo-Gounda ...?",
+    "answer": "St Floris",
+    "accept": [
+      "Saint Floris",
+      "St. Floris"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Manovo-Gounda_St._Floris_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cf-012",
+    "text": "Which waterfalls are north-west of the capital?",
+    "answer": "Boali",
+    "accept": [
+      "Boali Falls",
+      "Chutes de Boali"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boali",
+    "checked": true
+  },
+  {
+    "id": "cf-013",
+    "text": "Which highest mountain is on the Cameroon border?",
+    "answer": "Mont Ngaoui",
+    "accept": [
+      "Ngaoui",
+      "Mount Ngaoui"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mont_Ngaoui",
+    "checked": true
+  },
+  {
+    "id": "cf-014",
+    "text": "Which western town has old standing stones around it?",
+    "answer": "Bouar",
+    "accept": [],
+    "reject": [
+      "Birao"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bouar",
+    "checked": true
+  },
+  {
+    "id": "cf-015",
+    "text": "What kind of country is it: it has no ...?",
+    "answer": "Coast",
+    "accept": [
+      "Sea",
+      "Coastline",
+      "Beach",
+      "Ocean"
+    ],
+    "reject": [
+      "Rivers",
+      "Forest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-016",
+    "text": "Which river, joining Mbomou, makes the capital's river?",
+    "answer": "Uele",
+    "accept": [
+      "Uélé",
+      "Uele River"
+    ],
+    "reject": [
+      "Chari",
+      "Lobaye"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uele_River",
+    "checked": true
+  },
+  {
+    "id": "cf-017",
+    "text": "Which root is the main food?",
+    "answer": "Cassava",
+    "accept": [
+      "Manioc"
+    ],
+    "reject": [
+      "Yam",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-018",
+    "text": "Which cassava dough is eaten with stew?",
+    "answer": "Fufu",
+    "accept": [
+      "Gozo",
+      "Foufou"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-019",
+    "text": "Which nut paste thickens many stews?",
+    "answer": "Peanut",
+    "accept": [
+      "Groundnut",
+      "Peanuts",
+      "Peanut butter"
+    ],
+    "reject": [
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-020",
+    "text": "Which leafy vine is cooked with peanut butter?",
+    "answer": "Koko",
+    "accept": [
+      "Gnetum",
+      "Kanda",
+      "Ngunza"
+    ],
+    "reject": [
+      "Spinach"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-021",
+    "text": "Which meatballs of beef or pumpkin seed are steamed?",
+    "answer": "Kanda",
+    "accept": [
+      "Kanda ti nyma"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-022",
+    "text": "Which insects are sold as a snack?",
+    "answer": "Caterpillars",
+    "accept": [
+      "Termites",
+      "Crickets",
+      "Grasshoppers",
+      "Ants",
+      "Makongo"
+    ],
+    "reject": [
+      "Bees"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-023",
+    "text": "Which starchy yellow fruit is fried?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Banana",
+      "Bananas"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-024",
+    "text": "Which green slimy pods go in soup?",
+    "answer": "Okra",
+    "accept": [
+      "Gombo",
+      "Gumbo"
+    ],
+    "reject": [
+      "Beans",
+      "Peas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-025",
+    "text": "Which grain is brewed into bili-bili beer?",
+    "answer": "Sorghum",
+    "accept": [
+      "Millet"
+    ],
+    "reject": [
+      "Barley",
+      "Rice"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-026",
+    "text": "Which hot drink was a big export: robusta ...?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "cf-028",
+    "text": "How many colours does the flag have?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "3",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-029",
+    "text": "What colour is the flag's upright stripe?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-030",
+    "text": "What gold shape is in the flag's corner?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Yellow star"
+    ],
+    "reject": [
+      "Sun",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-031",
+    "text": "Which language do nearly all people share?",
+    "answer": "Sango",
+    "accept": [
+      "Sangho"
+    ],
+    "reject": [
+      "Swahili",
+      "Lingala"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sango_language",
+    "checked": true
+  },
+  {
+    "id": "cf-032",
+    "text": "Which European language is official too?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-033",
+    "text": "Which sparkling stones are dug from rivers?",
+    "answer": "Diamonds",
+    "accept": [
+      "Diamond"
+    ],
+    "reject": [
+      "Rubies",
+      "Pearls"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-034",
+    "text": "Which animal is on the coat of arms with a baobab?",
+    "answer": "Elephant",
+    "accept": [],
+    "reject": [
+      "Lion",
+      "Rhino"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-035",
+    "text": "What Sango motto means \"a person is a person\"?",
+    "answer": "Zo kwe zo",
+    "accept": [
+      "Zo kwè zo"
+    ],
+    "reject": [
+      "Bara ala"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-036",
+    "text": "Which digital coin became legal money in 2022?",
+    "answer": "Bitcoin",
+    "accept": [
+      "BTC",
+      "Sango coin"
+    ],
+    "reject": [
+      "Dogecoin",
+      "Ethereum"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-037",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "December"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Central_African_Republic",
+    "checked": true
+  },
+  {
+    "id": "cf-038",
+    "text": "Which forest people sing in many voices?",
+    "answer": "Aka",
+    "accept": [
+      "Bayaka",
+      "BaAka",
+      "Ba'Aka",
+      "Pygmies",
+      "Baka"
+    ],
+    "reject": [
+      "Zulu",
+      "Fang"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aka_people",
+    "checked": true
+  },
+  {
+    "id": "cf-039",
+    "text": "What is the forest people's many-voiced singing called?",
+    "answer": "Polyphony",
+    "accept": [
+      "Polyphonic",
+      "Polyphonic singing"
+    ],
+    "reject": [
+      "Opera",
+      "Yodel"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aka_people",
+    "checked": true
+  },
+  {
+    "id": "cf-040",
+    "text": "Which hunting tool do forest people set up in long lines?",
+    "answer": "Nets",
+    "accept": [
+      "Net",
+      "Hunting nets"
+    ],
+    "reject": [
+      "Guns",
+      "Traps"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aka_people",
+    "checked": true
+  },
+  {
+    "id": "cf-041",
+    "text": "Which writer won the 1921 Goncourt with \"Batouala\", set here?",
+    "answer": "René Maran",
+    "accept": [
+      "Maran",
+      "Rene Maran"
+    ],
+    "reject": [
+      "Césaire"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Maran",
+    "checked": true
+  },
+  {
+    "id": "cf-042",
+    "text": "Which film about Louis Sarno has forest singing: \"Song from the ...\"?",
+    "answer": "Forest",
+    "accept": [],
+    "reject": [
+      "River"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Song_from_the_Forest",
+    "checked": true
+  },
+  {
+    "id": "cf-043",
+    "text": "Which sport did they win Africa's title in, in 1974 and 1987?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Football",
+      "Handball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "cf-044",
+    "text": "What are the footballers called, in French: Les ...?",
+    "answer": "Fauves",
+    "accept": [
+      "Les Fauves",
+      "Beasts",
+      "Wild beasts",
+      "Fawns"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cf-045",
+    "text": "Which midfielder Geoffrey played for Valencia and Atlético?",
+    "answer": "Kondogbia",
+    "accept": [
+      "Geoffrey Kondogbia"
+    ],
+    "reject": [
+      "Mavinga"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geoffrey_Kondogbia",
+    "checked": true
+  },
+  {
+    "id": "cf-046",
+    "text": "Which NBA guard Romain came from here?",
+    "answer": "Romain Sato",
+    "accept": [
+      "Sato"
+    ],
+    "reject": [
+      "Mutombo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Romain_Sato",
+    "checked": true
+  },
+  {
+    "id": "cf-047",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_Republic_national_football_team",
+    "checked": true
+  }
+]

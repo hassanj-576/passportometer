@@ -1,0 +1,745 @@
+[
+  {
+    "id": "ga-001",
+    "text": "Which country ruled Gabon until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Belgium",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-002",
+    "text": "In which year did Gabon become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1968"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-003",
+    "text": "Who was president for 42 years until 2009?",
+    "answer": "Omar Bongo",
+    "accept": [
+      "Bongo"
+    ],
+    "reject": [
+      "Léon M'ba"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omar_Bongo",
+    "checked": true
+  },
+  {
+    "id": "ga-004",
+    "text": "Who was the first president?",
+    "answer": "Léon M'ba",
+    "accept": [
+      "Leon Mba",
+      "M'ba",
+      "Mba",
+      "Leon M'ba"
+    ],
+    "reject": [
+      "Omar Bongo"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A9on_M'ba",
+    "checked": true
+  },
+  {
+    "id": "ga-005",
+    "text": "Which doctor with a Nobel ran a hospital at Lambaréné?",
+    "answer": "Schweitzer",
+    "accept": [
+      "Albert Schweitzer"
+    ],
+    "reject": [
+      "Livingstone"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Albert_Schweitzer",
+    "checked": true
+  },
+  {
+    "id": "ga-006",
+    "text": "Which natural \"reactor\" of two billion years ago was found here?",
+    "answer": "Oklo",
+    "accept": [
+      "Nuclear reactor",
+      "Oklo reactor"
+    ],
+    "reject": [
+      "Franceville"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor",
+    "checked": true
+  },
+  {
+    "id": "ga-007",
+    "text": "What is the capital?",
+    "answer": "Libreville",
+    "accept": [],
+    "reject": [
+      "Port-Gentil",
+      "Franceville"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libreville",
+    "checked": true
+  },
+  {
+    "id": "ga-008",
+    "text": "What does the capital's name mean: Free ...?",
+    "answer": "Town",
+    "accept": [
+      "City"
+    ],
+    "reject": [
+      "Land",
+      "Port"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Libreville",
+    "checked": true
+  },
+  {
+    "id": "ga-009",
+    "text": "Which ocean is on the coast?",
+    "answer": "Atlantic",
+    "accept": [
+      "Atlantic Ocean"
+    ],
+    "reject": [
+      "Indian"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-010",
+    "text": "Which oil port is on an island?",
+    "answer": "Port-Gentil",
+    "accept": [
+      "Port Gentil"
+    ],
+    "reject": [
+      "Mayumba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Port-Gentil",
+    "checked": true
+  },
+  {
+    "id": "ga-011",
+    "text": "Which coastal park has hippos in the surf?",
+    "answer": "Loango",
+    "accept": [
+      "Loango National Park"
+    ],
+    "reject": [
+      "Ivindo",
+      "Lopé"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Loango_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ga-012",
+    "text": "Which UNESCO park mixes savanna and rainforest?",
+    "answer": "Lopé",
+    "accept": [
+      "Lope",
+      "Lopé National Park",
+      "Lopé-Okanda"
+    ],
+    "reject": [
+      "Loango"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lop%C3%A9_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ga-013",
+    "text": "Which river did Schweitzer's hospital stand on?",
+    "answer": "Ogooué",
+    "accept": [
+      "Ogooue",
+      "Ogowe",
+      "Ogooué River"
+    ],
+    "reject": [
+      "Congo",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ogoou%C3%A9_River",
+    "checked": true
+  },
+  {
+    "id": "ga-014",
+    "text": "Which waterfalls are in Ivindo National Park: ... Falls?",
+    "answer": "Kongou",
+    "accept": [
+      "Kongou Falls"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kongou_Falls",
+    "checked": true
+  },
+  {
+    "id": "ga-015",
+    "text": "How much of the land is forest: about 20, 50 or 88 per cent?",
+    "answer": "88",
+    "accept": [
+      "85",
+      "90",
+      "88%"
+    ],
+    "reject": [
+      "20",
+      "50"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-016",
+    "text": "Which small country lies to the north-west: Equatorial ...?",
+    "answer": "Guinea",
+    "accept": [
+      "Equatorial Guinea"
+    ],
+    "reject": [
+      "Benin",
+      "Togo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-017",
+    "text": "Which imaginary line runs just south of the capital?",
+    "answer": "Equator",
+    "accept": [
+      "The equator"
+    ],
+    "reject": [
+      "Tropic of Cancer"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-018",
+    "text": "Which big plateau is home to its own language and music in the south-east?",
+    "answer": "Batéké",
+    "accept": [
+      "Bateke",
+      "Batéké Plateau",
+      "Teke"
+    ],
+    "reject": [
+      "Jos"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bat%C3%A9k%C3%A9_Plateau",
+    "checked": true
+  },
+  {
+    "id": "ga-019",
+    "text": "Which chicken dish in palm nut sauce is the national one?",
+    "answer": "Nyembwe",
+    "accept": [
+      "Poulet nyembwe",
+      "Moambe",
+      "Nyembwe chicken"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ga-020",
+    "text": "Which cassava loaf comes wrapped in leaves?",
+    "answer": "Baton de manioc",
+    "accept": [
+      "Bâton de manioc",
+      "Manioc",
+      "Bobolo",
+      "Chikwangue",
+      "Cassava stick",
+      "Baton"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chikwangue",
+    "checked": true
+  },
+  {
+    "id": "ga-021",
+    "text": "Which starchy fruit is fried or boiled?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Banana",
+      "Bananas"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ga-022",
+    "text": "Which chocolate-like seasoning is made from wild mango seeds?",
+    "answer": "Odika",
+    "accept": [
+      "Dika",
+      "Ndoka"
+    ],
+    "reject": [
+      "Cocoa",
+      "Vanilla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irvingia_gabonensis",
+    "checked": true
+  },
+  {
+    "id": "ga-023",
+    "text": "Which smoked foods go in most stews: fish and ...?",
+    "answer": "Meat",
+    "accept": [
+      "Bushmeat",
+      "Bush meat",
+      "Chicken"
+    ],
+    "reject": [
+      "Cheese"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ga-024",
+    "text": "Which purple bush fruit is boiled in salted water like a small plum?",
+    "answer": "Atanga",
+    "accept": [
+      "Safou",
+      "Safu",
+      "African plum"
+    ],
+    "reject": [
+      "Mangosteen"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dacryodes_edulis",
+    "checked": true
+  },
+  {
+    "id": "ga-025",
+    "text": "Which sweet red berry protein was found in \"oubli\"?",
+    "answer": "Brazzein",
+    "accept": [
+      "Thaumatin"
+    ],
+    "reject": [
+      "Stevia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brazzein",
+    "checked": true
+  },
+  {
+    "id": "ga-026",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "Central African CFA franc"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Central_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "ga-027",
+    "text": "What are the flag's colours: green, yellow and ...?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-028",
+    "text": "What does the flag's yellow stripe stand for?",
+    "answer": "Equator",
+    "accept": [
+      "The equator",
+      "Sun",
+      "The sun"
+    ],
+    "reject": [
+      "Gold",
+      "Sand"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-029",
+    "text": "Which big cats hold the coat of arms?",
+    "answer": "Panthers",
+    "accept": [
+      "Panther",
+      "Black panthers",
+      "Leopards"
+    ],
+    "reject": [
+      "Lions",
+      "Tigers"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-030",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-031",
+    "text": "Which soft pink timber made the country's name?",
+    "answer": "Okoumé",
+    "accept": [
+      "Okoume",
+      "Gaboon"
+    ],
+    "reject": [
+      "Teak",
+      "Ebony"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aucoumea",
+    "checked": true
+  },
+  {
+    "id": "ga-032",
+    "text": "Which metal is mined at Moanda?",
+    "answer": "Manganese",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Tin"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moanda%2C_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-033",
+    "text": "How many national parks were made in 2002?",
+    "answer": "13",
+    "accept": [
+      "Thirteen"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-034",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "July"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-035",
+    "text": "Which deep forest spirit religion uses the iboga root?",
+    "answer": "Bwiti",
+    "accept": [],
+    "reject": [
+      "Vodun"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bwiti",
+    "checked": true
+  },
+  {
+    "id": "ga-036",
+    "text": "Which people wear carved white masks at the Ngil?",
+    "answer": "Fang",
+    "accept": [
+      "The Fang"
+    ],
+    "reject": [
+      "Punu",
+      "Zulu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fang_people",
+    "checked": true
+  },
+  {
+    "id": "ga-037",
+    "text": "Which people make white-faced female masks?",
+    "answer": "Punu",
+    "accept": [
+      "Bapunu",
+      "The Punu"
+    ],
+    "reject": [
+      "Fang"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Punu_people",
+    "checked": true
+  },
+  {
+    "id": "ga-038",
+    "text": "Which harp is played at ceremonies?",
+    "answer": "Ngombi",
+    "accept": [],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Gabon",
+    "checked": true
+  },
+  {
+    "id": "ga-039",
+    "text": "Which singer Patience had a hit with \"Love Multiplié\"?",
+    "answer": "Patience Dabany",
+    "accept": [
+      "Dabany"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Patience_Dabany",
+    "checked": true
+  },
+  {
+    "id": "ga-040",
+    "text": "Which famous singer and guitarist is Pierre ...?",
+    "answer": "Akendengué",
+    "accept": [
+      "Akendengue",
+      "Pierre Akendengué"
+    ],
+    "reject": [
+      "Dabany"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pierre_Akendengu%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ga-041",
+    "text": "Which radio station for the continent started here: Africa No. ...?",
+    "answer": "1",
+    "accept": [
+      "One"
+    ],
+    "reject": [
+      "24"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Africa_Radio",
+    "checked": true
+  },
+  {
+    "id": "ga-042",
+    "text": "Which striker was African Footballer of the Year in 2015?",
+    "answer": "Aubameyang",
+    "accept": [
+      "Pierre-Emerick Aubameyang",
+      "Auba"
+    ],
+    "reject": [
+      "Lemina"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang",
+    "checked": true
+  },
+  {
+    "id": "ga-043",
+    "text": "Which midfielder Mario played for Juventus and Galatasaray?",
+    "answer": "Lemina",
+    "accept": [
+      "Mario Lemina"
+    ],
+    "reject": [
+      "Aubameyang"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mario_Lemina",
+    "checked": true
+  },
+  {
+    "id": "ga-044",
+    "text": "What are the footballers called?",
+    "answer": "Panthers",
+    "accept": [
+      "The Panthers",
+      "Les Panthères",
+      "Panthères"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabon_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ga-045",
+    "text": "Which taekwondo fighter won the first Olympic medal, in 2012?",
+    "answer": "Anthony Obame",
+    "accept": [
+      "Obame"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anthony_Obame",
+    "checked": true
+  },
+  {
+    "id": "ga-046",
+    "text": "What colour was the first Olympic medal, in 2012?",
+    "answer": "Silver",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Bronze"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anthony_Obame",
+    "checked": true
+  },
+  {
+    "id": "ga-047",
+    "text": "Which cycling race did the country host each January?",
+    "answer": "Tropicale",
+    "accept": [
+      "La Tropicale",
+      "La Tropicale Amissa Bongo",
+      "Tropicale Amissa Bongo"
+    ],
+    "reject": [
+      "Tour du Faso"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/La_Tropicale_Amissa_Bongo",
+    "checked": true
+  }
+]

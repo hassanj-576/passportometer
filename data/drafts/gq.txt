@@ -1,0 +1,46 @@
+Which European country ruled Equatorial Guinea until 1968?|Spain||Portugal;France|hi e|Spanish Guinea|Spa
+In which year did it become independent?|1968||1960;1975|hi e|Equatorial Guinea|1968
+Which cruel first president fell in 1979?|Macías|Macias;Francisco Macías Nguema;Macías Nguema;Nguema|Obiang|hi m|Francisco Macías Nguema|1979
+Which Portuguese explorer first saw Bioko?|Fernando Po|Fernão do Pó;Fernando Pó;Fernao do Po|Vasco da Gama|hi h|Bioko|(Fernão|Fernando)
+What was Bioko's old name?|Fernando Po|Fernando Pó;Fernando Poo;Formosa|Annobón|hi m|Bioko|Fernando
+Which island city is the long-time capital?|Malabo||Bata;Luba|pl e|Malabo|capital
+Which mainland city is the biggest?|Bata||Malabo;Ebebiyín|pl e|Bata, Equatorial Guinea|(largest|mainland)
+Complete the new inland capital's name: Ciudad de la ...|Paz|Ciudad de la Paz;Oyala;Djibloho|Luz|pl m|Ciudad de la Paz|capital
+Which island is the capital on?|Bioko|Fernando Po|Annobón;Corisco|pl e|Bioko|(capital|Malabo)
+Which small island lies south of the equator?|Annobón|Annobon;Pagalu|Bioko;Elobey|pl h|Annobón|(island|[Ee]quator)
+What is the mainland part called?|Río Muni|Rio Muni;Mbini|Biafra|pl h|Río Muni|mainland
+Which highest volcano is on the capital's island?|Pico Basile|Basile;Pico Basilé;Pico de Santa Isabel|Cameroon|pl m|Pico Basile|(highest|tallest)
+Which country lies to the north of the mainland?|Cameroon||Nigeria;Chad|pl e|Equatorial Guinea|Cameroon
+Which animals nest on the beach at Ureca?|Turtles|Sea turtles;Turtle|Penguins;Seals|pl m|Ureca|turtle
+Which inland mainland park has gorillas?|Monte Alén|Monte Alen;Monte Alen National Park|Virunga|pl h|Monte Alén National Park|(gorilla|elephant|park)
+Which nutty chicken stew is a favourite?|Peanut|Groundnut;Pollo con cacahuete;Peanut sauce|Lemon|fo m|Cuisine of Equatorial Guinea|(peanut|chicken)
+Which starchy fruit is boiled or fried?|Plantain|Plantains;Banana|Mango|fo e|Cuisine of Equatorial Guinea|plantain
+Which root is a daily staple?|Cassava|Yuca;Manioc;Yucca|Beetroot;Potato|fo e|Cuisine of Equatorial Guinea|(cassava|yuca)
+Which bean was once the island's great export?|Cocoa|Cacao;Cocoa beans|Vanilla;Soy|fo e|Economy of Equatorial Guinea|[Cc]ocoa
+Which palm drink is called topé or tombo?|Palm wine|Wine|Gin;Rum|fo m|Cuisine of Equatorial Guinea|(palm wine|[Tt]op[eé])
+Which meat or fish soup is hot and peppery?|Pepper soup|Peppersoup|Gazpacho|fo m|Cuisine of Equatorial Guinea|(pepper|soup|Pepper)
+Which hot bean drink is grown on the mainland?|Coffee||Tea|fo e|Economy of Equatorial Guinea|coffee
+What currency is used?|CFA franc|Franc;CFA;Central African CFA franc|Peso;Euro|ev e|Central African CFA franc|Equatorial Guinea
+Which European language is official, unlike anywhere else in Africa's states?|Spanish|Español;Castellano|Italian;German|ev e|Equatorial Guinea|Spanish
+Which tree is on the flag?|Silk cotton|Kapok;Ceiba;Cotton tree;Silk cotton tree;Silk-cotton|Palm;Baobab|ev m|Flag of Equatorial Guinea|(silk|cotton|[Cc]eiba|kapok|God tree)
+How many stars are on the flag?|6|Six|5;1|ev m|Flag of Equatorial Guinea|six
+What colour is the triangle on the flag?|Blue||Red;Yellow|ev e|Flag of Equatorial Guinea|blue
+Which black liquid made it rich in the 1990s?|Oil|Petroleum;Crude oil|Coffee;Tar|ev e|Economy of Equatorial Guinea|(oil|petroleum)
+Which month has Independence Day?|October||June;August|ev h|Public holidays in Equatorial Guinea|October
+Which rare red-black monkey with a bright face lives on Bioko?|Drill|Drills|Baboon;Macaque|ev h|Drill (animal)|Bioko
+Which people are the largest group?|Fang|The Fang|Bubi;Zulu|ev e|Equatorial Guinea|Fang
+Which people are native to the big island?|Bubi|The Bubi|Fang;Ndowe|ev m|Bubi people|Bioko
+What is the white albino gorilla found here in 1966 called?|Snowflake|Copito de Nieve;Copito;Floquet de Neu|King Kong;Koko|ev e|Snowflake (gorilla)|(albino|gorilla)
+Which harp-zither do Fang storytellers play?|Mvet|Mvett|Kora|cu h|Mvet|(Fang|zither|string)
+Which sister duo of Fang singers lives in Spain?|Hijas del Sol|Las Hijas del Sol||cu h|Hijas del Sol|(duo|sing|Bubi)
+Which writer wrote "By Night the Mountain Burns"?|Ávila Laurel|Juan Tomás Ávila Laurel;Avila Laurel;Avila||cu h|Juan Tomás Ávila Laurel|(Mountain Burns|writer)
+Which Frederick Forsyth thriller about a coup was inspired by this country?|The Dogs of War|Dogs of War|The Day of the Jackal|cu m|The Dogs of War (novel)|(Guinea|Fernando)
+Which twin-towered church is the capital's landmark?|Cathedral|Santa Isabel;St. Elizabeth's Cathedral;Santa Isabel Cathedral;Malabo Cathedral|Mosque|cu m|St. Elizabeth's Cathedral, Malabo|(tower|[Cc]athedral)
+What do Fang people carve for their ancestor boxes?|Figures|Heads;Statues;Byeri;Bieri;Sculptures|Pots|cu m|Fang people|(byeri|bieri|sculpt|figure|reliquary)
+Which swimmer became famous in Sydney 2000 as "the Eel"?|Moussambani|Eric Moussambani;Eric the Eel;Eric|Ian Thorpe|sp e|Eric Moussambani|(Eel|2000)
+Which stroke did Eric Moussambani swim in Sydney?|Freestyle|Free;Front crawl;Crawl|Butterfly;Backstroke|sp m|Eric Moussambani|freestyle
+What are the footballers called: Nzalang, or ...?|Lightning|National Thunder;Thunder;Nzalang Nacional|Lions|sp m|Equatorial Guinea national football team|([Ll]ightning|[Tt]hunder)
+Which cup did it host alone in 2015?|Africa Cup|Africa Cup of Nations;AFCON;African Cup of Nations|World Cup|sp e|2015 Africa Cup of Nations|Equatorial Guinea
+Which striker was top scorer at the 2023 Africa Cup?|Emilio Nsue|Nsue|Osimhen|sp m|Emilio Nsue|(top|scor)
+Which country did the team beat 4–0 away in January 2024?|Ivory Coast|Côte d'Ivoire;Cote d'Ivoire|Ghana;Nigeria|sp h|Equatorial Guinea national football team|Ivory Coast
+Which woman swimmer struggled over 50 m in 2000?|Paula Barila|Paula Barila Bolopa;Bolopa||sp h|Paula Barila Bolopa|(2000|50)

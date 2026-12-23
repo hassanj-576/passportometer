@@ -1,0 +1,852 @@
+[
+  {
+    "id": "sn-001",
+    "text": "Which country ruled Senegal until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-002",
+    "text": "Who was the first president and a poet?",
+    "answer": "Senghor",
+    "accept": [
+      "Léopold Sédar Senghor",
+      "Leopold Senghor",
+      "Léopold Senghor"
+    ],
+    "reject": [
+      "Diouf",
+      "Wade"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor",
+    "checked": true
+  },
+  {
+    "id": "sn-003",
+    "text": "In which year did Senegal become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1958",
+      "1965"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-004",
+    "text": "Which island near the capital recalls the slave trade?",
+    "answer": "Gorée",
+    "accept": [
+      "Goree",
+      "Gorée Island",
+      "Ile de Gorée"
+    ],
+    "reject": [
+      "Karabane"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gor%C3%A9e",
+    "checked": true
+  },
+  {
+    "id": "sn-005",
+    "text": "What is the door on Gorée island called: Door of No ...?",
+    "answer": "Return",
+    "accept": [],
+    "reject": [
+      "Hope",
+      "Exit"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/House_of_Slaves",
+    "checked": true
+  },
+  {
+    "id": "sn-006",
+    "text": "Which old northern city was the first French capital?",
+    "answer": "Saint-Louis",
+    "accept": [
+      "Saint Louis",
+      "St Louis",
+      "Ndar",
+      "St. Louis"
+    ],
+    "reject": [
+      "Rufisque",
+      "Dakar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint-Louis%2C_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-007",
+    "text": "Which resistance leader and king of Cayor fought the railway?",
+    "answer": "Lat Dior",
+    "accept": [
+      "Lat Joor",
+      "Lat Dior Diop"
+    ],
+    "reject": [
+      "El Hadj Umar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lat_Jor",
+    "checked": true
+  },
+  {
+    "id": "sn-008",
+    "text": "What is the capital?",
+    "answer": "Dakar",
+    "accept": [],
+    "reject": [
+      "Thiès",
+      "Touba"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dakar",
+    "checked": true
+  },
+  {
+    "id": "sn-009",
+    "text": "Which small country is nearly surrounded by Senegal?",
+    "answer": "Gambia",
+    "accept": [
+      "The Gambia"
+    ],
+    "reject": [
+      "Guinea-Bissau",
+      "Mali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Gambia",
+    "checked": true
+  },
+  {
+    "id": "sn-010",
+    "text": "Which pink lake was the finish of a famous rally?",
+    "answer": "Lac Rose",
+    "accept": [
+      "Retba",
+      "Lake Retba",
+      "Pink Lake",
+      "Rose"
+    ],
+    "reject": [
+      "Lake Chad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Retba",
+    "checked": true
+  },
+  {
+    "id": "sn-011",
+    "text": "Which giant bronze monument looks out to sea: African ...?",
+    "answer": "Renaissance",
+    "accept": [
+      "African Renaissance",
+      "African Renaissance Monument",
+      "Monument de la Renaissance africaine"
+    ],
+    "reject": [
+      "Statue of Liberty"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+    "checked": true
+  },
+  {
+    "id": "sn-012",
+    "text": "Which cape is mainland Africa's most westerly point?",
+    "answer": "Almadies",
+    "accept": [
+      "Pointe des Almadies",
+      "Cap-Vert",
+      "Cap Vert",
+      "Cape Verde"
+    ],
+    "reject": [
+      "Good Hope"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pointe_des_Almadies",
+    "checked": true
+  },
+  {
+    "id": "sn-013",
+    "text": "Which southern green region is below the river Gambia?",
+    "answer": "Casamance",
+    "accept": [],
+    "reject": [
+      "Ferlo",
+      "Futa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Casamance",
+    "checked": true
+  },
+  {
+    "id": "sn-014",
+    "text": "Which northern park is full of pelicans?",
+    "answer": "Djoudj",
+    "accept": [
+      "Djoudj National Bird Sanctuary",
+      "Djoudj Bird Sanctuary"
+    ],
+    "reject": [
+      "Niokolo-Koba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+    "checked": true
+  },
+  {
+    "id": "sn-015",
+    "text": "Which big park in the south-east has lions?",
+    "answer": "Niokolo-Koba",
+    "accept": [
+      "Niokolo Koba",
+      "Niokolo-Koba National Park"
+    ],
+    "reject": [
+      "Djoudj"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+    "checked": true
+  },
+  {
+    "id": "sn-016",
+    "text": "Which holy city has the great Mouride mosque?",
+    "answer": "Touba",
+    "accept": [],
+    "reject": [
+      "Tivaouane",
+      "Kaolack"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Touba",
+    "checked": true
+  },
+  {
+    "id": "sn-017",
+    "text": "Which delta and river have baobabs and shell islands: Sine-...?",
+    "answer": "Saloum",
+    "accept": [
+      "Sine Saloum"
+    ],
+    "reject": [
+      "Casamance"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saloum_Delta_National_Park",
+    "checked": true
+  },
+  {
+    "id": "sn-018",
+    "text": "Which rice and fish dish is the national one?",
+    "answer": "Thieboudienne",
+    "accept": [
+      "Ceebu jen",
+      "Thiéboudienne",
+      "Ceebu jën",
+      "Thieb",
+      "Cheb",
+      "Tiep",
+      "Thiebou dieune",
+      "Ceebujen",
+      "Jollof"
+    ],
+    "reject": [
+      "Yassa",
+      "Mafé"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thieboudienne",
+    "checked": true
+  },
+  {
+    "id": "sn-019",
+    "text": "Which chicken dish has onions and lemon?",
+    "answer": "Yassa",
+    "accept": [
+      "Poulet yassa",
+      "Yassa poulet",
+      "Chicken yassa"
+    ],
+    "reject": [
+      "Mafé"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yassa_(food)",
+    "checked": true
+  },
+  {
+    "id": "sn-020",
+    "text": "Which peanut sauce stew is loved?",
+    "answer": "Mafé",
+    "accept": [
+      "Mafe",
+      "Maafe",
+      "Maffé"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peanut_stew",
+    "checked": true
+  },
+  {
+    "id": "sn-021",
+    "text": "Which red hibiscus drink is served cold?",
+    "answer": "Bissap",
+    "accept": [],
+    "reject": [
+      "Attaya",
+      "Gazouz"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "sn-022",
+    "text": "Which strong mint tea is poured in three rounds?",
+    "answer": "Attaya",
+    "accept": [
+      "Ataya"
+    ],
+    "reject": [
+      "Bissap",
+      "Café Touba"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sn-023",
+    "text": "Which spiced coffee is named after a holy city?",
+    "answer": "Café Touba",
+    "accept": [
+      "Touba",
+      "Cafe Touba",
+      "Touba coffee"
+    ],
+    "reject": [
+      "Mocha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Touba",
+    "checked": true
+  },
+  {
+    "id": "sn-024",
+    "text": "Which millet and yoghurt dessert is sweet?",
+    "answer": "Thiakry",
+    "accept": [
+      "Chakery",
+      "Tiakri",
+      "Dégué",
+      "Degue",
+      "Thiacry",
+      "Caakiri"
+    ],
+    "reject": [
+      "Tiramisu"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chakery",
+    "checked": true
+  },
+  {
+    "id": "sn-025",
+    "text": "Which rice for parties gave its name to a Wolof kingdom?",
+    "answer": "Jollof",
+    "accept": [
+      "Jolof",
+      "Jollof rice"
+    ],
+    "reject": [
+      "Basmati"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "sn-026",
+    "text": "Which baobab fruit drink is white and creamy?",
+    "answer": "Bouye",
+    "accept": [
+      "Buy",
+      "Bouille",
+      "Baobab juice"
+    ],
+    "reject": [
+      "Horchata"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sn-027",
+    "text": "Which nut was long the top crop?",
+    "answer": "Peanut",
+    "accept": [
+      "Groundnut",
+      "Peanuts",
+      "Groundnuts"
+    ],
+    "reject": [
+      "Cashew",
+      "Coconut"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-028",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Dalasi",
+      "Cedi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "sn-029",
+    "text": "What shape is in the middle of the flag?",
+    "answer": "Star",
+    "accept": [
+      "Green star",
+      "A star"
+    ],
+    "reject": [
+      "Crescent",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-030",
+    "text": "Which language do most people share?",
+    "answer": "Wolof",
+    "accept": [],
+    "reject": [
+      "Hausa",
+      "Swahili"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wolof_language",
+    "checked": true
+  },
+  {
+    "id": "sn-031",
+    "text": "Which fat-trunked tree is the national one?",
+    "answer": "Baobab",
+    "accept": [],
+    "reject": [
+      "Palm",
+      "Mango"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-032",
+    "text": "What Wolof word means warm hospitality?",
+    "answer": "Teranga",
+    "accept": [
+      "Taranga"
+    ],
+    "reject": [
+      "Ubuntu",
+      "Baraka"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-033",
+    "text": "Which painted minibuses are called \"fast car\"?",
+    "answer": "Car rapide",
+    "accept": [
+      "Cars rapides",
+      "Car rapides",
+      "Ndiaga Ndiaye"
+    ],
+    "reject": [
+      "Matatu",
+      "Tro-tro"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-034",
+    "text": "Which month has Independence Day?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "June",
+      "August"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-035",
+    "text": "Which European language is official?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Portuguese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Senegal",
+    "checked": true
+  },
+  {
+    "id": "sn-036",
+    "text": "Which sabar-drum dance music is Youssou N'Dour's?",
+    "answer": "Mbalax",
+    "accept": [
+      "Mbalakh"
+    ],
+    "reject": [
+      "Makossa",
+      "Highlife"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mbalax",
+    "checked": true
+  },
+  {
+    "id": "sn-037",
+    "text": "Which singer had a world hit with \"7 Seconds\"?",
+    "answer": "Youssou N'Dour",
+    "accept": [
+      "N'Dour",
+      "Youssou Ndour",
+      "Ndour",
+      "Neneh Cherry"
+    ],
+    "reject": [
+      "Baaba Maal"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/7_Seconds_(song)",
+    "checked": true
+  },
+  {
+    "id": "sn-038",
+    "text": "Which singer of \"Smack That\" grew up here?",
+    "answer": "Akon",
+    "accept": [],
+    "reject": [
+      "Sean Paul"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Akon",
+    "checked": true
+  },
+  {
+    "id": "sn-039",
+    "text": "Which writer wrote \"So Long a Letter\"?",
+    "answer": "Mariama Bâ",
+    "accept": [
+      "Mariama Ba",
+      "Bâ",
+      "Ba"
+    ],
+    "reject": [
+      "Aminata Sow Fall"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mariama_B%C3%A2",
+    "checked": true
+  },
+  {
+    "id": "sn-040",
+    "text": "Which director and novelist made \"Black Girl\"?",
+    "answer": "Ousmane Sembène",
+    "accept": [
+      "Sembène",
+      "Sembene",
+      "Ousmane Sembene"
+    ],
+    "reject": [
+      "Mati Diop"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ousmane_Semb%C3%A8ne",
+    "checked": true
+  },
+  {
+    "id": "sn-041",
+    "text": "Which 2019 Mati Diop film won the Cannes Grand Prix?",
+    "answer": "Atlantics",
+    "accept": [
+      "Atlantique",
+      "Atlantic"
+    ],
+    "reject": [
+      "Dahomey"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Atlantics",
+    "checked": true
+  },
+  {
+    "id": "sn-042",
+    "text": "Which writer won the 2021 Prix Goncourt?",
+    "answer": "Mbougar Sarr",
+    "accept": [
+      "Mohamed Mbougar Sarr",
+      "Sarr"
+    ],
+    "reject": [
+      "Diop"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Mbougar_Sarr",
+    "checked": true
+  },
+  {
+    "id": "sn-043",
+    "text": "Which loose, big-sleeved robe is worn on Fridays?",
+    "answer": "Boubou",
+    "accept": [
+      "Grand boubou",
+      "Bubu"
+    ],
+    "reject": [
+      "Dashiki",
+      "Kaftan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boubou_(clothing)",
+    "checked": true
+  },
+  {
+    "id": "sn-044",
+    "text": "Which old hand-to-hand sport fills stadiums?",
+    "answer": "Laamb",
+    "accept": [
+      "Lamb",
+      "Wrestling",
+      "Senegalese wrestling",
+      "Lutte"
+    ],
+    "reject": [
+      "Sumo",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Senegalese_wrestling",
+    "checked": true
+  },
+  {
+    "id": "sn-045",
+    "text": "What are the footballers called: Lions of ...?",
+    "answer": "Teranga",
+    "accept": [
+      "Taranga"
+    ],
+    "reject": [
+      "Dakar",
+      "Gorée"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Senegal_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sn-046",
+    "text": "Which striker missed, then won the 2021 Africa Cup final?",
+    "answer": "Sadio Mané",
+    "accept": [
+      "Mané",
+      "Sadio Mane",
+      "Mane"
+    ],
+    "reject": [
+      "Diouf",
+      "Drogba"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sadio_Man%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "sn-047",
+    "text": "Which champions did Senegal beat in the 2002 World Cup opener?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Brazil",
+      "Germany"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "sn-048",
+    "text": "Who scored against France in the 2002 opener?",
+    "answer": "Papa Bouba Diop",
+    "accept": [
+      "Bouba Diop",
+      "Diop"
+    ],
+    "reject": [
+      "El Hadji Diouf"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Papa_Bouba_Diop",
+    "checked": true
+  },
+  {
+    "id": "sn-049",
+    "text": "Which goalkeeper won the Champions League with Chelsea?",
+    "answer": "Édouard Mendy",
+    "accept": [
+      "Mendy",
+      "Edouard Mendy"
+    ],
+    "reject": [
+      "Diallo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%89douard_Mendy",
+    "checked": true
+  },
+  {
+    "id": "sn-050",
+    "text": "Which hurdler won the only Olympic medal of the 1900s?",
+    "answer": "Amadou Dia Ba",
+    "accept": [
+      "Dia Ba",
+      "El Hadji Amadou Dia Ba"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amadou_Dia_Ba",
+    "checked": true
+  },
+  {
+    "id": "sn-051",
+    "text": "Which off-road race carried the capital's name?",
+    "answer": "Dakar Rally",
+    "accept": [
+      "Dakar",
+      "Paris-Dakar",
+      "Paris Dakar"
+    ],
+    "reject": [
+      "Safari Rally"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dakar_Rally",
+    "checked": true
+  },
+  {
+    "id": "sn-052",
+    "text": "Which games for young athletes come here in 2026?",
+    "answer": "Youth Olympics",
+    "accept": [
+      "Youth Olympic Games",
+      "YOG",
+      "Olympics"
+    ],
+    "reject": [
+      "Commonwealth Games"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2026_Summer_Youth_Olympics",
+    "checked": true
+  }
+]

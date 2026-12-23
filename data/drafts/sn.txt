@@ -1,0 +1,52 @@
+Which country ruled Senegal until 1960?|France||Britain;Portugal|hi e|Senegal|(French|France)
+Who was the first president and a poet?|Senghor|Léopold Sédar Senghor;Leopold Senghor;Léopold Senghor|Diouf;Wade|hi e|Léopold Sédar Senghor|(poet|first)
+In which year did Senegal become independent?|1960||1958;1965|hi e|Senegal|1960
+Which island near the capital recalls the slave trade?|Gorée|Goree;Gorée Island;Ile de Gorée|Karabane|hi e|Gorée|slave
+What is the door on Gorée island called: Door of No ...?|Return||Hope;Exit|hi m|House of Slaves|No Return
+Which old northern city was the first French capital?|Saint-Louis|Saint Louis;St Louis;Ndar;St. Louis|Rufisque;Dakar|hi m|Saint-Louis, Senegal|capital
+Which resistance leader and king of Cayor fought the railway?|Lat Dior|Lat Joor;Lat Dior Diop|El Hadj Umar|hi h|Lat Dior|(Cayor|rail)
+What is the capital?|Dakar||Thiès;Touba|pl e|Dakar|capital
+Which small country is nearly surrounded by Senegal?|Gambia|The Gambia|Guinea-Bissau;Mali|pl e|The Gambia|(surround|Senegal)
+Which pink lake was the finish of a famous rally?|Lac Rose|Retba;Lake Retba;Pink Lake;Rose|Lake Chad|pl e|Lake Retba|(pink|Dakar)
+Which giant bronze monument looks out to sea: African ...?|Renaissance|African Renaissance;African Renaissance Monument;Monument de la Renaissance africaine|Statue of Liberty|pl m|African Renaissance Monument|(bronze|statue)
+Which cape is mainland Africa's most westerly point?|Almadies|Pointe des Almadies;Cap-Vert;Cap Vert;Cape Verde|Good Hope|pl h|Pointe des Almadies|west
+Which southern green region is below the river Gambia?|Casamance||Ferlo;Futa|pl m|Casamance|(south|Gambia)
+Which northern park is full of pelicans?|Djoudj|Djoudj National Bird Sanctuary;Djoudj Bird Sanctuary|Niokolo-Koba|pl h|Djoudj National Bird Sanctuary|(pelican|bird)
+Which big park in the south-east has lions?|Niokolo-Koba|Niokolo Koba;Niokolo-Koba National Park|Djoudj|pl h|Niokolo-Koba National Park|(lion|elephant)
+Which holy city has the great Mouride mosque?|Touba||Tivaouane;Kaolack|pl m|Touba, Senegal|(Mouride|mosque|Mosque)
+Which delta and river have baobabs and shell islands: Sine-...?|Saloum|Sine Saloum|Casamance|pl m|Saloum Delta National Park|(Saloum|delta)
+Which rice and fish dish is the national one?|Thieboudienne|Ceebu jen;Thiéboudienne;Ceebu jën;Thieb;Cheb;Tiep;Thiebou dieune;Ceebujen;Jollof|Yassa;Mafé|fo e|Thieboudienne|(fish|rice)
+Which chicken dish has onions and lemon?|Yassa|Poulet yassa;Yassa poulet;Chicken yassa|Mafé|fo e|Yassa (food)|(onion|lemon)
+Which peanut sauce stew is loved?|Mafé|Mafe;Maafe;Maffé|Yassa|fo m|Maafe|(peanut|Senegal)
+Which red hibiscus drink is served cold?|Bissap||Attaya;Gazouz|fo e|Hibiscus tea|Senegal
+Which strong mint tea is poured in three rounds?|Attaya|Ataya|Bissap;Café Touba|fo m|Senegalese cuisine|([Aa]t+aya|tea)
+Which spiced coffee is named after a holy city?|Café Touba|Touba;Cafe Touba;Touba coffee|Mocha|fo m|Café Touba|(coffee|spice)
+Which millet and yoghurt dessert is sweet?|Thiakry|Chakery;Tiakri;Dégué;Degue;Thiacry;Caakiri|Tiramisu|fo h|Thiakry|(millet|yogh?urt|milk)
+Which rice for parties gave its name to a Wolof kingdom?|Jollof|Jolof;Jollof rice|Basmati|fo e|Jollof rice|(Wolof|Senegal)
+Which baobab fruit drink is white and creamy?|Bouye|Buy;Bouille;Baobab juice|Horchata|fo h|Senegalese cuisine|([Bb]ouye|baobab)
+Which nut was long the top crop?|Peanut|Groundnut;Peanuts;Groundnuts|Cashew;Coconut|fo m|Economy of Senegal|(peanut|groundnut)
+What currency is used?|CFA franc|Franc;CFA;West African CFA franc|Dalasi;Cedi|ev e|West African CFA franc|Senegal
+What shape is in the middle of the flag?|Star|Green star;A star|Crescent;Lion|ev e|Flag of Senegal|star
+Which language do most people share?|Wolof||Hausa;Swahili|ev e|Wolof language|Senegal
+Which fat-trunked tree is the national one?|Baobab||Palm;Mango|ev e|Coat of arms of Senegal|baobab
+What Wolof word means warm hospitality?|Teranga|Taranga|Ubuntu;Baraka|ev m|Culture of Senegal|([Tt]eranga)
+Which painted minibuses are called "fast car"?|Car rapide|Cars rapides;Car rapides;Ndiaga Ndiaye|Matatu;Tro-tro|ev m|Car rapide|([Cc]ars? rapide)
+Which month has Independence Day?|April||June;August|ev h|Public holidays in Senegal|April
+Which European language is official?|French|Français|English;Portuguese|ev e|Languages of Senegal|French
+Which sabar-drum dance music is Youssou N'Dour's?|Mbalax|Mbalakh|Makossa;Highlife|cu e|Mbalax|(sabar|N'Dour)
+Which singer had a world hit with "7 Seconds"?|Youssou N'Dour|N'Dour;Youssou Ndour;Ndour;Neneh Cherry|Baaba Maal|cu e|7 Seconds (song)|N'Dour
+Which singer of "Smack That" grew up here?|Akon||Sean Paul|cu e|Akon|Senegal
+Which writer wrote "So Long a Letter"?|Mariama Bâ|Mariama Ba;Bâ;Ba|Aminata Sow Fall|cu m|Mariama Bâ|So Long a Letter
+Which director and novelist made "Black Girl"?|Ousmane Sembène|Sembène;Sembene;Ousmane Sembene|Mati Diop|cu m|Ousmane Sembène|Black Girl
+Which 2019 Mati Diop film won the Cannes Grand Prix?|Atlantics|Atlantique;Atlantic|Dahomey|cu h|Atlantics|Cannes
+Which writer won the 2021 Prix Goncourt?|Mbougar Sarr|Mohamed Mbougar Sarr;Sarr|Diop|cu h|Mohamed Mbougar Sarr|Goncourt
+Which loose, big-sleeved robe is worn on Fridays?|Boubou|Grand boubou;Bubu|Dashiki;Kaftan|cu m|Boubou (clothing)|(robe|Senegal)
+Which old hand-to-hand sport fills stadiums?|Laamb|Lamb;Wrestling;Senegalese wrestling;Lutte|Sumo;Judo|sp e|Senegalese wrestling|([Ll]aamb|wrestl)
+What are the footballers called: Lions of ...?|Teranga|Taranga|Dakar;Gorée|sp e|Senegal national football team|(Teranga|Taranga)
+Which striker missed, then won the 2021 Africa Cup final?|Sadio Mané|Mané;Sadio Mane;Mane|Diouf;Drogba|sp e|Sadio Mané|2021
+Which champions did Senegal beat in the 2002 World Cup opener?|France||Brazil;Germany|sp m|2002 FIFA World Cup|Senegal
+Who scored against France in the 2002 opener?|Papa Bouba Diop|Bouba Diop;Diop|El Hadji Diouf|sp h|Papa Bouba Diop|(2002|France)
+Which goalkeeper won the Champions League with Chelsea?|Édouard Mendy|Mendy;Edouard Mendy|Diallo|sp m|Édouard Mendy|Chelsea
+Which hurdler won the only Olympic medal of the 1900s?|Amadou Dia Ba|Dia Ba;El Hadji Amadou Dia Ba||sp h|Amadou Dia Ba|1988
+Which off-road race carried the capital's name?|Dakar Rally|Dakar;Paris-Dakar;Paris Dakar|Safari Rally|sp e|Dakar Rally|Senegal
+Which games for young athletes come here in 2026?|Youth Olympics|Youth Olympic Games;YOG;Olympics|Commonwealth Games|sp m|2026 Summer Youth Olympics|Dakar
