@@ -12,6 +12,7 @@
     "prebuild": "tsx scripts/copy-flags.ts",
     "test:e2e": "playwright test",
     "predeploy": "tsx scripts/check-address.ts",
+    "stats": "tsx scripts/stats.ts",
     "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {

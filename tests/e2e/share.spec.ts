@@ -84,3 +84,20 @@ test("links appear when the image never finishes loading", async ({ page, isMobi
   await play(page, () => null);
   await expect(page.getByRole("link", { name: "Post on X" })).toBeVisible({ timeout: 8000 });
 });
+
+test("a game counts its start, its finish and the tap on Post on X", async ({ page }) => {
+  await page.addInitScript(() => {
+    const counted: unknown[] = ((window as unknown as { counted: unknown[] }).counted = []);
+    navigator.sendBeacon = (url, body) => counted.push([url, JSON.parse(String(body))]) > 0;
+  });
+  await visit(page, "pk");
+  await play(page, () => null);
+  const post = page.getByRole("link", { name: "Post on X" });
+  await post.evaluate((a) => a.addEventListener("click", (e) => e.preventDefault()));
+  await post.click();
+  expect(await page.evaluate(() => (window as unknown as { counted: unknown[] }).counted)).toEqual([
+    ["/api/count", { event: "start", country: "pk" }],
+    ["/api/count", { event: "finish", country: "pk", score: 0 }],
+    ["/api/count", { event: "x", country: "pk", score: 0 }],
+  ]);
+});

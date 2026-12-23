@@ -5,6 +5,7 @@ import { nameInSentence } from "../shared/countries.ts";
 import { RANKS } from "../shared/ranks.ts";
 import { SITE } from "../shared/site.ts";
 import type { Country } from "../shared/types.ts";
+import { count } from "./api.ts";
 import { h } from "./dom.ts";
 
 const resultUrl = (country: Country, score: number) => `${SITE.url}/${country.code}/${score}`;
@@ -61,9 +62,11 @@ export async function tallCardBlob(country: Country, score: number): Promise<Blo
 /** Fills the share area. The image is drawn up front, because phones only allow sharing straight from a tap. */
 export async function showShare(area: HTMLElement, country: Country, score: number): Promise<void> {
   const name = `${country.name.toLowerCase().replace(/[^\p{L}]+/gu, "-")}-${score}-out-of-10.png`;
-  const post = h("a", { class: "main", href: xPostUrl(country, score), target: "_blank", rel: "noopener" }, "Post on X");
+  const shared = () => count("share", country.code, score);
+  const post = h("a", { class: "main", onclick: () => count("x", country.code, score), href: xPostUrl(country, score), target: "_blank", rel: "noopener" }, "Post on X");
   const copyLink = action("Copy link", async () => {
     await navigator.clipboard.writeText(resultUrl(country, score));
+    shared();
     return "Link copied";
   });
 
@@ -87,16 +90,18 @@ export async function showShare(area: HTMLElement, country: Country, score: numb
     const url = URL.createObjectURL(file);
     h("a", { href: url, download: name }).click();
     setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    shared();
     return "Image saved";
   });
   if (usesMenu) {
     const text = `${shareText(country, score)} ${resultUrl(country, score)}`;
     // Closing the menu rejects with an AbortError, which is fine to ignore.
-    const share = h("button", { class: "main", type: "button", onclick: () => void navigator.share({ files: [file], text }).catch(() => {}) }, "Share");
+    const share = h("button", { class: "main", type: "button", onclick: () => void navigator.share({ files: [file], text }).then(shared).catch(() => {}) }, "Share");
     area.replaceChildren(share, post, h("div", { class: "row" }, save));
   } else {
     const copyImage = action("Copy image", async () => {
       await navigator.clipboard.write([new ClipboardItem({ "image/png": file })]);
+      shared();
       return "Image copied";
     });
     area.replaceChildren(post, h("div", { class: "row" }, save, copyImage, copyLink));

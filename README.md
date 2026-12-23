@@ -40,6 +40,14 @@ Every time, give the real address. It's printed on the cards and used in every s
 VITE_SITE_URL=https://your-address npm run deploy
 ```
 
+## See how it's doing
+
+```
+npm run stats
+```
+
+Shows visits, games and shares per country, and which missing countries people came from. Only daily totals are stored, nothing about visitors. Add `-- --local` for the local copy.
+
 ## Read "This is wrong" reports
 
 ```sh

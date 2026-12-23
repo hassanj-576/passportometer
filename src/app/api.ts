@@ -23,3 +23,12 @@ export async function reportQuestion(questionId: string, typed: string): Promise
     return false;
   }
 }
+
+/** Adds one to an anonymous daily total. "x" is a tap on Post on X, "share" is any other way of sharing. */
+export function count(event: "start" | "finish" | "x" | "share", country: string, score?: number): void {
+  try {
+    navigator.sendBeacon("/api/count", JSON.stringify({ event, country, score }));
+  } catch {
+    // Counting must never get in the way of the game.
+  }
+}

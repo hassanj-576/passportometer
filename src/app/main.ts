@@ -2,7 +2,7 @@ import "./styles.css";
 import { findCountry } from "../shared/countries.ts";
 import { pickGame } from "../shared/picking.ts";
 import type { Country, Question } from "../shared/types.ts";
-import { detectCountry } from "./api.ts";
+import { count, detectCountry } from "./api.ts";
 import { h } from "./dom.ts";
 import { showLanding } from "./screens/landing.ts";
 import { showQuiz } from "./screens/quiz.ts";
@@ -83,12 +83,16 @@ function notice(country: Country, ...content: HTMLElement[]) {
 }
 
 function quiz(country: Country, pool: Question[]) {
+  count("start", country.code);
   const questions = pickGame(pool, loadSeen(country.code));
   go(country, () =>
     showQuiz(root, {
       country,
       questions,
-      onDone: (score) => go(country, () => showVerdict(root, { country, score, onAgain: () => start(country) })),
+      onDone: (score) => {
+        count("finish", country.code, score);
+        go(country, () => showVerdict(root, { country, score, onAgain: () => start(country) }));
+      },
     }),
   );
 }
