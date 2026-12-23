@@ -1,0 +1,112 @@
+In which year did Ghana become independent?|1957||1960|hi e|Ghana|1957
+What was Ghana called under British rule?|Gold Coast|The Gold Coast||hi e|Gold Coast (British colony)|Gold Coast
+Who was the first president?|Kwame Nkrumah|Nkrumah;Osagyefo|Rawlings;Danquah|hi e|Kwame Nkrumah|first (Prime Minister|president)
+On which date is Independence Day?|6 March|March 6;6th March;March 6th|1 July|hi e|Independence Day (Ghana)|6 March
+Which great inland empire had Kumasi as its capital?|Ashanti|Asante;Ashanti Empire;Asante Empire|Dagbon|hi e|Ashanti Empire|Kumasi
+Which queen mother led the war of 1900?|Yaa Asantewaa|Asantewaa;Yaa Asantewa|Amina|hi e|Yaa Asantewaa|led the
+What sacred object did the British demand in 1900?|Golden Stool|The Golden Stool;Stool||hi e|Golden Stool|1900
+Which king founded the Ashanti Empire with Okomfo Anokye?|Osei Tutu|Osei Kofi Tutu;Osei Tutu I|Prempeh|hi m|Osei Kofi Tutu I|Anokye
+Which priest is said to have called the stool from the sky?|Okomfo Anokye|Anokye;Okomfo||hi m|Okomfo Anokye|stool
+Which castle was built by the Portuguese in 1482?|Elmina|Elmina Castle;São Jorge da Mina|Cape Coast|hi m|Elmina Castle|1482
+What was the group of six founding politicians called?|Big Six|The Big Six||hi m|The Big Six (Ghana)|[Bb]ig [Ss]ix
+Which flight lieutenant took power in 1979 and 1981?|Rawlings|Jerry Rawlings;J. J. Rawlings;Jerry John Rawlings;JJ Rawlings|Kufuor|hi m|Jerry Rawlings|1981
+Which Asantehene was exiled to the Seychelles?|Prempeh|Prempeh I|Osei Tutu|hi h|Prempeh I|Seychelles
+What is the capital of Ghana?|Accra||Kumasi|pl e|Accra|capital
+Which city is the Ashanti capital?|Kumasi||Tamale;Accra|pl e|Kumasi|Ashanti
+What huge man-made lake covers much of the east?|Lake Volta|Volta|Bosomtwe|pl e|Lake Volta|artificial~reservoir
+Which dam created that great lake?|Akosombo|Akosombo Dam|Bui|pl m|Akosombo Dam|Volta
+Which park in the north is best for elephants?|Mole|Mole National Park|Kakum|pl m|Mole National Park|elephant
+Which park has a rope walkway through the treetops?|Kakum|Kakum National Park|Mole|pl m|Kakum National Park|canopy
+Which natural lake sits in a meteorite crater?|Bosomtwe|Lake Bosumtwi;Bosumtwi;Lake Bosomtwe|Volta|pl m|Lake Bosumtwi|crater~meteorite
+Which northern city is the capital of the Northern Region?|Tamale||Wa;Bolgatanga|pl m|Tamale, Ghana|Northern Region
+Which port city lies on the Greenwich meridian?|Tema|||pl m|Tema|Greenwich~meridian
+Which twin city partners Sekondi?|Takoradi||Tema|pl m|Sekondi-Takoradi|Takoradi
+Which waterfalls are the highest in the country?|Wli|Wli Falls;Agumatsa;Wli Waterfalls|Boti|pl h|Wli waterfalls|highest
+Which mud-and-stick mosque is one of West Africa's oldest?|Larabanga|Larabanga Mosque||pl h|Larabanga Mosque|oldest
+Which castle town had a "Door of No Return"?|Cape Coast|Cape Coast Castle;Elmina||pl e|Cape Coast Castle|Door of (No|no)
+Which busy market is at the heart of Accra?|Makola|Makola Market|Kejetia|pl m|Makola Market|Accra
+Which Accra square hosts the independence parade?|Black Star|Black Star Square;Independence Square;Independence Arch;Black Star Gate||pl m|Black Star Square|parade
+How many regions does Ghana have?|16|Sixteen|10|pl m|Regions of Ghana|sixteen~16
+Which western neighbour also grows huge amounts of cocoa?|Ivory Coast|Côte d'Ivoire;Cote d'Ivoire|Togo;Burkina Faso|pl e|Ghana|Ivory Coast
+Which village on stilts stands over water in the west?|Nzulezo|Nzulezu||pl h|Nzulezo|stilt
+Which town has sacred crocodiles you can touch?|Paga|Paga Crocodile Pond||pl m|Paga Crocodile Pond|crocodile
+Which hill town above Accra has a botanical garden?|Aburi|Aburi Gardens;Aburi Botanical Gardens||pl m|Aburi Botanical Gardens|garden
+Which river has Black, White and Red branches?|Volta|The Volta|Pra|pl m|Volta River|Black Volta
+What kind of tomb holds Nkrumah in Accra?|Mausoleum|Kwame Nkrumah Mausoleum;Nkrumah Mausoleum;Kwame Nkrumah Memorial Park||pl m|Kwame Nkrumah Mausoleum|Accra
+Which Ashanti town is famous for weaving Kente?|Bonwire||Ntonso|pl h|Bonwire|kente
+Which town near Kumasi is known for Adinkra cloth?|Ntonso||Bonwire|pl h|Ntonso|Adinkra
+What is the football team nicknamed?|Black Stars|The Black Stars|Black Queens|sp e|Ghana national football team|Black Stars
+What is the women's football team nicknamed?|Black Queens|The Black Queens|Black Stars|sp m|Ghana women's national football team|Black Queens
+How far did Ghana go at the 2010 World Cup?|Quarter-finals|Quarter finals;Quarterfinals;Quarter-final;Quarterfinal;Last eight|Semi-finals|sp e|Ghana at the FIFA World Cup|quarter-?final
+Which striker missed the last-minute penalty against Uruguay?|Asamoah Gyan|Gyan;Asamoah|Andre Ayew|sp e|Asamoah Gyan|Uruguay
+Which Chelsea midfielder was called the Bison?|Essien|Michael Essien|Appiah;Muntari|sp e|Michael Essien|Bison
+Which legend was Africa's best footballer three years running from 1991?|Abedi Pele|Abedi;Abedi Ayew|Tony Yeboah|sp e|Abedi Pele|African Footballer of the Year.{0,120}(1991|three)~1991, 1992~three.{0,60}African Footballer
+Which striker hit thunderbolts for Leeds United?|Tony Yeboah|Yeboah;Anthony Yeboah||sp m|Tony Yeboah|(volley|Goal of the)
+Which Kumasi club are the Porcupine Warriors?|Asante Kotoko|Kotoko;Ashanti Kotoko|Hearts of Oak|sp e|Asante Kotoko S.C.|Porcupine
+Which Accra club is Kotoko's great rival?|Hearts of Oak|Accra Hearts of Oak;Hearts|Olympics|sp e|Accra Hearts of Oak S.C.|Kotoko
+How many Africa Cups of Nations has Ghana won?|4|Four|3;5|sp m|Ghana national football team|four
+Which boxer was called the Professor?|Azumah Nelson|Azumah;Nelson|Ike Quartey|sp e|Azumah Nelson|Professor
+Which welterweight champion was nicknamed Bazooka?|Ike Quartey|Quartey;Ike|Azumah Nelson|sp m|Ike Quartey|Bazooka
+Which Accra neighbourhood breeds world boxing champions?|Bukom|Jamestown;Ga Mashie|Osu|sp m|Bukom|box
+Which boxer won Ghana's first Olympic medal, a silver in 1960?|Clement Quartey|Quartey;Ike Quartey Snr||sp h|Clement Quartey|first.{0,80}medal
+Which midfielder joined Arsenal from Atlético in 2020?|Thomas Partey|Partey|Kudus|sp m|Thomas Partey|Arsenal
+Which attacker moved from Ajax to West Ham in 2023?|Kudus|Mohammed Kudus|Partey|sp m|Mohammed Kudus|West Ham
+Which skier was nicknamed the Snow Leopard?|Nkrumah-Acheamp|Kwame Nkrumah-Acheampong;Nkrumah-Acheampong;Acheampong||sp h|Kwame Nkrumah-Acheampong|Snow Leopard
+Which skeleton slider raced for Ghana at the 2018 Winter Olympics?|Akwasi Frimpong|Frimpong||sp h|Akwasi Frimpong|2018 Winter
+Which old board game with seeds is played under trees?|Oware|Mancala;Ware;Owari||sp m|Oware|game
+Which spicy tomato rice does Ghana defend against Nigeria?|Jollof|Jollof rice|Waakye|fo e|Jollof rice|Ghana
+Which pounded cassava and plantain ball is eaten with soup?|Fufu|Fufuo|Banku|fo e|Fufu|Ghana
+Which fermented corn dough is eaten with okro stew or tilapia?|Banku||Kenkey;Fufu|fo e|Banku (dish)|ferment
+Which fermented corn balls come wrapped in husks?|Kenkey|Dokono;Komi|Banku|fo e|Kenkey|husk~wrapped
+Which rice and beans dish is dyed with sorghum leaves?|Waakye|Wakye;Waache|Jollof|fo e|Waakye|sorghum~millet
+Which spicy fried plantain cubes are a street snack?|Kelewele|Kelewele plantain|Red red|fo e|Kelewele|plantain
+Which bean stew with fried plantain has a doubled name?|Red red|Red-red;Redred||fo m|Red red|plantain
+What black pepper sauce goes with kenkey and fish?|Shito||Light soup|fo e|Shito|pepper
+Which bean crop made Ghana famous for chocolate?|Cocoa|Cacao|Coffee|fo e|Cocoa production in Ghana|cocoa
+Who brought cocoa pods from Fernando Po?|Tetteh Quarshie|Quarshie;Tetteh Quashie||fo m|Tetteh Quarshie|cocoa
+Which leafy stew is made with cocoyam leaves?|Kontomire|Kontomire stew;Palaver sauce;Palava sauce;Abom||fo m|Palaver sauce|Ghana
+Which millet and yoghurt drink comes from Fulani herders?|Fura|Burkina;Brukina;Degue;Fura de nunu||fo h|Fura (food)|(nono|milk|yog)
+What clear palm spirit is Ghana's local gin?|Akpeteshie|Apeteshie;Akpeteshi||fo m|Akpeteshie|palm
+Which red hibiscus drink is served cold?|Sobolo|Bissap;Zobo;Soobolo||fo m|Hibiscus tea|sobolo
+What round fried dough balls are sold with porridge?|Bofrot|Boflot;Puff puff;Puff-puff;Bofloat;Botokoto||fo m|Puff-puff|bofrot
+Which frozen-dairy brand is sold from bikes?|Fan Milk|FanMilk;FanYogo;FanIce;Fan Ice||fo m|Fan Milk|Ghana
+Which grilled fish is the partner of banku?|Tilapia|Tilapia fish|Tuna|fo e|Banku (dish)|tilapia
+Which bright woven cloth did Ashanti kings wear?|Kente|Kente cloth|Adinkra;Batakari|cu e|Kente cloth|woven~silk
+What stamped symbols carry proverbs?|Adinkra|Adinkra symbols|Kente|cu e|Adinkra symbols|proverb~symbol
+Which bird symbol looks back to learn from the past?|Sankofa||Gye Nyame|cu m|Sankofa|(back|bird)
+Which adinkra symbol means "except for God"?|Gye Nyame|Gye nyame|Sankofa|cu m|Gye Nyame|God
+Which trickster spider stars in folk tales?|Anansi|Ananse;Kwaku Ananse;Kweku Ananse||cu e|Anansi|spider
+Which guitar-and-brass dance music was born here?|Highlife|Hi-life;High life|Afrobeats|cu e|Highlife|Ghana
+Which music style mixes highlife with rap?|Hiplife|Hip-life;Hip life|Azonto|cu m|Hiplife|hip hop
+Which dance craze with pointing hands swept the world in 2011?|Azonto||Alkayida;Shaku Shaku|cu e|Azonto|dance
+Which rapper won BET Best International Act: Africa in 2012?|Sarkodie|Sark||cu m|Sarkodie (rapper)|BET.{0,60}(Best International|2012)
+Which British-Ghanaian rapper headlined Glastonbury in 2019?|Stormzy||Dave|cu m|Stormzy|Glastonbury
+Which singer hit big with "Kwaku the Traveller"?|Black Sherif|Blacko||cu m|Black Sherif|Kwaku the Traveller
+Which highlife giant led the Tempos?|E. T. Mensah|ET Mensah;Mensah||cu h|E. T. Mensah|Tempos
+Which novelist wrote "The Beautyful Ones Are Not Yet Born"?|Armah|Ayi Kwei Armah||cu h|Ayi Kwei Armah|Beautyful
+Who wrote the play "Anowa" and "Changes"?|Ama Ata Aidoo|Aidoo;Ata Aidoo||cu h|Ama Ata Aidoo|Changes
+Which Ghanaian-American wrote the novel "Homegoing"?|Yaa Gyasi|Gyasi||cu m|Yaa Gyasi|Homegoing
+Which actor born to Ghanaian parents played Luther?|Idris Elba|Elba|John Boyega|cu m|Idris Elba|Ghana
+What odd-shaped creations bury fishermen in giant fish?|Fantasy coffins|Coffins;Coffin;Fantasy coffin;Abebuu adekai||cu m|Fantasy coffin|Ga
+Which viral dancers carry coffins on their shoulders?|Pallbearers|Dancing pallbearers;Dada Awu;Coffin dancers;Pallbearer||cu e|Dancing Pallbearers|Ghana
+Which harvest festival of the Ga people means "hoot at hunger"?|Homowo||Aboakyir;Hogbetsotso|cu m|Homowo|hunger
+Which deer-hunting festival takes place in Winneba?|Aboakyer|Aboakyir||cu h|Aboakyer festival|Winneba
+Which Ghanaian led the United Nations and won a Nobel?|Kofi Annan|Annan|Boutros-Ghali|pe e|Kofi Annan|Secretary-General
+Which engineer founded Ashesi University?|Patrick Awuah|Awuah||pe h|Patrick Awuah Jr.|Ashesi
+Which undercover journalist hides behind beads?|Anas|Anas Aremeyaw Anas||pe m|Anas Aremeyaw Anas|(bead|anonym|face)
+Which 18th-century philosopher from Axim taught in Germany?|Amo|Anton Wilhelm Amo;Anton Amo||pe h|Anton Wilhelm Amo|Axim
+Who was Ghana's first woman pilot, in the 1960s?|Melody Danquah|Danquah;Melody Millicent Danquah||pe h|Melody Millicent Danquah|first
+Which American thinker is buried in Accra?|Du Bois|W. E. B. Du Bois;WEB Du Bois;W.E.B. Du Bois||pe m|W. E. B. Du Bois|(buried|died|tomb).{0,80}(Accra|Ghana)
+What currency do people use?|Cedi|Ghana cedi;Ghanaian cedi;GHS;Cedis|Naira;CFA|ev e|Ghanaian cedi|currency
+What sits in the middle of the flag?|Black star|A black star;Star||ev e|Flag of Ghana|black star
+Which three colours are on the flag: red, gold and ...?|Green||Blue|ev e|Flag of Ghana|green
+Which colour stands for minerals on the flag?|Gold|Yellow|Green|ev m|Flag of Ghana|mineral
+What are shared minibuses called?|Trotro|Tro tro;Tro-tro;Trotros|Danfo|ev e|Tro tro|minibus~share
+What is the most widely spoken local language?|Twi|Akan;Asante Twi|Ga;Ewe|ev e|Languages of Ghana|Akan~Twi
+What day-name does a boy born on Friday get?|Kofi||Kwame;Kwasi|ev m|Akan names|Kofi
+What day-name does a girl born on Sunday get?|Akosua|Esi;Akosuah|Ama;Abena|ev h|Akan names|Akosua
+What do people call a foreigner or white person?|Obroni|Oburoni;Obruni||ev m|Oburoni|foreigner~white
+What do Ghanaians call unstable power cuts?|Dumsor||Load shedding|ev e|Dumsor|power
+What is the handmade smock from the north called?|Batakari|Fugu;Smock|Kente|ev m|Ghanaian smock|fugu~Fugu
+Which animals support the coat of arms?|Eagles|Eagle;Two eagles;Golden eagles;Tawny eagles|Lions|ev m|Coat of arms of Ghana|eagle
+Which dark soap made with plantain ash is called alata samina?|Black soap|African black soap;Soap||ev h|African black soap|alata

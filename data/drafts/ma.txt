@@ -1,0 +1,110 @@
+In which year did Morocco become independent?|1956||1962|hi e|Morocco|1956
+Which European country ran most of Morocco as a protectorate?|France|The French|Spain|hi e|French protectorate in Morocco|French
+Which other European country held the north?|Spain|The Spanish|Portugal|hi m|Spanish protectorate in Morocco|Spanish
+Which king led the country to independence?|Mohammed V|Mohamed V;Mohammed the Fifth|Hassan II|hi m|Mohammed V of Morocco|independence
+Which dynasty has ruled since the 17th century?|Alaouite|Alawite;Alawi;Alaouites;Alaouite dynasty|Saadian|hi m|Alawi dynasty|1631~17th
+Which dynasty founded Marrakesh?|Almoravid|Almoravids|Almohad;Saadian|hi h|Marrakesh|Almoravid
+Which dynasty built the Koutoubia minaret?|Almohad|Almohads|Almoravid|hi h|Kutubiyya Mosque|Almohad
+Who founded the first Moroccan Islamic dynasty in 788?|Idris I|Idris;Moulay Idriss;Idriss;Idriss I||hi h|Idris I of Morocco|788
+Which sultan built a giant palace at Meknes?|Moulay Ismail|Ismail;Mulay Ismail||hi m|Ismail Ibn Sharif|Meknes
+Which Riffian leader beat the Spanish at Annual in 1921?|Abd el-Krim|Abdelkrim;Abd el Krim;Abdelkrim El Khattabi;Abd el-Krim El Khattabi||hi h|Battle of Annual|Krim
+Which 1578 battle killed the king of Portugal?|Three Kings|Battle of the Three Kings;Alcácer Quibir;Ksar el-Kebir;Wadi al-Makhazin;Oued el Makhazeen||hi h|Battle of Alcácer Quibir|Three Kings
+Which ruined Roman city lies near Meknes?|Volubilis|Walili;Oualili|Carthage|hi m|Volubilis|Roman
+Where were 300,000-year-old human fossils found?|Jebel Irhoud|Irhoud;Jebel Ighoud||hi h|Jebel Irhoud|300,000
+Which Marrakesh tombs were walled up and rediscovered in 1917?|Saadian Tombs|Saadian;The Saadian Tombs||hi h|Saadian Tombs|1917
+Which city gave its name to a 1942 Humphrey Bogart film?|Casablanca||Tangier|hi e|Casablanca (film)|Bogart
+What is the capital of Morocco?|Rabat||Casablanca;Marrakesh|pl e|Rabat|capital
+What is the largest city?|Casablanca|Casa;Dar el Beida|Rabat|pl e|Casablanca|largest city
+Which city is called the Red City?|Marrakesh|Marrakech|Fez|pl e|Marrakesh|Red City~red
+Which city has the world's largest car-free medina?|Fez|Fes;Fès|Marrakesh|pl e|Fes el Bali|car-free
+Which mountain town is painted blue?|Chefchaouen|Chaouen;Chefchaouene|Asilah|pl e|Chefchaouen|blue
+Which busy square in Marrakesh has storytellers and food stalls?|Jemaa el-Fnaa|Jemaa el Fna;Djemaa el Fna;Jamaa el Fna;Jemaa el Fnaa;Jemaa el-Fna||pl e|Jemaa el-Fnaa|Marrakesh
+What is North Africa's highest mountain?|Toubkal|Mount Toubkal;Jebel Toubkal||pl e|Toubkal|highest
+Which mountain range runs through the middle?|Atlas|Atlas Mountains;The Atlas;High Atlas|Rif|pl e|Atlas Mountains|Morocco
+Which mountains run along the northern coast?|Rif|The Rif;Rif Mountains|Atlas|pl m|Rif|northern
+Which strait separates Morocco from Spain?|Gibraltar|Strait of Gibraltar;Straits of Gibraltar||pl e|Strait of Gibraltar|Morocco
+Which port city faces Spain across the strait?|Tangier|Tanger;Tanja|Agadir|pl e|Tangier|Strait of Gibraltar
+Which mosque by the ocean has a giant minaret?|Hassan II|Hassan II Mosque|Koutoubia|pl e|Hassan II Mosque|minaret
+Which mudbrick village appears in "Gladiator" and "Game of Thrones"?|Ait Benhaddou|Aït Benhaddou;Ait Ben Haddou;Ait-Ben-Haddou||pl m|Aït Benhaddou|Game of Thrones
+Which city is the gateway to the desert and a film studio hub?|Ouarzazate|Warzazat|Errachidia|pl m|Ouarzazate|film
+Which huge dunes rise near Merzouga?|Erg Chebbi|Chebbi|Erg Chigaga|pl m|Erg Chebbi|dunes
+Which Atlantic beach city was rebuilt after a 1960 earthquake?|Agadir||Essaouira|pl m|Agadir|1960
+Which windy walled port was called Mogador?|Essaouira|Es Saouira|El Jadida|pl m|Essaouira|Mogador
+Which fourth imperial city joins Fez, Marrakesh and Rabat?|Meknes|Meknès|Tangier|pl m|Meknes|imperial
+Which Swiss-looking ski town lies in the Middle Atlas?|Ifrane|||pl m|Ifrane|(Alpine|Swiss|ski)
+Which gorge near Tinghir has towering rock walls?|Todgha|Todra;Todra Gorge;Toudgha;Todgha Gorge|Dades|pl h|Todgha Gorge|canyon~gorge
+Which valley is famous for roses?|Dades|Valley of Roses;Kalaat M'Gouna;Kelaat M'Gouna;Dadès;M'Gouna||pl h|Kalaat M'Gouna|rose
+Which garden did Yves Saint Laurent restore?|Majorelle|Majorelle Garden;Jardin Majorelle||pl m|Majorelle Garden|Berg.{0,120}(bought|purchas|restor)~(bought|purchas|restor).{0,120}Berg~acquired
+Which university in Fez dates from 859?|Al Quaraouiyine|Al-Qarawiyyin;Al Karaouine;Karaouine;Qarawiyyin;Al-Karaouine;Quaraouiyine||pl m|University of al-Qarawiyyin|859
+Which smelly, colourful pits in Fez dye leather?|Tanneries|Tannery;Chouara;Chouara Tannery||pl m|Chouara Tannery|leather
+Which Portuguese-built city has a flooded cistern?|El Jadida|Mazagan|Essaouira|pl h|El Jadida|Portuguese
+Which unfinished minaret stands in the capital?|Hassan Tower|The Hassan Tower;Tour Hassan||pl m|Hassan Tower|Rabat
+Which high-speed train links Tangier and Casablanca?|Al Boraq|Boraq;Al-Boraq;LGV||pl m|Al Boraq|Tangier
+Which town near Tetouan hosts an arts festival of murals?|Asilah|Assilah|Larache|pl h|Asilah|mural
+Which white city has a UNESCO medina with Andalusian roots?|Tetouan|Tétouan|Fez|pl h|Tétouan|Andalus
+How far did the football team go at the 2022 World Cup?|Semi-finals|Semi final;Semifinal;Fourth;4th;Semis;Semi-final;Semifinals|Final;Quarter-finals|sp e|Morocco at the FIFA World Cup|semi-?final
+What is the football team nicknamed?|Atlas Lions|Lions of the Atlas;The Atlas Lions;Lions|Eagles|sp e|Morocco national football team|Atlas Lions
+Which PSG full-back chipped a cheeky penalty against Spain?|Hakimi|Achraf Hakimi;Achraf|Mazraoui|sp e|Achraf Hakimi|(panenka|penalt).{0,200}~Spain.{0,200}penalt
+Which goalkeeper known as Bono starred in 2022?|Bounou|Yassine Bounou;Bono;Yassine|Munir|sp e|Yassine Bounou|Bono
+Who scored the header that beat Portugal in 2022?|En-Nesyri|Youssef En-Nesyri;En Nesyri;Nesyri|Ziyech|sp m|Youssef En-Nesyri|Portugal
+Which winger left Ajax for Chelsea in 2020?|Ziyech|Hakim Ziyech|Boufal|sp m|Hakim Ziyech|Chelsea
+Which coach led the 2022 semi-finalists?|Regragui|Walid Regragui|Halilhodžić|sp m|Walid Regragui|2022 (FIFA )?World Cup
+Which runner won 1500m and 5000m gold in Athens?|El Guerrouj|Hicham El Guerrouj;Guerrouj;Hicham|Aouita|sp e|Hicham El Guerrouj|2004
+Which hurdler was the first Arab woman Olympic champion?|El Moutawakel|Nawal El Moutawakel;Moutawakel;Nawal||sp m|Nawal El Moutawakel|first
+Which runner won 5000m gold in Los Angeles in 1984?|Aouita|Saïd Aouita;Said Aouita|El Guerrouj|sp m|Saïd Aouita|1984
+Who won steeplechase gold in Tokyo and Paris?|El Bakkali|Soufiane El Bakkali;Bakkali||sp m|Soufiane El Bakkali|(Tokyo|2020).{0,200}gold~gold.{0,200}(Tokyo|2020)
+Which Casablanca club plays in green?|Raja|Raja Casablanca;Raja CA|Wydad|sp e|Raja CA|green
+Which Casablanca club plays in red?|Wydad|Wydad Casablanca;Wydad AC;WAC|Raja|sp e|Wydad AC|\bred\b
+Which gruelling Sahara foot race lasts a week?|Marathon Sables|Marathon des Sables;Des Sables||sp m|Marathon des Sables|Sahara
+Which French striker born in Casablanca scored 13 World Cup goals?|Just Fontaine|Fontaine||sp h|Just Fontaine|13 goals~thirteen goals
+Which world tournament will Morocco co-host in 2030?|World Cup|The World Cup;FIFA World Cup;Football World Cup|Olympics|sp e|2030 FIFA World Cup|Morocco.{0,120}(host|Portugal)
+What clay-pot stew is named after its cone-lidded dish?|Tagine|Tajine|Couscous|fo e|Tajine|pot
+Which steamed semolina is eaten on Fridays?|Couscous|Kuskus;Seksu;Ksksou||fo e|Couscous|Friday~semolina
+Which sweet green drink is poured from high up?|Mint tea|Tea;Atay;Moroccan mint tea|Coffee|fo e|Maghrebi mint tea|mint
+Which soup breaks the fast in Ramadan?|Harira||Bissara|fo e|Harira|Ramadan
+Which flaky pie mixes pigeon or chicken with almonds and sugar?|Pastilla|Bastilla;B'stilla;Bisteeya;Bstila|Briouat|fo e|Pastilla|pigeon~squab
+Which hard-to-crack nut's oil is eaten and put on hair?|Argan|Argan oil||fo e|Argan oil|Morocco
+Which layered square flatbread is a breakfast treat?|Msemen|Msemmen;Rghaif||fo m|M'semen|flatbread~square
+Which spongy pancake has a thousand holes?|Baghrir|Beghrir||fo m|Baghrir|holes
+Which spice mix's name means "head of the shop"?|Ras el hanout|Ras el-hanout;Ras al hanout||fo m|Ras el hanout|head of the shop
+Which sesame and honey flower cookie is made for Ramadan?|Chebakia|Shebakia;Chebakiya;Griouech||fo m|Shebakia|sesame
+Which spicy red pepper paste sits on the table?|Harissa||Zaalouk|fo m|Harissa|Morocc
+Which cooked aubergine and tomato salad is a starter?|Zaalouk|Zaalouk salad|Taktouka|fo m|Zaalouk|eggplant~aubergine
+Which almond and argan spread is called Berber Nutella?|Amlou||Tahini|fo h|Amlou|almond
+Which fava bean soup warms winter mornings?|Bissara|Bessara;Baissara|Harira|fo h|Bissara|fava
+What green herb marinade goes on grilled fish?|Chermoula|Charmoula||fo m|Chermoula|fish
+Which salt-cured citrus goes into chicken stews?|Lemon|Preserved lemon;Lemons;Preserved lemons|Orange|fo e|Preserved lemon|Morocc
+Which molluscs are sold in steaming street broth?|Snails|Snail;Ghlal;Babbouche||fo m|Moroccan cuisine|snail
+Which small canned fish makes Morocco the top exporter?|Sardines|Sardine|Tuna|fo m|Sardines as food|Morocc
+Which purple-red spice thread comes from Taliouine?|Saffron||Paprika|fo m|Taliouine|saffron
+Which slow music brotherhood uses iron castanets?|Gnawa|Gnaoua;Gnawa music||cu m|Gnawa music|castanet~krakeb~qraqeb
+Which 1970s group were called the Rolling Stones of Africa?|Nass El Ghiwane|Nass el-Ghiwane;Ghiwane||cu h|Nass El Ghiwane|Rolling Stones
+Who sang the hit "Lm3allem"?|Saad Lamjarred|Lamjarred||cu m|Saad Lamjarred|Lm3allem
+Which Casablanca rapper sings with "Grande" in his name?|ElGrandeToto|Toto;El Grande Toto;Taha Fahssi;Grande Toto||cu m|ElGrandeToto|rapper
+What hooded robe do both men and women wear?|Djellaba|Jellaba;Jillaba;Djellabah|Kaftan|cu e|Djellaba|hood
+Which elegant belted gown do brides wear?|Takchita|Kaftan;Caftan;Takshita|Djellaba|cu m|Takchita|gown~garment~dress
+Which red felt hat takes its name from a city?|Fez|Tarboosh;Fes;Tarbouche|Turban|cu e|Fez (hat)|Fez
+What is the geometric tile mosaic called?|Zellij|Zellige;Zelij|Tadelakt|cu m|Zellij|tile
+What is a traditional house with an inner garden called?|Riad|Riyad;Ryad|Kasbah|cu e|Riad (architecture)|garden~courtyard
+Which horseback show ends in a volley of gunfire?|Fantasia|Tbourida;Tabourida||cu m|Fantasia (performance)|(gunpowder|fire|rifle|musket)
+Which author won the Goncourt with "The Sacred Night"?|Ben Jelloun|Tahar Ben Jelloun;Tahar Benjelloun;Benjelloun||cu m|Tahar Ben Jelloun|Goncourt
+Who wrote the raw memoir "For Bread Alone"?|Choukri|Mohamed Choukri;Mohammed Choukri||cu h|Mohamed Choukri|For Bread Alone
+Which Rabat-born author wrote "Lullaby"?|Leïla Slimani|Leila Slimani;Slimani||cu h|Leïla Slimani|Goncourt~Lullaby~Chanson douce
+Which music festival brings world stars to Rabat?|Mawazine|||cu m|Mawazine|Rabat
+Which comedian from Casablanca made France laugh with "Chouchou"?|Gad Elmaleh|Elmaleh;Gad|Jamel Debbouze|cu m|Gad Elmaleh|Chouchou
+Who was the 14th-century traveller from Tangier?|Ibn Battuta|Battuta;Ibn Batuta;Ibn Battouta|Ibn Khaldun|pe e|Ibn Battuta|Tangier
+Which woman founded the university mosque in Fez?|Fatima al-Fihri|Fatima al Fihri;Fatima el-Fihria;Fatima;Al-Fihri||pe m|Fatima al-Fihri|found
+Which geographer drew a famous map for King Roger?|Al-Idrisi|Al Idrisi;Idrisi;Muhammad al-Idrisi|Ibn Battuta|pe h|Muhammad al-Idrisi|Roger
+Which feminist sociologist wrote "Beyond the Veil"?|Mernissi|Fatema Mernissi;Fatima Mernissi||pe h|Fatema Mernissi|Beyond the Veil
+What currency do people use?|Dirham|Moroccan dirham;MAD;Dirhams|Dinar|ev e|Moroccan dirham|currency
+What shape is on the flag?|Star|A star;Green star;Pentagram;Five-pointed star|Crescent|ev e|Flag of Morocco|pentagram~five-pointed
+What colour is most of the flag?|Red||Green|ev e|Flag of Morocco|red
+What is the everyday Arabic dialect called?|Darija|Moroccan Arabic;Moroccan Darija||ev e|Moroccan Arabic|Darija
+Which Amazigh language became official in 2011?|Tamazight|Berber;Amazigh;Tamazigh|French|ev m|Languages of Morocco|2011
+What is the Berber alphabet called?|Tifinagh|Tifinaɣ||ev h|Tifinagh|Berber
+What is an old walled city quarter called?|Medina|The medina|Kasbah|ev e|Medina quarter|walled
+What is a covered market called?|Souk|Souq;The souk|Medina|ev e|Souq|market
+What plant dye decorates hands at weddings?|Henna|Mehndi|Kohl|ev e|Henna|Morocco
+Which monkey lives in the cedar forests?|Barbary|Barbary macaque;Barbary ape;Macaque;Magot||ev m|Barbary macaque|Atlas
+Which trees do climbing goats love?|Argan|Argan tree;Argan trees|Olive|ev e|Argan|goat
+What is the national motto's first word before "the Homeland, the King"?|God|Allah||ev m|Morocco|God, (Country|Homeland|the)

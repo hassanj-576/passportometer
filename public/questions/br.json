@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "br-001",
+    "text": "Which European country ruled Brazil?",
+    "answer": "Portugal",
+    "accept": [
+      "The Portuguese"
+    ],
+    "reject": [
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colonial_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-002",
+    "text": "In which year did Brazil declare independence?",
+    "answer": "1822",
+    "accept": [],
+    "reject": [
+      "1889"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Independence_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-003",
+    "text": "Which navigator reached Brazil in 1500?",
+    "answer": "Cabral",
+    "accept": [
+      "Pedro Álvares Cabral",
+      "Pedro Alvares Cabral",
+      "Pedro Cabral"
+    ],
+    "reject": [
+      "Columbus",
+      "Vasco da Gama"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+    "checked": true
+  },
+  {
+    "id": "br-004",
+    "text": "Who was the first emperor?",
+    "answer": "Pedro I",
+    "accept": [
+      "Dom Pedro I",
+      "Dom Pedro",
+      "Pedro"
+    ],
+    "reject": [
+      "Pedro II"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pedro_I_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-005",
+    "text": "Which princess signed the law ending slavery?",
+    "answer": "Isabel",
+    "accept": [
+      "Princess Isabel",
+      "Princesa Isabel"
+    ],
+    "reject": [
+      "Leopoldina"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isabel%2C_Princess_Imperial_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-006",
+    "text": "Which rebel dentist was hanged in 1792?",
+    "answer": "Tiradentes",
+    "accept": [
+      "Joaquim José da Silva Xavier"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tiradentes",
+    "checked": true
+  },
+  {
+    "id": "br-007",
+    "text": "Which president built a new capital in the 1950s?",
+    "answer": "Kubitschek",
+    "accept": [
+      "Juscelino Kubitschek",
+      "JK",
+      "Juscelino"
+    ],
+    "reject": [
+      "Vargas"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juscelino_Kubitschek",
+    "checked": true
+  },
+  {
+    "id": "br-008",
+    "text": "Which runaway slave settlement did Zumbi lead?",
+    "answer": "Palmares",
+    "accept": [
+      "Quilombo dos Palmares"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zumbi",
+    "checked": true
+  },
+  {
+    "id": "br-009",
+    "text": "Which red-wood tree gave the country its name?",
+    "answer": "Brazilwood",
+    "accept": [
+      "Pau-brasil",
+      "Pau brasil",
+      "Brazil wood"
+    ],
+    "reject": [
+      "Mahogany"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paubrasilia",
+    "checked": true
+  },
+  {
+    "id": "br-010",
+    "text": "What was the first capital, until 1763?",
+    "answer": "Salvador",
+    "accept": [
+      "Salvador da Bahia",
+      "Bahia"
+    ],
+    "reject": [
+      "Rio de Janeiro"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salvador%2C_Bahia",
+    "checked": true
+  },
+  {
+    "id": "br-011",
+    "text": "What is the capital of Brazil?",
+    "answer": "Brasília",
+    "accept": [
+      "Brasilia"
+    ],
+    "reject": [
+      "Rio de Janeiro",
+      "São Paulo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+    "checked": true
+  },
+  {
+    "id": "br-012",
+    "text": "What is the biggest city?",
+    "answer": "São Paulo",
+    "accept": [
+      "Sao Paulo",
+      "SP"
+    ],
+    "reject": [
+      "Rio de Janeiro"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "checked": true
+  },
+  {
+    "id": "br-013",
+    "text": "Which statue stands on Corcovado mountain?",
+    "answer": "Christ",
+    "accept": [
+      "Christ the Redeemer",
+      "Cristo Redentor",
+      "Cristo",
+      "Jesus"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+    "checked": true
+  },
+  {
+    "id": "br-014",
+    "text": "Which Rio beach has a wave-pattern pavement?",
+    "answer": "Copacabana",
+    "accept": [],
+    "reject": [
+      "Ipanema"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Copacabana%2C_Rio_de_Janeiro",
+    "checked": true
+  },
+  {
+    "id": "br-015",
+    "text": "Which Rio beach had a girl in a famous song?",
+    "answer": "Ipanema",
+    "accept": [],
+    "reject": [
+      "Copacabana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ipanema",
+    "checked": true
+  },
+  {
+    "id": "br-016",
+    "text": "Which rounded rock is reached by cable car?",
+    "answer": "Sugarloaf",
+    "accept": [
+      "Sugarloaf Mountain",
+      "Pão de Açúcar",
+      "Pao de Acucar",
+      "Sugar Loaf"
+    ],
+    "reject": [
+      "Corcovado"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain",
+    "checked": true
+  },
+  {
+    "id": "br-017",
+    "text": "Which rainforest covers the north?",
+    "answer": "Amazon",
+    "accept": [
+      "The Amazon",
+      "Amazônia",
+      "Amazon rainforest"
+    ],
+    "reject": [
+      "Atlantic Forest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "checked": true
+  },
+  {
+    "id": "br-018",
+    "text": "Which waterfalls are shared with Argentina?",
+    "answer": "Iguaçu",
+    "accept": [
+      "Iguazu",
+      "Iguacu",
+      "Iguassu",
+      "Iguazu Falls",
+      "Iguaçu Falls"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+    "checked": true
+  },
+  {
+    "id": "br-019",
+    "text": "Which huge wetland is full of jaguars?",
+    "answer": "Pantanal",
+    "accept": [
+      "The Pantanal"
+    ],
+    "reject": [
+      "Amazon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pantanal",
+    "checked": true
+  },
+  {
+    "id": "br-020",
+    "text": "Which river city has an opera house in the jungle?",
+    "answer": "Manaus",
+    "accept": [],
+    "reject": [
+      "Belém"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amazon_Theatre",
+    "checked": true
+  },
+  {
+    "id": "br-021",
+    "text": "Which inland state is proud of its cheese bread?",
+    "answer": "Minas Gerais",
+    "accept": [
+      "Minas"
+    ],
+    "reject": [
+      "Goiás"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
+    "checked": true
+  },
+  {
+    "id": "br-022",
+    "text": "Which city is the heart of Afro-Brazilian culture?",
+    "answer": "Salvador",
+    "accept": [
+      "Salvador da Bahia"
+    ],
+    "reject": [
+      "Recife"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salvador%2C_Bahia",
+    "checked": true
+  },
+  {
+    "id": "br-023",
+    "text": "Which southern state is home of the gauchos?",
+    "answer": "Rio Grande",
+    "accept": [
+      "Rio Grande do Sul",
+      "RS"
+    ],
+    "reject": [
+      "Paraná"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rio_Grande_do_Sul",
+    "checked": true
+  },
+  {
+    "id": "br-024",
+    "text": "Which island archipelago is a paradise for spinner dolphins?",
+    "answer": "Noronha",
+    "accept": [
+      "Fernando de Noronha"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fernando_de_Noronha",
+    "checked": true
+  },
+  {
+    "id": "br-025",
+    "text": "Which dam on the Paraná was once the world's biggest power plant?",
+    "answer": "Itaipu",
+    "accept": [
+      "Itaipú"
+    ],
+    "reject": [
+      "Belo Monte"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+    "checked": true
+  },
+  {
+    "id": "br-026",
+    "text": "Which dunes in Maranhão fill with blue lagoons?",
+    "answer": "Lençóis",
+    "accept": [
+      "Lençóis Maranhenses",
+      "Lencois Maranhenses",
+      "Lencois"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+    "checked": true
+  },
+  {
+    "id": "br-027",
+    "text": "Which architect designed the capital's landmarks?",
+    "answer": "Niemeyer",
+    "accept": [
+      "Oscar Niemeyer"
+    ],
+    "reject": [
+      "Lúcio Costa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oscar_Niemeyer",
+    "checked": true
+  },
+  {
+    "id": "br-028",
+    "text": "Which southern city pioneered bus rapid transit?",
+    "answer": "Curitiba",
+    "accept": [],
+    "reject": [
+      "Porto Alegre"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Curitiba",
+    "checked": true
+  },
+  {
+    "id": "br-029",
+    "text": "Which gold-rush town has baroque churches?",
+    "answer": "Ouro Preto",
+    "accept": [],
+    "reject": [
+      "Paraty"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ouro_Preto",
+    "checked": true
+  },
+  {
+    "id": "br-030",
+    "text": "Which German-founded city holds an Oktoberfest?",
+    "answer": "Blumenau",
+    "accept": [],
+    "reject": [
+      "Joinville"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oktoberfest_of_Blumenau",
+    "checked": true
+  },
+  {
+    "id": "br-031",
+    "text": "How many states does Brazil have?",
+    "answer": "26",
+    "accept": [
+      "Twenty-six",
+      "Twenty six"
+    ],
+    "reject": [
+      "27"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-032",
+    "text": "Which city has a colourful tiled staircase made by Selarón?",
+    "answer": "Rio de Janeiro",
+    "accept": [
+      "Rio"
+    ],
+    "reject": [
+      "Salvador"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Escadaria_Selar%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "br-033",
+    "text": "What are hillside slums called?",
+    "answer": "Favelas",
+    "accept": [
+      "Favela"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Favela",
+    "checked": true
+  },
+  {
+    "id": "br-034",
+    "text": "Which big avenue is São Paulo's business heart?",
+    "answer": "Paulista",
+    "accept": [
+      "Avenida Paulista",
+      "Paulista Avenue"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paulista_Avenue",
+    "checked": true
+  },
+  {
+    "id": "br-035",
+    "text": "Which northern neighbour is part of France?",
+    "answer": "French Guiana",
+    "accept": [
+      "Guiana",
+      "Guyane"
+    ],
+    "reject": [
+      "Suriname"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/French_Guiana",
+    "checked": true
+  },
+  {
+    "id": "br-036",
+    "text": "Who won three World Cups and scored over 1,000 goals?",
+    "answer": "Pelé",
+    "accept": [
+      "Pele",
+      "Edson Arantes do Nascimento"
+    ],
+    "reject": [
+      "Garrincha",
+      "Ronaldo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "br-037",
+    "text": "How many men's World Cups has Brazil won?",
+    "answer": "5",
+    "accept": [
+      "Five",
+      "Penta"
+    ],
+    "reject": [
+      "4",
+      "6"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "br-038",
+    "text": "What is the team nicknamed?",
+    "answer": "Seleção",
+    "accept": [
+      "Selecao",
+      "Canarinho",
+      "Canarinha",
+      "A Seleção"
+    ],
+    "reject": [
+      "Albiceleste"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "br-039",
+    "text": "Which country beat Brazil 7-1 in 2014?",
+    "answer": "Germany",
+    "accept": [
+      "The Germans"
+    ],
+    "reject": [
+      "Argentina",
+      "Netherlands"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+    "checked": true
+  },
+  {
+    "id": "br-040",
+    "text": "Which striker scored twice in the 2002 final?",
+    "answer": "Ronaldo",
+    "accept": [
+      "Ronaldo Nazário",
+      "Ronaldo Nazario",
+      "O Fenômeno"
+    ],
+    "reject": [
+      "Rivaldo",
+      "Ronaldinho"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+    "checked": true
+  },
+  {
+    "id": "br-041",
+    "text": "Which grinning star won the 2005 Ballon d'Or?",
+    "answer": "Ronaldinho",
+    "accept": [
+      "Ronaldinho Gaúcho"
+    ],
+    "reject": [
+      "Kaká",
+      "Ronaldo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ronaldinho",
+    "checked": true
+  },
+  {
+    "id": "br-042",
+    "text": "Which bent-legged winger dazzled in 1958 and 1962?",
+    "answer": "Garrincha",
+    "accept": [
+      "Mané Garrincha"
+    ],
+    "reject": [
+      "Pelé"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Garrincha",
+    "checked": true
+  },
+  {
+    "id": "br-043",
+    "text": "Which forward has more Brazil goals than Pelé?",
+    "answer": "Neymar",
+    "accept": [
+      "Neymar Jr",
+      "Neymar Júnior"
+    ],
+    "reject": [
+      "Ronaldo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Neymar",
+    "checked": true
+  },
+  {
+    "id": "br-044",
+    "text": "Which woman footballer has 17 World Cup goals?",
+    "answer": "Marta",
+    "accept": [
+      "Marta Vieira da Silva"
+    ],
+    "reject": [
+      "Formiga",
+      "Cristiane"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
+    "checked": true
+  },
+  {
+    "id": "br-045",
+    "text": "Which midfielder won the 2007 Ballon d'Or?",
+    "answer": "Kaká",
+    "accept": [
+      "Kaka"
+    ],
+    "reject": [
+      "Ronaldinho"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "br-046",
+    "text": "Which doctor and captain led the 1982 team?",
+    "answer": "Sócrates",
+    "accept": [
+      "Socrates",
+      "Doctor Socrates"
+    ],
+    "reject": [
+      "Zico"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%B3crates",
+    "checked": true
+  },
+  {
+    "id": "br-047",
+    "text": "Which racing legend died at Imola in 1994?",
+    "answer": "Ayrton Senna",
+    "accept": [
+      "Senna",
+      "Ayrton"
+    ],
+    "reject": [
+      "Piquet",
+      "Fittipaldi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+    "checked": true
+  },
+  {
+    "id": "br-048",
+    "text": "Which three-time F1 champion won in 1981, 1983 and 1987?",
+    "answer": "Piquet",
+    "accept": [
+      "Nelson Piquet"
+    ],
+    "reject": [
+      "Senna",
+      "Fittipaldi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Piquet",
+    "checked": true
+  },
+  {
+    "id": "br-049",
+    "text": "Who was Brazil's first Formula One world champion?",
+    "answer": "Fittipaldi",
+    "accept": [
+      "Emerson Fittipaldi",
+      "Emerson"
+    ],
+    "reject": [
+      "Senna"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emerson_Fittipaldi",
+    "checked": true
+  },
+  {
+    "id": "br-050",
+    "text": "Which tennis player won the French Open three times?",
+    "answer": "Kuerten",
+    "accept": [
+      "Gustavo Kuerten",
+      "Guga"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gustavo_Kuerten",
+    "checked": true
+  },
+  {
+    "id": "br-051",
+    "text": "Which stadium hosted the 1950 and 2014 World Cup finals?",
+    "answer": "Maracanã",
+    "accept": [
+      "Maracana"
+    ],
+    "reject": [
+      "Morumbi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium",
+    "checked": true
+  },
+  {
+    "id": "br-052",
+    "text": "Which country broke Brazilian hearts there in 1950?",
+    "answer": "Uruguay",
+    "accept": [],
+    "reject": [
+      "Argentina"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
+    "checked": true
+  },
+  {
+    "id": "br-053",
+    "text": "Which martial art did the Gracie family develop?",
+    "answer": "Jiu-jitsu",
+    "accept": [
+      "Brazilian jiu-jitsu",
+      "Jiu jitsu",
+      "BJJ"
+    ],
+    "reject": [
+      "Capoeira",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu",
+    "checked": true
+  },
+  {
+    "id": "br-054",
+    "text": "Which gymnast won floor gold in Paris 2024?",
+    "answer": "Rebeca Andrade",
+    "accept": [
+      "Rebeca",
+      "Andrade"
+    ],
+    "reject": [
+      "Daiane"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rebeca_Andrade",
+    "checked": true
+  },
+  {
+    "id": "br-055",
+    "text": "Which teenage skateboarder won Olympic silver in 2021?",
+    "answer": "Rayssa Leal",
+    "accept": [
+      "Rayssa",
+      "Leal",
+      "Fadinha"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rayssa_Leal",
+    "checked": true
+  },
+  {
+    "id": "br-056",
+    "text": "Which surfer from Maresias won three world titles?",
+    "answer": "Gabriel Medina",
+    "accept": [
+      "Medina"
+    ],
+    "reject": [
+      "Ítalo Ferreira"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gabriel_Medina",
+    "checked": true
+  },
+  {
+    "id": "br-057",
+    "text": "Which UFC middleweight king was called the Spider?",
+    "answer": "Anderson Silva",
+    "accept": [
+      "Silva"
+    ],
+    "reject": [
+      "Wanderlei Silva"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anderson_Silva",
+    "checked": true
+  },
+  {
+    "id": "br-058",
+    "text": "Which Rio club wears red and black?",
+    "answer": "Flamengo",
+    "accept": [
+      "Mengão"
+    ],
+    "reject": [
+      "Fluminense",
+      "Vasco",
+      "Botafogo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/CR_Flamengo",
+    "checked": true
+  },
+  {
+    "id": "br-059",
+    "text": "Which coastal club did Pelé play for?",
+    "answer": "Santos",
+    "accept": [
+      "Santos FC"
+    ],
+    "reject": [
+      "Corinthians",
+      "Palmeiras"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Santos_FC",
+    "checked": true
+  },
+  {
+    "id": "br-060",
+    "text": "What five-a-side indoor football is loved here?",
+    "answer": "Futsal",
+    "accept": [
+      "Futebol de salão"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Futsal",
+    "checked": true
+  },
+  {
+    "id": "br-061",
+    "text": "Which black bean and pork stew is the national dish?",
+    "answer": "Feijoada",
+    "accept": [],
+    "reject": [
+      "Moqueca"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)",
+    "checked": true
+  },
+  {
+    "id": "br-062",
+    "text": "Which little cheese bread balls are breakfast heaven?",
+    "answer": "Pão de queijo",
+    "accept": [
+      "Pao de queijo"
+    ],
+    "reject": [
+      "Coxinha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
+    "checked": true
+  },
+  {
+    "id": "br-063",
+    "text": "Which cocktail mixes cachaça, lime and sugar?",
+    "answer": "Caipirinha",
+    "accept": [],
+    "reject": [
+      "Mojito"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caipirinha",
+    "checked": true
+  },
+  {
+    "id": "br-064",
+    "text": "Which sugarcane spirit is in that cocktail?",
+    "answer": "Cachaça",
+    "accept": [
+      "Cachaca",
+      "Pinga"
+    ],
+    "reject": [
+      "Rum"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cacha%C3%A7a",
+    "checked": true
+  },
+  {
+    "id": "br-065",
+    "text": "Which chocolate balls appear at every birthday?",
+    "answer": "Brigadeiro",
+    "accept": [
+      "Brigadeiros"
+    ],
+    "reject": [
+      "Beijinho"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brigadeiro",
+    "checked": true
+  },
+  {
+    "id": "br-066",
+    "text": "Which teardrop-shaped fried snack has chicken inside?",
+    "answer": "Coxinha",
+    "accept": [
+      "Coxinhas"
+    ],
+    "reject": [
+      "Pastel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coxinha",
+    "checked": true
+  },
+  {
+    "id": "br-067",
+    "text": "Which purple Amazon berry is eaten in bowls?",
+    "answer": "Açaí",
+    "accept": [
+      "Acai"
+    ],
+    "reject": [
+      "Guaraná"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/A%C3%A7ai_bowl",
+    "checked": true
+  },
+  {
+    "id": "br-068",
+    "text": "Which barbecue is served on long skewers?",
+    "answer": "Churrasco",
+    "accept": [],
+    "reject": [
+      "Feijoada"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Churrasco",
+    "checked": true
+  },
+  {
+    "id": "br-069",
+    "text": "Which prime beef cut has a cap of fat?",
+    "answer": "Picanha",
+    "accept": [],
+    "reject": [
+      "Fraldinha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Picanha",
+    "checked": true
+  },
+  {
+    "id": "br-070",
+    "text": "Which caffeine-rich Amazon seed flavours a famous soda?",
+    "answer": "Guaraná",
+    "accept": [
+      "Guarana"
+    ],
+    "reject": [
+      "Açaí"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guaran%C3%A1_Antarctica",
+    "checked": true
+  },
+  {
+    "id": "br-071",
+    "text": "Which coconut milk fish stew comes from Bahia and Espírito Santo?",
+    "answer": "Moqueca",
+    "accept": [],
+    "reject": [
+      "Vatapá"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moqueca",
+    "checked": true
+  },
+  {
+    "id": "br-072",
+    "text": "Which bean fritter is fried in palm oil in Bahia?",
+    "answer": "Acarajé",
+    "accept": [
+      "Acaraje"
+    ],
+    "reject": [
+      "Coxinha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Acaraj%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "br-073",
+    "text": "Which toasted cassava flour is sprinkled on everything?",
+    "answer": "Farofa",
+    "accept": [
+      "Farinha"
+    ],
+    "reject": [
+      "Tapioca"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Farofa",
+    "checked": true
+  },
+  {
+    "id": "br-074",
+    "text": "Which starch makes chewy white pancakes in the northeast?",
+    "answer": "Tapioca",
+    "accept": [
+      "Cassava",
+      "Manioc"
+    ],
+    "reject": [
+      "Farofa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tapioca",
+    "checked": true
+  },
+  {
+    "id": "br-075",
+    "text": "Which thin, deep-fried filled pastry is sold at markets?",
+    "answer": "Pastel",
+    "accept": [
+      "Pastéis"
+    ],
+    "reject": [
+      "Coxinha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pastel_(food)",
+    "checked": true
+  },
+  {
+    "id": "br-076",
+    "text": "Which bright egg yolk and coconut pudding is glossy yellow?",
+    "answer": "Quindim",
+    "accept": [],
+    "reject": [
+      "Brigadeiro"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Quindim",
+    "checked": true
+  },
+  {
+    "id": "br-077",
+    "text": "Which cheese and guava paste dessert is named after lovers?",
+    "answer": "Romeo & Juliet",
+    "accept": [
+      "Romeo and Juliet",
+      "Romeu e Julieta"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goiabada",
+    "checked": true
+  },
+  {
+    "id": "br-078",
+    "text": "Which hot, bitter tea is drunk from a gourd in the south?",
+    "answer": "Chimarrão",
+    "accept": [
+      "Chimarrao",
+      "Mate",
+      "Maté",
+      "Yerba mate"
+    ],
+    "reject": [
+      "Guaraná"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "checked": true
+  },
+  {
+    "id": "br-079",
+    "text": "Which crop does Brazil grow more of than any other country?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-080",
+    "text": "Which shrimp soup from Pará makes your mouth tingle?",
+    "answer": "Tacacá",
+    "accept": [
+      "Tacaca"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tacac%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "br-081",
+    "text": "Which nut is really a seed from an Amazon tree?",
+    "answer": "Brazil nut",
+    "accept": [
+      "Brazil nuts",
+      "Castanha do Pará"
+    ],
+    "reject": [
+      "Cashew"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brazil_nut",
+    "checked": true
+  },
+  {
+    "id": "br-082",
+    "text": "Which creamy bread-and-prawn dish is served with acarajé?",
+    "answer": "Vatapá",
+    "accept": [
+      "Vatapa"
+    ],
+    "reject": [
+      "Moqueca"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatap%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "br-083",
+    "text": "Which samba parade party happens before Lent?",
+    "answer": "Carnival",
+    "accept": [
+      "Carnaval"
+    ],
+    "reject": [
+      "Festa Junina"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Carnival",
+    "checked": true
+  },
+  {
+    "id": "br-084",
+    "text": "Which Rio venue hosts the samba school parade?",
+    "answer": "Sambadrome",
+    "accept": [
+      "Sambódromo",
+      "Sambodromo",
+      "Marquês de Sapucaí",
+      "Sapucai",
+      "Sapucaí"
+    ],
+    "reject": [
+      "Maracanã"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sambadrome_Marqu%C3%AAs_de_Sapuca%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "br-085",
+    "text": "Which dance is Rio's heartbeat?",
+    "answer": "Samba",
+    "accept": [],
+    "reject": [
+      "Forró",
+      "Tango"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samba",
+    "checked": true
+  },
+  {
+    "id": "br-086",
+    "text": "Which mellow 1950s style mixed samba and jazz?",
+    "answer": "Bossa nova",
+    "accept": [],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "checked": true
+  },
+  {
+    "id": "br-087",
+    "text": "Who composed \"The Girl from Ipanema\"?",
+    "answer": "Jobim",
+    "accept": [
+      "Tom Jobim",
+      "Antônio Carlos Jobim",
+      "Antonio Carlos Jobim"
+    ],
+    "reject": [
+      "João Gilberto"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Girl_from_Ipanema",
+    "checked": true
+  },
+  {
+    "id": "br-088",
+    "text": "Which martial art disguised as dance came from enslaved Africans?",
+    "answer": "Capoeira",
+    "accept": [],
+    "reject": [
+      "Jiu-jitsu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Capoeira",
+    "checked": true
+  },
+  {
+    "id": "br-089",
+    "text": "Which bow-shaped instrument leads capoeira?",
+    "answer": "Berimbau",
+    "accept": [],
+    "reject": [
+      "Cuíca"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Berimbau",
+    "checked": true
+  },
+  {
+    "id": "br-090",
+    "text": "Which accordion dance music rules the northeast?",
+    "answer": "Forró",
+    "accept": [
+      "Forro"
+    ],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "br-091",
+    "text": "Who was the king of baião, playing accordion?",
+    "answer": "Luiz Gonzaga",
+    "accept": [
+      "Gonzaga"
+    ],
+    "reject": [
+      "Gilberto Gil"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Luiz_Gonzaga",
+    "checked": true
+  },
+  {
+    "id": "br-092",
+    "text": "Which winter festival has bonfires and straw hats?",
+    "answer": "Festa Junina",
+    "accept": [
+      "Festas Juninas",
+      "São João",
+      "Sao Joao"
+    ],
+    "reject": [
+      "Carnival"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Festa_Junina",
+    "checked": true
+  },
+  {
+    "id": "br-093",
+    "text": "Which fruit-hatted star conquered Hollywood?",
+    "answer": "Carmen Miranda",
+    "accept": [
+      "Miranda",
+      "Carmen"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carmen_Miranda",
+    "checked": true
+  },
+  {
+    "id": "br-094",
+    "text": "Which funk-pop singer from Rio sang \"Envolver\"?",
+    "answer": "Anitta",
+    "accept": [],
+    "reject": [
+      "Ludmilla"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anitta_(singer)",
+    "checked": true
+  },
+  {
+    "id": "br-095",
+    "text": "Which metal band from Belo Horizonte made \"Roots\"?",
+    "answer": "Sepultura",
+    "accept": [],
+    "reject": [
+      "Angra"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sepultura",
+    "checked": true
+  },
+  {
+    "id": "br-096",
+    "text": "Which 2002 film shows gangs in a Rio housing project?",
+    "answer": "City of God",
+    "accept": [
+      "Cidade de Deus"
+    ],
+    "reject": [
+      "Elite Squad"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/City_of_God_(2002_film)",
+    "checked": true
+  },
+  {
+    "id": "br-097",
+    "text": "Which film won Brazil its first international-film Oscar in 2025?",
+    "answer": "I'm Still Here",
+    "accept": [
+      "Ainda Estou Aqui",
+      "Im still here"
+    ],
+    "reject": [
+      "Central Station"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/I'm_Still_Here_(2024_film)",
+    "checked": true
+  },
+  {
+    "id": "br-098",
+    "text": "Who wrote \"The Alchemist\"?",
+    "answer": "Paulo Coelho",
+    "accept": [
+      "Coelho"
+    ],
+    "reject": [
+      "Jorge Amado"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paulo_Coelho",
+    "checked": true
+  },
+  {
+    "id": "br-099",
+    "text": "Which 19th-century writer created \"Dom Casmurro\"?",
+    "answer": "Machado",
+    "accept": [
+      "Machado de Assis"
+    ],
+    "reject": [
+      "Jorge Amado"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Machado_de_Assis",
+    "checked": true
+  },
+  {
+    "id": "br-100",
+    "text": "Which Bahian novelist wrote \"Gabriela\"?",
+    "answer": "Jorge Amado",
+    "accept": [
+      "Amado"
+    ],
+    "reject": [
+      "Machado de Assis"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jorge_Amado",
+    "checked": true
+  },
+  {
+    "id": "br-101",
+    "text": "Which comic girl with a blue rabbit did Mauricio de Sousa draw?",
+    "answer": "Mônica",
+    "accept": [
+      "Monica"
+    ],
+    "reject": [
+      "Magali"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Monica_and_Friends",
+    "checked": true
+  },
+  {
+    "id": "br-102",
+    "text": "Which aviator flew the 14-bis in Paris in 1906?",
+    "answer": "Santos-Dumont",
+    "accept": [
+      "Santos Dumont",
+      "Alberto Santos-Dumont",
+      "Dumont"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alberto_Santos-Dumont",
+    "checked": true
+  },
+  {
+    "id": "br-103",
+    "text": "Which union leader became president in 2003?",
+    "answer": "Lula",
+    "accept": [
+      "Lula da Silva",
+      "Luiz Inácio Lula da Silva"
+    ],
+    "reject": [
+      "Dilma"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+    "checked": true
+  },
+  {
+    "id": "br-104",
+    "text": "Which rubber tapper was killed defending the forest?",
+    "answer": "Chico Mendes",
+    "accept": [
+      "Mendes"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chico_Mendes",
+    "checked": true
+  },
+  {
+    "id": "br-105",
+    "text": "Which supermodel from the south married Tom Brady?",
+    "answer": "Gisele",
+    "accept": [
+      "Gisele Bündchen",
+      "Gisele Bundchen",
+      "Bündchen"
+    ],
+    "reject": [
+      "Adriana Lima"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gisele_B%C3%BCndchen",
+    "checked": true
+  },
+  {
+    "id": "br-106",
+    "text": "Which photographer captured Serra Pelada's gold miners?",
+    "answer": "Salgado",
+    "accept": [
+      "Sebastião Salgado",
+      "Sebastiao Salgado"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Salgado",
+    "checked": true
+  },
+  {
+    "id": "br-107",
+    "text": "Which educator wrote \"Pedagogy of the Oppressed\"?",
+    "answer": "Paulo Freire",
+    "accept": [
+      "Freire"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paulo_Freire",
+    "checked": true
+  },
+  {
+    "id": "br-108",
+    "text": "What language do Brazilians speak?",
+    "answer": "Portuguese",
+    "accept": [
+      "Brazilian Portuguese"
+    ],
+    "reject": [
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Portuguese",
+    "checked": true
+  },
+  {
+    "id": "br-109",
+    "text": "What currency do people use?",
+    "answer": "Real",
+    "accept": [
+      "Reais",
+      "Brazilian real",
+      "BRL"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
+    "checked": true
+  },
+  {
+    "id": "br-110",
+    "text": "What is the flag's motto: Order and ...?",
+    "answer": "Progress",
+    "accept": [
+      "Progresso"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-111",
+    "text": "What does the blue circle on the flag show?",
+    "answer": "Night sky",
+    "accept": [
+      "The night sky",
+      "Stars",
+      "Sky",
+      "The sky",
+      "Starry sky"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+    "checked": true
+  },
+  {
+    "id": "br-112",
+    "text": "Which brand of rubber flip-flops is worn by everyone?",
+    "answer": "Havaianas",
+    "accept": [
+      "Havaiana"
+    ],
+    "reject": [
+      "Ipanema"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Havaianas",
+    "checked": true
+  },
+  {
+    "id": "br-113",
+    "text": "Which instant payment system does everyone use?",
+    "answer": "Pix",
+    "accept": [],
+    "reject": [
+      "Boleto"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pix_(payment_system)",
+    "checked": true
+  },
+  {
+    "id": "br-114",
+    "text": "What does \"saudade\" describe?",
+    "answer": "Longing",
+    "accept": [
+      "Missing someone",
+      "Missing",
+      "Nostalgia",
+      "Yearning"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saudade",
+    "checked": true
+  },
+  {
+    "id": "br-115",
+    "text": "Which giant rodent lounges in city parks?",
+    "answer": "Capybara",
+    "accept": [
+      "Capivara"
+    ],
+    "reject": [
+      "Coypu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Capybara",
+    "checked": true
+  },
+  {
+    "id": "br-116",
+    "text": "Which big-beaked bird is a national favourite?",
+    "answer": "Toucan",
+    "accept": [
+      "Tucano"
+    ],
+    "reject": [
+      "Macaw"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toco_toucan",
+    "checked": true
+  },
+  {
+    "id": "br-117",
+    "text": "What does \"jeitinho\" mean finding?",
+    "answer": "A way",
+    "accept": [
+      "A way around",
+      "Way around",
+      "A workaround",
+      "Workaround",
+      "A trick"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jeitinho",
+    "checked": true
+  },
+  {
+    "id": "br-118",
+    "text": "What are weekday soap operas called?",
+    "answer": "Novelas",
+    "accept": [
+      "Novela",
+      "Telenovela",
+      "Telenovelas"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Telenovela",
+    "checked": true
+  },
+  {
+    "id": "br-119",
+    "text": "Which Brazilian plane maker builds regional jets?",
+    "answer": "Embraer",
+    "accept": [],
+    "reject": [
+      "Bombardier"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Embraer",
+    "checked": true
+  }
+]

@@ -1,0 +1,119 @@
+Which European country ruled Brazil?|Portugal|The Portuguese|Spain|hi e|Colonial Brazil|Portug
+In which year did Brazil declare independence?|1822||1889|hi m|Independence of Brazil|1822
+Which navigator reached Brazil in 1500?|Cabral|Pedro Álvares Cabral;Pedro Alvares Cabral;Pedro Cabral|Columbus;Vasco da Gama|hi e|Pedro Álvares Cabral|1500
+Who was the first emperor?|Pedro I|Dom Pedro I;Dom Pedro;Pedro|Pedro II|hi m|Pedro I of Brazil|first
+Which princess signed the law ending slavery?|Isabel|Princess Isabel;Princesa Isabel|Leopoldina|hi m|Isabel, Princess Imperial of Brazil|slavery
+Which rebel dentist was hanged in 1792?|Tiradentes|Joaquim José da Silva Xavier||hi m|Tiradentes|1792
+Which president built a new capital in the 1950s?|Kubitschek|Juscelino Kubitschek;JK;Juscelino|Vargas|hi h|Juscelino Kubitschek|Brasília
+Which runaway slave settlement did Zumbi lead?|Palmares|Quilombo dos Palmares||hi h|Zumbi|Palmares
+Which red-wood tree gave the country its name?|Brazilwood|Pau-brasil;Pau brasil;Brazil wood|Mahogany|hi m|Paubrasilia|name
+What was the first capital, until 1763?|Salvador|Salvador da Bahia;Bahia|Rio de Janeiro|hi h|Salvador, Bahia|first capital~1763
+What is the capital of Brazil?|Brasília|Brasilia|Rio de Janeiro;São Paulo|pl e|Brasília|capital
+What is the biggest city?|São Paulo|Sao Paulo;SP|Rio de Janeiro|pl e|São Paulo|most populous
+Which statue stands on Corcovado mountain?|Christ|Christ the Redeemer;Cristo Redentor;Cristo;Jesus||pl e|Christ the Redeemer (statue)|Corcovado
+Which Rio beach has a wave-pattern pavement?|Copacabana||Ipanema|pl e|Copacabana, Rio de Janeiro|(beach|wave)
+Which Rio beach had a girl in a famous song?|Ipanema||Copacabana|pl e|Ipanema|Girl from Ipanema
+Which rounded rock is reached by cable car?|Sugarloaf|Sugarloaf Mountain;Pão de Açúcar;Pao de Acucar;Sugar Loaf|Corcovado|pl e|Sugarloaf Mountain|cable
+Which rainforest covers the north?|Amazon|The Amazon;Amazônia;Amazon rainforest|Atlantic Forest|pl e|Amazon rainforest|Brazil
+Which waterfalls are shared with Argentina?|Iguaçu|Iguazu;Iguacu;Iguassu;Iguazu Falls;Iguaçu Falls||pl e|Iguazu Falls|Argentina
+Which huge wetland is full of jaguars?|Pantanal|The Pantanal|Amazon|pl m|Pantanal|wetland
+Which river city has an opera house in the jungle?|Manaus||Belém|pl m|Amazon Theatre|Manaus
+Which inland state is proud of its cheese bread?|Minas Gerais|Minas|Goiás|pl m|Pão de queijo|Minas Gerais
+Which city is the heart of Afro-Brazilian culture?|Salvador|Salvador da Bahia|Recife|pl m|Salvador, Bahia|Afro-Brazilian~African
+Which southern state is home of the gauchos?|Rio Grande|Rio Grande do Sul;RS|Paraná|pl m|Rio Grande do Sul|gaúcho~gaucho
+Which island archipelago is a paradise for spinner dolphins?|Noronha|Fernando de Noronha||pl m|Fernando de Noronha|dolphin
+Which dam on the Paraná was once the world's biggest power plant?|Itaipu|Itaipú|Belo Monte|pl m|Itaipu Dam|Paraná
+Which dunes in Maranhão fill with blue lagoons?|Lençóis|Lençóis Maranhenses;Lencois Maranhenses;Lencois||pl h|Lençóis Maranhenses National Park|dune
+Which architect designed the capital's landmarks?|Niemeyer|Oscar Niemeyer|Lúcio Costa|pl m|Oscar Niemeyer|Brasília
+Which southern city pioneered bus rapid transit?|Curitiba||Porto Alegre|pl h|Curitiba|bus
+Which gold-rush town has baroque churches?|Ouro Preto||Paraty|pl h|Ouro Preto|(gold|baroque|Baroque)
+Which German-founded city holds an Oktoberfest?|Blumenau||Joinville|pl h|Oktoberfest of Blumenau|German
+How many states does Brazil have?|26|Twenty-six;Twenty six|27|pl m|States of Brazil|26
+Which city has a colourful tiled staircase made by Selarón?|Rio de Janeiro|Rio|Salvador|pl m|Escadaria Selarón|Rio
+What are hillside slums called?|Favelas|Favela||pl e|Favela|slum
+Which big avenue is São Paulo's business heart?|Paulista|Avenida Paulista;Paulista Avenue||pl m|Paulista Avenue|São Paulo
+Which northern neighbour is part of France?|French Guiana|Guiana;Guyane|Suriname|pl m|French Guiana|Brazil
+Who won three World Cups and scored over 1,000 goals?|Pelé|Pele;Edson Arantes do Nascimento|Garrincha;Ronaldo|sp e|Pelé|three
+How many men's World Cups has Brazil won?|5|Five;Penta|4;6|sp e|Brazil national football team|five
+What is the team nicknamed?|Seleção|Selecao;Canarinho;Canarinha;A Seleção|Albiceleste|sp e|Brazil national football team|Seleção~Canarinh
+Which country beat Brazil 7-1 in 2014?|Germany|The Germans|Argentina;Netherlands|sp e|Brazil v Germany (2014 FIFA World Cup)|7.1
+Which striker scored twice in the 2002 final?|Ronaldo|Ronaldo Nazário;Ronaldo Nazario;O Fenômeno|Rivaldo;Ronaldinho|sp e|Ronaldo (Brazilian footballer)|2002.{0,120}(final|Golden)
+Which grinning star won the 2005 Ballon d'Or?|Ronaldinho|Ronaldinho Gaúcho|Kaká;Ronaldo|sp e|Ronaldinho|Ballon d'Or
+Which bent-legged winger dazzled in 1958 and 1962?|Garrincha|Mané Garrincha|Pelé|sp m|Garrincha|1962
+Which forward has more Brazil goals than Pelé?|Neymar|Neymar Jr;Neymar Júnior|Ronaldo|sp e|Neymar|(goals|scorer)
+Which woman footballer has 17 World Cup goals?|Marta|Marta Vieira da Silva|Formiga;Cristiane|sp e|Marta (footballer)|17 goals~17.{0,40}World Cup
+Which midfielder won the 2007 Ballon d'Or?|Kaká|Kaka|Ronaldinho|sp m|Kaká|Ballon d'Or
+Which doctor and captain led the 1982 team?|Sócrates|Socrates;Doctor Socrates|Zico|sp m|Sócrates|captain~medic~doctor
+Which racing legend died at Imola in 1994?|Ayrton Senna|Senna;Ayrton|Piquet;Fittipaldi|sp e|Ayrton Senna|Imola
+Which three-time F1 champion won in 1981, 1983 and 1987?|Piquet|Nelson Piquet|Senna;Fittipaldi|sp m|Nelson Piquet|1987
+Who was Brazil's first Formula One world champion?|Fittipaldi|Emerson Fittipaldi;Emerson|Senna|sp h|Emerson Fittipaldi|(first Brazilian|youngest)~1972
+Which tennis player won the French Open three times?|Kuerten|Gustavo Kuerten;Guga||sp m|Gustavo Kuerten|French Open
+Which stadium hosted the 1950 and 2014 World Cup finals?|Maracanã|Maracana|Morumbi|sp e|Maracanã Stadium|1950
+Which country broke Brazilian hearts there in 1950?|Uruguay||Argentina|sp m|Maracanazo|Uruguay
+Which martial art did the Gracie family develop?|Jiu-jitsu|Brazilian jiu-jitsu;Jiu jitsu;BJJ|Capoeira;Judo|sp e|Brazilian jiu-jitsu|Gracie
+Which gymnast won floor gold in Paris 2024?|Rebeca Andrade|Rebeca;Andrade|Daiane|sp m|Rebeca Andrade|floor.{0,80}gold~gold.{0,80}floor
+Which teenage skateboarder won Olympic silver in 2021?|Rayssa Leal|Rayssa;Leal;Fadinha||sp m|Rayssa Leal|silver
+Which surfer from Maresias won three world titles?|Gabriel Medina|Medina|Ítalo Ferreira|sp h|Gabriel Medina|2021.{0,80}(title|champion)~three.{0,40}(world|title)
+Which UFC middleweight king was called the Spider?|Anderson Silva|Silva|Wanderlei Silva|sp m|Anderson Silva|Spider
+Which Rio club wears red and black?|Flamengo|Mengão|Fluminense;Vasco;Botafogo|sp e|CR Flamengo|red
+Which coastal club did Pelé play for?|Santos|Santos FC|Corinthians;Palmeiras|sp m|Santos FC|Pelé
+What five-a-side indoor football is loved here?|Futsal|Futebol de salão||sp m|Futsal|Brazil
+Which black bean and pork stew is the national dish?|Feijoada||Moqueca|fo e|Feijoada (Brazilian dish)|bean
+Which little cheese bread balls are breakfast heaven?|Pão de queijo|Pao de queijo|Coxinha|fo e|Pão de queijo|cheese
+Which cocktail mixes cachaça, lime and sugar?|Caipirinha||Mojito|fo e|Caipirinha|lime
+Which sugarcane spirit is in that cocktail?|Cachaça|Cachaca;Pinga|Rum|fo e|Cachaça|sugarcane
+Which chocolate balls appear at every birthday?|Brigadeiro|Brigadeiros|Beijinho|fo e|Brigadeiro|(chocolate|birthday)
+Which teardrop-shaped fried snack has chicken inside?|Coxinha|Coxinhas|Pastel|fo e|Coxinha|chicken
+Which purple Amazon berry is eaten in bowls?|Açaí|Acai|Guaraná|fo e|Açaí na tigela|açaí
+Which barbecue is served on long skewers?|Churrasco||Feijoada|fo e|Churrasco|(barbecue|skewer|grill)
+Which prime beef cut has a cap of fat?|Picanha||Fraldinha|fo m|Picanha|fat
+Which caffeine-rich Amazon seed flavours a famous soda?|Guaraná|Guarana|Açaí|fo m|Guaraná Antarctica|guaran
+Which coconut milk fish stew comes from Bahia and Espírito Santo?|Moqueca||Vatapá|fo m|Moqueca|coconut
+Which bean fritter is fried in palm oil in Bahia?|Acarajé|Acaraje|Coxinha|fo m|Acarajé|bean~pea
+Which toasted cassava flour is sprinkled on everything?|Farofa|Farinha|Tapioca|fo m|Farofa|toasted
+Which starch makes chewy white pancakes in the northeast?|Tapioca|Cassava;Manioc|Farofa|fo m|Tapioca|(pancake|crepe|crêpe|beiju)
+Which thin, deep-fried filled pastry is sold at markets?|Pastel|Pastéis|Coxinha|fo m|Pastel (food)|Brazil
+Which bright egg yolk and coconut pudding is glossy yellow?|Quindim||Brigadeiro|fo h|Quindim|yolk
+Which cheese and guava paste dessert is named after lovers?|Romeo & Juliet|Romeo and Juliet;Romeu e Julieta||fo h|Goiabada|Romeu
+Which hot, bitter tea is drunk from a gourd in the south?|Chimarrão|Chimarrao;Mate;Maté;Yerba mate|Guaraná|fo m|Mate (drink)|chimarrão
+Which crop does Brazil grow more of than any other country?|Coffee||Cocoa|fo e|Coffee production in Brazil|largest
+Which shrimp soup from Pará makes your mouth tingle?|Tacacá|Tacaca||fo h|Tacacá|(shrimp|jambu)
+Which nut is really a seed from an Amazon tree?|Brazil nut|Brazil nuts;Castanha do Pará|Cashew|fo m|Brazil nut|seed
+Which creamy bread-and-prawn dish is served with acarajé?|Vatapá|Vatapa|Moqueca|fo h|Vatapá|shrimp
+Which samba parade party happens before Lent?|Carnival|Carnaval|Festa Junina|cu e|Brazilian Carnival|Lent
+Which Rio venue hosts the samba school parade?|Sambadrome|Sambódromo;Sambodromo;Marquês de Sapucaí;Sapucai;Sapucaí|Maracanã|cu m|Sambadrome Marquês de Sapucaí|parade
+Which dance is Rio's heartbeat?|Samba||Forró;Tango|cu e|Samba|Rio
+Which mellow 1950s style mixed samba and jazz?|Bossa nova||Samba|cu e|Bossa nova|jazz
+Who composed "The Girl from Ipanema"?|Jobim|Tom Jobim;Antônio Carlos Jobim;Antonio Carlos Jobim|João Gilberto|cu m|The Girl from Ipanema|Jobim
+Which martial art disguised as dance came from enslaved Africans?|Capoeira||Jiu-jitsu|cu e|Capoeira|(dance|slave)
+Which bow-shaped instrument leads capoeira?|Berimbau||Cuíca|cu m|Berimbau|capoeira
+Which accordion dance music rules the northeast?|Forró|Forro|Samba|cu m|Forró|accordion
+Who was the king of baião, playing accordion?|Luiz Gonzaga|Gonzaga|Gilberto Gil|cu h|Luiz Gonzaga|baião
+Which winter festival has bonfires and straw hats?|Festa Junina|Festas Juninas;São João;Sao Joao|Carnival|cu m|Festa Junina|(June|bonfire)
+Which fruit-hatted star conquered Hollywood?|Carmen Miranda|Miranda;Carmen||cu m|Carmen Miranda|fruit
+Which funk-pop singer from Rio sang "Envolver"?|Anitta||Ludmilla|cu e|Anitta (singer)|Envolver
+Which metal band from Belo Horizonte made "Roots"?|Sepultura||Angra|cu m|Sepultura|Roots
+Which 2002 film shows gangs in a Rio housing project?|City of God|Cidade de Deus|Elite Squad|cu m|City of God (2002 film)|Rio
+Which film won Brazil its first international-film Oscar in 2025?|I'm Still Here|Ainda Estou Aqui;Im still here|Central Station|cu m|I'm Still Here (2024 film)|Best International
+Who wrote "The Alchemist"?|Paulo Coelho|Coelho|Jorge Amado|cu e|Paulo Coelho|Alchemist
+Which 19th-century writer created "Dom Casmurro"?|Machado|Machado de Assis|Jorge Amado|cu h|Machado de Assis|Dom Casmurro
+Which Bahian novelist wrote "Gabriela"?|Jorge Amado|Amado|Machado de Assis|cu h|Jorge Amado|Gabriela
+Which comic girl with a blue rabbit did Mauricio de Sousa draw?|Mônica|Monica|Magali|cu h|Monica's Gang|rabbit~bunny
+Which aviator flew the 14-bis in Paris in 1906?|Santos-Dumont|Santos Dumont;Alberto Santos-Dumont;Dumont||pe m|Alberto Santos-Dumont|1906
+Which union leader became president in 2003?|Lula|Lula da Silva;Luiz Inácio Lula da Silva|Dilma|pe m|Luiz Inácio Lula da Silva|2003
+Which rubber tapper was killed defending the forest?|Chico Mendes|Mendes||pe m|Chico Mendes|rubber
+Which supermodel from the south married Tom Brady?|Gisele|Gisele Bündchen;Gisele Bundchen;Bündchen|Adriana Lima|pe e|Gisele Bündchen|Brady
+Which photographer captured Serra Pelada's gold miners?|Salgado|Sebastião Salgado;Sebastiao Salgado||pe h|Sebastião Salgado|Serra Pelada
+Which educator wrote "Pedagogy of the Oppressed"?|Paulo Freire|Freire||pe h|Paulo Freire|Oppressed
+What language do Brazilians speak?|Portuguese|Brazilian Portuguese|Spanish|ev e|Brazilian Portuguese|Portuguese
+What currency do people use?|Real|Reais;Brazilian real;BRL|Peso|ev e|Brazilian real|currency
+What is the flag's motto: Order and ...?|Progress|Progresso||ev e|Flag of Brazil|[Pp]rogress
+What does the blue circle on the flag show?|Night sky|The night sky;Stars;Sky;The sky;Starry sky||ev m|Flag of Brazil|sky
+Which brand of rubber flip-flops is worn by everyone?|Havaianas|Havaiana|Ipanema|ev e|Havaianas|flip-flop
+Which instant payment system does everyone use?|Pix||Boleto|ev m|Pix (payment system)|instant
+What does "saudade" describe?|Longing|Missing someone;Missing;Nostalgia;Yearning||ev m|Saudade|(longing|nostalg)
+Which giant rodent lounges in city parks?|Capybara|Capivara|Coypu|ev m|Capybara|rodent
+Which big-beaked bird is a national favourite?|Toucan|Tucano|Macaw|ev m|Toco toucan|Brazil
+What does "jeitinho" mean finding?|A way|A way around;Way around;A workaround;Workaround;A trick||ev h|Jeitinho|way
+What are weekday soap operas called?|Novelas|Novela;Telenovela;Telenovelas||ev m|Telenovela|novela
+Which Brazilian plane maker builds regional jets?|Embraer||Bombardier|ev m|Embraer|jet

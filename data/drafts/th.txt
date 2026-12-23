@@ -1,0 +1,110 @@
+What was Thailand called before 1939?|Siam||Burma|hi e|Thailand|Siam
+Which old capital was destroyed by the Burmese in 1767?|Ayutthaya|Ayuthaya;Ayudhya|Sukhothai|hi e|Ayutthaya Kingdom|1767
+Which kingdom is called the first Thai capital?|Sukhothai||Ayutthaya;Lanna|hi m|Sukhothai Kingdom|first
+Which dynasty has ruled since 1782?|Chakri|Chakri dynasty|Phra Ruang|hi m|Chakri dynasty|1782
+Which king drove out the Burmese and ruled from Thonburi?|Taksin|King Taksin;Taksin the Great|Naresuan|hi m|Taksin|Thonburi
+Which king fought the Burmese crown prince on elephants?|Naresuan|King Naresuan||hi h|Naresuan|elephant.{0,120}(duel|Mingyi|Prince|crown)~duel
+Which king ended slavery and modernised the country?|Chulalongkorn|Rama V;King Chulalongkorn;Rama 5|Mongkut|hi m|Chulalongkorn|slavery
+Which king is said to have created the Thai script?|Ramkhamhaeng|Ram Khamhaeng;King Ramkhamhaeng||hi h|Ram Khamhaeng|(script|alphabet)
+Which northern kingdom had Chiang Mai as its capital?|Lanna|Lan Na|Sukhothai|hi m|Lan Na|Chiang Mai
+Which queen died on an elephant protecting her husband?|Suriyothai|Queen Suriyothai||hi h|Suriyothai|elephant
+Which 1932 change ended absolute monarchy?|Revolution|Siamese revolution;A revolution;Coup;1932 revolution||hi h|Siamese revolution of 1932|absolute
+Which deadly wartime rail line ran through Kanchanaburi?|Burma Railway|Death Railway;The Death Railway;Railway||hi m|Burma Railway|Kanchanaburi
+What is the capital of Thailand?|Bangkok|Krung Thep||pl e|Bangkok|capital
+What do Thais call Bangkok?|Krung Thep|Krung Thep Maha Nakhon||pl m|Bangkok|Krung Thep
+Which is the largest island?|Phuket||Koh Samui;Koh Chang|pl e|Phuket Island|largest
+Which northern city has old walls and a Sunday market?|Chiang Mai||Chiang Rai|pl e|Chiang Mai|wall
+Which island hosts the Full Moon Party?|Koh Phangan|Ko Pha-ngan;Ko Phangan;Phangan;Koh Pha Ngan;Koh Pangan|Koh Samui|pl e|Full Moon Party|Pha-ngan~Phangan
+Which bay was made famous by "The Beach"?|Maya Bay|Maya|Railay|pl m|Ko Phi Phi Le|Maya
+Which beach city near Bangkok is known for nightlife?|Pattaya||Hua Hin|pl e|Pattaya|nightlife
+Which river runs through Bangkok?|Chao Phraya|Chaophraya;Chao Praya|Mekong|pl e|Chao Phraya River|Bangkok
+Which river forms much of the border with Laos?|Mekong|The Mekong;Mae Khong|Chao Phraya|pl m|Mekong|Laos.{0,60}(border|Thailand)~border.{0,100}Laos
+What is the highest mountain?|Doi Inthanon|Inthanon|Doi Suthep|pl m|Doi Inthanon|highest
+Which temple holds the Emerald Buddha?|Wat Phra Kaew|Wat Phra Keo;Phra Kaew;Temple of the Emerald Buddha|Wat Pho|pl m|Wat Phra Kaew|Emerald Buddha
+Which temple has the giant reclining Buddha?|Wat Pho|Wat Po|Wat Arun|pl m|Wat Pho|reclining
+Which riverside temple is the Temple of Dawn?|Wat Arun||Wat Pho|pl m|Wat Arun|Dawn
+Which all-white temple is in Chiang Rai?|Wat Rong Khun|The White Temple;White Temple;Rong Khun||pl m|Wat Rong Khun|white
+Which backpacker street is in Bangkok?|Khaosan|Khao San Road;Khao San;Khaosan Road||pl e|Khaosan Road|backpack
+Which huge weekend market has thousands of stalls?|Chatuchak|Jatujak;JJ Market;Chatuchak Market||pl m|Chatuchak Weekend Market|stall
+Which province has the bridge on the River Kwai?|Kanchanaburi||Ratchaburi|pl m|The Bridge over the River Kwai|Kanchanaburi
+Which province's cave trapped 12 boys in 2018?|Chiang Rai||Chiang Mai|pl m|Tham Luang cave rescue|Chiang Rai
+What is the name of that cave?|Tham Luang|Tham Luang Nang Non||pl h|Tham Luang cave rescue|Tham Luang
+Which province is home to James Bond Island?|Phang Nga|Phangnga|Krabi|pl h|Khao Phing Kan|Phang Nga
+What is the northeastern region called?|Isan|Isaan;Esan|Lanna|pl m|Isan|northeast
+Which town has a yearly feast for its monkeys?|Lopburi|Lop Buri||pl m|Lopburi|(festival|feast|banquet|buffet)
+Which national park near Korat was the first?|Khao Yai||Kaeng Krachan|pl m|Khao Yai National Park|first
+Which narrow strip of land joins the peninsula: Isthmus of ...?|Kra||Malay|pl h|Kra Isthmus|narrow
+Which market has trains running through it?|Maeklong|Mae Klong;Maeklong Railway Market||pl h|Maeklong Railway|market
+Which Bangkok palace was the kings' official home?|Grand Palace|The Grand Palace||pl e|Grand Palace|residence
+Which eight-limbed martial art is the national sport?|Muay Thai|Thai boxing;Muaythai|Kickboxing|sp e|Muay Thai|eight
+Which Bangkok boxing stadium shares its name with a big park?|Lumpinee|Lumphini;Lumpini;Lumpinee Stadium|Rajadamnern|sp h|Lumpinee Boxing Stadium|stadium
+What is the slow dance before a fight called?|Wai khru|Wai kru;Ram muay;Wai khru ram muay||sp h|Wai khru ram muay|Muay Thai
+Which net game kicks a rattan ball?|Sepak takraw|Takraw||sp e|Sepak takraw|rattan
+What is the football team nicknamed?|War Elephants|The War Elephants;Changsuek;Chang Suek|Tigers|sp m|Thailand national football team|War Elephant
+Which badminton player became world champion at 18?|Ratchanok|Ratchanok Intanon;Intanon;May||sp m|Ratchanok Intanon|(youngest|18).{0,100}champion~champion.{0,100}(youngest|18)
+Which taekwondo star won gold in Tokyo and Paris?|Panipak|Panipak Wongpattanakit;Wongpattanakit;Tennis||sp m|Panipak Wongpattanakit|gold
+Which golfer was the first Thai world number one?|Ariya|Ariya Jutanugarn;Jutanugarn|Atthaya|sp m|Ariya Jutanugarn|number one
+Who won Thailand's first Olympic gold, in 1996?|Somluck Kamsing|Somluck;Kamsing;Somrak Khamsing;Somrak||sp h|Somluck Kamsing|first.{0,120}gold~gold.{0,120}first
+Which English club was bought by the King Power family?|Leicester City|Leicester|Everton|sp e|Vichai Srivaddhanaprabha|King Power
+Which martial artist starred in "Ong-Bak"?|Tony Jaa|Jaa||sp m|Tony Jaa|Ong-Bak
+Which Thai driver races for Williams in Formula One?|Albon|Alex Albon;Alexander Albon||sp m|Alex Albon|Williams
+Which player is called the Thai Messi?|Chanathip|Chanathip Songkrasin;Songkrasin|Teerasil|sp h|Chanathip Songkrasin|Messi
+Which Olympic lifting sport gave many Thai women gold?|Weightlifting|Weight lifting|Boxing|sp h|Thailand at the Olympics|[Ww]eightlifting
+Which stir-fried noodle dish comes with peanuts and lime?|Pad thai|Phat thai|Pad see ew|fo e|Pad thai|peanut
+Which hot and sour prawn soup is world famous?|Tom yum|Tom yum goong;Tom yam;Tom yam kung|Tom kha|fo e|Tom yum|hot and sour
+Which spicy green papaya salad is pounded in a mortar?|Som tam|Som tum;Papaya salad||fo e|Green papaya salad|mortar~pounded
+Which curry gets its colour from fresh green chillies?|Green curry|Green;Kaeng khiao wan|Red curry|fo e|Green curry|chil
+Which mild curry has potatoes and peanuts?|Massaman|Massaman curry;Matsaman|Panang|fo m|Massaman curry|potato
+Which dessert pairs coconut rice with yellow fruit?|Mango rice|Mango sticky rice;Mango and sticky rice;Khao niao mamuang||fo e|Mango sticky rice|mango
+Which orange-coloured iced milk drink is world famous?|Thai tea|Thai iced tea;Cha yen;Iced tea;Thai milk tea||fo e|Thai tea|orange~iced
+Which basil stir-fry comes with rice and a fried egg?|Pad kra pao|Pad krapow;Phat kaphrao;Kra pao;Krapow;Pad kaprao||fo m|Phat kaphrao|basil
+Which minced meat salad comes from Isan?|Larb|Laab;Lap;Larp|Som tam|fo m|Larb|minced~meat salad
+Which Chiang Mai curry noodles have a crispy topping?|Khao soi|Khao soy|Pad thai|fo m|Khao soi|(crisp|deep-fried)
+Which wide noodles are fried with dark soy sauce?|Pad see ew|Phat si io;Pad si ew|Pad thai|fo m|Phat si-io|wide~broad
+Which coconut chicken soup has galangal?|Tom kha|Tom kha gai;Tom kha kai|Tom yum|fo m|Tom kha kai|galangal
+Which salty liquid seasons nearly everything?|Fish sauce|Nam pla|Soy sauce|fo e|Fish sauce|Thai
+Which rice is eaten by hand in the northeast?|Sticky rice|Sticky;Glutinous rice;Khao niao;Glutinous|Jasmine|fo m|Glutinous rice|Thai
+Which fragrant long-grain rice is Thailand's pride?|Jasmine|Jasmine rice;Hom mali;Khao hom mali|Basmati|fo e|Jasmine rice|fragran
+Which spiky, smelly fruit is banned in many hotels?|Durian||Rambutan|fo e|Durian|hotel
+Which red bottle energy drink inspired Red Bull?|Krating Daeng|Kratingdaeng|M-150|fo m|Krating Daeng|Red Bull
+Which beer has two elephants on its label?|Chang|Chang beer;Beer Chang|Singha;Leo|fo m|Chang Beer|elephant
+Which beer is named after a mythical lion?|Singha|Singha beer|Chang;Leo|fo m|Boon Rawd Brewery|Singha
+Which boat dish has small bowls of dark soup?|Boat noodles|Boat noodle;Kuaitiao ruea;Kuai tiao ruea||fo h|Boat noodles|boat
+Which Hainanese dish of poached chicken is street food?|Khao man gai|Khao man kai;Chicken rice;Hainanese chicken rice||fo h|Hainanese chicken rice|Thai
+Which marinated grilled chicken goes with sticky rice?|Gai yang|Kai yang;Grilled chicken||fo h|Kai yang|grilled
+Which coconut milk mini-pancakes are cooked in cast iron?|Khanom krok|Kanom krok||fo h|Khanom krok|coconut
+Which lemon-scented stalk flavours soups?|Lemongrass|Lemon grass|Galangal|fo m|Tom yum|lemongrass
+Which April water festival marks New Year?|Songkran||Loy Krathong|cu e|Songkran (Thailand)|water
+Which festival floats lotus-shaped baskets on water?|Loy Krathong|Loi Krathong|Songkran|cu e|Loi Krathong|float
+Which Chiang Mai festival releases sky lanterns?|Yi Peng|Yee Peng|Songkran|cu m|Yi Peng|lantern
+What is the greeting with pressed palms called?|Wai|The wai|Sawasdee|cu e|Thai greeting|palms
+What does "mai pen rai" mean?|Never mind|It's okay;No worries;No problem;It's ok;That's okay;You're welcome;It doesn't matter;Doesn't matter||cu m|Culture of Thailand|mai pen rai
+Which Thai epic retells the Ramayana?|Ramakien|Ramakian||cu m|Ramakien|Ramayana
+Which masked dance drama tells that epic?|Khon||Likay|cu m|Khon|mask
+Which Blackpink member comes from Buriram?|Lisa|Lalisa;Lalisa Manobal|Jennie|cu e|Lisa (rapper)|Buriram
+Which director won the Palme d'Or for "Uncle Boonmee"?|Apichatpong|Apichatpong Weerasethakul;Weerasethakul||cu h|Apichatpong Weerasethakul|Uncle Boonmee
+Which HBO series set its third season on Koh Samui?|White Lotus|The White Lotus||cu m|The White Lotus season 3|Thailand
+Which 2004 ghost film is about spirits in photographs?|Shutter|||cu m|Shutter (2004 film)|photo
+Which country music style comes from Isan and Laos?|Mor lam|Molam;Morlam|Luk thung|cu h|Mor lam|Isan
+Which "child of the field" folk pop is loved upcountry?|Luk thung|Lukthung|Mor lam|cu h|Luk thung|child
+Which female ghost haunts Phra Khanong?|Mae Nak|Nang Nak;Mae Nak Phra Khanong;Nak||cu m|Mae Nak Phra Khanong|ghost
+What tiny shrines stand outside houses for guardians?|Spirit houses|Spirit house;San phra phum||cu m|Spirit house|shrine
+Which American silk trader vanished in 1967?|Jim Thompson|Thompson||pe m|Jim Thompson (designer)|1967
+Which king reigned for 70 years until 2016?|Bhumibol|Rama IX;King Bhumibol;Bhumibol Adulyadej;Rama 9|Vajiralongkorn|pe e|Bhumibol Adulyadej|2016
+Which poet wrote the epic "Phra Aphai Mani"?|Sunthorn Phu|Sunthon Phu||pe h|Sunthorn Phu|poet
+Which Thai businessman co-founded Red Bull?|Chaleo|Chaleo Yoovidhya;Yoovidhya||pe h|Chaleo Yoovidhya|Red Bull
+Which golfing great has a Thai mother?|Tiger Woods|Woods;Tiger||pe e|Tiger Woods|Thai
+What currency do people use?|Baht|Thai baht;THB|Dong;Kip|ev e|Thai baht|currency
+Which big animal is the national symbol?|Elephant|Elephants;Asian elephant;White elephant|Tiger|ev e|Elephants in Thailand|(national|symbol)
+Which three-wheeled taxi is noisy fun?|Tuk-tuk|Tuk tuk;Tuktuk|Songthaew|ev e|Auto rickshaw|[Tt]uk
+Which shared pickup taxis have two benches?|Songthaew|Songthaews;Song thaew|Tuk-tuk|ev m|Songthaew|bench
+What is a Buddhist temple called?|Wat|A wat||ev e|Wat|temple
+What does "farang" mean?|Foreigner|White person;Westerner;White foreigner;Foreigners||ev m|Farang|(Western|foreign|European)
+What polite word do men end sentences with?|Khrap|Krap;Krub;Kap;Khap|Kha|ev m|Thai language|khrap
+What polite word do women end sentences with?|Kha|Ka;Kaa|Khrap|ev m|Thai language|kha
+How many years ahead is the Buddhist calendar?|543|||ev h|Thai solar calendar|543
+What is the tree-like national flower with yellow blooms?|Ratchaphruek|Golden shower;Golden shower tree;Cassia fistula|Lotus|ev h|Cassia fistula|Thailand
+What is Bangkok's elevated train called?|BTS|Skytrain;BTS Skytrain;Sky train|MRT|ev m|BTS Skytrain|elevated
+Which mythical bird is the national emblem?|Garuda|Krut;Phra Khrut|Naga|ev m|Emblem of Thailand|Garuda
+What does "sanuk" mean?|Fun|To have fun;Enjoyment||ev h|Culture of Thailand|[Ss]anuk
+Which breed of blue-eyed cat comes from here?|Siamese|Siamese cat|Persian|ev e|Siamese cat|Thailand

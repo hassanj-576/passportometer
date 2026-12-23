@@ -1,0 +1,1708 @@
+[
+  {
+    "id": "kr-001",
+    "text": "Which king created the Korean alphabet?",
+    "answer": "Sejong",
+    "accept": [
+      "King Sejong",
+      "Sejong the Great"
+    ],
+    "reject": [
+      "Taejo"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+    "checked": true
+  },
+  {
+    "id": "kr-002",
+    "text": "Which admiral beat Japanese fleets with turtle ships?",
+    "answer": "Yi Sun-sin",
+    "accept": [
+      "Yi Sunsin",
+      "Yi",
+      "Admiral Yi",
+      "Yi Sun-shin",
+      "Lee Sun-sin"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+    "checked": true
+  },
+  {
+    "id": "kr-003",
+    "text": "Which dynasty ruled from 1392 to 1897?",
+    "answer": "Joseon",
+    "accept": [
+      "Chosun",
+      "Choson",
+      "Joseon dynasty"
+    ],
+    "reject": [
+      "Goryeo",
+      "Silla"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joseon",
+    "checked": true
+  },
+  {
+    "id": "kr-004",
+    "text": "Which kingdom had Gyeongju as its capital?",
+    "answer": "Silla",
+    "accept": [],
+    "reject": [
+      "Baekje",
+      "Goguryeo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Silla",
+    "checked": true
+  },
+  {
+    "id": "kr-005",
+    "text": "Which earlier kingdom gave Korea its English name?",
+    "answer": "Goryeo",
+    "accept": [
+      "Koryo",
+      "Koryŏ"
+    ],
+    "reject": [
+      "Joseon"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goryeo",
+    "checked": true
+  },
+  {
+    "id": "kr-006",
+    "text": "In which year did the Korean War begin?",
+    "answer": "1950",
+    "accept": [],
+    "reject": [
+      "1953"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Korean_War",
+    "checked": true
+  },
+  {
+    "id": "kr-007",
+    "text": "Which three kingdoms: Silla, Baekje and ...?",
+    "answer": "Goguryeo",
+    "accept": [
+      "Koguryo",
+      "Goguryo"
+    ],
+    "reject": [
+      "Goryeo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Three_Kingdoms_of_Korea",
+    "checked": true
+  },
+  {
+    "id": "kr-008",
+    "text": "Which student was called Korea's Joan of Arc in 1919?",
+    "answer": "Yu Gwan-sun",
+    "accept": [
+      "Yu Gwansun",
+      "Yoo Gwan-soon",
+      "Ryu Gwan-sun"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yu_Gwan-sun",
+    "checked": true
+  },
+  {
+    "id": "kr-009",
+    "text": "Which 1980 city uprising is a democracy landmark?",
+    "answer": "Gwangju",
+    "accept": [
+      "Kwangju"
+    ],
+    "reject": [
+      "Busan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gwangju_Uprising",
+    "checked": true
+  },
+  {
+    "id": "kr-010",
+    "text": "Which legendary founder was the son of a bear-woman?",
+    "answer": "Dangun",
+    "accept": [
+      "Tangun",
+      "Dan-gun"
+    ],
+    "reject": [
+      "Jumong"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tan'gun",
+    "checked": true
+  },
+  {
+    "id": "kr-011",
+    "text": "What nickname describes the country's rapid growth: Miracle on the ...?",
+    "answer": "Han River",
+    "accept": [
+      "Han",
+      "The Han River"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miracle_on_the_Han_River",
+    "checked": true
+  },
+  {
+    "id": "kr-012",
+    "text": "On which date in August is Liberation Day?",
+    "answer": "15",
+    "accept": [
+      "15th",
+      "August 15",
+      "15 August",
+      "The 15th"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Liberation_Day_of_Korea",
+    "checked": true
+  },
+  {
+    "id": "kr-013",
+    "text": "What is the capital of South Korea?",
+    "answer": "Seoul",
+    "accept": [],
+    "reject": [
+      "Busan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seoul",
+    "checked": true
+  },
+  {
+    "id": "kr-014",
+    "text": "Which second city has Haeundae beach?",
+    "answer": "Busan",
+    "accept": [
+      "Pusan"
+    ],
+    "reject": [
+      "Incheon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Busan",
+    "checked": true
+  },
+  {
+    "id": "kr-015",
+    "text": "Which volcanic holiday island lies in the south?",
+    "answer": "Jeju",
+    "accept": [
+      "Jeju Island",
+      "Jejudo",
+      "Cheju"
+    ],
+    "reject": [
+      "Ulleungdo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jeju_Island",
+    "checked": true
+  },
+  {
+    "id": "kr-016",
+    "text": "Which river flows through the capital?",
+    "answer": "Han",
+    "accept": [
+      "Han River",
+      "Hangang"
+    ],
+    "reject": [
+      "Nakdong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Han_River_(Korea)",
+    "checked": true
+  },
+  {
+    "id": "kr-017",
+    "text": "What is the highest mountain?",
+    "answer": "Hallasan",
+    "accept": [
+      "Halla",
+      "Mount Halla"
+    ],
+    "reject": [
+      "Seoraksan",
+      "Jirisan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hallasan",
+    "checked": true
+  },
+  {
+    "id": "kr-018",
+    "text": "Which grand Seoul palace has a guard-changing ceremony?",
+    "answer": "Gyeongbokgung",
+    "accept": [
+      "Gyeongbok",
+      "Gyeongbokgung Palace",
+      "Kyongbokkung"
+    ],
+    "reject": [
+      "Changdeokgung"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gyeongbokgung",
+    "checked": true
+  },
+  {
+    "id": "kr-019",
+    "text": "Which Seoul district gave its name to a 2012 horse-dance hit?",
+    "answer": "Gangnam",
+    "accept": [
+      "Gangnam-gu",
+      "Kangnam"
+    ],
+    "reject": [
+      "Hongdae"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gangnam_Style",
+    "checked": true
+  },
+  {
+    "id": "kr-020",
+    "text": "Which Seoul shopping area is packed with cosmetics and street food?",
+    "answer": "Myeongdong",
+    "accept": [
+      "Myeong-dong",
+      "Myungdong"
+    ],
+    "reject": [
+      "Itaewon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Myeong-dong",
+    "checked": true
+  },
+  {
+    "id": "kr-021",
+    "text": "Which student district is loved for buskers and clubs?",
+    "answer": "Hongdae",
+    "accept": [
+      "Hongik"
+    ],
+    "reject": [
+      "Gangnam",
+      "Itaewon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hongdae_(area)",
+    "checked": true
+  },
+  {
+    "id": "kr-022",
+    "text": "Which tower stands on Namsan?",
+    "answer": "N Seoul Tower",
+    "accept": [
+      "Seoul Tower",
+      "Namsan Tower",
+      "N Tower"
+    ],
+    "reject": [
+      "Lotte"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namsan_Seoul_Tower",
+    "checked": true
+  },
+  {
+    "id": "kr-023",
+    "text": "Which 555-metre building is the country's tallest?",
+    "answer": "Lotte Tower",
+    "accept": [
+      "Lotte World Tower",
+      "Lotte"
+    ],
+    "reject": [
+      "63 Building"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lotte_World_Tower",
+    "checked": true
+  },
+  {
+    "id": "kr-024",
+    "text": "Which airport city lies west of the capital?",
+    "answer": "Incheon",
+    "accept": [
+      "Inchon"
+    ],
+    "reject": [
+      "Gimpo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Incheon",
+    "checked": true
+  },
+  {
+    "id": "kr-025",
+    "text": "Which Seoul village keeps old hanok houses?",
+    "answer": "Bukchon",
+    "accept": [
+      "Bukchon Hanok Village"
+    ],
+    "reject": [
+      "Insadong"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bukchon_Hanok_Village",
+    "checked": true
+  },
+  {
+    "id": "kr-026",
+    "text": "Which buffer zone divides the peninsula?",
+    "answer": "DMZ",
+    "accept": [
+      "Demilitarized Zone",
+      "The DMZ",
+      "Korean Demilitarized Zone"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
+    "checked": true
+  },
+  {
+    "id": "kr-027",
+    "text": "Which Busan village has colourful stacked houses?",
+    "answer": "Gamcheon",
+    "accept": [
+      "Gamcheon Culture Village"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gamcheon_Culture_Village",
+    "checked": true
+  },
+  {
+    "id": "kr-028",
+    "text": "Which southwestern city is the home of bibimbap?",
+    "answer": "Jeonju",
+    "accept": [],
+    "reject": [
+      "Gwangju"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jeonju",
+    "checked": true
+  },
+  {
+    "id": "kr-029",
+    "text": "Which town hosted the 2018 Winter Olympics?",
+    "answer": "Pyeongchang",
+    "accept": [
+      "PyeongChang"
+    ],
+    "reject": [
+      "Gangneung"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+    "checked": true
+  },
+  {
+    "id": "kr-030",
+    "text": "Which planned city hosts many government ministries?",
+    "answer": "Sejong",
+    "accept": [
+      "Sejong City"
+    ],
+    "reject": [
+      "Daejeon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sejong_City",
+    "checked": true
+  },
+  {
+    "id": "kr-031",
+    "text": "Which beach festival in Boryeong gets everyone filthy?",
+    "answer": "Mud",
+    "accept": [
+      "Mud festival",
+      "Boryeong Mud Festival"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boryeong_Mud_Festival",
+    "checked": true
+  },
+  {
+    "id": "kr-032",
+    "text": "Which futuristic silver plaza did Zaha Hadid design?",
+    "answer": "Dongdaemun",
+    "accept": [
+      "DDP",
+      "Dongdaemun Design Plaza"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza",
+    "checked": true
+  },
+  {
+    "id": "kr-033",
+    "text": "What restored stream runs through central Seoul?",
+    "answer": "Cheonggyecheon",
+    "accept": [
+      "Cheonggye",
+      "Cheonggye Stream"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cheonggyecheon",
+    "checked": true
+  },
+  {
+    "id": "kr-034",
+    "text": "Which stone grandfathers guard Jeju?",
+    "answer": "Dol hareubang",
+    "accept": [
+      "Dolhareubang",
+      "Harubang",
+      "Hareubang"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dol_hareubang",
+    "checked": true
+  },
+  {
+    "id": "kr-035",
+    "text": "Which martial art with high kicks is the national sport?",
+    "answer": "Taekwondo",
+    "accept": [
+      "Tae kwon do"
+    ],
+    "reject": [
+      "Hapkido"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taekwondo",
+    "checked": true
+  },
+  {
+    "id": "kr-036",
+    "text": "How far did the team go at the 2002 World Cup?",
+    "answer": "Semi-finals",
+    "accept": [
+      "Semifinals",
+      "Semi finals",
+      "Fourth",
+      "4th",
+      "Semi-final",
+      "Semifinal"
+    ],
+    "reject": [
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Korea_at_the_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "kr-037",
+    "text": "Which forward won the Premier League Golden Boot in 2022?",
+    "answer": "Son Heung-min",
+    "accept": [
+      "Son",
+      "Heung-min Son",
+      "Sonny"
+    ],
+    "reject": [
+      "Hwang"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min",
+    "checked": true
+  },
+  {
+    "id": "kr-038",
+    "text": "Which midfielder won the Champions League with Manchester United?",
+    "answer": "Park Ji-sung",
+    "accept": [
+      "Park",
+      "Ji-sung Park",
+      "Park Jisung"
+    ],
+    "reject": [
+      "Son"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Park_Ji-sung",
+    "checked": true
+  },
+  {
+    "id": "kr-039",
+    "text": "Which Dutch coach became a hero in 2002?",
+    "answer": "Hiddink",
+    "accept": [
+      "Guus Hiddink"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guus_Hiddink",
+    "checked": true
+  },
+  {
+    "id": "kr-040",
+    "text": "Which skater is called Queen Yuna?",
+    "answer": "Kim Yuna",
+    "accept": [
+      "Yuna Kim",
+      "Kim Yu-na",
+      "Yuna"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yuna_Kim",
+    "checked": true
+  },
+  {
+    "id": "kr-041",
+    "text": "Which country did Korea knock out with a 2002 golden goal?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "Portugal"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahn_Jung-hwan",
+    "checked": true
+  },
+  {
+    "id": "kr-042",
+    "text": "What are the red-shirted football fans called?",
+    "answer": "Red Devils",
+    "accept": [
+      "The Red Devils"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Red_Devils_(supporters_club)",
+    "checked": true
+  },
+  {
+    "id": "kr-043",
+    "text": "Which esports star is the greatest League of Legends player?",
+    "answer": "Faker",
+    "accept": [
+      "Lee Sang-hyeok",
+      "Lee Sang-hyeok Faker"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Faker_(gamer)",
+    "checked": true
+  },
+  {
+    "id": "kr-044",
+    "text": "Which sport has Korea dominated with bows at the Olympics?",
+    "answer": "Archery",
+    "accept": [],
+    "reject": [
+      "Shooting"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Archery_at_the_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "kr-045",
+    "text": "Which pitcher was the first Korean in Major League Baseball?",
+    "answer": "Park Chan-ho",
+    "accept": [
+      "Chan Ho Park",
+      "Chan-ho Park"
+    ],
+    "reject": [
+      "Ryu"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chan_Ho_Park",
+    "checked": true
+  },
+  {
+    "id": "kr-046",
+    "text": "Which golfer sparked a boom by winning the 1998 US Women's Open?",
+    "answer": "Se-ri Pak",
+    "accept": [
+      "Pak Se-ri",
+      "Se Ri Pak",
+      "Pak"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pak_Se-ri",
+    "checked": true
+  },
+  {
+    "id": "kr-047",
+    "text": "Which swimmer won 400m freestyle gold in Beijing?",
+    "answer": "Park Tae-hwan",
+    "accept": [
+      "Tae-hwan Park",
+      "Park Taehwan"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Park_Tae-hwan",
+    "checked": true
+  },
+  {
+    "id": "kr-048",
+    "text": "Which defender joined Bayern Munich from Napoli in 2023?",
+    "answer": "Kim Min-jae",
+    "accept": [
+      "Min-jae Kim",
+      "Min-jae"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "checked": true
+  },
+  {
+    "id": "kr-049",
+    "text": "Which women's volleyball superstar played for Fenerbahçe?",
+    "answer": "Kim Yeon-koung",
+    "accept": [
+      "Yeon-Koung Kim",
+      "Kim Yeon-kyung"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kim_Yeon-koung",
+    "checked": true
+  },
+  {
+    "id": "kr-050",
+    "text": "Which marathon runner won gold in 1992?",
+    "answer": "Hwang",
+    "accept": [
+      "Hwang Young-cho",
+      "Hwang Yeong-jo",
+      "Hwang Young-jo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hwang_Young-cho",
+    "checked": true
+  },
+  {
+    "id": "kr-051",
+    "text": "What wrestling uses a cloth belt called a satba?",
+    "answer": "Ssireum",
+    "accept": [],
+    "reject": [
+      "Sumo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ssireum",
+    "checked": true
+  },
+  {
+    "id": "kr-052",
+    "text": "What spicy fermented cabbage is on every table?",
+    "answer": "Kimchi",
+    "accept": [
+      "Kimchee"
+    ],
+    "reject": [
+      "Sauerkraut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kimchi",
+    "checked": true
+  },
+  {
+    "id": "kr-053",
+    "text": "Which mixed rice bowl comes with vegetables and an egg?",
+    "answer": "Bibimbap",
+    "accept": [],
+    "reject": [
+      "Gimbap"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bibimbap",
+    "checked": true
+  },
+  {
+    "id": "kr-054",
+    "text": "Which seaweed rice rolls are picnic food?",
+    "answer": "Gimbap",
+    "accept": [
+      "Kimbap"
+    ],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gimbap",
+    "checked": true
+  },
+  {
+    "id": "kr-055",
+    "text": "Which chewy rice cakes swim in red chilli sauce?",
+    "answer": "Tteokbokki",
+    "accept": [
+      "Ddukbokki",
+      "Topokki",
+      "Tteok-bokki",
+      "Dukbokki"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tteokbokki",
+    "checked": true
+  },
+  {
+    "id": "kr-056",
+    "text": "Which marinated beef dish's name means \"fire meat\"?",
+    "answer": "Bulgogi",
+    "accept": [],
+    "reject": [
+      "Galbi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bulgogi",
+    "checked": true
+  },
+  {
+    "id": "kr-057",
+    "text": "What thick pork belly is grilled at the table?",
+    "answer": "Samgyeopsal",
+    "accept": [
+      "Samgyupsal"
+    ],
+    "reject": [
+      "Bulgogi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samgyeopsal",
+    "checked": true
+  },
+  {
+    "id": "kr-058",
+    "text": "Which clear spirit comes in small green bottles?",
+    "answer": "Soju",
+    "accept": [],
+    "reject": [
+      "Makgeolli"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soju",
+    "checked": true
+  },
+  {
+    "id": "kr-059",
+    "text": "Which milky rice wine is drunk from bowls?",
+    "answer": "Makgeolli",
+    "accept": [
+      "Makkoli",
+      "Makgeoli"
+    ],
+    "reject": [
+      "Soju"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makgeolli",
+    "checked": true
+  },
+  {
+    "id": "kr-060",
+    "text": "What does \"chimaek\" combine with beer?",
+    "answer": "Fried chicken",
+    "accept": [
+      "Chicken"
+    ],
+    "reject": [
+      "Pizza"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chimaek",
+    "checked": true
+  },
+  {
+    "id": "kr-061",
+    "text": "Which ginseng chicken soup is eaten on the hottest days?",
+    "answer": "Samgyetang",
+    "accept": [],
+    "reject": [
+      "Seolleongtang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samgye-tang",
+    "checked": true
+  },
+  {
+    "id": "kr-062",
+    "text": "Which cold buckwheat noodles come in icy broth?",
+    "answer": "Naengmyeon",
+    "accept": [
+      "Naengmyun",
+      "Nengmyun"
+    ],
+    "reject": [
+      "Japchae"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Naengmyeon",
+    "checked": true
+  },
+  {
+    "id": "kr-063",
+    "text": "Which glass noodle dish is served at parties?",
+    "answer": "Japchae",
+    "accept": [
+      "Chapchae"
+    ],
+    "reject": [
+      "Naengmyeon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Japchae",
+    "checked": true
+  },
+  {
+    "id": "kr-064",
+    "text": "Which black bean noodles are delivered on Black Day?",
+    "answer": "Jajangmyeon",
+    "accept": [
+      "Jjajangmyeon",
+      "Jajangmyun",
+      "Jjajangmyun"
+    ],
+    "reject": [
+      "Jjamppong"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jjajangmyeon",
+    "checked": true
+  },
+  {
+    "id": "kr-065",
+    "text": "Which red chilli paste is in everything?",
+    "answer": "Gochujang",
+    "accept": [
+      "Kochujang"
+    ],
+    "reject": [
+      "Doenjang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gochujang",
+    "checked": true
+  },
+  {
+    "id": "kr-066",
+    "text": "Which fermented soybean paste makes a stew?",
+    "answer": "Doenjang",
+    "accept": [],
+    "reject": [
+      "Gochujang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doenjang",
+    "checked": true
+  },
+  {
+    "id": "kr-067",
+    "text": "Which stew mixes Spam, sausages and ramyeon?",
+    "answer": "Army stew",
+    "accept": [
+      "Budae-jjigae",
+      "Budae jjigae"
+    ],
+    "reject": [
+      "Kimchi jjigae"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Budae-jjigae",
+    "checked": true
+  },
+  {
+    "id": "kr-068",
+    "text": "Which shaved ice dessert is topped with red beans?",
+    "answer": "Bingsu",
+    "accept": [
+      "Patbingsu",
+      "Bingsoo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bingsu",
+    "checked": true
+  },
+  {
+    "id": "kr-069",
+    "text": "Which street pancake is filled with sugar and cinnamon?",
+    "answer": "Hotteok",
+    "accept": [
+      "Hoddeok"
+    ],
+    "reject": [
+      "Jeon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hotteok",
+    "checked": true
+  },
+  {
+    "id": "kr-070",
+    "text": "What are the free little side dishes called?",
+    "answer": "Banchan",
+    "accept": [],
+    "reject": [
+      "Kimchi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banchan",
+    "checked": true
+  },
+  {
+    "id": "kr-071",
+    "text": "Which rice cakes are eaten at Chuseok?",
+    "answer": "Songpyeon",
+    "accept": [],
+    "reject": [
+      "Tteokguk"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Songpyeon",
+    "checked": true
+  },
+  {
+    "id": "kr-072",
+    "text": "Which soup makes you a year older at New Year?",
+    "answer": "Tteokguk",
+    "accept": [
+      "Rice cake soup",
+      "Dduk guk"
+    ],
+    "reject": [
+      "Miyeokguk"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tteokguk",
+    "checked": true
+  },
+  {
+    "id": "kr-073",
+    "text": "Which soup is eaten on your birthday?",
+    "answer": "Seaweed soup",
+    "accept": [
+      "Miyeok-guk",
+      "Miyeokguk",
+      "Seaweed"
+    ],
+    "reject": [
+      "Tteokguk"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miyeok-guk",
+    "checked": true
+  },
+  {
+    "id": "kr-074",
+    "text": "Which sugar honeycomb candy featured in \"Squid Game\"?",
+    "answer": "Dalgona",
+    "accept": [
+      "Ppopgi"
+    ],
+    "reject": [
+      "Hotteok"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dalgona",
+    "checked": true
+  },
+  {
+    "id": "kr-075",
+    "text": "What is seafood and spring onion pancake called?",
+    "answer": "Pajeon",
+    "accept": [
+      "Haemul pajeon",
+      "Jeon"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pajeon",
+    "checked": true
+  },
+  {
+    "id": "kr-076",
+    "text": "Which seven-member band sang \"Dynamite\" and \"Butter\"?",
+    "answer": "BTS",
+    "accept": [
+      "Bangtan Boys",
+      "Bangtan"
+    ],
+    "reject": [
+      "EXO"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/BTS",
+    "checked": true
+  },
+  {
+    "id": "kr-077",
+    "text": "Which girl group sang \"DDU-DU DDU-DU\"?",
+    "answer": "Blackpink",
+    "accept": [
+      "Black Pink"
+    ],
+    "reject": [
+      "Twice"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blackpink",
+    "checked": true
+  },
+  {
+    "id": "kr-078",
+    "text": "Which singer had a worldwide hit with \"Gangnam Style\"?",
+    "answer": "Psy",
+    "accept": [
+      "Park Jae-sang"
+    ],
+    "reject": [
+      "Rain"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gangnam_Style",
+    "checked": true
+  },
+  {
+    "id": "kr-079",
+    "text": "Which film won the Best Picture Oscar in 2020?",
+    "answer": "Parasite",
+    "accept": [
+      "Gisaengchung"
+    ],
+    "reject": [
+      "Oldboy"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+    "checked": true
+  },
+  {
+    "id": "kr-080",
+    "text": "Who directed \"Parasite\"?",
+    "answer": "Bong Joon-ho",
+    "accept": [
+      "Bong",
+      "Bong Joon Ho",
+      "Bong Joonho"
+    ],
+    "reject": [
+      "Park Chan-wook"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+    "checked": true
+  },
+  {
+    "id": "kr-081",
+    "text": "Who directed \"Oldboy\"?",
+    "answer": "Park Chan-wook",
+    "accept": [
+      "Park Chanwook",
+      "Chan-wook Park"
+    ],
+    "reject": [
+      "Bong Joon-ho"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Park_Chan-wook",
+    "checked": true
+  },
+  {
+    "id": "kr-082",
+    "text": "Which survival series became Netflix's biggest show in 2021?",
+    "answer": "Squid Game",
+    "accept": [
+      "Squid Games",
+      "Ojingeo Game"
+    ],
+    "reject": [
+      "Kingdom"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Squid_Game",
+    "checked": true
+  },
+  {
+    "id": "kr-083",
+    "text": "Which novelist won the 2024 Nobel Prize?",
+    "answer": "Han Kang",
+    "accept": [
+      "Kang Han",
+      "Han"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Han_Kang",
+    "checked": true
+  },
+  {
+    "id": "kr-084",
+    "text": "Which Han Kang novel is about a woman who stops eating meat?",
+    "answer": "The Vegetarian",
+    "accept": [
+      "Vegetarian"
+    ],
+    "reject": [
+      "Human Acts"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Vegetarian",
+    "checked": true
+  },
+  {
+    "id": "kr-085",
+    "text": "Which zombie film is set on a KTX train?",
+    "answer": "Train to Busan",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Train_to_Busan",
+    "checked": true
+  },
+  {
+    "id": "kr-086",
+    "text": "Which colourful traditional dress is worn on holidays?",
+    "answer": "Hanbok",
+    "accept": [],
+    "reject": [
+      "Kimono"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hanbok",
+    "checked": true
+  },
+  {
+    "id": "kr-087",
+    "text": "What are traditional wooden houses called?",
+    "answer": "Hanok",
+    "accept": [],
+    "reject": [
+      "Hanbok"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanok",
+    "checked": true
+  },
+  {
+    "id": "kr-088",
+    "text": "Which solo storytelling singing comes with a drum?",
+    "answer": "Pansori",
+    "accept": [],
+    "reject": [
+      "Arirang"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pansori",
+    "checked": true
+  },
+  {
+    "id": "kr-089",
+    "text": "What is the best-loved folk song?",
+    "answer": "Arirang",
+    "accept": [],
+    "reject": [
+      "Aegukga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arirang",
+    "checked": true
+  },
+  {
+    "id": "kr-090",
+    "text": "Which video artist built towers of televisions?",
+    "answer": "Nam June Paik",
+    "accept": [
+      "Paik",
+      "Paik Nam-june",
+      "Nam Jun Paik"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nam_June_Paik",
+    "checked": true
+  },
+  {
+    "id": "kr-091",
+    "text": "Which baby animal song became YouTube's most viewed video?",
+    "answer": "Baby Shark",
+    "accept": [],
+    "reject": [
+      "Gangnam Style"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baby_Shark",
+    "checked": true
+  },
+  {
+    "id": "kr-092",
+    "text": "Which 2002 drama made Nami Island famous?",
+    "answer": "Winter Sonata",
+    "accept": [],
+    "reject": [
+      "Autumn Tale"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Winter_Sonata",
+    "checked": true
+  },
+  {
+    "id": "kr-093",
+    "text": "Which drama has a paraglider landing in the North?",
+    "answer": "Crash Landing",
+    "accept": [
+      "Crash Landing on You"
+    ],
+    "reject": [
+      "Goblin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crash_Landing_on_You",
+    "checked": true
+  },
+  {
+    "id": "kr-094",
+    "text": "What is the global wave of Korean culture called?",
+    "answer": "Hallyu",
+    "accept": [
+      "Korean Wave",
+      "The Korean Wave"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Korean_Wave",
+    "checked": true
+  },
+  {
+    "id": "kr-095",
+    "text": "Which pale green pottery is Goryeo's treasure?",
+    "answer": "Celadon",
+    "accept": [
+      "Cheongja"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goryeo_ware",
+    "checked": true
+  },
+  {
+    "id": "kr-096",
+    "text": "Which company makes Galaxy phones?",
+    "answer": "Samsung",
+    "accept": [],
+    "reject": [
+      "LG"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samsung_Galaxy",
+    "checked": true
+  },
+  {
+    "id": "kr-097",
+    "text": "Who founded Hyundai?",
+    "answer": "Chung Ju-yung",
+    "accept": [
+      "Chung",
+      "Jeong Ju-yeong",
+      "Chung Ju-Yung"
+    ],
+    "reject": [
+      "Lee Byung-chul"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chung_Ju-yung",
+    "checked": true
+  },
+  {
+    "id": "kr-098",
+    "text": "Which Korean became UN secretary-general in 2007?",
+    "answer": "Ban Ki-moon",
+    "accept": [
+      "Ban",
+      "Ban Kimoon"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ban_Ki-moon",
+    "checked": true
+  },
+  {
+    "id": "kr-099",
+    "text": "Which president won the Nobel Peace Prize in 2000?",
+    "answer": "Kim Dae-jung",
+    "accept": [
+      "Kim Daejung"
+    ],
+    "reject": [
+      "Kim Young-sam"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kim_Dae-jung",
+    "checked": true
+  },
+  {
+    "id": "kr-100",
+    "text": "Which actor won an Oscar for \"Minari\"?",
+    "answer": "Youn Yuh-jung",
+    "accept": [
+      "Yuh-jung Youn",
+      "Youn",
+      "Yoon Yeo-jeong"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Youn_Yuh-jung",
+    "checked": true
+  },
+  {
+    "id": "kr-101",
+    "text": "Who was the first Korean in space, in 2008?",
+    "answer": "Yi So-yeon",
+    "accept": [
+      "Yi Soyeon",
+      "Soyeon Yi",
+      "Lee So-yeon"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yi_So-yeon",
+    "checked": true
+  },
+  {
+    "id": "kr-102",
+    "text": "What is the Korean alphabet called?",
+    "answer": "Hangul",
+    "accept": [
+      "Hangeul"
+    ],
+    "reject": [
+      "Kanji"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hangul",
+    "checked": true
+  },
+  {
+    "id": "kr-103",
+    "text": "What currency do people use?",
+    "answer": "Won",
+    "accept": [
+      "South Korean won",
+      "KRW"
+    ],
+    "reject": [
+      "Yen"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Korean_won",
+    "checked": true
+  },
+  {
+    "id": "kr-104",
+    "text": "What symbol is in the middle of the flag?",
+    "answer": "Taegeuk",
+    "accept": [
+      "Taeguk",
+      "Yin and yang",
+      "Yin yang"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_South_Korea",
+    "checked": true
+  },
+  {
+    "id": "kr-105",
+    "text": "Which flower is the national symbol?",
+    "answer": "Rose of Sharon",
+    "accept": [
+      "Mugunghwa",
+      "Hibiscus",
+      "Hibiscus syriacus"
+    ],
+    "reject": [
+      "Cherry blossom"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_syriacus",
+    "checked": true
+  },
+  {
+    "id": "kr-106",
+    "text": "Which autumn harvest holiday sends everyone home?",
+    "answer": "Chuseok",
+    "accept": [
+      "Hangawi"
+    ],
+    "reject": [
+      "Seollal"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chuseok",
+    "checked": true
+  },
+  {
+    "id": "kr-107",
+    "text": "What is Lunar New Year called?",
+    "answer": "Seollal",
+    "accept": [],
+    "reject": [
+      "Chuseok"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Korean_New_Year",
+    "checked": true
+  },
+  {
+    "id": "kr-108",
+    "text": "What is the heated floor system called?",
+    "answer": "Ondol",
+    "accept": [],
+    "reject": [
+      "Hanok"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ondol",
+    "checked": true
+  },
+  {
+    "id": "kr-109",
+    "text": "What do people call public bathhouses with sleeping rooms?",
+    "answer": "Jjimjilbang",
+    "accept": [],
+    "reject": [
+      "Onsen"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jjimjilbang",
+    "checked": true
+  },
+  {
+    "id": "kr-110",
+    "text": "What does a man call his older brother?",
+    "answer": "Hyung",
+    "accept": [
+      "Hyeong"
+    ],
+    "reject": [
+      "Oppa"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pronouns_in_Korean",
+    "checked": true
+  },
+  {
+    "id": "kr-111",
+    "text": "What are private after-school cram schools called?",
+    "answer": "Hagwon",
+    "accept": [
+      "Hagwons"
+    ],
+    "reject": [
+      "Suneung"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hagwon",
+    "checked": true
+  },
+  {
+    "id": "kr-112",
+    "text": "Which dreaded November exam stops the traffic?",
+    "answer": "Suneung",
+    "accept": [
+      "CSAT",
+      "College Scholastic Ability Test"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/College_Scholastic_Ability_Test",
+    "checked": true
+  },
+  {
+    "id": "kr-113",
+    "text": "Which high-speed train links Seoul and Busan?",
+    "answer": "KTX",
+    "accept": [
+      "Korea Train Express"
+    ],
+    "reject": [
+      "SRT"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/KTX",
+    "checked": true
+  },
+  {
+    "id": "kr-114",
+    "text": "What are the women free-divers of Jeju called?",
+    "answer": "Haenyeo",
+    "accept": [
+      "Henyeo"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haenyeo",
+    "checked": true
+  },
+  {
+    "id": "kr-115",
+    "text": "Which messaging app does nearly everyone use?",
+    "answer": "KakaoTalk",
+    "accept": [
+      "Kakao",
+      "Katalk"
+    ],
+    "reject": [
+      "Line"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/KakaoTalk",
+    "checked": true
+  }
+]

@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "vn-001",
+    "text": "Who declared independence in Hanoi in 1945?",
+    "answer": "Ho Chi Minh",
+    "accept": [
+      "Uncle Ho",
+      "Bac Ho",
+      "Hồ Chí Minh"
+    ],
+    "reject": [
+      "Vo Nguyen Giap"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+    "checked": true
+  },
+  {
+    "id": "vn-002",
+    "text": "Which European country ruled Vietnam until 1954?",
+    "answer": "France",
+    "accept": [
+      "The French"
+    ],
+    "reject": [
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Indochina",
+    "checked": true
+  },
+  {
+    "id": "vn-003",
+    "text": "Which 1954 battle ended French rule?",
+    "answer": "Dien Bien Phu",
+    "accept": [
+      "Điện Biên Phủ"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu",
+    "checked": true
+  },
+  {
+    "id": "vn-004",
+    "text": "Which sisters rebelled against the Han in AD 40?",
+    "answer": "Trung",
+    "accept": [
+      "Trung Sisters",
+      "The Trung Sisters",
+      "Hai Ba Trung",
+      "Trưng"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters",
+    "checked": true
+  },
+  {
+    "id": "vn-005",
+    "text": "Which imperial city was the Nguyen dynasty's capital?",
+    "answer": "Hue",
+    "accept": [
+      "Huế"
+    ],
+    "reject": [
+      "Hanoi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hu%E1%BA%BF",
+    "checked": true
+  },
+  {
+    "id": "vn-006",
+    "text": "Which general defeated the Mongols in the 13th century?",
+    "answer": "Tran Hung Dao",
+    "accept": [
+      "Trần Hưng Đạo",
+      "Hung Dao"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o",
+    "checked": true
+  },
+  {
+    "id": "vn-007",
+    "text": "Which general won at Dien Bien Phu?",
+    "answer": "Giap",
+    "accept": [
+      "Vo Nguyen Giap",
+      "Võ Nguyên Giáp",
+      "General Giap"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/V%C3%B5_Nguy%C3%AAn_Gi%C3%A1p",
+    "checked": true
+  },
+  {
+    "id": "vn-008",
+    "text": "Which emperor founded the Nguyen dynasty in 1802?",
+    "answer": "Gia Long",
+    "accept": [],
+    "reject": [
+      "Bao Dai",
+      "Quang Trung"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gia_Long",
+    "checked": true
+  },
+  {
+    "id": "vn-009",
+    "text": "Who was the last emperor?",
+    "answer": "Bao Dai",
+    "accept": [
+      "Bảo Đại"
+    ],
+    "reject": [
+      "Gia Long"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B%E1%BA%A3o_%C4%90%E1%BA%A1i",
+    "checked": true
+  },
+  {
+    "id": "vn-010",
+    "text": "Which hero got a magic sword from a turtle?",
+    "answer": "Le Loi",
+    "accept": [
+      "Lê Lợi"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake",
+    "checked": true
+  },
+  {
+    "id": "vn-011",
+    "text": "What was Ho Chi Minh City called before 1976?",
+    "answer": "Saigon",
+    "accept": [
+      "Sài Gòn"
+    ],
+    "reject": [
+      "Hanoi"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+    "checked": true
+  },
+  {
+    "id": "vn-012",
+    "text": "Which underground network near Saigon hid fighters?",
+    "answer": "Cu Chi",
+    "accept": [
+      "Cu Chi tunnels",
+      "Củ Chi"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/C%E1%BB%A7_Chi_tunnels",
+    "checked": true
+  },
+  {
+    "id": "vn-013",
+    "text": "What is the capital of Vietnam?",
+    "answer": "Hanoi",
+    "accept": [
+      "Ha Noi"
+    ],
+    "reject": [
+      "Saigon",
+      "Ho Chi Minh City"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hanoi",
+    "checked": true
+  },
+  {
+    "id": "vn-014",
+    "text": "What is the biggest city?",
+    "answer": "Saigon",
+    "accept": [
+      "Ho Chi Minh City",
+      "HCMC",
+      "Ho Chi Minh"
+    ],
+    "reject": [
+      "Hanoi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+    "checked": true
+  },
+  {
+    "id": "vn-015",
+    "text": "Which bay has thousands of limestone islands?",
+    "answer": "Ha Long",
+    "accept": [
+      "Halong",
+      "Ha Long Bay",
+      "Halong Bay",
+      "Hạ Long"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+    "checked": true
+  },
+  {
+    "id": "vn-016",
+    "text": "Which old trading town glows with lanterns?",
+    "answer": "Hoi An",
+    "accept": [
+      "Hội An"
+    ],
+    "reject": [
+      "Hue"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/H%E1%BB%99i_An_Ancient_Town",
+    "checked": true
+  },
+  {
+    "id": "vn-017",
+    "text": "Which coastal city has a fire-breathing dragon bridge?",
+    "answer": "Da Nang",
+    "accept": [
+      "Danang",
+      "Đà Nẵng"
+    ],
+    "reject": [
+      "Nha Trang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)",
+    "checked": true
+  },
+  {
+    "id": "vn-018",
+    "text": "Which misty town is known for rice terraces and trekking?",
+    "answer": "Sapa",
+    "accept": [
+      "Sa Pa"
+    ],
+    "reject": [
+      "Da Lat"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sa_Pa_(town)",
+    "checked": true
+  },
+  {
+    "id": "vn-019",
+    "text": "Which cool highland city is known for flowers and pines?",
+    "answer": "Da Lat",
+    "accept": [
+      "Dalat",
+      "Đà Lạt"
+    ],
+    "reject": [
+      "Sapa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Da_Lat",
+    "checked": true
+  },
+  {
+    "id": "vn-020",
+    "text": "What is the highest mountain?",
+    "answer": "Fansipan",
+    "accept": [
+      "Phan Xi Păng",
+      "Phan Xi Pang"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fansipan",
+    "checked": true
+  },
+  {
+    "id": "vn-021",
+    "text": "Which river ends in the great southern delta?",
+    "answer": "Mekong",
+    "accept": [
+      "The Mekong",
+      "Mekong River"
+    ],
+    "reject": [
+      "Red River"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mekong_Delta",
+    "checked": true
+  },
+  {
+    "id": "vn-022",
+    "text": "Which river flows through the capital?",
+    "answer": "Red River",
+    "accept": [
+      "Red",
+      "Song Hong",
+      "Hong River"
+    ],
+    "reject": [
+      "Mekong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Red_River_(Asia)",
+    "checked": true
+  },
+  {
+    "id": "vn-023",
+    "text": "What is the world's largest cave?",
+    "answer": "Son Doong",
+    "accept": [
+      "Hang Son Doong",
+      "Sơn Đoòng"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng",
+    "checked": true
+  },
+  {
+    "id": "vn-024",
+    "text": "Which island is known for fish sauce, pepper and beaches?",
+    "answer": "Phu Quoc",
+    "accept": [
+      "Phú Quốc"
+    ],
+    "reject": [
+      "Con Dao"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c",
+    "checked": true
+  },
+  {
+    "id": "vn-025",
+    "text": "Which lake is in the heart of Hanoi's old quarter?",
+    "answer": "Hoan Kiem",
+    "accept": [
+      "Hoàn Kiếm",
+      "Hoan Kiem Lake",
+      "Sword Lake"
+    ],
+    "reject": [
+      "West Lake"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake",
+    "checked": true
+  },
+  {
+    "id": "vn-026",
+    "text": "Which bridge is held up by giant stone hands?",
+    "answer": "Golden Bridge",
+    "accept": [
+      "The Golden Bridge",
+      "Cau Vang",
+      "Hands Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Golden_Bridge_(Vietnam)",
+    "checked": true
+  },
+  {
+    "id": "vn-027",
+    "text": "Which Hanoi temple honours Confucius and early scholars?",
+    "answer": "Literature",
+    "accept": [
+      "Temple of Literature",
+      "The Temple of Literature",
+      "Van Mieu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Temple_of_Literature%2C_Hanoi",
+    "checked": true
+  },
+  {
+    "id": "vn-028",
+    "text": "Which Cham temple ruins lie near Hoi An?",
+    "answer": "My Son",
+    "accept": [
+      "Mỹ Sơn"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n_Sanctuary",
+    "checked": true
+  },
+  {
+    "id": "vn-029",
+    "text": "Which resort town has red and white sand dunes?",
+    "answer": "Mui Ne",
+    "accept": [
+      "Mũi Né"
+    ],
+    "reject": [
+      "Nha Trang"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M%C5%A9i_N%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "vn-030",
+    "text": "Which beach city hosts big resorts in Khanh Hoa?",
+    "answer": "Nha Trang",
+    "accept": [],
+    "reject": [
+      "Vung Tau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nha_Trang",
+    "checked": true
+  },
+  {
+    "id": "vn-031",
+    "text": "Which floating market near Can Tho starts at dawn?",
+    "answer": "Cai Rang",
+    "accept": [
+      "Cái Răng"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C%E1%BA%A7n_Th%C6%A1",
+    "checked": true
+  },
+  {
+    "id": "vn-032",
+    "text": "Which province is called \"Ha Long Bay on land\"?",
+    "answer": "Ninh Binh",
+    "accept": [
+      "Ninh Bình",
+      "Tam Coc",
+      "Trang An"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tam_C%E1%BB%91c_%E2%80%93_B%C3%ADch_%C4%90%E1%BB%99ng",
+    "checked": true
+  },
+  {
+    "id": "vn-033",
+    "text": "Which mountainous northern province has a famous motorbike loop?",
+    "answer": "Ha Giang",
+    "accept": [
+      "Hà Giang"
+    ],
+    "reject": [
+      "Lao Cai"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/H%C3%A0_Giang_province",
+    "checked": true
+  },
+  {
+    "id": "vn-034",
+    "text": "Which market with a clock tower is a Saigon icon?",
+    "answer": "Ben Thanh",
+    "accept": [
+      "Bến Thành",
+      "Ben Thanh Market"
+    ],
+    "reject": [
+      "Dong Xuan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Th%C3%A0nh_Market",
+    "checked": true
+  },
+  {
+    "id": "vn-035",
+    "text": "Which Saigon skyscraper is the tallest in the country?",
+    "answer": "Landmark 81",
+    "accept": [
+      "Landmark"
+    ],
+    "reject": [
+      "Bitexco"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Landmark_81",
+    "checked": true
+  },
+  {
+    "id": "vn-036",
+    "text": "What is Vietnam's western neighbour with Vientiane as capital?",
+    "answer": "Laos",
+    "accept": [],
+    "reject": [
+      "Cambodia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "checked": true
+  },
+  {
+    "id": "vn-037",
+    "text": "What is the most popular sport?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Badminton"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Vietnam",
+    "checked": true
+  },
+  {
+    "id": "vn-038",
+    "text": "What is the football team nicknamed?",
+    "answer": "Golden Star",
+    "accept": [
+      "Golden Star Warriors",
+      "Golden Dragons",
+      "Golden Stars"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vietnam_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "vn-039",
+    "text": "Which Korean coach led Vietnam to the 2018 regional title?",
+    "answer": "Park Hang-seo",
+    "accept": [
+      "Park",
+      "Park Hang Seo",
+      "Hang-seo Park"
+    ],
+    "reject": [
+      "Hiddink"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Park_Hang-seo",
+    "checked": true
+  },
+  {
+    "id": "vn-040",
+    "text": "Who won Vietnam's first Olympic gold, in 2016?",
+    "answer": "Hoang Xuan Vinh",
+    "accept": [
+      "Hoàng Xuân Vinh",
+      "Xuan Vinh",
+      "Vinh"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ho%C3%A0ng_Xu%C3%A2n_Vinh",
+    "checked": true
+  },
+  {
+    "id": "vn-041",
+    "text": "In which sport was that first Olympic gold won?",
+    "answer": "Shooting",
+    "accept": [
+      "Air pistol",
+      "Pistol",
+      "Pistol shooting"
+    ],
+    "reject": [
+      "Taekwondo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ho%C3%A0ng_Xu%C3%A2n_Vinh",
+    "checked": true
+  },
+  {
+    "id": "vn-042",
+    "text": "Which winger was the star of Vietnam's 2018 team?",
+    "answer": "Quang Hai",
+    "accept": [
+      "Nguyen Quang Hai",
+      "Nguyễn Quang Hải",
+      "Hai"
+    ],
+    "reject": [
+      "Cong Phuong"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Quang_H%E1%BA%A3i_(footballer%2C_born_1997)",
+    "checked": true
+  },
+  {
+    "id": "vn-043",
+    "text": "Which woman footballer is Vietnam's top goalscorer?",
+    "answer": "Huynh Nhu",
+    "accept": [
+      "Huỳnh Như",
+      "Nhu"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hu%E1%BB%B3nh_Nh%C6%B0",
+    "checked": true
+  },
+  {
+    "id": "vn-044",
+    "text": "What is the regional football cup, won in 2008 and 2018?",
+    "answer": "AFF Cup",
+    "accept": [
+      "AFF",
+      "AFF Championship",
+      "ASEAN Championship",
+      "AFF Suzuki Cup",
+      "Suzuki Cup",
+      "ASEAN Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/ASEAN_Championship",
+    "checked": true
+  },
+  {
+    "id": "vn-045",
+    "text": "Which Vietnamese martial art was founded in 1938?",
+    "answer": "Vovinam",
+    "accept": [
+      "Viet Vo Dao"
+    ],
+    "reject": [
+      "Taekwondo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vovinam",
+    "checked": true
+  },
+  {
+    "id": "vn-046",
+    "text": "Which foot shuttlecock game is played in parks?",
+    "answer": "Da cau",
+    "accept": [
+      "Đá cầu",
+      "Jianzi",
+      "Shuttlecock"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jianzi",
+    "checked": true
+  },
+  {
+    "id": "vn-047",
+    "text": "Which taekwondo fighter won the first Olympic medal in 2000?",
+    "answer": "Hieu Ngan",
+    "accept": [
+      "Tran Hieu Ngan",
+      "Trần Hiếu Ngân",
+      "Ngan"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Hi%E1%BA%BFu_Ng%C3%A2n",
+    "checked": true
+  },
+  {
+    "id": "vn-048",
+    "text": "Which swimmer won eight golds at the 2015 SEA Games?",
+    "answer": "Anh Vien",
+    "accept": [
+      "Nguyen Thi Anh Vien",
+      "Nguyễn Thị Ánh Viên",
+      "Vien"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_%C3%81nh_Vi%C3%AAn",
+    "checked": true
+  },
+  {
+    "id": "vn-049",
+    "text": "Which beef or chicken noodle soup is the national dish?",
+    "answer": "Pho",
+    "accept": [
+      "Phở"
+    ],
+    "reject": [
+      "Bun bo Hue"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pho",
+    "checked": true
+  },
+  {
+    "id": "vn-050",
+    "text": "Which baguette sandwich came from French bread?",
+    "answer": "Banh mi",
+    "accept": [
+      "Bánh mì"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC",
+    "checked": true
+  },
+  {
+    "id": "vn-051",
+    "text": "Which fresh rice paper rolls come with peanut sauce?",
+    "answer": "Summer rolls",
+    "accept": [
+      "Goi cuon",
+      "Gỏi cuốn",
+      "Fresh spring rolls",
+      "Summer roll",
+      "Spring rolls"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+    "checked": true
+  },
+  {
+    "id": "vn-052",
+    "text": "Which salty sauce is made from anchovies?",
+    "answer": "Fish sauce",
+    "accept": [
+      "Nuoc mam",
+      "Nước mắm"
+    ],
+    "reject": [
+      "Soy sauce"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fish_sauce",
+    "checked": true
+  },
+  {
+    "id": "vn-053",
+    "text": "Which coffee is topped with whipped yolk?",
+    "answer": "Egg coffee",
+    "accept": [
+      "Ca phe trung",
+      "Egg"
+    ],
+    "reject": [
+      "Coconut coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Egg_coffee",
+    "checked": true
+  },
+  {
+    "id": "vn-054",
+    "text": "Which sweet milk goes in iced coffee?",
+    "answer": "Condensed milk",
+    "accept": [
+      "Condensed",
+      "Sweetened condensed milk"
+    ],
+    "reject": [
+      "Coconut milk"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee",
+    "checked": true
+  },
+  {
+    "id": "vn-055",
+    "text": "Which Hanoi grilled pork and noodle dish did Obama eat?",
+    "answer": "Bun cha",
+    "accept": [
+      "Bún chả"
+    ],
+    "reject": [
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bun_cha",
+    "checked": true
+  },
+  {
+    "id": "vn-056",
+    "text": "Which spicy beef noodle soup comes from the old imperial city?",
+    "answer": "Bun bo Hue",
+    "accept": [
+      "Bún bò Huế",
+      "Bun bo"
+    ],
+    "reject": [
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%BAn_b%C3%B2_Hu%E1%BA%BF",
+    "checked": true
+  },
+  {
+    "id": "vn-057",
+    "text": "Which crispy yellow pancake is stuffed with prawns and pork?",
+    "answer": "Banh xeo",
+    "accept": [
+      "Bánh xèo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o",
+    "checked": true
+  },
+  {
+    "id": "vn-058",
+    "text": "Which \"broken\" rice comes with a grilled pork chop?",
+    "answer": "Com tam",
+    "accept": [
+      "Cơm tấm",
+      "Broken rice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/C%C6%A1m_t%E1%BA%A5m",
+    "checked": true
+  },
+  {
+    "id": "vn-059",
+    "text": "Which chewy noodles are a Hoi An speciality?",
+    "answer": "Cao lau",
+    "accept": [
+      "Cao lầu"
+    ],
+    "reject": [
+      "Mi quang"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cao_l%E1%BA%A7u",
+    "checked": true
+  },
+  {
+    "id": "vn-060",
+    "text": "Which turmeric fish with dill is a Hanoi classic?",
+    "answer": "Cha ca",
+    "accept": [
+      "Chả cá",
+      "Cha ca La Vong"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng",
+    "checked": true
+  },
+  {
+    "id": "vn-061",
+    "text": "Which square sticky rice cake is eaten at Tet?",
+    "answer": "Banh chung",
+    "accept": [
+      "Bánh chưng"
+    ],
+    "reject": [
+      "Banh mi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng",
+    "checked": true
+  },
+  {
+    "id": "vn-062",
+    "text": "Which crab and tomato noodle soup is a northern favourite?",
+    "answer": "Bun rieu",
+    "accept": [
+      "Bún riêu"
+    ],
+    "reject": [
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B%C3%BAn_ri%C3%AAu",
+    "checked": true
+  },
+  {
+    "id": "vn-063",
+    "text": "Which steamed rice rolls are filled with pork and mushroom?",
+    "answer": "Banh cuon",
+    "accept": [
+      "Bánh cuốn"
+    ],
+    "reject": [
+      "Goi cuon"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_cu%E1%BB%91n",
+    "checked": true
+  },
+  {
+    "id": "vn-064",
+    "text": "Which sweet dessert soup is served in a glass?",
+    "answer": "Che",
+    "accept": [
+      "Chè"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A8",
+    "checked": true
+  },
+  {
+    "id": "vn-065",
+    "text": "Which green vegetable is fried with garlic everywhere?",
+    "answer": "Morning glory",
+    "accept": [
+      "Water spinach",
+      "Rau muong"
+    ],
+    "reject": [
+      "Bok choy"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ipomoea_aquatica",
+    "checked": true
+  },
+  {
+    "id": "vn-066",
+    "text": "Which fresh light beer is sold for pennies on Hanoi corners?",
+    "answer": "Bia hoi",
+    "accept": [
+      "Bia hơi"
+    ],
+    "reject": [
+      "Tiger"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bia_h%C6%A1i",
+    "checked": true
+  },
+  {
+    "id": "vn-067",
+    "text": "Which coffee bean makes Vietnam a top exporter?",
+    "answer": "Robusta",
+    "accept": [],
+    "reject": [
+      "Arabica"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Vietnam",
+    "checked": true
+  },
+  {
+    "id": "vn-068",
+    "text": "Which strong-smelling purple paste is made from shrimp?",
+    "answer": "Mam tom",
+    "accept": [
+      "Mắm tôm",
+      "Shrimp paste"
+    ],
+    "reject": [
+      "Fish sauce"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shrimp_paste",
+    "checked": true
+  },
+  {
+    "id": "vn-069",
+    "text": "Which spiny fruit's name is \"sầu riêng\"?",
+    "answer": "Durian",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Durian",
+    "checked": true
+  },
+  {
+    "id": "vn-070",
+    "text": "Which stuffed duck egg is eaten with herbs?",
+    "answer": "Balut",
+    "accept": [
+      "Trung vit lon",
+      "Hot vit lon"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Balut_(food)",
+    "checked": true
+  },
+  {
+    "id": "vn-071",
+    "text": "Which long silk dress is worn over trousers?",
+    "answer": "Ao dai",
+    "accept": [
+      "Áo dài"
+    ],
+    "reject": [
+      "Hanbok"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C3%81o_d%C3%A0i",
+    "checked": true
+  },
+  {
+    "id": "vn-072",
+    "text": "Which cone-shaped hat is made of leaves?",
+    "answer": "Non la",
+    "accept": [
+      "Conical hat",
+      "Nón lá",
+      "Nón",
+      "Rice hat"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/N%C3%B3n_l%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "vn-073",
+    "text": "Which puppets perform on a pond?",
+    "answer": "Water puppets",
+    "accept": [
+      "Water",
+      "Water puppetry",
+      "Mua roi nuoc"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Water_puppetry",
+    "checked": true
+  },
+  {
+    "id": "vn-074",
+    "text": "What is Lunar New Year called?",
+    "answer": "Tet",
+    "accept": [
+      "Tết",
+      "Tet Nguyen Dan"
+    ],
+    "reject": [
+      "Seollal"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/T%E1%BA%BFt",
+    "checked": true
+  },
+  {
+    "id": "vn-075",
+    "text": "What red packets are given to children?",
+    "answer": "Lucky money",
+    "accept": [
+      "Li xi",
+      "Lì xì",
+      "Red envelopes"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/T%E1%BA%BFt",
+    "checked": true
+  },
+  {
+    "id": "vn-076",
+    "text": "Which 3,000-line epic poem did Nguyen Du write?",
+    "answer": "Tale of Kieu",
+    "accept": [
+      "The Tale of Kieu",
+      "Truyen Kieu",
+      "Kieu",
+      "Truyện Kiều"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Tale_of_Kieu",
+    "checked": true
+  },
+  {
+    "id": "vn-077",
+    "text": "Which one-string instrument is played with a pluck?",
+    "answer": "Dan bau",
+    "accept": [
+      "Đàn bầu"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_b%E1%BA%A7u",
+    "checked": true
+  },
+  {
+    "id": "vn-078",
+    "text": "Which southern reformed opera is still loved?",
+    "answer": "Cai luong",
+    "accept": [
+      "Cải lương"
+    ],
+    "reject": [
+      "Cheo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C%E1%BA%A3i_l%C6%B0%C6%A1ng",
+    "checked": true
+  },
+  {
+    "id": "vn-079",
+    "text": "Which northern folk singing comes from Bac Ninh?",
+    "answer": "Quan ho",
+    "accept": [
+      "Quan họ"
+    ],
+    "reject": [
+      "Ca tru"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Quan_h%E1%BB%8D",
+    "checked": true
+  },
+  {
+    "id": "vn-080",
+    "text": "Which singer made viral hits like \"Lac Troi\"?",
+    "answer": "Son Tung",
+    "accept": [
+      "Son Tung M-TP",
+      "Sơn Tùng M-TP",
+      "Sơn Tùng"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C6%A1n_T%C3%B9ng_M-TP",
+    "checked": true
+  },
+  {
+    "id": "vn-081",
+    "text": "Which film about papaya was Oscar-nominated in 1994?",
+    "answer": "Green Papaya",
+    "accept": [
+      "The Scent of Green Papaya",
+      "Scent of Green Papaya"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Scent_of_Green_Papaya",
+    "checked": true
+  },
+  {
+    "id": "vn-082",
+    "text": "Which writer from Vietnam won a Pulitzer for \"The Sympathizer\"?",
+    "answer": "Nguyen",
+    "accept": [
+      "Viet Thanh Nguyen"
+    ],
+    "reject": [
+      "Ocean Vuong"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Viet_Thanh_Nguyen",
+    "checked": true
+  },
+  {
+    "id": "vn-083",
+    "text": "Which girl from a famous war photo became a peace campaigner?",
+    "answer": "Kim Phuc",
+    "accept": [
+      "Phan Thi Kim Phuc",
+      "Phan Thị Kim Phúc"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phan_Thi_Kim_Phuc",
+    "checked": true
+  },
+  {
+    "id": "vn-084",
+    "text": "Which monk taught mindfulness from Plum Village?",
+    "answer": "Thich Nhat Hanh",
+    "accept": [
+      "Nhat Hanh",
+      "Thích Nhất Hạnh"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh",
+    "checked": true
+  },
+  {
+    "id": "vn-085",
+    "text": "Which founder of VietJet became the first woman billionaire?",
+    "answer": "Thao",
+    "accept": [
+      "Nguyen Thi Phuong Thao",
+      "Nguyễn Thị Phương Thảo",
+      "Phuong Thao"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Ph%C6%B0%C6%A1ng_Th%E1%BA%A3o",
+    "checked": true
+  },
+  {
+    "id": "vn-086",
+    "text": "Which mathematician won the Fields Medal in 2010?",
+    "answer": "Ngo Bao Chau",
+    "accept": [
+      "Ngô Bảo Châu",
+      "Bao Chau",
+      "Chau"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ng%C3%B4_B%E1%BA%A3o_Ch%C3%A2u",
+    "checked": true
+  },
+  {
+    "id": "vn-087",
+    "text": "Who was the first Vietnamese in space, in 1980?",
+    "answer": "Pham Tuan",
+    "accept": [
+      "Phạm Tuân",
+      "Tuan"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ph%E1%BA%A1m_Tu%C3%A2n",
+    "checked": true
+  },
+  {
+    "id": "vn-088",
+    "text": "Which electric car maker did Pham Nhat Vuong start?",
+    "answer": "VinFast",
+    "accept": [
+      "Vinfast",
+      "Vin Fast",
+      "Vingroup"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/VinFast",
+    "checked": true
+  },
+  {
+    "id": "vn-089",
+    "text": "What currency do people use?",
+    "answer": "Dong",
+    "accept": [
+      "Vietnamese dong",
+      "VND",
+      "Đồng"
+    ],
+    "reject": [
+      "Baht",
+      "Kip"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vietnamese_%C4%91%E1%BB%93ng",
+    "checked": true
+  },
+  {
+    "id": "vn-090",
+    "text": "What yellow shape is on the red flag?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Gold star"
+    ],
+    "reject": [
+      "Crescent"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Vietnam",
+    "checked": true
+  },
+  {
+    "id": "vn-091",
+    "text": "What vehicle fills every street?",
+    "answer": "Motorbike",
+    "accept": [
+      "Motorbikes",
+      "Scooter",
+      "Scooters",
+      "Motorcycle",
+      "Motorcycles"
+    ],
+    "reject": [
+      "Bicycle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Vietnam",
+    "checked": true
+  },
+  {
+    "id": "vn-092",
+    "text": "What is the most common surname?",
+    "answer": "Nguyen",
+    "accept": [
+      "Nguyễn"
+    ],
+    "reject": [
+      "Tran"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nguyen",
+    "checked": true
+  },
+  {
+    "id": "vn-093",
+    "text": "What is the three-wheeled bicycle taxi called?",
+    "answer": "Cyclo",
+    "accept": [
+      "Xich lo",
+      "Xích lô"
+    ],
+    "reject": [
+      "Tuk-tuk"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cycle_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "vn-094",
+    "text": "Which water animal works the rice fields?",
+    "answer": "Buffalo",
+    "accept": [
+      "Water buffalo"
+    ],
+    "reject": [
+      "Ox"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Water_buffalo",
+    "checked": true
+  },
+  {
+    "id": "vn-095",
+    "text": "How many tones does northern Vietnamese have?",
+    "answer": "6",
+    "accept": [
+      "Six"
+    ],
+    "reject": [
+      "5",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vietnamese_language",
+    "checked": true
+  },
+  {
+    "id": "vn-096",
+    "text": "Which festival has children with star lanterns and mooncakes?",
+    "answer": "Mid-Autumn",
+    "accept": [
+      "Mid-Autumn Festival",
+      "Tet Trung Thu",
+      "Trung Thu",
+      "Moon festival"
+    ],
+    "reject": [
+      "Tet"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+    "checked": true
+  },
+  {
+    "id": "vn-097",
+    "text": "Which rare \"Asian unicorn\" was discovered in 1992?",
+    "answer": "Saola",
+    "accept": [],
+    "reject": [
+      "Pangolin"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saola",
+    "checked": true
+  },
+  {
+    "id": "vn-098",
+    "text": "Which Vietnamese word for a bike taxi means \"hug vehicle\"?",
+    "answer": "Xe om",
+    "accept": [
+      "Xe ôm"
+    ],
+    "reject": [
+      "Cyclo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Motorcycle_taxi",
+    "checked": true
+  },
+  {
+    "id": "vn-099",
+    "text": "Which script did a Jesuit help create for Vietnamese?",
+    "answer": "Latin",
+    "accept": [
+      "Latin alphabet",
+      "Quoc ngu",
+      "Chữ Quốc ngữ",
+      "Roman"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vietnamese_alphabet",
+    "checked": true
+  },
+  {
+    "id": "vn-100",
+    "text": "Which zodiac animal replaces the rabbit?",
+    "answer": "Cat",
+    "accept": [
+      "The cat"
+    ],
+    "reject": [
+      "Dog"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chinese_zodiac",
+    "checked": true
+  },
+  {
+    "id": "vn-101",
+    "text": "Which Hanoi square holds Ho Chi Minh's mausoleum?",
+    "answer": "Ba Dinh",
+    "accept": [
+      "Ba Đình",
+      "Ba Dinh Square"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Mausoleum",
+    "checked": true
+  },
+  {
+    "id": "vn-102",
+    "text": "Which Saigon-born actor won an Oscar for \"Everything Everywhere All at Once\"?",
+    "answer": "Ke Huy Quan",
+    "accept": [
+      "Quan",
+      "Jonathan Ke Quan"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ke_Huy_Quan",
+    "checked": true
+  },
+  {
+    "id": "vn-103",
+    "text": "Which country lies directly north of Vietnam?",
+    "answer": "China",
+    "accept": [],
+    "reject": [
+      "Laos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "checked": true
+  }
+]

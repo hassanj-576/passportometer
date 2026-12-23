@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "gh-001",
+    "text": "In which year did Ghana become independent?",
+    "answer": "1957",
+    "accept": [],
+    "reject": [
+      "1960"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-002",
+    "text": "What was Ghana called under British rule?",
+    "answer": "Gold Coast",
+    "accept": [
+      "The Gold Coast"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)",
+    "checked": true
+  },
+  {
+    "id": "gh-003",
+    "text": "Who was the first president?",
+    "answer": "Kwame Nkrumah",
+    "accept": [
+      "Nkrumah",
+      "Osagyefo"
+    ],
+    "reject": [
+      "Rawlings",
+      "Danquah"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+    "checked": true
+  },
+  {
+    "id": "gh-004",
+    "text": "On which date is Independence Day?",
+    "answer": "6 March",
+    "accept": [
+      "March 6",
+      "6th March",
+      "March 6th"
+    ],
+    "reject": [
+      "1 July"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Ghana)",
+    "checked": true
+  },
+  {
+    "id": "gh-005",
+    "text": "Which great inland empire had Kumasi as its capital?",
+    "answer": "Ashanti",
+    "accept": [
+      "Asante",
+      "Ashanti Empire",
+      "Asante Empire"
+    ],
+    "reject": [
+      "Dagbon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asante_Empire",
+    "checked": true
+  },
+  {
+    "id": "gh-006",
+    "text": "Which queen mother led the war of 1900?",
+    "answer": "Yaa Asantewaa",
+    "accept": [
+      "Asantewaa",
+      "Yaa Asantewa"
+    ],
+    "reject": [
+      "Amina"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+    "checked": true
+  },
+  {
+    "id": "gh-007",
+    "text": "What sacred object did the British demand in 1900?",
+    "answer": "Golden Stool",
+    "accept": [
+      "The Golden Stool",
+      "Stool"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Golden_Stool",
+    "checked": true
+  },
+  {
+    "id": "gh-008",
+    "text": "Which king founded the Ashanti Empire with Okomfo Anokye?",
+    "answer": "Osei Tutu",
+    "accept": [
+      "Osei Kofi Tutu",
+      "Osei Tutu I"
+    ],
+    "reject": [
+      "Prempeh"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Osei_Kofi_Tutu_I",
+    "checked": true
+  },
+  {
+    "id": "gh-009",
+    "text": "Which priest is said to have called the stool from the sky?",
+    "answer": "Okomfo Anokye",
+    "accept": [
+      "Anokye",
+      "Okomfo"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Okomfo_Anokye",
+    "checked": true
+  },
+  {
+    "id": "gh-010",
+    "text": "Which castle was built by the Portuguese in 1482?",
+    "answer": "Elmina",
+    "accept": [
+      "Elmina Castle",
+      "São Jorge da Mina"
+    ],
+    "reject": [
+      "Cape Coast"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elmina_Castle",
+    "checked": true
+  },
+  {
+    "id": "gh-011",
+    "text": "What was the group of six founding politicians called?",
+    "answer": "Big Six",
+    "accept": [
+      "The Big Six"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Big_Six_(Ghana)",
+    "checked": true
+  },
+  {
+    "id": "gh-012",
+    "text": "Which flight lieutenant took power in 1979 and 1981?",
+    "answer": "Rawlings",
+    "accept": [
+      "Jerry Rawlings",
+      "J. J. Rawlings",
+      "Jerry John Rawlings",
+      "JJ Rawlings"
+    ],
+    "reject": [
+      "Kufuor"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jerry_Rawlings",
+    "checked": true
+  },
+  {
+    "id": "gh-013",
+    "text": "Which Asantehene was exiled to the Seychelles?",
+    "answer": "Prempeh",
+    "accept": [
+      "Prempeh I"
+    ],
+    "reject": [
+      "Osei Tutu"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Prempeh_I",
+    "checked": true
+  },
+  {
+    "id": "gh-014",
+    "text": "What is the capital of Ghana?",
+    "answer": "Accra",
+    "accept": [],
+    "reject": [
+      "Kumasi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Accra",
+    "checked": true
+  },
+  {
+    "id": "gh-015",
+    "text": "Which city is the Ashanti capital?",
+    "answer": "Kumasi",
+    "accept": [],
+    "reject": [
+      "Tamale",
+      "Accra"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kumasi",
+    "checked": true
+  },
+  {
+    "id": "gh-016",
+    "text": "What huge man-made lake covers much of the east?",
+    "answer": "Lake Volta",
+    "accept": [
+      "Volta"
+    ],
+    "reject": [
+      "Bosomtwe"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Volta",
+    "checked": true
+  },
+  {
+    "id": "gh-017",
+    "text": "Which dam created that great lake?",
+    "answer": "Akosombo",
+    "accept": [
+      "Akosombo Dam"
+    ],
+    "reject": [
+      "Bui"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akosombo_Dam",
+    "checked": true
+  },
+  {
+    "id": "gh-018",
+    "text": "Which park in the north is best for elephants?",
+    "answer": "Mole",
+    "accept": [
+      "Mole National Park"
+    ],
+    "reject": [
+      "Kakum"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mole_National_Park",
+    "checked": true
+  },
+  {
+    "id": "gh-019",
+    "text": "Which park has a rope walkway through the treetops?",
+    "answer": "Kakum",
+    "accept": [
+      "Kakum National Park"
+    ],
+    "reject": [
+      "Mole"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kakum_National_Park",
+    "checked": true
+  },
+  {
+    "id": "gh-020",
+    "text": "Which natural lake sits in a meteorite crater?",
+    "answer": "Bosomtwe",
+    "accept": [
+      "Lake Bosumtwi",
+      "Bosumtwi",
+      "Lake Bosomtwe"
+    ],
+    "reject": [
+      "Volta"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Bosumtwi",
+    "checked": true
+  },
+  {
+    "id": "gh-021",
+    "text": "Which northern city is the capital of the Northern Region?",
+    "answer": "Tamale",
+    "accept": [],
+    "reject": [
+      "Wa",
+      "Bolgatanga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamale%2C_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-022",
+    "text": "Which port city lies on the Greenwich meridian?",
+    "answer": "Tema",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tema",
+    "checked": true
+  },
+  {
+    "id": "gh-023",
+    "text": "Which twin city partners Sekondi?",
+    "answer": "Takoradi",
+    "accept": [],
+    "reject": [
+      "Tema"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sekondi-Takoradi",
+    "checked": true
+  },
+  {
+    "id": "gh-024",
+    "text": "Which waterfalls are the highest in the country?",
+    "answer": "Wli",
+    "accept": [
+      "Wli Falls",
+      "Agumatsa",
+      "Wli Waterfalls"
+    ],
+    "reject": [
+      "Boti"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wli_waterfalls",
+    "checked": true
+  },
+  {
+    "id": "gh-025",
+    "text": "Which mud-and-stick mosque is one of West Africa's oldest?",
+    "answer": "Larabanga",
+    "accept": [
+      "Larabanga Mosque"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Larabanga_Mosque",
+    "checked": true
+  },
+  {
+    "id": "gh-026",
+    "text": "Which castle town had a \"Door of No Return\"?",
+    "answer": "Cape Coast",
+    "accept": [
+      "Cape Coast Castle",
+      "Elmina"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Coast_Castle",
+    "checked": true
+  },
+  {
+    "id": "gh-027",
+    "text": "Which busy market is at the heart of Accra?",
+    "answer": "Makola",
+    "accept": [
+      "Makola Market"
+    ],
+    "reject": [
+      "Kejetia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makola_Market",
+    "checked": true
+  },
+  {
+    "id": "gh-028",
+    "text": "Which Accra square hosts the independence parade?",
+    "answer": "Black Star",
+    "accept": [
+      "Black Star Square",
+      "Independence Square",
+      "Independence Arch",
+      "Black Star Gate"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Black_Star_Square",
+    "checked": true
+  },
+  {
+    "id": "gh-029",
+    "text": "How many regions does Ghana have?",
+    "answer": "16",
+    "accept": [
+      "Sixteen"
+    ],
+    "reject": [
+      "10"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Regions_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-030",
+    "text": "Which western neighbour also grows huge amounts of cocoa?",
+    "answer": "Ivory Coast",
+    "accept": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "reject": [
+      "Togo",
+      "Burkina Faso"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-031",
+    "text": "Which village on stilts stands over water in the west?",
+    "answer": "Nzulezo",
+    "accept": [
+      "Nzulezu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nzulezo",
+    "checked": true
+  },
+  {
+    "id": "gh-032",
+    "text": "Which town has sacred crocodiles you can touch?",
+    "answer": "Paga",
+    "accept": [
+      "Paga Crocodile Pond"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paga_Crocodile_Pond",
+    "checked": true
+  },
+  {
+    "id": "gh-033",
+    "text": "Which hill town above Accra has a botanical garden?",
+    "answer": "Aburi",
+    "accept": [
+      "Aburi Gardens",
+      "Aburi Botanical Gardens"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aburi_Botanical_Gardens",
+    "checked": true
+  },
+  {
+    "id": "gh-034",
+    "text": "Which river has Black, White and Red branches?",
+    "answer": "Volta",
+    "accept": [
+      "The Volta"
+    ],
+    "reject": [
+      "Pra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Volta_River",
+    "checked": true
+  },
+  {
+    "id": "gh-035",
+    "text": "What kind of tomb holds Nkrumah in Accra?",
+    "answer": "Mausoleum",
+    "accept": [
+      "Kwame Nkrumah Mausoleum",
+      "Nkrumah Mausoleum",
+      "Kwame Nkrumah Memorial Park"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_Memorial_Park",
+    "checked": true
+  },
+  {
+    "id": "gh-036",
+    "text": "Which Ashanti town is famous for weaving Kente?",
+    "answer": "Bonwire",
+    "accept": [],
+    "reject": [
+      "Ntonso"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bonwire",
+    "checked": true
+  },
+  {
+    "id": "gh-037",
+    "text": "Which town near Kumasi is known for Adinkra cloth?",
+    "answer": "Ntonso",
+    "accept": [],
+    "reject": [
+      "Bonwire"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ntonso",
+    "checked": true
+  },
+  {
+    "id": "gh-038",
+    "text": "What is the football team nicknamed?",
+    "answer": "Black Stars",
+    "accept": [
+      "The Black Stars"
+    ],
+    "reject": [
+      "Black Queens"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gh-039",
+    "text": "What is the women's football team nicknamed?",
+    "answer": "Black Queens",
+    "accept": [
+      "The Black Queens"
+    ],
+    "reject": [
+      "Black Stars"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghana_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gh-040",
+    "text": "How far did Ghana go at the 2010 World Cup?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarter finals",
+      "Quarterfinals",
+      "Quarter-final",
+      "Quarterfinal",
+      "Last eight"
+    ],
+    "reject": [
+      "Semi-finals"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghana_at_the_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "gh-041",
+    "text": "Which striker missed the last-minute penalty against Uruguay?",
+    "answer": "Asamoah Gyan",
+    "accept": [
+      "Gyan",
+      "Asamoah"
+    ],
+    "reject": [
+      "Andre Ayew"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asamoah_Gyan",
+    "checked": true
+  },
+  {
+    "id": "gh-042",
+    "text": "Which Chelsea midfielder was called the Bison?",
+    "answer": "Essien",
+    "accept": [
+      "Michael Essien"
+    ],
+    "reject": [
+      "Appiah",
+      "Muntari"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Michael_Essien",
+    "checked": true
+  },
+  {
+    "id": "gh-043",
+    "text": "Which legend was Africa's best footballer three years running from 1991?",
+    "answer": "Abedi Pele",
+    "accept": [
+      "Abedi",
+      "Abedi Ayew"
+    ],
+    "reject": [
+      "Tony Yeboah"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abedi_Pele",
+    "checked": true
+  },
+  {
+    "id": "gh-044",
+    "text": "Which striker hit thunderbolts for Leeds United?",
+    "answer": "Tony Yeboah",
+    "accept": [
+      "Yeboah",
+      "Anthony Yeboah"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tony_Yeboah",
+    "checked": true
+  },
+  {
+    "id": "gh-045",
+    "text": "Which Kumasi club are the Porcupine Warriors?",
+    "answer": "Asante Kotoko",
+    "accept": [
+      "Kotoko",
+      "Ashanti Kotoko"
+    ],
+    "reject": [
+      "Hearts of Oak"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asante_Kotoko_S.C.",
+    "checked": true
+  },
+  {
+    "id": "gh-046",
+    "text": "Which Accra club is Kotoko's great rival?",
+    "answer": "Hearts of Oak",
+    "accept": [
+      "Accra Hearts of Oak",
+      "Hearts"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Accra_Hearts_of_Oak_S.C.",
+    "checked": true
+  },
+  {
+    "id": "gh-047",
+    "text": "How many Africa Cups of Nations has Ghana won?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gh-048",
+    "text": "Which boxer was called the Professor?",
+    "answer": "Azumah Nelson",
+    "accept": [
+      "Azumah",
+      "Nelson"
+    ],
+    "reject": [
+      "Ike Quartey"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azumah_Nelson",
+    "checked": true
+  },
+  {
+    "id": "gh-049",
+    "text": "Which welterweight champion was nicknamed Bazooka?",
+    "answer": "Ike Quartey",
+    "accept": [
+      "Quartey",
+      "Ike"
+    ],
+    "reject": [
+      "Azumah Nelson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ike_Quartey",
+    "checked": true
+  },
+  {
+    "id": "gh-050",
+    "text": "Which Accra neighbourhood breeds world boxing champions?",
+    "answer": "Bukom",
+    "accept": [
+      "Jamestown",
+      "Ga Mashie"
+    ],
+    "reject": [
+      "Osu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bukom",
+    "checked": true
+  },
+  {
+    "id": "gh-051",
+    "text": "Which boxer won Ghana's first Olympic medal, a silver in 1960?",
+    "answer": "Clement Quartey",
+    "accept": [
+      "Quartey",
+      "Ike Quartey Snr"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clement_Quartey",
+    "checked": true
+  },
+  {
+    "id": "gh-052",
+    "text": "Which midfielder joined Arsenal from Atlético in 2020?",
+    "answer": "Thomas Partey",
+    "accept": [
+      "Partey"
+    ],
+    "reject": [
+      "Kudus"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Partey",
+    "checked": true
+  },
+  {
+    "id": "gh-053",
+    "text": "Which attacker moved from Ajax to West Ham in 2023?",
+    "answer": "Kudus",
+    "accept": [
+      "Mohammed Kudus"
+    ],
+    "reject": [
+      "Partey"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Kudus",
+    "checked": true
+  },
+  {
+    "id": "gh-054",
+    "text": "Which skier was nicknamed the Snow Leopard?",
+    "answer": "Nkrumah-Acheamp",
+    "accept": [
+      "Kwame Nkrumah-Acheampong",
+      "Nkrumah-Acheampong",
+      "Acheampong"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kwame_Nkrumah-Acheampong",
+    "checked": true
+  },
+  {
+    "id": "gh-055",
+    "text": "Which skeleton slider raced for Ghana at the 2018 Winter Olympics?",
+    "answer": "Akwasi Frimpong",
+    "accept": [
+      "Frimpong"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akwasi_Frimpong",
+    "checked": true
+  },
+  {
+    "id": "gh-056",
+    "text": "Which old board game with seeds is played under trees?",
+    "answer": "Oware",
+    "accept": [
+      "Mancala",
+      "Ware",
+      "Owari"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oware",
+    "checked": true
+  },
+  {
+    "id": "gh-057",
+    "text": "Which spicy tomato rice does Ghana defend against Nigeria?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice"
+    ],
+    "reject": [
+      "Waakye"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "gh-058",
+    "text": "Which pounded cassava and plantain ball is eaten with soup?",
+    "answer": "Fufu",
+    "accept": [
+      "Fufuo"
+    ],
+    "reject": [
+      "Banku"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fufu",
+    "checked": true
+  },
+  {
+    "id": "gh-059",
+    "text": "Which fermented corn dough is eaten with okro stew or tilapia?",
+    "answer": "Banku",
+    "accept": [],
+    "reject": [
+      "Kenkey",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banku_(dish)",
+    "checked": true
+  },
+  {
+    "id": "gh-060",
+    "text": "Which fermented corn balls come wrapped in husks?",
+    "answer": "Kenkey",
+    "accept": [
+      "Dokono",
+      "Komi"
+    ],
+    "reject": [
+      "Banku"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenkey",
+    "checked": true
+  },
+  {
+    "id": "gh-061",
+    "text": "Which rice and beans dish is dyed with sorghum leaves?",
+    "answer": "Waakye",
+    "accept": [
+      "Wakye",
+      "Waache"
+    ],
+    "reject": [
+      "Jollof"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Waakye",
+    "checked": true
+  },
+  {
+    "id": "gh-062",
+    "text": "Which spicy fried plantain cubes are a street snack?",
+    "answer": "Kelewele",
+    "accept": [
+      "Kelewele plantain"
+    ],
+    "reject": [
+      "Red red"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fried_plantain",
+    "checked": true
+  },
+  {
+    "id": "gh-063",
+    "text": "Which bean stew with fried plantain has a doubled name?",
+    "answer": "Red red",
+    "accept": [
+      "Red-red",
+      "Redred"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Red_red",
+    "checked": true
+  },
+  {
+    "id": "gh-064",
+    "text": "What black pepper sauce goes with kenkey and fish?",
+    "answer": "Shito",
+    "accept": [],
+    "reject": [
+      "Light soup"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shito",
+    "checked": true
+  },
+  {
+    "id": "gh-065",
+    "text": "Which bean crop made Ghana famous for chocolate?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cocoa_production_in_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-066",
+    "text": "Who brought cocoa pods from Fernando Po?",
+    "answer": "Tetteh Quarshie",
+    "accept": [
+      "Quarshie",
+      "Tetteh Quashie"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tetteh_Quarshie",
+    "checked": true
+  },
+  {
+    "id": "gh-067",
+    "text": "Which leafy stew is made with cocoyam leaves?",
+    "answer": "Kontomire",
+    "accept": [
+      "Kontomire stew",
+      "Palaver sauce",
+      "Palava sauce",
+      "Abom"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palaver_sauce",
+    "checked": true
+  },
+  {
+    "id": "gh-068",
+    "text": "Which millet and yoghurt drink comes from Fulani herders?",
+    "answer": "Fura",
+    "accept": [
+      "Burkina",
+      "Brukina",
+      "Degue",
+      "Fura de nunu"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fura_(food)",
+    "checked": true
+  },
+  {
+    "id": "gh-069",
+    "text": "What clear palm spirit is Ghana's local gin?",
+    "answer": "Akpeteshie",
+    "accept": [
+      "Apeteshie",
+      "Akpeteshi"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akpeteshie",
+    "checked": true
+  },
+  {
+    "id": "gh-070",
+    "text": "Which red hibiscus drink is served cold?",
+    "answer": "Sobolo",
+    "accept": [
+      "Bissap",
+      "Zobo",
+      "Soobolo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "gh-071",
+    "text": "What round fried dough balls are sold with porridge?",
+    "answer": "Bofrot",
+    "accept": [
+      "Boflot",
+      "Puff puff",
+      "Puff-puff",
+      "Bofloat",
+      "Botokoto"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Puff-puff",
+    "checked": true
+  },
+  {
+    "id": "gh-072",
+    "text": "Which frozen-dairy brand is sold from bikes?",
+    "answer": "Fan Milk",
+    "accept": [
+      "FanMilk",
+      "FanYogo",
+      "FanIce",
+      "Fan Ice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fan_Milk",
+    "checked": true
+  },
+  {
+    "id": "gh-073",
+    "text": "Which grilled fish is the partner of banku?",
+    "answer": "Tilapia",
+    "accept": [
+      "Tilapia fish"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banku_(dish)",
+    "checked": true
+  },
+  {
+    "id": "gh-074",
+    "text": "Which bright woven cloth did Ashanti kings wear?",
+    "answer": "Kente",
+    "accept": [
+      "Kente cloth"
+    ],
+    "reject": [
+      "Adinkra",
+      "Batakari"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kente_cloth",
+    "checked": true
+  },
+  {
+    "id": "gh-075",
+    "text": "What stamped symbols carry proverbs?",
+    "answer": "Adinkra",
+    "accept": [
+      "Adinkra symbols"
+    ],
+    "reject": [
+      "Kente"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adinkra_symbols",
+    "checked": true
+  },
+  {
+    "id": "gh-076",
+    "text": "Which bird symbol looks back to learn from the past?",
+    "answer": "Sankofa",
+    "accept": [],
+    "reject": [
+      "Gye Nyame"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sankofa",
+    "checked": true
+  },
+  {
+    "id": "gh-077",
+    "text": "Which adinkra symbol means \"except for God\"?",
+    "answer": "Gye Nyame",
+    "accept": [
+      "Gye nyame"
+    ],
+    "reject": [
+      "Sankofa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nyankapon-Nyame-Odomankoma",
+    "checked": true
+  },
+  {
+    "id": "gh-078",
+    "text": "Which trickster spider stars in folk tales?",
+    "answer": "Anansi",
+    "accept": [
+      "Ananse",
+      "Kwaku Ananse",
+      "Kweku Ananse"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anansi",
+    "checked": true
+  },
+  {
+    "id": "gh-079",
+    "text": "Which guitar-and-brass dance music was born here?",
+    "answer": "Highlife",
+    "accept": [
+      "Hi-life",
+      "High life"
+    ],
+    "reject": [
+      "Afrobeats"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Highlife",
+    "checked": true
+  },
+  {
+    "id": "gh-080",
+    "text": "Which music style mixes highlife with rap?",
+    "answer": "Hiplife",
+    "accept": [
+      "Hip-life",
+      "Hip life"
+    ],
+    "reject": [
+      "Azonto"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hiplife",
+    "checked": true
+  },
+  {
+    "id": "gh-081",
+    "text": "Which dance craze with pointing hands swept the world in 2011?",
+    "answer": "Azonto",
+    "accept": [],
+    "reject": [
+      "Alkayida",
+      "Shaku Shaku"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azonto",
+    "checked": true
+  },
+  {
+    "id": "gh-082",
+    "text": "Which rapper won BET Best International Act: Africa in 2012?",
+    "answer": "Sarkodie",
+    "accept": [
+      "Sark"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
+    "checked": true
+  },
+  {
+    "id": "gh-083",
+    "text": "Which British-Ghanaian rapper headlined Glastonbury in 2019?",
+    "answer": "Stormzy",
+    "accept": [],
+    "reject": [
+      "Dave"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stormzy",
+    "checked": true
+  },
+  {
+    "id": "gh-084",
+    "text": "Which singer hit big with \"Kwaku the Traveller\"?",
+    "answer": "Black Sherif",
+    "accept": [
+      "Blacko"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Black_Sherif",
+    "checked": true
+  },
+  {
+    "id": "gh-085",
+    "text": "Which highlife giant led the Tempos?",
+    "answer": "E. T. Mensah",
+    "accept": [
+      "ET Mensah",
+      "Mensah"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/E._T._Mensah",
+    "checked": true
+  },
+  {
+    "id": "gh-086",
+    "text": "Which novelist wrote \"The Beautyful Ones Are Not Yet Born\"?",
+    "answer": "Armah",
+    "accept": [
+      "Ayi Kwei Armah"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+    "checked": true
+  },
+  {
+    "id": "gh-087",
+    "text": "Who wrote the play \"Anowa\" and \"Changes\"?",
+    "answer": "Ama Ata Aidoo",
+    "accept": [
+      "Aidoo",
+      "Ata Aidoo"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ama_Ata_Aidoo",
+    "checked": true
+  },
+  {
+    "id": "gh-088",
+    "text": "Which Ghanaian-American wrote the novel \"Homegoing\"?",
+    "answer": "Yaa Gyasi",
+    "accept": [
+      "Gyasi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yaa_Gyasi",
+    "checked": true
+  },
+  {
+    "id": "gh-089",
+    "text": "Which actor born to Ghanaian parents played Luther?",
+    "answer": "Idris Elba",
+    "accept": [
+      "Elba"
+    ],
+    "reject": [
+      "John Boyega"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Idris_Elba",
+    "checked": true
+  },
+  {
+    "id": "gh-090",
+    "text": "What odd-shaped creations bury fishermen in giant fish?",
+    "answer": "Fantasy coffins",
+    "accept": [
+      "Coffins",
+      "Coffin",
+      "Fantasy coffin",
+      "Abebuu adekai"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fantasy_coffin",
+    "checked": true
+  },
+  {
+    "id": "gh-091",
+    "text": "Which viral dancers carry coffins on their shoulders?",
+    "answer": "Pallbearers",
+    "accept": [
+      "Dancing pallbearers",
+      "Dada Awu",
+      "Coffin dancers",
+      "Pallbearer"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dancing_Pallbearers",
+    "checked": true
+  },
+  {
+    "id": "gh-092",
+    "text": "Which harvest festival of the Ga people means \"hoot at hunger\"?",
+    "answer": "Homowo",
+    "accept": [],
+    "reject": [
+      "Aboakyir",
+      "Hogbetsotso"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Homowo",
+    "checked": true
+  },
+  {
+    "id": "gh-093",
+    "text": "Which deer-hunting festival takes place in Winneba?",
+    "answer": "Aboakyer",
+    "accept": [
+      "Aboakyir"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aboakyer_festival",
+    "checked": true
+  },
+  {
+    "id": "gh-094",
+    "text": "Which Ghanaian led the United Nations and won a Nobel?",
+    "answer": "Kofi Annan",
+    "accept": [
+      "Annan"
+    ],
+    "reject": [
+      "Boutros-Ghali"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kofi_Annan",
+    "checked": true
+  },
+  {
+    "id": "gh-095",
+    "text": "Which engineer founded Ashesi University?",
+    "answer": "Patrick Awuah",
+    "accept": [
+      "Awuah"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Patrick_Awuah_Jr.",
+    "checked": true
+  },
+  {
+    "id": "gh-096",
+    "text": "Which undercover journalist hides behind beads?",
+    "answer": "Anas",
+    "accept": [
+      "Anas Aremeyaw Anas"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anas_Aremeyaw_Anas",
+    "checked": true
+  },
+  {
+    "id": "gh-097",
+    "text": "Which 18th-century philosopher from Axim taught in Germany?",
+    "answer": "Amo",
+    "accept": [
+      "Anton Wilhelm Amo",
+      "Anton Amo"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anton_Wilhelm_Amo",
+    "checked": true
+  },
+  {
+    "id": "gh-098",
+    "text": "Who was Ghana's first woman pilot, in the 1960s?",
+    "answer": "Melody Danquah",
+    "accept": [
+      "Danquah",
+      "Melody Millicent Danquah"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Melody_Millicent_Danquah",
+    "checked": true
+  },
+  {
+    "id": "gh-099",
+    "text": "Which American thinker is buried in Accra?",
+    "answer": "Du Bois",
+    "accept": [
+      "W. E. B. Du Bois",
+      "WEB Du Bois",
+      "W.E.B. Du Bois"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+    "checked": true
+  },
+  {
+    "id": "gh-100",
+    "text": "What currency do people use?",
+    "answer": "Cedi",
+    "accept": [
+      "Ghana cedi",
+      "Ghanaian cedi",
+      "GHS",
+      "Cedis"
+    ],
+    "reject": [
+      "Naira",
+      "CFA"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+    "checked": true
+  },
+  {
+    "id": "gh-101",
+    "text": "What sits in the middle of the flag?",
+    "answer": "Black star",
+    "accept": [
+      "A black star",
+      "Star"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-102",
+    "text": "Which three colours are on the flag: red, gold and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-103",
+    "text": "Which colour stands for minerals on the flag?",
+    "answer": "Gold",
+    "accept": [
+      "Yellow"
+    ],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-104",
+    "text": "What are shared minibuses called?",
+    "answer": "Trotro",
+    "accept": [
+      "Tro tro",
+      "Tro-tro",
+      "Trotros"
+    ],
+    "reject": [
+      "Danfo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Share_taxi",
+    "checked": true
+  },
+  {
+    "id": "gh-105",
+    "text": "What is the most widely spoken local language?",
+    "answer": "Twi",
+    "accept": [
+      "Akan",
+      "Asante Twi"
+    ],
+    "reject": [
+      "Ga",
+      "Ewe"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-106",
+    "text": "What day-name does a boy born on Friday get?",
+    "answer": "Kofi",
+    "accept": [],
+    "reject": [
+      "Kwame",
+      "Kwasi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akan_name",
+    "checked": true
+  },
+  {
+    "id": "gh-107",
+    "text": "What day-name does a girl born on Sunday get?",
+    "answer": "Akosua",
+    "accept": [
+      "Esi",
+      "Akosuah"
+    ],
+    "reject": [
+      "Ama",
+      "Abena"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akan_name",
+    "checked": true
+  },
+  {
+    "id": "gh-108",
+    "text": "What do people call a foreigner or white person?",
+    "answer": "Obroni",
+    "accept": [
+      "Oburoni",
+      "Obruni"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oburoni",
+    "checked": true
+  },
+  {
+    "id": "gh-109",
+    "text": "What do Ghanaians call unstable power cuts?",
+    "answer": "Dumsor",
+    "accept": [],
+    "reject": [
+      "Load shedding"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dumsor",
+    "checked": true
+  },
+  {
+    "id": "gh-110",
+    "text": "What is the handmade smock from the north called?",
+    "answer": "Batakari",
+    "accept": [
+      "Fugu",
+      "Smock"
+    ],
+    "reject": [
+      "Kente"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghanaian_smock",
+    "checked": true
+  },
+  {
+    "id": "gh-111",
+    "text": "Which animals support the coat of arms?",
+    "answer": "Eagles",
+    "accept": [
+      "Eagle",
+      "Two eagles",
+      "Golden eagles",
+      "Tawny eagles"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ghana",
+    "checked": true
+  },
+  {
+    "id": "gh-112",
+    "text": "Which dark soap made with plantain ash is called alata samina?",
+    "answer": "Black soap",
+    "accept": [
+      "African black soap",
+      "Soap"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/African_black_soap",
+    "checked": true
+  }
+]

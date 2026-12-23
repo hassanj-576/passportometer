@@ -1,0 +1,1677 @@
+[
+  {
+    "id": "ma-001",
+    "text": "In which year did Morocco become independent?",
+    "answer": "1956",
+    "accept": [],
+    "reject": [
+      "1962"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-002",
+    "text": "Which European country ran most of Morocco as a protectorate?",
+    "answer": "France",
+    "accept": [
+      "The French"
+    ],
+    "reject": [
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-003",
+    "text": "Which other European country held the north?",
+    "answer": "Spain",
+    "accept": [
+      "The Spanish"
+    ],
+    "reject": [
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spanish_protectorate_in_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-004",
+    "text": "Which king led the country to independence?",
+    "answer": "Mohammed V",
+    "accept": [
+      "Mohamed V",
+      "Mohammed the Fifth"
+    ],
+    "reject": [
+      "Hassan II"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_V_of_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-005",
+    "text": "Which dynasty has ruled since the 17th century?",
+    "answer": "Alaouite",
+    "accept": [
+      "Alawite",
+      "Alawi",
+      "Alaouites",
+      "Alaouite dynasty"
+    ],
+    "reject": [
+      "Saadian"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alawi_dynasty",
+    "checked": true
+  },
+  {
+    "id": "ma-006",
+    "text": "Which dynasty founded Marrakesh?",
+    "answer": "Almoravid",
+    "accept": [
+      "Almoravids"
+    ],
+    "reject": [
+      "Almohad",
+      "Saadian"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marrakesh",
+    "checked": true
+  },
+  {
+    "id": "ma-007",
+    "text": "Which dynasty built the Koutoubia minaret?",
+    "answer": "Almohad",
+    "accept": [
+      "Almohads"
+    ],
+    "reject": [
+      "Almoravid"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
+    "checked": true
+  },
+  {
+    "id": "ma-008",
+    "text": "Who founded the first Moroccan Islamic dynasty in 788?",
+    "answer": "Idris I",
+    "accept": [
+      "Idris",
+      "Moulay Idriss",
+      "Idriss",
+      "Idriss I"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Idris_I_of_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-009",
+    "text": "Which sultan built a giant palace at Meknes?",
+    "answer": "Moulay Ismail",
+    "accept": [
+      "Ismail",
+      "Mulay Ismail"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ismail_Ibn_Sharif",
+    "checked": true
+  },
+  {
+    "id": "ma-010",
+    "text": "Which Riffian leader beat the Spanish at Annual in 1921?",
+    "answer": "Abd el-Krim",
+    "accept": [
+      "Abdelkrim",
+      "Abd el Krim",
+      "Abdelkrim El Khattabi",
+      "Abd el-Krim El Khattabi"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Annual",
+    "checked": true
+  },
+  {
+    "id": "ma-011",
+    "text": "Which 1578 battle killed the king of Portugal?",
+    "answer": "Three Kings",
+    "accept": [
+      "Battle of the Three Kings",
+      "Alcácer Quibir",
+      "Ksar el-Kebir",
+      "Wadi al-Makhazin",
+      "Oued el Makhazeen"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
+    "checked": true
+  },
+  {
+    "id": "ma-012",
+    "text": "Which ruined Roman city lies near Meknes?",
+    "answer": "Volubilis",
+    "accept": [
+      "Walili",
+      "Oualili"
+    ],
+    "reject": [
+      "Carthage"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Volubilis",
+    "checked": true
+  },
+  {
+    "id": "ma-013",
+    "text": "Where were 300,000-year-old human fossils found?",
+    "answer": "Jebel Irhoud",
+    "accept": [
+      "Irhoud",
+      "Jebel Ighoud"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Irhoud",
+    "checked": true
+  },
+  {
+    "id": "ma-014",
+    "text": "Which Marrakesh tombs were walled up and rediscovered in 1917?",
+    "answer": "Saadian Tombs",
+    "accept": [
+      "Saadian",
+      "The Saadian Tombs"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saadian_Tombs",
+    "checked": true
+  },
+  {
+    "id": "ma-015",
+    "text": "Which city gave its name to a 1942 Humphrey Bogart film?",
+    "answer": "Casablanca",
+    "accept": [],
+    "reject": [
+      "Tangier"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "checked": true
+  },
+  {
+    "id": "ma-016",
+    "text": "What is the capital of Morocco?",
+    "answer": "Rabat",
+    "accept": [],
+    "reject": [
+      "Casablanca",
+      "Marrakesh"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rabat",
+    "checked": true
+  },
+  {
+    "id": "ma-017",
+    "text": "What is the largest city?",
+    "answer": "Casablanca",
+    "accept": [
+      "Casa",
+      "Dar el Beida"
+    ],
+    "reject": [
+      "Rabat"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Casablanca",
+    "checked": true
+  },
+  {
+    "id": "ma-018",
+    "text": "Which city is called the Red City?",
+    "answer": "Marrakesh",
+    "accept": [
+      "Marrakech"
+    ],
+    "reject": [
+      "Fez"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marrakesh",
+    "checked": true
+  },
+  {
+    "id": "ma-019",
+    "text": "Which city has the world's largest car-free medina?",
+    "answer": "Fez",
+    "accept": [
+      "Fes",
+      "Fès"
+    ],
+    "reject": [
+      "Marrakesh"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fes_el_Bali",
+    "checked": true
+  },
+  {
+    "id": "ma-020",
+    "text": "Which mountain town is painted blue?",
+    "answer": "Chefchaouen",
+    "accept": [
+      "Chaouen",
+      "Chefchaouene"
+    ],
+    "reject": [
+      "Asilah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chefchaouen",
+    "checked": true
+  },
+  {
+    "id": "ma-021",
+    "text": "Which busy square in Marrakesh has storytellers and food stalls?",
+    "answer": "Jemaa el-Fnaa",
+    "accept": [
+      "Jemaa el Fna",
+      "Djemaa el Fna",
+      "Jamaa el Fna",
+      "Jemaa el Fnaa",
+      "Jemaa el-Fna"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+    "checked": true
+  },
+  {
+    "id": "ma-022",
+    "text": "What is North Africa's highest mountain?",
+    "answer": "Toubkal",
+    "accept": [
+      "Mount Toubkal",
+      "Jebel Toubkal"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toubkal",
+    "checked": true
+  },
+  {
+    "id": "ma-023",
+    "text": "Which mountain range runs through the middle?",
+    "answer": "Atlas",
+    "accept": [
+      "Atlas Mountains",
+      "The Atlas",
+      "High Atlas"
+    ],
+    "reject": [
+      "Rif"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Atlas_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ma-024",
+    "text": "Which mountains run along the northern coast?",
+    "answer": "Rif",
+    "accept": [
+      "The Rif",
+      "Rif Mountains"
+    ],
+    "reject": [
+      "Atlas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rif",
+    "checked": true
+  },
+  {
+    "id": "ma-025",
+    "text": "Which strait separates Morocco from Spain?",
+    "answer": "Gibraltar",
+    "accept": [
+      "Strait of Gibraltar",
+      "Straits of Gibraltar"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+    "checked": true
+  },
+  {
+    "id": "ma-026",
+    "text": "Which port city faces Spain across the strait?",
+    "answer": "Tangier",
+    "accept": [
+      "Tanger",
+      "Tanja"
+    ],
+    "reject": [
+      "Agadir"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tangier",
+    "checked": true
+  },
+  {
+    "id": "ma-027",
+    "text": "Which mosque by the ocean has a giant minaret?",
+    "answer": "Hassan II",
+    "accept": [
+      "Hassan II Mosque"
+    ],
+    "reject": [
+      "Koutoubia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
+    "checked": true
+  },
+  {
+    "id": "ma-028",
+    "text": "Which mudbrick village appears in \"Gladiator\" and \"Game of Thrones\"?",
+    "answer": "Ait Benhaddou",
+    "accept": [
+      "Aït Benhaddou",
+      "Ait Ben Haddou",
+      "Ait-Ben-Haddou"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou",
+    "checked": true
+  },
+  {
+    "id": "ma-029",
+    "text": "Which city is the gateway to the desert and a film studio hub?",
+    "answer": "Ouarzazate",
+    "accept": [
+      "Warzazat"
+    ],
+    "reject": [
+      "Errachidia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ouarzazate",
+    "checked": true
+  },
+  {
+    "id": "ma-030",
+    "text": "Which huge dunes rise near Merzouga?",
+    "answer": "Erg Chebbi",
+    "accept": [
+      "Chebbi"
+    ],
+    "reject": [
+      "Erg Chigaga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Erg_Chebbi",
+    "checked": true
+  },
+  {
+    "id": "ma-031",
+    "text": "Which Atlantic beach city was rebuilt after a 1960 earthquake?",
+    "answer": "Agadir",
+    "accept": [],
+    "reject": [
+      "Essaouira"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agadir",
+    "checked": true
+  },
+  {
+    "id": "ma-032",
+    "text": "Which windy walled port was called Mogador?",
+    "answer": "Essaouira",
+    "accept": [
+      "Es Saouira"
+    ],
+    "reject": [
+      "El Jadida"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Essaouira",
+    "checked": true
+  },
+  {
+    "id": "ma-033",
+    "text": "Which fourth imperial city joins Fez, Marrakesh and Rabat?",
+    "answer": "Meknes",
+    "accept": [
+      "Meknès"
+    ],
+    "reject": [
+      "Tangier"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Meknes",
+    "checked": true
+  },
+  {
+    "id": "ma-034",
+    "text": "Which Swiss-looking ski town lies in the Middle Atlas?",
+    "answer": "Ifrane",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ifrane",
+    "checked": true
+  },
+  {
+    "id": "ma-035",
+    "text": "Which gorge near Tinghir has towering rock walls?",
+    "answer": "Todgha",
+    "accept": [
+      "Todra",
+      "Todra Gorge",
+      "Toudgha",
+      "Todgha Gorge"
+    ],
+    "reject": [
+      "Dades"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Todgha_Gorge",
+    "checked": true
+  },
+  {
+    "id": "ma-036",
+    "text": "Which valley is famous for roses?",
+    "answer": "Dades",
+    "accept": [
+      "Valley of Roses",
+      "Kalaat M'Gouna",
+      "Kelaat M'Gouna",
+      "Dadès",
+      "M'Gouna"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kalaat_M'Gouna",
+    "checked": true
+  },
+  {
+    "id": "ma-037",
+    "text": "Which garden did Yves Saint Laurent restore?",
+    "answer": "Majorelle",
+    "accept": [
+      "Majorelle Garden",
+      "Jardin Majorelle"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Majorelle_Garden",
+    "checked": true
+  },
+  {
+    "id": "ma-038",
+    "text": "Which university in Fez dates from 859?",
+    "answer": "Al Quaraouiyine",
+    "accept": [
+      "Al-Qarawiyyin",
+      "Al Karaouine",
+      "Karaouine",
+      "Qarawiyyin",
+      "Al-Karaouine",
+      "Quaraouiyine"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin",
+    "checked": true
+  },
+  {
+    "id": "ma-039",
+    "text": "Which smelly, colourful pits in Fez dye leather?",
+    "answer": "Tanneries",
+    "accept": [
+      "Tannery",
+      "Chouara",
+      "Chouara Tannery"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chouara_Tannery",
+    "checked": true
+  },
+  {
+    "id": "ma-040",
+    "text": "Which Portuguese-built city has a flooded cistern?",
+    "answer": "El Jadida",
+    "accept": [
+      "Mazagan"
+    ],
+    "reject": [
+      "Essaouira"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_Jadida",
+    "checked": true
+  },
+  {
+    "id": "ma-041",
+    "text": "Which unfinished minaret stands in the capital?",
+    "answer": "Hassan Tower",
+    "accept": [
+      "The Hassan Tower",
+      "Tour Hassan"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hassan_Tower",
+    "checked": true
+  },
+  {
+    "id": "ma-042",
+    "text": "Which high-speed train links Tangier and Casablanca?",
+    "answer": "Al Boraq",
+    "accept": [
+      "Boraq",
+      "Al-Boraq",
+      "LGV"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al_Boraq",
+    "checked": true
+  },
+  {
+    "id": "ma-043",
+    "text": "Which town near Tetouan hosts an arts festival of murals?",
+    "answer": "Asilah",
+    "accept": [
+      "Assilah"
+    ],
+    "reject": [
+      "Larache"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Asilah",
+    "checked": true
+  },
+  {
+    "id": "ma-044",
+    "text": "Which white city has a UNESCO medina with Andalusian roots?",
+    "answer": "Tetouan",
+    "accept": [
+      "Tétouan"
+    ],
+    "reject": [
+      "Fez"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/T%C3%A9touan",
+    "checked": true
+  },
+  {
+    "id": "ma-045",
+    "text": "How far did the football team go at the 2022 World Cup?",
+    "answer": "Semi-finals",
+    "accept": [
+      "Semi final",
+      "Semifinal",
+      "Fourth",
+      "4th",
+      "Semis",
+      "Semi-final",
+      "Semifinals"
+    ],
+    "reject": [
+      "Final",
+      "Quarter-finals"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Morocco_at_the_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ma-046",
+    "text": "What is the football team nicknamed?",
+    "answer": "Atlas Lions",
+    "accept": [
+      "Lions of the Atlas",
+      "The Atlas Lions",
+      "Lions"
+    ],
+    "reject": [
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Morocco_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ma-047",
+    "text": "Which PSG full-back chipped a cheeky penalty against Spain?",
+    "answer": "Hakimi",
+    "accept": [
+      "Achraf Hakimi",
+      "Achraf"
+    ],
+    "reject": [
+      "Mazraoui"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Achraf_Hakimi",
+    "checked": true
+  },
+  {
+    "id": "ma-048",
+    "text": "Which goalkeeper known as Bono starred in 2022?",
+    "answer": "Bounou",
+    "accept": [
+      "Yassine Bounou",
+      "Bono",
+      "Yassine"
+    ],
+    "reject": [
+      "Munir"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yassine_Bounou",
+    "checked": true
+  },
+  {
+    "id": "ma-049",
+    "text": "Who scored the header that beat Portugal in 2022?",
+    "answer": "En-Nesyri",
+    "accept": [
+      "Youssef En-Nesyri",
+      "En Nesyri",
+      "Nesyri"
+    ],
+    "reject": [
+      "Ziyech"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Youssef_En-Nesyri",
+    "checked": true
+  },
+  {
+    "id": "ma-050",
+    "text": "Which winger left Ajax for Chelsea in 2020?",
+    "answer": "Ziyech",
+    "accept": [
+      "Hakim Ziyech"
+    ],
+    "reject": [
+      "Boufal"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hakim_Ziyech",
+    "checked": true
+  },
+  {
+    "id": "ma-051",
+    "text": "Which coach led the 2022 semi-finalists?",
+    "answer": "Regragui",
+    "accept": [
+      "Walid Regragui"
+    ],
+    "reject": [
+      "Halilhodžić"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Walid_Regragui",
+    "checked": true
+  },
+  {
+    "id": "ma-052",
+    "text": "Which runner won 1500m and 5000m gold in Athens?",
+    "answer": "El Guerrouj",
+    "accept": [
+      "Hicham El Guerrouj",
+      "Guerrouj",
+      "Hicham"
+    ],
+    "reject": [
+      "Aouita"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+    "checked": true
+  },
+  {
+    "id": "ma-053",
+    "text": "Which hurdler was the first Arab woman Olympic champion?",
+    "answer": "El Moutawakel",
+    "accept": [
+      "Nawal El Moutawakel",
+      "Moutawakel",
+      "Nawal"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nawal_El_Moutawakel",
+    "checked": true
+  },
+  {
+    "id": "ma-054",
+    "text": "Which runner won 5000m gold in Los Angeles in 1984?",
+    "answer": "Aouita",
+    "accept": [
+      "Saïd Aouita",
+      "Said Aouita"
+    ],
+    "reject": [
+      "El Guerrouj"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sa%C3%AFd_Aouita",
+    "checked": true
+  },
+  {
+    "id": "ma-055",
+    "text": "Who won steeplechase gold in Tokyo and Paris?",
+    "answer": "El Bakkali",
+    "accept": [
+      "Soufiane El Bakkali",
+      "Bakkali"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soufiane_El_Bakkali",
+    "checked": true
+  },
+  {
+    "id": "ma-056",
+    "text": "Which Casablanca club plays in green?",
+    "answer": "Raja",
+    "accept": [
+      "Raja Casablanca",
+      "Raja CA"
+    ],
+    "reject": [
+      "Wydad"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Raja_CA",
+    "checked": true
+  },
+  {
+    "id": "ma-057",
+    "text": "Which Casablanca club plays in red?",
+    "answer": "Wydad",
+    "accept": [
+      "Wydad Casablanca",
+      "Wydad AC",
+      "WAC"
+    ],
+    "reject": [
+      "Raja"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wydad_AC",
+    "checked": true
+  },
+  {
+    "id": "ma-058",
+    "text": "Which gruelling Sahara foot race lasts a week?",
+    "answer": "Marathon Sables",
+    "accept": [
+      "Marathon des Sables",
+      "Des Sables"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marathon_des_Sables",
+    "checked": true
+  },
+  {
+    "id": "ma-059",
+    "text": "Which French striker born in Casablanca scored 13 World Cup goals?",
+    "answer": "Just Fontaine",
+    "accept": [
+      "Fontaine"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Just_Fontaine",
+    "checked": true
+  },
+  {
+    "id": "ma-060",
+    "text": "Which world tournament will Morocco co-host in 2030?",
+    "answer": "World Cup",
+    "accept": [
+      "The World Cup",
+      "FIFA World Cup",
+      "Football World Cup"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ma-061",
+    "text": "What clay-pot stew is named after its cone-lidded dish?",
+    "answer": "Tagine",
+    "accept": [
+      "Tajine"
+    ],
+    "reject": [
+      "Couscous"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tagine",
+    "checked": true
+  },
+  {
+    "id": "ma-062",
+    "text": "Which steamed semolina is eaten on Fridays?",
+    "answer": "Couscous",
+    "accept": [
+      "Kuskus",
+      "Seksu",
+      "Ksksou"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Couscous",
+    "checked": true
+  },
+  {
+    "id": "ma-063",
+    "text": "Which sweet green drink is poured from high up?",
+    "answer": "Mint tea",
+    "accept": [
+      "Tea",
+      "Atay",
+      "Moroccan mint tea"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+    "checked": true
+  },
+  {
+    "id": "ma-064",
+    "text": "Which soup breaks the fast in Ramadan?",
+    "answer": "Harira",
+    "accept": [],
+    "reject": [
+      "Bissara"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harira",
+    "checked": true
+  },
+  {
+    "id": "ma-065",
+    "text": "Which flaky pie mixes pigeon or chicken with almonds and sugar?",
+    "answer": "Pastilla",
+    "accept": [
+      "Bastilla",
+      "B'stilla",
+      "Bisteeya",
+      "Bstila"
+    ],
+    "reject": [
+      "Briouat"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pastilla",
+    "checked": true
+  },
+  {
+    "id": "ma-066",
+    "text": "Which hard-to-crack nut's oil is eaten and put on hair?",
+    "answer": "Argan",
+    "accept": [
+      "Argan oil"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Argan_oil",
+    "checked": true
+  },
+  {
+    "id": "ma-067",
+    "text": "Which layered square flatbread is a breakfast treat?",
+    "answer": "Msemen",
+    "accept": [
+      "Msemmen",
+      "Rghaif"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Msemmen",
+    "checked": true
+  },
+  {
+    "id": "ma-068",
+    "text": "Which spongy pancake has a thousand holes?",
+    "answer": "Baghrir",
+    "accept": [
+      "Beghrir"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baghrir",
+    "checked": true
+  },
+  {
+    "id": "ma-069",
+    "text": "Which spice mix's name means \"head of the shop\"?",
+    "answer": "Ras el hanout",
+    "accept": [
+      "Ras el-hanout",
+      "Ras al hanout"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ras_el_hanout",
+    "checked": true
+  },
+  {
+    "id": "ma-070",
+    "text": "Which sesame and honey flower cookie is made for Ramadan?",
+    "answer": "Chebakia",
+    "accept": [
+      "Shebakia",
+      "Chebakiya",
+      "Griouech"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shebakia",
+    "checked": true
+  },
+  {
+    "id": "ma-071",
+    "text": "Which spicy red pepper paste sits on the table?",
+    "answer": "Harissa",
+    "accept": [],
+    "reject": [
+      "Zaalouk"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harissa",
+    "checked": true
+  },
+  {
+    "id": "ma-072",
+    "text": "Which cooked aubergine and tomato salad is a starter?",
+    "answer": "Zaalouk",
+    "accept": [
+      "Zaalouk salad"
+    ],
+    "reject": [
+      "Taktouka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zaalouk",
+    "checked": true
+  },
+  {
+    "id": "ma-073",
+    "text": "Which almond and argan spread is called Berber Nutella?",
+    "answer": "Amlou",
+    "accept": [],
+    "reject": [
+      "Tahini"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amlu",
+    "checked": true
+  },
+  {
+    "id": "ma-074",
+    "text": "Which fava bean soup warms winter mornings?",
+    "answer": "Bissara",
+    "accept": [
+      "Bessara",
+      "Baissara"
+    ],
+    "reject": [
+      "Harira"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bissara",
+    "checked": true
+  },
+  {
+    "id": "ma-075",
+    "text": "What green herb marinade goes on grilled fish?",
+    "answer": "Chermoula",
+    "accept": [
+      "Charmoula"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chermoula",
+    "checked": true
+  },
+  {
+    "id": "ma-076",
+    "text": "Which salt-cured citrus goes into chicken stews?",
+    "answer": "Lemon",
+    "accept": [
+      "Preserved lemon",
+      "Lemons",
+      "Preserved lemons"
+    ],
+    "reject": [
+      "Orange"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Preserved_lemon",
+    "checked": true
+  },
+  {
+    "id": "ma-077",
+    "text": "Which molluscs are sold in steaming street broth?",
+    "answer": "Snails",
+    "accept": [
+      "Snail",
+      "Ghlal",
+      "Babbouche"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ma-078",
+    "text": "Which small canned fish makes Morocco the top exporter?",
+    "answer": "Sardines",
+    "accept": [
+      "Sardine"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sardines_as_food",
+    "checked": true
+  },
+  {
+    "id": "ma-079",
+    "text": "Which purple-red spice thread comes from Taliouine?",
+    "answer": "Saffron",
+    "accept": [],
+    "reject": [
+      "Paprika"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taliouine",
+    "checked": true
+  },
+  {
+    "id": "ma-080",
+    "text": "Which slow music brotherhood uses iron castanets?",
+    "answer": "Gnawa",
+    "accept": [
+      "Gnaoua",
+      "Gnawa music"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gnawa_music",
+    "checked": true
+  },
+  {
+    "id": "ma-081",
+    "text": "Which 1970s group were called the Rolling Stones of Africa?",
+    "answer": "Nass El Ghiwane",
+    "accept": [
+      "Nass el-Ghiwane",
+      "Ghiwane"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nass_El_Ghiwane",
+    "checked": true
+  },
+  {
+    "id": "ma-082",
+    "text": "Who sang the hit \"Lm3allem\"?",
+    "answer": "Saad Lamjarred",
+    "accept": [
+      "Lamjarred"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saad_Lamjarred",
+    "checked": true
+  },
+  {
+    "id": "ma-083",
+    "text": "Which Casablanca rapper sings with \"Grande\" in his name?",
+    "answer": "ElGrandeToto",
+    "accept": [
+      "Toto",
+      "El Grande Toto",
+      "Taha Fahssi",
+      "Grande Toto"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/ElGrandeToto",
+    "checked": true
+  },
+  {
+    "id": "ma-084",
+    "text": "What hooded robe do both men and women wear?",
+    "answer": "Djellaba",
+    "accept": [
+      "Jellaba",
+      "Jillaba",
+      "Djellabah"
+    ],
+    "reject": [
+      "Kaftan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djellaba",
+    "checked": true
+  },
+  {
+    "id": "ma-085",
+    "text": "Which elegant belted gown do brides wear?",
+    "answer": "Takchita",
+    "accept": [
+      "Kaftan",
+      "Caftan",
+      "Takshita"
+    ],
+    "reject": [
+      "Djellaba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Takshita",
+    "checked": true
+  },
+  {
+    "id": "ma-086",
+    "text": "Which red felt hat takes its name from a city?",
+    "answer": "Fez",
+    "accept": [
+      "Tarboosh",
+      "Fes",
+      "Tarbouche"
+    ],
+    "reject": [
+      "Turban"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fez_(hat)",
+    "checked": true
+  },
+  {
+    "id": "ma-087",
+    "text": "What is the geometric tile mosaic called?",
+    "answer": "Zellij",
+    "accept": [
+      "Zellige",
+      "Zelij"
+    ],
+    "reject": [
+      "Tadelakt"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zellij",
+    "checked": true
+  },
+  {
+    "id": "ma-088",
+    "text": "What is a traditional house with an inner garden called?",
+    "answer": "Riad",
+    "accept": [
+      "Riyad",
+      "Ryad"
+    ],
+    "reject": [
+      "Kasbah"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riad_(architecture)",
+    "checked": true
+  },
+  {
+    "id": "ma-089",
+    "text": "Which horseback show ends in a volley of gunfire?",
+    "answer": "Fantasia",
+    "accept": [
+      "Tbourida",
+      "Tabourida"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fantasia_(performance)",
+    "checked": true
+  },
+  {
+    "id": "ma-090",
+    "text": "Which author won the Goncourt with \"The Sacred Night\"?",
+    "answer": "Ben Jelloun",
+    "accept": [
+      "Tahar Ben Jelloun",
+      "Tahar Benjelloun",
+      "Benjelloun"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tahar_Ben_Jelloun",
+    "checked": true
+  },
+  {
+    "id": "ma-091",
+    "text": "Who wrote the raw memoir \"For Bread Alone\"?",
+    "answer": "Choukri",
+    "accept": [
+      "Mohamed Choukri",
+      "Mohammed Choukri"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Choukri",
+    "checked": true
+  },
+  {
+    "id": "ma-092",
+    "text": "Which Rabat-born author wrote \"Lullaby\"?",
+    "answer": "Leïla Slimani",
+    "accept": [
+      "Leila Slimani",
+      "Slimani"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Le%C3%AFla_Slimani",
+    "checked": true
+  },
+  {
+    "id": "ma-093",
+    "text": "Which music festival brings world stars to Rabat?",
+    "answer": "Mawazine",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mawazine",
+    "checked": true
+  },
+  {
+    "id": "ma-094",
+    "text": "Which comedian from Casablanca made France laugh with \"Chouchou\"?",
+    "answer": "Gad Elmaleh",
+    "accept": [
+      "Elmaleh",
+      "Gad"
+    ],
+    "reject": [
+      "Jamel Debbouze"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gad_Elmaleh",
+    "checked": true
+  },
+  {
+    "id": "ma-095",
+    "text": "Who was the 14th-century traveller from Tangier?",
+    "answer": "Ibn Battuta",
+    "accept": [
+      "Battuta",
+      "Ibn Batuta",
+      "Ibn Battouta"
+    ],
+    "reject": [
+      "Ibn Khaldun"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+    "checked": true
+  },
+  {
+    "id": "ma-096",
+    "text": "Which woman founded the university mosque in Fez?",
+    "answer": "Fatima al-Fihri",
+    "accept": [
+      "Fatima al Fihri",
+      "Fatima el-Fihria",
+      "Fatima",
+      "Al-Fihri"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fatima_al-Fihriya",
+    "checked": true
+  },
+  {
+    "id": "ma-097",
+    "text": "Which geographer drew a famous map for King Roger?",
+    "answer": "Al-Idrisi",
+    "accept": [
+      "Al Idrisi",
+      "Idrisi",
+      "Muhammad al-Idrisi"
+    ],
+    "reject": [
+      "Ibn Battuta"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+    "checked": true
+  },
+  {
+    "id": "ma-098",
+    "text": "Which feminist sociologist wrote \"Beyond the Veil\"?",
+    "answer": "Mernissi",
+    "accept": [
+      "Fatema Mernissi",
+      "Fatima Mernissi"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fatema_Mernissi",
+    "checked": true
+  },
+  {
+    "id": "ma-099",
+    "text": "What currency do people use?",
+    "answer": "Dirham",
+    "accept": [
+      "Moroccan dirham",
+      "MAD",
+      "Dirhams"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moroccan_dirham",
+    "checked": true
+  },
+  {
+    "id": "ma-100",
+    "text": "What shape is on the flag?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Green star",
+      "Pentagram",
+      "Five-pointed star"
+    ],
+    "reject": [
+      "Crescent"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-101",
+    "text": "What colour is most of the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-102",
+    "text": "What is the everyday Arabic dialect called?",
+    "answer": "Darija",
+    "accept": [
+      "Moroccan Arabic",
+      "Moroccan Darija"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moroccan_Arabic",
+    "checked": true
+  },
+  {
+    "id": "ma-103",
+    "text": "Which Amazigh language became official in 2011?",
+    "answer": "Tamazight",
+    "accept": [
+      "Berber",
+      "Amazigh",
+      "Tamazigh"
+    ],
+    "reject": [
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Morocco",
+    "checked": true
+  },
+  {
+    "id": "ma-104",
+    "text": "What is the Berber alphabet called?",
+    "answer": "Tifinagh",
+    "accept": [
+      "Tifinaɣ"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tifinagh",
+    "checked": true
+  },
+  {
+    "id": "ma-105",
+    "text": "What is an old walled city quarter called?",
+    "answer": "Medina",
+    "accept": [
+      "The medina"
+    ],
+    "reject": [
+      "Kasbah"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Medina_quarter",
+    "checked": true
+  },
+  {
+    "id": "ma-106",
+    "text": "What is a covered market called?",
+    "answer": "Souk",
+    "accept": [
+      "Souq",
+      "The souk"
+    ],
+    "reject": [
+      "Medina"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bazaar",
+    "checked": true
+  },
+  {
+    "id": "ma-107",
+    "text": "What plant dye decorates hands at weddings?",
+    "answer": "Henna",
+    "accept": [
+      "Mehndi"
+    ],
+    "reject": [
+      "Kohl"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Henna",
+    "checked": true
+  },
+  {
+    "id": "ma-108",
+    "text": "Which monkey lives in the cedar forests?",
+    "answer": "Barbary",
+    "accept": [
+      "Barbary macaque",
+      "Barbary ape",
+      "Macaque",
+      "Magot"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbary_macaque",
+    "checked": true
+  },
+  {
+    "id": "ma-109",
+    "text": "Which trees do climbing goats love?",
+    "answer": "Argan",
+    "accept": [
+      "Argan tree",
+      "Argan trees"
+    ],
+    "reject": [
+      "Olive"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sideroxylon_spinosum",
+    "checked": true
+  },
+  {
+    "id": "ma-110",
+    "text": "What is the national motto's first word before \"the Homeland, the King\"?",
+    "answer": "God",
+    "accept": [
+      "Allah"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "checked": true
+  }
+]

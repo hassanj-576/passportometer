@@ -1,0 +1,1647 @@
+[
+  {
+    "id": "th-001",
+    "text": "What was Thailand called before 1939?",
+    "answer": "Siam",
+    "accept": [],
+    "reject": [
+      "Burma"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "checked": true
+  },
+  {
+    "id": "th-002",
+    "text": "Which old capital was destroyed by the Burmese in 1767?",
+    "answer": "Ayutthaya",
+    "accept": [
+      "Ayuthaya",
+      "Ayudhya"
+    ],
+    "reject": [
+      "Sukhothai"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom",
+    "checked": true
+  },
+  {
+    "id": "th-003",
+    "text": "Which kingdom is called the first Thai capital?",
+    "answer": "Sukhothai",
+    "accept": [],
+    "reject": [
+      "Ayutthaya",
+      "Lanna"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom",
+    "checked": true
+  },
+  {
+    "id": "th-004",
+    "text": "Which dynasty has ruled since 1782?",
+    "answer": "Chakri",
+    "accept": [
+      "Chakri dynasty"
+    ],
+    "reject": [
+      "Phra Ruang"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chakri_dynasty",
+    "checked": true
+  },
+  {
+    "id": "th-005",
+    "text": "Which king drove out the Burmese and ruled from Thonburi?",
+    "answer": "Taksin",
+    "accept": [
+      "King Taksin",
+      "Taksin the Great"
+    ],
+    "reject": [
+      "Naresuan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taksin",
+    "checked": true
+  },
+  {
+    "id": "th-006",
+    "text": "Which king fought the Burmese crown prince on elephants?",
+    "answer": "Naresuan",
+    "accept": [
+      "King Naresuan"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Naresuan",
+    "checked": true
+  },
+  {
+    "id": "th-007",
+    "text": "Which king ended slavery and modernised the country?",
+    "answer": "Chulalongkorn",
+    "accept": [
+      "Rama V",
+      "King Chulalongkorn",
+      "Rama 5"
+    ],
+    "reject": [
+      "Mongkut"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chulalongkorn",
+    "checked": true
+  },
+  {
+    "id": "th-008",
+    "text": "Which king is said to have created the Thai script?",
+    "answer": "Ramkhamhaeng",
+    "accept": [
+      "Ram Khamhaeng",
+      "King Ramkhamhaeng"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ramkhamhaeng",
+    "checked": true
+  },
+  {
+    "id": "th-009",
+    "text": "Which northern kingdom had Chiang Mai as its capital?",
+    "answer": "Lanna",
+    "accept": [
+      "Lan Na"
+    ],
+    "reject": [
+      "Sukhothai"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lanna_Kingdom",
+    "checked": true
+  },
+  {
+    "id": "th-010",
+    "text": "Which queen died on an elephant protecting her husband?",
+    "answer": "Suriyothai",
+    "accept": [
+      "Queen Suriyothai"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Suriyothai",
+    "checked": true
+  },
+  {
+    "id": "th-011",
+    "text": "Which 1932 change ended absolute monarchy?",
+    "answer": "Revolution",
+    "accept": [
+      "Siamese revolution",
+      "A revolution",
+      "Coup",
+      "1932 revolution"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1932",
+    "checked": true
+  },
+  {
+    "id": "th-012",
+    "text": "Which deadly wartime rail line ran through Kanchanaburi?",
+    "answer": "Burma Railway",
+    "accept": [
+      "Death Railway",
+      "The Death Railway",
+      "Railway"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burma_Railway",
+    "checked": true
+  },
+  {
+    "id": "th-013",
+    "text": "What is the capital of Thailand?",
+    "answer": "Bangkok",
+    "accept": [
+      "Krung Thep"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "checked": true
+  },
+  {
+    "id": "th-014",
+    "text": "What do Thais call Bangkok?",
+    "answer": "Krung Thep",
+    "accept": [
+      "Krung Thep Maha Nakhon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "checked": true
+  },
+  {
+    "id": "th-015",
+    "text": "Which is the largest island?",
+    "answer": "Phuket",
+    "accept": [],
+    "reject": [
+      "Koh Samui",
+      "Koh Chang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Phuket_province",
+    "checked": true
+  },
+  {
+    "id": "th-016",
+    "text": "Which northern city has old walls and a Sunday market?",
+    "answer": "Chiang Mai",
+    "accept": [],
+    "reject": [
+      "Chiang Rai"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chiang_Mai",
+    "checked": true
+  },
+  {
+    "id": "th-017",
+    "text": "Which island hosts the Full Moon Party?",
+    "answer": "Koh Phangan",
+    "accept": [
+      "Ko Pha-ngan",
+      "Ko Phangan",
+      "Phangan",
+      "Koh Pha Ngan",
+      "Koh Pangan"
+    ],
+    "reject": [
+      "Koh Samui"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Full_Moon_Party",
+    "checked": true
+  },
+  {
+    "id": "th-018",
+    "text": "Which bay was made famous by \"The Beach\"?",
+    "answer": "Maya Bay",
+    "accept": [
+      "Maya"
+    ],
+    "reject": [
+      "Railay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ko_Phi_Phi_Le",
+    "checked": true
+  },
+  {
+    "id": "th-019",
+    "text": "Which beach city near Bangkok is known for nightlife?",
+    "answer": "Pattaya",
+    "accept": [],
+    "reject": [
+      "Hua Hin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pattaya",
+    "checked": true
+  },
+  {
+    "id": "th-020",
+    "text": "Which river runs through Bangkok?",
+    "answer": "Chao Phraya",
+    "accept": [
+      "Chaophraya",
+      "Chao Praya"
+    ],
+    "reject": [
+      "Mekong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chao_Phraya_River",
+    "checked": true
+  },
+  {
+    "id": "th-021",
+    "text": "Which river forms much of the border with Laos?",
+    "answer": "Mekong",
+    "accept": [
+      "The Mekong",
+      "Mae Khong"
+    ],
+    "reject": [
+      "Chao Phraya"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mekong",
+    "checked": true
+  },
+  {
+    "id": "th-022",
+    "text": "What is the highest mountain?",
+    "answer": "Doi Inthanon",
+    "accept": [
+      "Inthanon"
+    ],
+    "reject": [
+      "Doi Suthep"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doi_Inthanon",
+    "checked": true
+  },
+  {
+    "id": "th-023",
+    "text": "Which temple holds the Emerald Buddha?",
+    "answer": "Wat Phra Kaew",
+    "accept": [
+      "Wat Phra Keo",
+      "Phra Kaew",
+      "Temple of the Emerald Buddha"
+    ],
+    "reject": [
+      "Wat Pho"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wat_Phra_Kaew",
+    "checked": true
+  },
+  {
+    "id": "th-024",
+    "text": "Which temple has the giant reclining Buddha?",
+    "answer": "Wat Pho",
+    "accept": [
+      "Wat Po"
+    ],
+    "reject": [
+      "Wat Arun"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wat_Pho",
+    "checked": true
+  },
+  {
+    "id": "th-025",
+    "text": "Which riverside temple is the Temple of Dawn?",
+    "answer": "Wat Arun",
+    "accept": [],
+    "reject": [
+      "Wat Pho"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wat_Arun",
+    "checked": true
+  },
+  {
+    "id": "th-026",
+    "text": "Which all-white temple is in Chiang Rai?",
+    "answer": "Wat Rong Khun",
+    "accept": [
+      "The White Temple",
+      "White Temple",
+      "Rong Khun"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wat_Rong_Khun",
+    "checked": true
+  },
+  {
+    "id": "th-027",
+    "text": "Which backpacker street is in Bangkok?",
+    "answer": "Khaosan",
+    "accept": [
+      "Khao San Road",
+      "Khao San",
+      "Khaosan Road"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khaosan_Road",
+    "checked": true
+  },
+  {
+    "id": "th-028",
+    "text": "Which huge weekend market has thousands of stalls?",
+    "answer": "Chatuchak",
+    "accept": [
+      "Jatujak",
+      "JJ Market",
+      "Chatuchak Market"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+    "checked": true
+  },
+  {
+    "id": "th-029",
+    "text": "Which province has the bridge on the River Kwai?",
+    "answer": "Kanchanaburi",
+    "accept": [],
+    "reject": [
+      "Ratchaburi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Bridge_over_the_River_Kwai",
+    "checked": true
+  },
+  {
+    "id": "th-030",
+    "text": "Which province's cave trapped 12 boys in 2018?",
+    "answer": "Chiang Rai",
+    "accept": [],
+    "reject": [
+      "Chiang Mai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
+    "checked": true
+  },
+  {
+    "id": "th-031",
+    "text": "What is the name of that cave?",
+    "answer": "Tham Luang",
+    "accept": [
+      "Tham Luang Nang Non"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
+    "checked": true
+  },
+  {
+    "id": "th-032",
+    "text": "Which province is home to James Bond Island?",
+    "answer": "Phang Nga",
+    "accept": [
+      "Phangnga"
+    ],
+    "reject": [
+      "Krabi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khao_Phing_Kan",
+    "checked": true
+  },
+  {
+    "id": "th-033",
+    "text": "What is the northeastern region called?",
+    "answer": "Isan",
+    "accept": [
+      "Isaan",
+      "Esan"
+    ],
+    "reject": [
+      "Lanna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isan",
+    "checked": true
+  },
+  {
+    "id": "th-034",
+    "text": "Which town has a yearly feast for its monkeys?",
+    "answer": "Lopburi",
+    "accept": [
+      "Lop Buri"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lopburi",
+    "checked": true
+  },
+  {
+    "id": "th-035",
+    "text": "Which national park near Korat was the first?",
+    "answer": "Khao Yai",
+    "accept": [],
+    "reject": [
+      "Kaeng Krachan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khao_Yai_National_Park",
+    "checked": true
+  },
+  {
+    "id": "th-036",
+    "text": "Which narrow strip of land joins the peninsula: Isthmus of ...?",
+    "answer": "Kra",
+    "accept": [],
+    "reject": [
+      "Malay"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kra_Isthmus",
+    "checked": true
+  },
+  {
+    "id": "th-037",
+    "text": "Which market has trains running through it?",
+    "answer": "Maeklong",
+    "accept": [
+      "Mae Klong",
+      "Maeklong Railway Market"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maeklong_Railway",
+    "checked": true
+  },
+  {
+    "id": "th-038",
+    "text": "Which Bangkok palace was the kings' official home?",
+    "answer": "Grand Palace",
+    "accept": [
+      "The Grand Palace"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grand_Palace",
+    "checked": true
+  },
+  {
+    "id": "th-039",
+    "text": "Which eight-limbed martial art is the national sport?",
+    "answer": "Muay Thai",
+    "accept": [
+      "Thai boxing",
+      "Muaythai"
+    ],
+    "reject": [
+      "Kickboxing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muay_Thai",
+    "checked": true
+  },
+  {
+    "id": "th-040",
+    "text": "Which Bangkok boxing stadium shares its name with a big park?",
+    "answer": "Lumpinee",
+    "accept": [
+      "Lumphini",
+      "Lumpini",
+      "Lumpinee Stadium"
+    ],
+    "reject": [
+      "Rajadamnern"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lumpinee_Boxing_Stadium",
+    "checked": true
+  },
+  {
+    "id": "th-041",
+    "text": "What is the slow dance before a fight called?",
+    "answer": "Wai khru",
+    "accept": [
+      "Wai kru",
+      "Ram muay",
+      "Wai khru ram muay"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wai_khru_ram_muay",
+    "checked": true
+  },
+  {
+    "id": "th-042",
+    "text": "Which net game kicks a rattan ball?",
+    "answer": "Sepak takraw",
+    "accept": [
+      "Takraw"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sepak_takraw",
+    "checked": true
+  },
+  {
+    "id": "th-043",
+    "text": "What is the football team nicknamed?",
+    "answer": "War Elephants",
+    "accept": [
+      "The War Elephants",
+      "Changsuek",
+      "Chang Suek"
+    ],
+    "reject": [
+      "Tigers"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thailand_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "th-044",
+    "text": "Which badminton player became world champion at 18?",
+    "answer": "Ratchanok",
+    "accept": [
+      "Ratchanok Intanon",
+      "Intanon",
+      "May"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ratchanok_Intanon",
+    "checked": true
+  },
+  {
+    "id": "th-045",
+    "text": "Which taekwondo star won gold in Tokyo and Paris?",
+    "answer": "Panipak",
+    "accept": [
+      "Panipak Wongpattanakit",
+      "Wongpattanakit",
+      "Tennis"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panipak_Wongpattanakit",
+    "checked": true
+  },
+  {
+    "id": "th-046",
+    "text": "Which golfer was the first Thai world number one?",
+    "answer": "Ariya",
+    "accept": [
+      "Ariya Jutanugarn",
+      "Jutanugarn"
+    ],
+    "reject": [
+      "Atthaya"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ariya_Jutanugarn",
+    "checked": true
+  },
+  {
+    "id": "th-047",
+    "text": "Who won Thailand's first Olympic gold, in 1996?",
+    "answer": "Somluck Kamsing",
+    "accept": [
+      "Somluck",
+      "Kamsing",
+      "Somrak Khamsing",
+      "Somrak"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somluck_Kamsing",
+    "checked": true
+  },
+  {
+    "id": "th-048",
+    "text": "Which English club was bought by the King Power family?",
+    "answer": "Leicester City",
+    "accept": [
+      "Leicester"
+    ],
+    "reject": [
+      "Everton"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vichai_Srivaddhanaprabha",
+    "checked": true
+  },
+  {
+    "id": "th-049",
+    "text": "Which martial artist starred in \"Ong-Bak\"?",
+    "answer": "Tony Jaa",
+    "accept": [
+      "Jaa"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tony_Jaa",
+    "checked": true
+  },
+  {
+    "id": "th-050",
+    "text": "Which Thai driver races for Williams in Formula One?",
+    "answer": "Albon",
+    "accept": [
+      "Alex Albon",
+      "Alexander Albon"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alex_Albon",
+    "checked": true
+  },
+  {
+    "id": "th-051",
+    "text": "Which player is called the Thai Messi?",
+    "answer": "Chanathip",
+    "accept": [
+      "Chanathip Songkrasin",
+      "Songkrasin"
+    ],
+    "reject": [
+      "Teerasil"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chanathip_Songkrasin",
+    "checked": true
+  },
+  {
+    "id": "th-052",
+    "text": "Which Olympic lifting sport gave many Thai women gold?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thailand_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "th-053",
+    "text": "Which stir-fried noodle dish comes with peanuts and lime?",
+    "answer": "Pad thai",
+    "accept": [
+      "Phat thai"
+    ],
+    "reject": [
+      "Pad see ew"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pad_thai",
+    "checked": true
+  },
+  {
+    "id": "th-054",
+    "text": "Which hot and sour prawn soup is world famous?",
+    "answer": "Tom yum",
+    "accept": [
+      "Tom yum goong",
+      "Tom yam",
+      "Tom yam kung"
+    ],
+    "reject": [
+      "Tom kha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tom_yum",
+    "checked": true
+  },
+  {
+    "id": "th-055",
+    "text": "Which spicy green papaya salad is pounded in a mortar?",
+    "answer": "Som tam",
+    "accept": [
+      "Som tum",
+      "Papaya salad"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Green_papaya_salad",
+    "checked": true
+  },
+  {
+    "id": "th-056",
+    "text": "Which curry gets its colour from fresh green chillies?",
+    "answer": "Green curry",
+    "accept": [
+      "Green",
+      "Kaeng khiao wan"
+    ],
+    "reject": [
+      "Red curry"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Green_curry",
+    "checked": true
+  },
+  {
+    "id": "th-057",
+    "text": "Which mild curry has potatoes and peanuts?",
+    "answer": "Massaman",
+    "accept": [
+      "Massaman curry",
+      "Matsaman"
+    ],
+    "reject": [
+      "Panang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Massaman_curry",
+    "checked": true
+  },
+  {
+    "id": "th-058",
+    "text": "Which dessert pairs coconut rice with yellow fruit?",
+    "answer": "Mango rice",
+    "accept": [
+      "Mango sticky rice",
+      "Mango and sticky rice",
+      "Khao niao mamuang"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mango_sticky_rice",
+    "checked": true
+  },
+  {
+    "id": "th-059",
+    "text": "Which orange-coloured iced milk drink is world famous?",
+    "answer": "Thai tea",
+    "accept": [
+      "Thai iced tea",
+      "Cha yen",
+      "Iced tea",
+      "Thai milk tea"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thai_tea",
+    "checked": true
+  },
+  {
+    "id": "th-060",
+    "text": "Which basil stir-fry comes with rice and a fried egg?",
+    "answer": "Pad kra pao",
+    "accept": [
+      "Pad krapow",
+      "Phat kaphrao",
+      "Kra pao",
+      "Krapow",
+      "Pad kaprao"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Phat_kaphrao",
+    "checked": true
+  },
+  {
+    "id": "th-061",
+    "text": "Which minced meat salad comes from Isan?",
+    "answer": "Larb",
+    "accept": [
+      "Laab",
+      "Lap",
+      "Larp"
+    ],
+    "reject": [
+      "Som tam"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Larb",
+    "checked": true
+  },
+  {
+    "id": "th-062",
+    "text": "Which Chiang Mai curry noodles have a crispy topping?",
+    "answer": "Khao soi",
+    "accept": [
+      "Khao soy"
+    ],
+    "reject": [
+      "Pad thai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khao_soi",
+    "checked": true
+  },
+  {
+    "id": "th-063",
+    "text": "Which wide noodles are fried with dark soy sauce?",
+    "answer": "Pad see ew",
+    "accept": [
+      "Phat si io",
+      "Pad si ew"
+    ],
+    "reject": [
+      "Pad thai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pad_see_ew",
+    "checked": true
+  },
+  {
+    "id": "th-064",
+    "text": "Which coconut chicken soup has galangal?",
+    "answer": "Tom kha",
+    "accept": [
+      "Tom kha gai",
+      "Tom kha kai"
+    ],
+    "reject": [
+      "Tom yum"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tom_kha_kai",
+    "checked": true
+  },
+  {
+    "id": "th-065",
+    "text": "Which salty liquid seasons nearly everything?",
+    "answer": "Fish sauce",
+    "accept": [
+      "Nam pla"
+    ],
+    "reject": [
+      "Soy sauce"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fish_sauce",
+    "checked": true
+  },
+  {
+    "id": "th-066",
+    "text": "Which rice is eaten by hand in the northeast?",
+    "answer": "Sticky rice",
+    "accept": [
+      "Sticky",
+      "Glutinous rice",
+      "Khao niao",
+      "Glutinous"
+    ],
+    "reject": [
+      "Jasmine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Glutinous_rice",
+    "checked": true
+  },
+  {
+    "id": "th-067",
+    "text": "Which fragrant long-grain rice is Thailand's pride?",
+    "answer": "Jasmine",
+    "accept": [
+      "Jasmine rice",
+      "Hom mali",
+      "Khao hom mali"
+    ],
+    "reject": [
+      "Basmati"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jasmine_rice",
+    "checked": true
+  },
+  {
+    "id": "th-068",
+    "text": "Which spiky, smelly fruit is banned in many hotels?",
+    "answer": "Durian",
+    "accept": [],
+    "reject": [
+      "Rambutan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Durian",
+    "checked": true
+  },
+  {
+    "id": "th-069",
+    "text": "Which red bottle energy drink inspired Red Bull?",
+    "answer": "Krating Daeng",
+    "accept": [
+      "Kratingdaeng"
+    ],
+    "reject": [
+      "M-150"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Krating_Daeng",
+    "checked": true
+  },
+  {
+    "id": "th-070",
+    "text": "Which beer has two elephants on its label?",
+    "answer": "Chang",
+    "accept": [
+      "Chang beer",
+      "Beer Chang"
+    ],
+    "reject": [
+      "Singha",
+      "Leo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/ThaiBev",
+    "checked": true
+  },
+  {
+    "id": "th-071",
+    "text": "Which beer is named after a mythical lion?",
+    "answer": "Singha",
+    "accept": [
+      "Singha beer"
+    ],
+    "reject": [
+      "Chang",
+      "Leo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boon_Rawd_Brewery",
+    "checked": true
+  },
+  {
+    "id": "th-072",
+    "text": "Which boat dish has small bowls of dark soup?",
+    "answer": "Boat noodles",
+    "accept": [
+      "Boat noodle",
+      "Kuaitiao ruea",
+      "Kuai tiao ruea"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boat_noodles",
+    "checked": true
+  },
+  {
+    "id": "th-073",
+    "text": "Which Hainanese dish of poached chicken is street food?",
+    "answer": "Khao man gai",
+    "accept": [
+      "Khao man kai",
+      "Chicken rice",
+      "Hainanese chicken rice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+    "checked": true
+  },
+  {
+    "id": "th-074",
+    "text": "Which marinated grilled chicken goes with sticky rice?",
+    "answer": "Gai yang",
+    "accept": [
+      "Kai yang",
+      "Grilled chicken"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kai_yang",
+    "checked": true
+  },
+  {
+    "id": "th-075",
+    "text": "Which coconut milk mini-pancakes are cooked in cast iron?",
+    "answer": "Khanom krok",
+    "accept": [
+      "Kanom krok"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khanom_krok",
+    "checked": true
+  },
+  {
+    "id": "th-076",
+    "text": "Which lemon-scented stalk flavours soups?",
+    "answer": "Lemongrass",
+    "accept": [
+      "Lemon grass"
+    ],
+    "reject": [
+      "Galangal"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tom_yum",
+    "checked": true
+  },
+  {
+    "id": "th-077",
+    "text": "Which April water festival marks New Year?",
+    "answer": "Songkran",
+    "accept": [],
+    "reject": [
+      "Loy Krathong"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Songkran_(Thailand)",
+    "checked": true
+  },
+  {
+    "id": "th-078",
+    "text": "Which festival floats lotus-shaped baskets on water?",
+    "answer": "Loy Krathong",
+    "accept": [
+      "Loi Krathong"
+    ],
+    "reject": [
+      "Songkran"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Loy_Krathong",
+    "checked": true
+  },
+  {
+    "id": "th-079",
+    "text": "Which Chiang Mai festival releases sky lanterns?",
+    "answer": "Yi Peng",
+    "accept": [
+      "Yee Peng"
+    ],
+    "reject": [
+      "Songkran"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yi_Peng_festival",
+    "checked": true
+  },
+  {
+    "id": "th-080",
+    "text": "What is the greeting with pressed palms called?",
+    "answer": "Wai",
+    "accept": [
+      "The wai"
+    ],
+    "reject": [
+      "Sawasdee"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wai_(gesture)",
+    "checked": true
+  },
+  {
+    "id": "th-081",
+    "text": "What does \"mai pen rai\" mean?",
+    "answer": "Never mind",
+    "accept": [
+      "It's okay",
+      "No worries",
+      "No problem",
+      "It's ok",
+      "That's okay",
+      "You're welcome",
+      "It doesn't matter",
+      "Doesn't matter"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Thailand",
+    "checked": true
+  },
+  {
+    "id": "th-082",
+    "text": "Which Thai epic retells the Ramayana?",
+    "answer": "Ramakien",
+    "accept": [
+      "Ramakian"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ramakien",
+    "checked": true
+  },
+  {
+    "id": "th-083",
+    "text": "Which masked dance drama tells that epic?",
+    "answer": "Khon",
+    "accept": [],
+    "reject": [
+      "Likay"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khon",
+    "checked": true
+  },
+  {
+    "id": "th-084",
+    "text": "Which Blackpink member comes from Buriram?",
+    "answer": "Lisa",
+    "accept": [
+      "Lalisa",
+      "Lalisa Manobal"
+    ],
+    "reject": [
+      "Jennie"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lisa_(rapper)",
+    "checked": true
+  },
+  {
+    "id": "th-085",
+    "text": "Which director won the Palme d'Or for \"Uncle Boonmee\"?",
+    "answer": "Apichatpong",
+    "accept": [
+      "Apichatpong Weerasethakul",
+      "Weerasethakul"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Apichatpong_Weerasethakul",
+    "checked": true
+  },
+  {
+    "id": "th-086",
+    "text": "Which HBO series set its third season on Koh Samui?",
+    "answer": "White Lotus",
+    "accept": [
+      "The White Lotus"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_White_Lotus_season_3",
+    "checked": true
+  },
+  {
+    "id": "th-087",
+    "text": "Which 2004 ghost film is about spirits in photographs?",
+    "answer": "Shutter",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shutter_(2004_film)",
+    "checked": true
+  },
+  {
+    "id": "th-088",
+    "text": "Which country music style comes from Isan and Laos?",
+    "answer": "Mor lam",
+    "accept": [
+      "Molam",
+      "Morlam"
+    ],
+    "reject": [
+      "Luk thung"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mor_lam",
+    "checked": true
+  },
+  {
+    "id": "th-089",
+    "text": "Which \"child of the field\" folk pop is loved upcountry?",
+    "answer": "Luk thung",
+    "accept": [
+      "Lukthung"
+    ],
+    "reject": [
+      "Mor lam"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Luk_thung",
+    "checked": true
+  },
+  {
+    "id": "th-090",
+    "text": "Which female ghost haunts Phra Khanong?",
+    "answer": "Mae Nak",
+    "accept": [
+      "Nang Nak",
+      "Mae Nak Phra Khanong",
+      "Nak"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mae_Nak_Phra_Khanong",
+    "checked": true
+  },
+  {
+    "id": "th-091",
+    "text": "What tiny shrines stand outside houses for guardians?",
+    "answer": "Spirit houses",
+    "accept": [
+      "Spirit house",
+      "San phra phum"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spirit_house",
+    "checked": true
+  },
+  {
+    "id": "th-092",
+    "text": "Which American silk trader vanished in 1967?",
+    "answer": "Jim Thompson",
+    "accept": [
+      "Thompson"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jim_Thompson_(designer)",
+    "checked": true
+  },
+  {
+    "id": "th-093",
+    "text": "Which king reigned for 70 years until 2016?",
+    "answer": "Bhumibol",
+    "accept": [
+      "Rama IX",
+      "King Bhumibol",
+      "Bhumibol Adulyadej",
+      "Rama 9"
+    ],
+    "reject": [
+      "Vajiralongkorn"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+    "checked": true
+  },
+  {
+    "id": "th-094",
+    "text": "Which poet wrote the epic \"Phra Aphai Mani\"?",
+    "answer": "Sunthorn Phu",
+    "accept": [
+      "Sunthon Phu"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sunthorn_Phu",
+    "checked": true
+  },
+  {
+    "id": "th-095",
+    "text": "Which Thai businessman co-founded Red Bull?",
+    "answer": "Chaleo",
+    "accept": [
+      "Chaleo Yoovidhya",
+      "Yoovidhya"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chaleo_Yoovidhya",
+    "checked": true
+  },
+  {
+    "id": "th-096",
+    "text": "Which golfing great has a Thai mother?",
+    "answer": "Tiger Woods",
+    "accept": [
+      "Woods",
+      "Tiger"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tiger_Woods",
+    "checked": true
+  },
+  {
+    "id": "th-097",
+    "text": "What currency do people use?",
+    "answer": "Baht",
+    "accept": [
+      "Thai baht",
+      "THB"
+    ],
+    "reject": [
+      "Dong",
+      "Kip"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thai_baht",
+    "checked": true
+  },
+  {
+    "id": "th-098",
+    "text": "Which big animal is the national symbol?",
+    "answer": "Elephant",
+    "accept": [
+      "Elephants",
+      "Asian elephant",
+      "White elephant"
+    ],
+    "reject": [
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Elephants_in_Thailand",
+    "checked": true
+  },
+  {
+    "id": "th-099",
+    "text": "Which three-wheeled taxi is noisy fun?",
+    "answer": "Tuk-tuk",
+    "accept": [
+      "Tuk tuk",
+      "Tuktuk"
+    ],
+    "reject": [
+      "Songthaew"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "th-100",
+    "text": "Which shared pickup taxis have two benches?",
+    "answer": "Songthaew",
+    "accept": [
+      "Songthaews",
+      "Song thaew"
+    ],
+    "reject": [
+      "Tuk-tuk"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Songthaew",
+    "checked": true
+  },
+  {
+    "id": "th-101",
+    "text": "What is a Buddhist temple called?",
+    "answer": "Wat",
+    "accept": [
+      "A wat"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wat",
+    "checked": true
+  },
+  {
+    "id": "th-102",
+    "text": "What does \"farang\" mean?",
+    "answer": "Foreigner",
+    "accept": [
+      "White person",
+      "Westerner",
+      "White foreigner",
+      "Foreigners"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Farang",
+    "checked": true
+  },
+  {
+    "id": "th-103",
+    "text": "What polite word do men end sentences with?",
+    "answer": "Khrap",
+    "accept": [
+      "Krap",
+      "Krub",
+      "Kap",
+      "Khap"
+    ],
+    "reject": [
+      "Kha"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thai_language",
+    "checked": true
+  },
+  {
+    "id": "th-104",
+    "text": "What polite word do women end sentences with?",
+    "answer": "Kha",
+    "accept": [
+      "Ka",
+      "Kaa"
+    ],
+    "reject": [
+      "Khrap"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thai_language",
+    "checked": true
+  },
+  {
+    "id": "th-105",
+    "text": "How many years ahead is the Buddhist calendar?",
+    "answer": "543",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thai_solar_calendar",
+    "checked": true
+  },
+  {
+    "id": "th-106",
+    "text": "What is the tree-like national flower with yellow blooms?",
+    "answer": "Ratchaphruek",
+    "accept": [
+      "Golden shower",
+      "Golden shower tree",
+      "Cassia fistula"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cassia_fistula",
+    "checked": true
+  },
+  {
+    "id": "th-107",
+    "text": "What is Bangkok's elevated train called?",
+    "answer": "BTS",
+    "accept": [
+      "Skytrain",
+      "BTS Skytrain",
+      "Sky train"
+    ],
+    "reject": [
+      "MRT"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/BTS_Skytrain",
+    "checked": true
+  },
+  {
+    "id": "th-108",
+    "text": "Which mythical bird is the national emblem?",
+    "answer": "Garuda",
+    "accept": [
+      "Krut",
+      "Phra Khrut"
+    ],
+    "reject": [
+      "Naga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Thailand",
+    "checked": true
+  },
+  {
+    "id": "th-109",
+    "text": "What does \"sanuk\" mean?",
+    "answer": "Fun",
+    "accept": [
+      "To have fun",
+      "Enjoyment"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Thailand",
+    "checked": true
+  },
+  {
+    "id": "th-110",
+    "text": "Which breed of blue-eyed cat comes from here?",
+    "answer": "Siamese",
+    "accept": [
+      "Siamese cat"
+    ],
+    "reject": [
+      "Persian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siamese_cat",
+    "checked": true
+  }
+]

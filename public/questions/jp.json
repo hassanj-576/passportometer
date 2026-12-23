@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "jp-001",
+    "text": "Which military rulers governed Japan for centuries?",
+    "answer": "Shogun",
+    "accept": [
+      "Shoguns",
+      "Shogunate",
+      "The shoguns"
+    ],
+    "reject": [
+      "Emperors",
+      "Samurai"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shogun",
+    "checked": true
+  },
+  {
+    "id": "jp-002",
+    "text": "Which warrior class followed the bushido code?",
+    "answer": "Samurai",
+    "accept": [
+      "The samurai",
+      "Bushi"
+    ],
+    "reject": [
+      "Ninja",
+      "Shogun"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samurai",
+    "checked": true
+  },
+  {
+    "id": "jp-003",
+    "text": "What was Tokyo called before 1868?",
+    "answer": "Edo",
+    "accept": [],
+    "reject": [
+      "Kyoto"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "checked": true
+  },
+  {
+    "id": "jp-004",
+    "text": "Which city was the imperial capital for over a thousand years?",
+    "answer": "Kyoto",
+    "accept": [],
+    "reject": [
+      "Nara",
+      "Osaka"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyoto",
+    "checked": true
+  },
+  {
+    "id": "jp-005",
+    "text": "Which 1868 change ended the shogunate?",
+    "answer": "Meiji",
+    "accept": [
+      "Meiji Restoration",
+      "The Meiji Restoration"
+    ],
+    "reject": [
+      "Showa",
+      "Taisho"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+    "checked": true
+  },
+  {
+    "id": "jp-006",
+    "text": "Who won at Sekigahara in 1600 and founded a shogunate?",
+    "answer": "Tokugawa",
+    "accept": [
+      "Tokugawa Ieyasu",
+      "Ieyasu",
+      "Ieyasu Tokugawa"
+    ],
+    "reject": [
+      "Nobunaga",
+      "Hideyoshi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+    "checked": true
+  },
+  {
+    "id": "jp-007",
+    "text": "Which warlord died at Honno-ji temple in 1582?",
+    "answer": "Nobunaga",
+    "accept": [
+      "Oda Nobunaga",
+      "Oda",
+      "Nobunaga Oda"
+    ],
+    "reject": [
+      "Hideyoshi",
+      "Ieyasu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Honn%C5%8D-ji_Incident",
+    "checked": true
+  },
+  {
+    "id": "jp-008",
+    "text": "Which American commodore arrived with black ships in 1853?",
+    "answer": "Perry",
+    "accept": [
+      "Matthew Perry",
+      "Commodore Perry",
+      "Matthew C. Perry"
+    ],
+    "reject": [
+      "MacArthur"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Matthew_C._Perry",
+    "checked": true
+  },
+  {
+    "id": "jp-009",
+    "text": "Which 8th-century capital has free-roaming deer?",
+    "answer": "Nara",
+    "accept": [],
+    "reject": [
+      "Kyoto"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nara_(city)",
+    "checked": true
+  },
+  {
+    "id": "jp-010",
+    "text": "Which tiny Nagasaki island was the only Dutch trading post?",
+    "answer": "Dejima",
+    "accept": [
+      "Deshima"
+    ],
+    "reject": [
+      "Gunkanjima"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dejima",
+    "checked": true
+  },
+  {
+    "id": "jp-011",
+    "text": "Which era produced \"The Tale of Genji\"?",
+    "answer": "Heian",
+    "accept": [
+      "Heian period",
+      "Heian era"
+    ],
+    "reject": [
+      "Edo",
+      "Meiji"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+    "checked": true
+  },
+  {
+    "id": "jp-012",
+    "text": "Which wind is said to have wrecked the Mongol fleets?",
+    "answer": "Kamikaze",
+    "accept": [
+      "Divine wind"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kamikaze_(typhoon)",
+    "checked": true
+  },
+  {
+    "id": "jp-013",
+    "text": "Which era began in 2019?",
+    "answer": "Reiwa",
+    "accept": [
+      "Reiwa era"
+    ],
+    "reject": [
+      "Heisei",
+      "Showa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Reiwa_era",
+    "checked": true
+  },
+  {
+    "id": "jp-014",
+    "text": "Which \"Last Samurai\" led the Satsuma Rebellion?",
+    "answer": "Saigo",
+    "accept": [
+      "Saigō Takamori",
+      "Saigo Takamori",
+      "Takamori",
+      "Saigō"
+    ],
+    "reject": [
+      "Ryoma"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saig%C5%8D_Takamori",
+    "checked": true
+  },
+  {
+    "id": "jp-015",
+    "text": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "accept": [],
+    "reject": [
+      "Kyoto",
+      "Osaka"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "checked": true
+  },
+  {
+    "id": "jp-016",
+    "text": "What is the highest mountain?",
+    "answer": "Mount Fuji",
+    "accept": [
+      "Fuji",
+      "Fujisan",
+      "Mt Fuji",
+      "Fujiyama"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "checked": true
+  },
+  {
+    "id": "jp-017",
+    "text": "Which is the largest main island?",
+    "answer": "Honshu",
+    "accept": [
+      "Honshū"
+    ],
+    "reject": [
+      "Hokkaido",
+      "Kyushu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Honshu",
+    "checked": true
+  },
+  {
+    "id": "jp-018",
+    "text": "Which northern island is famous for snow and dairy?",
+    "answer": "Hokkaido",
+    "accept": [
+      "Hokkaidō"
+    ],
+    "reject": [
+      "Honshu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hokkaido",
+    "checked": true
+  },
+  {
+    "id": "jp-019",
+    "text": "Which southern islands were once the Ryukyu Kingdom?",
+    "answer": "Okinawa",
+    "accept": [
+      "Ryukyu Islands",
+      "Okinawa Islands"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Okinawa_Prefecture",
+    "checked": true
+  },
+  {
+    "id": "jp-020",
+    "text": "Which is the smallest of the four main islands?",
+    "answer": "Shikoku",
+    "accept": [],
+    "reject": [
+      "Kyushu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shikoku",
+    "checked": true
+  },
+  {
+    "id": "jp-021",
+    "text": "Which volcanic southern main island has Fukuoka?",
+    "answer": "Kyushu",
+    "accept": [
+      "Kyūshū"
+    ],
+    "reject": [
+      "Shikoku"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyushu",
+    "checked": true
+  },
+  {
+    "id": "jp-022",
+    "text": "Which Tokyo crossing is the world's busiest?",
+    "answer": "Shibuya",
+    "accept": [
+      "Shibuya crossing",
+      "Shibuya scramble"
+    ],
+    "reject": [
+      "Shinjuku"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shibuya_Crossing",
+    "checked": true
+  },
+  {
+    "id": "jp-023",
+    "text": "Which station handles the most passengers in the world?",
+    "answer": "Shinjuku",
+    "accept": [
+      "Shinjuku Station"
+    ],
+    "reject": [
+      "Shibuya",
+      "Tokyo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+    "checked": true
+  },
+  {
+    "id": "jp-024",
+    "text": "Which 634-metre tower is the tallest in the country?",
+    "answer": "Skytree",
+    "accept": [
+      "Tokyo Skytree",
+      "Sky Tree",
+      "Tokyo Sky Tree"
+    ],
+    "reject": [
+      "Tokyo Tower"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tokyo_Skytree",
+    "checked": true
+  },
+  {
+    "id": "jp-025",
+    "text": "Which district is the home of anime and electronics?",
+    "answer": "Akihabara",
+    "accept": [
+      "Akiba"
+    ],
+    "reject": [
+      "Harajuku",
+      "Ginza"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Akihabara",
+    "checked": true
+  },
+  {
+    "id": "jp-026",
+    "text": "Which district is famous for wild teenage fashion?",
+    "answer": "Harajuku",
+    "accept": [],
+    "reject": [
+      "Ginza",
+      "Akihabara"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harajuku",
+    "checked": true
+  },
+  {
+    "id": "jp-027",
+    "text": "Which Kyoto shrine has thousands of red gates?",
+    "answer": "Fushimi Inari",
+    "accept": [
+      "Fushimi Inari Taisha",
+      "Inari",
+      "Fushimi"
+    ],
+    "reject": [
+      "Itsukushima"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+    "checked": true
+  },
+  {
+    "id": "jp-028",
+    "text": "Which Kyoto temple is covered in gold?",
+    "answer": "Kinkaku-ji",
+    "accept": [
+      "Kinkakuji",
+      "Golden Pavilion",
+      "The Golden Pavilion"
+    ],
+    "reject": [
+      "Ginkaku-ji"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kinkaku-ji",
+    "checked": true
+  },
+  {
+    "id": "jp-029",
+    "text": "Which island has a gate that seems to float on the sea?",
+    "answer": "Miyajima",
+    "accept": [
+      "Itsukushima"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Itsukushima_Shrine",
+    "checked": true
+  },
+  {
+    "id": "jp-030",
+    "text": "Which white castle is nicknamed the White Heron?",
+    "answer": "Himeji",
+    "accept": [
+      "Himeji Castle"
+    ],
+    "reject": [
+      "Osaka Castle"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Himeji_Castle",
+    "checked": true
+  },
+  {
+    "id": "jp-031",
+    "text": "Which northern city hosts the Snow Festival?",
+    "answer": "Sapporo",
+    "accept": [],
+    "reject": [
+      "Hakodate"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sapporo_Snow_Festival",
+    "checked": true
+  },
+  {
+    "id": "jp-032",
+    "text": "Which port city gives its name to a marbled beef?",
+    "answer": "Kobe",
+    "accept": [],
+    "reject": [
+      "Yokohama"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kobe_beef",
+    "checked": true
+  },
+  {
+    "id": "jp-033",
+    "text": "Which big port city sits just south of Tokyo?",
+    "answer": "Yokohama",
+    "accept": [],
+    "reject": [
+      "Osaka",
+      "Kobe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yokohama",
+    "checked": true
+  },
+  {
+    "id": "jp-034",
+    "text": "What is the largest lake?",
+    "answer": "Biwa",
+    "accept": [
+      "Lake Biwa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Biwa",
+    "checked": true
+  },
+  {
+    "id": "jp-035",
+    "text": "Which village keeps steep thatched gassho houses?",
+    "answer": "Shirakawa-go",
+    "accept": [
+      "Shirakawa",
+      "Shirakawago",
+      "Ogimachi"
+    ],
+    "reject": [
+      "Gokayama"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shirakawa_Village",
+    "checked": true
+  },
+  {
+    "id": "jp-036",
+    "text": "Which park is known for snow monkeys bathing in hot springs?",
+    "answer": "Jigokudani",
+    "accept": [
+      "Jigokudani Monkey Park",
+      "Yamanouchi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jigokudani_Monkey_Park",
+    "checked": true
+  },
+  {
+    "id": "jp-037",
+    "text": "Which ancient cedar island inspired \"Princess Mononoke\"?",
+    "answer": "Yakushima",
+    "accept": [],
+    "reject": [
+      "Sado"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yakushima",
+    "checked": true
+  },
+  {
+    "id": "jp-038",
+    "text": "What is Japan's traditional style of wrestling?",
+    "answer": "Sumo",
+    "accept": [
+      "Sumo wrestling",
+      "Sumō"
+    ],
+    "reject": [
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sumo",
+    "checked": true
+  },
+  {
+    "id": "jp-039",
+    "text": "What is the highest rank in sumo?",
+    "answer": "Yokozuna",
+    "accept": [],
+    "reject": [
+      "Ozeki"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makuuchi",
+    "checked": true
+  },
+  {
+    "id": "jp-040",
+    "text": "Which martial art did Jigoro Kano invent?",
+    "answer": "Judo",
+    "accept": [],
+    "reject": [
+      "Karate",
+      "Aikido"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kan%C5%8D_Jigor%C5%8D",
+    "checked": true
+  },
+  {
+    "id": "jp-041",
+    "text": "Which martial art fights with bamboo swords?",
+    "answer": "Kendo",
+    "accept": [],
+    "reject": [
+      "Kenjutsu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kendo",
+    "checked": true
+  },
+  {
+    "id": "jp-042",
+    "text": "Which martial art came from Okinawa and means \"empty hand\"?",
+    "answer": "Karate",
+    "accept": [],
+    "reject": [
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karate",
+    "checked": true
+  },
+  {
+    "id": "jp-043",
+    "text": "Which baseball star both pitches and hits for the Dodgers?",
+    "answer": "Ohtani",
+    "accept": [
+      "Shohei Ohtani",
+      "Otani",
+      "Shohei"
+    ],
+    "reject": [
+      "Ichiro",
+      "Yamamoto"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+    "checked": true
+  },
+  {
+    "id": "jp-044",
+    "text": "Which hitter set an MLB record with 262 hits in 2004?",
+    "answer": "Ichiro",
+    "accept": [
+      "Ichiro Suzuki",
+      "Suzuki"
+    ],
+    "reject": [
+      "Ohtani",
+      "Matsui"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ichiro_Suzuki",
+    "checked": true
+  },
+  {
+    "id": "jp-045",
+    "text": "Which tennis star won four Grand Slam singles titles?",
+    "answer": "Naomi Osaka",
+    "accept": [
+      "Osaka",
+      "Naomi"
+    ],
+    "reject": [
+      "Nishikori"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+    "checked": true
+  },
+  {
+    "id": "jp-046",
+    "text": "Which skater won Olympic gold in 2014 and 2018?",
+    "answer": "Hanyu",
+    "accept": [
+      "Yuzuru Hanyu",
+      "Yuzuru"
+    ],
+    "reject": [
+      "Uno"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yuzuru_Hanyu",
+    "checked": true
+  },
+  {
+    "id": "jp-047",
+    "text": "Which gymnast nicknamed King won gold in London and Rio?",
+    "answer": "Uchimura",
+    "accept": [
+      "Kohei Uchimura",
+      "Kōhei Uchimura",
+      "Kohei"
+    ],
+    "reject": [
+      "Hashimoto"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/K%C5%8Dhei_Uchimura",
+    "checked": true
+  },
+  {
+    "id": "jp-048",
+    "text": "What is the men's football team nicknamed?",
+    "answer": "Samurai Blue",
+    "accept": [
+      "The Samurai Blue"
+    ],
+    "reject": [
+      "Nadeshiko"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Japan_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "jp-049",
+    "text": "What is the women's football team nicknamed?",
+    "answer": "Nadeshiko",
+    "accept": [
+      "Nadeshiko Japan"
+    ],
+    "reject": [
+      "Samurai Blue"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Japan_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "jp-050",
+    "text": "In which year did Japan win the Women's World Cup?",
+    "answer": "2011",
+    "accept": [],
+    "reject": [
+      "2015"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2011_FIFA_Women's_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "jp-051",
+    "text": "Which country did Japan stun at the 2015 Rugby World Cup?",
+    "answer": "South Africa",
+    "accept": [
+      "Springboks",
+      "The Springboks"
+    ],
+    "reject": [
+      "New Zealand"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Brighton_Miracle",
+    "checked": true
+  },
+  {
+    "id": "jp-052",
+    "text": "Which anime about football inspired real stars?",
+    "answer": "Captain Tsubasa",
+    "accept": [
+      "Tsubasa",
+      "Captain Majid",
+      "Flash Kicker"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Captain_Tsubasa",
+    "checked": true
+  },
+  {
+    "id": "jp-053",
+    "text": "Which woman wrestler won three Olympic golds, from 2004 to 2012?",
+    "answer": "Yoshida",
+    "accept": [
+      "Saori Yoshida",
+      "Saori"
+    ],
+    "reject": [
+      "Icho"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saori_Yoshida",
+    "checked": true
+  },
+  {
+    "id": "jp-054",
+    "text": "Which Hanshin team fills Koshien Stadium?",
+    "answer": "Tigers",
+    "accept": [
+      "Hanshin Tigers",
+      "The Tigers"
+    ],
+    "reject": [
+      "Giants"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hanshin_Tigers",
+    "checked": true
+  },
+  {
+    "id": "jp-055",
+    "text": "What is raw fish on vinegared rice called?",
+    "answer": "Sushi",
+    "accept": [
+      "Nigiri"
+    ],
+    "reject": [
+      "Sashimi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sushi",
+    "checked": true
+  },
+  {
+    "id": "jp-056",
+    "text": "What is sliced raw fish without rice called?",
+    "answer": "Sashimi",
+    "accept": [],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sashimi",
+    "checked": true
+  },
+  {
+    "id": "jp-057",
+    "text": "Which noodle soup comes in shoyu, miso and tonkotsu styles?",
+    "answer": "Ramen",
+    "accept": [],
+    "reject": [
+      "Udon",
+      "Soba"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ramen",
+    "checked": true
+  },
+  {
+    "id": "jp-058",
+    "text": "Which thick white wheat noodles go in broth?",
+    "answer": "Udon",
+    "accept": [],
+    "reject": [
+      "Soba",
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Udon",
+    "checked": true
+  },
+  {
+    "id": "jp-059",
+    "text": "Which thin noodles are made from buckwheat?",
+    "answer": "Soba",
+    "accept": [],
+    "reject": [
+      "Udon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soba",
+    "checked": true
+  },
+  {
+    "id": "jp-060",
+    "text": "Which green paste burns your nose?",
+    "answer": "Wasabi",
+    "accept": [],
+    "reject": [
+      "Matcha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wasabi",
+    "checked": true
+  },
+  {
+    "id": "jp-061",
+    "text": "What are battered, deep-fried prawns and vegetables called?",
+    "answer": "Tempura",
+    "accept": [],
+    "reject": [
+      "Tonkatsu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tempura",
+    "checked": true
+  },
+  {
+    "id": "jp-062",
+    "text": "What rice wine is drunk warm or cold?",
+    "answer": "Sake",
+    "accept": [
+      "Nihonshu",
+      "Saké"
+    ],
+    "reject": [
+      "Shochu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sake",
+    "checked": true
+  },
+  {
+    "id": "jp-063",
+    "text": "Which powdered green tea is whisked in a bowl?",
+    "answer": "Matcha",
+    "accept": [
+      "Maccha"
+    ],
+    "reject": [
+      "Sencha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Matcha",
+    "checked": true
+  },
+  {
+    "id": "jp-064",
+    "text": "Which octopus balls are an Osaka street snack?",
+    "answer": "Takoyaki",
+    "accept": [],
+    "reject": [
+      "Okonomiyaki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Takoyaki",
+    "checked": true
+  },
+  {
+    "id": "jp-065",
+    "text": "Which savoury cabbage pancake is loved in Osaka and Hiroshima?",
+    "answer": "Okonomiyaki",
+    "accept": [],
+    "reject": [
+      "Takoyaki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Okonomiyaki",
+    "checked": true
+  },
+  {
+    "id": "jp-066",
+    "text": "Which sticky, smelly fermented soybeans divide breakfast tables?",
+    "answer": "Natto",
+    "accept": [
+      "Nattō"
+    ],
+    "reject": [
+      "Miso",
+      "Tofu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Natto",
+    "checked": true
+  },
+  {
+    "id": "jp-067",
+    "text": "What soybean paste makes the everyday soup?",
+    "answer": "Miso",
+    "accept": [
+      "Miso paste"
+    ],
+    "reject": [
+      "Natto"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miso",
+    "checked": true
+  },
+  {
+    "id": "jp-068",
+    "text": "What is a packed lunch box called?",
+    "answer": "Bento",
+    "accept": [
+      "Bentō",
+      "Obento"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bento",
+    "checked": true
+  },
+  {
+    "id": "jp-069",
+    "text": "What are triangle rice balls wrapped in seaweed called?",
+    "answer": "Onigiri",
+    "accept": [
+      "Omusubi",
+      "Musubi"
+    ],
+    "reject": [
+      "Mochi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Onigiri",
+    "checked": true
+  },
+  {
+    "id": "jp-070",
+    "text": "What pounded sticky rice cake is eaten at New Year?",
+    "answer": "Mochi",
+    "accept": [],
+    "reject": [
+      "Onigiri"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mochi",
+    "checked": true
+  },
+  {
+    "id": "jp-071",
+    "text": "Which breaded pork cutlet comes with shredded cabbage?",
+    "answer": "Tonkatsu",
+    "accept": [
+      "Katsu"
+    ],
+    "reject": [
+      "Karaage"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tonkatsu",
+    "checked": true
+  },
+  {
+    "id": "jp-072",
+    "text": "Which fish can only be served by licensed chefs?",
+    "answer": "Fugu",
+    "accept": [
+      "Pufferfish",
+      "Puffer fish",
+      "Blowfish"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fugu",
+    "checked": true
+  },
+  {
+    "id": "jp-073",
+    "text": "Which grilled fish is eaten on the summer day of the ox?",
+    "answer": "Eel",
+    "accept": [
+      "Unagi"
+    ],
+    "reject": [
+      "Mackerel"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Unagi",
+    "checked": true
+  },
+  {
+    "id": "jp-074",
+    "text": "Which chicken skewers are grilled over charcoal?",
+    "answer": "Yakitori",
+    "accept": [],
+    "reject": [
+      "Kushikatsu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yakitori",
+    "checked": true
+  },
+  {
+    "id": "jp-075",
+    "text": "What multi-course fine dinner is served at inns?",
+    "answer": "Kaiseki",
+    "accept": [
+      "Kaiseki ryori"
+    ],
+    "reject": [
+      "Omakase"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaiseki",
+    "checked": true
+  },
+  {
+    "id": "jp-076",
+    "text": "What word means \"I'll leave it to you\" at a sushi bar?",
+    "answer": "Omakase",
+    "accept": [],
+    "reject": [
+      "Kaiseki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omakase",
+    "checked": true
+  },
+  {
+    "id": "jp-077",
+    "text": "Which seaweed is the base of dashi stock?",
+    "answer": "Kombu",
+    "accept": [
+      "Konbu",
+      "Kelp"
+    ],
+    "reject": [
+      "Nori"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kombu",
+    "checked": true
+  },
+  {
+    "id": "jp-078",
+    "text": "What fifth taste did Kikunae Ikeda discover?",
+    "answer": "Umami",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kikunae_Ikeda",
+    "checked": true
+  },
+  {
+    "id": "jp-079",
+    "text": "What fried chicken is bought for Christmas dinner?",
+    "answer": "KFC",
+    "accept": [
+      "Kentucky",
+      "Kentucky Fried Chicken"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/KFC_in_Japan",
+    "checked": true
+  },
+  {
+    "id": "jp-080",
+    "text": "What are Japanese comics called?",
+    "answer": "Manga",
+    "accept": [],
+    "reject": [
+      "Anime"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manga",
+    "checked": true
+  },
+  {
+    "id": "jp-081",
+    "text": "What are Japanese cartoons called?",
+    "answer": "Anime",
+    "accept": [],
+    "reject": [
+      "Manga"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anime",
+    "checked": true
+  },
+  {
+    "id": "jp-082",
+    "text": "Which studio made \"Spirited Away\" and \"My Neighbour Totoro\"?",
+    "answer": "Ghibli",
+    "accept": [
+      "Studio Ghibli"
+    ],
+    "reject": [
+      "Toei"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Studio_Ghibli",
+    "checked": true
+  },
+  {
+    "id": "jp-083",
+    "text": "Which director made \"Spirited Away\"?",
+    "answer": "Miyazaki",
+    "accept": [
+      "Hayao Miyazaki"
+    ],
+    "reject": [
+      "Takahata",
+      "Kurosawa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+    "checked": true
+  },
+  {
+    "id": "jp-084",
+    "text": "Which director made \"Seven Samurai\"?",
+    "answer": "Kurosawa",
+    "accept": [
+      "Akira Kurosawa"
+    ],
+    "reject": [
+      "Ozu",
+      "Miyazaki"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+    "checked": true
+  },
+  {
+    "id": "jp-085",
+    "text": "Which giant monster first stomped Tokyo in 1954?",
+    "answer": "Godzilla",
+    "accept": [
+      "Gojira"
+    ],
+    "reject": [
+      "Mothra"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Godzilla",
+    "checked": true
+  },
+  {
+    "id": "jp-086",
+    "text": "Which three-line poem has 5-7-5 syllables?",
+    "answer": "Haiku",
+    "accept": [],
+    "reject": [
+      "Tanka"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haiku",
+    "checked": true
+  },
+  {
+    "id": "jp-087",
+    "text": "What art folds paper into cranes?",
+    "answer": "Origami",
+    "accept": [],
+    "reject": [
+      "Ikebana"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Origami",
+    "checked": true
+  },
+  {
+    "id": "jp-088",
+    "text": "What is the art of flower arranging called?",
+    "answer": "Ikebana",
+    "accept": [
+      "Kado"
+    ],
+    "reject": [
+      "Bonsai"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ikebana",
+    "checked": true
+  },
+  {
+    "id": "jp-089",
+    "text": "Which art grows miniature trees in pots?",
+    "answer": "Bonsai",
+    "accept": [],
+    "reject": [
+      "Ikebana"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bonsai",
+    "checked": true
+  },
+  {
+    "id": "jp-090",
+    "text": "Which traditional robe is tied with an obi?",
+    "answer": "Kimono",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kimono",
+    "checked": true
+  },
+  {
+    "id": "jp-091",
+    "text": "What light cotton robe is worn at summer festivals?",
+    "answer": "Yukata",
+    "accept": [],
+    "reject": [
+      "Kimono"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yukata",
+    "checked": true
+  },
+  {
+    "id": "jp-092",
+    "text": "Which artist made \"The Great Wave off Kanagawa\"?",
+    "answer": "Hokusai",
+    "accept": [
+      "Katsushika Hokusai"
+    ],
+    "reject": [
+      "Hiroshige"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+    "checked": true
+  },
+  {
+    "id": "jp-093",
+    "text": "Which artist is famous for polka dots and pumpkins?",
+    "answer": "Kusama",
+    "accept": [
+      "Yayoi Kusama"
+    ],
+    "reject": [
+      "Yoko Ono"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+    "checked": true
+  },
+  {
+    "id": "jp-094",
+    "text": "Which novelist wrote \"Norwegian Wood\"?",
+    "answer": "Murakami",
+    "accept": [
+      "Haruki Murakami"
+    ],
+    "reject": [
+      "Mishima"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+    "checked": true
+  },
+  {
+    "id": "jp-095",
+    "text": "Which court lady wrote \"The Tale of Genji\"?",
+    "answer": "Murasaki",
+    "accept": [
+      "Murasaki Shikibu",
+      "Lady Murasaki"
+    ],
+    "reject": [
+      "Sei Shonagon"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+    "checked": true
+  },
+  {
+    "id": "jp-096",
+    "text": "Which masked slow drama dates from the 14th century?",
+    "answer": "Noh",
+    "accept": [
+      "Nō",
+      "No"
+    ],
+    "reject": [
+      "Kabuki"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Noh",
+    "checked": true
+  },
+  {
+    "id": "jp-097",
+    "text": "Which showy theatre has men playing women's roles?",
+    "answer": "Kabuki",
+    "accept": [],
+    "reject": [
+      "Noh",
+      "Bunraku"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kabuki",
+    "checked": true
+  },
+  {
+    "id": "jp-098",
+    "text": "What singing machine means \"empty orchestra\"?",
+    "answer": "Karaoke",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Karaoke",
+    "checked": true
+  },
+  {
+    "id": "jp-099",
+    "text": "What are professional entertainers in white make-up called?",
+    "answer": "Geisha",
+    "accept": [
+      "Geiko",
+      "Maiko"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Geisha",
+    "checked": true
+  },
+  {
+    "id": "jp-100",
+    "text": "What art repairs broken pots with gold?",
+    "answer": "Kintsugi",
+    "accept": [
+      "Kintsukuroi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kintsugi",
+    "checked": true
+  },
+  {
+    "id": "jp-101",
+    "text": "Which virtual pet egg was a 1996 craze?",
+    "answer": "Tamagotchi",
+    "accept": [],
+    "reject": [
+      "Pokémon"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamagotchi",
+    "checked": true
+  },
+  {
+    "id": "jp-102",
+    "text": "Which Kyoto playing-card company made Super Mario?",
+    "answer": "Nintendo",
+    "accept": [],
+    "reject": [
+      "Sega",
+      "Sony"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nintendo",
+    "checked": true
+  },
+  {
+    "id": "jp-103",
+    "text": "Which white cat character has no mouth?",
+    "answer": "Hello Kitty",
+    "accept": [
+      "Kitty"
+    ],
+    "reject": [
+      "Doraemon"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hello_Kitty",
+    "checked": true
+  },
+  {
+    "id": "jp-104",
+    "text": "Which blue robot cat has a magic pocket?",
+    "answer": "Doraemon",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doraemon",
+    "checked": true
+  },
+  {
+    "id": "jp-105",
+    "text": "Which electric yellow mouse is Pokémon's mascot?",
+    "answer": "Pikachu",
+    "accept": [],
+    "reject": [
+      "Jigglypuff"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pikachu",
+    "checked": true
+  },
+  {
+    "id": "jp-106",
+    "text": "Which composer won an Oscar for \"The Last Emperor\"?",
+    "answer": "Sakamoto",
+    "accept": [
+      "Ryuichi Sakamoto"
+    ],
+    "reject": [
+      "Hisaishi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto",
+    "checked": true
+  },
+  {
+    "id": "jp-107",
+    "text": "Who founded Sony with Masaru Ibuka?",
+    "answer": "Akio Morita",
+    "accept": [
+      "Morita"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akio_Morita",
+    "checked": true
+  },
+  {
+    "id": "jp-108",
+    "text": "Which engineer founded a motorbike and car company in 1948?",
+    "answer": "Honda",
+    "accept": [
+      "Soichiro Honda",
+      "Sōichirō Honda"
+    ],
+    "reject": [
+      "Toyoda",
+      "Suzuki"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soichiro_Honda",
+    "checked": true
+  },
+  {
+    "id": "jp-109",
+    "text": "Who invented instant noodles?",
+    "answer": "Momofuku Ando",
+    "accept": [
+      "Ando",
+      "Momofuku",
+      "Andō"
+    ],
+    "reject": [
+      "Ikeda"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Momofuku_Ando",
+    "checked": true
+  },
+  {
+    "id": "jp-110",
+    "text": "Which fashion designer was famous for pleats?",
+    "answer": "Issey Miyake",
+    "accept": [
+      "Miyake",
+      "Issey"
+    ],
+    "reject": [
+      "Kenzo",
+      "Yamamoto"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Issey_Miyake",
+    "checked": true
+  },
+  {
+    "id": "jp-111",
+    "text": "Which tidying expert asks what sparks joy?",
+    "answer": "Marie Kondo",
+    "accept": [
+      "Kondo",
+      "Konmari"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marie_Kondo",
+    "checked": true
+  },
+  {
+    "id": "jp-112",
+    "text": "What currency do people use?",
+    "answer": "Yen",
+    "accept": [
+      "Japanese yen",
+      "JPY"
+    ],
+    "reject": [
+      "Won",
+      "Yuan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Japanese_yen",
+    "checked": true
+  },
+  {
+    "id": "jp-113",
+    "text": "What does the flag's red circle stand for?",
+    "answer": "The sun",
+    "accept": [
+      "Sun",
+      "Rising sun"
+    ],
+    "reject": [
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+    "checked": true
+  },
+  {
+    "id": "jp-114",
+    "text": "What do people call the bullet train?",
+    "answer": "Shinkansen",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shinkansen",
+    "checked": true
+  },
+  {
+    "id": "jp-115",
+    "text": "Which blossom do people picnic under in spring?",
+    "answer": "Cherry",
+    "accept": [
+      "Sakura",
+      "Cherry blossom",
+      "Cherry blossoms"
+    ],
+    "reject": [
+      "Plum"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hanami",
+    "checked": true
+  },
+  {
+    "id": "jp-116",
+    "text": "What is that flower-viewing custom called?",
+    "answer": "Hanami",
+    "accept": [],
+    "reject": [
+      "Tsukimi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanami",
+    "checked": true
+  },
+  {
+    "id": "jp-117",
+    "text": "What are hot spring baths called?",
+    "answer": "Onsen",
+    "accept": [],
+    "reject": [
+      "Sento"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Onsen",
+    "checked": true
+  },
+  {
+    "id": "jp-118",
+    "text": "What do you call a traditional inn?",
+    "answer": "Ryokan",
+    "accept": [],
+    "reject": [
+      "Minshuku"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ryokan",
+    "checked": true
+  },
+  {
+    "id": "jp-119",
+    "text": "What is straw floor matting called?",
+    "answer": "Tatami",
+    "accept": [],
+    "reject": [
+      "Futon"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tatami",
+    "checked": true
+  },
+  {
+    "id": "jp-120",
+    "text": "What do you say before eating?",
+    "answer": "Itadakimasu",
+    "accept": [],
+    "reject": [
+      "Gochisosama"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Itadakimasu",
+    "checked": true
+  },
+  {
+    "id": "jp-121",
+    "text": "What tiny pod-like hotel saves money after the last train?",
+    "answer": "Capsule",
+    "accept": [
+      "Capsule hotel"
+    ],
+    "reject": [
+      "Love hotel"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Capsule_hotel",
+    "checked": true
+  },
+  {
+    "id": "jp-122",
+    "text": "Which pinball-like gambling machine fills noisy parlours?",
+    "answer": "Pachinko",
+    "accept": [],
+    "reject": [
+      "Slots"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pachinko",
+    "checked": true
+  },
+  {
+    "id": "jp-123",
+    "text": "Which waving cat brings luck to shops?",
+    "answer": "Maneki-neko",
+    "accept": [
+      "Maneki neko",
+      "Lucky cat",
+      "Beckoning cat"
+    ],
+    "reject": [
+      "Hello Kitty"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maneki-neko",
+    "checked": true
+  },
+  {
+    "id": "jp-124",
+    "text": "Which Shinto gateway marks a shrine?",
+    "answer": "Torii",
+    "accept": [
+      "Torii gate"
+    ],
+    "reject": [
+      "Pagoda"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Torii",
+    "checked": true
+  },
+  {
+    "id": "jp-125",
+    "text": "Which kana script writes foreign words?",
+    "answer": "Katakana",
+    "accept": [],
+    "reject": [
+      "Hiragana",
+      "Kanji"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katakana",
+    "checked": true
+  },
+  {
+    "id": "jp-126",
+    "text": "What are Chinese-origin characters called?",
+    "answer": "Kanji",
+    "accept": [],
+    "reject": [
+      "Hiragana"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kanji",
+    "checked": true
+  },
+  {
+    "id": "jp-127",
+    "text": "Which dog waited at Shibuya station for years?",
+    "answer": "Hachiko",
+    "accept": [
+      "Hachikō",
+      "Hachi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+    "checked": true
+  }
+]

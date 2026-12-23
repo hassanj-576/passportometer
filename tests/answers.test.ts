@@ -69,6 +69,15 @@ test.each([
   ["ae", "ski slope", ["Mall of the Emirates", "emirates mall"]],
   ["eg", "world champion at 20", ["Nour El Sherbini", "el sherbiny"]],
   ["sa", "peace be upon you", ["assalamu alaikum", "salam", "As-salamu alaykum"]],
+  ["ma", "cone-lidded dish", ["tajine", "Tagine"]],
+  ["gh", "trickster spider", ["Ananse", "Kwaku Ananse", "anansi"]],
+  ["jp", "both pitches and hits", ["Shohei Ohtani", "otani"]],
+  ["kr", "2022?", ["Son", "Son Heung-min", "heung min son"]],
+  ["my", "twin skyscrapers", ["Twin Towers", "Petronas Twin Towers", "KLCC"]],
+  ["th", "Full Moon Party", ["Koh Phangan", "ko pha ngan"]],
+  ["vn", "baguette sandwich", ["banh mi", "Bánh mì"]],
+  ["mx", "famous unibrow", ["Frida Kahlo", "frida"]],
+  ["br", "Corcovado", ["Christ the Redeemer", "Cristo Redentor"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });
@@ -93,6 +102,9 @@ test.each([
   ["tr", "capital of Türkiye", ["Istanbul"]],
   ["ae", "ski slope", ["Dubai Mall"]],
   ["sa", "170-kilometre", ["Neom"]],
+  ["jp", "raw fish without rice", ["Sushi"]],
+  ["mx", "boy in a barrel", ["Chespirito"]],
+  ["br", "capital of Brazil", ["Rio de Janeiro"]],
 ])("%s: %s refuses look-alikes", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
 });

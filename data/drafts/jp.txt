@@ -1,0 +1,127 @@
+Which military rulers governed Japan for centuries?|Shogun|Shoguns;Shogunate;The shoguns|Emperors;Samurai|hi e|Shogun|military
+Which warrior class followed the bushido code?|Samurai|The samurai;Bushi|Ninja;Shogun|hi e|Samurai|warrior
+What was Tokyo called before 1868?|Edo||Kyoto|hi e|Tokyo|Edo
+Which city was the imperial capital for over a thousand years?|Kyoto||Nara;Osaka|hi e|Kyoto|capital
+Which 1868 change ended the shogunate?|Meiji|Meiji Restoration;The Meiji Restoration|Showa;Taisho|hi m|Meiji Restoration|1868
+Who won at Sekigahara in 1600 and founded a shogunate?|Tokugawa|Tokugawa Ieyasu;Ieyasu;Ieyasu Tokugawa|Nobunaga;Hideyoshi|hi m|Battle of Sekigahara|Tokugawa
+Which warlord died at Honno-ji temple in 1582?|Nobunaga|Oda Nobunaga;Oda;Nobunaga Oda|Hideyoshi;Ieyasu|hi m|Honnō-ji Incident|Nobunaga
+Which American commodore arrived with black ships in 1853?|Perry|Matthew Perry;Commodore Perry;Matthew C. Perry|MacArthur|hi m|Matthew C. Perry|1853
+Which 8th-century capital has free-roaming deer?|Nara||Kyoto|hi m|Nara (city)|deer
+Which tiny Nagasaki island was the only Dutch trading post?|Dejima|Deshima|Gunkanjima|hi h|Dejima|Dutch
+Which era produced "The Tale of Genji"?|Heian|Heian period;Heian era|Edo;Meiji|hi h|The Tale of Genji|Heian
+Which wind is said to have wrecked the Mongol fleets?|Kamikaze|Divine wind||hi m|Kamikaze (typhoon)|Mongol
+Which era began in 2019?|Reiwa|Reiwa era|Heisei;Showa|hi m|Reiwa era|2019
+Which "Last Samurai" led the Satsuma Rebellion?|Saigo|Saigō Takamori;Saigo Takamori;Takamori;Saigō|Ryoma|hi h|Saigō Takamori|Satsuma
+What is the capital of Japan?|Tokyo||Kyoto;Osaka|pl e|Tokyo|capital
+What is the highest mountain?|Mount Fuji|Fuji;Fujisan;Mt Fuji;Fujiyama||pl e|Mount Fuji|highest (mountain|point|peak)~tallest
+Which is the largest main island?|Honshu|Honshū|Hokkaido;Kyushu|pl e|Honshu|largest
+Which northern island is famous for snow and dairy?|Hokkaido|Hokkaidō|Honshu|pl e|Hokkaido|snow
+Which southern islands were once the Ryukyu Kingdom?|Okinawa|Ryukyu Islands;Okinawa Islands||pl m|Okinawa Prefecture|Ryukyu
+Which is the smallest of the four main islands?|Shikoku||Kyushu|pl m|Shikoku|smallest
+Which volcanic southern main island has Fukuoka?|Kyushu|Kyūshū|Shikoku|pl m|Kyushu|Fukuoka
+Which Tokyo crossing is the world's busiest?|Shibuya|Shibuya crossing;Shibuya scramble|Shinjuku|pl e|Shibuya Crossing|busiest
+Which station handles the most passengers in the world?|Shinjuku|Shinjuku Station|Shibuya;Tokyo|pl m|Shinjuku Station|busiest
+Which 634-metre tower is the tallest in the country?|Skytree|Tokyo Skytree;Sky Tree;Tokyo Sky Tree|Tokyo Tower|pl m|Tokyo Skytree|634
+Which district is the home of anime and electronics?|Akihabara|Akiba|Harajuku;Ginza|pl e|Akihabara|electronics
+Which district is famous for wild teenage fashion?|Harajuku||Ginza;Akihabara|pl m|Harajuku|fashion
+Which Kyoto shrine has thousands of red gates?|Fushimi Inari|Fushimi Inari Taisha;Inari;Fushimi|Itsukushima|pl m|Fushimi Inari-taisha|torii~gates
+Which Kyoto temple is covered in gold?|Kinkaku-ji|Kinkakuji;Golden Pavilion;The Golden Pavilion|Ginkaku-ji|pl m|Kinkaku-ji|gold
+Which island has a gate that seems to float on the sea?|Miyajima|Itsukushima||pl m|Itsukushima Shrine|float~torii
+Which white castle is nicknamed the White Heron?|Himeji|Himeji Castle|Osaka Castle|pl m|Himeji Castle|[Hh]eron
+Which northern city hosts the Snow Festival?|Sapporo||Hakodate|pl m|Sapporo Snow Festival|Sapporo
+Which port city gives its name to a marbled beef?|Kobe||Yokohama|pl e|Kobe beef|Kobe
+Which big port city sits just south of Tokyo?|Yokohama||Osaka;Kobe|pl m|Yokohama|south of Tokyo~port
+What is the largest lake?|Biwa|Lake Biwa||pl h|Lake Biwa|largest
+Which village keeps steep thatched gassho houses?|Shirakawa-go|Shirakawa;Shirakawago;Ogimachi|Gokayama|pl h|Shirakawa-gō|(thatch|gasshō)
+Which park is known for snow monkeys bathing in hot springs?|Jigokudani|Jigokudani Monkey Park;Yamanouchi||pl h|Jigokudani Monkey Park|(monkey|macaque).{0,120}(bath|hot spring|onsen)~(bath|hot spring|onsen).{0,120}(monkey|macaque)
+Which ancient cedar island inspired "Princess Mononoke"?|Yakushima||Sado|pl h|Yakushima|cedar~Mononoke
+What is Japan's traditional style of wrestling?|Sumo|Sumo wrestling;Sumō|Judo|sp e|Sumo|wrestling
+What is the highest rank in sumo?|Yokozuna||Ozeki|sp m|Makuuchi|yokozuna
+Which martial art did Jigoro Kano invent?|Judo||Karate;Aikido|sp m|Kanō Jigorō|judo
+Which martial art fights with bamboo swords?|Kendo||Kenjutsu|sp m|Kendo|bamboo
+Which martial art came from Okinawa and means "empty hand"?|Karate||Judo|sp m|Karate|empty hand
+Which baseball star both pitches and hits for the Dodgers?|Ohtani|Shohei Ohtani;Otani;Shohei|Ichiro;Yamamoto|sp e|Shohei Ohtani|Dodgers
+Which hitter set an MLB record with 262 hits in 2004?|Ichiro|Ichiro Suzuki;Suzuki|Ohtani;Matsui|sp m|Ichiro Suzuki|262
+Which tennis star won four Grand Slam singles titles?|Naomi Osaka|Osaka;Naomi|Nishikori|sp e|Naomi Osaka|four
+Which skater won Olympic gold in 2014 and 2018?|Hanyu|Yuzuru Hanyu;Yuzuru|Uno|sp m|Yuzuru Hanyu|2018
+Which gymnast nicknamed King won gold in London and Rio?|Uchimura|Kohei Uchimura;Kōhei Uchimura;Kohei|Hashimoto|sp h|Kōhei Uchimura|King
+What is the men's football team nicknamed?|Samurai Blue|The Samurai Blue|Nadeshiko|sp m|Japan national football team|Samurai Blue
+What is the women's football team nicknamed?|Nadeshiko|Nadeshiko Japan|Samurai Blue|sp h|Japan women's national football team|Nadeshiko
+In which year did Japan win the Women's World Cup?|2011||2015|sp m|2011 FIFA Women's World Cup|Japan
+Which country did Japan stun at the 2015 Rugby World Cup?|South Africa|Springboks;The Springboks|New Zealand|sp m|The Brighton Miracle|South Africa
+Which anime about football inspired real stars?|Captain Tsubasa|Tsubasa;Captain Majid;Flash Kicker||sp m|Captain Tsubasa|football~soccer
+Which woman wrestler won three Olympic golds, from 2004 to 2012?|Yoshida|Saori Yoshida;Saori|Icho|sp h|Saori Yoshida|2012.{0,200}gold~three.{0,60}Olympic~Gold.{0,40}2012
+Which Hanshin team fills Koshien Stadium?|Tigers|Hanshin Tigers;The Tigers|Giants|sp h|Hanshin Tigers|Koshien~Kōshien
+What is raw fish on vinegared rice called?|Sushi|Nigiri|Sashimi|fo e|Sushi|vinegared
+What is sliced raw fish without rice called?|Sashimi||Sushi|fo e|Sashimi|raw
+Which noodle soup comes in shoyu, miso and tonkotsu styles?|Ramen||Udon;Soba|fo e|Ramen|tonkotsu
+Which thick white wheat noodles go in broth?|Udon||Soba;Ramen|fo e|Udon|thick
+Which thin noodles are made from buckwheat?|Soba||Udon|fo e|Soba|buckwheat
+Which green paste burns your nose?|Wasabi||Matcha|fo e|Wasabi|pungent~paste
+What are battered, deep-fried prawns and vegetables called?|Tempura||Tonkatsu|fo e|Tempura|batter
+What rice wine is drunk warm or cold?|Sake|Nihonshu;Saké|Shochu|fo e|Sake|rice
+Which powdered green tea is whisked in a bowl?|Matcha|Maccha|Sencha|fo e|Matcha|powder
+Which octopus balls are an Osaka street snack?|Takoyaki||Okonomiyaki|fo e|Takoyaki|octopus
+Which savoury cabbage pancake is loved in Osaka and Hiroshima?|Okonomiyaki||Takoyaki|fo m|Okonomiyaki|cabbage
+Which sticky, smelly fermented soybeans divide breakfast tables?|Natto|Nattō|Miso;Tofu|fo m|Nattō|ferment
+What soybean paste makes the everyday soup?|Miso|Miso paste|Natto|fo e|Miso|soup
+What is a packed lunch box called?|Bento|Bentō;Obento||fo e|Bento|meal~lunch
+What are triangle rice balls wrapped in seaweed called?|Onigiri|Omusubi;Musubi|Mochi|fo e|Onigiri|triang
+What pounded sticky rice cake is eaten at New Year?|Mochi||Onigiri|fo m|Mochi|New Year
+Which breaded pork cutlet comes with shredded cabbage?|Tonkatsu|Katsu|Karaage|fo m|Tonkatsu|cabbage
+Which fish can only be served by licensed chefs?|Fugu|Pufferfish;Puffer fish;Blowfish|Tuna|fo m|Fugu|licen
+Which grilled fish is eaten on the summer day of the ox?|Eel|Unagi|Mackerel|fo h|Unagi|ox
+Which chicken skewers are grilled over charcoal?|Yakitori||Kushikatsu|fo m|Yakitori|skewer
+What multi-course fine dinner is served at inns?|Kaiseki|Kaiseki ryori|Omakase|fo h|Kaiseki|multi-course
+What word means "I'll leave it to you" at a sushi bar?|Omakase||Kaiseki|fo m|Omakase|leave it~entrust
+Which seaweed is the base of dashi stock?|Kombu|Konbu;Kelp|Nori|fo h|Kombu|dashi
+What fifth taste did Kikunae Ikeda discover?|Umami|||fo m|Kikunae Ikeda|umami
+What fried chicken is bought for Christmas dinner?|KFC|Kentucky;Kentucky Fried Chicken||fo m|KFC Japan|Christmas
+What are Japanese comics called?|Manga||Anime|cu e|Manga|comic
+What are Japanese cartoons called?|Anime||Manga|cu e|Anime|animation
+Which studio made "Spirited Away" and "My Neighbour Totoro"?|Ghibli|Studio Ghibli|Toei|cu e|Studio Ghibli|Totoro
+Which director made "Spirited Away"?|Miyazaki|Hayao Miyazaki|Takahata;Kurosawa|cu m|Hayao Miyazaki|Spirited Away
+Which director made "Seven Samurai"?|Kurosawa|Akira Kurosawa|Ozu;Miyazaki|cu m|Akira Kurosawa|Seven Samurai
+Which giant monster first stomped Tokyo in 1954?|Godzilla|Gojira|Mothra|cu e|Godzilla|1954
+Which three-line poem has 5-7-5 syllables?|Haiku||Tanka|cu e|Haiku|5~three
+What art folds paper into cranes?|Origami||Ikebana|cu e|Origami|paper
+What is the art of flower arranging called?|Ikebana|Kado|Bonsai|cu m|Ikebana|flower
+Which art grows miniature trees in pots?|Bonsai||Ikebana|cu e|Bonsai|tree
+Which traditional robe is tied with an obi?|Kimono|||cu e|Kimono|obi
+What light cotton robe is worn at summer festivals?|Yukata||Kimono|cu m|Yukata|cotton
+Which artist made "The Great Wave off Kanagawa"?|Hokusai|Katsushika Hokusai|Hiroshige|cu m|The Great Wave off Kanagawa|Hokusai
+Which artist is famous for polka dots and pumpkins?|Kusama|Yayoi Kusama|Yoko Ono|cu m|Yayoi Kusama|dot
+Which novelist wrote "Norwegian Wood"?|Murakami|Haruki Murakami|Mishima|cu m|Haruki Murakami|Norwegian Wood
+Which court lady wrote "The Tale of Genji"?|Murasaki|Murasaki Shikibu;Lady Murasaki|Sei Shonagon|cu h|Murasaki Shikibu|Genji
+Which masked slow drama dates from the 14th century?|Noh|Nō;No|Kabuki|cu h|Noh|14th
+Which showy theatre has men playing women's roles?|Kabuki||Noh;Bunraku|cu m|Kabuki|(male|men).{0,60}(female|women)
+What singing machine means "empty orchestra"?|Karaoke|||cu e|Karaoke|empty~orchestra
+What are professional entertainers in white make-up called?|Geisha|Geiko;Maiko||cu e|Geisha|entertain
+What art repairs broken pots with gold?|Kintsugi|Kintsukuroi||cu m|Kintsugi|gold
+Which virtual pet egg was a 1996 craze?|Tamagotchi||Pokémon|cu m|Tamagotchi|1996
+Which Kyoto playing-card company made Super Mario?|Nintendo||Sega;Sony|cu e|Nintendo|playing card
+Which white cat character has no mouth?|Hello Kitty|Kitty|Doraemon|cu e|Hello Kitty|mouth
+Which blue robot cat has a magic pocket?|Doraemon|||cu e|Doraemon|pocket
+Which electric yellow mouse is Pokémon's mascot?|Pikachu||Jigglypuff|cu e|Pikachu|yellow~mascot
+Which composer won an Oscar for "The Last Emperor"?|Sakamoto|Ryuichi Sakamoto|Hisaishi|cu h|Ryuichi Sakamoto|Last Emperor
+Who founded Sony with Masaru Ibuka?|Akio Morita|Morita||pe h|Akio Morita|Sony
+Which engineer founded a motorbike and car company in 1948?|Honda|Soichiro Honda;Sōichirō Honda|Toyoda;Suzuki|pe m|Soichiro Honda|1948
+Who invented instant noodles?|Momofuku Ando|Ando;Momofuku;Andō|Ikeda|pe m|Momofuku Ando|instant
+Which fashion designer was famous for pleats?|Issey Miyake|Miyake;Issey|Kenzo;Yamamoto|pe h|Issey Miyake|pleat
+Which tidying expert asks what sparks joy?|Marie Kondo|Kondo;Konmari||pe m|Marie Kondo|joy
+What currency do people use?|Yen|Japanese yen;JPY|Won;Yuan|ev e|Japanese yen|currency
+What does the flag's red circle stand for?|The sun|Sun;Rising sun|Moon|ev e|Flag of Japan|sun
+What do people call the bullet train?|Shinkansen|||ev e|Shinkansen|bullet
+Which blossom do people picnic under in spring?|Cherry|Sakura;Cherry blossom;Cherry blossoms|Plum|ev e|Hanami|cherry
+What is that flower-viewing custom called?|Hanami||Tsukimi|ev m|Hanami|flower
+What are hot spring baths called?|Onsen||Sento|ev e|Onsen|hot spring
+What do you call a traditional inn?|Ryokan||Minshuku|ev m|Ryokan|inn
+What is straw floor matting called?|Tatami||Futon|ev m|Tatami|mat
+What do you say before eating?|Itadakimasu||Gochisosama|ev m|Itadakimasu|meal~eating
+What tiny pod-like hotel saves money after the last train?|Capsule|Capsule hotel|Love hotel|ev m|Capsule hotel|capsule
+Which pinball-like gambling machine fills noisy parlours?|Pachinko||Slots|ev m|Pachinko|gambl
+Which waving cat brings luck to shops?|Maneki-neko|Maneki neko;Lucky cat;Beckoning cat|Hello Kitty|ev m|Maneki-neko|luck
+Which Shinto gateway marks a shrine?|Torii|Torii gate|Pagoda|ev m|Torii|gate
+Which kana script writes foreign words?|Katakana||Hiragana;Kanji|ev m|Katakana|foreign
+What are Chinese-origin characters called?|Kanji||Hiragana|ev e|Kanji|Chinese
+Which dog waited at Shibuya station for years?|Hachiko|Hachikō;Hachi||ev e|Hachikō|Shibuya

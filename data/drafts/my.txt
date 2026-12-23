@@ -1,0 +1,119 @@
+In which year did Malaya become independent?|1957||1963|hi e|Hari Merdeka|1957
+In which year was Malaysia itself formed?|1963||1957|hi e|Malaysia Day|1963
+Who was the first prime minister?|Tunku|Tunku Abdul Rahman;Abdul Rahman;The Tunku|Mahathir|hi e|Tunku Abdul Rahman|first
+What does "merdeka" mean?|Independence|Freedom;Independent||hi e|Merdeka|independen
+Which 15th-century sultanate controlled the spice strait?|Malacca|Melaka;Malacca Sultanate|Johor|hi m|Malacca Sultanate|15th
+Who founded that strait sultanate?|Parameswara|Iskandar Shah|Hang Tuah|hi m|Parameswara of Malacca|Malacca
+Which Europeans captured Malacca in 1511?|Portuguese|Portugal;The Portuguese|Dutch;British|hi m|Capture of Malacca (1511)|Portug
+Which legendary warrior served the sultan of Malacca?|Hang Tuah|Tuah|Hang Jebat|hi m|Hang Tuah|[Ss]ultan
+Which country left the federation in 1965?|Singapore||Brunei|hi e|Singapore in Malaysia|1965
+Which English family ruled Sarawak as White Rajahs?|Brooke|The Brookes;Brooke family;Brookes;James Brooke||hi h|White Rajahs|Brooke
+Who founded a British settlement on Penang in 1786?|Francis Light|Light;Captain Francis Light|Raffles|hi h|Francis Light|Penang
+What metal made Ipoh and the Kinta Valley rich?|Tin||Gold|hi m|Ipoh|\btin\b
+What is the capital of Malaysia?|Kuala Lumpur|KL|Putrajaya|pl e|Kuala Lumpur|capital
+Which planned city holds the government offices?|Putrajaya||Cyberjaya|pl e|Putrajaya|administrative
+Which twin skyscrapers were once the world's tallest?|Petronas|Petronas Towers;Petronas Twin Towers;KLCC;Twin Towers||pl e|Petronas Towers|tallest
+Which KL skyscraper is the second tallest building in the world?|Merdeka 118|Merdeka;PNB 118|Petronas|pl m|Merdeka 118|second~2nd
+What is the highest mountain?|Kinabalu|Mount Kinabalu;Gunung Kinabalu|Tahan|pl e|Mount Kinabalu|highest
+Which two states are on Borneo: Sarawak and ...?|Sabah||Labuan|pl e|Sabah|Borneo
+Which cave temple near KL has a giant golden statue?|Batu Caves|Batu||pl e|Batu Caves|(gold|tallest|42)
+Which god's giant statue stands by those 272 steps?|Murugan|Lord Murugan;Kartikeya|Ganesha|pl m|Batu Caves|Murugan
+Which old town is the capital of Penang?|George Town|Georgetown|Butterworth|pl m|George Town, Penang|capital
+Which duty-free island has a sky bridge?|Langkawi||Tioman;Penang|pl e|Langkawi Sky Bridge|Langkawi
+Which cool highlands are covered in tea plantations?|Cameron|Cameron Highlands|Genting|pl e|Cameron Highlands|tea
+Which hilltop resort has a casino and theme park?|Genting|Genting Highlands|Cameron|pl m|Genting Highlands|casino
+Which southern city faces Singapore over a causeway?|Johor Bahru|JB;Johor|Malacca|pl e|Johor Bahru|[Cc]auseway
+What is the capital of Sarawak, named like a pet?|Kuching||Miri;Sibu|pl m|Kuching|Sarawak
+What is the capital of Sabah?|Kota Kinabalu|KK|Sandakan|pl m|Kota Kinabalu|Sabah
+Which ancient rainforest is a national park across three states?|Taman Negara||Endau-Rompin|pl m|Taman Negara|rainforest
+Which Sarawak park has some of the world's largest caves?|Mulu|Gunung Mulu;Gunung Mulu National Park|Niah|pl h|Gunung Mulu National Park|cave
+Which diving island off Sabah has turtle tornadoes?|Sipadan||Redang|pl m|Sipadan|turtle
+What is the longest river in the country?|Rajang|Rejang|Pahang;Kinabatangan|pl h|Rajang River|longest
+Which is the smallest state?|Perlis||Malacca;Penang|pl m|Perlis|smallest
+Which is the largest state?|Sarawak||Sabah;Pahang|pl m|Sarawak|largest
+Which sanctuary near Sandakan looks after orangutans?|Sepilok||Semenggoh|pl h|Sepilok Orang Utan Rehabilitation Centre|Sandakan
+Which Malacca night market street is Chinatown's heart?|Jonker|Jonker Street;Jonker Walk;Jalan Hang Jebat|Petaling Street|pl h|Jonker Walk|Malacca
+Which KL street is Chinatown's bargain market?|Petaling|Petaling Street;Jalan Petaling|Jonker|pl m|Petaling Street|Chinatown
+Which bridge links Penang to the mainland since 1985?|Penang Bridge|Penang;First bridge||pl h|Penang Bridge|1985
+How many states does Malaysia have?|13|Thirteen|14;11|pl m|States and federal territories of Malaysia|13~thirteen
+Which badminton star held world number one for 199 weeks in a row?|Lee Chong Wei|Chong Wei;Dato Lee Chong Wei|Lin Dan|sp e|Lee Chong Wei|199
+Which sport brought most of the country's Olympic medals?|Badminton||Diving|sp e|Malaysia at the Olympics|[Bb]adminton
+Which Chinese rival beat Lee Chong Wei in two Olympic finals?|Lin Dan||Chen Long|sp m|Lin Dan|Chong Wei
+Which squash queen was world number one for nine years?|Nicol David|Nicol|Low Wee Wern|sp e|Nicol David|(nine|108|2006).{0,100}(number one|No|first)~(number one|No).{0,120}(nine|108|2006)
+Which circuit hosted the F1 Grand Prix until 2017?|Sepang|Sepang International Circuit;Sepang Circuit||sp e|Malaysian Grand Prix|Sepang
+Which cyclist is called the Pocket Rocketman?|Azizulhasni|Azizulhasni Awang;Azizul Awang;Awang||sp m|Azizulhasni Awang|Pocket
+What is the football team nicknamed?|Harimau Malaya|Malayan Tigers;Harimau;Tigers;Malaysian Tigers||sp m|Malaysia national football team|Harimau~Tiger
+Which kick volleyball uses a rattan ball?|Sepak takraw|Takraw;Sepak raga||sp m|Sepak takraw|rattan
+Which men's badminton team trophy did Malaysia win in 1992?|Thomas Cup|Thomas|Sudirman Cup;Uber Cup|sp m|1992 Thomas & Uber Cup|Malaysia
+Which pair became the first Malaysian world badminton champions in 2022?|Chia and Soh|Aaron Chia and Soh Wooi Yik;Aaron Chia;Soh Wooi Yik;Chia Soh;Aaron Chia Soh Wooi Yik||sp h|Aaron Chia|2022
+Which striker is called Supermokh?|Mokhtar Dahari|Mokhtar;Dahari||sp h|Mokhtar Dahari|Supermokh
+Who won the 2016 FIFA Puskás Award with a swerving free kick?|Faiz Subri|Mohd Faiz Subri;Faiz||sp h|Mohd Faiz Subri|Puskás
+Which Malay martial art is also performed at weddings?|Silat|Pencak silat|Tomoi|sp h|Silat Melayu|wedding
+Which football club from Johor won title after title?|JDT|Johor Darul Ta'zim;Johor Darul Takzim|Selangor|sp m|Johor Darul Ta'zim F.C.|consecutive~title
+Which coconut rice with sambal is the national dish?|Nasi lemak||Nasi goreng|fo e|Nasi lemak|coconut
+What flaky flatbread is served with curry dhal?|Roti canai|Roti;Roti prata|Naan|fo e|Roti canai|flatbread
+Which frothy "pulled" drink is sold at mamak stalls?|Teh tarik||Kopi|fo e|Teh tarik|pull
+Which grilled meat skewers come with peanut sauce?|Satay|Sate||fo e|Satay|peanut
+Which spicy noodle soup comes in curry and asam types?|Laksa||Mee goreng|fo e|Laksa|asam
+Which smelly spiky fruit is king?|Durian|Musang King|Jackfruit|fo e|Durian|king
+Which slow-cooked dry beef curry is served at Hari Raya?|Rendang|Beef rendang|Satay|fo e|Rendang|beef
+Which flat rice noodles are fried with cockles and prawns?|Char kway teow|Char kuey teow;Char koay teow;Kuey teow;Kway teow||fo m|Char kway teow|cockle
+Which pork rib herbal soup is a Klang breakfast?|Bak kut teh|Bah kut teh||fo m|Bak kut teh|Klang
+Which shaved ice dessert is piled with corn, beans and syrup?|Ais kacang|ABC;Air batu campur;Ice kacang|Cendol|fo m|Ais kacang|corn
+Which dessert has green worm-like jelly and palm sugar?|Cendol|Chendol|Ais kacang|fo m|Cendol|green
+What palm sugar is used in desserts?|Gula melaka|Gula Malacca;Gula apong;Gula||fo m|Palm sugar|[Gg]ula [Mm]elaka
+Which hot chilli and shrimp paste goes with everything?|Sambal|Sambal belacan;Belacan||fo e|Sambal|Malaysia
+What is the fermented shrimp paste itself called?|Belacan|Belachan|Sambal|fo m|Shrimp paste|belacan
+Which stir-fried spicy noodles are a mamak supper?|Mee goreng|Mi goreng;Maggi goreng;Mee goreng mamak|Laksa|fo m|Mee goreng|[Mm]amak
+Which mixed-fruit salad has shrimp paste sauce?|Rojak|Rojak buah|Cendol|fo m|Rojak|(fruit|salad)
+Which blue herb-rice salad comes from Kelantan?|Nasi kerabu||Nasi dagang|fo m|Nasi kerabu|Kelantan
+Which Nyonya cuisine mixes Chinese and Malay cooking?|Peranakan|Nyonya;Baba Nyonya;Nonya||fo m|Peranakan cuisine|Chinese
+Which chocolate malt drink is a national obsession?|Milo||Ovaltine|fo e|Milo (drink)|Malaysia
+Which rice in bamboo tubes is a festive food?|Lemang||Ketupat|fo m|Lemang|bamboo
+Which diamond-shaped woven parcels hold rice?|Ketupat||Lemang|fo m|Ketupat|woven~palm
+Which stuffed spicy pancake is sold in Ramadan bazaars?|Murtabak|Martabak|Roti canai|fo h|Murtabak|(stuffed|pancake)
+Which hot-and-sour fish stew takes its name from "sour spicy"?|Asam pedas|Asam pedas fish||fo h|Asam pedas|sour
+What is the mix of milk tea and coffee called at a kopitiam?|Cham|Kopi cham;Yuenyeung;Yuanyang||fo h|Yuenyeung|cham
+Which colourful patterned layer cake comes from Sarawak?|Kek lapis|Kek lapis Sarawak;Lapis;Sarawak layer cake;Layer cake||fo h|Sarawak layer cake|Sarawak
+Which town is famous for white coffee?|Ipoh||Penang|fo m|White coffee|Ipoh
+Which dyed cloth uses wax to draw patterns?|Batik||Songket|cu e|Batik|wax
+Which handwoven cloth has gold threads?|Songket||Batik|cu m|Songket|gold
+What crescent-tailed kite inspired the Malaysia Airlines logo?|Wau|Wau bulan|Layang-layang|cu m|Wau bulan|Airlines~kite
+Which shadow puppet theatre uses leather figures?|Wayang kulit|Wayang||cu m|Wayang kulit|puppet
+Which beloved film star, singer and director made "Bujang Lapok"?|P. Ramlee|P Ramlee;Ramlee|Sudirman|cu e|P. Ramlee|Bujang Lapok
+Which pop singer is known as Tok Ti?|Siti Nurhaliza|Siti|Ella|cu e|Siti Nurhaliza|Tok Ti~CT
+Which cartoonist drew "Kampung Boy"?|Lat|Datuk Lat||cu m|The Kampung Boy|Lat
+Which cartoon twins live with Kak Ros and Opah?|Upin & Ipin|Upin and Ipin;Upin Ipin;Upin dan Ipin|BoBoiBoy|cu e|Upin & Ipin|twin
+Which actor from Ipoh won the Best Actress Oscar in 2023?|Michelle Yeoh|Yeoh;Michelle||cu e|Michelle Yeoh|Ipoh
+Which action film paired Yeoh with James Bond?|Tomorrow|Tomorrow Never Dies|GoldenEye|cu h|Michelle Yeoh|Tomorrow Never Dies
+Which director born in Kuching made "The Conjuring" films?|James Wan|Wan|Tsai Ming-liang|cu m|James Wan|Kuching
+Which 2018 film has a mahjong showdown shot in Penang?|Crazy Rich|Crazy Rich Asians||cu m|Crazy Rich Asians (film)|Penang
+Which novelist wrote "The Garden of Evening Mists"?|Tan Twan Eng|Twan Eng||cu h|Tan Twan Eng|Evening Mists
+Which director made the love story "Sepet"?|Yasmin Ahmad|Yasmin||cu h|Yasmin Ahmad|Sepet
+Which big-beaked bird is Sarawak's emblem?|Hornbill|Rhinoceros hornbill||cu m|Rhinoceros hornbill|Sarawak
+What are Iban communal homes called?|Longhouse|Longhouses;Rumah panjang||cu m|Iban people|longhouse
+Which boat-shaped lute is the sound of Sarawak?|Sape|Sapeh;Sapé||cu h|Sapeh|lute
+Which harvest festival is celebrated in Sarawak in June?|Gawai|Gawai Dayak;Hari Gawai|Kaamatan|cu m|Gawai Dayak|Sarawak
+Which Hindu festival fills Batu Caves with kavadis?|Thaipusam||Deepavali|cu m|Thaipusam|Batu Caves
+Which budget airline did Tony Fernandes build?|AirAsia|Air Asia|Malindo|pe e|Tony Fernandes|AirAsia
+Which doctor-turned leader served as prime minister twice?|Mahathir|Mahathir Mohamad;Dr Mahathir;Dr M|Anwar|pe m|Mahathir Mohamad|prime minister
+Which "Sugar King" was once Malaysia's richest businessman?|Robert Kuok|Kuok||pe h|Robert Kuok|Sugar King
+Which shoe designer came from Penang?|Jimmy Choo|Choo||pe e|Jimmy Choo|Penang
+Who was the first Malaysian in space?|Muszaphar|Sheikh Muszaphar;Sheikh Muszaphar Shukor||pe m|Sheikh Muszaphar Shukor|first Malaysian
+Which ride-hailing firm began in KL as MyTeksi?|Grab||Uber;Gojek|pe m|Grab Holdings|MyTeksi
+Which nurse helped resistance fighters in Papan during the Second World War?|Sybil Kathigasu|Kathigasu;Sybil Karthigasu||pe h|Sybil Kathigasu|Papan
+What currency do people use?|Ringgit|Malaysian ringgit;MYR;RM|Rupiah;Baht|ev e|Malaysian ringgit|currency
+What is the national flower?|Hibiscus|Bunga raya||ev e|Hibiscus × rosa-sinensis|Malaysia
+Which animal appears twice on the coat of arms?|Tiger|Tigers;Malayan tiger|Lion|ev e|Coat of arms of Malaysia|tiger
+What is the flag's nickname: Jalur ...?|Gemilang||Merdeka|ev m|Flag of Malaysia|Gemilang
+How many stripes are on the flag?|14|Fourteen|13|ev m|Flag of Malaysia|14~fourteen
+What is the national anthem?|Negaraku||Rasa Sayang|ev e|Negaraku|anthem
+What is a village called?|Kampung|Kampong|Bandar|ev e|Kampong (village)|[Kk]amp[uo]ng
+What is a traditional coffee shop called?|Kopitiam||Mamak|ev m|Kopitiam|coffee
+Which tiny word ends sentences: "OK ...!"|Lah||Meh|ev e|Manglish|lah
+What is the national car brand that launched the Saga?|Proton||Perodua|ev e|Proton Saga|Proton
+Which other carmaker sells the Myvi?|Perodua||Proton|ev m|Perodua Myvi|Perodua
+What is Eid called in Malaysia?|Hari Raya|Hari Raya Aidilfitri;Hari Raya Puasa;Raya;Aidilfitri||ev e|Eid al-Fitr|Hari Raya
+What is the world's largest flower, found on Borneo?|Rafflesia|||ev m|Rafflesia|largest
+Which long-nosed monkey lives only on Borneo?|Proboscis|Proboscis monkey|Orangutan|ev m|Proboscis monkey|Borneo
+What is the lucky feast tossing raw fish salad called?|Yee sang|Yusheng;Yee sang toss;Lou sang;Lo hei||ev m|Yusheng|toss

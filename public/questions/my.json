@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "my-001",
+    "text": "In which year did Malaya become independent?",
+    "answer": "1957",
+    "accept": [],
+    "reject": [
+      "1963"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Malaysia)",
+    "checked": true
+  },
+  {
+    "id": "my-002",
+    "text": "In which year was Malaysia itself formed?",
+    "answer": "1963",
+    "accept": [],
+    "reject": [
+      "1957"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malaysia_Day",
+    "checked": true
+  },
+  {
+    "id": "my-003",
+    "text": "Who was the first prime minister?",
+    "answer": "Tunku",
+    "accept": [
+      "Tunku Abdul Rahman",
+      "Abdul Rahman",
+      "The Tunku"
+    ],
+    "reject": [
+      "Mahathir"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tunku_Abdul_Rahman",
+    "checked": true
+  },
+  {
+    "id": "my-004",
+    "text": "What does \"merdeka\" mean?",
+    "answer": "Independence",
+    "accept": [
+      "Freedom",
+      "Independent"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Merdeka",
+    "checked": true
+  },
+  {
+    "id": "my-005",
+    "text": "Which 15th-century sultanate controlled the spice strait?",
+    "answer": "Malacca",
+    "accept": [
+      "Melaka",
+      "Malacca Sultanate"
+    ],
+    "reject": [
+      "Johor"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
+    "checked": true
+  },
+  {
+    "id": "my-006",
+    "text": "Who founded that strait sultanate?",
+    "answer": "Parameswara",
+    "accept": [
+      "Iskandar Shah"
+    ],
+    "reject": [
+      "Hang Tuah"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Parameswara_of_Malacca",
+    "checked": true
+  },
+  {
+    "id": "my-007",
+    "text": "Which Europeans captured Malacca in 1511?",
+    "answer": "Portuguese",
+    "accept": [
+      "Portugal",
+      "The Portuguese"
+    ],
+    "reject": [
+      "Dutch",
+      "British"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
+    "checked": true
+  },
+  {
+    "id": "my-008",
+    "text": "Which legendary warrior served the sultan of Malacca?",
+    "answer": "Hang Tuah",
+    "accept": [
+      "Tuah"
+    ],
+    "reject": [
+      "Hang Jebat"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hang_Tuah",
+    "checked": true
+  },
+  {
+    "id": "my-009",
+    "text": "Which country left the federation in 1965?",
+    "answer": "Singapore",
+    "accept": [],
+    "reject": [
+      "Brunei"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)",
+    "checked": true
+  },
+  {
+    "id": "my-010",
+    "text": "Which English family ruled Sarawak as White Rajahs?",
+    "answer": "Brooke",
+    "accept": [
+      "The Brookes",
+      "Brooke family",
+      "Brookes",
+      "James Brooke"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/White_Rajah",
+    "checked": true
+  },
+  {
+    "id": "my-011",
+    "text": "Who founded a British settlement on Penang in 1786?",
+    "answer": "Francis Light",
+    "accept": [
+      "Light",
+      "Captain Francis Light"
+    ],
+    "reject": [
+      "Raffles"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Francis_Light",
+    "checked": true
+  },
+  {
+    "id": "my-012",
+    "text": "What metal made Ipoh and the Kinta Valley rich?",
+    "answer": "Tin",
+    "accept": [],
+    "reject": [
+      "Gold"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ipoh",
+    "checked": true
+  },
+  {
+    "id": "my-013",
+    "text": "What is the capital of Malaysia?",
+    "answer": "Kuala Lumpur",
+    "accept": [
+      "KL"
+    ],
+    "reject": [
+      "Putrajaya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+    "checked": true
+  },
+  {
+    "id": "my-014",
+    "text": "Which planned city holds the government offices?",
+    "answer": "Putrajaya",
+    "accept": [],
+    "reject": [
+      "Cyberjaya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Putrajaya",
+    "checked": true
+  },
+  {
+    "id": "my-015",
+    "text": "Which twin skyscrapers were once the world's tallest?",
+    "answer": "Petronas",
+    "accept": [
+      "Petronas Towers",
+      "Petronas Twin Towers",
+      "KLCC",
+      "Twin Towers"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Petronas_Towers",
+    "checked": true
+  },
+  {
+    "id": "my-016",
+    "text": "Which KL skyscraper is the second tallest building in the world?",
+    "answer": "Merdeka 118",
+    "accept": [
+      "Merdeka",
+      "PNB 118"
+    ],
+    "reject": [
+      "Petronas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Merdeka_118",
+    "checked": true
+  },
+  {
+    "id": "my-017",
+    "text": "What is the highest mountain?",
+    "answer": "Kinabalu",
+    "accept": [
+      "Mount Kinabalu",
+      "Gunung Kinabalu"
+    ],
+    "reject": [
+      "Tahan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Kinabalu",
+    "checked": true
+  },
+  {
+    "id": "my-018",
+    "text": "Which two states are on Borneo: Sarawak and ...?",
+    "answer": "Sabah",
+    "accept": [],
+    "reject": [
+      "Labuan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sabah",
+    "checked": true
+  },
+  {
+    "id": "my-019",
+    "text": "Which cave temple near KL has a giant golden statue?",
+    "answer": "Batu Caves",
+    "accept": [
+      "Batu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Batu_Caves",
+    "checked": true
+  },
+  {
+    "id": "my-020",
+    "text": "Which god's giant statue stands by those 272 steps?",
+    "answer": "Murugan",
+    "accept": [
+      "Lord Murugan",
+      "Kartikeya"
+    ],
+    "reject": [
+      "Ganesha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Batu_Caves",
+    "checked": true
+  },
+  {
+    "id": "my-021",
+    "text": "Which old town is the capital of Penang?",
+    "answer": "George Town",
+    "accept": [
+      "Georgetown"
+    ],
+    "reject": [
+      "Butterworth"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/George_Town%2C_Penang",
+    "checked": true
+  },
+  {
+    "id": "my-022",
+    "text": "Which duty-free island has a sky bridge?",
+    "answer": "Langkawi",
+    "accept": [],
+    "reject": [
+      "Tioman",
+      "Penang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Langkawi_Sky_Bridge",
+    "checked": true
+  },
+  {
+    "id": "my-023",
+    "text": "Which cool highlands are covered in tea plantations?",
+    "answer": "Cameron",
+    "accept": [
+      "Cameron Highlands"
+    ],
+    "reject": [
+      "Genting"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cameron_Highlands",
+    "checked": true
+  },
+  {
+    "id": "my-024",
+    "text": "Which hilltop resort has a casino and theme park?",
+    "answer": "Genting",
+    "accept": [
+      "Genting Highlands"
+    ],
+    "reject": [
+      "Cameron"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Genting_Highlands",
+    "checked": true
+  },
+  {
+    "id": "my-025",
+    "text": "Which southern city faces Singapore over a causeway?",
+    "answer": "Johor Bahru",
+    "accept": [
+      "JB",
+      "Johor"
+    ],
+    "reject": [
+      "Malacca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johor_Bahru",
+    "checked": true
+  },
+  {
+    "id": "my-026",
+    "text": "What is the capital of Sarawak, named like a pet?",
+    "answer": "Kuching",
+    "accept": [],
+    "reject": [
+      "Miri",
+      "Sibu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuching",
+    "checked": true
+  },
+  {
+    "id": "my-027",
+    "text": "What is the capital of Sabah?",
+    "answer": "Kota Kinabalu",
+    "accept": [
+      "KK"
+    ],
+    "reject": [
+      "Sandakan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kota_Kinabalu",
+    "checked": true
+  },
+  {
+    "id": "my-028",
+    "text": "Which ancient rainforest is a national park across three states?",
+    "answer": "Taman Negara",
+    "accept": [],
+    "reject": [
+      "Endau-Rompin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taman_Negara",
+    "checked": true
+  },
+  {
+    "id": "my-029",
+    "text": "Which Sarawak park has some of the world's largest caves?",
+    "answer": "Mulu",
+    "accept": [
+      "Gunung Mulu",
+      "Gunung Mulu National Park"
+    ],
+    "reject": [
+      "Niah"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gunung_Mulu_National_Park",
+    "checked": true
+  },
+  {
+    "id": "my-030",
+    "text": "Which diving island off Sabah has turtle tornadoes?",
+    "answer": "Sipadan",
+    "accept": [],
+    "reject": [
+      "Redang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sipadan",
+    "checked": true
+  },
+  {
+    "id": "my-031",
+    "text": "What is the longest river in the country?",
+    "answer": "Rajang",
+    "accept": [
+      "Rejang"
+    ],
+    "reject": [
+      "Pahang",
+      "Kinabatangan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rajang_River",
+    "checked": true
+  },
+  {
+    "id": "my-032",
+    "text": "Which is the smallest state?",
+    "answer": "Perlis",
+    "accept": [],
+    "reject": [
+      "Malacca",
+      "Penang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Perlis",
+    "checked": true
+  },
+  {
+    "id": "my-033",
+    "text": "Which is the largest state?",
+    "answer": "Sarawak",
+    "accept": [],
+    "reject": [
+      "Sabah",
+      "Pahang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarawak",
+    "checked": true
+  },
+  {
+    "id": "my-034",
+    "text": "Which sanctuary near Sandakan looks after orangutans?",
+    "answer": "Sepilok",
+    "accept": [],
+    "reject": [
+      "Semenggoh"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sepilok_Orangutan_Rehabilitation_Centre",
+    "checked": true
+  },
+  {
+    "id": "my-035",
+    "text": "Which Malacca night market street is Chinatown's heart?",
+    "answer": "Jonker",
+    "accept": [
+      "Jonker Street",
+      "Jonker Walk",
+      "Jalan Hang Jebat"
+    ],
+    "reject": [
+      "Petaling Street"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jonker_Walk",
+    "checked": true
+  },
+  {
+    "id": "my-036",
+    "text": "Which KL street is Chinatown's bargain market?",
+    "answer": "Petaling",
+    "accept": [
+      "Petaling Street",
+      "Jalan Petaling"
+    ],
+    "reject": [
+      "Jonker"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Petaling_Street",
+    "checked": true
+  },
+  {
+    "id": "my-037",
+    "text": "Which bridge links Penang to the mainland since 1985?",
+    "answer": "Penang Bridge",
+    "accept": [
+      "Penang",
+      "First bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Penang_Bridge",
+    "checked": true
+  },
+  {
+    "id": "my-038",
+    "text": "How many states does Malaysia have?",
+    "answer": "13",
+    "accept": [
+      "Thirteen"
+    ],
+    "reject": [
+      "14",
+      "11"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "checked": true
+  },
+  {
+    "id": "my-039",
+    "text": "Which badminton star held world number one for 199 weeks in a row?",
+    "answer": "Lee Chong Wei",
+    "accept": [
+      "Chong Wei",
+      "Dato Lee Chong Wei"
+    ],
+    "reject": [
+      "Lin Dan"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+    "checked": true
+  },
+  {
+    "id": "my-040",
+    "text": "Which sport brought most of the country's Olympic medals?",
+    "answer": "Badminton",
+    "accept": [],
+    "reject": [
+      "Diving"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malaysia_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "my-041",
+    "text": "Which Chinese rival beat Lee Chong Wei in two Olympic finals?",
+    "answer": "Lin Dan",
+    "accept": [],
+    "reject": [
+      "Chen Long"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lin_Dan",
+    "checked": true
+  },
+  {
+    "id": "my-042",
+    "text": "Which squash queen was world number one for nine years?",
+    "answer": "Nicol David",
+    "accept": [
+      "Nicol"
+    ],
+    "reject": [
+      "Low Wee Wern"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicol_David",
+    "checked": true
+  },
+  {
+    "id": "my-043",
+    "text": "Which circuit hosted the F1 Grand Prix until 2017?",
+    "answer": "Sepang",
+    "accept": [
+      "Sepang International Circuit",
+      "Sepang Circuit"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malaysian_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "my-044",
+    "text": "Which cyclist is called the Pocket Rocketman?",
+    "answer": "Azizulhasni",
+    "accept": [
+      "Azizulhasni Awang",
+      "Azizul Awang",
+      "Awang"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Azizulhasni_Awang",
+    "checked": true
+  },
+  {
+    "id": "my-045",
+    "text": "What is the football team nicknamed?",
+    "answer": "Harimau Malaya",
+    "accept": [
+      "Malayan Tigers",
+      "Harimau",
+      "Tigers",
+      "Malaysian Tigers"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malaysia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "my-046",
+    "text": "Which kick volleyball uses a rattan ball?",
+    "answer": "Sepak takraw",
+    "accept": [
+      "Takraw",
+      "Sepak raga"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sepak_takraw",
+    "checked": true
+  },
+  {
+    "id": "my-047",
+    "text": "Which men's badminton team trophy did Malaysia win in 1992?",
+    "answer": "Thomas Cup",
+    "accept": [
+      "Thomas"
+    ],
+    "reject": [
+      "Sudirman Cup",
+      "Uber Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1992_Thomas_%26_Uber_Cup",
+    "checked": true
+  },
+  {
+    "id": "my-048",
+    "text": "Which pair became the first Malaysian world badminton champions in 2022?",
+    "answer": "Chia and Soh",
+    "accept": [
+      "Aaron Chia and Soh Wooi Yik",
+      "Aaron Chia",
+      "Soh Wooi Yik",
+      "Chia Soh",
+      "Aaron Chia Soh Wooi Yik"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aaron_Chia",
+    "checked": true
+  },
+  {
+    "id": "my-049",
+    "text": "Which striker is called Supermokh?",
+    "answer": "Mokhtar Dahari",
+    "accept": [
+      "Mokhtar",
+      "Dahari"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mokhtar_Dahari",
+    "checked": true
+  },
+  {
+    "id": "my-050",
+    "text": "Who won the 2016 FIFA Puskás Award with a swerving free kick?",
+    "answer": "Faiz Subri",
+    "accept": [
+      "Mohd Faiz Subri",
+      "Faiz"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohd_Faiz_Subri",
+    "checked": true
+  },
+  {
+    "id": "my-051",
+    "text": "Which Malay martial art is also performed at weddings?",
+    "answer": "Silat",
+    "accept": [
+      "Pencak silat"
+    ],
+    "reject": [
+      "Tomoi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Silat_Melayu",
+    "checked": true
+  },
+  {
+    "id": "my-052",
+    "text": "Which football club from Johor won title after title?",
+    "answer": "JDT",
+    "accept": [
+      "Johor Darul Ta'zim",
+      "Johor Darul Takzim"
+    ],
+    "reject": [
+      "Selangor"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Johor_Darul_Ta'zim_F.C.",
+    "checked": true
+  },
+  {
+    "id": "my-053",
+    "text": "Which coconut rice with sambal is the national dish?",
+    "answer": "Nasi lemak",
+    "accept": [],
+    "reject": [
+      "Nasi goreng"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nasi_lemak",
+    "checked": true
+  },
+  {
+    "id": "my-054",
+    "text": "What flaky flatbread is served with curry dhal?",
+    "answer": "Roti canai",
+    "accept": [
+      "Roti",
+      "Roti prata"
+    ],
+    "reject": [
+      "Naan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roti_canai",
+    "checked": true
+  },
+  {
+    "id": "my-055",
+    "text": "Which frothy \"pulled\" drink is sold at mamak stalls?",
+    "answer": "Teh tarik",
+    "accept": [],
+    "reject": [
+      "Kopi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Teh_tarik",
+    "checked": true
+  },
+  {
+    "id": "my-056",
+    "text": "Which grilled meat skewers come with peanut sauce?",
+    "answer": "Satay",
+    "accept": [
+      "Sate"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Satay",
+    "checked": true
+  },
+  {
+    "id": "my-057",
+    "text": "Which spicy noodle soup comes in curry and asam types?",
+    "answer": "Laksa",
+    "accept": [],
+    "reject": [
+      "Mee goreng"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Laksa",
+    "checked": true
+  },
+  {
+    "id": "my-058",
+    "text": "Which smelly spiky fruit is king?",
+    "answer": "Durian",
+    "accept": [
+      "Musang King"
+    ],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Durian",
+    "checked": true
+  },
+  {
+    "id": "my-059",
+    "text": "Which slow-cooked dry beef curry is served at Hari Raya?",
+    "answer": "Rendang",
+    "accept": [
+      "Beef rendang"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rendang",
+    "checked": true
+  },
+  {
+    "id": "my-060",
+    "text": "Which flat rice noodles are fried with cockles and prawns?",
+    "answer": "Char kway teow",
+    "accept": [
+      "Char kuey teow",
+      "Char koay teow",
+      "Kuey teow",
+      "Kway teow"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Char_kway_teow",
+    "checked": true
+  },
+  {
+    "id": "my-061",
+    "text": "Which pork rib herbal soup is a Klang breakfast?",
+    "answer": "Bak kut teh",
+    "accept": [
+      "Bah kut teh"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bak_kut_teh",
+    "checked": true
+  },
+  {
+    "id": "my-062",
+    "text": "Which shaved ice dessert is piled with corn, beans and syrup?",
+    "answer": "Ais kacang",
+    "accept": [
+      "ABC",
+      "Air batu campur",
+      "Ice kacang"
+    ],
+    "reject": [
+      "Cendol"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ais_kacang",
+    "checked": true
+  },
+  {
+    "id": "my-063",
+    "text": "Which dessert has green worm-like jelly and palm sugar?",
+    "answer": "Cendol",
+    "accept": [
+      "Chendol"
+    ],
+    "reject": [
+      "Ais kacang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cendol",
+    "checked": true
+  },
+  {
+    "id": "my-064",
+    "text": "What palm sugar is used in desserts?",
+    "answer": "Gula melaka",
+    "accept": [
+      "Gula Malacca",
+      "Gula apong",
+      "Gula"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palm_sugar",
+    "checked": true
+  },
+  {
+    "id": "my-065",
+    "text": "Which hot chilli and shrimp paste goes with everything?",
+    "answer": "Sambal",
+    "accept": [
+      "Sambal belacan",
+      "Belacan"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sambal",
+    "checked": true
+  },
+  {
+    "id": "my-066",
+    "text": "What is the fermented shrimp paste itself called?",
+    "answer": "Belacan",
+    "accept": [
+      "Belachan"
+    ],
+    "reject": [
+      "Sambal"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shrimp_paste",
+    "checked": true
+  },
+  {
+    "id": "my-067",
+    "text": "Which stir-fried spicy noodles are a mamak supper?",
+    "answer": "Mee goreng",
+    "accept": [
+      "Mi goreng",
+      "Maggi goreng",
+      "Mee goreng mamak"
+    ],
+    "reject": [
+      "Laksa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mee_goreng",
+    "checked": true
+  },
+  {
+    "id": "my-068",
+    "text": "Which mixed-fruit salad has shrimp paste sauce?",
+    "answer": "Rojak",
+    "accept": [
+      "Rojak buah"
+    ],
+    "reject": [
+      "Cendol"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rojak",
+    "checked": true
+  },
+  {
+    "id": "my-069",
+    "text": "Which blue herb-rice salad comes from Kelantan?",
+    "answer": "Nasi kerabu",
+    "accept": [],
+    "reject": [
+      "Nasi dagang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nasi_kerabu",
+    "checked": true
+  },
+  {
+    "id": "my-070",
+    "text": "Which Nyonya cuisine mixes Chinese and Malay cooking?",
+    "answer": "Peranakan",
+    "accept": [
+      "Nyonya",
+      "Baba Nyonya",
+      "Nonya"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peranakan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "my-071",
+    "text": "Which chocolate malt drink is a national obsession?",
+    "answer": "Milo",
+    "accept": [],
+    "reject": [
+      "Ovaltine"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Milo_(drink)",
+    "checked": true
+  },
+  {
+    "id": "my-072",
+    "text": "Which rice in bamboo tubes is a festive food?",
+    "answer": "Lemang",
+    "accept": [],
+    "reject": [
+      "Ketupat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lemang",
+    "checked": true
+  },
+  {
+    "id": "my-073",
+    "text": "Which diamond-shaped woven parcels hold rice?",
+    "answer": "Ketupat",
+    "accept": [],
+    "reject": [
+      "Lemang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ketupat",
+    "checked": true
+  },
+  {
+    "id": "my-074",
+    "text": "Which stuffed spicy pancake is sold in Ramadan bazaars?",
+    "answer": "Murtabak",
+    "accept": [
+      "Martabak"
+    ],
+    "reject": [
+      "Roti canai"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Murtabak",
+    "checked": true
+  },
+  {
+    "id": "my-075",
+    "text": "Which hot-and-sour fish stew takes its name from \"sour spicy\"?",
+    "answer": "Asam pedas",
+    "accept": [
+      "Asam pedas fish"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Asam_pedas",
+    "checked": true
+  },
+  {
+    "id": "my-076",
+    "text": "What is the mix of milk tea and coffee called at a kopitiam?",
+    "answer": "Cham",
+    "accept": [
+      "Kopi cham",
+      "Yuenyeung",
+      "Yuanyang"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yuenyeung",
+    "checked": true
+  },
+  {
+    "id": "my-077",
+    "text": "Which colourful patterned layer cake comes from Sarawak?",
+    "answer": "Kek lapis",
+    "accept": [
+      "Kek lapis Sarawak",
+      "Lapis",
+      "Sarawak layer cake",
+      "Layer cake"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sarawak_layer_cake",
+    "checked": true
+  },
+  {
+    "id": "my-078",
+    "text": "Which town is famous for white coffee?",
+    "answer": "Ipoh",
+    "accept": [],
+    "reject": [
+      "Penang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/White_coffee",
+    "checked": true
+  },
+  {
+    "id": "my-079",
+    "text": "Which dyed cloth uses wax to draw patterns?",
+    "answer": "Batik",
+    "accept": [],
+    "reject": [
+      "Songket"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Batik",
+    "checked": true
+  },
+  {
+    "id": "my-080",
+    "text": "Which handwoven cloth has gold threads?",
+    "answer": "Songket",
+    "accept": [],
+    "reject": [
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Songket",
+    "checked": true
+  },
+  {
+    "id": "my-081",
+    "text": "What crescent-tailed kite inspired the Malaysia Airlines logo?",
+    "answer": "Wau",
+    "accept": [
+      "Wau bulan"
+    ],
+    "reject": [
+      "Layang-layang"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wau_bulan",
+    "checked": true
+  },
+  {
+    "id": "my-082",
+    "text": "Which shadow puppet theatre uses leather figures?",
+    "answer": "Wayang kulit",
+    "accept": [
+      "Wayang"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wayang_kulit",
+    "checked": true
+  },
+  {
+    "id": "my-083",
+    "text": "Which beloved film star, singer and director made \"Bujang Lapok\"?",
+    "answer": "P. Ramlee",
+    "accept": [
+      "P Ramlee",
+      "Ramlee"
+    ],
+    "reject": [
+      "Sudirman"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/P._Ramlee",
+    "checked": true
+  },
+  {
+    "id": "my-084",
+    "text": "Which pop singer is known as Tok Ti?",
+    "answer": "Siti Nurhaliza",
+    "accept": [
+      "Siti"
+    ],
+    "reject": [
+      "Ella"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siti_Nurhaliza",
+    "checked": true
+  },
+  {
+    "id": "my-085",
+    "text": "Which cartoonist drew \"Kampung Boy\"?",
+    "answer": "Lat",
+    "accept": [
+      "Datuk Lat"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Kampung_Boy",
+    "checked": true
+  },
+  {
+    "id": "my-086",
+    "text": "Which cartoon twins live with Kak Ros and Opah?",
+    "answer": "Upin & Ipin",
+    "accept": [
+      "Upin and Ipin",
+      "Upin Ipin",
+      "Upin dan Ipin"
+    ],
+    "reject": [
+      "BoBoiBoy"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Upin_%26_Ipin",
+    "checked": true
+  },
+  {
+    "id": "my-087",
+    "text": "Which actor from Ipoh won the Best Actress Oscar in 2023?",
+    "answer": "Michelle Yeoh",
+    "accept": [
+      "Yeoh",
+      "Michelle"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+    "checked": true
+  },
+  {
+    "id": "my-088",
+    "text": "Which action film paired Yeoh with James Bond?",
+    "answer": "Tomorrow",
+    "accept": [
+      "Tomorrow Never Dies"
+    ],
+    "reject": [
+      "GoldenEye"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+    "checked": true
+  },
+  {
+    "id": "my-089",
+    "text": "Which director born in Kuching made \"The Conjuring\" films?",
+    "answer": "James Wan",
+    "accept": [
+      "Wan"
+    ],
+    "reject": [
+      "Tsai Ming-liang"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/James_Wan",
+    "checked": true
+  },
+  {
+    "id": "my-090",
+    "text": "Which 2018 film has a mahjong showdown shot in Penang?",
+    "answer": "Crazy Rich",
+    "accept": [
+      "Crazy Rich Asians"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians",
+    "checked": true
+  },
+  {
+    "id": "my-091",
+    "text": "Which novelist wrote \"The Garden of Evening Mists\"?",
+    "answer": "Tan Twan Eng",
+    "accept": [
+      "Twan Eng"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tan_Twan_Eng",
+    "checked": true
+  },
+  {
+    "id": "my-092",
+    "text": "Which director made the love story \"Sepet\"?",
+    "answer": "Yasmin Ahmad",
+    "accept": [
+      "Yasmin"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yasmin_Ahmad",
+    "checked": true
+  },
+  {
+    "id": "my-093",
+    "text": "Which big-beaked bird is Sarawak's emblem?",
+    "answer": "Hornbill",
+    "accept": [
+      "Rhinoceros hornbill"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill",
+    "checked": true
+  },
+  {
+    "id": "my-094",
+    "text": "What are Iban communal homes called?",
+    "answer": "Longhouse",
+    "accept": [
+      "Longhouses",
+      "Rumah panjang"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iban_people",
+    "checked": true
+  },
+  {
+    "id": "my-095",
+    "text": "Which boat-shaped lute is the sound of Sarawak?",
+    "answer": "Sape",
+    "accept": [
+      "Sapeh",
+      "Sapé"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sapeh",
+    "checked": true
+  },
+  {
+    "id": "my-096",
+    "text": "Which harvest festival is celebrated in Sarawak in June?",
+    "answer": "Gawai",
+    "accept": [
+      "Gawai Dayak",
+      "Hari Gawai"
+    ],
+    "reject": [
+      "Kaamatan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gawai_Dayak",
+    "checked": true
+  },
+  {
+    "id": "my-097",
+    "text": "Which Hindu festival fills Batu Caves with kavadis?",
+    "answer": "Thaipusam",
+    "accept": [],
+    "reject": [
+      "Deepavali"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thaipusam",
+    "checked": true
+  },
+  {
+    "id": "my-098",
+    "text": "Which budget airline did Tony Fernandes build?",
+    "answer": "AirAsia",
+    "accept": [
+      "Air Asia"
+    ],
+    "reject": [
+      "Malindo"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tony_Fernandes",
+    "checked": true
+  },
+  {
+    "id": "my-099",
+    "text": "Which doctor-turned leader served as prime minister twice?",
+    "answer": "Mahathir",
+    "accept": [
+      "Mahathir Mohamad",
+      "Dr Mahathir",
+      "Dr M"
+    ],
+    "reject": [
+      "Anwar"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mahathir_Mohamad",
+    "checked": true
+  },
+  {
+    "id": "my-100",
+    "text": "Which \"Sugar King\" was once Malaysia's richest businessman?",
+    "answer": "Robert Kuok",
+    "accept": [
+      "Kuok"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Robert_Kuok",
+    "checked": true
+  },
+  {
+    "id": "my-101",
+    "text": "Which shoe designer came from Penang?",
+    "answer": "Jimmy Choo",
+    "accept": [
+      "Choo"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jimmy_Choo",
+    "checked": true
+  },
+  {
+    "id": "my-102",
+    "text": "Who was the first Malaysian in space?",
+    "answer": "Muszaphar",
+    "accept": [
+      "Sheikh Muszaphar",
+      "Sheikh Muszaphar Shukor"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Muszaphar_Shukor",
+    "checked": true
+  },
+  {
+    "id": "my-103",
+    "text": "Which ride-hailing firm began in KL as MyTeksi?",
+    "answer": "Grab",
+    "accept": [],
+    "reject": [
+      "Uber",
+      "Gojek"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grab_Holdings",
+    "checked": true
+  },
+  {
+    "id": "my-104",
+    "text": "Which nurse helped resistance fighters in Papan during the Second World War?",
+    "answer": "Sybil Kathigasu",
+    "accept": [
+      "Kathigasu",
+      "Sybil Karthigasu"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sybil_Kathigasu",
+    "checked": true
+  },
+  {
+    "id": "my-105",
+    "text": "What currency do people use?",
+    "answer": "Ringgit",
+    "accept": [
+      "Malaysian ringgit",
+      "MYR",
+      "RM"
+    ],
+    "reject": [
+      "Rupiah",
+      "Baht"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malaysian_ringgit",
+    "checked": true
+  },
+  {
+    "id": "my-106",
+    "text": "What is the national flower?",
+    "answer": "Hibiscus",
+    "accept": [
+      "Bunga raya"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_%C3%97_rosa-sinensis",
+    "checked": true
+  },
+  {
+    "id": "my-107",
+    "text": "Which animal appears twice on the coat of arms?",
+    "answer": "Tiger",
+    "accept": [
+      "Tigers",
+      "Malayan tiger"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Malaysia",
+    "checked": true
+  },
+  {
+    "id": "my-108",
+    "text": "What is the flag's nickname: Jalur ...?",
+    "answer": "Gemilang",
+    "accept": [],
+    "reject": [
+      "Merdeka"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Malaysia",
+    "checked": true
+  },
+  {
+    "id": "my-109",
+    "text": "How many stripes are on the flag?",
+    "answer": "14",
+    "accept": [
+      "Fourteen"
+    ],
+    "reject": [
+      "13"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Malaysia",
+    "checked": true
+  },
+  {
+    "id": "my-110",
+    "text": "What is the national anthem?",
+    "answer": "Negaraku",
+    "accept": [],
+    "reject": [
+      "Rasa Sayang"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Negaraku",
+    "checked": true
+  },
+  {
+    "id": "my-111",
+    "text": "What is a village called?",
+    "answer": "Kampung",
+    "accept": [
+      "Kampong"
+    ],
+    "reject": [
+      "Bandar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kampong",
+    "checked": true
+  },
+  {
+    "id": "my-112",
+    "text": "What is a traditional coffee shop called?",
+    "answer": "Kopitiam",
+    "accept": [],
+    "reject": [
+      "Mamak"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kopitiam",
+    "checked": true
+  },
+  {
+    "id": "my-113",
+    "text": "Which tiny word ends sentences: \"OK ...!\"",
+    "answer": "Lah",
+    "accept": [],
+    "reject": [
+      "Meh"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manglish",
+    "checked": true
+  },
+  {
+    "id": "my-114",
+    "text": "What is the national car brand that launched the Saga?",
+    "answer": "Proton",
+    "accept": [],
+    "reject": [
+      "Perodua"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Proton_Saga",
+    "checked": true
+  },
+  {
+    "id": "my-115",
+    "text": "Which other carmaker sells the Myvi?",
+    "answer": "Perodua",
+    "accept": [],
+    "reject": [
+      "Proton"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Perodua_Myvi",
+    "checked": true
+  },
+  {
+    "id": "my-116",
+    "text": "What is Eid called in Malaysia?",
+    "answer": "Hari Raya",
+    "accept": [
+      "Hari Raya Aidilfitri",
+      "Hari Raya Puasa",
+      "Raya",
+      "Aidilfitri"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+    "checked": true
+  },
+  {
+    "id": "my-117",
+    "text": "What is the world's largest flower, found on Borneo?",
+    "answer": "Rafflesia",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rafflesia",
+    "checked": true
+  },
+  {
+    "id": "my-118",
+    "text": "Which long-nosed monkey lives only on Borneo?",
+    "answer": "Proboscis",
+    "accept": [
+      "Proboscis monkey"
+    ],
+    "reject": [
+      "Orangutan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Proboscis_monkey",
+    "checked": true
+  },
+  {
+    "id": "my-119",
+    "text": "What is the lucky feast tossing raw fish salad called?",
+    "answer": "Yee sang",
+    "accept": [
+      "Yusheng",
+      "Yee sang toss",
+      "Lou sang",
+      "Lo hei"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yusheng",
+    "checked": true
+  }
+]

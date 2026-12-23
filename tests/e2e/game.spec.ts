@@ -214,7 +214,7 @@ test("a double tap on Next doesn't skip the following question", async ({ page }
 test("a visitor from a country we don't have yet is told so", async ({ page }) => {
   await visit(page, "fr");
   await expect(page.getByText("The France officer isn't on duty yet. Pick another passport.")).toBeVisible();
-  await page.getByRole("searchbox").fill("Japan");
+  await page.getByRole("searchbox").fill("Narnia");
   await expect(page.getByText("Not open yet. Try another country.")).toBeVisible();
   await page.getByRole("searchbox").fill("america");
   await expect(page.getByRole("listitem")).toHaveText(/United States/);
