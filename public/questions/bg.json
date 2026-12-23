@@ -1,0 +1,634 @@
+[
+  {
+    "id": "bg-001",
+    "text": "Which alphabet was developed in the First Bulgarian Empire?",
+    "answer": "Cyrillic",
+    "accept": [
+      "Cyrillic alphabet"
+    ],
+    "reject": [
+      "Latin",
+      "Greek"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cyrillic_script",
+    "checked": true
+  },
+  {
+    "id": "bg-002",
+    "text": "Which empire ruled Bulgaria for almost 500 years?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottomans",
+      "Ottoman Empire",
+      "Turkish"
+    ],
+    "reject": [
+      "Russian",
+      "Byzantine"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Bulgaria",
+    "checked": true
+  },
+  {
+    "id": "bg-003",
+    "text": "Which revolutionary called the Apostle was hanged in 1873?",
+    "answer": "Levski",
+    "accept": [
+      "Vasil Levski"
+    ],
+    "reject": [
+      "Botev"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vasil_Levski",
+    "checked": true
+  },
+  {
+    "id": "bg-004",
+    "text": "Which khan founded the state in 681?",
+    "answer": "Asparuh",
+    "accept": [
+      "Asparukh",
+      "Khan Asparuh"
+    ],
+    "reject": [
+      "Krum"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Asparuh_of_Bulgaria",
+    "checked": true
+  },
+  {
+    "id": "bg-005",
+    "text": "Which ancient people made the gold treasures?",
+    "answer": "Thracians",
+    "accept": [
+      "Thracian"
+    ],
+    "reject": [
+      "Romans",
+      "Scythians"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panagyurishte_Treasure",
+    "checked": true
+  },
+  {
+    "id": "bg-006",
+    "text": "What is the capital of Bulgaria?",
+    "answer": "Sofia",
+    "accept": [],
+    "reject": [
+      "Plovdiv",
+      "Bucharest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sofia",
+    "checked": true
+  },
+  {
+    "id": "bg-007",
+    "text": "Which city is among Europe's oldest, with a Roman theatre?",
+    "answer": "Plovdiv",
+    "accept": [],
+    "reject": [
+      "Varna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Plovdiv",
+    "checked": true
+  },
+  {
+    "id": "bg-008",
+    "text": "Which Black Sea port is the summer capital?",
+    "answer": "Varna",
+    "accept": [],
+    "reject": [
+      "Burgas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Varna%2C_Bulgaria",
+    "checked": true
+  },
+  {
+    "id": "bg-009",
+    "text": "Which striped-arch monastery is in the mountains?",
+    "answer": "Rila",
+    "accept": [
+      "Rila Monastery"
+    ],
+    "reject": [
+      "Bachkovo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rila_Monastery",
+    "checked": true
+  },
+  {
+    "id": "bg-010",
+    "text": "Which is the highest peak in the Balkans?",
+    "answer": "Musala",
+    "accept": [
+      "Mousala"
+    ],
+    "reject": [
+      "Vihren"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Musala",
+    "checked": true
+  },
+  {
+    "id": "bg-011",
+    "text": "Which gold-domed cathedral is in Sofia?",
+    "answer": "Nevsky",
+    "accept": [
+      "Alexander Nevsky",
+      "Alexander Nevsky Cathedral",
+      "Aleksandar Nevski",
+      "Nevski"
+    ],
+    "reject": [
+      "Boyana"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Alexander_Nevsky_Cathedral%2C_Sofia",
+    "checked": true
+  },
+  {
+    "id": "bg-012",
+    "text": "Which party resort is north of Nesebar?",
+    "answer": "Sunny Beach",
+    "accept": [
+      "Slanchev Bryag"
+    ],
+    "reject": [
+      "Golden Sands"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sunny_Beach",
+    "checked": true
+  },
+  {
+    "id": "bg-013",
+    "text": "Which ski town is below the Pirin mountains?",
+    "answer": "Bansko",
+    "accept": [],
+    "reject": [
+      "Borovets"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bansko",
+    "checked": true
+  },
+  {
+    "id": "bg-014",
+    "text": "Which concrete flying saucer sits abandoned on a peak?",
+    "answer": "Buzludzha",
+    "accept": [
+      "Buzludja"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Buzludzha_Monument",
+    "checked": true
+  },
+  {
+    "id": "bg-015",
+    "text": "Which river town was the medieval capital with Tsarevets?",
+    "answer": "Veliko Tarnovo",
+    "accept": [
+      "Tarnovo",
+      "Veliko Turnovo",
+      "Turnovo"
+    ],
+    "reject": [
+      "Pliska"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tsarevets_(fortress)",
+    "checked": true
+  },
+  {
+    "id": "bg-016",
+    "text": "Which valley is filled with pink flowers in May?",
+    "answer": "Rose Valley",
+    "accept": [
+      "Valley of the Roses",
+      "Rose",
+      "Kazanlak",
+      "Roses"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rose_Valley%2C_Bulgaria",
+    "checked": true
+  },
+  {
+    "id": "bg-017",
+    "text": "Which flower's oil is a top export?",
+    "answer": "Rose",
+    "accept": [
+      "Roses"
+    ],
+    "reject": [
+      "Lavender"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rose_oil",
+    "checked": true
+  },
+  {
+    "id": "bg-018",
+    "text": "Which dairy food's bacteria is named after the country?",
+    "answer": "Yogurt",
+    "accept": [
+      "Yoghurt",
+      "Kiselo mlyako"
+    ],
+    "reject": [
+      "Cheese"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lactobacillus_delbrueckii_subsp._bulgaricus",
+    "checked": true
+  },
+  {
+    "id": "bg-019",
+    "text": "Which cheese pastry is eaten for breakfast?",
+    "answer": "Banitsa",
+    "accept": [
+      "Banitza"
+    ],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banitsa",
+    "checked": true
+  },
+  {
+    "id": "bg-020",
+    "text": "Which salad has tomatoes, cucumbers and grated white cheese?",
+    "answer": "Shopska",
+    "accept": [
+      "Shopska salad"
+    ],
+    "reject": [
+      "Greek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shopska_salad",
+    "checked": true
+  },
+  {
+    "id": "bg-021",
+    "text": "Which cold cucumber soup is made with yogurt?",
+    "answer": "Tarator",
+    "accept": [],
+    "reject": [
+      "Shkembe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tzatziki",
+    "checked": true
+  },
+  {
+    "id": "bg-022",
+    "text": "Which grilled minced meat rolls are eaten with beer?",
+    "answer": "Kebapche",
+    "accept": [
+      "Kebapcheta"
+    ],
+    "reject": [
+      "Kyufte"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kebapche",
+    "checked": true
+  },
+  {
+    "id": "bg-023",
+    "text": "Which red pepper spread is made in autumn?",
+    "answer": "Lyutenitsa",
+    "accept": [
+      "Ljutenica",
+      "Lutenitsa"
+    ],
+    "reject": [
+      "Ajvar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lyutenitsa",
+    "checked": true
+  },
+  {
+    "id": "bg-024",
+    "text": "Which thick fermented grain drink goes with breakfast?",
+    "answer": "Boza",
+    "accept": [],
+    "reject": [
+      "Ayran"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boza",
+    "checked": true
+  },
+  {
+    "id": "bg-025",
+    "text": "Which strong fruit spirit is drunk with salad?",
+    "answer": "Rakia",
+    "accept": [
+      "Rakiya",
+      "Rakija"
+    ],
+    "reject": [
+      "Mastika"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rakia",
+    "checked": true
+  },
+  {
+    "id": "bg-026",
+    "text": "Which tripe soup cures hangovers?",
+    "answer": "Shkembe",
+    "accept": [
+      "Shkembe chorba",
+      "Shkembe soup"
+    ],
+    "reject": [
+      "Tarator"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tripe_soup",
+    "checked": true
+  },
+  {
+    "id": "bg-027",
+    "text": "Which savoury herb salt is on every table?",
+    "answer": "Sharena sol",
+    "accept": [
+      "Sharena",
+      "Colorful salt",
+      "Colourful salt"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sharena_sol",
+    "checked": true
+  },
+  {
+    "id": "bg-028",
+    "text": "Which bell-wearing monsters chase away evil spirits?",
+    "answer": "Kukeri",
+    "accept": [
+      "Kuker"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kukeri",
+    "checked": true
+  },
+  {
+    "id": "bg-029",
+    "text": "Which people dance barefoot on hot embers?",
+    "answer": "Nestinari",
+    "accept": [
+      "Nestinar",
+      "Firewalkers"
+    ],
+    "reject": [
+      "Kukeri"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anastenaria",
+    "checked": true
+  },
+  {
+    "id": "bg-030",
+    "text": "Which blind mystic was famous for prophecies?",
+    "answer": "Baba Vanga",
+    "accept": [
+      "Vanga"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baba_Vanga",
+    "checked": true
+  },
+  {
+    "id": "bg-031",
+    "text": "Which artist couple wrapped the Reichstag: Jeanne-Claude and ...?",
+    "answer": "Christo",
+    "accept": [
+      "Christo Javacheff"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude",
+    "checked": true
+  },
+  {
+    "id": "bg-032",
+    "text": "Which folk song flew into space on Voyager?",
+    "answer": "Izlel ye Delyo",
+    "accept": [
+      "Izlel e Delyo"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Izlel_ye_Delyo_Haydutin",
+    "checked": true
+  },
+  {
+    "id": "bg-033",
+    "text": "Which striker won the 1994 Ballon d'Or?",
+    "answer": "Stoichkov",
+    "accept": [
+      "Hristo Stoichkov"
+    ],
+    "reject": [
+      "Berbatov"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+    "checked": true
+  },
+  {
+    "id": "bg-034",
+    "text": "Which elegant striker played for Spurs and Manchester United?",
+    "answer": "Berbatov",
+    "accept": [
+      "Dimitar Berbatov"
+    ],
+    "reject": [
+      "Stoichkov"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dimitar_Berbatov",
+    "checked": true
+  },
+  {
+    "id": "bg-035",
+    "text": "What place did Bulgaria reach at USA 94?",
+    "answer": "Fourth",
+    "accept": [
+      "4th",
+      "Fourth place",
+      "4",
+      "Semi-final"
+    ],
+    "reject": [
+      "Third"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bulgaria_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bg-036",
+    "text": "Which tennis player is nicknamed Baby Fed?",
+    "answer": "Dimitrov",
+    "accept": [
+      "Grigor Dimitrov"
+    ],
+    "reject": [
+      "Pironkova"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grigor_Dimitrov",
+    "checked": true
+  },
+  {
+    "id": "bg-037",
+    "text": "Which high jumper held the women's record from 1987?",
+    "answer": "Kostadinova",
+    "accept": [
+      "Stefka Kostadinova"
+    ],
+    "reject": [
+      "Demireva"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stefka_Kostadinova",
+    "checked": true
+  },
+  {
+    "id": "bg-038",
+    "text": "Which champion sumo wrestler was born Kaloyan Mahlyanov?",
+    "answer": "Kotoōshū",
+    "accept": [
+      "Kotooshu",
+      "Kotooshu Katsunori"
+    ],
+    "reject": [
+      "Aoiyama"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Koto%C5%8Dsh%C5%AB_Katsunori",
+    "checked": true
+  },
+  {
+    "id": "bg-039",
+    "text": "Which heavyweight boxer is called the Cobra?",
+    "answer": "Kubrat Pulev",
+    "accept": [
+      "Pulev"
+    ],
+    "reject": [
+      "Boytsov"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kubrat_Pulev",
+    "checked": true
+  },
+  {
+    "id": "bg-040",
+    "text": "Which head movement means \"yes\"?",
+    "answer": "Shaking",
+    "accept": [
+      "Shake",
+      "Shaking the head",
+      "Side to side",
+      "Shaking your head"
+    ],
+    "reject": [
+      "Nodding"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Head_shake",
+    "checked": true
+  },
+  {
+    "id": "bg-041",
+    "text": "What red and white charm is given on 1 March?",
+    "answer": "Martenitsa",
+    "accept": [
+      "Martenitsi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Martenitsa",
+    "checked": true
+  },
+  {
+    "id": "bg-042",
+    "text": "Which grandmother in old tales brings March weather?",
+    "answer": "Baba Marta",
+    "accept": [
+      "Marta",
+      "Granny March"
+    ],
+    "reject": [
+      "Baba Yaga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baba_Marta",
+    "checked": true
+  }
+]

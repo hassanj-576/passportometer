@@ -1,0 +1,666 @@
+[
+  {
+    "id": "ro-001",
+    "text": "Which real prince was called the Impaler?",
+    "answer": "Vlad",
+    "accept": [
+      "Vlad III",
+      "Vlad Tepes",
+      "Vlad Țepeș",
+      "Vlad the Impaler",
+      "Vlad Dracula"
+    ],
+    "reject": [
+      "Stephen the Great"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vlad_the_Impaler",
+    "checked": true
+  },
+  {
+    "id": "ro-002",
+    "text": "Which dictator was overthrown in December 1989?",
+    "answer": "Ceaușescu",
+    "accept": [
+      "Ceausescu",
+      "Nicolae Ceaușescu",
+      "Nicolae Ceausescu"
+    ],
+    "reject": [
+      "Iliescu"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu",
+    "checked": true
+  },
+  {
+    "id": "ro-003",
+    "text": "Which Roman emperor conquered Dacia?",
+    "answer": "Trajan",
+    "accept": [
+      "Traian"
+    ],
+    "reject": [
+      "Hadrian",
+      "Augustus"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trajan's_Dacian_Wars",
+    "checked": true
+  },
+  {
+    "id": "ro-004",
+    "text": "Who was the king of the Dacians?",
+    "answer": "Decebalus",
+    "accept": [
+      "Decebal"
+    ],
+    "reject": [
+      "Burebista"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Decebalus",
+    "checked": true
+  },
+  {
+    "id": "ro-005",
+    "text": "In which city did the 1989 revolution begin?",
+    "answer": "Timișoara",
+    "accept": [
+      "Timisoara"
+    ],
+    "reject": [
+      "Cluj",
+      "Bucharest"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Romanian_revolution",
+    "checked": true
+  },
+  {
+    "id": "ro-006",
+    "text": "What is the capital of Romania?",
+    "answer": "Bucharest",
+    "accept": [
+      "București",
+      "Bucuresti"
+    ],
+    "reject": [
+      "Budapest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bucharest",
+    "checked": true
+  },
+  {
+    "id": "ro-007",
+    "text": "Which castle is sold to tourists as Dracula's?",
+    "answer": "Bran",
+    "accept": [
+      "Bran Castle",
+      "Castelul Bran"
+    ],
+    "reject": [
+      "Peleș",
+      "Corvin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bran_Castle",
+    "checked": true
+  },
+  {
+    "id": "ro-008",
+    "text": "Which mountains curve through the country?",
+    "answer": "Carpathians",
+    "accept": [
+      "Carpathian",
+      "The Carpathians",
+      "Carpathian Mountains",
+      "Carpați"
+    ],
+    "reject": [
+      "Balkans",
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ro-009",
+    "text": "Which region means \"beyond the forest\"?",
+    "answer": "Transylvania",
+    "accept": [
+      "Ardeal",
+      "Transilvania"
+    ],
+    "reject": [
+      "Moldavia",
+      "Wallachia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Transylvania",
+    "checked": true
+  },
+  {
+    "id": "ro-010",
+    "text": "Which river forms a huge delta at the Black Sea?",
+    "answer": "Danube",
+    "accept": [
+      "Dunărea",
+      "Dunarea"
+    ],
+    "reject": [
+      "Prut",
+      "Mureș"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Danube_Delta",
+    "checked": true
+  },
+  {
+    "id": "ro-011",
+    "text": "Which enormous Bucharest building is the world's heaviest?",
+    "answer": "Parliament",
+    "accept": [
+      "Palace of the Parliament",
+      "Palace of Parliament",
+      "People's House",
+      "Casa Poporului"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_the_Parliament",
+    "checked": true
+  },
+  {
+    "id": "ro-012",
+    "text": "Which winding mountain road crosses the Făgăraș?",
+    "answer": "Transfăgărășan",
+    "accept": [
+      "Transfagarasan"
+    ],
+    "reject": [
+      "Transalpina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Transf%C4%83g%C4%83r%C4%83%C8%99an",
+    "checked": true
+  },
+  {
+    "id": "ro-013",
+    "text": "Which town has a black church and a Hollywood-style sign?",
+    "answer": "Brașov",
+    "accept": [
+      "Brasov"
+    ],
+    "reject": [
+      "Sibiu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bra%C8%99ov",
+    "checked": true
+  },
+  {
+    "id": "ro-014",
+    "text": "Which king's castle in Sinaia has 160 rooms?",
+    "answer": "Peleș",
+    "accept": [
+      "Peles",
+      "Peles Castle"
+    ],
+    "reject": [
+      "Bran"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pele%C8%99_Castle",
+    "checked": true
+  },
+  {
+    "id": "ro-015",
+    "text": "Which clock-tower citadel was Vlad's birthplace?",
+    "answer": "Sighișoara",
+    "accept": [
+      "Sighisoara"
+    ],
+    "reject": [
+      "Sibiu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sighi%C8%99oara",
+    "checked": true
+  },
+  {
+    "id": "ro-016",
+    "text": "Which cheerful graveyard is in Săpânța?",
+    "answer": "Merry Cemetery",
+    "accept": [
+      "Merry",
+      "Cimitirul Vesel",
+      "The Merry Cemetery"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Merry_Cemetery",
+    "checked": true
+  },
+  {
+    "id": "ro-017",
+    "text": "Which Black Sea port was ancient Tomis?",
+    "answer": "Constanța",
+    "accept": [
+      "Constanta"
+    ],
+    "reject": [
+      "Mangalia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+    "checked": true
+  },
+  {
+    "id": "ro-018",
+    "text": "Which cabbage rolls are eaten at Christmas?",
+    "answer": "Sarmale",
+    "accept": [
+      "Sarma",
+      "Cabbage rolls"
+    ],
+    "reject": [
+      "Mici"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stuffed_leaves",
+    "checked": true
+  },
+  {
+    "id": "ro-019",
+    "text": "Which skinless grilled sausages come with mustard?",
+    "answer": "Mici",
+    "accept": [
+      "Mititei"
+    ],
+    "reject": [
+      "Sarmale"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mititei",
+    "checked": true
+  },
+  {
+    "id": "ro-020",
+    "text": "Which cornmeal porridge replaces bread?",
+    "answer": "Mămăligă",
+    "accept": [
+      "Mamaliga",
+      "Polenta"
+    ],
+    "reject": [
+      "Ciorbă"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M%C4%83m%C4%83lig%C4%83",
+    "checked": true
+  },
+  {
+    "id": "ro-021",
+    "text": "Which sour soup is a cure for hangovers?",
+    "answer": "Ciorbă",
+    "accept": [
+      "Ciorba",
+      "Ciorbă de burtă",
+      "Tripe soup",
+      "Ciorba de burta"
+    ],
+    "reject": [
+      "Goulash"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chorba",
+    "checked": true
+  },
+  {
+    "id": "ro-022",
+    "text": "Which fried cheese doughnuts come with jam?",
+    "answer": "Papanași",
+    "accept": [
+      "Papanasi"
+    ],
+    "reject": [
+      "Cozonac"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papana%C8%99i",
+    "checked": true
+  },
+  {
+    "id": "ro-023",
+    "text": "Which plum brandy is offered to guests?",
+    "answer": "Țuică",
+    "accept": [
+      "Tuica",
+      "Tzuica",
+      "Țuica"
+    ],
+    "reject": [
+      "Vin fiert"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C8%9Auic%C4%83",
+    "checked": true
+  },
+  {
+    "id": "ro-024",
+    "text": "Which sweet bread has walnut or cocoa swirls?",
+    "answer": "Cozonac",
+    "accept": [],
+    "reject": [
+      "Papanași"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cozonac",
+    "checked": true
+  },
+  {
+    "id": "ro-025",
+    "text": "Who wrote the Dracula novel, though not Romanian?",
+    "answer": "Bram Stoker",
+    "accept": [
+      "Stoker"
+    ],
+    "reject": [
+      "Mary Shelley"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dracula",
+    "checked": true
+  },
+  {
+    "id": "ro-026",
+    "text": "Which sculptor made the \"Endless Column\"?",
+    "answer": "Brâncuși",
+    "accept": [
+      "Brancusi",
+      "Constantin Brâncuși",
+      "Constantin Brancusi"
+    ],
+    "reject": [
+      "Enescu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Constantin_Br%C3%A2ncu%C8%99i",
+    "checked": true
+  },
+  {
+    "id": "ro-027",
+    "text": "Which composer wrote \"Romanian Rhapsodies\"?",
+    "answer": "Enescu",
+    "accept": [
+      "George Enescu"
+    ],
+    "reject": [
+      "Porumbescu"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/George_Enescu",
+    "checked": true
+  },
+  {
+    "id": "ro-028",
+    "text": "Which national poet wrote \"Luceafărul\"?",
+    "answer": "Eminescu",
+    "accept": [
+      "Mihai Eminescu"
+    ],
+    "reject": [
+      "Blaga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mihai_Eminescu",
+    "checked": true
+  },
+  {
+    "id": "ro-029",
+    "text": "Which moustached boy band sang \"Dragostea Din Tei\"?",
+    "answer": "O-Zone",
+    "accept": [
+      "Ozone",
+      "O Zone"
+    ],
+    "reject": [
+      "Morandi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dragostea_din_tei",
+    "checked": true
+  },
+  {
+    "id": "ro-030",
+    "text": "Which singer had a hit with \"Mr. Saxobeat\"?",
+    "answer": "Alexandra Stan",
+    "accept": [],
+    "reject": [
+      "Inna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexandra_Stan",
+    "checked": true
+  },
+  {
+    "id": "ro-031",
+    "text": "Which singer had a hit with \"Hot\" in 2008?",
+    "answer": "Inna",
+    "accept": [],
+    "reject": [
+      "Alexandra Stan"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Inna",
+    "checked": true
+  },
+  {
+    "id": "ro-032",
+    "text": "Which vampire count made the region famous?",
+    "answer": "Dracula",
+    "accept": [
+      "Count Dracula"
+    ],
+    "reject": [
+      "Nosferatu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Count_Dracula",
+    "checked": true
+  },
+  {
+    "id": "ro-033",
+    "text": "Which gymnast scored the perfect 10 in 1976?",
+    "answer": "Comăneci",
+    "accept": [
+      "Comaneci",
+      "Nadia",
+      "Nadia Comăneci",
+      "Nadia Comaneci"
+    ],
+    "reject": [
+      "Ponor"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "checked": true
+  },
+  {
+    "id": "ro-034",
+    "text": "Which midfielder was the Maradona of the Carpathians?",
+    "answer": "Hagi",
+    "accept": [
+      "Gheorghe Hagi"
+    ],
+    "reject": [
+      "Chivu",
+      "Mutu"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gheorghe_Hagi",
+    "checked": true
+  },
+  {
+    "id": "ro-035",
+    "text": "Which club won the 1986 European Cup?",
+    "answer": "Steaua",
+    "accept": [
+      "Steaua Bucharest",
+      "Steaua București",
+      "FCSB"
+    ],
+    "reject": [
+      "Dinamo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "ro-036",
+    "text": "Which tennis player won Wimbledon in 2019?",
+    "answer": "Halep",
+    "accept": [
+      "Simona Halep"
+    ],
+    "reject": [
+      "Begu"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Simona_Halep",
+    "checked": true
+  },
+  {
+    "id": "ro-037",
+    "text": "Which bad boy won the 1973 French Open?",
+    "answer": "Ilie Năstase",
+    "accept": [
+      "Năstase",
+      "Nastase",
+      "Ilie Nastase"
+    ],
+    "reject": [
+      "Țiriac"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ilie_N%C4%83stase",
+    "checked": true
+  },
+  {
+    "id": "ro-038",
+    "text": "Which swimmer won 200m freestyle gold in Paris?",
+    "answer": "David Popovici",
+    "accept": [
+      "Popovici"
+    ],
+    "reject": [
+      "Glință"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_Popovici",
+    "checked": true
+  },
+  {
+    "id": "ro-039",
+    "text": "Which currency's name means \"lion\"?",
+    "answer": "Leu",
+    "accept": [
+      "Lei",
+      "Romanian leu",
+      "RON"
+    ],
+    "reject": [
+      "Lev"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Romanian_leu",
+    "checked": true
+  },
+  {
+    "id": "ro-040",
+    "text": "Which red and white charm is worn in March?",
+    "answer": "Mărțișor",
+    "accept": [
+      "Martisor"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or",
+    "checked": true
+  },
+  {
+    "id": "ro-041",
+    "text": "Which day of December is the national day?",
+    "answer": "1 December",
+    "accept": [
+      "December 1",
+      "1",
+      "1st December",
+      "1st"
+    ],
+    "reject": [
+      "25"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Great_Union_Day",
+    "checked": true
+  },
+  {
+    "id": "ro-042",
+    "text": "Which car brand makes the Duster?",
+    "answer": "Dacia",
+    "accept": [],
+    "reject": [
+      "Aro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dacia_Duster",
+    "checked": true
+  }
+]

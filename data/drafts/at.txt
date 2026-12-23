@@ -1,0 +1,36 @@
+Which royal house ruled Austria for centuries?|Habsburg|Habsburgs;Hapsburg;The Habsburgs;Hapsburgs|Bourbon|hi e|House of Habsburg|Austria
+Which empress was the mother of Marie Antoinette?|Maria Theresa|Maria Theresia|Sisi|hi m|Maria Theresa|Marie Antoinette
+Which empress nicknamed Sisi was married to Franz Joseph?|Elisabeth|Elizabeth;Empress Elisabeth|Maria Theresa|hi m|Empress Elisabeth of Austria|Sisi
+Which archduke's murder in 1914 started a war?|Franz Ferdinand|Ferdinand|Franz Joseph|hi e|Archduke Franz Ferdinand of Austria|1914
+Which law of 26 October 1955 is celebrated each year?|Neutrality|Permanent neutrality||hi h|Declaration of Neutrality|26 October
+What is the capital of Austria?|Vienna|Wien|Salzburg|pl e|Vienna|capital
+In which city was Mozart born?|Salzburg||Vienna|pl e|Wolfgang Amadeus Mozart|Salzburg
+Which summer palace of Vienna has a zoo?|Schönbrunn|Schonbrunn;Schoenbrunn|Belvedere;Hofburg|pl m|Schönbrunn Palace|zoo
+Which river flows through Vienna?|Danube|Donau;The Danube|Inn;Rhine|pl e|Danube|Vienna
+Which is the highest mountain?|Grossglockner|Großglockner|Wildspitze|pl m|Grossglockner|highest
+Which Tyrolean city has a Golden Roof?|Innsbruck||Graz|pl m|Goldenes Dachl|Innsbruck
+Which lakeside salt village is on every postcard?|Hallstatt||St. Wolfgang|pl m|Hallstatt|salt
+Which city is the second largest?|Graz||Linz|pl h|Graz|second
+Which big wheel turns in Vienna's Prater?|Riesenrad|Wiener Riesenrad;Giant Ferris wheel;Ferris wheel||pl m|Wiener Riesenrad|Prater
+Which westernmost state borders Switzerland?|Vorarlberg||Tyrol;Carinthia|pl h|Vorarlberg|west
+Which breaded veal cutlet is named after the capital?|Schnitzel|Wiener Schnitzel|Tafelspitz|fo e|Wiener schnitzel|veal
+Which chocolate cake with apricot jam comes from a hotel?|Sachertorte|Sacher|Linzer Torte|fo e|Sachertorte|apricot
+Which thin pastry is rolled around apples?|Strudel|Apple strudel;Apfelstrudel|Krapfen|fo e|Apple strudel|pastry
+Which shredded pancake was an emperor's favourite?|Kaiserschmarrn|Kaiserschmarren||fo m|Kaiserschmarrn|pancake
+Which jam lattice cake is named after Linz?|Linzer torte|Linzer|Sachertorte|fo h|Linzer torte|(Linz|lattice)
+Which boiled beef dish did Franz Joseph love?|Tafelspitz||Schnitzel|fo h|Tafelspitz|beef
+Which energy drink with two bulls is Austrian?|Red Bull||Monster|fo e|Red Bull|Austria
+Which composer wrote "The Blue Danube"?|Strauss|Johann Strauss;Johann Strauss II|Mozart;Haydn|cu m|The Blue Danube|Strauss
+Which artist painted "The Kiss" in gold?|Klimt|Gustav Klimt|Schiele|cu e|The Kiss (Klimt)|Klimt
+Which musical family sings in the Salzburg hills?|Von Trapp|Trapp;The von Trapps;Von Trapps||cu e|The Sound of Music (film)|Trapp
+Which artist drew twisted bodies and died in 1918 at 28?|Egon Schiele|Schiele|Klimt;Kokoschka|cu h|Egon Schiele|1918
+Which singer won Eurovision 2014 with a beard?|Conchita Wurst|Conchita|Udo Jürgens|cu m|Conchita Wurst|2014
+Who sang "Rock Me Amadeus"?|Falco|||cu m|Falco (musician)|Rock Me Amadeus
+Which doctor founded psychoanalysis in Vienna?|Freud|Sigmund Freud|Adler|pe e|Sigmund Freud|psychoanalysis
+Which actor from Thal became governor of California?|Schwarzenegger|Arnold Schwarzenegger;Arnold;Arnie||pe e|Arnold Schwarzenegger|Governor
+Which physicist put a cat in a box?|Schrödinger|Schrodinger;Erwin Schrödinger;Erwin Schrodinger;Schroedinger|Boltzmann|pe m|Erwin Schrödinger|cat
+Which Formula One champion came back after a fiery crash?|Niki Lauda|Lauda|Jochen Rindt|sp m|Niki Lauda|crash
+Which town hosts the famous Hahnenkamm downhill?|Kitzbühel|Kitzbuhel;Kitzbuehel|Schladming|sp h|Hahnenkamm, Kitzbühel|Kitzbühel
+Which skier won eight overall World Cups in a row?|Hirscher|Marcel Hirscher|Hermann Maier|sp h|Marcel Hirscher|eight
+Which scary horned creature walks with St Nicholas?|Krampus||Perchta|ev m|Krampus|Nicholas
+Which skydiver jumped from the edge of space in 2012?|Baumgartner|Felix Baumgartner||sp h|Felix Baumgartner|2012

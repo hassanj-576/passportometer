@@ -1,0 +1,35 @@
+Which archer shot an apple off his son's head?|William Tell|Wilhelm Tell;Tell;Guillaume Tell||hi e|William Tell|apple
+On which August day is the national day?|1 August|August 1;1;1st August;First of August||hi m|Swiss National Day|1 August
+In which year were women first allowed to vote nationally?|1971||1959;1945|hi h|Women's suffrage in Switzerland|1971
+Which reformer led the Zürich church in the 1520s?|Zwingli|Huldrych Zwingli;Ulrich Zwingli|Calvin|hi h|Huldrych Zwingli|Zürich~Zurich
+What is the capital, or "federal city"?|Bern|Berne|Zürich;Geneva|pl e|Bern|federal city
+Which is the largest city?|Zürich|Zurich|Geneva;Bern|pl e|Zurich|largest
+Which city has the giant Jet d'Eau?|Geneva|Genève;Geneve;Genf|Lausanne|pl e|Jet d'Eau|Geneva
+Which mountain is on the Toblerone box?|Matterhorn|The Matterhorn|Eiger;Jungfrau|pl e|Toblerone|Matterhorn
+Which car-free resort lies below the Matterhorn?|Zermatt||St. Moritz;Verbier|pl m|Zermatt|Matterhorn
+Which city has the wooden Chapel Bridge?|Lucerne|Luzern|Bern|pl m|Kapellbrücke|Lucerne
+How many cantons are there?|26|Twenty-six;Twenty six|23|pl m|Cantons of Switzerland|26
+Which is the highest railway station in Europe?|Jungfraujoch||Gornergrat|pl h|Jungfraujoch|highest
+Which Alpine rail tunnel is the world's longest?|Gotthard|Gotthard Base Tunnel;Gotthard Base|Simplon|pl m|Gotthard Base Tunnel|longest
+Which Italian-speaking canton has Lugano?|Ticino|Tessin|Graubünden|pl h|Ticino|Italian
+Which city is home to the Olympic movement?|Lausanne||Geneva|pl m|Lausanne|Olympic
+Which melted cheese pot is shared with bread?|Fondue|Cheese fondue|Raclette|fo e|Fondue|bread
+Which cheese has the famous holes?|Emmental|Emmentaler;Emmenthal;Swiss|Gruyère|fo e|Emmental cheese|holes
+Which cheese is named after a Fribourg castle town?|Gruyère|Gruyere;Le Gruyère|Emmental|fo m|Gruyère cheese|Fribourg
+Which grated fried potato cake is a side dish?|Rösti|Rosti;Roesti|Hash|fo h|Rösti|potato
+Which oat and fruit breakfast did Dr Bircher invent?|Muesli|Müesli;Birchermüesli;Bircher muesli|Granola|fo m|Muesli|Bircher
+Which soft drink is made from milk whey?|Rivella||Ovomaltine|fo h|Rivella|whey
+Which tennis star won 20 major titles?|Federer|Roger Federer|Wawrinka|sp e|Roger Federer|20
+Which Swiss man won three tennis majors?|Wawrinka|Stan Wawrinka;Stanislas Wawrinka|Federer|sp m|Stan Wawrinka|three
+Which Swiss sport is fought in sawdust?|Schwingen|Swiss wrestling|Hornussen|sp h|Schwingen|(sawdust|wrestling)
+Which skier won the 2022 Olympic downhill?|Beat Feuz|Feuz|Odermatt|sp h|Beat Feuz|2022
+Which football body has its base in Zürich?|FIFA||UEFA|sp m|FIFA|Zurich~Zürich
+Which orphan girl lives in the Alps with her grandfather?|Heidi||Clara|cu e|Heidi|grandfather
+Which long wooden horn sounds across valleys?|Alphorn|Alpenhorn;Alpine horn||cu e|Alphorn|wooden
+Which sculptor made very thin walking figures?|Giacometti|Alberto Giacometti|Tinguely|cu h|Alberto Giacometti|(thin|slender|elongated)
+Which architect made concrete modern homes famous?|Le Corbusier|Corbusier|Botta|cu m|Le Corbusier|architect
+Which laboratory near Geneva smashes particles?|CERN||ETH|pe m|CERN|Geneva
+Which red pocket tool does Victorinox make?|Army knife|Swiss Army knife;Knife;Penknife;Pocket knife||ev e|Swiss Army knife|Victorinox
+What shape is the flag?|Square|A square|Rectangle|ev m|Flag of Switzerland|square
+Which fourth national language is spoken in Graubünden?|Romansh|Rumantsch;Romansch|Ladin|ev h|Romansh language|Graubünden~Grisons
+Which humanitarian group did Henri Dunant help found?|Red Cross|The Red Cross;International Red Cross|UN|pe m|Henry Dunant|Red Cross

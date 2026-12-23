@@ -1,0 +1,602 @@
+[
+  {
+    "id": "si-001",
+    "text": "Which country did Slovenia leave in June 1991?",
+    "answer": "Yugoslavia",
+    "accept": [
+      "Jugoslavija"
+    ],
+    "reject": [
+      "Austria",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ten-Day_War",
+    "checked": true
+  },
+  {
+    "id": "si-002",
+    "text": "How many days did the war of independence last?",
+    "answer": "10",
+    "accept": [
+      "Ten",
+      "Ten days",
+      "10 days"
+    ],
+    "reject": [
+      "7"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ten-Day_War",
+    "checked": true
+  },
+  {
+    "id": "si-003",
+    "text": "Which 1917 First World War battle is remembered at Kobarid?",
+    "answer": "Caporetto",
+    "accept": [
+      "Battle of Caporetto",
+      "Kobarid"
+    ],
+    "reject": [
+      "Verdun"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+    "checked": true
+  },
+  {
+    "id": "si-004",
+    "text": "Which reformer printed the first Slovene book in 1550?",
+    "answer": "Trubar",
+    "accept": [
+      "Primož Trubar",
+      "Primoz Trubar"
+    ],
+    "reject": [
+      "Prešeren"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar",
+    "checked": true
+  },
+  {
+    "id": "si-005",
+    "text": "What is the capital of Slovenia?",
+    "answer": "Ljubljana",
+    "accept": [],
+    "reject": [
+      "Maribor",
+      "Bratislava"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ljubljana",
+    "checked": true
+  },
+  {
+    "id": "si-006",
+    "text": "Which lake has an island church and a cliff castle?",
+    "answer": "Bled",
+    "accept": [
+      "Lake Bled"
+    ],
+    "reject": [
+      "Bohinj"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Bled",
+    "checked": true
+  },
+  {
+    "id": "si-007",
+    "text": "Which three-headed mountain is on the flag?",
+    "answer": "Triglav",
+    "accept": [
+      "Mount Triglav"
+    ],
+    "reject": [
+      "Škrlatica"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Triglav",
+    "checked": true
+  },
+  {
+    "id": "si-008",
+    "text": "Which cave is toured by an underground train?",
+    "answer": "Postojna",
+    "accept": [
+      "Postojna Cave"
+    ],
+    "reject": [
+      "Škocjan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Postojna_Cave",
+    "checked": true
+  },
+  {
+    "id": "si-009",
+    "text": "Which blind pink cave animal is the \"human fish\"?",
+    "answer": "Olm",
+    "accept": [
+      "Proteus",
+      "Proteus anguinus",
+      "The olm",
+      "Human fish"
+    ],
+    "reject": [
+      "Eel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olm",
+    "checked": true
+  },
+  {
+    "id": "si-010",
+    "text": "Which creature guards a famous Ljubljana bridge?",
+    "answer": "Dragon",
+    "accept": [
+      "Dragons",
+      "Zmaj"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Ljubljana)",
+    "checked": true
+  },
+  {
+    "id": "si-011",
+    "text": "Which castle is built into a cave mouth?",
+    "answer": "Predjama",
+    "accept": [
+      "Predjama Castle"
+    ],
+    "reject": [
+      "Bled"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Predjama_Castle",
+    "checked": true
+  },
+  {
+    "id": "si-012",
+    "text": "Which emerald river draws rafters to Bovec?",
+    "answer": "Soča",
+    "accept": [
+      "Soca",
+      "Isonzo"
+    ],
+    "reject": [
+      "Sava",
+      "Drava"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/So%C4%8Da",
+    "checked": true
+  },
+  {
+    "id": "si-013",
+    "text": "Which seaside town with a tall bell tower was Tartini's home?",
+    "answer": "Piran",
+    "accept": [],
+    "reject": [
+      "Koper",
+      "Izola"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Piran",
+    "checked": true
+  },
+  {
+    "id": "si-014",
+    "text": "Which second city has the world's oldest vine?",
+    "answer": "Maribor",
+    "accept": [],
+    "reject": [
+      "Celje"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maribor",
+    "checked": true
+  },
+  {
+    "id": "si-015",
+    "text": "Which is the largest permanent lake?",
+    "answer": "Bohinj",
+    "accept": [
+      "Lake Bohinj"
+    ],
+    "reject": [
+      "Cerknica"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Bohinj",
+    "checked": true
+  },
+  {
+    "id": "si-016",
+    "text": "Which stud farm bred the white Spanish Riding School horses?",
+    "answer": "Lipica",
+    "accept": [
+      "Lipizza"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lipica%2C_Se%C5%BEana",
+    "checked": true
+  },
+  {
+    "id": "si-017",
+    "text": "Which stone region gave its name to cave landscapes?",
+    "answer": "Karst",
+    "accept": [
+      "Kras",
+      "The Karst"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karst_Plateau",
+    "checked": true
+  },
+  {
+    "id": "si-018",
+    "text": "Which architect shaped Ljubljana's bridges and library?",
+    "answer": "Plečnik",
+    "accept": [
+      "Plecnik",
+      "Jože Plečnik",
+      "Joze Plecnik"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik",
+    "checked": true
+  },
+  {
+    "id": "si-019",
+    "text": "Which rolled nut cake is baked for holidays?",
+    "answer": "Potica",
+    "accept": [
+      "Povitica"
+    ],
+    "reject": [
+      "Gibanica"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nut_roll",
+    "checked": true
+  },
+  {
+    "id": "si-020",
+    "text": "Which layered cake comes from Prekmurje?",
+    "answer": "Gibanica",
+    "accept": [
+      "Prekmurska gibanica"
+    ],
+    "reject": [
+      "Potica"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prekmurska_gibanica",
+    "checked": true
+  },
+  {
+    "id": "si-021",
+    "text": "Which cream and custard square is Bled's treat?",
+    "answer": "Kremna rezina",
+    "accept": [
+      "Kremšnita",
+      "Kremsnita",
+      "Cream cake",
+      "Kremšnite",
+      "Bled cream cake",
+      "Cream slice"
+    ],
+    "reject": [
+      "Potica"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cremeschnitte",
+    "checked": true
+  },
+  {
+    "id": "si-022",
+    "text": "Which sausage from Carniola has a protected name?",
+    "answer": "Kranjska",
+    "accept": [
+      "Kranjska klobasa",
+      "Carniolan",
+      "Carniolan sausage",
+      "Carniolan sausage",
+      "Kranjska sausage"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carniolan_sausage",
+    "checked": true
+  },
+  {
+    "id": "si-023",
+    "text": "Which potato-filled dumplings come from Idrija?",
+    "answer": "Žlikrofi",
+    "accept": [
+      "Zlikrofi",
+      "Idrijski žlikrofi"
+    ],
+    "reject": [
+      "Štruklji"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Idrijski_%C5%BElikrofi",
+    "checked": true
+  },
+  {
+    "id": "si-024",
+    "text": "Which insects does the country keep with painted hives?",
+    "answer": "Bees",
+    "accept": [
+      "Bee",
+      "Honey bees",
+      "Carniolan bee"
+    ],
+    "reject": [
+      "Ants"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carniolan_honey_bee",
+    "checked": true
+  },
+  {
+    "id": "si-025",
+    "text": "Which herbal cola rivalled Coke in Yugoslavia?",
+    "answer": "Cockta",
+    "accept": [],
+    "reject": [
+      "Kofola"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cockta",
+    "checked": true
+  },
+  {
+    "id": "si-026",
+    "text": "Which poet wrote \"A Toast\", now the anthem?",
+    "answer": "Prešeren",
+    "accept": [
+      "Preseren",
+      "France Prešeren",
+      "France Preseren"
+    ],
+    "reject": [
+      "Cankar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren",
+    "checked": true
+  },
+  {
+    "id": "si-027",
+    "text": "Which philosopher sniffs and talks about ideology?",
+    "answer": "Žižek",
+    "accept": [
+      "Zizek",
+      "Slavoj Žižek",
+      "Slavoj Zizek"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek",
+    "checked": true
+  },
+  {
+    "id": "si-028",
+    "text": "Which industrial band covered \"Life Is Life\"?",
+    "answer": "Laibach",
+    "accept": [],
+    "reject": [
+      "Siddharta"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laibach",
+    "checked": true
+  },
+  {
+    "id": "si-029",
+    "text": "Which musician invented the Oberkrainer polka sound?",
+    "answer": "Slavko Avsenik",
+    "accept": [
+      "Avsenik"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Slavko_Avsenik",
+    "checked": true
+  },
+  {
+    "id": "si-030",
+    "text": "Which hairy sheepskin monsters chase away winter?",
+    "answer": "Kurent",
+    "accept": [
+      "Kurenti",
+      "Korant",
+      "Kurents"
+    ],
+    "reject": [
+      "Krampus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kurentovanje",
+    "checked": true
+  },
+  {
+    "id": "si-031",
+    "text": "Which cyclist won the Tour at 21 in 2020?",
+    "answer": "Pogačar",
+    "accept": [
+      "Pogacar",
+      "Tadej Pogačar",
+      "Tadej Pogacar"
+    ],
+    "reject": [
+      "Roglič"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar",
+    "checked": true
+  },
+  {
+    "id": "si-032",
+    "text": "Which cyclist and former ski jumper won the 2023 Giro?",
+    "answer": "Roglič",
+    "accept": [
+      "Roglic",
+      "Primož Roglič",
+      "Primoz Roglic"
+    ],
+    "reject": [
+      "Pogačar"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Primo%C5%BE_Rogli%C4%8D",
+    "checked": true
+  },
+  {
+    "id": "si-033",
+    "text": "Which basketball star's step-back made him famous in Dallas?",
+    "answer": "Dončić",
+    "accept": [
+      "Doncic",
+      "Luka Dončić",
+      "Luka Doncic",
+      "Luka"
+    ],
+    "reject": [
+      "Dragić"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+    "checked": true
+  },
+  {
+    "id": "si-034",
+    "text": "Which goalkeeper from Škofja Loka joined Atlético Madrid in 2014?",
+    "answer": "Oblak",
+    "accept": [
+      "Jan Oblak"
+    ],
+    "reject": [
+      "Handanovič"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jan_Oblak",
+    "checked": true
+  },
+  {
+    "id": "si-035",
+    "text": "Which guard was MVP when Slovenia won EuroBasket 2017?",
+    "answer": "Dragić",
+    "accept": [
+      "Dragic",
+      "Goran Dragić",
+      "Goran Dragic"
+    ],
+    "reject": [
+      "Dončić"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goran_Dragi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "si-036",
+    "text": "Which skier won downhill gold twice in Sochi?",
+    "answer": "Tina Maze",
+    "accept": [
+      "Maze"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tina_Maze",
+    "checked": true
+  },
+  {
+    "id": "si-037",
+    "text": "Which climber won the first Olympic sport climbing golds?",
+    "answer": "Janja Garnbret",
+    "accept": [
+      "Garnbret"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Janja_Garnbret",
+    "checked": true
+  },
+  {
+    "id": "si-038",
+    "text": "Which valley hosts ski flying on a giant hill?",
+    "answer": "Planica",
+    "accept": [],
+    "reject": [
+      "Kranjska Gora"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Planica",
+    "checked": true
+  },
+  {
+    "id": "si-039",
+    "text": "What currency came before the euro?",
+    "answer": "Tolar",
+    "accept": [
+      "Slovenian tolar"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Slovenian_tolar",
+    "checked": true
+  }
+]

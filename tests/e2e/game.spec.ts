@@ -86,8 +86,8 @@ test("the country list appears when the lookup fails", async ({ page }) => {
 });
 
 test("a country that isn't ready offers the list", async ({ page }) => {
-  await visit(page, "be");
-  await expect(page.getByText("The Belgium officer isn't on duty yet. Pick another passport.")).toBeVisible();
+  await visit(page, "lu");
+  await expect(page.getByText("The Luxembourg officer isn't on duty yet. Pick another passport.")).toBeVisible();
   await expect(page.getByRole("searchbox")).toBeVisible();
 });
 
@@ -109,7 +109,7 @@ test("a shared result leads to the visitor's own game", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Start" })).toBeVisible();
 });
 
-for (const path of ["/pk/99", "/zz/3", "/be/3", "/pk/3/extra"])
+for (const path of ["/pk/99", "/zz/3", "/lu/3", "/pk/3/extra"])
   test(`bad result link ${path} shows the landing page`, async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
@@ -286,6 +286,8 @@ for (const [name, path] of [["landing page", "/"], ["shared result", "/pk/3"]] a
 for (const { code, name } of COUNTRIES.filter((c) => c.ready && c.code !== "pk"))
   test(`${name} plays from start to stamp with its own questions`, async ({ page }) => {
     const own = JSON.parse(readFileSync(`public/questions/${code}.json`, "utf8")) as Question[];
+    // The page's clock is moved on after each answer, so this test covers every country without the real pauses.
+    await page.clock.install();
     await visit(page, code);
     await expect(page.getByText(name, { exact: true })).toBeVisible();
     await page.getByRole("button", { name: "Start" }).click();
@@ -295,6 +297,8 @@ for (const { code, name } of COUNTRIES.filter((c) => c.ready && c.code !== "pk")
       const question = own.find((q) => q.text === text)!;
       await page.getByRole("textbox").fill(question.answer);
       await page.getByRole("button", { name: "Stamp it" }).click();
+      await expect(page.getByRole("status")).toHaveText("Correct");
+      await page.clock.runFor(2_000);
     }
     await expect(page.getByRole("img", { name: "True patriot, 10 out of 10" })).toBeVisible();
     await expect(page.getByText(JOKES[code]![10]!)).toBeVisible();

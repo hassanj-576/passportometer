@@ -1,0 +1,533 @@
+[
+  {
+    "id": "at-001",
+    "text": "Which royal house ruled Austria for centuries?",
+    "answer": "Habsburg",
+    "accept": [
+      "Habsburgs",
+      "Hapsburg",
+      "The Habsburgs",
+      "Hapsburgs"
+    ],
+    "reject": [
+      "Bourbon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/House_of_Habsburg",
+    "checked": true
+  },
+  {
+    "id": "at-002",
+    "text": "Which empress was the mother of Marie Antoinette?",
+    "answer": "Maria Theresa",
+    "accept": [
+      "Maria Theresia"
+    ],
+    "reject": [
+      "Sisi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maria_Theresa",
+    "checked": true
+  },
+  {
+    "id": "at-003",
+    "text": "Which empress nicknamed Sisi was married to Franz Joseph?",
+    "answer": "Elisabeth",
+    "accept": [
+      "Elizabeth",
+      "Empress Elisabeth"
+    ],
+    "reject": [
+      "Maria Theresa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+    "checked": true
+  },
+  {
+    "id": "at-004",
+    "text": "Which archduke's murder in 1914 started a war?",
+    "answer": "Franz Ferdinand",
+    "accept": [
+      "Ferdinand"
+    ],
+    "reject": [
+      "Franz Joseph"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+    "checked": true
+  },
+  {
+    "id": "at-005",
+    "text": "Which law of 26 October 1955 is celebrated each year?",
+    "answer": "Neutrality",
+    "accept": [
+      "Permanent neutrality"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Declaration_of_Neutrality",
+    "checked": true
+  },
+  {
+    "id": "at-006",
+    "text": "What is the capital of Austria?",
+    "answer": "Vienna",
+    "accept": [
+      "Wien"
+    ],
+    "reject": [
+      "Salzburg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vienna",
+    "checked": true
+  },
+  {
+    "id": "at-007",
+    "text": "In which city was Mozart born?",
+    "answer": "Salzburg",
+    "accept": [],
+    "reject": [
+      "Vienna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "checked": true
+  },
+  {
+    "id": "at-008",
+    "text": "Which summer palace of Vienna has a zoo?",
+    "answer": "Schönbrunn",
+    "accept": [
+      "Schonbrunn",
+      "Schoenbrunn"
+    ],
+    "reject": [
+      "Belvedere",
+      "Hofburg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace",
+    "checked": true
+  },
+  {
+    "id": "at-009",
+    "text": "Which river flows through Vienna?",
+    "answer": "Danube",
+    "accept": [
+      "Donau",
+      "The Danube"
+    ],
+    "reject": [
+      "Inn",
+      "Rhine"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Danube",
+    "checked": true
+  },
+  {
+    "id": "at-010",
+    "text": "Which is the highest mountain?",
+    "answer": "Grossglockner",
+    "accept": [
+      "Großglockner"
+    ],
+    "reject": [
+      "Wildspitze"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grossglockner",
+    "checked": true
+  },
+  {
+    "id": "at-011",
+    "text": "Which Tyrolean city has a Golden Roof?",
+    "answer": "Innsbruck",
+    "accept": [],
+    "reject": [
+      "Graz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goldenes_Dachl",
+    "checked": true
+  },
+  {
+    "id": "at-012",
+    "text": "Which lakeside salt village is on every postcard?",
+    "answer": "Hallstatt",
+    "accept": [],
+    "reject": [
+      "St. Wolfgang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hallstatt",
+    "checked": true
+  },
+  {
+    "id": "at-013",
+    "text": "Which city is the second largest?",
+    "answer": "Graz",
+    "accept": [],
+    "reject": [
+      "Linz"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Graz",
+    "checked": true
+  },
+  {
+    "id": "at-014",
+    "text": "Which big wheel turns in Vienna's Prater?",
+    "answer": "Riesenrad",
+    "accept": [
+      "Wiener Riesenrad",
+      "Giant Ferris wheel",
+      "Ferris wheel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wiener_Riesenrad",
+    "checked": true
+  },
+  {
+    "id": "at-015",
+    "text": "Which westernmost state borders Switzerland?",
+    "answer": "Vorarlberg",
+    "accept": [],
+    "reject": [
+      "Tyrol",
+      "Carinthia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vorarlberg",
+    "checked": true
+  },
+  {
+    "id": "at-016",
+    "text": "Which breaded veal cutlet is named after the capital?",
+    "answer": "Schnitzel",
+    "accept": [
+      "Wiener Schnitzel"
+    ],
+    "reject": [
+      "Tafelspitz"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+    "checked": true
+  },
+  {
+    "id": "at-017",
+    "text": "Which chocolate cake with apricot jam comes from a hotel?",
+    "answer": "Sachertorte",
+    "accept": [
+      "Sacher"
+    ],
+    "reject": [
+      "Linzer Torte"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sachertorte",
+    "checked": true
+  },
+  {
+    "id": "at-018",
+    "text": "Which thin pastry is rolled around apples?",
+    "answer": "Strudel",
+    "accept": [
+      "Apple strudel",
+      "Apfelstrudel"
+    ],
+    "reject": [
+      "Krapfen"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Apple_strudel",
+    "checked": true
+  },
+  {
+    "id": "at-019",
+    "text": "Which shredded pancake was an emperor's favourite?",
+    "answer": "Kaiserschmarrn",
+    "accept": [
+      "Kaiserschmarren"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaiserschmarrn",
+    "checked": true
+  },
+  {
+    "id": "at-020",
+    "text": "Which jam lattice cake is named after Linz?",
+    "answer": "Linzer torte",
+    "accept": [
+      "Linzer"
+    ],
+    "reject": [
+      "Sachertorte"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Linzertorte",
+    "checked": true
+  },
+  {
+    "id": "at-021",
+    "text": "Which boiled beef dish did Franz Joseph love?",
+    "answer": "Tafelspitz",
+    "accept": [],
+    "reject": [
+      "Schnitzel"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tafelspitz",
+    "checked": true
+  },
+  {
+    "id": "at-022",
+    "text": "Which energy drink with two bulls is Austrian?",
+    "answer": "Red Bull",
+    "accept": [],
+    "reject": [
+      "Monster"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Red_Bull",
+    "checked": true
+  },
+  {
+    "id": "at-023",
+    "text": "Which composer wrote \"The Blue Danube\"?",
+    "answer": "Strauss",
+    "accept": [
+      "Johann Strauss",
+      "Johann Strauss II"
+    ],
+    "reject": [
+      "Mozart",
+      "Haydn"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Blue_Danube",
+    "checked": true
+  },
+  {
+    "id": "at-024",
+    "text": "Which artist painted \"The Kiss\" in gold?",
+    "answer": "Klimt",
+    "accept": [
+      "Gustav Klimt"
+    ],
+    "reject": [
+      "Schiele"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+    "checked": true
+  },
+  {
+    "id": "at-025",
+    "text": "Which musical family sings in the Salzburg hills?",
+    "answer": "Von Trapp",
+    "accept": [
+      "Trapp",
+      "The von Trapps",
+      "Von Trapps"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+    "checked": true
+  },
+  {
+    "id": "at-026",
+    "text": "Which artist drew twisted bodies and died in 1918 at 28?",
+    "answer": "Egon Schiele",
+    "accept": [
+      "Schiele"
+    ],
+    "reject": [
+      "Klimt",
+      "Kokoschka"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Egon_Schiele",
+    "checked": true
+  },
+  {
+    "id": "at-027",
+    "text": "Which singer won Eurovision 2014 with a beard?",
+    "answer": "Conchita Wurst",
+    "accept": [
+      "Conchita"
+    ],
+    "reject": [
+      "Udo Jürgens"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Conchita_Wurst",
+    "checked": true
+  },
+  {
+    "id": "at-028",
+    "text": "Who sang \"Rock Me Amadeus\"?",
+    "answer": "Falco",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Falco_(musician)",
+    "checked": true
+  },
+  {
+    "id": "at-029",
+    "text": "Which doctor founded psychoanalysis in Vienna?",
+    "answer": "Freud",
+    "accept": [
+      "Sigmund Freud"
+    ],
+    "reject": [
+      "Adler"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "checked": true
+  },
+  {
+    "id": "at-030",
+    "text": "Which actor from Thal became governor of California?",
+    "answer": "Schwarzenegger",
+    "accept": [
+      "Arnold Schwarzenegger",
+      "Arnold",
+      "Arnie"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+    "checked": true
+  },
+  {
+    "id": "at-031",
+    "text": "Which physicist put a cat in a box?",
+    "answer": "Schrödinger",
+    "accept": [
+      "Schrodinger",
+      "Erwin Schrödinger",
+      "Erwin Schrodinger",
+      "Schroedinger"
+    ],
+    "reject": [
+      "Boltzmann"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger",
+    "checked": true
+  },
+  {
+    "id": "at-032",
+    "text": "Which Formula One champion came back after a fiery crash?",
+    "answer": "Niki Lauda",
+    "accept": [
+      "Lauda"
+    ],
+    "reject": [
+      "Jochen Rindt"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Niki_Lauda",
+    "checked": true
+  },
+  {
+    "id": "at-033",
+    "text": "Which town hosts the famous Hahnenkamm downhill?",
+    "answer": "Kitzbühel",
+    "accept": [
+      "Kitzbuhel",
+      "Kitzbuehel"
+    ],
+    "reject": [
+      "Schladming"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hahnenkamm%2C_Kitzb%C3%BChel",
+    "checked": true
+  },
+  {
+    "id": "at-034",
+    "text": "Which skier won eight overall World Cups in a row?",
+    "answer": "Hirscher",
+    "accept": [
+      "Marcel Hirscher"
+    ],
+    "reject": [
+      "Hermann Maier"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marcel_Hirscher",
+    "checked": true
+  },
+  {
+    "id": "at-035",
+    "text": "Which scary horned creature walks with St Nicholas?",
+    "answer": "Krampus",
+    "accept": [],
+    "reject": [
+      "Perchta"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Krampus",
+    "checked": true
+  },
+  {
+    "id": "at-036",
+    "text": "Which skydiver jumped from the edge of space in 2012?",
+    "answer": "Baumgartner",
+    "accept": [
+      "Felix Baumgartner"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Felix_Baumgartner",
+    "checked": true
+  }
+]

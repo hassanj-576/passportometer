@@ -1,0 +1,41 @@
+In which year did Latvia first declare independence?|1918||1920;1991|hi e|Latvian Declaration of Independence|1918
+Which country occupied Latvia in 1940?|Soviet Union|USSR;Russia;Soviets|Germany;Poland|hi m|Soviet occupation of Latvia in 1940|Soviet
+Which league of merchants made Riga rich?|Hanseatic|Hanseatic League;Hansa;Hanse||hi m|Riga|Hanseatic
+Which peaceful movement of 1987 to 1991 used songs?|Singing|Singing Revolution;The Singing Revolution|Velvet Revolution|hi m|Singing Revolution|Latvia
+Which woman was president from 1999 to 2007?|Vīķe-Freiberga|Vike-Freiberga;Vaira Vīķe-Freiberga;Vaira Vike-Freiberga|Grybauskaitė|hi h|Vaira Vīķe-Freiberga|1999
+What is the capital of Latvia?|Riga|Rīga|Vilnius;Tallinn|pl e|Riga|capital
+Which sandy resort town is near the capital?|Jūrmala|Jurmala|Liepāja|pl e|Jūrmala|resort
+Which building with a black-cat roof is in Riga?|Cat House|The Cat House;Kaķu nams||pl m|Cat House, Riga|cat
+Which brotherhood's ornate house stands in Riga's old town?|Blackheads|House of the Blackheads;Brotherhood of Blackheads;The Blackheads||pl m|House of the Blackheads (Riga)|Blackheads
+Which style of architecture is Riga famous for?|Art Nouveau|Jugendstil|Gothic;Baroque|pl m|Art Nouveau architecture in Riga|Art Nouveau
+Which river runs through Riga?|Daugava|Dvina;Western Dvina|Gauja|pl m|Daugava|Riga
+Which Riga monument holds up three gold stars?|Freedom|Freedom Monument;Brīvības piemineklis;Milda;The Freedom Monument||pl m|Freedom Monument|star
+Which medieval castle town is in Gauja National Park?|Sigulda|Cēsis;Cesis|Ventspils|pl h|Sigulda|(castle|Gauja)
+Which waterfall in Kuldīga is Europe's widest?|Ventas Rumba|Venta Rapid;Venta||pl h|Ventas Rumba|wid
+Which baroque palace was designed by Rastrelli?|Rundāle|Rundale;Rundāle Palace;Rundale Palace||pl h|Rundāle Palace|Rastrelli
+Which "city where the wind is born" is a port?|Liepāja|Liepaja|Ventspils|pl h|Liepāja|wind
+Which market is housed in old airship hangars?|Riga Central|Central Market;Riga Central Market;Riga||pl m|Riga Central Market|(hangar|Zeppelin)
+Which black herbal liqueur is the national drink?|Black Balsam|Riga Black Balsam;Balzams;Melnais balzams;Balsam|Unicum|fo e|Riga Black Balsam|herbal
+Which dark bread is on every table?|Rye|Rye bread;Rupjmaize|Sourdough|fo e|Rye bread|Latvia
+Which peas dish is eaten with bacon at Christmas?|Grey peas|Pelēkie zirņi;Gray peas;Grey peas with bacon||fo m|Latvian cuisine|peas
+Which little fish come smoked in oil in tins?|Sprats|Šprotes;Sprotes;Sprat|Anchovies|fo e|Sprat|(smoked|Latvia)
+Which small bacon buns are baked for parties?|Pīrāgi|Piragi;Speķrauši;Speķa pīrāgi;Piragi|Kibinai|fo m|Latvian cuisine|(p[iī]r[aā]g|bacon)
+Which caraway cheese is made for Midsummer?|Jāņi cheese|Jāņu siers;Janu siers;Jāņi;Caraway cheese||fo m|Jāņi cheese|caraway
+Which layered rye bread dessert has cream and jam?|Rupjmaizes|Rupjmaizes kārtojums;Kārtojums;Kartojums|Klingeris|fo h|Latvian cuisine|(rye|bread)
+Which tree's sap is drunk in spring?|Birch|Bērzs;Birch sap|Maple;Pine|fo m|Birch sap|Latvia
+Which midsummer night has wreaths, bonfires and singing?|Jāņi|Jani;Ligo;Līgo;Midsummer|Lucia|ev e|Jāņi|(wreath|bonfire)
+Which short four-line folk songs are a treasure?|Dainas|Daina||cu m|Daina (Latvia)|(four|folk song)
+Which superhuman folk hero has bear's ears?|Lāčplēsis|Lacplesis;Bear-slayer;Bearslayer|Kalevipoeg|cu m|Lāčplēsis|bear
+Which dancer defected and starred in "White Nights"?|Baryshnikov|Mikhail Baryshnikov|Nureyev|cu m|Mikhail Baryshnikov|(Riga|White Nights)
+Which abstract painter was born in Daugavpils?|Rothko|Mark Rothko|Pollock|cu h|Mark Rothko|Daugavpils
+Which animated film with a cat won an Oscar in 2025?|Flow|Straume||cu e|Flow (2024 film)|(cat|Academy)
+Which band sang "My Star" at Eurovision 2000?|Brainstorm|Prāta Vētra;Prata Vetra||cu m|Brainstorm (Latvian band)|2000
+Who won Eurovision in 2002?|Marie N|Marija Naumova;Marie N.||cu h|Marie N|2002
+Which chess champion was the Magician of Riga?|Mikhail Tal|Tal|Spassky|sp m|Mikhail Tal|Magician
+Which tennis player won the 2017 French Open?|Ostapenko|Jeļena Ostapenko;Jelena Ostapenko|Sevastova|sp e|Jeļena Ostapenko|2017
+Which tall Latvian won the NBA title with Boston?|Porziņģis|Porzingis;Kristaps Porziņģis;Kristaps Porzingis|Bertāns|sp e|Kristaps Porziņģis|(Celtics|Boston)
+Which BMX racer won the first two Olympic titles?|Štrombergs|Strombergs;Māris Štrombergs;Maris Strombergs||sp h|Māris Štrombergs|(2008|2012)
+Which head-first sled sport made Martins Dukurs famous?|Skeleton||Luge;Bobsleigh|sp m|Martins Dukurs|skeleton
+Which small camera was invented in Riga by Zapp?|Minox||Leica|ev h|Minox|Riga
+What two colours are on the flag: white and ...?|Red|Dark red;Maroon;Carmine|Blue|ev e|Flag of Latvia|red
+What currency came before the euro?|Lats|Latvian lats;Lat|Litas|ev m|Latvian lats|euro

@@ -1,0 +1,42 @@
+Which real prince was called the Impaler?|Vlad|Vlad III;Vlad Tepes;Vlad Țepeș;Vlad the Impaler;Vlad Dracula|Stephen the Great|hi e|Vlad the Impaler|Impaler
+Which dictator was overthrown in December 1989?|Ceaușescu|Ceausescu;Nicolae Ceaușescu;Nicolae Ceausescu|Iliescu|hi e|Nicolae Ceaușescu|1989
+Which Roman emperor conquered Dacia?|Trajan|Traian|Hadrian;Augustus|hi m|Trajan's Dacian Wars|Trajan
+Who was the king of the Dacians?|Decebalus|Decebal|Burebista|hi h|Decebalus|king
+In which city did the 1989 revolution begin?|Timișoara|Timisoara|Cluj;Bucharest|hi m|Romanian revolution|Timi[sș]oara
+What is the capital of Romania?|Bucharest|București;Bucuresti|Budapest|pl e|Bucharest|capital
+Which castle is sold to tourists as Dracula's?|Bran|Bran Castle;Castelul Bran|Peleș;Corvin|pl e|Bran Castle|Dracula
+Which mountains curve through the country?|Carpathians|Carpathian;The Carpathians;Carpathian Mountains;Carpați|Balkans;Alps|pl e|Carpathian Mountains|Romania
+Which region means "beyond the forest"?|Transylvania|Ardeal;Transilvania|Moldavia;Wallachia|pl e|Transylvania|forest
+Which river forms a huge delta at the Black Sea?|Danube|Dunărea;Dunarea|Prut;Mureș|pl m|Danube Delta|Black Sea
+Which enormous Bucharest building is the world's heaviest?|Parliament|Palace of the Parliament;Palace of Parliament;People's House;Casa Poporului||pl m|Palace of the Parliament|heaviest
+Which winding mountain road crosses the Făgăraș?|Transfăgărășan|Transfagarasan|Transalpina|pl m|Transfăgărășan|(mountain|Făgăraș)
+Which town has a black church and a Hollywood-style sign?|Brașov|Brasov|Sibiu|pl m|Brașov|Black Church
+Which king's castle in Sinaia has 160 rooms?|Peleș|Peles;Peles Castle|Bran|pl h|Peleș Castle|Sinaia
+Which clock-tower citadel was Vlad's birthplace?|Sighișoara|Sighisoara|Sibiu|pl h|Sighișoara|(Vlad|citadel)
+Which cheerful graveyard is in Săpânța?|Merry Cemetery|Merry;Cimitirul Vesel;The Merry Cemetery||pl h|Merry Cemetery|S[ăa]p[âa]n[țt]a
+Which Black Sea port was ancient Tomis?|Constanța|Constanta|Mangalia|pl h|Constanța|Tomis
+Which cabbage rolls are eaten at Christmas?|Sarmale|Sarma;Cabbage rolls|Mici|fo e|Sarma (food)|sarmale
+Which skinless grilled sausages come with mustard?|Mici|Mititei|Sarmale|fo e|Mititei|(mustard|grill)
+Which cornmeal porridge replaces bread?|Mămăligă|Mamaliga;Polenta|Ciorbă|fo m|Mămăligă|(cornmeal|maize|corn)
+Which sour soup is a cure for hangovers?|Ciorbă|Ciorba;Ciorbă de burtă;Tripe soup;Ciorba de burta|Goulash|fo m|Ciorbă|(Romania|tripe|burt)
+Which fried cheese doughnuts come with jam?|Papanași|Papanasi|Cozonac|fo m|Papanași|(cheese|doughnut)
+Which plum brandy is offered to guests?|Țuică|Tuica;Tzuica;Țuica|Vin fiert|fo m|Țuică|plum
+Which sweet bread has walnut or cocoa swirls?|Cozonac||Papanași|fo h|Cozonac|(walnut|nut|cocoa)
+Who wrote the Dracula novel, though not Romanian?|Bram Stoker|Stoker|Mary Shelley|cu m|Dracula|Stoker
+Which sculptor made the "Endless Column"?|Brâncuși|Brancusi;Constantin Brâncuși;Constantin Brancusi|Enescu|cu m|Constantin Brâncuși|(Endless Column|Column)
+Which composer wrote "Romanian Rhapsodies"?|Enescu|George Enescu|Porumbescu|cu h|George Enescu|Rhapsod
+Which national poet wrote "Luceafărul"?|Eminescu|Mihai Eminescu|Blaga|cu m|Mihai Eminescu|Luceaf[ăa]rul
+Which moustached boy band sang "Dragostea Din Tei"?|O-Zone|Ozone;O Zone|Morandi|cu m|Dragostea din tei|O-Zone
+Which singer had a hit with "Mr. Saxobeat"?|Alexandra Stan||Inna|cu m|Alexandra Stan|Saxobeat
+Which singer had a hit with "Hot" in 2008?|Inna||Alexandra Stan|cu h|Inna|Hot
+Which vampire count made the region famous?|Dracula|Count Dracula|Nosferatu|cu e|Count Dracula|Transylvania
+Which gymnast scored the perfect 10 in 1976?|Comăneci|Comaneci;Nadia;Nadia Comăneci;Nadia Comaneci|Ponor|sp e|Nadia Comăneci|1976
+Which midfielder was the Maradona of the Carpathians?|Hagi|Gheorghe Hagi|Chivu;Mutu|sp e|Gheorghe Hagi|Maradona of the Carpathians
+Which club won the 1986 European Cup?|Steaua|Steaua Bucharest;Steaua București;FCSB|Dinamo|sp m|1986 European Cup final|Steaua
+Which tennis player won Wimbledon in 2019?|Halep|Simona Halep|Begu|sp e|Simona Halep|2019
+Which bad boy won the 1973 French Open?|Ilie Năstase|Năstase;Nastase;Ilie Nastase|Țiriac|sp m|Ilie Năstase|1973
+Which swimmer won 200m freestyle gold in Paris?|David Popovici|Popovici|Glință|sp m|David Popovici|2024
+Which currency's name means "lion"?|Leu|Lei;Romanian leu;RON|Lev|ev m|Romanian leu|lion
+Which red and white charm is worn in March?|Mărțișor|Martisor||ev m|Mărțișor|(red|March)
+Which day of December is the national day?|1 December|December 1;1;1st December;1st|25|ev h|Great Union Day|1 December
+Which car brand makes the Duster?|Dacia||Aro|ev e|Dacia Duster|Dacia

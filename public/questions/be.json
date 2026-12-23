@@ -1,0 +1,531 @@
+[
+  {
+    "id": "be-001",
+    "text": "In which year did Belgium become independent?",
+    "answer": "1830",
+    "accept": [],
+    "reject": [
+      "1815",
+      "1839"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belgian_Revolution",
+    "checked": true
+  },
+  {
+    "id": "be-002",
+    "text": "Near which town was Napoleon defeated in 1815?",
+    "answer": "Waterloo",
+    "accept": [],
+    "reject": [
+      "Ypres"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "checked": true
+  },
+  {
+    "id": "be-003",
+    "text": "Which Flemish town was at the heart of First World War battles?",
+    "answer": "Ypres",
+    "accept": [
+      "Ieper"
+    ],
+    "reject": [
+      "Waterloo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ypres",
+    "checked": true
+  },
+  {
+    "id": "be-004",
+    "text": "Who was the first king of the Belgians?",
+    "answer": "Leopold I",
+    "accept": [
+      "Leopold"
+    ],
+    "reject": [
+      "Albert I",
+      "Baudouin"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leopold_I_of_Belgium",
+    "checked": true
+  },
+  {
+    "id": "be-005",
+    "text": "What is the capital of Belgium?",
+    "answer": "Brussels",
+    "accept": [
+      "Bruxelles",
+      "Brussel"
+    ],
+    "reject": [
+      "Antwerp"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brussels",
+    "checked": true
+  },
+  {
+    "id": "be-006",
+    "text": "Which canal city is called the Venice of the North?",
+    "answer": "Bruges",
+    "accept": [
+      "Brugge"
+    ],
+    "reject": [
+      "Ghent"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bruges",
+    "checked": true
+  },
+  {
+    "id": "be-007",
+    "text": "Which port is a world centre for diamonds?",
+    "answer": "Antwerp",
+    "accept": [
+      "Antwerpen",
+      "Anvers"
+    ],
+    "reject": [
+      "Ghent"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antwerp",
+    "checked": true
+  },
+  {
+    "id": "be-008",
+    "text": "Which giant steel atom was built for Expo 58?",
+    "answer": "Atomium",
+    "accept": [
+      "The Atomium"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Atomium",
+    "checked": true
+  },
+  {
+    "id": "be-009",
+    "text": "Which city keeps the \"Mystic Lamb\" altarpiece?",
+    "answer": "Ghent",
+    "accept": [
+      "Gent"
+    ],
+    "reject": [
+      "Bruges"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghent_Altarpiece",
+    "checked": true
+  },
+  {
+    "id": "be-010",
+    "text": "Which hilly southern forest region borders Luxembourg?",
+    "answer": "Ardennes",
+    "accept": [
+      "The Ardennes"
+    ],
+    "reject": [
+      "Eifel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ardennes",
+    "checked": true
+  },
+  {
+    "id": "be-011",
+    "text": "What is the French-speaking southern region called?",
+    "answer": "Wallonia",
+    "accept": [
+      "Wallonie"
+    ],
+    "reject": [
+      "Flanders"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wallonia",
+    "checked": true
+  },
+  {
+    "id": "be-012",
+    "text": "Which tiny Brussels statue is always peeing?",
+    "answer": "Manneken Pis",
+    "accept": [
+      "Mannekin Pis"
+    ],
+    "reject": [
+      "Tintin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manneken_Pis",
+    "checked": true
+  },
+  {
+    "id": "be-013",
+    "text": "Which university city is home to Stella Artois?",
+    "answer": "Leuven",
+    "accept": [
+      "Louvain"
+    ],
+    "reject": [
+      "Ghent"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leuven",
+    "checked": true
+  },
+  {
+    "id": "be-014",
+    "text": "Which square iron waffle is lighter than the Liège one?",
+    "answer": "Brussels waffle",
+    "accept": [
+      "Brussels"
+    ],
+    "reject": [
+      "Liège"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waffle",
+    "checked": true
+  },
+  {
+    "id": "be-015",
+    "text": "Which food do Belgians claim, whatever France says?",
+    "answer": "Fries",
+    "accept": [
+      "Chips",
+      "French fries",
+      "Frites",
+      "Frieten"
+    ],
+    "reject": [
+      "Waffles"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_fries",
+    "checked": true
+  },
+  {
+    "id": "be-016",
+    "text": "Which shellfish is served with fries?",
+    "answer": "Mussels",
+    "accept": [
+      "Moules",
+      "Mosselen",
+      "Mussel"
+    ],
+    "reject": [
+      "Oysters"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moules-frites",
+    "checked": true
+  },
+  {
+    "id": "be-017",
+    "text": "Which filled chocolates did Jean Neuhaus invent in 1912?",
+    "answer": "Pralines",
+    "accept": [
+      "Praline"
+    ],
+    "reject": [
+      "Truffles"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Neuhaus_(chocolatier)",
+    "checked": true
+  },
+  {
+    "id": "be-018",
+    "text": "Which spiced biscuit goes with coffee?",
+    "answer": "Speculoos",
+    "accept": [
+      "Speculaas",
+      "Biscoff"
+    ],
+    "reject": [
+      "Waffle"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Speculoos",
+    "checked": true
+  },
+  {
+    "id": "be-019",
+    "text": "Which creamy Ghent stew is made with chicken?",
+    "answer": "Waterzooi",
+    "accept": [],
+    "reject": [
+      "Stoofvlees"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waterzooi",
+    "checked": true
+  },
+  {
+    "id": "be-020",
+    "text": "Which monks brew Westvleteren and Chimay beer?",
+    "answer": "Trappists",
+    "accept": [
+      "Trappist",
+      "Trappist monks"
+    ],
+    "reject": [
+      "Benedictines"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trappist_beer",
+    "checked": true
+  },
+  {
+    "id": "be-021",
+    "text": "Which boy reporter has a dog called Snowy?",
+    "answer": "Tintin",
+    "accept": [
+      "Kuifje"
+    ],
+    "reject": [
+      "Spirou"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tintin_(character)",
+    "checked": true
+  },
+  {
+    "id": "be-022",
+    "text": "Which small blue creatures did Peyo create?",
+    "answer": "Smurfs",
+    "accept": [
+      "The Smurfs",
+      "Schtroumpfs",
+      "Smurf"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs",
+    "checked": true
+  },
+  {
+    "id": "be-023",
+    "text": "Which painter put an apple in front of a man's face?",
+    "answer": "Magritte",
+    "accept": [
+      "René Magritte",
+      "Rene Magritte"
+    ],
+    "reject": [
+      "Ensor",
+      "Delvaux"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte",
+    "checked": true
+  },
+  {
+    "id": "be-024",
+    "text": "Which detective did Georges Simenon create?",
+    "answer": "Maigret",
+    "accept": [
+      "Jules Maigret"
+    ],
+    "reject": [
+      "Poirot"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Georges_Simenon",
+    "checked": true
+  },
+  {
+    "id": "be-025",
+    "text": "Which instrument did Adolphe Sax invent?",
+    "answer": "Saxophone",
+    "accept": [
+      "Sax"
+    ],
+    "reject": [
+      "Clarinet"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Adolphe_Sax",
+    "checked": true
+  },
+  {
+    "id": "be-026",
+    "text": "Which singer made \"Alors on danse\"?",
+    "answer": "Stromae",
+    "accept": [],
+    "reject": [
+      "Jacques Brel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stromae",
+    "checked": true
+  },
+  {
+    "id": "be-027",
+    "text": "Which singer wrote \"Ne me quitte pas\"?",
+    "answer": "Jacques Brel",
+    "accept": [
+      "Brel"
+    ],
+    "reject": [
+      "Stromae"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jacques_Brel",
+    "checked": true
+  },
+  {
+    "id": "be-028",
+    "text": "What is the men's football team called?",
+    "answer": "Red Devils",
+    "accept": [
+      "The Red Devils",
+      "Rode Duivels",
+      "Diables Rouges"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belgium_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "be-029",
+    "text": "Which cyclist called the Cannibal won five Tours?",
+    "answer": "Eddy Merckx",
+    "accept": [
+      "Merckx"
+    ],
+    "reject": [
+      "Boonen",
+      "Evenepoel"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eddy_Merckx",
+    "checked": true
+  },
+  {
+    "id": "be-030",
+    "text": "Which midfielder starred for Manchester City until 2025?",
+    "answer": "De Bruyne",
+    "accept": [
+      "Kevin De Bruyne",
+      "KDB"
+    ],
+    "reject": [
+      "Hazard"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+    "checked": true
+  },
+  {
+    "id": "be-031",
+    "text": "Which tennis player won seven majors, four in Paris?",
+    "answer": "Justine Henin",
+    "accept": [
+      "Henin"
+    ],
+    "reject": [
+      "Clijsters"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Justine_Henin",
+    "checked": true
+  },
+  {
+    "id": "be-032",
+    "text": "Which circuit has the Eau Rouge corner?",
+    "answer": "Spa",
+    "accept": [
+      "Spa-Francorchamps",
+      "Francorchamps",
+      "Spa Francorchamps"
+    ],
+    "reject": [
+      "Zolder"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
+    "checked": true
+  },
+  {
+    "id": "be-033",
+    "text": "Which heptathlete won three Olympic golds in a row?",
+    "answer": "Thiam",
+    "accept": [
+      "Nafissatou Thiam",
+      "Nafi Thiam"
+    ],
+    "reject": [
+      "Hellebaut"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nafissatou_Thiam",
+    "checked": true
+  },
+  {
+    "id": "be-034",
+    "text": "Which town is the centre of the German-speaking community?",
+    "answer": "Eupen",
+    "accept": [],
+    "reject": [
+      "Malmedy"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eupen",
+    "checked": true
+  },
+  {
+    "id": "be-035",
+    "text": "Which three colours are on the flag: black, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Orange"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Belgium",
+    "checked": true
+  }
+]

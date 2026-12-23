@@ -1,0 +1,641 @@
+[
+  {
+    "id": "cz-001",
+    "text": "Which 1989 revolution ended communist rule peacefully?",
+    "answer": "Velvet",
+    "accept": [
+      "Velvet Revolution",
+      "The Velvet Revolution"
+    ],
+    "reject": [
+      "Prague Spring"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Velvet_Revolution",
+    "checked": true
+  },
+  {
+    "id": "cz-002",
+    "text": "Which 1968 season of reform was crushed by tanks?",
+    "answer": "Prague Spring",
+    "accept": [
+      "The Prague Spring"
+    ],
+    "reject": [
+      "Velvet Revolution"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prague_Spring",
+    "checked": true
+  },
+  {
+    "id": "cz-003",
+    "text": "Which playwright became president after 1989?",
+    "answer": "Havel",
+    "accept": [
+      "Václav Havel",
+      "Vaclav Havel"
+    ],
+    "reject": [
+      "Klaus"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel",
+    "checked": true
+  },
+  {
+    "id": "cz-004",
+    "text": "Which country split from Czechia in 1993?",
+    "answer": "Slovakia",
+    "accept": [
+      "Slovak Republic"
+    ],
+    "reject": [
+      "Slovenia",
+      "Poland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia",
+    "checked": true
+  },
+  {
+    "id": "cz-005",
+    "text": "Which reformer was burned at the stake in 1415?",
+    "answer": "Jan Hus",
+    "accept": [
+      "Hus",
+      "John Huss",
+      "Jan Huss",
+      "John Hus"
+    ],
+    "reject": [
+      "Žižka"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jan_Hus",
+    "checked": true
+  },
+  {
+    "id": "cz-006",
+    "text": "What is the capital of the Czech Republic?",
+    "answer": "Prague",
+    "accept": [
+      "Praha"
+    ],
+    "reject": [
+      "Brno"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prague",
+    "checked": true
+  },
+  {
+    "id": "cz-007",
+    "text": "Which statue-lined bridge crosses the Vltava?",
+    "answer": "Charles",
+    "accept": [
+      "Charles Bridge",
+      "Karlův most",
+      "Karluv most"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Charles_Bridge",
+    "checked": true
+  },
+  {
+    "id": "cz-008",
+    "text": "Which medieval clock draws crowds every hour in Prague?",
+    "answer": "Orloj",
+    "accept": [
+      "Astronomical clock",
+      "Prague Orloj",
+      "The Astronomical Clock"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prague_astronomical_clock",
+    "checked": true
+  },
+  {
+    "id": "cz-009",
+    "text": "Which second city is the capital of Moravia?",
+    "answer": "Brno",
+    "accept": [],
+    "reject": [
+      "Ostrava"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brno",
+    "checked": true
+  },
+  {
+    "id": "cz-010",
+    "text": "Which spa town hosts a famous film festival?",
+    "answer": "Karlovy Vary",
+    "accept": [
+      "Karlsbad",
+      "Carlsbad"
+    ],
+    "reject": [
+      "Mariánské Lázně"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karlovy_Vary_International_Film_Festival",
+    "checked": true
+  },
+  {
+    "id": "cz-011",
+    "text": "Which castle town sits in a bend of the Vltava?",
+    "answer": "Český Krumlov",
+    "accept": [
+      "Cesky Krumlov",
+      "Krumlov"
+    ],
+    "reject": [
+      "Telč"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C4%8Cesk%C3%BD_Krumlov",
+    "checked": true
+  },
+  {
+    "id": "cz-012",
+    "text": "Which bone-decorated church is near Kutná Hora?",
+    "answer": "Sedlec",
+    "accept": [
+      "Sedlec Ossuary",
+      "Bone Church",
+      "Kostnice"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sedlec_Ossuary",
+    "checked": true
+  },
+  {
+    "id": "cz-013",
+    "text": "Which western region makes up most of the country?",
+    "answer": "Bohemia",
+    "accept": [
+      "Čechy",
+      "Cechy"
+    ],
+    "reject": [
+      "Moravia",
+      "Silesia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bohemia",
+    "checked": true
+  },
+  {
+    "id": "cz-014",
+    "text": "Which highest mountain is on the Polish border?",
+    "answer": "Sněžka",
+    "accept": [
+      "Snezka",
+      "Śnieżka"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sn%C4%9B%C5%BEka",
+    "checked": true
+  },
+  {
+    "id": "cz-015",
+    "text": "Which city gave the world pale golden lager?",
+    "answer": "Pilsen",
+    "accept": [
+      "Plzeň",
+      "Plzen"
+    ],
+    "reject": [
+      "České Budějovice"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pilsner",
+    "checked": true
+  },
+  {
+    "id": "cz-016",
+    "text": "Which drink do Czechs consume most of per person?",
+    "answer": "Beer",
+    "accept": [
+      "Pivo",
+      "Lager"
+    ],
+    "reject": [
+      "Wine"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beer_in_the_Czech_Republic",
+    "checked": true
+  },
+  {
+    "id": "cz-017",
+    "text": "Which beer shares its name with an American one?",
+    "answer": "Budweiser",
+    "accept": [
+      "Budvar",
+      "Budweiser Budvar"
+    ],
+    "reject": [
+      "Pilsner Urquell"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Budweiser_Budvar_Brewery",
+    "checked": true
+  },
+  {
+    "id": "cz-018",
+    "text": "Which sliced boiled bread side comes with sauce?",
+    "answer": "Dumplings",
+    "accept": [
+      "Knedlíky",
+      "Knedliky",
+      "Dumpling",
+      "Knedlík",
+      "Knedlik"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kn%C3%B6del",
+    "checked": true
+  },
+  {
+    "id": "cz-019",
+    "text": "Which beef in creamy vegetable sauce comes with cranberries?",
+    "answer": "Svíčková",
+    "accept": [
+      "Svickova",
+      "Svíčková na smetaně"
+    ],
+    "reject": [
+      "Guláš"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sv%C3%AD%C4%8Dkov%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "cz-020",
+    "text": "Which breaded fried item is ordered as \"smažený sýr\"?",
+    "answer": "Cheese",
+    "accept": [
+      "Fried cheese",
+      "Sýr"
+    ],
+    "reject": [
+      "Chicken"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fried_cheese",
+    "checked": true
+  },
+  {
+    "id": "cz-021",
+    "text": "Which herbal liqueur comes from Karlovy Vary?",
+    "answer": "Becherovka",
+    "accept": [],
+    "reject": [
+      "Fernet Stock"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Becherovka",
+    "checked": true
+  },
+  {
+    "id": "cz-022",
+    "text": "Which fish is eaten on Christmas Eve?",
+    "answer": "Carp",
+    "accept": [
+      "Kapr"
+    ],
+    "reject": [
+      "Salmon",
+      "Trout"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carp",
+    "checked": true
+  },
+  {
+    "id": "cz-023",
+    "text": "Which cola from the 1960s still rivals Coca-Cola?",
+    "answer": "Kofola",
+    "accept": [],
+    "reject": [
+      "Vinea"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kofola",
+    "checked": true
+  },
+  {
+    "id": "cz-024",
+    "text": "Which writer turned Gregor Samsa into an insect?",
+    "answer": "Kafka",
+    "accept": [
+      "Franz Kafka"
+    ],
+    "reject": [
+      "Kundera",
+      "Hašek"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Metamorphosis",
+    "checked": true
+  },
+  {
+    "id": "cz-025",
+    "text": "Which little mole stars in a classic cartoon?",
+    "answer": "Krtek",
+    "accept": [
+      "Krteček",
+      "Krtecek",
+      "The Little Mole",
+      "Little Mole"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Little_Mole",
+    "checked": true
+  },
+  {
+    "id": "cz-026",
+    "text": "Which composer wrote the \"New World Symphony\"?",
+    "answer": "Dvořák",
+    "accept": [
+      "Dvorak",
+      "Antonín Dvořák",
+      "Antonin Dvorak"
+    ],
+    "reject": [
+      "Smetana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+    "checked": true
+  },
+  {
+    "id": "cz-027",
+    "text": "Who composed \"Má vlast\"?",
+    "answer": "Smetana",
+    "accept": [
+      "Bedřich Smetana",
+      "Bedrich Smetana"
+    ],
+    "reject": [
+      "Dvořák",
+      "Janáček"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bed%C5%99ich_Smetana",
+    "checked": true
+  },
+  {
+    "id": "cz-028",
+    "text": "Who wrote \"The Unbearable Lightness of Being\"?",
+    "answer": "Milan Kundera",
+    "accept": [
+      "Kundera"
+    ],
+    "reject": [
+      "Kafka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milan_Kundera",
+    "checked": true
+  },
+  {
+    "id": "cz-029",
+    "text": "Which Art Nouveau poster artist painted the \"Slav Epic\"?",
+    "answer": "Mucha",
+    "accept": [
+      "Alphonse Mucha",
+      "Alfons Mucha"
+    ],
+    "reject": [
+      "Kupka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+    "checked": true
+  },
+  {
+    "id": "cz-030",
+    "text": "Which word for machine workers came from Karel Čapek's play?",
+    "answer": "Robot",
+    "accept": [
+      "Robots"
+    ],
+    "reject": [
+      "Android"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R.U.R.",
+    "checked": true
+  },
+  {
+    "id": "cz-031",
+    "text": "Which good king is sung about at Christmas?",
+    "answer": "Wenceslas",
+    "accept": [
+      "Good King Wenceslas",
+      "Václav",
+      "Vaclav",
+      "St Wenceslas"
+    ],
+    "reject": [
+      "Charles"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Good_King_Wenceslas",
+    "checked": true
+  },
+  {
+    "id": "cz-032",
+    "text": "Which car maker is based in Mladá Boleslav?",
+    "answer": "Škoda",
+    "accept": [
+      "Skoda",
+      "Skoda Auto",
+      "Škoda Auto"
+    ],
+    "reject": [
+      "Tatra"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C5%A0koda_Auto",
+    "checked": true
+  },
+  {
+    "id": "cz-033",
+    "text": "Which goalkeeper with a helmet played for Chelsea?",
+    "answer": "Petr Čech",
+    "accept": [
+      "Čech",
+      "Cech",
+      "Petr Cech"
+    ],
+    "reject": [
+      "Nedvěd"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Petr_%C4%8Cech",
+    "checked": true
+  },
+  {
+    "id": "cz-034",
+    "text": "Which blond midfielder won the 2003 Ballon d'Or?",
+    "answer": "Nedvěd",
+    "accept": [
+      "Nedved",
+      "Pavel Nedvěd",
+      "Pavel Nedved"
+    ],
+    "reject": [
+      "Rosický"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+    "checked": true
+  },
+  {
+    "id": "cz-035",
+    "text": "Which woman won nine Wimbledon singles titles?",
+    "answer": "Navratilova",
+    "accept": [
+      "Martina Navratilova",
+      "Martina"
+    ],
+    "reject": [
+      "Kvitová"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Martina_Navratilova",
+    "checked": true
+  },
+  {
+    "id": "cz-036",
+    "text": "Which player chipped the winning penalty in 1976?",
+    "answer": "Panenka",
+    "accept": [
+      "Antonín Panenka",
+      "Antonin Panenka"
+    ],
+    "reject": [
+      "Masopust"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Panenka",
+    "checked": true
+  },
+  {
+    "id": "cz-037",
+    "text": "Which runner won three golds at Helsinki in 1952?",
+    "answer": "Emil Zátopek",
+    "accept": [
+      "Zátopek",
+      "Zatopek",
+      "Emil Zatopek"
+    ],
+    "reject": [
+      "Železný"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek",
+    "checked": true
+  },
+  {
+    "id": "cz-038",
+    "text": "Which winger with number 68 won NHL titles in Pittsburgh?",
+    "answer": "Jágr",
+    "accept": [
+      "Jagr",
+      "Jaromír Jágr",
+      "Jaromir Jagr"
+    ],
+    "reject": [
+      "Hašek"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr",
+    "checked": true
+  },
+  {
+    "id": "cz-039",
+    "text": "Which javelin thrower won three straight Olympic golds?",
+    "answer": "Jan Železný",
+    "accept": [
+      "Železný",
+      "Zelezny",
+      "Jan Zelezny"
+    ],
+    "reject": [
+      "Vadlejch"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD",
+    "checked": true
+  },
+  {
+    "id": "cz-040",
+    "text": "What currency is used?",
+    "answer": "Koruna",
+    "accept": [
+      "Czech koruna",
+      "Crown",
+      "Koruny",
+      "CZK",
+      "Czech crown"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Czech_koruna",
+    "checked": true
+  }
+]

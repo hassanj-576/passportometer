@@ -94,6 +94,13 @@ test.each([
   ["se", "Villa Villekulla", ["pippi", "Pippi Longstocking", "Pipi"]],
   ["gr", "Greek Freak", ["giannis", "Antetokounmpo", "Yannis"]],
   ["nz", "Everest", ["hillary", "Sir Edmund Hillary", "Hilary"]],
+  ["be", "Snowy", ["tintin", "Tin Tin"]],
+  ["ch", "20 major", ["federer", "Roger Federer", "Fedrer"]],
+  ["dk", "bronze sea girl", ["the little mermaid", "Little Mermaid"]],
+  ["fi", "Iceman", ["Raikkonen", "Kimi Raikkonen", "Raikonen"]],
+  ["cz", "statue-lined bridge", ["charles bridge", "Karluv most"]],
+  ["hr", "2018 Ballon", ["modric", "Luka Modrić"]],
+  ["is", "stopped European", ["Eyjafjallajokull", "Eyjafjallajökull"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });

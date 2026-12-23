@@ -1,0 +1,640 @@
+[
+  {
+    "id": "hr-001",
+    "text": "Which necktie comes from Croatian soldiers?",
+    "answer": "Cravat",
+    "accept": [
+      "Tie",
+      "Necktie",
+      "The tie",
+      "Kravata"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cravat_(early)",
+    "checked": true
+  },
+  {
+    "id": "hr-002",
+    "text": "Which year did Croatia declare independence from Yugoslavia?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1995",
+      "1989"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_of_Croatia",
+    "checked": true
+  },
+  {
+    "id": "hr-003",
+    "text": "Which first king was crowned about 925?",
+    "answer": "Tomislav",
+    "accept": [
+      "King Tomislav"
+    ],
+    "reject": [
+      "Zvonimir"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tomislav%2C_King_of_Croatia",
+    "checked": true
+  },
+  {
+    "id": "hr-004",
+    "text": "Which Roman emperor retired to Split?",
+    "answer": "Diocletian",
+    "accept": [
+      "Dioklecijan"
+    ],
+    "reject": [
+      "Nero",
+      "Trajan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diocletian's_Palace",
+    "checked": true
+  },
+  {
+    "id": "hr-005",
+    "text": "Which merchant republic ruled from Dubrovnik?",
+    "answer": "Ragusa",
+    "accept": [
+      "Republic of Ragusa"
+    ],
+    "reject": [
+      "Venice"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ragusa",
+    "checked": true
+  },
+  {
+    "id": "hr-006",
+    "text": "What is the capital of Croatia?",
+    "answer": "Zagreb",
+    "accept": [],
+    "reject": [
+      "Split",
+      "Belgrade"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zagreb",
+    "checked": true
+  },
+  {
+    "id": "hr-007",
+    "text": "Which walled city was King's Landing on TV?",
+    "answer": "Dubrovnik",
+    "accept": [],
+    "reject": [
+      "Split"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubrovnik",
+    "checked": true
+  },
+  {
+    "id": "hr-008",
+    "text": "Which lakes with waterfalls form a national park?",
+    "answer": "Plitvice",
+    "accept": [
+      "Plitvice Lakes",
+      "Plitvička jezera"
+    ],
+    "reject": [
+      "Krka"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+    "checked": true
+  },
+  {
+    "id": "hr-009",
+    "text": "Which second city has a Roman palace?",
+    "answer": "Split",
+    "accept": [],
+    "reject": [
+      "Zadar",
+      "Rijeka"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Split%2C_Croatia",
+    "checked": true
+  },
+  {
+    "id": "hr-010",
+    "text": "Which city has an organ played by the sea?",
+    "answer": "Zadar",
+    "accept": [],
+    "reject": [
+      "Šibenik"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sea_organ",
+    "checked": true
+  },
+  {
+    "id": "hr-011",
+    "text": "Which town has a huge Roman arena?",
+    "answer": "Pula",
+    "accept": [
+      "Pola"
+    ],
+    "reject": [
+      "Rovinj"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pula_Arena",
+    "checked": true
+  },
+  {
+    "id": "hr-012",
+    "text": "Which heart-shaped peninsula is famous for truffles?",
+    "answer": "Istria",
+    "accept": [
+      "Istra"
+    ],
+    "reject": [
+      "Pelješac"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Istria",
+    "checked": true
+  },
+  {
+    "id": "hr-013",
+    "text": "Which sunny island has lavender and yachts?",
+    "answer": "Hvar",
+    "accept": [],
+    "reject": [
+      "Brač",
+      "Vis"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hvar",
+    "checked": true
+  },
+  {
+    "id": "hr-014",
+    "text": "Which beach on Brač changes shape with the wind?",
+    "answer": "Zlatni Rat",
+    "accept": [
+      "Golden Horn",
+      "Golden Cape",
+      "Zlatni rat",
+      "Bol"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zlatni_Rat",
+    "checked": true
+  },
+  {
+    "id": "hr-015",
+    "text": "Which sea lies along the coast?",
+    "answer": "Adriatic",
+    "accept": [
+      "Adriatic Sea",
+      "Jadran"
+    ],
+    "reject": [
+      "Ionian",
+      "Aegean"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+    "checked": true
+  },
+  {
+    "id": "hr-016",
+    "text": "Which island prison held political prisoners after 1949?",
+    "answer": "Goli Otok",
+    "accept": [
+      "Goli"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goli_Otok",
+    "checked": true
+  },
+  {
+    "id": "hr-017",
+    "text": "Which grilled skinless sausages come in flatbread?",
+    "answer": "Ćevapi",
+    "accept": [
+      "Cevapi",
+      "Ćevapčići",
+      "Cevapcici"
+    ],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C4%86evapi",
+    "checked": true
+  },
+  {
+    "id": "hr-018",
+    "text": "Which dish is slow-cooked under an iron bell?",
+    "answer": "Peka",
+    "accept": [],
+    "reject": [
+      "Ražnjići"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sa%C4%8D",
+    "checked": true
+  },
+  {
+    "id": "hr-019",
+    "text": "Which black dish is coloured by cuttlefish ink?",
+    "answer": "Black risotto",
+    "accept": [
+      "Crni rižot",
+      "Risotto",
+      "Crni rizot"
+    ],
+    "reject": [
+      "Brudet"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arr%C3%B2s_negre",
+    "checked": true
+  },
+  {
+    "id": "hr-020",
+    "text": "Which sheep's cheese comes from an island?",
+    "answer": "Pag cheese",
+    "accept": [
+      "Paški sir",
+      "Paski sir",
+      "Pag",
+      "Paški"
+    ],
+    "reject": [
+      "Feta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pag_cheese",
+    "checked": true
+  },
+  {
+    "id": "hr-021",
+    "text": "Which air-dried ham comes from Dalmatia?",
+    "answer": "Pršut",
+    "accept": [
+      "Prsut",
+      "Prosciutto"
+    ],
+    "reject": [
+      "Kulen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prosciutto",
+    "checked": true
+  },
+  {
+    "id": "hr-022",
+    "text": "Which spicy paprika sausage comes from Slavonia?",
+    "answer": "Kulen",
+    "accept": [
+      "Kulin"
+    ],
+    "reject": [
+      "Pršut"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kulen",
+    "checked": true
+  },
+  {
+    "id": "hr-023",
+    "text": "Which cheese-filled dough dish comes from Zagorje?",
+    "answer": "Štrukli",
+    "accept": [
+      "Strukli"
+    ],
+    "reject": [
+      "Fritule"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zagorski_%C5%A1trukli",
+    "checked": true
+  },
+  {
+    "id": "hr-024",
+    "text": "Which blue-packet food seasoning did Podravka invent?",
+    "answer": "Vegeta",
+    "accept": [],
+    "reject": [
+      "Aromat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vegeta_(condiment)",
+    "checked": true
+  },
+  {
+    "id": "hr-025",
+    "text": "Which Dalmatian beef stew is served with gnocchi?",
+    "answer": "Pašticada",
+    "accept": [
+      "Pasticada"
+    ],
+    "reject": [
+      "Peka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pa%C5%A1ticada",
+    "checked": true
+  },
+  {
+    "id": "hr-026",
+    "text": "Which spotted dog breed comes from here?",
+    "answer": "Dalmatian",
+    "accept": [
+      "Dalmatians"
+    ],
+    "reject": [
+      "Beagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dalmatian_dog",
+    "checked": true
+  },
+  {
+    "id": "hr-027",
+    "text": "Which inventor of alternating current motors was born in Smiljan?",
+    "answer": "Tesla",
+    "accept": [
+      "Nikola Tesla"
+    ],
+    "reject": [
+      "Edison"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+    "checked": true
+  },
+  {
+    "id": "hr-028",
+    "text": "Which explorer from Venice does Korčula claim?",
+    "answer": "Marco Polo",
+    "accept": [
+      "Polo"
+    ],
+    "reject": [
+      "Columbus"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kor%C4%8Dula",
+    "checked": true
+  },
+  {
+    "id": "hr-029",
+    "text": "What writing object is linked to Slavoljub Penkala?",
+    "answer": "Pen",
+    "accept": [
+      "Fountain pen",
+      "Mechanical pencil",
+      "Pencil"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Slavoljub_Eduard_Penkala",
+    "checked": true
+  },
+  {
+    "id": "hr-030",
+    "text": "Which cello duo covers rock songs?",
+    "answer": "2Cellos",
+    "accept": [
+      "2 Cellos",
+      "Two Cellos"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2Cellos",
+    "checked": true
+  },
+  {
+    "id": "hr-031",
+    "text": "Which sculptor carved Gregory of Nin?",
+    "answer": "Meštrović",
+    "accept": [
+      "Mestrovic",
+      "Ivan Meštrović",
+      "Ivan Mestrovic"
+    ],
+    "reject": [
+      "Rendić"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ivan_Me%C5%A1trovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-032",
+    "text": "Which Dalmatian singing is done without instruments?",
+    "answer": "Klapa",
+    "accept": [],
+    "reject": [
+      "Ganga"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Klapa",
+    "checked": true
+  },
+  {
+    "id": "hr-033",
+    "text": "Which actor played Dr Luka Kovač in \"ER\"?",
+    "answer": "Goran Višnjić",
+    "accept": [
+      "Višnjić",
+      "Visnjic",
+      "Goran Visnjic"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goran_Vi%C5%A1nji%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-034",
+    "text": "Which midfielder won the 2018 Ballon d'Or?",
+    "answer": "Modrić",
+    "accept": [
+      "Modric",
+      "Luka Modrić",
+      "Luka Modric"
+    ],
+    "reject": [
+      "Rakitić"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-035",
+    "text": "What pattern is on the football shirts?",
+    "answer": "Checkerboard",
+    "accept": [
+      "Chequerboard",
+      "Checkered",
+      "Squares",
+      "Checks",
+      "Šahovnica",
+      "Red and white checks"
+    ],
+    "reject": [
+      "Stripes"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Croatia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "hr-036",
+    "text": "Which striker won the 1998 World Cup Golden Boot?",
+    "answer": "Šuker",
+    "accept": [
+      "Suker",
+      "Davor Šuker",
+      "Davor Suker"
+    ],
+    "reject": [
+      "Boban"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Davor_%C5%A0uker",
+    "checked": true
+  },
+  {
+    "id": "hr-037",
+    "text": "Which wild card won Wimbledon in 2001?",
+    "answer": "Ivanišević",
+    "accept": [
+      "Ivanisevic",
+      "Goran Ivanišević",
+      "Goran Ivanisevic",
+      "Goran"
+    ],
+    "reject": [
+      "Ljubičić"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goran_Ivani%C5%A1evi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-038",
+    "text": "Which player won the 2014 US Open?",
+    "answer": "Čilić",
+    "accept": [
+      "Cilic",
+      "Marin Čilić",
+      "Marin Cilic"
+    ],
+    "reject": [
+      "Ivanišević"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marin_%C4%8Cili%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-039",
+    "text": "Which skier won three golds in Salt Lake City?",
+    "answer": "Kostelić",
+    "accept": [
+      "Kostelic",
+      "Janica Kostelić",
+      "Janica Kostelic",
+      "Janica"
+    ],
+    "reject": [
+      "Ivica"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Janica_Kosteli%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-040",
+    "text": "Which high jumper won two world titles?",
+    "answer": "Blanka Vlašić",
+    "accept": [
+      "Vlašić",
+      "Vlasic",
+      "Blanka Vlasic",
+      "Blanka"
+    ],
+    "reject": [
+      "Simić"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Blanka_Vla%C5%A1i%C4%87",
+    "checked": true
+  },
+  {
+    "id": "hr-041",
+    "text": "Which basketball star was the Mozart of basketball?",
+    "answer": "Petrović",
+    "accept": [
+      "Petrovic",
+      "Dražen Petrović",
+      "Drazen Petrovic",
+      "Dražen",
+      "Drazen"
+    ],
+    "reject": [
+      "Kukoč"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dra%C5%BEen_Petrovi%C4%87",
+    "checked": true
+  }
+]

@@ -1,0 +1,641 @@
+[
+  {
+    "id": "lv-001",
+    "text": "In which year did Latvia first declare independence?",
+    "answer": "1918",
+    "accept": [],
+    "reject": [
+      "1920",
+      "1991"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/On_the_Restoration_of_Independence_of_the_Republic_of_Latvia",
+    "checked": true
+  },
+  {
+    "id": "lv-002",
+    "text": "Which country occupied Latvia in 1940?",
+    "answer": "Soviet Union",
+    "accept": [
+      "USSR",
+      "Russia",
+      "Soviets"
+    ],
+    "reject": [
+      "Germany",
+      "Poland"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soviet_occupation_of_Latvia_in_1940",
+    "checked": true
+  },
+  {
+    "id": "lv-003",
+    "text": "Which league of merchants made Riga rich?",
+    "answer": "Hanseatic",
+    "accept": [
+      "Hanseatic League",
+      "Hansa",
+      "Hanse"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Riga",
+    "checked": true
+  },
+  {
+    "id": "lv-004",
+    "text": "Which peaceful movement of 1987 to 1991 used songs?",
+    "answer": "Singing",
+    "accept": [
+      "Singing Revolution",
+      "The Singing Revolution"
+    ],
+    "reject": [
+      "Velvet Revolution"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
+    "checked": true
+  },
+  {
+    "id": "lv-005",
+    "text": "Which woman was president from 1999 to 2007?",
+    "answer": "Vīķe-Freiberga",
+    "accept": [
+      "Vike-Freiberga",
+      "Vaira Vīķe-Freiberga",
+      "Vaira Vike-Freiberga"
+    ],
+    "reject": [
+      "Grybauskaitė"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vaira_V%C4%AB%C4%B7e-Freiberga",
+    "checked": true
+  },
+  {
+    "id": "lv-006",
+    "text": "What is the capital of Latvia?",
+    "answer": "Riga",
+    "accept": [
+      "Rīga"
+    ],
+    "reject": [
+      "Vilnius",
+      "Tallinn"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riga",
+    "checked": true
+  },
+  {
+    "id": "lv-007",
+    "text": "Which sandy resort town is near the capital?",
+    "answer": "Jūrmala",
+    "accept": [
+      "Jurmala"
+    ],
+    "reject": [
+      "Liepāja"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/J%C5%ABrmala",
+    "checked": true
+  },
+  {
+    "id": "lv-008",
+    "text": "Which building with a black-cat roof is in Riga?",
+    "answer": "Cat House",
+    "accept": [
+      "The Cat House",
+      "Kaķu nams"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cat_House%2C_Riga",
+    "checked": true
+  },
+  {
+    "id": "lv-009",
+    "text": "Which brotherhood's ornate house stands in Riga's old town?",
+    "answer": "Blackheads",
+    "accept": [
+      "House of the Blackheads",
+      "Brotherhood of Blackheads",
+      "The Blackheads"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)",
+    "checked": true
+  },
+  {
+    "id": "lv-010",
+    "text": "Which style of architecture is Riga famous for?",
+    "answer": "Art Nouveau",
+    "accept": [
+      "Jugendstil"
+    ],
+    "reject": [
+      "Gothic",
+      "Baroque"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Art_Nouveau_architecture_in_Riga",
+    "checked": true
+  },
+  {
+    "id": "lv-011",
+    "text": "Which river runs through Riga?",
+    "answer": "Daugava",
+    "accept": [
+      "Dvina",
+      "Western Dvina"
+    ],
+    "reject": [
+      "Gauja"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daugava",
+    "checked": true
+  },
+  {
+    "id": "lv-012",
+    "text": "Which Riga monument holds up three gold stars?",
+    "answer": "Freedom",
+    "accept": [
+      "Freedom Monument",
+      "Brīvības piemineklis",
+      "Milda",
+      "The Freedom Monument"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freedom_Monument",
+    "checked": true
+  },
+  {
+    "id": "lv-013",
+    "text": "Which medieval castle town is in Gauja National Park?",
+    "answer": "Sigulda",
+    "accept": [
+      "Cēsis",
+      "Cesis"
+    ],
+    "reject": [
+      "Ventspils"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sigulda",
+    "checked": true
+  },
+  {
+    "id": "lv-014",
+    "text": "Which waterfall in Kuldīga is Europe's widest?",
+    "answer": "Ventas Rumba",
+    "accept": [
+      "Venta Rapid",
+      "Venta"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Venta_Rapid",
+    "checked": true
+  },
+  {
+    "id": "lv-015",
+    "text": "Which baroque palace was designed by Rastrelli?",
+    "answer": "Rundāle",
+    "accept": [
+      "Rundale",
+      "Rundāle Palace",
+      "Rundale Palace"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rund%C4%81le_Palace",
+    "checked": true
+  },
+  {
+    "id": "lv-016",
+    "text": "Which \"city where the wind is born\" is a port?",
+    "answer": "Liepāja",
+    "accept": [
+      "Liepaja"
+    ],
+    "reject": [
+      "Ventspils"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liep%C4%81ja",
+    "checked": true
+  },
+  {
+    "id": "lv-017",
+    "text": "Which market is housed in old airship hangars?",
+    "answer": "Riga Central",
+    "accept": [
+      "Central Market",
+      "Riga Central Market",
+      "Riga"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Riga_Central_Market",
+    "checked": true
+  },
+  {
+    "id": "lv-018",
+    "text": "Which black herbal liqueur is the national drink?",
+    "answer": "Black Balsam",
+    "accept": [
+      "Riga Black Balsam",
+      "Balzams",
+      "Melnais balzams",
+      "Balsam"
+    ],
+    "reject": [
+      "Unicum"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riga_Black_Balsam",
+    "checked": true
+  },
+  {
+    "id": "lv-019",
+    "text": "Which dark bread is on every table?",
+    "answer": "Rye",
+    "accept": [
+      "Rye bread",
+      "Rupjmaize"
+    ],
+    "reject": [
+      "Sourdough"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rye_bread",
+    "checked": true
+  },
+  {
+    "id": "lv-020",
+    "text": "Which peas dish is eaten with bacon at Christmas?",
+    "answer": "Grey peas",
+    "accept": [
+      "Pelēkie zirņi",
+      "Gray peas",
+      "Grey peas with bacon"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lv-021",
+    "text": "Which little fish come smoked in oil in tins?",
+    "answer": "Sprats",
+    "accept": [
+      "Šprotes",
+      "Sprotes",
+      "Sprat"
+    ],
+    "reject": [
+      "Anchovies"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sprat",
+    "checked": true
+  },
+  {
+    "id": "lv-022",
+    "text": "Which small bacon buns are baked for parties?",
+    "answer": "Pīrāgi",
+    "accept": [
+      "Piragi",
+      "Speķrauši",
+      "Speķa pīrāgi",
+      "Piragi"
+    ],
+    "reject": [
+      "Kibinai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lv-023",
+    "text": "Which caraway cheese is made for Midsummer?",
+    "answer": "Jāņi cheese",
+    "accept": [
+      "Jāņu siers",
+      "Janu siers",
+      "Jāņi",
+      "Caraway cheese"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/J%C4%81%C5%86i_cheese",
+    "checked": true
+  },
+  {
+    "id": "lv-024",
+    "text": "Which layered rye bread dessert has cream and jam?",
+    "answer": "Rupjmaizes",
+    "accept": [
+      "Rupjmaizes kārtojums",
+      "Kārtojums",
+      "Kartojums"
+    ],
+    "reject": [
+      "Klingeris"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lv-025",
+    "text": "Which tree's sap is drunk in spring?",
+    "answer": "Birch",
+    "accept": [
+      "Bērzs",
+      "Birch sap"
+    ],
+    "reject": [
+      "Maple",
+      "Pine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Birch_sap",
+    "checked": true
+  },
+  {
+    "id": "lv-026",
+    "text": "Which midsummer night has wreaths, bonfires and singing?",
+    "answer": "Jāņi",
+    "accept": [
+      "Jani",
+      "Ligo",
+      "Līgo",
+      "Midsummer"
+    ],
+    "reject": [
+      "Lucia"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/J%C4%81%C5%86i",
+    "checked": true
+  },
+  {
+    "id": "lv-027",
+    "text": "Which short four-line folk songs are a treasure?",
+    "answer": "Dainas",
+    "accept": [
+      "Daina"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daina_(Latvia)",
+    "checked": true
+  },
+  {
+    "id": "lv-028",
+    "text": "Which superhuman folk hero has bear's ears?",
+    "answer": "Lāčplēsis",
+    "accept": [
+      "Lacplesis",
+      "Bear-slayer",
+      "Bearslayer"
+    ],
+    "reject": [
+      "Kalevipoeg"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/L%C4%81%C4%8Dpl%C4%93sis",
+    "checked": true
+  },
+  {
+    "id": "lv-029",
+    "text": "Which dancer defected and starred in \"White Nights\"?",
+    "answer": "Baryshnikov",
+    "accept": [
+      "Mikhail Baryshnikov"
+    ],
+    "reject": [
+      "Nureyev"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Baryshnikov",
+    "checked": true
+  },
+  {
+    "id": "lv-030",
+    "text": "Which abstract painter was born in Daugavpils?",
+    "answer": "Rothko",
+    "accept": [
+      "Mark Rothko"
+    ],
+    "reject": [
+      "Pollock"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mark_Rothko",
+    "checked": true
+  },
+  {
+    "id": "lv-031",
+    "text": "Which animated film with a cat won an Oscar in 2025?",
+    "answer": "Flow",
+    "accept": [
+      "Straume"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flow_(2024_film)",
+    "checked": true
+  },
+  {
+    "id": "lv-032",
+    "text": "Which band sang \"My Star\" at Eurovision 2000?",
+    "answer": "Brainstorm",
+    "accept": [
+      "Prāta Vētra",
+      "Prata Vetra"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brainstorm_(Latvian_band)",
+    "checked": true
+  },
+  {
+    "id": "lv-033",
+    "text": "Who won Eurovision in 2002?",
+    "answer": "Marie N",
+    "accept": [
+      "Marija Naumova",
+      "Marie N."
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marija_Naumova",
+    "checked": true
+  },
+  {
+    "id": "lv-034",
+    "text": "Which chess champion was the Magician of Riga?",
+    "answer": "Mikhail Tal",
+    "accept": [
+      "Tal"
+    ],
+    "reject": [
+      "Spassky"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Tal",
+    "checked": true
+  },
+  {
+    "id": "lv-035",
+    "text": "Which tennis player won the 2017 French Open?",
+    "answer": "Ostapenko",
+    "accept": [
+      "Jeļena Ostapenko",
+      "Jelena Ostapenko"
+    ],
+    "reject": [
+      "Sevastova"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Je%C4%BCena_Ostapenko",
+    "checked": true
+  },
+  {
+    "id": "lv-036",
+    "text": "Which tall Latvian won the NBA title with Boston?",
+    "answer": "Porziņģis",
+    "accept": [
+      "Porzingis",
+      "Kristaps Porziņģis",
+      "Kristaps Porzingis"
+    ],
+    "reject": [
+      "Bertāns"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is",
+    "checked": true
+  },
+  {
+    "id": "lv-037",
+    "text": "Which BMX racer won the first two Olympic titles?",
+    "answer": "Štrombergs",
+    "accept": [
+      "Strombergs",
+      "Māris Štrombergs",
+      "Maris Strombergs"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M%C4%81ris_%C5%A0trombergs",
+    "checked": true
+  },
+  {
+    "id": "lv-038",
+    "text": "Which head-first sled sport made Martins Dukurs famous?",
+    "answer": "Skeleton",
+    "accept": [],
+    "reject": [
+      "Luge",
+      "Bobsleigh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Martins_Dukurs",
+    "checked": true
+  },
+  {
+    "id": "lv-039",
+    "text": "Which small camera was invented in Riga by Zapp?",
+    "answer": "Minox",
+    "accept": [],
+    "reject": [
+      "Leica"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Minox",
+    "checked": true
+  },
+  {
+    "id": "lv-040",
+    "text": "What two colours are on the flag: white and ...?",
+    "answer": "Red",
+    "accept": [
+      "Dark red",
+      "Maroon",
+      "Carmine"
+    ],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Latvia",
+    "checked": true
+  },
+  {
+    "id": "lv-041",
+    "text": "What currency came before the euro?",
+    "answer": "Lats",
+    "accept": [
+      "Latvian lats",
+      "Lat"
+    ],
+    "reject": [
+      "Litas"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Latvian_lats",
+    "checked": true
+  }
+]

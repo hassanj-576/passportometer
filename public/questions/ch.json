@@ -1,0 +1,531 @@
+[
+  {
+    "id": "ch-001",
+    "text": "Which archer shot an apple off his son's head?",
+    "answer": "William Tell",
+    "accept": [
+      "Wilhelm Tell",
+      "Tell",
+      "Guillaume Tell"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/William_Tell",
+    "checked": true
+  },
+  {
+    "id": "ch-002",
+    "text": "On which August day is the national day?",
+    "answer": "1 August",
+    "accept": [
+      "August 1",
+      "1",
+      "1st August",
+      "First of August"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Swiss_National_Day",
+    "checked": true
+  },
+  {
+    "id": "ch-003",
+    "text": "In which year were women first allowed to vote nationally?",
+    "answer": "1971",
+    "accept": [],
+    "reject": [
+      "1959",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Switzerland",
+    "checked": true
+  },
+  {
+    "id": "ch-004",
+    "text": "Which reformer led the Zürich church in the 1520s?",
+    "answer": "Zwingli",
+    "accept": [
+      "Huldrych Zwingli",
+      "Ulrich Zwingli"
+    ],
+    "reject": [
+      "Calvin"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Huldrych_Zwingli",
+    "checked": true
+  },
+  {
+    "id": "ch-005",
+    "text": "What is the capital, or \"federal city\"?",
+    "answer": "Bern",
+    "accept": [
+      "Berne"
+    ],
+    "reject": [
+      "Zürich",
+      "Geneva"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bern",
+    "checked": true
+  },
+  {
+    "id": "ch-006",
+    "text": "Which is the largest city?",
+    "answer": "Zürich",
+    "accept": [
+      "Zurich"
+    ],
+    "reject": [
+      "Geneva",
+      "Bern"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zurich",
+    "checked": true
+  },
+  {
+    "id": "ch-007",
+    "text": "Which city has the giant Jet d'Eau?",
+    "answer": "Geneva",
+    "accept": [
+      "Genève",
+      "Geneve",
+      "Genf"
+    ],
+    "reject": [
+      "Lausanne"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jet_d'Eau",
+    "checked": true
+  },
+  {
+    "id": "ch-008",
+    "text": "Which mountain is on the Toblerone box?",
+    "answer": "Matterhorn",
+    "accept": [
+      "The Matterhorn"
+    ],
+    "reject": [
+      "Eiger",
+      "Jungfrau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toblerone",
+    "checked": true
+  },
+  {
+    "id": "ch-009",
+    "text": "Which car-free resort lies below the Matterhorn?",
+    "answer": "Zermatt",
+    "accept": [],
+    "reject": [
+      "St. Moritz",
+      "Verbier"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zermatt",
+    "checked": true
+  },
+  {
+    "id": "ch-010",
+    "text": "Which city has the wooden Chapel Bridge?",
+    "answer": "Lucerne",
+    "accept": [
+      "Luzern"
+    ],
+    "reject": [
+      "Bern"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke",
+    "checked": true
+  },
+  {
+    "id": "ch-011",
+    "text": "How many cantons are there?",
+    "answer": "26",
+    "accept": [
+      "Twenty-six",
+      "Twenty six"
+    ],
+    "reject": [
+      "23"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cantons_of_Switzerland",
+    "checked": true
+  },
+  {
+    "id": "ch-012",
+    "text": "Which is the highest railway station in Europe?",
+    "answer": "Jungfraujoch",
+    "accept": [],
+    "reject": [
+      "Gornergrat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jungfraujoch",
+    "checked": true
+  },
+  {
+    "id": "ch-013",
+    "text": "Which Alpine rail tunnel is the world's longest?",
+    "answer": "Gotthard",
+    "accept": [
+      "Gotthard Base Tunnel",
+      "Gotthard Base"
+    ],
+    "reject": [
+      "Simplon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+    "checked": true
+  },
+  {
+    "id": "ch-014",
+    "text": "Which Italian-speaking canton has Lugano?",
+    "answer": "Ticino",
+    "accept": [
+      "Tessin"
+    ],
+    "reject": [
+      "Graubünden"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ticino",
+    "checked": true
+  },
+  {
+    "id": "ch-015",
+    "text": "Which city is home to the Olympic movement?",
+    "answer": "Lausanne",
+    "accept": [],
+    "reject": [
+      "Geneva"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lausanne",
+    "checked": true
+  },
+  {
+    "id": "ch-016",
+    "text": "Which melted cheese pot is shared with bread?",
+    "answer": "Fondue",
+    "accept": [
+      "Cheese fondue"
+    ],
+    "reject": [
+      "Raclette"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fondue",
+    "checked": true
+  },
+  {
+    "id": "ch-017",
+    "text": "Which cheese has the famous holes?",
+    "answer": "Emmental",
+    "accept": [
+      "Emmentaler",
+      "Emmenthal",
+      "Swiss"
+    ],
+    "reject": [
+      "Gruyère"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emmental_cheese",
+    "checked": true
+  },
+  {
+    "id": "ch-018",
+    "text": "Which cheese is named after a Fribourg castle town?",
+    "answer": "Gruyère",
+    "accept": [
+      "Gruyere",
+      "Le Gruyère"
+    ],
+    "reject": [
+      "Emmental"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gruy%C3%A8re",
+    "checked": true
+  },
+  {
+    "id": "ch-019",
+    "text": "Which grated fried potato cake is a side dish?",
+    "answer": "Rösti",
+    "accept": [
+      "Rosti",
+      "Roesti"
+    ],
+    "reject": [
+      "Hash"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/R%C3%B6sti",
+    "checked": true
+  },
+  {
+    "id": "ch-020",
+    "text": "Which oat and fruit breakfast did Dr Bircher invent?",
+    "answer": "Muesli",
+    "accept": [
+      "Müesli",
+      "Birchermüesli",
+      "Bircher muesli"
+    ],
+    "reject": [
+      "Granola"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muesli",
+    "checked": true
+  },
+  {
+    "id": "ch-021",
+    "text": "Which soft drink is made from milk whey?",
+    "answer": "Rivella",
+    "accept": [],
+    "reject": [
+      "Ovomaltine"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rivella",
+    "checked": true
+  },
+  {
+    "id": "ch-022",
+    "text": "Which tennis star won 20 major titles?",
+    "answer": "Federer",
+    "accept": [
+      "Roger Federer"
+    ],
+    "reject": [
+      "Wawrinka"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roger_Federer",
+    "checked": true
+  },
+  {
+    "id": "ch-023",
+    "text": "Which Swiss man won three tennis majors?",
+    "answer": "Wawrinka",
+    "accept": [
+      "Stan Wawrinka",
+      "Stanislas Wawrinka"
+    ],
+    "reject": [
+      "Federer"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stan_Wawrinka",
+    "checked": true
+  },
+  {
+    "id": "ch-024",
+    "text": "Which Swiss sport is fought in sawdust?",
+    "answer": "Schwingen",
+    "accept": [
+      "Swiss wrestling"
+    ],
+    "reject": [
+      "Hornussen"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Schwingen",
+    "checked": true
+  },
+  {
+    "id": "ch-025",
+    "text": "Which skier won the 2022 Olympic downhill?",
+    "answer": "Beat Feuz",
+    "accept": [
+      "Feuz"
+    ],
+    "reject": [
+      "Odermatt"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Beat_Feuz",
+    "checked": true
+  },
+  {
+    "id": "ch-026",
+    "text": "Which football body has its base in Zürich?",
+    "answer": "FIFA",
+    "accept": [],
+    "reject": [
+      "UEFA"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/FIFA",
+    "checked": true
+  },
+  {
+    "id": "ch-027",
+    "text": "Which orphan girl lives in the Alps with her grandfather?",
+    "answer": "Heidi",
+    "accept": [],
+    "reject": [
+      "Clara"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Heidi",
+    "checked": true
+  },
+  {
+    "id": "ch-028",
+    "text": "Which long wooden horn sounds across valleys?",
+    "answer": "Alphorn",
+    "accept": [
+      "Alpenhorn",
+      "Alpine horn"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alphorn",
+    "checked": true
+  },
+  {
+    "id": "ch-029",
+    "text": "Which sculptor made very thin walking figures?",
+    "answer": "Giacometti",
+    "accept": [
+      "Alberto Giacometti"
+    ],
+    "reject": [
+      "Tinguely"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alberto_Giacometti",
+    "checked": true
+  },
+  {
+    "id": "ch-030",
+    "text": "Which architect made concrete modern homes famous?",
+    "answer": "Le Corbusier",
+    "accept": [
+      "Corbusier"
+    ],
+    "reject": [
+      "Botta"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Le_Corbusier",
+    "checked": true
+  },
+  {
+    "id": "ch-031",
+    "text": "Which laboratory near Geneva smashes particles?",
+    "answer": "CERN",
+    "accept": [],
+    "reject": [
+      "ETH"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/CERN",
+    "checked": true
+  },
+  {
+    "id": "ch-032",
+    "text": "Which red pocket tool does Victorinox make?",
+    "answer": "Army knife",
+    "accept": [
+      "Swiss Army knife",
+      "Knife",
+      "Penknife",
+      "Pocket knife"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swiss_Army_knife",
+    "checked": true
+  },
+  {
+    "id": "ch-033",
+    "text": "What shape is the flag?",
+    "answer": "Square",
+    "accept": [
+      "A square"
+    ],
+    "reject": [
+      "Rectangle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+    "checked": true
+  },
+  {
+    "id": "ch-034",
+    "text": "Which fourth national language is spoken in Graubünden?",
+    "answer": "Romansh",
+    "accept": [
+      "Rumantsch",
+      "Romansch"
+    ],
+    "reject": [
+      "Ladin"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Romansh_language",
+    "checked": true
+  },
+  {
+    "id": "ch-035",
+    "text": "Which humanitarian group did Henri Dunant help found?",
+    "answer": "Red Cross",
+    "accept": [
+      "The Red Cross",
+      "International Red Cross"
+    ],
+    "reject": [
+      "UN"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henry_Dunant",
+    "checked": true
+  }
+]

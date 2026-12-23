@@ -1,0 +1,39 @@
+Which country did Slovenia leave in June 1991?|Yugoslavia|Jugoslavija|Austria;Italy|hi e|Ten-Day War|Yugoslavia
+How many days did the war of independence last?|10|Ten;Ten days;10 days|7|hi m|Ten-Day War|[Tt]en
+Which 1917 First World War battle is remembered at Kobarid?|Caporetto|Battle of Caporetto;Kobarid|Verdun|hi m|Battle of Caporetto|Kobarid
+Which reformer printed the first Slovene book in 1550?|Trubar|Primož Trubar;Primoz Trubar|Prešeren|hi h|Primož Trubar|1550
+What is the capital of Slovenia?|Ljubljana||Maribor;Bratislava|pl e|Ljubljana|capital
+Which lake has an island church and a cliff castle?|Bled|Lake Bled|Bohinj|pl e|Lake Bled|island
+Which three-headed mountain is on the flag?|Triglav|Mount Triglav|Škrlatica|pl e|Triglav|flag
+Which cave is toured by an underground train?|Postojna|Postojna Cave|Škocjan|pl e|Postojna Cave|(train|railway)
+Which blind pink cave animal is the "human fish"?|Olm|Proteus;Proteus anguinus;The olm;Human fish|Eel|pl m|Olm|(human fish|cave)
+Which creature guards a famous Ljubljana bridge?|Dragon|Dragons;Zmaj|Lion|pl e|Dragon Bridge (Ljubljana)|dragon
+Which castle is built into a cave mouth?|Predjama|Predjama Castle|Bled|pl m|Predjama Castle|cave
+Which emerald river draws rafters to Bovec?|Soča|Soca;Isonzo|Sava;Drava|pl m|Soča|(Bovec|emerald|raft)
+Which seaside town with a tall bell tower was Tartini's home?|Piran||Koper;Izola|pl m|Piran|Tartini
+Which second city has the world's oldest vine?|Maribor||Celje|pl m|Maribor|vine
+Which is the largest permanent lake?|Bohinj|Lake Bohinj|Cerknica|pl h|Lake Bohinj|largest
+Which stud farm bred the white Spanish Riding School horses?|Lipica|Lipizza||pl m|Lipica, Sežana|(horse|Lipizz)
+Which stone region gave its name to cave landscapes?|Karst|Kras;The Karst||pl h|Karst Plateau|karst
+Which architect shaped Ljubljana's bridges and library?|Plečnik|Plecnik;Jože Plečnik;Joze Plecnik||pe m|Jože Plečnik|Ljubljana
+Which rolled nut cake is baked for holidays?|Potica|Povitica|Gibanica|fo e|Nut roll|potica
+Which layered cake comes from Prekmurje?|Gibanica|Prekmurska gibanica|Potica|fo m|Prekmurska gibanica|Prekmurje
+Which cream and custard square is Bled's treat?|Kremna rezina|Kremšnita;Kremsnita;Cream cake;Kremšnite;Bled cream cake;Cream slice|Potica|fo m|Cremeschnitte|Bled
+Which sausage from Carniola has a protected name?|Kranjska|Kranjska klobasa;Carniolan;Carniolan sausage;Carniolan sausage;Kranjska sausage||fo m|Carniolan sausage|protected
+Which potato-filled dumplings come from Idrija?|Žlikrofi|Zlikrofi;Idrijski žlikrofi|Štruklji|fo h|Idrijski žlikrofi|potato
+Which insects does the country keep with painted hives?|Bees|Bee;Honey bees;Carniolan bee|Ants|ev e|Carniolan honey bee|Sloven
+Which herbal cola rivalled Coke in Yugoslavia?|Cockta||Kofola|fo m|Cockta|(cola|Yugoslav)
+Which poet wrote "A Toast", now the anthem?|Prešeren|Preseren;France Prešeren;France Preseren|Cankar|cu m|France Prešeren|(Toast|anthem)
+Which philosopher sniffs and talks about ideology?|Žižek|Zizek;Slavoj Žižek;Slavoj Zizek||pe m|Slavoj Žižek|philosopher
+Which industrial band covered "Life Is Life"?|Laibach||Siddharta|cu h|Laibach|(Life Is Life|industrial)
+Which musician invented the Oberkrainer polka sound?|Slavko Avsenik|Avsenik||cu h|Slavko Avsenik|(Oberkrainer|polka)
+Which hairy sheepskin monsters chase away winter?|Kurent|Kurenti;Korant;Kurents|Krampus|ev m|Kurentovanje|(winter|Kurent)
+Which cyclist won the Tour at 21 in 2020?|Pogačar|Pogacar;Tadej Pogačar;Tadej Pogacar|Roglič|sp e|Tadej Pogačar|2020
+Which cyclist and former ski jumper won the 2023 Giro?|Roglič|Roglic;Primož Roglič;Primoz Roglic|Pogačar|sp e|Primož Roglič|2023
+Which basketball star's step-back made him famous in Dallas?|Dončić|Doncic;Luka Dončić;Luka Doncic;Luka|Dragić|sp e|Luka Dončić|Dallas
+Which goalkeeper from Škofja Loka joined Atlético Madrid in 2014?|Oblak|Jan Oblak|Handanovič|sp m|Jan Oblak|Atlético
+Which guard was MVP when Slovenia won EuroBasket 2017?|Dragić|Dragic;Goran Dragić;Goran Dragic|Dončić|sp m|Goran Dragić|2017
+Which skier won downhill gold twice in Sochi?|Tina Maze|Maze||sp m|Tina Maze|2014
+Which climber won the first Olympic sport climbing golds?|Janja Garnbret|Garnbret||sp h|Janja Garnbret|(Tokyo|2020)
+Which valley hosts ski flying on a giant hill?|Planica||Kranjska Gora|sp h|Planica|ski
+What currency came before the euro?|Tolar|Slovenian tolar|Dinar|ev h|Slovenian tolar|euro

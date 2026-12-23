@@ -1,0 +1,609 @@
+[
+  {
+    "id": "ee-001",
+    "text": "Which revolution of 1987 to 1991 was led by music?",
+    "answer": "Singing",
+    "accept": [
+      "Singing Revolution",
+      "The Singing Revolution"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Singing_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ee-002",
+    "text": "In which year did Estonia first declare independence?",
+    "answer": "1918",
+    "accept": [],
+    "reject": [
+      "1920",
+      "1991"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Estonian_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ee-003",
+    "text": "Which human chain linked the Baltic capitals in 1989?",
+    "answer": "Baltic Way",
+    "accept": [
+      "The Baltic Way",
+      "Baltic Chain"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baltic_Way",
+    "checked": true
+  },
+  {
+    "id": "ee-004",
+    "text": "Which ship sank between Tallinn and Stockholm in 1994?",
+    "answer": "Estonia",
+    "accept": [
+      "MS Estonia"
+    ],
+    "reject": [
+      "Titanic"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/MS_Estonia",
+    "checked": true
+  },
+  {
+    "id": "ee-005",
+    "text": "Which kingdom lost Estonia to Russia in 1710?",
+    "answer": "Sweden",
+    "accept": [],
+    "reject": [
+      "Denmark",
+      "Poland"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Capitulation_of_Estonia_and_Livonia",
+    "checked": true
+  },
+  {
+    "id": "ee-006",
+    "text": "What is the capital of Estonia?",
+    "answer": "Tallinn",
+    "accept": [],
+    "reject": [
+      "Tartu",
+      "Riga"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tallinn",
+    "checked": true
+  },
+  {
+    "id": "ee-007",
+    "text": "Which southern university city is the second largest?",
+    "answer": "Tartu",
+    "accept": [],
+    "reject": [
+      "Pärnu",
+      "Narva"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tartu",
+    "checked": true
+  },
+  {
+    "id": "ee-008",
+    "text": "Which is the largest island?",
+    "answer": "Saaremaa",
+    "accept": [
+      "Ösel"
+    ],
+    "reject": [
+      "Hiiumaa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saaremaa",
+    "checked": true
+  },
+  {
+    "id": "ee-009",
+    "text": "Which seaside city is the summer capital?",
+    "answer": "Pärnu",
+    "accept": [
+      "Parnu"
+    ],
+    "reject": [
+      "Haapsalu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A4rnu",
+    "checked": true
+  },
+  {
+    "id": "ee-010",
+    "text": "Which border city's castle faces a Russian fortress?",
+    "answer": "Narva",
+    "accept": [],
+    "reject": [
+      "Tartu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hermann_Castle",
+    "checked": true
+  },
+  {
+    "id": "ee-011",
+    "text": "Which country is an hour or two by ferry from Tallinn?",
+    "answer": "Finland",
+    "accept": [
+      "Suomi"
+    ],
+    "reject": [
+      "Latvia",
+      "Norway"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gulf_of_Finland",
+    "checked": true
+  },
+  {
+    "id": "ee-012",
+    "text": "Which giant lake is shared with Russia?",
+    "answer": "Peipus",
+    "accept": [
+      "Lake Peipus",
+      "Peipsi"
+    ],
+    "reject": [
+      "Võrtsjärv"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Peipus",
+    "checked": true
+  },
+  {
+    "id": "ee-013",
+    "text": "Which round cannon tower in Tallinn means \"peek in the kitchen\"?",
+    "answer": "Kiek in de Kök",
+    "accept": [
+      "Kiek in de Kok"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kiek_in_de_K%C3%B6k%2C_Tallinn",
+    "checked": true
+  },
+  {
+    "id": "ee-014",
+    "text": "What wetland do Estonians hike with bog shoes?",
+    "answer": "Bog",
+    "accept": [
+      "Bogs",
+      "Mire",
+      "Swamp",
+      "Raba"
+    ],
+    "reject": [
+      "Desert"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bog",
+    "checked": true
+  },
+  {
+    "id": "ee-015",
+    "text": "Which highest hill in the Baltics is 318 metres?",
+    "answer": "Suur Munamägi",
+    "accept": [
+      "Munamägi",
+      "Munamagi",
+      "Suur Munamagi",
+      "Egg Mountain"
+    ],
+    "reject": [
+      "Gaiziņkalns"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Suur_Munam%C3%A4gi",
+    "checked": true
+  },
+  {
+    "id": "ee-016",
+    "text": "Which island's women wear striped skirts and ride motorcycles?",
+    "answer": "Kihnu",
+    "accept": [],
+    "reject": [
+      "Muhu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kihnu",
+    "checked": true
+  },
+  {
+    "id": "ee-017",
+    "text": "Which spiced sprats are eaten on rye bread?",
+    "answer": "Kilu",
+    "accept": [
+      "Kiluvõileib",
+      "Sprats",
+      "Sprat"
+    ],
+    "reject": [
+      "Herring"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ee-018",
+    "text": "Which blood food is served at Christmas?",
+    "answer": "Black pudding",
+    "accept": [
+      "Verivorst",
+      "Blood sausage",
+      "Blood sausages"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ee-019",
+    "text": "Which flour mix of roasted grains is a treat with kefir?",
+    "answer": "Kama",
+    "accept": [],
+    "reject": [
+      "Muesli"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kama_(food)",
+    "checked": true
+  },
+  {
+    "id": "ee-020",
+    "text": "Which chocolate-covered curd bar is in every fridge?",
+    "answer": "Kohuke",
+    "accept": [
+      "Curd snack",
+      "Kohukesed"
+    ],
+    "reject": [
+      "Kama"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Curd_snack",
+    "checked": true
+  },
+  {
+    "id": "ee-021",
+    "text": "Which rum liqueur is named after the capital?",
+    "answer": "Vana Tallinn",
+    "accept": [
+      "Old Tallinn"
+    ],
+    "reject": [
+      "Black Balsam"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vana_Tallinn",
+    "checked": true
+  },
+  {
+    "id": "ee-022",
+    "text": "Which almond sweet does Tallinn claim to have invented?",
+    "answer": "Marzipan",
+    "accept": [
+      "Martsipan"
+    ],
+    "reject": [
+      "Nougat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marzipan",
+    "checked": true
+  },
+  {
+    "id": "ee-023",
+    "text": "Which dark bread is a gift to friends abroad?",
+    "answer": "Rye",
+    "accept": [
+      "Rye bread",
+      "Leib",
+      "Black bread",
+      "Rukkileib"
+    ],
+    "reject": [
+      "Sourdough"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rye_bread",
+    "checked": true
+  },
+  {
+    "id": "ee-024",
+    "text": "Which cabbage dish is cooked with pork and barley?",
+    "answer": "Mulgikapsad",
+    "accept": [
+      "Mulgi kapsad",
+      "Mulgi cabbage"
+    ],
+    "reject": [
+      "Kama"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mulgikapsad",
+    "checked": true
+  },
+  {
+    "id": "ee-025",
+    "text": "Which video-call app was built by Estonians?",
+    "answer": "Skype",
+    "accept": [],
+    "reject": [
+      "Zoom"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Skype",
+    "checked": true
+  },
+  {
+    "id": "ee-026",
+    "text": "Which ride app company was once called Taxify?",
+    "answer": "Bolt",
+    "accept": [],
+    "reject": [
+      "Uber"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bolt_(company)",
+    "checked": true
+  },
+  {
+    "id": "ee-027",
+    "text": "What can foreigners become online since 2014?",
+    "answer": "E-residents",
+    "accept": [
+      "E-resident",
+      "Residents",
+      "Digital residents",
+      "E-residency"
+    ],
+    "reject": [
+      "Citizens"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/E-Residency_of_Estonia",
+    "checked": true
+  },
+  {
+    "id": "ee-028",
+    "text": "What can Estonians do online in elections since 2005?",
+    "answer": "Vote",
+    "accept": [
+      "Voting",
+      "Voting online"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia",
+    "checked": true
+  },
+  {
+    "id": "ee-029",
+    "text": "Which money transfer firm did two Estonians found in London?",
+    "answer": "Wise",
+    "accept": [],
+    "reject": [
+      "Revolut"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wise_(company)",
+    "checked": true
+  },
+  {
+    "id": "ee-030",
+    "text": "Which giant song event fills a Tallinn arch every five years?",
+    "answer": "Song Festival",
+    "accept": [
+      "Laulupidu",
+      "Song Celebration",
+      "Estonian Song Festival"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Estonian_Song_Festival",
+    "checked": true
+  },
+  {
+    "id": "ee-031",
+    "text": "Which living composer wrote \"Spiegel im Spiegel\"?",
+    "answer": "Arvo Pärt",
+    "accept": [
+      "Pärt",
+      "Part",
+      "Arvo Part"
+    ],
+    "reject": [
+      "Tormis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arvo_P%C3%A4rt",
+    "checked": true
+  },
+  {
+    "id": "ee-032",
+    "text": "Which giant hero stars in the national epic?",
+    "answer": "Kalevipoeg",
+    "accept": [
+      "Kalevipoeg's"
+    ],
+    "reject": [
+      "Lāčplēsis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalevipoeg",
+    "checked": true
+  },
+  {
+    "id": "ee-033",
+    "text": "Who won Eurovision in 2001 with Dave Benton?",
+    "answer": "Tanel Padar",
+    "accept": [
+      "Padar"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tanel_Padar",
+    "checked": true
+  },
+  {
+    "id": "ee-034",
+    "text": "Which hay-legged helper is made from old tools?",
+    "answer": "Kratt",
+    "accept": [],
+    "reject": [
+      "Troll"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kratt",
+    "checked": true
+  },
+  {
+    "id": "ee-035",
+    "text": "Which sumo wrestler was Kaido Höövelson?",
+    "answer": "Baruto",
+    "accept": [
+      "Baruto Kaito"
+    ],
+    "reject": [
+      "Kotoōshū"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baruto_Kaito",
+    "checked": true
+  },
+  {
+    "id": "ee-036",
+    "text": "Which rally driver won the 2019 world title?",
+    "answer": "Ott Tänak",
+    "accept": [
+      "Tänak",
+      "Tanak",
+      "Ott Tanak"
+    ],
+    "reject": [
+      "Märtin"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ott_T%C3%A4nak",
+    "checked": true
+  },
+  {
+    "id": "ee-037",
+    "text": "Which discus thrower won 2008 gold and ripped his shirts?",
+    "answer": "Gerd Kanter",
+    "accept": [
+      "Kanter"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gerd_Kanter",
+    "checked": true
+  },
+  {
+    "id": "ee-038",
+    "text": "Which tennis player reached world number two in 2022?",
+    "answer": "Kontaveit",
+    "accept": [
+      "Anett Kontaveit"
+    ],
+    "reject": [
+      "Kanepi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anett_Kontaveit",
+    "checked": true
+  },
+  {
+    "id": "ee-039",
+    "text": "Which odd sport has husbands lugging partners?",
+    "answer": "Wife carrying",
+    "accept": [
+      "Wife-carrying",
+      "Estonian carry"
+    ],
+    "reject": [
+      "Arm wrestling"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wife-carrying",
+    "checked": true
+  },
+  {
+    "id": "ee-040",
+    "text": "Which swing goes all the way round?",
+    "answer": "Kiiking",
+    "accept": [],
+    "reject": [
+      "Yoga"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kiiking",
+    "checked": true
+  },
+  {
+    "id": "ee-041",
+    "text": "What are the flag's colours: blue, black and ...?",
+    "answer": "White",
+    "accept": [],
+    "reject": [
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Estonia",
+    "checked": true
+  }
+]

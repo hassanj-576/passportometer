@@ -1,0 +1,643 @@
+[
+  {
+    "id": "rs-001",
+    "text": "Which dynasty was the great rival of the Karađorđevićs?",
+    "answer": "Obrenović",
+    "accept": [
+      "Obrenovic"
+    ],
+    "reject": [
+      "Karađorđević"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Milo%C5%A1_Obrenovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-002",
+    "text": "Which 1389 battle is remembered on Vidovdan?",
+    "answer": "Kosovo",
+    "accept": [
+      "Battle of Kosovo",
+      "Kosovo Polje"
+    ],
+    "reject": [
+      "Maritsa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "rs-003",
+    "text": "Which emperor called the Mighty was crowned in 1346?",
+    "answer": "Dušan",
+    "accept": [
+      "Dusan",
+      "Stefan Dušan",
+      "Stefan Dusan",
+      "Emperor Dušan"
+    ],
+    "reject": [
+      "Lazar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stefan_Du%C5%A1an",
+    "checked": true
+  },
+  {
+    "id": "rs-004",
+    "text": "Which former federation had its capital in Belgrade?",
+    "answer": "Yugoslavia",
+    "accept": [
+      "Jugoslavija"
+    ],
+    "reject": [
+      "Czechoslovakia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yugoslavia",
+    "checked": true
+  },
+  {
+    "id": "rs-005",
+    "text": "Which saint founded the Serbian Orthodox Church?",
+    "answer": "Sava",
+    "accept": [
+      "Saint Sava",
+      "St Sava",
+      "Sveti Sava"
+    ],
+    "reject": [
+      "Nicholas"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Sava",
+    "checked": true
+  },
+  {
+    "id": "rs-006",
+    "text": "What is the capital of Serbia?",
+    "answer": "Belgrade",
+    "accept": [
+      "Beograd"
+    ],
+    "reject": [
+      "Novi Sad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belgrade",
+    "checked": true
+  },
+  {
+    "id": "rs-007",
+    "text": "What does the capital's name mean: \"White ...?\"",
+    "answer": "City",
+    "accept": [
+      "Town"
+    ],
+    "reject": [
+      "Castle",
+      "River"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belgrade",
+    "checked": true
+  },
+  {
+    "id": "rs-008",
+    "text": "Which city is home to the EXIT festival?",
+    "answer": "Novi Sad",
+    "accept": [],
+    "reject": [
+      "Niš"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Novi_Sad",
+    "checked": true
+  },
+  {
+    "id": "rs-009",
+    "text": "Which fortress overlooks Belgrade's two rivers?",
+    "answer": "Kalemegdan",
+    "accept": [
+      "Belgrade Fortress"
+    ],
+    "reject": [
+      "Petrovaradin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belgrade_Fortress",
+    "checked": true
+  },
+  {
+    "id": "rs-010",
+    "text": "Which river meets the Danube in Belgrade?",
+    "answer": "Sava",
+    "accept": [
+      "The Sava"
+    ],
+    "reject": [
+      "Drava",
+      "Morava"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belgrade",
+    "checked": true
+  },
+  {
+    "id": "rs-011",
+    "text": "Which southern city was Constantine the Great's birthplace?",
+    "answer": "Niš",
+    "accept": [
+      "Nis"
+    ],
+    "reject": [
+      "Kragujevac"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ni%C5%A1",
+    "checked": true
+  },
+  {
+    "id": "rs-012",
+    "text": "Which huge white church stands in Vračar?",
+    "answer": "Saint Sava",
+    "accept": [
+      "St Sava",
+      "Temple of Saint Sava",
+      "Church of Saint Sava",
+      "Hram Svetog Save",
+      "Sveti Sava"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Church_of_Saint_Sava",
+    "checked": true
+  },
+  {
+    "id": "rs-013",
+    "text": "Which ski mountain is the most popular?",
+    "answer": "Kopaonik",
+    "accept": [],
+    "reject": [
+      "Zlatibor"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kopaonik",
+    "checked": true
+  },
+  {
+    "id": "rs-014",
+    "text": "Which flat northern province has its own government?",
+    "answer": "Vojvodina",
+    "accept": [],
+    "reject": [
+      "Šumadija"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vojvodina",
+    "checked": true
+  },
+  {
+    "id": "rs-015",
+    "text": "Which gorge on the Danube is called the Iron ...?",
+    "answer": "Gates",
+    "accept": [
+      "Gate",
+      "Iron Gates",
+      "Iron Gate",
+      "Đerdap"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iron_Gates",
+    "checked": true
+  },
+  {
+    "id": "rs-016",
+    "text": "Which grilled meat patty is named for its size?",
+    "answer": "Pljeskavica",
+    "accept": [],
+    "reject": [
+      "Ćevapi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pljeskavica",
+    "checked": true
+  },
+  {
+    "id": "rs-017",
+    "text": "Which plum brandy is the national drink?",
+    "answer": "Šljivovica",
+    "accept": [
+      "Slivovitz",
+      "Sljivovica",
+      "Rakija",
+      "Rakia"
+    ],
+    "reject": [
+      "Vinjak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Slivovitz",
+    "checked": true
+  },
+  {
+    "id": "rs-018",
+    "text": "Which red pepper spread is made every autumn?",
+    "answer": "Ajvar",
+    "accept": [],
+    "reject": [
+      "Kajmak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ajvar",
+    "checked": true
+  },
+  {
+    "id": "rs-019",
+    "text": "Which rich dairy spread is like clotted cream?",
+    "answer": "Kajmak",
+    "accept": [
+      "Kaymak"
+    ],
+    "reject": [
+      "Ajvar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaymak",
+    "checked": true
+  },
+  {
+    "id": "rs-020",
+    "text": "Which filled filo pastry is breakfast with yogurt?",
+    "answer": "Burek",
+    "accept": [
+      "Börek"
+    ],
+    "reject": [
+      "Gibanica"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+    "checked": true
+  },
+  {
+    "id": "rs-021",
+    "text": "Which rolled breaded cutlet is \"a maiden's dream\"?",
+    "answer": "Karađorđeva",
+    "accept": [
+      "Karađorđe's steak",
+      "Karađorđeva šnicla",
+      "Karadjordjeva",
+      "Karadordeva"
+    ],
+    "reject": [
+      "Pljeskavica"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kara%C4%91or%C4%91eva_%C5%A1nicla",
+    "checked": true
+  },
+  {
+    "id": "rs-022",
+    "text": "Which layered egg and cheese pie is a classic?",
+    "answer": "Gibanica",
+    "accept": [],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gibanica",
+    "checked": true
+  },
+  {
+    "id": "rs-023",
+    "text": "Which fruit is the country famous for exporting frozen?",
+    "answer": "Raspberries",
+    "accept": [
+      "Raspberry",
+      "Maline",
+      "Malina"
+    ],
+    "reject": [
+      "Plums"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Raspberry",
+    "checked": true
+  },
+  {
+    "id": "rs-024",
+    "text": "Which peanut puff snack is a national obsession?",
+    "answer": "Smoki",
+    "accept": [],
+    "reject": [
+      "Čipi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Smoki",
+    "checked": true
+  },
+  {
+    "id": "rs-025",
+    "text": "Which town holds a wild trumpet festival?",
+    "answer": "Guča",
+    "accept": [
+      "Guca"
+    ],
+    "reject": [
+      "Novi Sad"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gu%C4%8Da_Trumpet_Festival",
+    "checked": true
+  },
+  {
+    "id": "rs-026",
+    "text": "Which novelist of \"The Bridge on the Drina\" won a Nobel?",
+    "answer": "Ivo Andrić",
+    "accept": [
+      "Andrić",
+      "Andric",
+      "Ivo Andric"
+    ],
+    "reject": [
+      "Pekić"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ivo_Andri%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-027",
+    "text": "Which director made \"Underground\"?",
+    "answer": "Kusturica",
+    "accept": [
+      "Emir Kusturica"
+    ],
+    "reject": [
+      "Dragojević"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emir_Kusturica",
+    "checked": true
+  },
+  {
+    "id": "rs-028",
+    "text": "Who won Eurovision in 2007 with \"Molitva\"?",
+    "answer": "Šerifović",
+    "accept": [
+      "Serifovic",
+      "Marija Šerifović",
+      "Marija Serifovic",
+      "Marija"
+    ],
+    "reject": [
+      "Konstrakta"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marija_%C5%A0erifovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-029",
+    "text": "Which performance artist made \"The Artist Is Present\"?",
+    "answer": "Abramović",
+    "accept": [
+      "Abramovic",
+      "Marina Abramović",
+      "Marina Abramovic"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-030",
+    "text": "Which word for blood-drinkers did Serbian give the world?",
+    "answer": "Vampire",
+    "accept": [
+      "Vampir",
+      "Vampires"
+    ],
+    "reject": [
+      "Werewolf"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vampire",
+    "checked": true
+  },
+  {
+    "id": "rs-031",
+    "text": "Which inventor is honoured by a Belgrade museum and airport?",
+    "answer": "Tesla",
+    "accept": [
+      "Nikola Tesla"
+    ],
+    "reject": [
+      "Pupin"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belgrade_Nikola_Tesla_Airport",
+    "checked": true
+  },
+  {
+    "id": "rs-032",
+    "text": "Which tennis player has won 24 majors?",
+    "answer": "Djokovic",
+    "accept": [
+      "Novak Djokovic",
+      "Đoković",
+      "Novak",
+      "Novak Đoković"
+    ],
+    "reject": [
+      "Tipsarević"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+    "checked": true
+  },
+  {
+    "id": "rs-033",
+    "text": "Which woman won the 2008 French Open?",
+    "answer": "Ivanovic",
+    "accept": [
+      "Ana Ivanovic",
+      "Ivanović",
+      "Ana Ivanović"
+    ],
+    "reject": [
+      "Janković"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ana_Ivanovic",
+    "checked": true
+  },
+  {
+    "id": "rs-034",
+    "text": "Which Denver centre won several NBA MVP awards?",
+    "answer": "Jokić",
+    "accept": [
+      "Jokic",
+      "Nikola Jokić",
+      "Nikola Jokic"
+    ],
+    "reject": [
+      "Divac"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-035",
+    "text": "Which club won the 1991 European Cup?",
+    "answer": "Red Star",
+    "accept": [
+      "Red Star Belgrade",
+      "Crvena zvezda"
+    ],
+    "reject": [
+      "Partizan"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1991_European_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "rs-036",
+    "text": "Which black and white club is Red Star's great rival?",
+    "answer": "Partizan",
+    "accept": [
+      "Partizan Belgrade"
+    ],
+    "reject": [
+      "Vojvodina"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/FK_Partizan",
+    "checked": true
+  },
+  {
+    "id": "rs-037",
+    "text": "Which centre-back scored flying headers for Manchester United?",
+    "answer": "Vidić",
+    "accept": [
+      "Vidic",
+      "Nemanja Vidić",
+      "Nemanja Vidic"
+    ],
+    "reject": [
+      "Ivanović"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nemanja_Vidi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-038",
+    "text": "Which pool sport won Olympic gold in Paris?",
+    "answer": "Water polo",
+    "accept": [
+      "Vaterpolo",
+      "Waterpolo"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Serbia_men's_national_water_polo_team",
+    "checked": true
+  },
+  {
+    "id": "rs-039",
+    "text": "Which woman long jumper won bronze in Rio 2016?",
+    "answer": "Španović",
+    "accept": [
+      "Spanovic",
+      "Ivana Španović",
+      "Ivana Spanovic",
+      "Ivana Vuleta",
+      "Vuleta"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ivana_%C5%A0panovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "rs-040",
+    "text": "Which family patron saint's day is celebrated?",
+    "answer": "Slava",
+    "accept": [
+      "Krsna slava",
+      "Krsna Slava"
+    ],
+    "reject": [
+      "Vidovdan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Slava_(tradition)",
+    "checked": true
+  },
+  {
+    "id": "rs-041",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Serbian dinar",
+      "RSD"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dinar",
+    "checked": true
+  }
+]

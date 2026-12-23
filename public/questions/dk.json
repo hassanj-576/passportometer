@@ -1,0 +1,557 @@
+[
+  {
+    "id": "dk-001",
+    "text": "Which Viking king gave his name to a wireless technology?",
+    "answer": "Bluetooth",
+    "accept": [
+      "Harald Bluetooth",
+      "Harald"
+    ],
+    "reject": [
+      "Gorm"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+    "checked": true
+  },
+  {
+    "id": "dk-002",
+    "text": "Which king ruled Denmark, England and Norway around 1028?",
+    "answer": "Canute",
+    "accept": [
+      "Cnut",
+      "Knud",
+      "Cnut the Great",
+      "Knud den Store"
+    ],
+    "reject": [
+      "Harald"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cnut",
+    "checked": true
+  },
+  {
+    "id": "dk-003",
+    "text": "Which union joined Denmark, Norway and Sweden from 1397?",
+    "answer": "Kalmar",
+    "accept": [
+      "Kalmar Union",
+      "The Kalmar Union"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kalmar_Union",
+    "checked": true
+  },
+  {
+    "id": "dk-004",
+    "text": "Which queen gave up the throne in January 2024?",
+    "answer": "Margrethe II",
+    "accept": [
+      "Margrethe",
+      "Queen Margrethe",
+      "Margaret"
+    ],
+    "reject": [
+      "Mary"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Margrethe_II",
+    "checked": true
+  },
+  {
+    "id": "dk-005",
+    "text": "Where are the carved stones of Gorm the Old?",
+    "answer": "Jelling",
+    "accept": [],
+    "reject": [
+      "Roskilde"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jelling_stones",
+    "checked": true
+  },
+  {
+    "id": "dk-006",
+    "text": "What is the capital of Denmark?",
+    "answer": "Copenhagen",
+    "accept": [
+      "København",
+      "Kobenhavn"
+    ],
+    "reject": [
+      "Aarhus"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Copenhagen",
+    "checked": true
+  },
+  {
+    "id": "dk-007",
+    "text": "Which small bronze sea girl sits in the harbour?",
+    "answer": "Little Mermaid",
+    "accept": [
+      "The Little Mermaid",
+      "Mermaid",
+      "Den lille Havfrue"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)",
+    "checked": true
+  },
+  {
+    "id": "dk-008",
+    "text": "Which old amusement park is in central Copenhagen?",
+    "answer": "Tivoli",
+    "accept": [
+      "Tivoli Gardens"
+    ],
+    "reject": [
+      "Bakken"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tivoli_Gardens",
+    "checked": true
+  },
+  {
+    "id": "dk-009",
+    "text": "Which castle is Hamlet's home?",
+    "answer": "Kronborg",
+    "accept": [
+      "Elsinore",
+      "Helsingør"
+    ],
+    "reject": [
+      "Rosenborg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kronborg",
+    "checked": true
+  },
+  {
+    "id": "dk-010",
+    "text": "Which city's art museum has a rainbow walkway on its roof?",
+    "answer": "Aarhus",
+    "accept": [
+      "Århus"
+    ],
+    "reject": [
+      "Odense"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/ARoS_Aarhus_Kunstmuseum",
+    "checked": true
+  },
+  {
+    "id": "dk-011",
+    "text": "Which colourful canal street was once a sailors' quarter?",
+    "answer": "Nyhavn",
+    "accept": [],
+    "reject": [
+      "Strøget"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nyhavn",
+    "checked": true
+  },
+  {
+    "id": "dk-012",
+    "text": "What is the peninsula attached to Germany?",
+    "answer": "Jutland",
+    "accept": [
+      "Jylland"
+    ],
+    "reject": [
+      "Zealand",
+      "Funen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jutland",
+    "checked": true
+  },
+  {
+    "id": "dk-013",
+    "text": "Which self-declared free town is in Copenhagen?",
+    "answer": "Christiania",
+    "accept": [
+      "Freetown Christiania"
+    ],
+    "reject": [
+      "Nyhavn"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freetown_Christiania",
+    "checked": true
+  },
+  {
+    "id": "dk-014",
+    "text": "Which sandy northern tip has two seas meeting?",
+    "answer": "Skagen",
+    "accept": [
+      "Grenen"
+    ],
+    "reject": [
+      "Esbjerg"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Grenen",
+    "checked": true
+  },
+  {
+    "id": "dk-015",
+    "text": "Which Baltic island has round churches?",
+    "answer": "Bornholm",
+    "accept": [],
+    "reject": [
+      "Funen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bornholm",
+    "checked": true
+  },
+  {
+    "id": "dk-016",
+    "text": "Which vast island is part of the kingdom, near Canada?",
+    "answer": "Greenland",
+    "accept": [
+      "Grønland"
+    ],
+    "reject": [
+      "Iceland"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greenland",
+    "checked": true
+  },
+  {
+    "id": "dk-017",
+    "text": "Which open rye sandwich has many toppings?",
+    "answer": "Smørrebrød",
+    "accept": [
+      "Smorrebrod"
+    ],
+    "reject": [
+      "Smörgåsbord"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d",
+    "checked": true
+  },
+  {
+    "id": "dk-018",
+    "text": "What do the Danes call a \"Danish\" pastry?",
+    "answer": "Wienerbrød",
+    "accept": [
+      "Wienerbrod",
+      "Vienna bread"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Danish_pastry",
+    "checked": true
+  },
+  {
+    "id": "dk-019",
+    "text": "Which crispy pork with parsley sauce is the national dish?",
+    "answer": "Stegt flæsk",
+    "accept": [
+      "Stegt flaesk",
+      "Flæsk",
+      "Pork belly"
+    ],
+    "reject": [
+      "Frikadeller"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stegt_fl%C3%A6sk",
+    "checked": true
+  },
+  {
+    "id": "dk-020",
+    "text": "Which red sausage snack is sold from street wagons?",
+    "answer": "Hot dog",
+    "accept": [
+      "Pølse",
+      "Polse",
+      "Hotdog",
+      "Røde pølser",
+      "Sausage"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C3%B8lsevogn",
+    "checked": true
+  },
+  {
+    "id": "dk-021",
+    "text": "Which Copenhagen restaurant was named world's best five times?",
+    "answer": "Noma",
+    "accept": [],
+    "reject": [
+      "Geranium"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Noma_(restaurant)",
+    "checked": true
+  },
+  {
+    "id": "dk-022",
+    "text": "Which beer calls itself probably the best?",
+    "answer": "Carlsberg",
+    "accept": [],
+    "reject": [
+      "Tuborg"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carlsberg_Group",
+    "checked": true
+  },
+  {
+    "id": "dk-023",
+    "text": "Which toy bricks come from Billund?",
+    "answer": "Lego",
+    "accept": [
+      "Legos"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lego",
+    "checked": true
+  },
+  {
+    "id": "dk-024",
+    "text": "Who wrote \"The Ugly Duckling\"?",
+    "answer": "Andersen",
+    "accept": [
+      "Hans Christian Andersen",
+      "H. C. Andersen",
+      "HC Andersen"
+    ],
+    "reject": [
+      "Grimm"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen",
+    "checked": true
+  },
+  {
+    "id": "dk-025",
+    "text": "Which band sang \"Barbie Girl\"?",
+    "answer": "Aqua",
+    "accept": [],
+    "reject": [
+      "Ace of Base"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aqua_(band)",
+    "checked": true
+  },
+  {
+    "id": "dk-026",
+    "text": "Which TV drama follows Birgitte Nyborg into power?",
+    "answer": "Borgen",
+    "accept": [],
+    "reject": [
+      "The Killing"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Borgen_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "dk-027",
+    "text": "Who wrote \"Out of Africa\"?",
+    "answer": "Karen Blixen",
+    "accept": [
+      "Blixen",
+      "Isak Dinesen"
+    ],
+    "reject": [
+      "Andersen"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karen_Blixen",
+    "checked": true
+  },
+  {
+    "id": "dk-028",
+    "text": "Which actor played Bond villain Le Chiffre?",
+    "answer": "Mads Mikkelsen",
+    "accept": [
+      "Mikkelsen"
+    ],
+    "reject": [
+      "Coster-Waldau"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mads_Mikkelsen",
+    "checked": true
+  },
+  {
+    "id": "dk-029",
+    "text": "Which director made \"Dancer in the Dark\"?",
+    "answer": "Von Trier",
+    "accept": [
+      "Lars von Trier",
+      "Trier"
+    ],
+    "reject": [
+      "Vinterberg"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lars_von_Trier",
+    "checked": true
+  },
+  {
+    "id": "dk-030",
+    "text": "Which physicist drew an atom with orbiting electrons?",
+    "answer": "Niels Bohr",
+    "accept": [
+      "Bohr"
+    ],
+    "reject": [
+      "Tycho Brahe"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Niels_Bohr",
+    "checked": true
+  },
+  {
+    "id": "dk-031",
+    "text": "Which astronomer wore a metal nose?",
+    "answer": "Tycho Brahe",
+    "accept": [
+      "Brahe"
+    ],
+    "reject": [
+      "Rømer"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+    "checked": true
+  },
+  {
+    "id": "dk-032",
+    "text": "Which tournament did Denmark win as late entrants in 1992?",
+    "answer": "Euro",
+    "accept": [
+      "Euro 92",
+      "European Championship",
+      "Euros",
+      "Euro 1992"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1992",
+    "checked": true
+  },
+  {
+    "id": "dk-033",
+    "text": "Which goalkeeper won the treble with Manchester United?",
+    "answer": "Schmeichel",
+    "accept": [
+      "Peter Schmeichel"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peter_Schmeichel",
+    "checked": true
+  },
+  {
+    "id": "dk-034",
+    "text": "Which cyclist won the 2022 and 2023 Tours de France?",
+    "answer": "Vingegaard",
+    "accept": [
+      "Jonas Vingegaard"
+    ],
+    "reject": [
+      "Riis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jonas_Vingegaard",
+    "checked": true
+  },
+  {
+    "id": "dk-035",
+    "text": "Which indoor team sport did the men win at Paris 2024?",
+    "answer": "Handball",
+    "accept": [
+      "Håndbold"
+    ],
+    "reject": [
+      "Volleyball"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Denmark_men's_national_handball_team",
+    "checked": true
+  },
+  {
+    "id": "dk-036",
+    "text": "What cosy feeling do Danes sell to the world?",
+    "answer": "Hygge",
+    "accept": [],
+    "reject": [
+      "Lagom"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hygge",
+    "checked": true
+  },
+  {
+    "id": "dk-037",
+    "text": "What currency is used?",
+    "answer": "Krone",
+    "accept": [
+      "Danish krone",
+      "Kroner",
+      "DKK"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Danish_krone",
+    "checked": true
+  }
+]

@@ -1,0 +1,625 @@
+[
+  {
+    "id": "is-001",
+    "text": "Which people settled Iceland around the year 874?",
+    "answer": "Vikings",
+    "accept": [
+      "Norse",
+      "Norsemen",
+      "Norwegians",
+      "Viking"
+    ],
+    "reject": [
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Settlement_of_Iceland",
+    "checked": true
+  },
+  {
+    "id": "is-002",
+    "text": "Which open-air parliament began in 930?",
+    "answer": "Althing",
+    "accept": [
+      "Alþingi",
+      "Althingi",
+      "Thingvellir"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Althing",
+    "checked": true
+  },
+  {
+    "id": "is-003",
+    "text": "Which country did Iceland leave in 1944?",
+    "answer": "Denmark",
+    "accept": [
+      "Danmark"
+    ],
+    "reject": [
+      "Norway"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1944_Icelandic_constitutional_referendum",
+    "checked": true
+  },
+  {
+    "id": "is-004",
+    "text": "What did Iceland and Britain fight \"wars\" over?",
+    "answer": "Cod",
+    "accept": [
+      "Fish",
+      "Fishing",
+      "The cod"
+    ],
+    "reject": [
+      "Whales"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cod_Wars",
+    "checked": true
+  },
+  {
+    "id": "is-005",
+    "text": "Who became the world's first elected woman president in 1980?",
+    "answer": "Vigdís",
+    "accept": [
+      "Vigdis",
+      "Vigdís Finnbogadóttir",
+      "Vigdis Finnbogadottir",
+      "Finnbogadóttir"
+    ],
+    "reject": [
+      "Jóhanna"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vigd%C3%ADs_Finnbogad%C3%B3ttir",
+    "checked": true
+  },
+  {
+    "id": "is-006",
+    "text": "Which two leaders met in Reykjavík in 1986: Gorbachev and ...?",
+    "answer": "Reagan",
+    "accept": [
+      "Ronald Reagan"
+    ],
+    "reject": [
+      "Bush",
+      "Thatcher"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Summit",
+    "checked": true
+  },
+  {
+    "id": "is-007",
+    "text": "What is the capital of Iceland?",
+    "answer": "Reykjavík",
+    "accept": [
+      "Reykjavik"
+    ],
+    "reject": [
+      "Akureyri"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "checked": true
+  },
+  {
+    "id": "is-008",
+    "text": "Which milky blue hot pool is near the airport?",
+    "answer": "Blue Lagoon",
+    "accept": [
+      "The Blue Lagoon",
+      "Bláa lónið"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa)",
+    "checked": true
+  },
+  {
+    "id": "is-009",
+    "text": "Which volcano stopped European flights in 2010?",
+    "answer": "Eyjafjalla",
+    "accept": [
+      "Eyjafjallajökull",
+      "Eyjafjallajokull"
+    ],
+    "reject": [
+      "Hekla",
+      "Katla"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull",
+    "checked": true
+  },
+  {
+    "id": "is-010",
+    "text": "Which spouting hot spring gave us an English word?",
+    "answer": "Geysir",
+    "accept": [
+      "Great Geysir",
+      "Geyser"
+    ],
+    "reject": [
+      "Strokkur"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Geysir",
+    "checked": true
+  },
+  {
+    "id": "is-011",
+    "text": "Which \"golden\" waterfall is on the Golden Circle?",
+    "answer": "Gullfoss",
+    "accept": [],
+    "reject": [
+      "Skógafoss"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gullfoss",
+    "checked": true
+  },
+  {
+    "id": "is-012",
+    "text": "Which is Europe's largest glacier by volume?",
+    "answer": "Vatnajökull",
+    "accept": [
+      "Vatnajokull"
+    ],
+    "reject": [
+      "Langjökull"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+    "checked": true
+  },
+  {
+    "id": "is-013",
+    "text": "Which northern town is the \"capital of the north\"?",
+    "answer": "Akureyri",
+    "accept": [],
+    "reject": [
+      "Húsavík"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akureyri",
+    "checked": true
+  },
+  {
+    "id": "is-014",
+    "text": "Which rocket-like church towers over Reykjavík?",
+    "answer": "Hallgrímskirkja",
+    "accept": [
+      "Hallgrimskirkja"
+    ],
+    "reject": [
+      "Harpa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+    "checked": true
+  },
+  {
+    "id": "is-015",
+    "text": "Which glacier lagoon is full of floating ice?",
+    "answer": "Jökulsárlón",
+    "accept": [
+      "Jokulsarlon"
+    ],
+    "reject": [
+      "Mývatn"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/J%C3%B6kuls%C3%A1rl%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "is-016",
+    "text": "Which volcanic island was born in 1963?",
+    "answer": "Surtsey",
+    "accept": [],
+    "reject": [
+      "Heimaey"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Surtsey",
+    "checked": true
+  },
+  {
+    "id": "is-017",
+    "text": "Which arrow-shaped mountain is on the Snæfellsnes coast?",
+    "answer": "Kirkjufell",
+    "accept": [],
+    "reject": [
+      "Esja"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kirkjufell",
+    "checked": true
+  },
+  {
+    "id": "is-018",
+    "text": "Which whale-watching town is in the north?",
+    "answer": "Húsavík",
+    "accept": [
+      "Husavik"
+    ],
+    "reject": [
+      "Akureyri"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/H%C3%BAsav%C3%ADk",
+    "checked": true
+  },
+  {
+    "id": "is-019",
+    "text": "Which peninsula town was evacuated for eruptions in 2023?",
+    "answer": "Grindavík",
+    "accept": [
+      "Grindavik"
+    ],
+    "reject": [
+      "Keflavík"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Grindav%C3%ADk",
+    "checked": true
+  },
+  {
+    "id": "is-020",
+    "text": "Which thick dairy food looks like yogurt?",
+    "answer": "Skyr",
+    "accept": [],
+    "reject": [
+      "Kefir"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Skyr",
+    "checked": true
+  },
+  {
+    "id": "is-021",
+    "text": "Which rotten-smelling fish dish is a dare?",
+    "answer": "Hákarl",
+    "accept": [
+      "Hakarl",
+      "Fermented shark",
+      "Shark"
+    ],
+    "reject": [
+      "Skate"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/H%C3%A1karl",
+    "checked": true
+  },
+  {
+    "id": "is-022",
+    "text": "Which hot dog stand did Bill Clinton visit?",
+    "answer": "Bæjarins Beztu",
+    "accept": [
+      "Baejarins Beztu",
+      "Bæjarins",
+      "Bæjarins Beztu Pylsur"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A6jarins_Beztu_Pylsur",
+    "checked": true
+  },
+  {
+    "id": "is-023",
+    "text": "What animal's meat is in most hot dogs and soups?",
+    "answer": "Lamb",
+    "accept": [
+      "Sheep",
+      "Mutton"
+    ],
+    "reject": [
+      "Beef"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Icelandic_cuisine",
+    "checked": true
+  },
+  {
+    "id": "is-024",
+    "text": "Which spirit is called \"Black Death\"?",
+    "answer": "Brennivín",
+    "accept": [
+      "Brennivin"
+    ],
+    "reject": [
+      "Aquavit"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brenniv%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "is-025",
+    "text": "Which bread is baked in hot springs ground?",
+    "answer": "Rúgbrauð",
+    "accept": [
+      "Rugbraud",
+      "Rye bread",
+      "Rye",
+      "Hverabrauð",
+      "Lava bread"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C3%BAgbrau%C3%B0",
+    "checked": true
+  },
+  {
+    "id": "is-026",
+    "text": "Which singer wore a swan dress to the Oscars?",
+    "answer": "Björk",
+    "accept": [
+      "Bjork"
+    ],
+    "reject": [
+      "Emilíana Torrini"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bj%C3%B6rk",
+    "checked": true
+  },
+  {
+    "id": "is-027",
+    "text": "Which band sings in a made-up language?",
+    "answer": "Sigur Rós",
+    "accept": [
+      "Sigur Ros"
+    ],
+    "reject": [
+      "Of Monsters and Men"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sigur_R%C3%B3s",
+    "checked": true
+  },
+  {
+    "id": "is-028",
+    "text": "Which band made \"Little Talks\"?",
+    "answer": "OMAM",
+    "accept": [
+      "Of Monsters and Men"
+    ],
+    "reject": [
+      "Sigur Rós"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Of_Monsters_and_Men",
+    "checked": true
+  },
+  {
+    "id": "is-029",
+    "text": "What medieval tales tell of families and feuds?",
+    "answer": "Sagas",
+    "accept": [
+      "Saga",
+      "The Sagas"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sagas_of_Icelanders",
+    "checked": true
+  },
+  {
+    "id": "is-030",
+    "text": "Which novelist won the 1955 Nobel Prize?",
+    "answer": "Halldór Laxness",
+    "accept": [
+      "Laxness",
+      "Halldor Laxness"
+    ],
+    "reject": [
+      "Arnaldur"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Halld%C3%B3r_Laxness",
+    "checked": true
+  },
+  {
+    "id": "is-031",
+    "text": "Which \"hidden\" beings live in rocks?",
+    "answer": "Elves",
+    "accept": [
+      "Elf",
+      "Hidden people",
+      "Huldufólk",
+      "Huldufolk"
+    ],
+    "reject": [
+      "Trolls"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hulduf%C3%B3lk",
+    "checked": true
+  },
+  {
+    "id": "is-032",
+    "text": "How many Yule Lads visit before Christmas?",
+    "answer": "13",
+    "accept": [
+      "Thirteen"
+    ],
+    "reject": [
+      "12"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Icelandic_Christmas_folklore",
+    "checked": true
+  },
+  {
+    "id": "is-033",
+    "text": "What do people give each other on Christmas Eve to read?",
+    "answer": "Books",
+    "accept": [
+      "Book"
+    ],
+    "reject": [
+      "Cards"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood",
+    "checked": true
+  },
+  {
+    "id": "is-034",
+    "text": "What do most Icelanders have instead of a family surname?",
+    "answer": "Patronymic",
+    "accept": [
+      "Patronym",
+      "Father's name",
+      "Patronymics",
+      "Their father's name"
+    ],
+    "reject": [
+      "Nickname"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Icelandic_name",
+    "checked": true
+  },
+  {
+    "id": "is-035",
+    "text": "Which clap did football fans make famous in 2016?",
+    "answer": "Viking",
+    "accept": [
+      "Viking clap",
+      "Thunder clap",
+      "Thunderclap",
+      "Viking Thunder Clap",
+      "Huh"
+    ],
+    "reject": [
+      "Mexican wave"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Viking_Thunder_Clap",
+    "checked": true
+  },
+  {
+    "id": "is-036",
+    "text": "Which team did Iceland beat at Euro 2016 to reach quarter-finals?",
+    "answer": "England",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage",
+    "checked": true
+  },
+  {
+    "id": "is-037",
+    "text": "Which striker played for Chelsea and Barcelona?",
+    "answer": "Guðjohnsen",
+    "accept": [
+      "Gudjohnsen",
+      "Eiður Guðjohnsen",
+      "Eidur Gudjohnsen"
+    ],
+    "reject": [
+      "Sigurðsson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ei%C3%B0ur_Gu%C3%B0johnsen",
+    "checked": true
+  },
+  {
+    "id": "is-038",
+    "text": "Which strongman played the Mountain on TV?",
+    "answer": "Björnsson",
+    "accept": [
+      "Hafþór Björnsson",
+      "Hafthor Bjornsson",
+      "Bjornsson",
+      "Thor Bjornsson",
+      "Hafþór Júlíus Björnsson"
+    ],
+    "reject": [
+      "Jón Páll"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Haf%C3%BE%C3%B3r_J%C3%BAl%C3%ADus_Bj%C3%B6rnsson",
+    "checked": true
+  },
+  {
+    "id": "is-039",
+    "text": "Which team sport brought Olympic silver in 2008?",
+    "answer": "Handball",
+    "accept": [
+      "Handbolti"
+    ],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iceland_men's_national_handball_team",
+    "checked": true
+  },
+  {
+    "id": "is-040",
+    "text": "What small sturdy animal has a special gait, the tölt?",
+    "answer": "Horse",
+    "accept": [
+      "Icelandic horse",
+      "Pony"
+    ],
+    "reject": [
+      "Sheep",
+      "Reindeer"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Icelandic_horse",
+    "checked": true
+  }
+]

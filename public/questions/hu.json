@@ -1,0 +1,659 @@
+[
+  {
+    "id": "hu-001",
+    "text": "Which 1956 event was put down by Soviet tanks?",
+    "answer": "Uprising",
+    "accept": [
+      "Revolution",
+      "Hungarian Revolution",
+      "Hungarian Uprising",
+      "1956 revolution",
+      "The Revolution"
+    ],
+    "reject": [
+      "Velvet Revolution"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
+    "checked": true
+  },
+  {
+    "id": "hu-002",
+    "text": "Which first king is honoured on 20 August?",
+    "answer": "Stephen",
+    "accept": [
+      "Saint Stephen",
+      "St Stephen",
+      "Stephen I",
+      "István",
+      "Szent István",
+      "Istvan"
+    ],
+    "reject": [
+      "Matthias"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary",
+    "checked": true
+  },
+  {
+    "id": "hu-003",
+    "text": "Which king called Corvinus had a great library?",
+    "answer": "Matthias",
+    "accept": [
+      "Mátyás",
+      "Matyas",
+      "Matthias Corvinus"
+    ],
+    "reject": [
+      "Stephen"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Matthias_Corvinus",
+    "checked": true
+  },
+  {
+    "id": "hu-004",
+    "text": "Which chieftain led the Magyars into the Carpathian Basin?",
+    "answer": "Árpád",
+    "accept": [
+      "Arpad"
+    ],
+    "reject": [
+      "Attila"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%81rp%C3%A1d",
+    "checked": true
+  },
+  {
+    "id": "hu-005",
+    "text": "Which empire joined Hungary with Austria until 1918?",
+    "answer": "Austria-Hungary",
+    "accept": [
+      "Austro-Hungarian",
+      "Austro Hungarian"
+    ],
+    "reject": [
+      "Ottoman"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Austria-Hungary",
+    "checked": true
+  },
+  {
+    "id": "hu-006",
+    "text": "What is the capital of Hungary?",
+    "answer": "Budapest",
+    "accept": [],
+    "reject": [
+      "Debrecen",
+      "Bucharest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Budapest",
+    "checked": true
+  },
+  {
+    "id": "hu-007",
+    "text": "Which river separates Buda and Pest?",
+    "answer": "Danube",
+    "accept": [
+      "Duna",
+      "The Danube"
+    ],
+    "reject": [
+      "Tisza"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Budapest",
+    "checked": true
+  },
+  {
+    "id": "hu-008",
+    "text": "Which bridge with stone lions opened in 1849?",
+    "answer": "Chain Bridge",
+    "accept": [
+      "Széchenyi",
+      "Szechenyi",
+      "Széchenyi Chain Bridge",
+      "Lánchíd",
+      "Lanchid",
+      "Chain"
+    ],
+    "reject": [
+      "Margaret Bridge"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_Chain_Bridge",
+    "checked": true
+  },
+  {
+    "id": "hu-009",
+    "text": "Which is Central Europe's largest lake?",
+    "answer": "Balaton",
+    "accept": [
+      "Lake Balaton"
+    ],
+    "reject": [
+      "Velence",
+      "Neusiedl"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Balaton",
+    "checked": true
+  },
+  {
+    "id": "hu-010",
+    "text": "Which great plain has horsemen and grey cattle?",
+    "answer": "Hortobágy",
+    "accept": [
+      "Hortobagy",
+      "Puszta",
+      "The Puszta"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hortob%C3%A1gy_National_Park",
+    "checked": true
+  },
+  {
+    "id": "hu-011",
+    "text": "Which hot-water places is Budapest famous for?",
+    "answer": "Baths",
+    "accept": [
+      "Thermal baths",
+      "Spas",
+      "Spa",
+      "Bath",
+      "Thermal bath"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_thermal_bath",
+    "checked": true
+  },
+  {
+    "id": "hu-012",
+    "text": "Which big eastern city is home to a great yellow church?",
+    "answer": "Debrecen",
+    "accept": [],
+    "reject": [
+      "Szeged",
+      "Miskolc"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Reformed_Great_Church_of_Debrecen",
+    "checked": true
+  },
+  {
+    "id": "hu-013",
+    "text": "Which bars grew up in old crumbling courtyards?",
+    "answer": "Ruin bars",
+    "accept": [
+      "Ruin pubs",
+      "Ruin bar",
+      "Ruin pub",
+      "Romkocsma"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ruin_bar",
+    "checked": true
+  },
+  {
+    "id": "hu-014",
+    "text": "Which paprika beef soup is cooked in a kettle?",
+    "answer": "Goulash",
+    "accept": [
+      "Gulyás",
+      "Gulyas"
+    ],
+    "reject": [
+      "Pörkölt"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Goulash",
+    "checked": true
+  },
+  {
+    "id": "hu-015",
+    "text": "Which red spice is a national symbol?",
+    "answer": "Paprika",
+    "accept": [
+      "Pirospaprika"
+    ],
+    "reject": [
+      "Saffron"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paprika",
+    "checked": true
+  },
+  {
+    "id": "hu-016",
+    "text": "Which deep-fried dough has sour cream and cheese?",
+    "answer": "Lángos",
+    "accept": [
+      "Langos"
+    ],
+    "reject": [
+      "Kürtőskalács"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A1ngos",
+    "checked": true
+  },
+  {
+    "id": "hu-017",
+    "text": "Which sweet spiral cake is baked over coals?",
+    "answer": "Chimney cake",
+    "accept": [
+      "Kürtőskalács",
+      "Kurtoskalacs",
+      "Chimney"
+    ],
+    "reject": [
+      "Lángos"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/K%C3%BCrt%C5%91skal%C3%A1cs",
+    "checked": true
+  },
+  {
+    "id": "hu-018",
+    "text": "Which sweet white wine is made from botrytis grapes?",
+    "answer": "Tokaji",
+    "accept": [
+      "Tokaj",
+      "Tokay",
+      "Tokaji Aszú"
+    ],
+    "reject": [
+      "Bull's Blood"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tokaji",
+    "checked": true
+  },
+  {
+    "id": "hu-019",
+    "text": "Which red wine of Eger is named after an animal?",
+    "answer": "Bull's Blood",
+    "accept": [
+      "Bikavér",
+      "Egri Bikavér",
+      "Bikaver",
+      "Bulls Blood"
+    ],
+    "reject": [
+      "Tokaji"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Egri_Bikav%C3%A9r",
+    "checked": true
+  },
+  {
+    "id": "hu-020",
+    "text": "Which fruit brandy is drunk before dinner?",
+    "answer": "Pálinka",
+    "accept": [
+      "Palinka"
+    ],
+    "reject": [
+      "Unicum"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A1linka",
+    "checked": true
+  },
+  {
+    "id": "hu-021",
+    "text": "Which bitter black liqueur comes in a round bottle?",
+    "answer": "Unicum",
+    "accept": [
+      "Zwack Unicum"
+    ],
+    "reject": [
+      "Pálinka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Unicum",
+    "checked": true
+  },
+  {
+    "id": "hu-022",
+    "text": "Which layered cake has a hard caramel top?",
+    "answer": "Dobos",
+    "accept": [
+      "Dobos torte",
+      "Dobos torta",
+      "Dobos cake"
+    ],
+    "reject": [
+      "Esterházy"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dobos_torte",
+    "checked": true
+  },
+  {
+    "id": "hu-023",
+    "text": "Which chicken stew comes with nokedli?",
+    "answer": "Paprikash",
+    "accept": [
+      "Chicken paprikash",
+      "Paprikás csirke",
+      "Csirkepaprikás",
+      "Paprikás"
+    ],
+    "reject": [
+      "Goulash"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chicken_paprikash",
+    "checked": true
+  },
+  {
+    "id": "hu-024",
+    "text": "Which fisherman's soup is red with paprika?",
+    "answer": "Halászlé",
+    "accept": [
+      "Halaszle",
+      "Fisherman's soup"
+    ],
+    "reject": [
+      "Gulyás"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fisherman's_soup",
+    "checked": true
+  },
+  {
+    "id": "hu-025",
+    "text": "Which twisting colour cube did a professor invent?",
+    "answer": "Rubik's Cube",
+    "accept": [
+      "Rubik",
+      "Rubiks Cube",
+      "Rubik's",
+      "Rubik Cube",
+      "Rubiks"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+    "checked": true
+  },
+  {
+    "id": "hu-026",
+    "text": "Which piano star wrote \"Hungarian Rhapsodies\"?",
+    "answer": "Liszt",
+    "accept": [
+      "Franz Liszt",
+      "Ferenc Liszt"
+    ],
+    "reject": [
+      "Bartók",
+      "Kodály"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Franz_Liszt",
+    "checked": true
+  },
+  {
+    "id": "hu-027",
+    "text": "Which composer collected folk songs with Kodály?",
+    "answer": "Bartók",
+    "accept": [
+      "Bartok",
+      "Béla Bartók",
+      "Bela Bartok"
+    ],
+    "reject": [
+      "Liszt"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k",
+    "checked": true
+  },
+  {
+    "id": "hu-028",
+    "text": "Which poet wrote \"National Song\" in 1848?",
+    "answer": "Petőfi",
+    "accept": [
+      "Petofi",
+      "Sándor Petőfi",
+      "Sandor Petofi"
+    ],
+    "reject": [
+      "Ady"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Pet%C5%91fi",
+    "checked": true
+  },
+  {
+    "id": "hu-029",
+    "text": "Which 2015 film about Auschwitz won an Oscar?",
+    "answer": "Son of Saul",
+    "accept": [
+      "Saul fia"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Son_of_Saul",
+    "checked": true
+  },
+  {
+    "id": "hu-030",
+    "text": "Which escape artist was born in Budapest?",
+    "answer": "Houdini",
+    "accept": [
+      "Harry Houdini"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harry_Houdini",
+    "checked": true
+  },
+  {
+    "id": "hu-031",
+    "text": "Which biochemist's work led to mRNA vaccines?",
+    "answer": "Karikó",
+    "accept": [
+      "Kariko",
+      "Katalin Karikó",
+      "Katalin Kariko"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "hu-032",
+    "text": "Which everyday pen is named after its inventor?",
+    "answer": "Biro",
+    "accept": [
+      "Bíró",
+      "László Bíró",
+      "Laszlo Biro",
+      "Ballpoint"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%ADr%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "hu-033",
+    "text": "Which striker of the 1950s is named on a FIFA award?",
+    "answer": "Puskás",
+    "accept": [
+      "Puskas",
+      "Ferenc Puskás",
+      "Ferenc Puskas"
+    ],
+    "reject": [
+      "Kocsis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+    "checked": true
+  },
+  {
+    "id": "hu-034",
+    "text": "Which team were humbled 6–3 at Wembley in 1953?",
+    "answer": "England",
+    "accept": [],
+    "reject": [
+      "Scotland",
+      "Germany"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Match_of_the_Century_(1953_England_v_Hungary_football_match)",
+    "checked": true
+  },
+  {
+    "id": "hu-035",
+    "text": "Which F1 circuit is near Budapest?",
+    "answer": "Hungaroring",
+    "accept": [
+      "The Hungaroring"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hungaroring",
+    "checked": true
+  },
+  {
+    "id": "hu-036",
+    "text": "Which swimmer is the Iron Lady?",
+    "answer": "Katinka Hosszú",
+    "accept": [
+      "Hosszú",
+      "Hosszu",
+      "Katinka Hosszu"
+    ],
+    "reject": [
+      "Egerszegi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katinka_Hossz%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "hu-037",
+    "text": "Which pool sport has brought nine Olympic golds?",
+    "answer": "Water polo",
+    "accept": [
+      "Vízilabda",
+      "Waterpolo"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hungary_men's_national_water_polo_team",
+    "checked": true
+  },
+  {
+    "id": "hu-038",
+    "text": "Which family of chess sisters includes Judit?",
+    "answer": "Polgár",
+    "accept": [
+      "Polgar",
+      "The Polgárs",
+      "Polgar sisters"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r",
+    "checked": true
+  },
+  {
+    "id": "hu-039",
+    "text": "What currency is used?",
+    "answer": "Forint",
+    "accept": [
+      "Hungarian forint",
+      "HUF"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hungarian_forint",
+    "checked": true
+  },
+  {
+    "id": "hu-040",
+    "text": "What comes first when Hungarians write their names?",
+    "answer": "Surname",
+    "accept": [
+      "Family name",
+      "Last name",
+      "The surname"
+    ],
+    "reject": [
+      "First name"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hungarian_name",
+    "checked": true
+  },
+  {
+    "id": "hu-041",
+    "text": "What are the flag's three colours: red, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Hungary",
+    "checked": true
+  }
+]

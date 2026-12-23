@@ -1,0 +1,556 @@
+[
+  {
+    "id": "no-001",
+    "text": "Which day in May is Constitution Day?",
+    "answer": "17 May",
+    "accept": [
+      "May 17",
+      "17",
+      "17th May",
+      "Syttende mai"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Constitution_Day_(Norway)",
+    "checked": true
+  },
+  {
+    "id": "no-002",
+    "text": "Which explorer reached the South Pole first?",
+    "answer": "Amundsen",
+    "accept": [
+      "Roald Amundsen"
+    ],
+    "reject": [
+      "Nansen",
+      "Scott"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "checked": true
+  },
+  {
+    "id": "no-003",
+    "text": "Which Viking reached North America around the year 1000?",
+    "answer": "Leif Erikson",
+    "accept": [
+      "Leif Eriksson",
+      "Leif Ericson",
+      "Leiv Eiriksson"
+    ],
+    "reject": [
+      "Erik the Red"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leif_Erikson",
+    "checked": true
+  },
+  {
+    "id": "no-004",
+    "text": "Which country did Norway leave a union with in 1905?",
+    "answer": "Sweden",
+    "accept": [
+      "Sverige"
+    ],
+    "reject": [
+      "Denmark"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden",
+    "checked": true
+  },
+  {
+    "id": "no-005",
+    "text": "Which patron king died at Stiklestad in 1030?",
+    "answer": "Olaf",
+    "accept": [
+      "Olav",
+      "Saint Olav",
+      "Olaf II",
+      "St Olaf",
+      "Olav Haraldsson"
+    ],
+    "reject": [
+      "Harald"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olaf_Haraldsson",
+    "checked": true
+  },
+  {
+    "id": "no-006",
+    "text": "What is the capital of Norway?",
+    "answer": "Oslo",
+    "accept": [],
+    "reject": [
+      "Bergen"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oslo",
+    "checked": true
+  },
+  {
+    "id": "no-007",
+    "text": "What are the steep sea inlets called?",
+    "answer": "Fjords",
+    "accept": [
+      "Fjord",
+      "Fiords"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fjord",
+    "checked": true
+  },
+  {
+    "id": "no-008",
+    "text": "Which rainy city has the wooden Bryggen wharf?",
+    "answer": "Bergen",
+    "accept": [],
+    "reject": [
+      "Trondheim"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bryggen",
+    "checked": true
+  },
+  {
+    "id": "no-009",
+    "text": "Which flat cliff hangs 604 metres over Lysefjord?",
+    "answer": "Preikestolen",
+    "accept": [
+      "Pulpit Rock"
+    ],
+    "reject": [
+      "Trolltunga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Preikestolen",
+    "checked": true
+  },
+  {
+    "id": "no-010",
+    "text": "Which rock sticks out like a troll's tongue?",
+    "answer": "Trolltunga",
+    "accept": [],
+    "reject": [
+      "Preikestolen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trolltunga",
+    "checked": true
+  },
+  {
+    "id": "no-011",
+    "text": "Which Arctic islands are famous for red cabins and cod?",
+    "answer": "Lofoten",
+    "accept": [
+      "Lofoten Islands"
+    ],
+    "reject": [
+      "Svalbard"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lofoten",
+    "checked": true
+  },
+  {
+    "id": "no-012",
+    "text": "Which Arctic archipelago has polar bears and a seed vault?",
+    "answer": "Svalbard",
+    "accept": [
+      "Spitsbergen"
+    ],
+    "reject": [
+      "Lofoten"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Svalbard",
+    "checked": true
+  },
+  {
+    "id": "no-013",
+    "text": "Which is the highest mountain?",
+    "answer": "Galdhøpiggen",
+    "accept": [
+      "Galdhopiggen"
+    ],
+    "reject": [
+      "Glittertind"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Galdh%C3%B8piggen",
+    "checked": true
+  },
+  {
+    "id": "no-014",
+    "text": "Which Arctic city has a cathedral like stacked ice?",
+    "answer": "Tromsø",
+    "accept": [
+      "Tromso"
+    ],
+    "reject": [
+      "Bodø"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arctic_Cathedral",
+    "checked": true
+  },
+  {
+    "id": "no-015",
+    "text": "Which cathedral city was the Viking capital?",
+    "answer": "Trondheim",
+    "accept": [
+      "Nidaros"
+    ],
+    "reject": [
+      "Bergen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Trondheim",
+    "checked": true
+  },
+  {
+    "id": "no-016",
+    "text": "Which brown cheese tastes of caramel?",
+    "answer": "Brunost",
+    "accept": [
+      "Geitost",
+      "Gjetost",
+      "Brown cheese"
+    ],
+    "reject": [
+      "Jarlsberg"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunost",
+    "checked": true
+  },
+  {
+    "id": "no-017",
+    "text": "Which lamb and cabbage stew is the national dish?",
+    "answer": "Fårikål",
+    "accept": [
+      "Farikal"
+    ],
+    "reject": [
+      "Lapskaus"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l",
+    "checked": true
+  },
+  {
+    "id": "no-018",
+    "text": "Which dried cod is soaked in lye?",
+    "answer": "Lutefisk",
+    "accept": [
+      "Lutfisk"
+    ],
+    "reject": [
+      "Rakfisk"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lutefisk",
+    "checked": true
+  },
+  {
+    "id": "no-019",
+    "text": "Which potato flatbread is rolled up?",
+    "answer": "Lefse",
+    "accept": [],
+    "reject": [
+      "Flatbrød"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lefse",
+    "checked": true
+  },
+  {
+    "id": "no-020",
+    "text": "Which chocolate wafer bar goes on ski trips?",
+    "answer": "Kvikk Lunsj",
+    "accept": [],
+    "reject": [
+      "Freia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kvikk_Lunsj",
+    "checked": true
+  },
+  {
+    "id": "no-021",
+    "text": "Which fish did Norway sell to Japan for sushi?",
+    "answer": "Salmon",
+    "accept": [
+      "Laks"
+    ],
+    "reject": [
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salmon_as_food",
+    "checked": true
+  },
+  {
+    "id": "no-022",
+    "text": "Who painted \"The Scream\"?",
+    "answer": "Munch",
+    "accept": [
+      "Edvard Munch"
+    ],
+    "reject": [
+      "Dahl"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Scream",
+    "checked": true
+  },
+  {
+    "id": "no-023",
+    "text": "Who composed \"In the Hall of the Mountain King\"?",
+    "answer": "Grieg",
+    "accept": [
+      "Edvard Grieg"
+    ],
+    "reject": [
+      "Sibelius"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edvard_Grieg",
+    "checked": true
+  },
+  {
+    "id": "no-024",
+    "text": "Who wrote \"A Doll's House\"?",
+    "answer": "Ibsen",
+    "accept": [
+      "Henrik Ibsen"
+    ],
+    "reject": [
+      "Bjørnson",
+      "Hamsun"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henrik_Ibsen",
+    "checked": true
+  },
+  {
+    "id": "no-025",
+    "text": "Which band made \"Take On Me\"?",
+    "answer": "A-ha",
+    "accept": [
+      "Aha",
+      "a ha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/A-ha",
+    "checked": true
+  },
+  {
+    "id": "no-026",
+    "text": "Which web series about Oslo teens became a world hit?",
+    "answer": "Skam",
+    "accept": [
+      "Shame"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Skam_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "no-027",
+    "text": "Which giant ugly creatures turn to stone in sunlight?",
+    "answer": "Trolls",
+    "accept": [
+      "Troll"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Troll",
+    "checked": true
+  },
+  {
+    "id": "no-028",
+    "text": "Which fiddler won Eurovision 2009 with \"Fairytale\"?",
+    "answer": "Alexander Rybak",
+    "accept": [
+      "Rybak"
+    ],
+    "reject": [
+      "Secret Garden"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Rybak",
+    "checked": true
+  },
+  {
+    "id": "no-029",
+    "text": "Who sailed the Kon-Tiki across the Pacific?",
+    "answer": "Thor Heyerdahl",
+    "accept": [
+      "Heyerdahl"
+    ],
+    "reject": [
+      "Amundsen"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thor_Heyerdahl",
+    "checked": true
+  },
+  {
+    "id": "no-030",
+    "text": "Which striker scored 36 league goals in his first City season?",
+    "answer": "Haaland",
+    "accept": [
+      "Erling Haaland",
+      "Erling Braut Haaland"
+    ],
+    "reject": [
+      "Ødegaard"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
+    "checked": true
+  },
+  {
+    "id": "no-031",
+    "text": "Which playmaker joined Arsenal from Real Madrid in 2021?",
+    "answer": "Ødegaard",
+    "accept": [
+      "Odegaard",
+      "Martin Ødegaard",
+      "Martin Odegaard"
+    ],
+    "reject": [
+      "Haaland"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Martin_%C3%98degaard",
+    "checked": true
+  },
+  {
+    "id": "no-032",
+    "text": "Which chess champion refused to defend his world title?",
+    "answer": "Magnus Carlsen",
+    "accept": [
+      "Carlsen",
+      "Magnus"
+    ],
+    "reject": [
+      "Caruana"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Magnus_Carlsen",
+    "checked": true
+  },
+  {
+    "id": "no-033",
+    "text": "Which cross-country skier has won the most Winter Olympic golds?",
+    "answer": "Klæbo",
+    "accept": [
+      "Klaebo",
+      "Johannes Høsflot Klæbo",
+      "Johannes Klæbo"
+    ],
+    "reject": [
+      "Northug"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+    "checked": true
+  },
+  {
+    "id": "no-034",
+    "text": "Which runner won the 400m hurdles in Tokyo?",
+    "answer": "Warholm",
+    "accept": [
+      "Karsten Warholm"
+    ],
+    "reject": [
+      "Ingebrigtsen"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karsten_Warholm",
+    "checked": true
+  },
+  {
+    "id": "no-035",
+    "text": "Which town hosted the 1994 Winter Olympics?",
+    "answer": "Lillehammer",
+    "accept": [],
+    "reject": [
+      "Oslo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1994_Winter_Olympics",
+    "checked": true
+  },
+  {
+    "id": "no-036",
+    "text": "Which knitted-dress costume is worn on the national day?",
+    "answer": "Bunad",
+    "accept": [],
+    "reject": [
+      "Dirndl"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bunad",
+    "checked": true
+  },
+  {
+    "id": "no-037",
+    "text": "What currency is used?",
+    "answer": "Krone",
+    "accept": [
+      "Norwegian krone",
+      "Kroner",
+      "NOK"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Norwegian_krone",
+    "checked": true
+  }
+]

@@ -1,0 +1,592 @@
+[
+  {
+    "id": "lt-001",
+    "text": "Which country did Lithuania form a commonwealth with?",
+    "answer": "Poland",
+    "accept": [
+      "Polska"
+    ],
+    "reject": [
+      "Latvia",
+      "Sweden"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth",
+    "checked": true
+  },
+  {
+    "id": "lt-002",
+    "text": "Which grand duke ruled from the Baltic to the Black Sea?",
+    "answer": "Vytautas",
+    "accept": [
+      "Vytautas the Great",
+      "Witold"
+    ],
+    "reject": [
+      "Gediminas",
+      "Mindaugas"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vytautas_the_Great",
+    "checked": true
+  },
+  {
+    "id": "lt-003",
+    "text": "Who was the only crowned king of Lithuania?",
+    "answer": "Mindaugas",
+    "accept": [
+      "King Mindaugas"
+    ],
+    "reject": [
+      "Vytautas"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mindaugas",
+    "checked": true
+  },
+  {
+    "id": "lt-004",
+    "text": "Which grand duke dreamed of an iron wolf?",
+    "answer": "Gediminas",
+    "accept": [],
+    "reject": [
+      "Vytautas"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iron_Wolf_(character)",
+    "checked": true
+  },
+  {
+    "id": "lt-005",
+    "text": "Which battle of 1410 is called Žalgiris?",
+    "answer": "Grunwald",
+    "accept": [
+      "Tannenberg",
+      "Žalgiris",
+      "Battle of Grunwald"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+    "checked": true
+  },
+  {
+    "id": "lt-006",
+    "text": "What human line crossed three countries in 1989?",
+    "answer": "Baltic Way",
+    "accept": [
+      "The Baltic Way",
+      "Baltic Chain"
+    ],
+    "reject": [
+      "Berlin Wall"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baltic_Way",
+    "checked": true
+  },
+  {
+    "id": "lt-007",
+    "text": "In which year did Lithuania declare independence from the USSR?",
+    "answer": "1990",
+    "accept": [],
+    "reject": [
+      "1991",
+      "1989"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Act_of_the_Re-Establishment_of_the_State_of_Lithuania",
+    "checked": true
+  },
+  {
+    "id": "lt-008",
+    "text": "What is the capital of Lithuania?",
+    "answer": "Vilnius",
+    "accept": [],
+    "reject": [
+      "Kaunas",
+      "Riga"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vilnius",
+    "checked": true
+  },
+  {
+    "id": "lt-009",
+    "text": "Which second city was the capital between the wars?",
+    "answer": "Kaunas",
+    "accept": [],
+    "reject": [
+      "Klaipėda"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kaunas",
+    "checked": true
+  },
+  {
+    "id": "lt-010",
+    "text": "Which red-brick castle stands on an island in a lake?",
+    "answer": "Trakai",
+    "accept": [
+      "Trakai Island Castle",
+      "Trakai Castle"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
+    "checked": true
+  },
+  {
+    "id": "lt-011",
+    "text": "Which hill is covered with thousands of crosses?",
+    "answer": "Hill of Crosses",
+    "accept": [
+      "Kryžių kalnas",
+      "Kryziu kalnas"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hill_of_Crosses",
+    "checked": true
+  },
+  {
+    "id": "lt-012",
+    "text": "Which long sand spit is shared with Russia?",
+    "answer": "Curonian Spit",
+    "accept": [
+      "Curonian",
+      "Neringa",
+      "Kuršių nerija"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Curonian_Spit",
+    "checked": true
+  },
+  {
+    "id": "lt-013",
+    "text": "Which port is the gateway to the sea?",
+    "answer": "Klaipėda",
+    "accept": [
+      "Klaipeda"
+    ],
+    "reject": [
+      "Palanga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da",
+    "checked": true
+  },
+  {
+    "id": "lt-014",
+    "text": "Which arty Vilnius district declared itself a republic?",
+    "answer": "Užupis",
+    "accept": [
+      "Uzupis"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/U%C5%BEupis",
+    "checked": true
+  },
+  {
+    "id": "lt-015",
+    "text": "Which tower on a hill is the capital's symbol?",
+    "answer": "Gediminas",
+    "accept": [
+      "Gediminas Tower",
+      "Gediminas' Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gediminas's_Tower",
+    "checked": true
+  },
+  {
+    "id": "lt-016",
+    "text": "Which beach resort has an amber museum?",
+    "answer": "Palanga",
+    "accept": [],
+    "reject": [
+      "Nida"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palanga_Amber_Museum",
+    "checked": true
+  },
+  {
+    "id": "lt-017",
+    "text": "Which spa town sits on the Nemunas in the south?",
+    "answer": "Druskininkai",
+    "accept": [],
+    "reject": [
+      "Birštonas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Druskininkai",
+    "checked": true
+  },
+  {
+    "id": "lt-018",
+    "text": "Which potato dumplings are named after airships?",
+    "answer": "Cepelinai",
+    "accept": [
+      "Zeppelins",
+      "Cepelinas",
+      "Didžkukuliai"
+    ],
+    "reject": [
+      "Kibinai"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cepelinai",
+    "checked": true
+  },
+  {
+    "id": "lt-019",
+    "text": "Which cold pink soup is made from beetroot?",
+    "answer": "Šaltibarščiai",
+    "accept": [
+      "Saltibarsciai",
+      "Pink soup",
+      "Cold beet soup",
+      "Beetroot soup",
+      "Cold borscht"
+    ],
+    "reject": [
+      "Žurek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Borscht",
+    "checked": true
+  },
+  {
+    "id": "lt-020",
+    "text": "Which meat pasties come from the Karaim people?",
+    "answer": "Kibinai",
+    "accept": [
+      "Kybyn",
+      "Kibinas"
+    ],
+    "reject": [
+      "Cepelinai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kibinai",
+    "checked": true
+  },
+  {
+    "id": "lt-021",
+    "text": "Which spiky tree-shaped cake is baked on a spit?",
+    "answer": "Šakotis",
+    "accept": [
+      "Sakotis",
+      "Tree cake",
+      "Baumkuchen"
+    ],
+    "reject": [
+      "Tinginys"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C5%A0akotis",
+    "checked": true
+  },
+  {
+    "id": "lt-022",
+    "text": "Which chocolate biscuit \"lazy\" dessert needs no baking?",
+    "answer": "Tinginys",
+    "accept": [],
+    "reject": [
+      "Šakotis"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tinginys",
+    "checked": true
+  },
+  {
+    "id": "lt-023",
+    "text": "Which fermented bread drink cools summer days?",
+    "answer": "Gira",
+    "accept": [
+      "Kvass",
+      "Kvas"
+    ],
+    "reject": [
+      "Midus"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kvass",
+    "checked": true
+  },
+  {
+    "id": "lt-024",
+    "text": "Which honey drink is an old Baltic speciality?",
+    "answer": "Mead",
+    "accept": [
+      "Midus"
+    ],
+    "reject": [
+      "Gira"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mead",
+    "checked": true
+  },
+  {
+    "id": "lt-025",
+    "text": "Which fossil resin is called Baltic gold?",
+    "answer": "Amber",
+    "accept": [
+      "Gintaras"
+    ],
+    "reject": [
+      "Pearl"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baltic_amber",
+    "checked": true
+  },
+  {
+    "id": "lt-026",
+    "text": "Which ball sport is called the second religion?",
+    "answer": "Basketball",
+    "accept": [
+      "Krepšinis"
+    ],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Basketball_in_Lithuania",
+    "checked": true
+  },
+  {
+    "id": "lt-027",
+    "text": "Which giant centre of the 1980s joined Portland in 1995?",
+    "answer": "Sabonis",
+    "accept": [
+      "Arvydas Sabonis"
+    ],
+    "reject": [
+      "Marčiulionis",
+      "Domantas Sabonis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arvydas_Sabonis",
+    "checked": true
+  },
+  {
+    "id": "lt-028",
+    "text": "Which Kaunas basketball club wears green and white?",
+    "answer": "Žalgiris",
+    "accept": [
+      "Zalgiris",
+      "BC Žalgiris"
+    ],
+    "reject": [
+      "Rytas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/BC_%C5%BDalgiris",
+    "checked": true
+  },
+  {
+    "id": "lt-029",
+    "text": "Which Golden State guard led the team in 1992?",
+    "answer": "Marčiulionis",
+    "accept": [
+      "Marciulionis",
+      "Šarūnas Marčiulionis",
+      "Sarunas Marciulionis"
+    ],
+    "reject": [
+      "Sabonis"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C5%A0ar%C5%ABnas_Mar%C4%8Diulionis",
+    "checked": true
+  },
+  {
+    "id": "lt-030",
+    "text": "Which rock band paid for tie-dye bronze-medal shirts in 1992?",
+    "answer": "Grateful Dead",
+    "accept": [
+      "The Grateful Dead"
+    ],
+    "reject": [
+      "Metallica"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lithuania_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "lt-031",
+    "text": "Which teenager won 100m breaststroke gold in 2012?",
+    "answer": "Meilutytė",
+    "accept": [
+      "Meilutyte",
+      "Rūta Meilutytė",
+      "Ruta Meilutyte"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C5%ABta_Meilutyt%C4%97",
+    "checked": true
+  },
+  {
+    "id": "lt-032",
+    "text": "Which discus thrower won gold in 2000 and 2004?",
+    "answer": "Alekna",
+    "accept": [
+      "Virgilijus Alekna",
+      "Mykolas Alekna"
+    ],
+    "reject": [
+      "Ubartas"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Virgilijus_Alekna",
+    "checked": true
+  },
+  {
+    "id": "lt-033",
+    "text": "Which strongman won World's Strongest Man four times?",
+    "answer": "Savickas",
+    "accept": [
+      "Žydrūnas Savickas",
+      "Zydrunas Savickas",
+      "Big Z"
+    ],
+    "reject": [
+      "Pudzianowski"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C5%BDydr%C5%ABnas_Savickas",
+    "checked": true
+  },
+  {
+    "id": "lt-034",
+    "text": "Which cannibal doctor in films was born in Lithuania?",
+    "answer": "Hannibal Lecter",
+    "accept": [
+      "Hannibal",
+      "Lecter"
+    ],
+    "reject": [
+      "Dracula"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hannibal_Lecter",
+    "checked": true
+  },
+  {
+    "id": "lt-035",
+    "text": "Which painter and composer made dreamlike star pictures?",
+    "answer": "Čiurlionis",
+    "accept": [
+      "Ciurlionis",
+      "M. K. Čiurlionis",
+      "Mikalojus Konstantinas Čiurlionis"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mikalojus_Konstantinas_%C4%8Ciurlionis",
+    "checked": true
+  },
+  {
+    "id": "lt-036",
+    "text": "Which singing festival gathers thousands of voices?",
+    "answer": "Song Festival",
+    "accept": [
+      "Dainų šventė",
+      "Song and Dance",
+      "Song celebration",
+      "Song Celebration"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lithuanian_Song_and_Dance_Festival",
+    "checked": true
+  },
+  {
+    "id": "lt-037",
+    "text": "Which nest-building bird is the national bird?",
+    "answer": "White stork",
+    "accept": [
+      "Stork",
+      "Gandras"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/White_stork",
+    "checked": true
+  },
+  {
+    "id": "lt-038",
+    "text": "What three colours are on the flag: yellow, green and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lithuania",
+    "checked": true
+  },
+  {
+    "id": "lt-039",
+    "text": "What is the Lithuanian word for \"thank you\"?",
+    "answer": "Ačiū",
+    "accept": [
+      "Aciu"
+    ],
+    "reject": [
+      "Labas"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lithuanian_language",
+    "checked": true
+  }
+]

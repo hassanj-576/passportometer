@@ -1,0 +1,37 @@
+Which country did Finland gain independence from in 1917?|Russia|Russian Empire|Sweden;Germany|hi e|Finnish Declaration of Independence|1917
+Which 1939 war was fought in the snow against the Soviets?|Winter War|The Winter War;Talvisota|Continuation War|hi e|Winter War|1939
+Which marshal led the army and became president?|Mannerheim|Carl Gustaf Mannerheim;Gustaf Mannerheim|Kekkonen|hi m|Carl Gustaf Emil Mannerheim|President
+Which president served over 25 years until 1982?|Kekkonen|Urho Kekkonen|Mannerheim;Koivisto|hi h|Urho Kekkonen|1982
+What is the capital of Finland?|Helsinki|Helsingfors|Tampere;Turku|pl e|Helsinki|capital
+Which northern region is Santa's home?|Lapland|Lappi|Karelia|pl e|Lapland (Finland)|Santa
+Which Arctic city has Santa Claus Village?|Rovaniemi||Oulu|pl m|Rovaniemi|Santa Claus
+Which former capital has a medieval castle?|Turku|Åbo;Abo|Tampere|pl m|Turku|(castle|Castle)
+Which sea fortress guards Helsinki?|Suomenlinna|Sveaborg|Olavinlinna|pl m|Suomenlinna|fortress
+Which church in Helsinki is cut into rock?|Temppeliaukio|Rock Church;Temppeliaukio Church;Temppeliaukion kirkko|Uspenski|pl h|Temppeliaukio Church|rock
+Which largest lake has its own ringed seals?|Saimaa|Lake Saimaa|Päijänne|pl m|Saimaa|seal
+Which Swedish-speaking islands govern themselves?|Åland|Aland;Åland Islands;Ahvenanmaa|Gotland|pl m|Åland|Swedish
+Which industrial city is the sauna capital?|Tampere|Tammerfors|Turku|pl h|Tampere|[Ss]auna
+Which castle in Savonlinna hosts an opera festival?|Olavinlinna|St. Olaf's Castle|Suomenlinna|pl h|Olavinlinna|[Oo]pera
+Which hot steam room is in most homes?|Sauna|A sauna||ev e|Finnish sauna|(steam|home)
+What Finnish word means grit and guts?|Sisu||Perkele|ev e|Sisu|(determination|grit)
+Which phone maker came from a riverside paper mill?|Nokia||Ericsson|ev e|Nokia|(paper|pulp) mill
+What currency came before the euro?|Markka|Finnish markka;Mark;Marks|Krona|ev m|Finnish markka|euro
+Which spring party on 1 May has white caps?|Vappu|May Day|Juhannus|ev h|Walpurgis Night|Vappu
+Which rice-filled rye pastry comes from Karelia?|Karelian pasty|Karjalanpiirakka;Karelian pie;Karelian pies;Piirakka|Kalakukko|fo m|Karelian pasty|rye
+Which black salty sweet scares foreigners?|Salmiakki|Salty liquorice;Salmiak;Liquorice||fo e|Salty liquorice|[Ss]almiak
+Which fish pie is baked inside bread in Kuopio?|Kalakukko||Karjalanpiirakka|fo h|Kalakukko|(Kuopio|Savo)
+Which squeaky cheese is eaten with cloudberries?|Leipäjuusto|Leipajuusto;Bread cheese;Juustoleipä;Squeaky cheese||fo h|Leipäjuusto|(squeak|cloudberr)
+Which milk chocolate comes in blue wrapping?|Fazer|Fazer Blue;Karl Fazer;Fazerin Sininen|Marabou|fo m|Fazer|chocolate
+Which meat from the north is eaten with mash?|Reindeer|Poro;Sautéed reindeer;Poronkäristys|Moose|fo m|Sautéed reindeer|reindeer
+Which round white hippo-like family lives in a valley?|Moomins|Moomin;The Moomins;Muumit||cu e|Moomins|(hippo|valley)
+Who created the Moomins?|Tove Jansson|Jansson|Astrid Lindgren|cu m|Tove Jansson|Moomin
+Which composer wrote "Finlandia"?|Sibelius|Jean Sibelius|Grieg|cu m|Jean Sibelius|Finlandia
+Which monster band won Eurovision in 2006?|Lordi||HIM|cu e|Lordi|2006
+What is the national epic called?|Kalevala|The Kalevala|Edda|cu m|Kalevala|epic
+Which slingshot mobile game comes from Espoo?|Angry Birds|Angry bird||cu m|Rovio Entertainment|Angry Birds
+Which symphonic metal band sings "Nemo"?|Nightwish||HIM;Apocalyptica|cu h|Nightwish|Nemo
+Which F1 champion was called the Iceman?|Räikkönen|Raikkonen;Kimi Räikkönen;Kimi Raikkonen;Kimi|Häkkinen|sp e|Kimi Räikkönen|Iceman
+Which F1 driver won titles in 1998 and 1999?|Häkkinen|Hakkinen;Mika Häkkinen;Mika Hakkinen|Räikkönen|sp m|Mika Häkkinen|1999
+In which team sport did Finland win Olympic gold in 2022?|Ice hockey|Hockey;Jääkiekko|Football|sp m|Finland men's national ice hockey team|2022
+Which runner won nine Olympic golds in the 1920s?|Paavo Nurmi|Nurmi|Lasse Virén|sp h|Paavo Nurmi|nine
+Which midfielder won the Champions League with Ajax?|Litmanen|Jari Litmanen|Hyypiä|sp h|Jari Litmanen|Ajax

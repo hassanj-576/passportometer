@@ -1,0 +1,41 @@
+Which revolution of 1987 to 1991 was led by music?|Singing|Singing Revolution;The Singing Revolution||hi e|Singing Revolution|Estonia
+In which year did Estonia first declare independence?|1918||1920;1991|hi m|Estonian Declaration of Independence|1918
+Which human chain linked the Baltic capitals in 1989?|Baltic Way|The Baltic Way;Baltic Chain||hi m|Baltic Way|1989
+Which ship sank between Tallinn and Stockholm in 1994?|Estonia|MS Estonia|Titanic|hi m|MS Estonia|1994
+Which kingdom lost Estonia to Russia in 1710?|Sweden||Denmark;Poland|hi h|Capitulation of Estonia and Livonia|Swed
+What is the capital of Estonia?|Tallinn||Tartu;Riga|pl e|Tallinn|capital
+Which southern university city is the second largest?|Tartu||Pärnu;Narva|pl e|Tartu|second
+Which is the largest island?|Saaremaa|Ösel|Hiiumaa|pl m|Saaremaa|largest
+Which seaside city is the summer capital?|Pärnu|Parnu|Haapsalu|pl m|Pärnu|summer capital
+Which border city's castle faces a Russian fortress?|Narva||Tartu|pl m|Hermann Castle|Narva
+Which country is an hour or two by ferry from Tallinn?|Finland|Suomi|Latvia;Norway|pl e|Gulf of Finland|Tallinn
+Which giant lake is shared with Russia?|Peipus|Lake Peipus;Peipsi|Võrtsjärv|pl h|Lake Peipus|Russia
+Which round cannon tower in Tallinn means "peek in the kitchen"?|Kiek in de Kök|Kiek in de Kok||pl h|Kiek in de Kök, Tallinn|(kitchen|peep)
+What wetland do Estonians hike with bog shoes?|Bog|Bogs;Mire;Swamp;Raba|Desert|pl m|Bog|Estonia
+Which highest hill in the Baltics is 318 metres?|Suur Munamägi|Munamägi;Munamagi;Suur Munamagi;Egg Mountain|Gaiziņkalns|pl h|Suur Munamägi|318
+Which island's women wear striped skirts and ride motorcycles?|Kihnu||Muhu|pl h|Kihnu|(women|skirt)
+Which spiced sprats are eaten on rye bread?|Kilu|Kiluvõileib;Sprats;Sprat|Herring|fo m|Estonian cuisine|sprat
+Which blood food is served at Christmas?|Black pudding|Verivorst;Blood sausage;Blood sausages||fo e|Estonian cuisine|(verivorst|blood)
+Which flour mix of roasted grains is a treat with kefir?|Kama||Muesli|fo m|Kama (food)|(grain|flour)
+Which chocolate-covered curd bar is in every fridge?|Kohuke|Curd snack;Kohukesed|Kama|fo m|Curd snack|Estonia
+Which rum liqueur is named after the capital?|Vana Tallinn|Old Tallinn|Black Balsam|fo e|Vana Tallinn|rum
+Which almond sweet does Tallinn claim to have invented?|Marzipan|Martsipan|Nougat|fo m|Marzipan|Tallinn
+Which dark bread is a gift to friends abroad?|Rye|Rye bread;Leib;Black bread;Rukkileib|Sourdough|fo e|Rye bread|Estonia
+Which cabbage dish is cooked with pork and barley?|Mulgikapsad|Mulgi kapsad;Mulgi cabbage|Kama|fo h|Mulgikapsad|(cabbage|barley)
+Which video-call app was built by Estonians?|Skype||Zoom|ev e|Skype|Estonia
+Which ride app company was once called Taxify?|Bolt||Uber|ev e|Bolt (company)|Taxify
+What can foreigners become online since 2014?|E-residents|E-resident;Residents;Digital residents;E-residency|Citizens|ev m|e-Residency of Estonia|2014
+What can Estonians do online in elections since 2005?|Vote|Voting;Voting online||ev m|Electronic voting in Estonia|2005
+Which money transfer firm did two Estonians found in London?|Wise||Revolut|ev m|Wise (company)|(Estonia|K[äa]{2}rmann)
+Which giant song event fills a Tallinn arch every five years?|Song Festival|Laulupidu;Song Celebration;Estonian Song Festival||cu m|Estonian Song Festival|(five years|Tallinn)
+Which living composer wrote "Spiegel im Spiegel"?|Arvo Pärt|Pärt;Part;Arvo Part|Tormis|cu m|Arvo Pärt|Spiegel im Spiegel
+Which giant hero stars in the national epic?|Kalevipoeg|Kalevipoeg's|Lāčplēsis|cu m|Kalevipoeg|epic
+Who won Eurovision in 2001 with Dave Benton?|Tanel Padar|Padar||cu h|Tanel Padar|2001
+Which hay-legged helper is made from old tools?|Kratt||Troll|cu h|Kratt|(hay|creature)
+Which sumo wrestler was Kaido Höövelson?|Baruto|Baruto Kaito|Kotoōshū|sp m|Baruto Kaito|sumo
+Which rally driver won the 2019 world title?|Ott Tänak|Tänak;Tanak;Ott Tanak|Märtin|sp e|Ott Tänak|2019
+Which discus thrower won 2008 gold and ripped his shirts?|Gerd Kanter|Kanter||sp h|Gerd Kanter|2008
+Which tennis player reached world number two in 2022?|Kontaveit|Anett Kontaveit|Kanepi|sp m|Anett Kontaveit|(No. 2|number 2|2022)
+Which odd sport has husbands lugging partners?|Wife carrying|Wife-carrying;Estonian carry|Arm wrestling|sp m|Wife-carrying|Eston
+Which swing goes all the way round?|Kiiking||Yoga|sp h|Kiiking|swing
+What are the flag's colours: blue, black and ...?|White||Red|ev e|Flag of Estonia|white

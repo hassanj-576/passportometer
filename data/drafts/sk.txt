@@ -1,0 +1,37 @@
+Which country did Slovakia separate from in 1993?|Czech Republic|Czechia;The Czech Republic;Czechs|Hungary|hi e|Dissolution of Czechoslovakia|Czech Republic
+Which folk hero robbed the rich and gave to the poor?|Jánošík|Janosik;Juraj Jánošík;Juraj Janosik|Štefánik|hi e|Juraj Jánošík|(rich|poor)
+Which Slovak leader of the 1968 Prague Spring promised change?|Dubček|Dubcek;Alexander Dubček;Alexander Dubcek|Husák|hi m|Alexander Dubček|1968
+Which general, pilot and astronomer helped found Czechoslovakia?|Štefánik|Stefanik;Milan Rastislav Štefánik;Milan Štefánik|Masaryk|hi m|Milan Rastislav Štefánik|astronomer
+Which August 1944 event is a national holiday?|Uprising|Slovak National Uprising;National Uprising;SNP|Velvet Revolution|hi h|Slovak National Uprising|1944
+Who wrote down the rules of the Slovak language in 1843?|Štúr|Stur;Ľudovít Štúr;Ludovit Stur|Bernolák|hi h|Ľudovít Štúr|language
+What is the capital of Slovakia?|Bratislava||Košice;Ljubljana|pl e|Bratislava|capital
+Which river flows past the capital's castle?|Danube|Dunaj;The Danube|Váh|pl e|Bratislava|Danube
+Which mountains stand on the border with Poland?|Tatras|High Tatras;Tatra;The Tatras;Vysoké Tatry;Tatry|Alps|pl e|High Tatras|Poland
+Which eastern city is the second largest?|Košice|Kosice|Prešov;Žilina|pl e|Košice|second
+Which is the highest peak?|Gerlach|Gerlachovský štít;Gerlachovsky stit;Gerlachov Peak;Gerlachovský|Kriváň|pl m|Gerlachovský štít|highest
+Which huge ruined castle stands above Žehra?|Spiš|Spiš Castle;Spis;Spis Castle;Spišský hrad|Orava|pl m|Spiš Castle|castle
+Which fairy-tale castle hosts a ghost festival?|Bojnice|Bojnice Castle|Spiš|pl m|Bojnice Castle|(ghost|Ghost)
+Which bridge in the capital has a flying saucer?|UFO|SNP;Most SNP;UFO Bridge;SNP Bridge||pl m|Most SNP|(UFO|saucer)
+Which national park near Spiš has ladders and gorges?|Slovak Paradise|Slovenský raj;Slovensky raj|Tatras|pl h|Slovak Paradise National Park|(gorge|ladder)
+Which village of old log houses is on UNESCO's list?|Vlkolínec|Vlkolinec|Čičmany|pl h|Vlkolínec|(UNESCO|World Heritage)
+Which mining town was Europe's silver centre?|Štiavnica|Banská Štiavnica;Banska Stiavnica|Kremnica|pl h|Banská Štiavnica|(silver|mining)
+Which potato dumplings come with sheep cheese and bacon?|Halušky|Halusky;Bryndzové halušky;Bryndzove halusky|Pirohy|fo e|Bryndzové halušky|(bacon|dumpling)
+Which soft sheep cheese is a national favourite?|Bryndza||Parenica|fo e|Bryndza|sheep
+Which smoked cheese string is plaited like hair?|Korbáčik|Korbacik;Korbáčiky|Oštiepok|fo m|Korbáčik|(string|cheese)
+Which spit cake comes from Skalica?|Trdelník|Trdelnik;Skalický trdelník|Lángos|fo m|Trdelník|Skalica
+Which juniper spirit is the local gin?|Borovička|Borovicka|Slivovica|fo m|Borovička|juniper
+Which grape soft drink was invented in 1973?|Vinea||Kofola|fo h|Vinea (soft drink)|(grape|1973)
+Which giant wooden flute is played by shepherds?|Fujara||Alphorn|cu m|Fujara|(shepherd|flute)
+Which pop artist's parents came from Miková?|Andy Warhol|Warhol|Lichtenstein|cu m|Andy Warhol|(Mik[oó]v|Slovakia)
+Which horror film gave Slovak tourism a bad name in 2005?|Hostel|||cu m|Hostel (2005 film)|Slovak
+Which opera singer was the Slovak Nightingale?|Edita Gruberová|Gruberová;Gruberova;Edita Gruberova;Lucia Popp|Netrebko|cu h|Edita Gruberová|(Slovak Nightingale|Nightingale)
+Which ice sport did Slovakia win the 2002 Worlds in?|Ice hockey|Hockey|Curling|sp e|Slovakia men's national ice hockey team|2002
+Which cyclist won three world road titles in a row?|Sagan|Peter Sagan|Velits|sp e|Peter Sagan|three
+Which midfielder with a mohawk is Napoli's appearance star?|Hamšík|Hamsik;Marek Hamšík;Marek Hamsik|Lobotka|sp m|Marek Hamšík|Napoli
+Which skier won slalom gold in Beijing 2022?|Petra Vlhová|Vlhová;Vlhova;Petra Vlhova|Shiffrin|sp m|Petra Vlhová|2022
+Which giant defenceman captained the Boston Bruins?|Chára|Chara;Zdeno Chára;Zdeno Chara|Hossa|sp h|Zdeno Chára|Boston
+Which biathlete won three Olympic golds for Slovakia?|Kuzmina|Anastasiya Kuzmina;Anastasia Kuzmina;Kuzminová;Kuzminova||sp h|Anastasiya Kuzmina|(three|2010)
+Which water sport did Michal Martikán win golds in?|Canoe slalom|Canoeing;Canoe;Slalom canoe|Rowing;Kayak|sp h|Michal Martikán|canoe
+What currency came before the euro?|Koruna|Slovak koruna;Crown;Koruny|Forint|ev e|Slovak koruna|euro
+What do boys pour on girls on Easter Monday?|Water|Cold water;Buckets of water|Perfume|ev m|Easter Monday|water
+What does the coat of arms show on three hills?|Double cross|Cross;A cross;Two-barred cross|Eagle|ev m|Coat of arms of Slovakia|cross

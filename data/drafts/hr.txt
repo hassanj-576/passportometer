@@ -1,0 +1,41 @@
+Which necktie comes from Croatian soldiers?|Cravat|Tie;Necktie;The tie;Kravata||hi e|Cravat (early)|Croat
+Which year did Croatia declare independence from Yugoslavia?|1991||1995;1989|hi e|Independence of Croatia|1991
+Which first king was crowned about 925?|Tomislav|King Tomislav|Zvonimir|hi m|Tomislav of Croatia|925
+Which Roman emperor retired to Split?|Diocletian|Dioklecijan|Nero;Trajan|hi m|Diocletian's Palace|Diocletian
+Which merchant republic ruled from Dubrovnik?|Ragusa|Republic of Ragusa|Venice|hi h|Republic of Ragusa|Dubrovnik
+What is the capital of Croatia?|Zagreb||Split;Belgrade|pl e|Zagreb|capital
+Which walled city was King's Landing on TV?|Dubrovnik||Split|pl e|Dubrovnik|(Game of Thrones|King's Landing)
+Which lakes with waterfalls form a national park?|Plitvice|Plitvice Lakes;Plitvička jezera|Krka|pl e|Plitvice Lakes National Park|waterfall
+Which second city has a Roman palace?|Split||Zadar;Rijeka|pl e|Split, Croatia|palace
+Which city has an organ played by the sea?|Zadar||Šibenik|pl m|Sea organ|Zadar
+Which town has a huge Roman arena?|Pula|Pola|Rovinj|pl m|Pula Arena|Roman
+Which heart-shaped peninsula is famous for truffles?|Istria|Istra|Pelješac|pl m|Istria|(peninsula|truffle)
+Which sunny island has lavender and yachts?|Hvar||Brač;Vis|pl m|Hvar|lavender
+Which beach on Brač changes shape with the wind?|Zlatni Rat|Golden Horn;Golden Cape;Zlatni rat;Bol||pl h|Zlatni Rat|(wind|shape)
+Which sea lies along the coast?|Adriatic|Adriatic Sea;Jadran|Ionian;Aegean|pl e|Adriatic Sea|Croatia
+Which island prison held political prisoners after 1949?|Goli Otok|Goli||pl h|Goli Otok|1949
+Which grilled skinless sausages come in flatbread?|Ćevapi|Cevapi;Ćevapčići;Cevapcici|Burek|fo e|Ćevapi|(grill|flatbread)
+Which dish is slow-cooked under an iron bell?|Peka||Ražnjići|fo m|Sač|(peka|lid)
+Which black dish is coloured by cuttlefish ink?|Black risotto|Crni rižot;Risotto;Crni rizot|Brudet|fo m|Arròs negre|(crni ri[zž]ot|Croatia)
+Which sheep's cheese comes from an island?|Pag cheese|Paški sir;Paski sir;Pag;Paški|Feta|fo m|Pag cheese|sheep
+Which air-dried ham comes from Dalmatia?|Pršut|Prsut;Prosciutto|Kulen|fo m|Prosciutto|pršut
+Which spicy paprika sausage comes from Slavonia?|Kulen|Kulin|Pršut|fo h|Kulen|Slavonia
+Which cheese-filled dough dish comes from Zagorje?|Štrukli|Strukli|Fritule|fo h|Štrukli|(cheese|Zagorje)
+Which blue-packet food seasoning did Podravka invent?|Vegeta||Aromat|fo m|Vegeta (condiment)|Podravka
+Which Dalmatian beef stew is served with gnocchi?|Pašticada|Pasticada|Peka|fo h|Pašticada|(gnocchi|beef)
+Which spotted dog breed comes from here?|Dalmatian|Dalmatians|Beagle|ev e|Dalmatian dog|Croatia
+Which inventor of alternating current motors was born in Smiljan?|Tesla|Nikola Tesla|Edison|pe e|Nikola Tesla|Smiljan
+Which explorer from Venice does Korčula claim?|Marco Polo|Polo|Columbus|pe m|Korčula|Marco Polo
+What writing object is linked to Slavoljub Penkala?|Pen|Fountain pen;Mechanical pencil;Pencil||pe m|Slavoljub Eduard Penkala|(pen|pencil)
+Which cello duo covers rock songs?|2Cellos|2 Cellos;Two Cellos||cu m|2Cellos|cell
+Which sculptor carved Gregory of Nin?|Meštrović|Mestrovic;Ivan Meštrović;Ivan Mestrovic|Rendić|cu h|Ivan Meštrović|Gregory of Nin
+Which Dalmatian singing is done without instruments?|Klapa||Ganga|cu h|Klapa|(a cappella|singing)
+Which actor played Dr Luka Kovač in "ER"?|Goran Višnjić|Višnjić;Visnjic;Goran Visnjic||cu h|Goran Višnjić|ER
+Which midfielder won the 2018 Ballon d'Or?|Modrić|Modric;Luka Modrić;Luka Modric|Rakitić|sp e|Luka Modrić|2018
+What pattern is on the football shirts?|Checkerboard|Chequerboard;Checkered;Squares;Checks;Šahovnica;Red and white checks|Stripes|sp e|Croatia national football team|(check|Šahovnica)
+Which striker won the 1998 World Cup Golden Boot?|Šuker|Suker;Davor Šuker;Davor Suker|Boban|sp m|Davor Šuker|1998
+Which wild card won Wimbledon in 2001?|Ivanišević|Ivanisevic;Goran Ivanišević;Goran Ivanisevic;Goran|Ljubičić|sp m|Goran Ivanišević|2001
+Which player won the 2014 US Open?|Čilić|Cilic;Marin Čilić;Marin Cilic|Ivanišević|sp m|Marin Čilić|2014
+Which skier won three golds in Salt Lake City?|Kostelić|Kostelic;Janica Kostelić;Janica Kostelic;Janica|Ivica|sp m|Janica Kostelić|2002
+Which high jumper won two world titles?|Blanka Vlašić|Vlašić;Vlasic;Blanka Vlasic;Blanka|Simić|sp h|Blanka Vlašić|(World|world)
+Which basketball star was the Mozart of basketball?|Petrović|Petrovic;Dražen Petrović;Drazen Petrovic;Dražen;Drazen|Kukoč|sp m|Dražen Petrović|Mozart

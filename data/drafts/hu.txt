@@ -1,0 +1,41 @@
+Which 1956 event was put down by Soviet tanks?|Uprising|Revolution;Hungarian Revolution;Hungarian Uprising;1956 revolution;The Revolution|Velvet Revolution|hi m|Hungarian Revolution of 1956|1956
+Which first king is honoured on 20 August?|Stephen|Saint Stephen;St Stephen;Stephen I;István;Szent István;Istvan|Matthias|hi m|Stephen I of Hungary|20 August
+Which king called Corvinus had a great library?|Matthias|Mátyás;Matyas;Matthias Corvinus|Stephen|hi m|Matthias Corvinus|library
+Which chieftain led the Magyars into the Carpathian Basin?|Árpád|Arpad|Attila|hi h|Árpád|Carpathian
+Which empire joined Hungary with Austria until 1918?|Austria-Hungary|Austro-Hungarian;Austro Hungarian|Ottoman|hi e|Austria-Hungary|1918
+What is the capital of Hungary?|Budapest||Debrecen;Bucharest|pl e|Budapest|capital
+Which river separates Buda and Pest?|Danube|Duna;The Danube|Tisza|pl e|Budapest|Danube
+Which bridge with stone lions opened in 1849?|Chain Bridge|Széchenyi;Szechenyi;Széchenyi Chain Bridge;Lánchíd;Lanchid;Chain|Margaret Bridge|pl m|Széchenyi Chain Bridge|1849
+Which is Central Europe's largest lake?|Balaton|Lake Balaton|Velence;Neusiedl|pl e|Lake Balaton|largest
+Which great plain has horsemen and grey cattle?|Hortobágy|Hortobagy;Puszta;The Puszta||pl m|Hortobágy National Park|(plain|puszta|Puszta)
+Which hot-water places is Budapest famous for?|Baths|Thermal baths;Spas;Spa;Bath;Thermal bath||pl e|Széchenyi thermal bath|bath
+Which big eastern city is home to a great yellow church?|Debrecen||Szeged;Miskolc|pl h|Reformed Great Church of Debrecen|Debrecen
+Which bars grew up in old crumbling courtyards?|Ruin bars|Ruin pubs;Ruin bar;Ruin pub;Romkocsma||pl m|Ruin bar|Budapest
+Which paprika beef soup is cooked in a kettle?|Goulash|Gulyás;Gulyas|Pörkölt|fo e|Goulash|paprika
+Which red spice is a national symbol?|Paprika|Pirospaprika|Saffron|fo e|Paprika|Hungar
+Which deep-fried dough has sour cream and cheese?|Lángos|Langos|Kürtőskalács|fo e|Lángos|sour cream
+Which sweet spiral cake is baked over coals?|Chimney cake|Kürtőskalács;Kurtoskalacs;Chimney|Lángos|fo e|Kürtőskalács|(charcoal|spit)
+Which sweet white wine is made from botrytis grapes?|Tokaji|Tokaj;Tokay;Tokaji Aszú|Bull's Blood|fo m|Tokaji|(sweet|botrytis|rot)
+Which red wine of Eger is named after an animal?|Bull's Blood|Bikavér;Egri Bikavér;Bikaver;Bulls Blood|Tokaji|fo m|Egri Bikavér|(Bull|Eger)
+Which fruit brandy is drunk before dinner?|Pálinka|Palinka|Unicum|fo m|Pálinka|fruit
+Which bitter black liqueur comes in a round bottle?|Unicum|Zwack Unicum|Pálinka|fo h|Unicum|bottle
+Which layered cake has a hard caramel top?|Dobos|Dobos torte;Dobos torta;Dobos cake|Esterházy|fo h|Dobos torte|caramel
+Which chicken stew comes with nokedli?|Paprikash|Chicken paprikash;Paprikás csirke;Csirkepaprikás;Paprikás|Goulash|fo m|Chicken paprikash|(nokedli|dumpling)
+Which fisherman's soup is red with paprika?|Halászlé|Halaszle;Fisherman's soup|Gulyás|fo h|Fisherman's soup|paprika
+Which twisting colour cube did a professor invent?|Rubik's Cube|Rubik;Rubiks Cube;Rubik's;Rubik Cube;Rubiks||cu e|Rubik's Cube|professor
+Which piano star wrote "Hungarian Rhapsodies"?|Liszt|Franz Liszt;Ferenc Liszt|Bartók;Kodály|cu e|Franz Liszt|Hungarian Rhapsod
+Which composer collected folk songs with Kodály?|Bartók|Bartok;Béla Bartók;Bela Bartok|Liszt|cu m|Béla Bartók|Kodály
+Which poet wrote "National Song" in 1848?|Petőfi|Petofi;Sándor Petőfi;Sandor Petofi|Ady|cu h|Sándor Petőfi|(National Song|Nemzeti dal)
+Which 2015 film about Auschwitz won an Oscar?|Son of Saul|Saul fia||cu h|Son of Saul|Academy Award
+Which escape artist was born in Budapest?|Houdini|Harry Houdini||pe m|Harry Houdini|Budapest
+Which biochemist's work led to mRNA vaccines?|Karikó|Kariko;Katalin Karikó;Katalin Kariko||pe m|Katalin Karikó|mRNA
+Which everyday pen is named after its inventor?|Biro|Bíró;László Bíró;Laszlo Biro;Ballpoint||pe m|László Bíró|ballpoint
+Which striker of the 1950s is named on a FIFA award?|Puskás|Puskas;Ferenc Puskás;Ferenc Puskas|Kocsis|sp e|Ferenc Puskás|(FIFA Puskás Award|Award)
+Which team were humbled 6–3 at Wembley in 1953?|England||Scotland;Germany|sp m|England v Hungary (1953)|6.3
+Which F1 circuit is near Budapest?|Hungaroring|The Hungaroring||sp m|Hungaroring|Budapest
+Which swimmer is the Iron Lady?|Katinka Hosszú|Hosszú;Hosszu;Katinka Hosszu|Egerszegi|sp m|Katinka Hosszú|Iron Lady
+Which pool sport has brought nine Olympic golds?|Water polo|Vízilabda;Waterpolo|Swimming|sp h|Hungary men's national water polo team|nine
+Which family of chess sisters includes Judit?|Polgár|Polgar;The Polgárs;Polgar sisters||sp h|Judit Polgár|sister
+What currency is used?|Forint|Hungarian forint;HUF|Euro|ev e|Hungarian forint|currency
+What comes first when Hungarians write their names?|Surname|Family name;Last name;The surname|First name|ev h|Hungarian names|(surname|family name)
+What are the flag's three colours: red, white and ...?|Green||Blue|ev e|Flag of Hungary|green

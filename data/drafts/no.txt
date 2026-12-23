@@ -1,0 +1,37 @@
+Which day in May is Constitution Day?|17 May|May 17;17;17th May;Syttende mai||hi e|Constitution Day (Norway)|17 May
+Which explorer reached the South Pole first?|Amundsen|Roald Amundsen|Nansen;Scott|hi e|Roald Amundsen|South Pole
+Which Viking reached North America around the year 1000?|Leif Erikson|Leif Eriksson;Leif Ericson;Leiv Eiriksson|Erik the Red|hi m|Leif Erikson|North America
+Which country did Norway leave a union with in 1905?|Sweden|Sverige|Denmark|hi m|Dissolution of the union between Norway and Sweden|1905
+Which patron king died at Stiklestad in 1030?|Olaf|Olav;Saint Olav;Olaf II;St Olaf;Olav Haraldsson|Harald|hi h|Olaf II of Norway|Stiklestad
+What is the capital of Norway?|Oslo||Bergen|pl e|Oslo|capital
+What are the steep sea inlets called?|Fjords|Fjord;Fiords||pl e|Fjord|Norw
+Which rainy city has the wooden Bryggen wharf?|Bergen||Trondheim|pl m|Bryggen|Bergen
+Which flat cliff hangs 604 metres over Lysefjord?|Preikestolen|Pulpit Rock|Trolltunga|pl m|Preikestolen|604
+Which rock sticks out like a troll's tongue?|Trolltunga||Preikestolen|pl m|Trolltunga|tongue
+Which Arctic islands are famous for red cabins and cod?|Lofoten|Lofoten Islands|Svalbard|pl m|Lofoten|cod
+Which Arctic archipelago has polar bears and a seed vault?|Svalbard|Spitsbergen|Lofoten|pl m|Svalbard|polar bear
+Which is the highest mountain?|Galdhøpiggen|Galdhopiggen|Glittertind|pl h|Galdhøpiggen|highest
+Which Arctic city has a cathedral like stacked ice?|Tromsø|Tromso|Bodø|pl h|Arctic Cathedral|Tromsø
+Which cathedral city was the Viking capital?|Trondheim|Nidaros|Bergen|pl h|Trondheim|(capital|Capital)
+Which brown cheese tastes of caramel?|Brunost|Geitost;Gjetost;Brown cheese|Jarlsberg|fo e|Brunost|(brown|caramel)
+Which lamb and cabbage stew is the national dish?|Fårikål|Farikal|Lapskaus|fo m|Fårikål|cabbage
+Which dried cod is soaked in lye?|Lutefisk|Lutfisk|Rakfisk|fo m|Lutefisk|lye
+Which potato flatbread is rolled up?|Lefse||Flatbrød|fo m|Lefse|potato
+Which chocolate wafer bar goes on ski trips?|Kvikk Lunsj||Freia|fo h|Kvikk Lunsj|(ski|chocolate)
+Which fish did Norway sell to Japan for sushi?|Salmon|Laks|Cod|fo m|Salmon as food|Norw
+Who painted "The Scream"?|Munch|Edvard Munch|Dahl|cu e|The Scream|Munch
+Who composed "In the Hall of the Mountain King"?|Grieg|Edvard Grieg|Sibelius|cu m|Edvard Grieg|Peer Gynt~Mountain King
+Who wrote "A Doll's House"?|Ibsen|Henrik Ibsen|Bjørnson;Hamsun|cu m|Henrik Ibsen|Doll's House
+Which band made "Take On Me"?|A-ha|Aha;a ha||cu e|A-ha|Take On Me
+Which web series about Oslo teens became a world hit?|Skam|Shame||cu m|Skam (TV series)|Oslo
+Which giant ugly creatures turn to stone in sunlight?|Trolls|Troll||cu e|Troll|(stone|sunlight)
+Which fiddler won Eurovision 2009 with "Fairytale"?|Alexander Rybak|Rybak|Secret Garden|cu h|Alexander Rybak|2009
+Who sailed the Kon-Tiki across the Pacific?|Thor Heyerdahl|Heyerdahl|Amundsen|pe m|Thor Heyerdahl|Kon-Tiki
+Which striker scored 36 league goals in his first City season?|Haaland|Erling Haaland;Erling Braut Haaland|Ødegaard|sp e|Erling Haaland|36
+Which playmaker joined Arsenal from Real Madrid in 2021?|Ødegaard|Odegaard;Martin Ødegaard;Martin Odegaard|Haaland|sp m|Martin Ødegaard|2021.{0,120}Arsenal~Arsenal.{0,120}2021
+Which chess champion refused to defend his world title?|Magnus Carlsen|Carlsen;Magnus|Caruana|sp e|Magnus Carlsen|title
+Which cross-country skier has won the most Winter Olympic golds?|Klæbo|Klaebo;Johannes Høsflot Klæbo;Johannes Klæbo|Northug|sp h|Johannes Høsflot Klæbo|gold
+Which runner won the 400m hurdles in Tokyo?|Warholm|Karsten Warholm|Ingebrigtsen|sp h|Karsten Warholm|2020
+Which town hosted the 1994 Winter Olympics?|Lillehammer||Oslo|sp m|1994 Winter Olympics|Lillehammer
+Which knitted-dress costume is worn on the national day?|Bunad||Dirndl|ev h|Bunad|(17 May|folk)
+What currency is used?|Krone|Norwegian krone;Kroner;NOK|Euro|ev e|Norwegian krone|currency

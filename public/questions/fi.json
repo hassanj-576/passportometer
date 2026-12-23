@@ -1,0 +1,568 @@
+[
+  {
+    "id": "fi-001",
+    "text": "Which country did Finland gain independence from in 1917?",
+    "answer": "Russia",
+    "accept": [
+      "Russian Empire"
+    ],
+    "reject": [
+      "Sweden",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "fi-002",
+    "text": "Which 1939 war was fought in the snow against the Soviets?",
+    "answer": "Winter War",
+    "accept": [
+      "The Winter War",
+      "Talvisota"
+    ],
+    "reject": [
+      "Continuation War"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Winter_War",
+    "checked": true
+  },
+  {
+    "id": "fi-003",
+    "text": "Which marshal led the army and became president?",
+    "answer": "Mannerheim",
+    "accept": [
+      "Carl Gustaf Mannerheim",
+      "Gustaf Mannerheim"
+    ],
+    "reject": [
+      "Kekkonen"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carl_Gustaf_Emil_Mannerheim",
+    "checked": true
+  },
+  {
+    "id": "fi-004",
+    "text": "Which president served over 25 years until 1982?",
+    "answer": "Kekkonen",
+    "accept": [
+      "Urho Kekkonen"
+    ],
+    "reject": [
+      "Mannerheim",
+      "Koivisto"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Urho_Kekkonen",
+    "checked": true
+  },
+  {
+    "id": "fi-005",
+    "text": "What is the capital of Finland?",
+    "answer": "Helsinki",
+    "accept": [
+      "Helsingfors"
+    ],
+    "reject": [
+      "Tampere",
+      "Turku"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Helsinki",
+    "checked": true
+  },
+  {
+    "id": "fi-006",
+    "text": "Which northern region is Santa's home?",
+    "answer": "Lapland",
+    "accept": [
+      "Lappi"
+    ],
+    "reject": [
+      "Karelia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lapland_(Finland)",
+    "checked": true
+  },
+  {
+    "id": "fi-007",
+    "text": "Which Arctic city has Santa Claus Village?",
+    "answer": "Rovaniemi",
+    "accept": [],
+    "reject": [
+      "Oulu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rovaniemi",
+    "checked": true
+  },
+  {
+    "id": "fi-008",
+    "text": "Which former capital has a medieval castle?",
+    "answer": "Turku",
+    "accept": [
+      "Åbo",
+      "Abo"
+    ],
+    "reject": [
+      "Tampere"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turku",
+    "checked": true
+  },
+  {
+    "id": "fi-009",
+    "text": "Which sea fortress guards Helsinki?",
+    "answer": "Suomenlinna",
+    "accept": [
+      "Sveaborg"
+    ],
+    "reject": [
+      "Olavinlinna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Suomenlinna",
+    "checked": true
+  },
+  {
+    "id": "fi-010",
+    "text": "Which church in Helsinki is cut into rock?",
+    "answer": "Temppeliaukio",
+    "accept": [
+      "Rock Church",
+      "Temppeliaukio Church",
+      "Temppeliaukion kirkko"
+    ],
+    "reject": [
+      "Uspenski"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Temppeliaukio_Church",
+    "checked": true
+  },
+  {
+    "id": "fi-011",
+    "text": "Which largest lake has its own ringed seals?",
+    "answer": "Saimaa",
+    "accept": [
+      "Lake Saimaa"
+    ],
+    "reject": [
+      "Päijänne"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saimaa",
+    "checked": true
+  },
+  {
+    "id": "fi-012",
+    "text": "Which Swedish-speaking islands govern themselves?",
+    "answer": "Åland",
+    "accept": [
+      "Aland",
+      "Åland Islands",
+      "Ahvenanmaa"
+    ],
+    "reject": [
+      "Gotland"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%85land",
+    "checked": true
+  },
+  {
+    "id": "fi-013",
+    "text": "Which industrial city is the sauna capital?",
+    "answer": "Tampere",
+    "accept": [
+      "Tammerfors"
+    ],
+    "reject": [
+      "Turku"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tampere",
+    "checked": true
+  },
+  {
+    "id": "fi-014",
+    "text": "Which castle in Savonlinna hosts an opera festival?",
+    "answer": "Olavinlinna",
+    "accept": [
+      "St. Olaf's Castle"
+    ],
+    "reject": [
+      "Suomenlinna"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olavinlinna",
+    "checked": true
+  },
+  {
+    "id": "fi-015",
+    "text": "Which hot steam room is in most homes?",
+    "answer": "Sauna",
+    "accept": [
+      "A sauna"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Finnish_sauna",
+    "checked": true
+  },
+  {
+    "id": "fi-016",
+    "text": "What Finnish word means grit and guts?",
+    "answer": "Sisu",
+    "accept": [],
+    "reject": [
+      "Perkele"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sisu",
+    "checked": true
+  },
+  {
+    "id": "fi-017",
+    "text": "Which phone maker came from a riverside paper mill?",
+    "answer": "Nokia",
+    "accept": [],
+    "reject": [
+      "Ericsson"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nokia",
+    "checked": true
+  },
+  {
+    "id": "fi-018",
+    "text": "What currency came before the euro?",
+    "answer": "Markka",
+    "accept": [
+      "Finnish markka",
+      "Mark",
+      "Marks"
+    ],
+    "reject": [
+      "Krona"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "checked": true
+  },
+  {
+    "id": "fi-019",
+    "text": "Which spring party on 1 May has white caps?",
+    "answer": "Vappu",
+    "accept": [
+      "May Day"
+    ],
+    "reject": [
+      "Juhannus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Walpurgis_Night",
+    "checked": true
+  },
+  {
+    "id": "fi-020",
+    "text": "Which rice-filled rye pastry comes from Karelia?",
+    "answer": "Karelian pasty",
+    "accept": [
+      "Karjalanpiirakka",
+      "Karelian pie",
+      "Karelian pies",
+      "Piirakka"
+    ],
+    "reject": [
+      "Kalakukko"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karelian_pasty",
+    "checked": true
+  },
+  {
+    "id": "fi-021",
+    "text": "Which black salty sweet scares foreigners?",
+    "answer": "Salmiakki",
+    "accept": [
+      "Salty liquorice",
+      "Salmiak",
+      "Liquorice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salty_liquorice",
+    "checked": true
+  },
+  {
+    "id": "fi-022",
+    "text": "Which fish pie is baked inside bread in Kuopio?",
+    "answer": "Kalakukko",
+    "accept": [],
+    "reject": [
+      "Karjalanpiirakka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kalakukko",
+    "checked": true
+  },
+  {
+    "id": "fi-023",
+    "text": "Which squeaky cheese is eaten with cloudberries?",
+    "answer": "Leipäjuusto",
+    "accept": [
+      "Leipajuusto",
+      "Bread cheese",
+      "Juustoleipä",
+      "Squeaky cheese"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bread_cheese",
+    "checked": true
+  },
+  {
+    "id": "fi-024",
+    "text": "Which milk chocolate comes in blue wrapping?",
+    "answer": "Fazer",
+    "accept": [
+      "Fazer Blue",
+      "Karl Fazer",
+      "Fazerin Sininen"
+    ],
+    "reject": [
+      "Marabou"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fazer",
+    "checked": true
+  },
+  {
+    "id": "fi-025",
+    "text": "Which meat from the north is eaten with mash?",
+    "answer": "Reindeer",
+    "accept": [
+      "Poro",
+      "Sautéed reindeer",
+      "Poronkäristys"
+    ],
+    "reject": [
+      "Moose"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer",
+    "checked": true
+  },
+  {
+    "id": "fi-026",
+    "text": "Which round white hippo-like family lives in a valley?",
+    "answer": "Moomins",
+    "accept": [
+      "Moomin",
+      "The Moomins",
+      "Muumit"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moomins",
+    "checked": true
+  },
+  {
+    "id": "fi-027",
+    "text": "Who created the Moomins?",
+    "answer": "Tove Jansson",
+    "accept": [
+      "Jansson"
+    ],
+    "reject": [
+      "Astrid Lindgren"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tove_Jansson",
+    "checked": true
+  },
+  {
+    "id": "fi-028",
+    "text": "Which composer wrote \"Finlandia\"?",
+    "answer": "Sibelius",
+    "accept": [
+      "Jean Sibelius"
+    ],
+    "reject": [
+      "Grieg"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jean_Sibelius",
+    "checked": true
+  },
+  {
+    "id": "fi-029",
+    "text": "Which monster band won Eurovision in 2006?",
+    "answer": "Lordi",
+    "accept": [],
+    "reject": [
+      "HIM"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lordi",
+    "checked": true
+  },
+  {
+    "id": "fi-030",
+    "text": "What is the national epic called?",
+    "answer": "Kalevala",
+    "accept": [
+      "The Kalevala"
+    ],
+    "reject": [
+      "Edda"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalevala",
+    "checked": true
+  },
+  {
+    "id": "fi-031",
+    "text": "Which slingshot mobile game comes from Espoo?",
+    "answer": "Angry Birds",
+    "accept": [
+      "Angry bird"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rovio_Entertainment",
+    "checked": true
+  },
+  {
+    "id": "fi-032",
+    "text": "Which symphonic metal band sings \"Nemo\"?",
+    "answer": "Nightwish",
+    "accept": [],
+    "reject": [
+      "HIM",
+      "Apocalyptica"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nightwish",
+    "checked": true
+  },
+  {
+    "id": "fi-033",
+    "text": "Which F1 champion was called the Iceman?",
+    "answer": "Räikkönen",
+    "accept": [
+      "Raikkonen",
+      "Kimi Räikkönen",
+      "Kimi Raikkonen",
+      "Kimi"
+    ],
+    "reject": [
+      "Häkkinen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kimi_R%C3%A4ikk%C3%B6nen",
+    "checked": true
+  },
+  {
+    "id": "fi-034",
+    "text": "Which F1 driver won titles in 1998 and 1999?",
+    "answer": "Häkkinen",
+    "accept": [
+      "Hakkinen",
+      "Mika Häkkinen",
+      "Mika Hakkinen"
+    ],
+    "reject": [
+      "Räikkönen"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mika_H%C3%A4kkinen",
+    "checked": true
+  },
+  {
+    "id": "fi-035",
+    "text": "In which team sport did Finland win Olympic gold in 2022?",
+    "answer": "Ice hockey",
+    "accept": [
+      "Hockey",
+      "Jääkiekko"
+    ],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Finland_men's_national_ice_hockey_team",
+    "checked": true
+  },
+  {
+    "id": "fi-036",
+    "text": "Which runner won nine Olympic golds in the 1920s?",
+    "answer": "Paavo Nurmi",
+    "accept": [
+      "Nurmi"
+    ],
+    "reject": [
+      "Lasse Virén"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paavo_Nurmi",
+    "checked": true
+  },
+  {
+    "id": "fi-037",
+    "text": "Which midfielder won the Champions League with Ajax?",
+    "answer": "Litmanen",
+    "accept": [
+      "Jari Litmanen"
+    ],
+    "reject": [
+      "Hyypiä"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jari_Litmanen",
+    "checked": true
+  }
+]

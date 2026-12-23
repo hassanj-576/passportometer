@@ -1,0 +1,40 @@
+Which 1989 revolution ended communist rule peacefully?|Velvet|Velvet Revolution;The Velvet Revolution|Prague Spring|hi e|Velvet Revolution|1989
+Which 1968 season of reform was crushed by tanks?|Prague Spring|The Prague Spring|Velvet Revolution|hi m|Prague Spring|1968
+Which playwright became president after 1989?|Havel|Václav Havel;Vaclav Havel|Klaus|hi m|Václav Havel|playwright
+Which country split from Czechia in 1993?|Slovakia|Slovak Republic|Slovenia;Poland|hi e|Dissolution of Czechoslovakia|Slovakia
+Which reformer was burned at the stake in 1415?|Jan Hus|Hus;John Huss;Jan Huss;John Hus|Žižka|hi h|Jan Hus|1415
+What is the capital of the Czech Republic?|Prague|Praha|Brno|pl e|Prague|capital
+Which statue-lined bridge crosses the Vltava?|Charles|Charles Bridge;Karlův most;Karluv most||pl e|Charles Bridge|Vltava
+Which medieval clock draws crowds every hour in Prague?|Orloj|Astronomical clock;Prague Orloj;The Astronomical Clock||pl m|Prague astronomical clock|(hour|Orloj)
+Which second city is the capital of Moravia?|Brno||Ostrava|pl m|Brno|Moravia
+Which spa town hosts a famous film festival?|Karlovy Vary|Karlsbad;Carlsbad|Mariánské Lázně|pl m|Karlovy Vary International Film Festival|Karlovy Vary
+Which castle town sits in a bend of the Vltava?|Český Krumlov|Cesky Krumlov;Krumlov|Telč|pl h|Český Krumlov|Vltava
+Which bone-decorated church is near Kutná Hora?|Sedlec|Sedlec Ossuary;Bone Church;Kostnice||pl h|Sedlec Ossuary|bone
+Which western region makes up most of the country?|Bohemia|Čechy;Cechy|Moravia;Silesia|pl m|Bohemia|(west|largest)
+Which highest mountain is on the Polish border?|Sněžka|Snezka;Śnieżka||pl h|Sněžka|highest
+Which city gave the world pale golden lager?|Pilsen|Plzeň;Plzen|České Budějovice|fo e|Pilsner|Pl?ze[nň]~Pilsen
+Which drink do Czechs consume most of per person?|Beer|Pivo;Lager|Wine|fo e|Beer in the Czech Republic|per capita
+Which beer shares its name with an American one?|Budweiser|Budvar;Budweiser Budvar|Pilsner Urquell|fo m|Budweiser Budvar Brewery|Budweiser
+Which sliced boiled bread side comes with sauce?|Dumplings|Knedlíky;Knedliky;Dumpling;Knedlík;Knedlik||fo m|Knödel|(Czech|knedl)
+Which beef in creamy vegetable sauce comes with cranberries?|Svíčková|Svickova;Svíčková na smetaně|Guláš|fo m|Svíčková|cream
+Which breaded fried item is ordered as "smažený sýr"?|Cheese|Fried cheese;Sýr|Chicken|fo m|Fried cheese|(Czech|sma[zž]en)
+Which herbal liqueur comes from Karlovy Vary?|Becherovka||Fernet Stock|fo m|Becherovka|Karlovy Vary
+Which fish is eaten on Christmas Eve?|Carp|Kapr|Salmon;Trout|fo m|Carp|(Czech|Christmas)
+Which cola from the 1960s still rivals Coca-Cola?|Kofola||Vinea|fo h|Kofola|Coca-Cola
+Which writer turned Gregor Samsa into an insect?|Kafka|Franz Kafka|Kundera;Hašek|cu e|The Metamorphosis|Kafka
+Which little mole stars in a classic cartoon?|Krtek|Krteček;Krtecek;The Little Mole;Little Mole||cu m|Mole (Zdeněk Miler character)|(Krt|mole)
+Which composer wrote the "New World Symphony"?|Dvořák|Dvorak;Antonín Dvořák;Antonin Dvorak|Smetana|cu m|Antonín Dvořák|New World
+Who composed "Má vlast"?|Smetana|Bedřich Smetana;Bedrich Smetana|Dvořák;Janáček|cu h|Bedřich Smetana|Má vlast
+Who wrote "The Unbearable Lightness of Being"?|Milan Kundera|Kundera|Kafka|cu m|Milan Kundera|Unbearable Lightness
+Which Art Nouveau poster artist painted the "Slav Epic"?|Mucha|Alphonse Mucha;Alfons Mucha|Kupka|cu m|Alphonse Mucha|Slav Epic
+Which word for machine workers came from Karel Čapek's play?|Robot|Robots|Android|cu m|R.U.R.|robot
+Which good king is sung about at Christmas?|Wenceslas|Good King Wenceslas;Václav;Vaclav;St Wenceslas|Charles|hi e|Good King Wenceslas|Wenceslaus
+Which car maker is based in Mladá Boleslav?|Škoda|Skoda;Skoda Auto;Škoda Auto|Tatra|ev e|Škoda Auto|Mladá Boleslav
+Which goalkeeper with a helmet played for Chelsea?|Petr Čech|Čech;Cech;Petr Cech|Nedvěd|sp e|Petr Čech|Chelsea
+Which blond midfielder won the 2003 Ballon d'Or?|Nedvěd|Nedved;Pavel Nedvěd;Pavel Nedved|Rosický|sp m|Pavel Nedvěd|2003
+Which woman won nine Wimbledon singles titles?|Navratilova|Martina Navratilova;Martina|Kvitová|sp m|Martina Navratilova|nine
+Which player chipped the winning penalty in 1976?|Panenka|Antonín Panenka;Antonin Panenka|Masopust|sp h|Antonín Panenka|1976
+Which runner won three golds at Helsinki in 1952?|Emil Zátopek|Zátopek;Zatopek;Emil Zatopek|Železný|sp h|Emil Zátopek|1952
+Which winger with number 68 won NHL titles in Pittsburgh?|Jágr|Jagr;Jaromír Jágr;Jaromir Jagr|Hašek|sp m|Jaromír Jágr|68
+Which javelin thrower won three straight Olympic golds?|Jan Železný|Železný;Zelezny;Jan Zelezny|Vadlejch|sp h|Jan Železný|(three|1992)
+What currency is used?|Koruna|Czech koruna;Crown;Koruny;CZK;Czech crown|Euro|ev e|Czech koruna|currency
