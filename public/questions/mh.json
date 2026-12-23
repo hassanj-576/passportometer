@@ -1,0 +1,625 @@
+[
+  {
+    "id": "mh-001",
+    "text": "Which country ran the islands after World War II?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Japan",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-002",
+    "text": "Which atoll was used for nuclear tests?",
+    "answer": "Bikini",
+    "accept": [
+      "Bikini Atoll",
+      "Enewetak"
+    ],
+    "reject": [
+      "Majuro"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bikini_Atoll",
+    "checked": true
+  },
+  {
+    "id": "mh-003",
+    "text": "What was the biggest US bomb test called, in 1954?",
+    "answer": "Castle Bravo",
+    "accept": [
+      "Bravo"
+    ],
+    "reject": [
+      "Ivy Mike",
+      "Trinity"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Castle_Bravo",
+    "checked": true
+  },
+  {
+    "id": "mh-004",
+    "text": "Which Asian country held the islands before 1944?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Seas_Mandate",
+    "checked": true
+  },
+  {
+    "id": "mh-005",
+    "text": "Which English captain are the islands named after?",
+    "answer": "John Marshall",
+    "accept": [
+      "Marshall"
+    ],
+    "reject": [
+      "James Cook"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_Marshall_(disambiguation)",
+    "checked": true
+  },
+  {
+    "id": "mh-006",
+    "text": "In which year of the 1980s did self-rule with a US pact begin?",
+    "answer": "1986",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1996"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-007",
+    "text": "Who was the first president?",
+    "answer": "Amata Kabua",
+    "accept": [
+      "Kabua"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amata_Kabua",
+    "checked": true
+  },
+  {
+    "id": "mh-008",
+    "text": "What is the capital?",
+    "answer": "Majuro",
+    "accept": [],
+    "reject": [
+      "Ebeye",
+      "Kwajalein"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Majuro",
+    "checked": true
+  },
+  {
+    "id": "mh-009",
+    "text": "Which ocean are the islands in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-010",
+    "text": "Which atoll has a US missile range?",
+    "answer": "Kwajalein",
+    "accept": [
+      "Kwaj"
+    ],
+    "reject": [
+      "Majuro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kwajalein_Atoll",
+    "checked": true
+  },
+  {
+    "id": "mh-011",
+    "text": "Which crowded islet is next to the missile base?",
+    "answer": "Ebeye",
+    "accept": [],
+    "reject": [
+      "Laura"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ebeye_Island",
+    "checked": true
+  },
+  {
+    "id": "mh-012",
+    "text": "What are the two island chains named after: Sunrise and ...?",
+    "answer": "Sunset",
+    "accept": [],
+    "reject": [
+      "Moonrise"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-013",
+    "text": "What is the sunrise chain called?",
+    "answer": "Ratak",
+    "accept": [
+      "Ratak Chain"
+    ],
+    "reject": [
+      "Ralik"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ratak",
+    "checked": true
+  },
+  {
+    "id": "mh-014",
+    "text": "What is the sunset chain called?",
+    "answer": "Ralik",
+    "accept": [
+      "Ralik Chain"
+    ],
+    "reject": [
+      "Ratak"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ralik",
+    "checked": true
+  },
+  {
+    "id": "mh-015",
+    "text": "Which quiet beach end of the capital is named like a woman?",
+    "answer": "Laura",
+    "accept": [
+      "Laura Beach"
+    ],
+    "reject": [
+      "Rita"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laura%2C_Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-016",
+    "text": "What are the ring-shaped coral islands called?",
+    "answer": "Atolls",
+    "accept": [
+      "Atoll"
+    ],
+    "reject": [
+      "Fjords"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-017",
+    "text": "Which concrete dome covers nuclear waste?",
+    "answer": "Runit",
+    "accept": [
+      "Runit Dome",
+      "Cactus Dome",
+      "The Tomb"
+    ],
+    "reject": [
+      "Bikini"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Runit_Island",
+    "checked": true
+  },
+  {
+    "id": "mh-018",
+    "text": "Which US aircraft carrier wreck lies at the test atoll?",
+    "answer": "Saratoga",
+    "accept": [
+      "USS Saratoga"
+    ],
+    "reject": [
+      "Enterprise"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/USS_Saratoga_(CV-3)",
+    "checked": true
+  },
+  {
+    "id": "mh-019",
+    "text": "Which swimsuit took its name from an atoll here?",
+    "answer": "Bikini",
+    "accept": [
+      "The bikini"
+    ],
+    "reject": [
+      "Tankini"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bikini",
+    "checked": true
+  },
+  {
+    "id": "mh-020",
+    "text": "What currency is used?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "American dollar"
+    ],
+    "reject": [
+      "Yen"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-021",
+    "text": "What does \"yokwe\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Hi",
+      "Love",
+      "Goodbye",
+      "Love to you"
+    ],
+    "reject": [
+      "Thank you"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshallese_language",
+    "checked": true
+  },
+  {
+    "id": "mh-022",
+    "text": "How many points does the flag's star have?",
+    "answer": "24",
+    "accept": [
+      "Twenty-four",
+      "Twenty four"
+    ],
+    "reject": [
+      "12",
+      "16"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-023",
+    "text": "Which two stripe colours cross the blue flag: white and ...?",
+    "answer": "Orange",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-024",
+    "text": "What do thousands of the world's ships fly from here?",
+    "answer": "Flag",
+    "accept": [
+      "Flag of convenience",
+      "The flag",
+      "Marshall Islands flag"
+    ],
+    "reject": [
+      "Sail"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-025",
+    "text": "Which language is official with English?",
+    "answer": "Marshallese",
+    "accept": [
+      "Ebon",
+      "Kajin Majel"
+    ],
+    "reject": [
+      "Japanese",
+      "Chuukese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshallese_language",
+    "checked": true
+  },
+  {
+    "id": "mh-026",
+    "text": "What animals fill the national sanctuary set up in 2011?",
+    "answer": "Sharks",
+    "accept": [
+      "Shark"
+    ],
+    "reject": [
+      "Whales",
+      "Turtles"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shark_sanctuary",
+    "checked": true
+  },
+  {
+    "id": "mh-027",
+    "text": "Which tree gives copra, oil and milk?",
+    "answer": "Coconut",
+    "accept": [
+      "Coconut palm",
+      "Coconut tree",
+      "Palm"
+    ],
+    "reject": [
+      "Banana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-028",
+    "text": "Which starchy tree fruit is a staple?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-029",
+    "text": "Which orange segmented fruit is chewed like floss?",
+    "answer": "Pandanus",
+    "accept": [
+      "Bob",
+      "Screwpine",
+      "Screw pine"
+    ],
+    "reject": [
+      "Pineapple"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pandanus_tectorius",
+    "checked": true
+  },
+  {
+    "id": "mh-030",
+    "text": "Which fish is processed in the capital?",
+    "answer": "Tuna",
+    "accept": [],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-031",
+    "text": "Which starchy flour comes from a root used on the atolls?",
+    "answer": "Arrowroot",
+    "accept": [
+      "Makmok"
+    ],
+    "reject": [
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tacca_leontopetaloides",
+    "checked": true
+  },
+  {
+    "id": "mh-032",
+    "text": "What did sailors make from sticks and shells?",
+    "answer": "Charts",
+    "accept": [
+      "Stick charts",
+      "Maps",
+      "Map",
+      "Stick chart",
+      "Chart"
+    ],
+    "reject": [
+      "Boats"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart",
+    "checked": true
+  },
+  {
+    "id": "mh-033",
+    "text": "What did sailors' stick charts show most of all?",
+    "answer": "Waves",
+    "accept": [
+      "Swells",
+      "Ocean swells",
+      "Wave patterns",
+      "Currents"
+    ],
+    "reject": [
+      "Stars",
+      "Fish"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart",
+    "checked": true
+  },
+  {
+    "id": "mh-034",
+    "text": "What do weavers make from pandanus leaves?",
+    "answer": "Mats",
+    "accept": [
+      "Baskets",
+      "Mat",
+      "Hats",
+      "Handicrafts",
+      "Basket"
+    ],
+    "reject": [
+      "Shoes"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_the_Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-035",
+    "text": "Which traditional chief is called iroij?",
+    "answer": "High chief",
+    "accept": [
+      "Chief",
+      "King",
+      "Paramount chief"
+    ],
+    "reject": [
+      "Priest"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Micronesians",
+    "checked": true
+  },
+  {
+    "id": "mh-036",
+    "text": "Which poet performed at the UN climate summit in 2014?",
+    "answer": "Jetñil-Kijiner",
+    "accept": [
+      "Kathy Jetñil-Kijiner",
+      "Kathy Jetnil-Kijiner",
+      "Jetnil-Kijiner"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kathy_Jetn%CC%84il-Kijiner",
+    "checked": true
+  },
+  {
+    "id": "mh-037",
+    "text": "Which cartoon sponge's town may be under the test atoll?",
+    "answer": "SpongeBob",
+    "accept": [
+      "Spongebob",
+      "Sponge Bob",
+      "SpongeBob SquarePants"
+    ],
+    "reject": [
+      "Patrick"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+    "checked": true
+  },
+  {
+    "id": "mh-038",
+    "text": "Which hoop sport is the most popular?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands",
+    "checked": true
+  },
+  {
+    "id": "mh-039",
+    "text": "In which year did they first go to the Olympics?",
+    "answer": "2008",
+    "accept": [],
+    "reject": [
+      "2000",
+      "1996"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "mh-040",
+    "text": "Which team sport did they join last of all UN countries?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marshall_Islands_national_soccer_team",
+    "checked": true
+  }
+]

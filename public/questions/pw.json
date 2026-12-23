@@ -1,0 +1,549 @@
+[
+  {
+    "id": "pw-001",
+    "text": "Which country ran Palau after World War II?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Japan",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-002",
+    "text": "In which year did Palau become independent?",
+    "answer": "1994",
+    "accept": [],
+    "reject": [
+      "1986",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-003",
+    "text": "Which island saw a bloody battle in 1944?",
+    "answer": "Peleliu",
+    "accept": [],
+    "reject": [
+      "Koror"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Peleliu",
+    "checked": true
+  },
+  {
+    "id": "pw-004",
+    "text": "Which Asian country ruled between the World Wars?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Seas_Mandate",
+    "checked": true
+  },
+  {
+    "id": "pw-005",
+    "text": "Which European country sold the islands to Germany in 1899?",
+    "answer": "Spain",
+    "accept": [],
+    "reject": [
+      "Portugal",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-006",
+    "text": "Who was the first president, killed in 1985?",
+    "answer": "Haruo Remeliik",
+    "accept": [
+      "Remeliik"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haruo_Remeliik",
+    "checked": true
+  },
+  {
+    "id": "pw-007",
+    "text": "What is the capital since 2006?",
+    "answer": "Ngerulmud",
+    "accept": [],
+    "reject": [
+      "Koror",
+      "Melekeok"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ngerulmud",
+    "checked": true
+  },
+  {
+    "id": "pw-008",
+    "text": "Which town is the old capital and biggest?",
+    "answer": "Koror",
+    "accept": [],
+    "reject": [
+      "Airai"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Koror",
+    "checked": true
+  },
+  {
+    "id": "pw-009",
+    "text": "Which is the largest island?",
+    "answer": "Babeldaob",
+    "accept": [
+      "Babelthuap"
+    ],
+    "reject": [
+      "Koror",
+      "Peleliu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Babeldaob",
+    "checked": true
+  },
+  {
+    "id": "pw-010",
+    "text": "Which mushroom-shaped islands are on UNESCO's list?",
+    "answer": "Rock Islands",
+    "accept": [
+      "The Rock Islands",
+      "Chelbacheb"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rock_Islands",
+    "checked": true
+  },
+  {
+    "id": "pw-011",
+    "text": "Which stingless animals fill a famous lake?",
+    "answer": "Jellyfish",
+    "accept": [
+      "Golden jellyfish"
+    ],
+    "reject": [
+      "Stingrays",
+      "Sharks"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+    "checked": true
+  },
+  {
+    "id": "pw-012",
+    "text": "Which dive site is a wall and a hole: Blue ...?",
+    "answer": "Corner",
+    "accept": [
+      "Hole",
+      "Blue Corner",
+      "Blue Hole"
+    ],
+    "reject": [
+      "Lagoon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-013",
+    "text": "Which southern island is reached after Peleliu?",
+    "answer": "Angaur",
+    "accept": [],
+    "reject": [
+      "Kayangel"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Angaur",
+    "checked": true
+  },
+  {
+    "id": "pw-014",
+    "text": "Which northern atoll is a state of its own?",
+    "answer": "Kayangel",
+    "accept": [],
+    "reject": [
+      "Angaur"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kayangel",
+    "checked": true
+  },
+  {
+    "id": "pw-015",
+    "text": "Which ocean is Palau in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "Western Pacific"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-016",
+    "text": "Which country lies to the west?",
+    "answer": "Philippines",
+    "accept": [
+      "The Philippines"
+    ],
+    "reject": [
+      "Indonesia",
+      "Japan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-017",
+    "text": "What milky white mud do visitors smear on?",
+    "answer": "Limestone",
+    "accept": [
+      "Limestone mud",
+      "Coral mud"
+    ],
+    "reject": [
+      "Volcanic ash"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rock_Islands",
+    "checked": true
+  },
+  {
+    "id": "pw-018",
+    "text": "What is the yellow disc on the flag?",
+    "answer": "Moon",
+    "accept": [
+      "Full moon",
+      "The moon"
+    ],
+    "reject": [
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-019",
+    "text": "What colour is the background of the flag?",
+    "answer": "Blue",
+    "accept": [
+      "Light blue"
+    ],
+    "reject": [
+      "Red",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-020",
+    "text": "What currency is used?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "American dollar"
+    ],
+    "reject": [
+      "Yen"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-021",
+    "text": "What do visitors sign in their passport?",
+    "answer": "Pledge",
+    "accept": [
+      "Palau Pledge",
+      "The Palau Pledge",
+      "A pledge",
+      "Promise"
+    ],
+    "reject": [
+      "Contract"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-022",
+    "text": "What everyday lotion was banned in 2020 to save reefs?",
+    "answer": "Sunscreen",
+    "accept": [
+      "Sun cream",
+      "Suncream",
+      "Sunblock"
+    ],
+    "reject": [
+      "Shampoo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sunscreen",
+    "checked": true
+  },
+  {
+    "id": "pw-023",
+    "text": "Which animals got the world's first sanctuary here in 2009?",
+    "answer": "Sharks",
+    "accept": [
+      "Shark"
+    ],
+    "reject": [
+      "Whales",
+      "Turtles"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shark_sanctuary",
+    "checked": true
+  },
+  {
+    "id": "pw-024",
+    "text": "Which language is official with English?",
+    "answer": "Palauan",
+    "accept": [],
+    "reject": [
+      "Japanese",
+      "Chamorro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palauan_language",
+    "checked": true
+  },
+  {
+    "id": "pw-025",
+    "text": "What does \"alii\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Hi"
+    ],
+    "reject": [
+      "Goodbye",
+      "Thank you"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palauan_language",
+    "checked": true
+  },
+  {
+    "id": "pw-026",
+    "text": "Which shy sea mammal is protected here?",
+    "answer": "Dugong",
+    "accept": [
+      "Sea cow",
+      "Dugongs"
+    ],
+    "reject": [
+      "Walrus",
+      "Seal"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dugong",
+    "checked": true
+  },
+  {
+    "id": "pw-027",
+    "text": "Which flying animal is cooked in soup?",
+    "answer": "Fruit bat",
+    "accept": [
+      "Bat",
+      "Bats",
+      "Fruit bats"
+    ],
+    "reject": [
+      "Pigeon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bat_as_food",
+    "checked": true
+  },
+  {
+    "id": "pw-028",
+    "text": "Which root vegetable is grown by women?",
+    "answer": "Taro",
+    "accept": [],
+    "reject": [
+      "Potato",
+      "Carrot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-029",
+    "text": "Which nut is chewed with lime?",
+    "answer": "Betel",
+    "accept": [
+      "Betel nut",
+      "Areca",
+      "Areca nut"
+    ],
+    "reject": [
+      "Peanut"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Areca_nut",
+    "checked": true
+  },
+  {
+    "id": "pw-030",
+    "text": "Which soup is made of taro leaves and coconut?",
+    "answer": "Demok",
+    "accept": [],
+    "reject": [
+      "Miso"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-031",
+    "text": "Which bento lunch comes from past rulers?",
+    "answer": "Japanese",
+    "accept": [
+      "Japan"
+    ],
+    "reject": [
+      "Chinese"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-032",
+    "text": "What is a men's meeting house called?",
+    "answer": "Bai",
+    "accept": [],
+    "reject": [
+      "Fale",
+      "Maneaba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-033",
+    "text": "Who picks the male chiefs in the clans?",
+    "answer": "Women",
+    "accept": [
+      "Senior women",
+      "The women",
+      "Female elders"
+    ],
+    "reject": [
+      "Priests",
+      "Men"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-034",
+    "text": "Which US reality TV show was filmed here in 2005?",
+    "answer": "Survivor",
+    "accept": [
+      "Survivor: Palau"
+    ],
+    "reject": [
+      "Big Brother"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Survivor%3A_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-035",
+    "text": "Which bat and ball sport is the most popular?",
+    "answer": "Baseball",
+    "accept": [],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baseball_in_Palau",
+    "checked": true
+  },
+  {
+    "id": "pw-036",
+    "text": "In which year did Palau first go to the Olympics?",
+    "answer": "2000",
+    "accept": [],
+    "reject": [
+      "1996",
+      "2008"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palau_at_the_Olympics",
+    "checked": true
+  }
+]

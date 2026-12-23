@@ -1,0 +1,601 @@
+[
+  {
+    "id": "tv-001",
+    "text": "What were the islands called before 1975?",
+    "answer": "Ellice Islands",
+    "accept": [
+      "Ellice",
+      "The Ellice Islands"
+    ],
+    "reject": [
+      "Gilbert Islands"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-002",
+    "text": "In which year did Tuvalu become independent?",
+    "answer": "1978",
+    "accept": [],
+    "reject": [
+      "1975",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-003",
+    "text": "Which country ruled until independence?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "USA"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-004",
+    "text": "Which islands was Tuvalu joined to as a colony?",
+    "answer": "Gilbert Islands",
+    "accept": [
+      "Gilbert",
+      "Kiribati",
+      "Gilberts"
+    ],
+    "reject": [
+      "Solomon Islands"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gilbert_and_Ellice_Islands",
+    "checked": true
+  },
+  {
+    "id": "tv-005",
+    "text": "Which first prime minister led independence?",
+    "answer": "Toaripi Lauti",
+    "accept": [
+      "Lauti"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Toaripi_Lauti",
+    "checked": true
+  },
+  {
+    "id": "tv-006",
+    "text": "Which country's bombers used the wartime runway?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Japan",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Funafuti_International_Airport",
+    "checked": true
+  },
+  {
+    "id": "tv-007",
+    "text": "What is the capital?",
+    "answer": "Funafuti",
+    "accept": [],
+    "reject": [
+      "Fongafale",
+      "Nanumea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Funafuti",
+    "checked": true
+  },
+  {
+    "id": "tv-008",
+    "text": "Which ocean is Tuvalu in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "South Pacific"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-009",
+    "text": "How many main islands are there?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "8",
+      "5"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-010",
+    "text": "What are ring-shaped coral islands called?",
+    "answer": "Atolls",
+    "accept": [
+      "Atoll"
+    ],
+    "reject": [
+      "Fjords",
+      "Volcanoes"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-011",
+    "text": "What do locals play and sleep on when no planes come?",
+    "answer": "Runway",
+    "accept": [
+      "The runway",
+      "Airstrip",
+      "Airport"
+    ],
+    "reject": [
+      "Beach"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Funafuti_International_Airport",
+    "checked": true
+  },
+  {
+    "id": "tv-012",
+    "text": "Which islet of the capital holds most people?",
+    "answer": "Fongafale",
+    "accept": [
+      "Fogafale"
+    ],
+    "reject": [
+      "Vaiaku"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fongafale",
+    "checked": true
+  },
+  {
+    "id": "tv-013",
+    "text": "Which is the northernmost atoll?",
+    "answer": "Nanumea",
+    "accept": [],
+    "reject": [
+      "Niulakita"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nanumea",
+    "checked": true
+  },
+  {
+    "id": "tv-014",
+    "text": "Which is the southernmost island?",
+    "answer": "Niulakita",
+    "accept": [],
+    "reject": [
+      "Nanumea"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Niulakita",
+    "checked": true
+  },
+  {
+    "id": "tv-015",
+    "text": "Which country has the flights that link Tuvalu to the world?",
+    "answer": "Fiji",
+    "accept": [],
+    "reject": [
+      "Samoa",
+      "Australia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Funafuti_International_Airport",
+    "checked": true
+  },
+  {
+    "id": "tv-016",
+    "text": "Which atoll has the secondary school, Motufoua?",
+    "answer": "Vaitupu",
+    "accept": [],
+    "reject": [
+      "Nui"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vaitupu",
+    "checked": true
+  },
+  {
+    "id": "tv-017",
+    "text": "Which web ending earns the country money?",
+    "answer": ".tv",
+    "accept": [
+      "tv",
+      "dot tv"
+    ],
+    "reject": [
+      ".com",
+      ".tu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/.tv",
+    "checked": true
+  },
+  {
+    "id": "tv-018",
+    "text": "What small pictures for letters did Tuvalu become known for?",
+    "answer": "Stamps",
+    "accept": [
+      "Postage stamps",
+      "Stamp"
+    ],
+    "reject": [
+      "Postcards"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-019",
+    "text": "What threat could cover the islands?",
+    "answer": "Sea level rise",
+    "accept": [
+      "Rising sea",
+      "Rising seas",
+      "Sea",
+      "Climate change",
+      "Rising sea levels",
+      "The sea"
+    ],
+    "reject": [
+      "Volcano",
+      "Earthquake"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Climate_change_in_Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-020",
+    "text": "Which country offers visas under the Falepili Union?",
+    "answer": "Australia",
+    "accept": [],
+    "reject": [
+      "New Zealand",
+      "Fiji"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Australia%E2%80%93Tuvalu_relations",
+    "checked": true
+  },
+  {
+    "id": "tv-021",
+    "text": "In what did the foreign minister stand to speak to COP26?",
+    "answer": "Water",
+    "accept": [
+      "Sea",
+      "The sea",
+      "Seawater",
+      "Ocean"
+    ],
+    "reject": [
+      "Sand"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Simon_Kofe",
+    "checked": true
+  },
+  {
+    "id": "tv-022",
+    "text": "How many stars are on the flag?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "8",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-023",
+    "text": "Which other flag is in the corner of the flag?",
+    "answer": "Union Jack",
+    "accept": [
+      "British",
+      "UK",
+      "Union Flag",
+      "British flag"
+    ],
+    "reject": [
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-024",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Tuvaluan dollar",
+      "Australian dollar",
+      "AUD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_dollar",
+    "checked": true
+  },
+  {
+    "id": "tv-025",
+    "text": "What language is spoken, besides English?",
+    "answer": "Tuvaluan",
+    "accept": [
+      "Tuvalu"
+    ],
+    "reject": [
+      "Samoan",
+      "Gilbertese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_language",
+    "checked": true
+  },
+  {
+    "id": "tv-026",
+    "text": "What does the name \"Tuvalu\" say: how many standing together?",
+    "answer": "8",
+    "accept": [
+      "Eight"
+    ],
+    "reject": [
+      "9",
+      "Nine"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-027",
+    "text": "Which root is grown in pits as a staple?",
+    "answer": "Pulaka",
+    "accept": [
+      "Swamp taro",
+      "Taro",
+      "Giant swamp taro"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pulaka",
+    "checked": true
+  },
+  {
+    "id": "tv-028",
+    "text": "Which tree gives milk, oil and toddy?",
+    "answer": "Coconut",
+    "accept": [
+      "Coconut palm",
+      "Coconut tree",
+      "Palm"
+    ],
+    "reject": [
+      "Banana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tv-029",
+    "text": "Which land crab is a treat?",
+    "answer": "Coconut crab",
+    "accept": [
+      "Coconut crabs"
+    ],
+    "reject": [
+      "King crab"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tv-030",
+    "text": "What is the sweet sap drink from coconut palms called?",
+    "answer": "Toddy",
+    "accept": [
+      "Kaleve",
+      "Palm toddy"
+    ],
+    "reject": [
+      "Kava"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tv-031",
+    "text": "Which starchy tree fruit is baked or fried?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tv-032",
+    "text": "Which big ocean fish earns licence fees?",
+    "answer": "Tuna",
+    "accept": [
+      "Skipjack"
+    ],
+    "reject": [
+      "Salmon",
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-033",
+    "text": "Which traditional dance and song form is performed in groups?",
+    "answer": "Fatele",
+    "accept": [],
+    "reject": [
+      "Siva",
+      "Hula"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fatele",
+    "checked": true
+  },
+  {
+    "id": "tv-034",
+    "text": "What is the community hall called?",
+    "answer": "Maneapa",
+    "accept": [
+      "Falekaupule",
+      "Maneaba"
+    ],
+    "reject": [
+      "Marae"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-035",
+    "text": "Which local ball game uses two balls?",
+    "answer": "Te ano",
+    "accept": [
+      "Ano"
+    ],
+    "reject": [
+      "Kilikiti"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Te_ano",
+    "checked": true
+  },
+  {
+    "id": "tv-036",
+    "text": "Which version of an English bat game is played?",
+    "answer": "Kilikiti",
+    "accept": [
+      "Kirikiti",
+      "Cricket"
+    ],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu",
+    "checked": true
+  },
+  {
+    "id": "tv-037",
+    "text": "Which sport is the national team not yet in FIFA for?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "tv-038",
+    "text": "Which strength sport did Tuvalu enter at the 2008 Olympics?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu_at_the_2008_Summer_Olympics",
+    "checked": true
+  }
+]

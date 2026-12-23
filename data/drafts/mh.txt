@@ -1,0 +1,40 @@
+Which country ran the islands after World War II?|USA|United States;America;US|Japan;Britain|hi e|Trust Territory of the Pacific Islands|United States
+Which atoll was used for nuclear tests?|Bikini|Bikini Atoll;Enewetak|Majuro|hi e|Bikini Atoll|nuclear
+What was the biggest US bomb test called, in 1954?|Castle Bravo|Bravo|Ivy Mike;Trinity|hi m|Castle Bravo|1954
+Which Asian country held the islands before 1944?|Japan||China|hi e|South Seas Mandate|Japan
+Which English captain are the islands named after?|John Marshall|Marshall|James Cook|hi m|John Marshall (Royal Navy officer)|Marshall Islands
+In which year of the 1980s did self-rule with a US pact begin?|1986||1966;1996|hi m|Marshall Islands|1986
+Who was the first president?|Amata Kabua|Kabua||hi h|Amata Kabua|(first|president)
+What is the capital?|Majuro||Ebeye;Kwajalein|pl e|Majuro|capital
+Which ocean are the islands in?|Pacific|Pacific Ocean|Indian;Atlantic|pl e|Marshall Islands|Pacific
+Which atoll has a US missile range?|Kwajalein|Kwaj|Majuro|pl m|Kwajalein Atoll|(missile|Missile)
+Which crowded islet is next to the missile base?|Ebeye||Laura|pl m|Ebeye Island|(dense|crowd|popul)
+What are the two island chains named after: Sunrise and ...?|Sunset||Moonrise|pl m|Marshall Islands|[Ss]unset
+What is the sunrise chain called?|Ratak|Ratak Chain|Ralik|pl h|Ratak Chain|(sunrise|Sunrise|east)
+What is the sunset chain called?|Ralik|Ralik Chain|Ratak|pl h|Ralik Chain|(sunset|Sunset|west)
+Which quiet beach end of the capital is named like a woman?|Laura|Laura Beach|Rita|pl h|Laura, Marshall Islands|(Majuro|west)
+What are the ring-shaped coral islands called?|Atolls|Atoll|Fjords|pl e|Marshall Islands|atoll
+Which concrete dome covers nuclear waste?|Runit|Runit Dome;Cactus Dome;The Tomb|Bikini|pl m|Runit Island|(dome|Dome)
+Which US aircraft carrier wreck lies at the test atoll?|Saratoga|USS Saratoga|Enterprise|pl h|USS Saratoga (CV-3)|Bikini
+Which swimsuit took its name from an atoll here?|Bikini|The bikini|Tankini|ev e|Bikini|[Aa]toll
+What currency is used?|US dollar|Dollar;USD;American dollar|Yen|ev e|Marshall Islands|United States dollar
+What does "yokwe" mean?|Hello|Hi;Love;Goodbye;Love to you|Thank you|ev e|Marshallese language|([Yy]okwe|[Ii]o̧kwe|hello)
+How many points does the flag's star have?|24|Twenty-four;Twenty four|12;16|ev h|Flag of the Marshall Islands|(24|twenty-four)
+Which two stripe colours cross the blue flag: white and ...?|Orange||Red;Green|ev m|Flag of the Marshall Islands|orange
+What do thousands of the world's ships fly from here?|Flag|Flag of convenience;The flag;Marshall Islands flag|Sail|ev m|Marshall Islands|(flag of convenience|ship|registry)
+Which language is official with English?|Marshallese|Ebon;Kajin Majel|Japanese;Chuukese|ev e|Marshallese language|official
+What animals fill the national sanctuary set up in 2011?|Sharks|Shark|Whales;Turtles|ev m|Shark sanctuary|Marshall
+Which tree gives copra, oil and milk?|Coconut|Coconut palm;Coconut tree;Palm|Banana|fo e|Marshall Islands|coconut
+Which starchy tree fruit is a staple?|Breadfruit||Jackfruit|fo e|Marshall Islands|breadfruit
+Which orange segmented fruit is chewed like floss?|Pandanus|Bob;Screwpine;Screw pine|Pineapple|fo m|Pandanus tectorius|(Marshall|chew)
+Which fish is processed in the capital?|Tuna||Salmon|fo e|Economy of the Marshall Islands|tuna
+Which starchy flour comes from a root used on the atolls?|Arrowroot|Makmok|Wheat|fo h|Tacca leontopetaloides|(Marshall|starch|arrowroot)
+What did sailors make from sticks and shells?|Charts|Stick charts;Maps;Map;Stick chart;Chart|Boats|cu e|Marshall Islands stick chart|(chart|map)
+What did sailors' stick charts show most of all?|Waves|Swells;Ocean swells;Wave patterns;Currents|Stars;Fish|cu m|Marshall Islands stick chart|swell
+What do weavers make from pandanus leaves?|Mats|Baskets;Mat;Hats;Handicrafts;Basket|Shoes|cu m|Culture of the Marshall Islands|(mat|basket|handicraft|weav)
+Which traditional chief is called iroij?|High chief|Chief;King;Paramount chief|Priest|cu h|Marshallese people|([Ii]roij|chief)
+Which poet performed at the UN climate summit in 2014?|Jetñil-Kijiner|Kathy Jetñil-Kijiner;Kathy Jetnil-Kijiner;Jetnil-Kijiner||cu h|Kathy Jetn̄il-Kijiner|2014
+Which cartoon sponge's town may be under the test atoll?|SpongeBob|Spongebob;Sponge Bob;SpongeBob SquarePants|Patrick|cu m|Bikini Bottom|Bikini
+Which hoop sport is the most popular?|Basketball||Football|sp e|Sport in the Marshall Islands|[Bb]asketball
+In which year did they first go to the Olympics?|2008||2000;1996|sp h|Marshall Islands at the Olympics|2008
+Which team sport did they join last of all UN countries?|Football|Soccer|Cricket;Rugby|sp m|Marshall Islands national soccer team|(football|soccer)

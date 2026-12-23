@@ -1,0 +1,38 @@
+What were the islands called before 1975?|Ellice Islands|Ellice;The Ellice Islands|Gilbert Islands|hi e|Ellice Islands|Ellice
+In which year did Tuvalu become independent?|1978||1975;1980|hi m|Tuvalu|1978
+Which country ruled until independence?|Britain|UK;United Kingdom;Great Britain;England|France;USA|hi m|Tuvalu|Brit
+Which islands was Tuvalu joined to as a colony?|Gilbert Islands|Gilbert;Kiribati;Gilberts|Solomon Islands|hi m|Gilbert and Ellice Islands|Gilbert
+Which first prime minister led independence?|Toaripi Lauti|Lauti||hi h|Toaripi Lauti|(first|prime minister)
+Which country's bombers used the wartime runway?|USA|United States;America;US|Japan;Britain|hi h|Funafuti International Airport|(United States|American|USAAF)
+What is the capital?|Funafuti||Fongafale;Nanumea|pl e|Funafuti|capital
+Which ocean is Tuvalu in?|Pacific|Pacific Ocean;South Pacific|Indian;Atlantic|pl e|Tuvalu|Pacific
+How many main islands are there?|9|Nine|8;5|pl m|Tuvalu|nine
+What are ring-shaped coral islands called?|Atolls|Atoll|Fjords;Volcanoes|pl e|Tuvalu|atoll
+What do locals play and sleep on when no planes come?|Runway|The runway;Airstrip;Airport|Beach|pl e|Funafuti International Airport|(runway|airstrip)
+Which islet of the capital holds most people?|Fongafale|Fogafale|Vaiaku|pl h|Fongafale|(islet|largest)
+Which is the northernmost atoll?|Nanumea||Niulakita|pl h|Nanumea|north
+Which is the southernmost island?|Niulakita||Nanumea|pl h|Niulakita|south
+Which country has the flights that link Tuvalu to the world?|Fiji||Samoa;Australia|pl m|Funafuti International Airport|Fiji
+Which atoll has the secondary school, Motufoua?|Vaitupu||Nui|pl h|Vaitupu|(Motufoua|school)
+Which web ending earns the country money?|.tv|tv;dot tv|.com;.tu|ev e|.tv|Tuvalu
+What small pictures for letters did Tuvalu become known for?|Stamps|Postage stamps;Stamp|Postcards|ev m|Postage stamps and postal history of Tuvalu|stamp
+What threat could cover the islands?|Sea level rise|Rising sea;Rising seas;Sea;Climate change;Rising sea levels;The sea|Volcano;Earthquake|ev e|Climate change in Tuvalu|sea
+Which country offers visas under the Falepili Union?|Australia||New Zealand;Fiji|ev m|Australia–Tuvalu Falepili Union|Australia
+In what did the foreign minister stand to speak to COP26?|Water|Sea;The sea;Seawater;Ocean|Sand|ev m|Simon Kofe|(water|sea)
+How many stars are on the flag?|9|Nine|8;5|ev m|Flag of Tuvalu|nine
+Which other flag is in the corner of the flag?|Union Jack|British;UK;Union Flag;British flag|French|ev e|Flag of Tuvalu|Union
+What currency is used?|Dollar|Tuvaluan dollar;Australian dollar;AUD|Pound|ev e|Tuvaluan dollar|dollar
+What language is spoken, besides English?|Tuvaluan|Tuvalu|Samoan;Gilbertese|ev e|Tuvaluan language|Tuvalu
+What does the name "Tuvalu" say: how many standing together?|8|Eight|9;Nine|ev h|Tuvalu|eight
+Which root is grown in pits as a staple?|Pulaka|Swamp taro;Taro;Giant swamp taro|Potato|fo m|Pulaka|(pit|taro)
+Which tree gives milk, oil and toddy?|Coconut|Coconut palm;Coconut tree;Palm|Banana|fo e|Cuisine of Tuvalu|coconut
+Which land crab is a treat?|Coconut crab|Coconut crabs|King crab|fo m|Cuisine of Tuvalu|coconut crab
+What is the sweet sap drink from coconut palms called?|Toddy|Kaleve;Palm toddy|Kava|fo h|Cuisine of Tuvalu|(toddy|kaleve)
+Which starchy tree fruit is baked or fried?|Breadfruit||Jackfruit|fo m|Cuisine of Tuvalu|breadfruit
+Which big ocean fish earns licence fees?|Tuna|Skipjack|Salmon;Cod|fo e|Economy of Tuvalu|(tuna|fish)
+Which traditional dance and song form is performed in groups?|Fatele||Siva;Hula|cu m|Fatele|(dance|song)
+What is the community hall called?|Maneapa|Falekaupule;Maneaba|Marae|cu h|Culture of Tuvalu|([Ff]alekaupule|maneapa)
+Which local ball game uses two balls?|Te ano|Ano|Kilikiti|sp m|Te ano|(ball|game)
+Which version of an English bat game is played?|Kilikiti|Kirikiti;Cricket|Baseball|sp h|Culture of Tuvalu|(kilikiti|cricket)
+Which sport is the national team not yet in FIFA for?|Football|Soccer|Rugby|sp e|Tuvalu national football team|FIFA
+Which strength sport did Tuvalu enter at the 2008 Olympics?|Weightlifting|Weight lifting|Swimming|sp h|Tuvalu at the 2008 Summer Olympics|(weightlifting|athletics)

@@ -1,0 +1,577 @@
+[
+  {
+    "id": "vu-001",
+    "text": "What were the islands called before 1980?",
+    "answer": "New Hebrides",
+    "accept": [
+      "The New Hebrides"
+    ],
+    "reject": [
+      "New Caledonia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Hebrides",
+    "checked": true
+  },
+  {
+    "id": "vu-002",
+    "text": "Which two countries ruled them together: Britain and ...?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Germany",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Hebrides",
+    "checked": true
+  },
+  {
+    "id": "vu-003",
+    "text": "In which year did Vanuatu become independent?",
+    "answer": "1980",
+    "accept": [],
+    "reject": [
+      "1978",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-004",
+    "text": "Which captain named the New Hebrides?",
+    "answer": "Cook",
+    "accept": [
+      "James Cook",
+      "Captain Cook"
+    ],
+    "reject": [
+      "Bligh"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/New_Hebrides",
+    "checked": true
+  },
+  {
+    "id": "vu-005",
+    "text": "Which Anglican priest was the first prime minister?",
+    "answer": "Walter Lini",
+    "accept": [
+      "Lini"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Walter_Lini",
+    "checked": true
+  },
+  {
+    "id": "vu-006",
+    "text": "Which buried chief's tomb is on UNESCO's list?",
+    "answer": "Roi Mata",
+    "accept": [
+      "Chief Roi Mata"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Roi_Mata",
+    "checked": true
+  },
+  {
+    "id": "vu-007",
+    "text": "Which 1980 rebellion was named after a fruit?",
+    "answer": "Coconut War",
+    "accept": [
+      "Coconut",
+      "The Coconut War"
+    ],
+    "reject": [
+      "Banana War"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coconut_War",
+    "checked": true
+  },
+  {
+    "id": "vu-008",
+    "text": "What is the capital?",
+    "answer": "Port Vila",
+    "accept": [
+      "Vila"
+    ],
+    "reject": [
+      "Luganville"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_Vila",
+    "checked": true
+  },
+  {
+    "id": "vu-009",
+    "text": "Which is the largest island?",
+    "answer": "Espiritu Santo",
+    "accept": [
+      "Santo"
+    ],
+    "reject": [
+      "Efate"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Espiritu_Santo",
+    "checked": true
+  },
+  {
+    "id": "vu-010",
+    "text": "Which island is the capital on?",
+    "answer": "Efate",
+    "accept": [],
+    "reject": [
+      "Tanna",
+      "Santo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Efate",
+    "checked": true
+  },
+  {
+    "id": "vu-011",
+    "text": "Which volcano can you stand on the rim of?",
+    "answer": "Yasur",
+    "accept": [
+      "Mount Yasur",
+      "Mt Yasur"
+    ],
+    "reject": [
+      "Ambrym"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Yasur",
+    "checked": true
+  },
+  {
+    "id": "vu-012",
+    "text": "Mount Yasur is on which island?",
+    "answer": "Tanna",
+    "accept": [],
+    "reject": [
+      "Erromango"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tanna_(island)",
+    "checked": true
+  },
+  {
+    "id": "vu-013",
+    "text": "Which second town is on Santo?",
+    "answer": "Luganville",
+    "accept": [],
+    "reject": [
+      "Port Vila"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Luganville",
+    "checked": true
+  },
+  {
+    "id": "vu-014",
+    "text": "Which famous white beach is on Santo?",
+    "answer": "Champagne Beach",
+    "accept": [
+      "Champagne"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Espiritu_Santo",
+    "checked": true
+  },
+  {
+    "id": "vu-015",
+    "text": "Dumped US army gear lies at which \"Dollar Point\"?",
+    "answer": "Million",
+    "accept": [
+      "Million Dollar Point",
+      "Million Dollar",
+      "One million"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Naval_Advance_Base_Espiritu_Santo",
+    "checked": true
+  },
+  {
+    "id": "vu-016",
+    "text": "Which luxury liner sank here in 1942?",
+    "answer": "Coolidge",
+    "accept": [
+      "President Coolidge",
+      "SS President Coolidge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/SS_President_Coolidge",
+    "checked": true
+  },
+  {
+    "id": "vu-017",
+    "text": "Which island is known for black magic and two volcanoes?",
+    "answer": "Ambrym",
+    "accept": [],
+    "reject": [
+      "Malakula"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ambrym",
+    "checked": true
+  },
+  {
+    "id": "vu-018",
+    "text": "Which highest mountain is on the largest island?",
+    "answer": "Tabwemasana",
+    "accept": [
+      "Mount Tabwemasana"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Tabwemasana",
+    "checked": true
+  },
+  {
+    "id": "vu-019",
+    "text": "Which root and coconut pudding is the national dish?",
+    "answer": "Laplap",
+    "accept": [
+      "Lap lap"
+    ],
+    "reject": [
+      "Tuluk"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Laplap",
+    "checked": true
+  },
+  {
+    "id": "vu-020",
+    "text": "Which very strong root drink is drunk at dusk?",
+    "answer": "Kava",
+    "accept": [],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kava",
+    "checked": true
+  },
+  {
+    "id": "vu-021",
+    "text": "What are kava bars called?",
+    "answer": "Nakamal",
+    "accept": [
+      "Nakamals",
+      "Kava bar",
+      "Kava bars"
+    ],
+    "reject": [
+      "Pub"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nakamal",
+    "checked": true
+  },
+  {
+    "id": "vu-022",
+    "text": "Which giant land crustacean is a delicacy?",
+    "answer": "Coconut crab",
+    "accept": [
+      "Coconut crabs"
+    ],
+    "reject": [
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coconut_crab",
+    "checked": true
+  },
+  {
+    "id": "vu-023",
+    "text": "Which cattle product from here is prized for its taste?",
+    "answer": "Beef",
+    "accept": [
+      "Steak"
+    ],
+    "reject": [
+      "Milk"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-024",
+    "text": "What currency is used?",
+    "answer": "Vatu",
+    "accept": [],
+    "reject": [
+      "Kina",
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vanuatu_vatu",
+    "checked": true
+  },
+  {
+    "id": "vu-025",
+    "text": "Which pidgin language unites the country?",
+    "answer": "Bislama",
+    "accept": [],
+    "reject": [
+      "Pijin",
+      "Tok Pisin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bislama",
+    "checked": true
+  },
+  {
+    "id": "vu-026",
+    "text": "Which animal tusk is on the flag?",
+    "answer": "Boar",
+    "accept": [
+      "Boar's tusk",
+      "Pig",
+      "Pig's tusk",
+      "Boar tusk"
+    ],
+    "reject": [
+      "Elephant"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-027",
+    "text": "What does Vanuatu boast the world's only one of, underwater?",
+    "answer": "Post office",
+    "accept": [
+      "Underwater post office"
+    ],
+    "reject": [
+      "Bank"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mele_(island)",
+    "checked": true
+  },
+  {
+    "id": "vu-028",
+    "text": "Which record per person does Vanuatu hold for speech?",
+    "answer": "Languages",
+    "accept": [
+      "Most languages",
+      "Language"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-029",
+    "text": "Which 2015 cyclone flattened the capital?",
+    "answer": "Pam",
+    "accept": [
+      "Cyclone Pam"
+    ],
+    "reject": [
+      "Harold",
+      "Winston"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cyclone_Pam",
+    "checked": true
+  },
+  {
+    "id": "vu-030",
+    "text": "What do the national motto's words \"Long God yumi ...\" end with?",
+    "answer": "Stanap",
+    "accept": [],
+    "reject": [
+      "Sidaon"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-031",
+    "text": "What do men tie to their ankles on Pentecost Island?",
+    "answer": "Vines",
+    "accept": [
+      "Vine",
+      "Liana",
+      "Lianas"
+    ],
+    "reject": [
+      "Ropes",
+      "Bungee"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Land_diving",
+    "checked": true
+  },
+  {
+    "id": "vu-032",
+    "text": "Which sport did Pentecost's land diving inspire?",
+    "answer": "Bungee jumping",
+    "accept": [
+      "Bungee",
+      "Bungy",
+      "Bungy jumping"
+    ],
+    "reject": [
+      "Skydiving"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Land_diving",
+    "checked": true
+  },
+  {
+    "id": "vu-033",
+    "text": "Which mysterious American is worshipped on Tanna?",
+    "answer": "John Frum",
+    "accept": [
+      "Frum",
+      "Jon Frum"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_Frum",
+    "checked": true
+  },
+  {
+    "id": "vu-034",
+    "text": "Which British royal was a god to one village?",
+    "answer": "Prince Philip",
+    "accept": [
+      "Philip",
+      "Duke of Edinburgh"
+    ],
+    "reject": [
+      "Charles",
+      "Queen Elizabeth"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prince_Philip_movement",
+    "checked": true
+  },
+  {
+    "id": "vu-035",
+    "text": "Which Oscar-nominated 2015 film is named after an island?",
+    "answer": "Tanna",
+    "accept": [],
+    "reject": [
+      "Moana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tanna_(film)",
+    "checked": true
+  },
+  {
+    "id": "vu-036",
+    "text": "Which designs are drawn in one line in the sand?",
+    "answer": "Sand drawing",
+    "accept": [
+      "Sand drawings",
+      "Sandroing",
+      "Sandrawing"
+    ],
+    "reject": [
+      "Mandala"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sand_drawing",
+    "checked": true
+  },
+  {
+    "id": "vu-037",
+    "text": "Which women's beach pair sport won Commonwealth bronze in 2018?",
+    "answer": "Volleyball",
+    "accept": [
+      "Beach volleyball"
+    ],
+    "reject": [
+      "Tennis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vanuatu_at_the_2018_Commonwealth_Games",
+    "checked": true
+  },
+  {
+    "id": "vu-038",
+    "text": "Which sport is the most popular among men?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Vanuatu",
+    "checked": true
+  },
+  {
+    "id": "vu-039",
+    "text": "Which US reality TV show filmed here in 2004?",
+    "answer": "Survivor",
+    "accept": [
+      "Survivor: Vanuatu"
+    ],
+    "reject": [
+      "Big Brother"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Survivor%3A_Vanuatu",
+    "checked": true
+  }
+]

@@ -1,0 +1,44 @@
+Which country ran Papua New Guinea until 1975?|Australia||Britain;Germany|hi e|Papua New Guinea|Australia
+In which year did it become independent?|1975||1970;1962|hi e|Papua New Guinea|1975
+Who was the first prime minister?|Michael Somare|Somare|Peter O'Neill|hi m|Michael Somare|(first|father)
+Which jungle track did Australians and Japanese fight on?|Kokoda|Kokoda Track;Kokoda Trail||hi e|Kokoda Track campaign|1942
+Which European country ruled the north until 1914?|Germany||France;Spain|hi m|German New Guinea|German
+Which island fought to break away from 1988?|Bougainville||Manus|hi m|Bougainville conflict|1988
+Which old farming site is on UNESCO's list?|Kuk|Kuk Swamp||hi h|Kuk Swamp|(UNESCO|World Heritage|agricultur)
+What is the capital?|Port Moresby|Moresby|Lae|pl e|Port Moresby|capital
+Which country shares the island of New Guinea?|Indonesia||Australia|pl e|New Guinea|Indonesia
+Which second city is an industrial port?|Lae||Madang;Goroka|pl m|Lae|second
+Which highest mountain can be climbed at dawn?|Mount Wilhelm|Wilhelm|Giluwe|pl m|Mount Wilhelm|highest
+Which great river is famous for carving?|Sepik|Sepik River|Fly|pl m|Sepik|(river|art)
+Which town was buried by volcanoes in 1994?|Rabaul||Kavieng|pl m|Rabaul|1994
+Which volcano destroyed much of Rabaul?|Tavurvur|Vulcan|Lamington|pl h|Tavurvur|Rabaul
+Which island group is named after a German chancellor?|Bismarck|Bismarck Archipelago||pl h|Bismarck Archipelago|(Bismarck|chancellor)
+Which sea lies off the south?|Coral Sea|Coral|Tasman|pl h|Coral Sea|Papua New Guinea
+Which long southern river shares its name with an insect?|Fly|Fly River|Sepik|pl h|Fly River|Papua New Guinea
+How many languages are spoken, about: 80, 300 or 840?|840|800;Over 800;850;839|80;300|ev e|Languages of Papua New Guinea|8[0-9]{2}
+Which English-based language do most people share?|Tok Pisin|Pidgin;Pisin;Pidgin English|Hiri Motu|ev e|Tok Pisin|(creole|spoken)
+Which third official language comes from trading voyages?|Hiri Motu|Motu;Police Motu|Tok Pisin|ev h|Hiri Motu|official
+Bird of ... what is on the flag?|Paradise|Bird of paradise;Bird-of-paradise;Raggiana;Kumul|Prey|ev e|Flag of Papua New Guinea|bird.of.paradise
+What currency is used?|Kina|Papua New Guinean kina;PGK|Toea;Dollar|ev e|Papua New Guinean kina|currency
+What was the kina originally?|Shell|A shell;Pearl shell;Sea shell|Coin;Bead|ev m|Papua New Guinean kina|shell
+What are there 100 of in a kina?|Toea|Toeas|Cents;Pence|ev h|Papua New Guinean kina|toea
+Which southern stars are on the flag?|Southern Cross|The Southern Cross;Crux|Orion|ev m|Flag of Papua New Guinea|Southern Cross
+Which flightless bird is large and dangerous?|Cassowary|Cassowaries|Emu;Kiwi|ev e|Cassowary|New Guinea
+Which marsupial climbs trees in the highlands?|Tree kangaroo|Tree-kangaroo;Tree kangaroos;Cuscus|Koala|ev m|Tree-kangaroo|New Guinea
+Which orange highland root is the main food?|Sweet potato|Kaukau;Sweet potatoes|Carrot;Potato|fo e|Sweet potato|Papua New Guinea
+Which earth oven feast has pork and roots?|Mumu||Lovo;Hangi|fo e|Mumu|(oven|pit|cook)
+Which palm starch is eaten in the lowlands?|Sago|Saksak|Taro|fo m|Sago|New Guinea
+Which hot drink is grown in the highlands?|Coffee|Café|Tea|fo m|Coffee production in Papua New Guinea|coffee
+Which nut is chewed and turns mouths red?|Betel|Betel nut;Buai;Areca nut;Areca|Peanut|fo e|Areca nut|Papua New Guinea
+Which animal is a sign of wealth at weddings?|Pig|Pigs|Cow;Goat|ev m|Bride price|(pig|Papua New Guinea)
+Which highland festival gathers face-painted tribes each September?|Goroka Show|Goroka;Goroka Festival|Hagen Show|cu e|Goroka|[Ss]how
+Which mud-covered men wear big clay masks?|Asaro|Asaro Mudmen;Mudmen;Mud men|Huli|cu m|Asaro Mudmen|(mask|mud)
+Which wigmen paint their faces yellow?|Huli|Huli wigmen|Asaro|cu m|Huli people|(wig|Wig)
+Which islands trade shells in the kula ring?|Trobriand|Trobriand Islands;Trobriands|Bismarck|cu h|Kula ring|Trobriand
+Which singer George is a Rabaul star with Not Drowning, Waving?|Telek|George Telek||cu h|George Telek|Rabaul
+Which game with an English origin did islanders make their own?|Cricket|Trobriand cricket|Rugby|cu h|Trobriand cricket|cricket
+Which sport is the national obsession?|Rugby league|League;Rugby|Football;Cricket|sp e|Rugby league in Papua New Guinea|(national|popular)
+What is the rugby league team called?|Kumuls|The Kumuls|Hunters;Orchids|sp m|Papua New Guinea national rugby league team|Kumul
+Which Melbourne Storm centre came from the highlands?|Justin Olam|Olam||sp h|Justin Olam|Melbourne Storm
+What is the women's rugby league team called?|Orchids|The Orchids|Kumuls|sp h|Papua New Guinea women's national rugby league team|Orchids
+What is the cricket team called?|Barramundis|The Barramundis|Kumuls|sp m|Papua New Guinea national cricket team|Barramundi

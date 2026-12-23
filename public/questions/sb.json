@@ -1,0 +1,605 @@
+[
+  {
+    "id": "sb-001",
+    "text": "Which island saw a huge battle from 1942?",
+    "answer": "Guadalcanal",
+    "accept": [],
+    "reject": [
+      "Malaita"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+    "checked": true
+  },
+  {
+    "id": "sb-002",
+    "text": "Which Spanish explorer named the islands in 1568?",
+    "answer": "Mendaña",
+    "accept": [
+      "Álvaro de Mendaña",
+      "Mendana",
+      "Alvaro de Mendana"
+    ],
+    "reject": [
+      "Cook",
+      "Quirós"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira",
+    "checked": true
+  },
+  {
+    "id": "sb-003",
+    "text": "Which rich biblical king are they named after?",
+    "answer": "Solomon",
+    "accept": [
+      "King Solomon"
+    ],
+    "reject": [
+      "David"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-004",
+    "text": "In which year did they become independent?",
+    "answer": "1978",
+    "accept": [],
+    "reject": [
+      "1975",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-005",
+    "text": "Which future US president's boat was sunk here in 1943?",
+    "answer": "Kennedy",
+    "accept": [
+      "John F. Kennedy",
+      "JFK",
+      "John Kennedy"
+    ],
+    "reject": [
+      "Bush",
+      "Nixon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Patrol_torpedo_boat_PT-109",
+    "checked": true
+  },
+  {
+    "id": "sb-006",
+    "text": "Which country ruled the islands until 1978?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Australia",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/British_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-007",
+    "text": "What is the capital?",
+    "answer": "Honiara",
+    "accept": [],
+    "reject": [
+      "Gizo",
+      "Tulagi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Honiara",
+    "checked": true
+  },
+  {
+    "id": "sb-008",
+    "text": "Which old capital was replaced after the war?",
+    "answer": "Tulagi",
+    "accept": [],
+    "reject": [
+      "Auki"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tulagi",
+    "checked": true
+  },
+  {
+    "id": "sb-009",
+    "text": "Which sound is full of sunken warships?",
+    "answer": "Ironbottom",
+    "accept": [
+      "Iron Bottom",
+      "Ironbottom Sound",
+      "Iron Bottom Sound"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ironbottom_Sound",
+    "checked": true
+  },
+  {
+    "id": "sb-010",
+    "text": "Which lagoon is one of the biggest saltwater ones?",
+    "answer": "Marovo",
+    "accept": [
+      "Marovo Lagoon"
+    ],
+    "reject": [
+      "Roviana"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marovo_Lagoon",
+    "checked": true
+  },
+  {
+    "id": "sb-011",
+    "text": "Which raised coral atoll is on UNESCO's list?",
+    "answer": "East Rennell",
+    "accept": [
+      "Rennell",
+      "Rennell Island"
+    ],
+    "reject": [
+      "Ontong Java"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/East_Rennell",
+    "checked": true
+  },
+  {
+    "id": "sb-012",
+    "text": "Which ocean are the islands in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "South Pacific"
+    ],
+    "reject": [
+      "Indian"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-013",
+    "text": "Which western town is a diving base?",
+    "answer": "Gizo",
+    "accept": [
+      "Ghizo"
+    ],
+    "reject": [
+      "Munda"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gizo%2C_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-014",
+    "text": "Which underwater volcano holds sharks?",
+    "answer": "Kavachi",
+    "accept": [],
+    "reject": [
+      "Savo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kavachi",
+    "checked": true
+  },
+  {
+    "id": "sb-015",
+    "text": "Which highest mountain is on Guadalcanal?",
+    "answer": "Popomanaseu",
+    "accept": [
+      "Mount Popomanaseu"
+    ],
+    "reject": [
+      "Makarakomburu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Popomanaseu",
+    "checked": true
+  },
+  {
+    "id": "sb-016",
+    "text": "What is the Solomons' Lord Howe Atoll called now?",
+    "answer": "Ontong Java",
+    "accept": [
+      "Luangiua"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ontong_Java_Atoll",
+    "checked": true
+  },
+  {
+    "id": "sb-017",
+    "text": "Which fish is canned and exported?",
+    "answer": "Tuna",
+    "accept": [
+      "SolTuna"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-018",
+    "text": "Which starchy roots are eaten daily: cassava, sweet potato and ...?",
+    "answer": "Taro",
+    "accept": [
+      "Yam",
+      "Yams"
+    ],
+    "reject": [
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taro",
+    "checked": true
+  },
+  {
+    "id": "sb-019",
+    "text": "Which nut is a local delicacy, with a bird-like name?",
+    "answer": "Ngali",
+    "accept": [
+      "Ngali nut",
+      "Ngali nuts",
+      "Canarium"
+    ],
+    "reject": [
+      "Cashew"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Canarium_indicum",
+    "checked": true
+  },
+  {
+    "id": "sb-020",
+    "text": "Which red-staining nut is chewed all day?",
+    "answer": "Betel",
+    "accept": [
+      "Betel nut",
+      "Areca",
+      "Areca nut"
+    ],
+    "reject": [
+      "Peanut"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Betel_nut_chewing",
+    "checked": true
+  },
+  {
+    "id": "sb-021",
+    "text": "Which white fruit of a palm gives milk and copra?",
+    "answer": "Coconut",
+    "accept": [
+      "Coconuts"
+    ],
+    "reject": [
+      "Dates"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Copra",
+    "checked": true
+  },
+  {
+    "id": "sb-022",
+    "text": "Which cooking method uses hot stones and leaves?",
+    "answer": "Earth oven",
+    "accept": [
+      "Motu",
+      "Stone oven",
+      "Hot stones"
+    ],
+    "reject": [
+      "Grill"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Earth_oven",
+    "checked": true
+  },
+  {
+    "id": "sb-023",
+    "text": "What is the shared everyday language?",
+    "answer": "Pijin",
+    "accept": [
+      "Pidgin",
+      "Solomon Islands Pijin",
+      "Pisin"
+    ],
+    "reject": [
+      "Bislama",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pijin",
+    "checked": true
+  },
+  {
+    "id": "sb-024",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Pijin",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-025",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Solomon Islands dollar",
+      "SBD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands_dollar",
+    "checked": true
+  },
+  {
+    "id": "sb-026",
+    "text": "How many stars are on the flag?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "4",
+      "6"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-027",
+    "text": "What do people use as traditional money on Malaita?",
+    "answer": "Shells",
+    "accept": [
+      "Shell money",
+      "Shell",
+      "Shell necklaces"
+    ],
+    "reject": [
+      "Gold"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malaita",
+    "checked": true
+  },
+  {
+    "id": "sb-028",
+    "text": "Which reptile is feared in the rivers?",
+    "answer": "Crocodile",
+    "accept": [
+      "Crocodiles",
+      "Saltwater crocodile"
+    ],
+    "reject": [
+      "Alligator"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+    "checked": true
+  },
+  {
+    "id": "sb-029",
+    "text": "Which rare trait do many dark-skinned islanders have?",
+    "answer": "Blond hair",
+    "accept": [
+      "Blonde hair",
+      "Blond",
+      "Blonde"
+    ],
+    "reject": [
+      "Red hair"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blond",
+    "checked": true
+  },
+  {
+    "id": "sb-030",
+    "text": "Which sea mammals were called ashore by drivers?",
+    "answer": "Dolphins",
+    "accept": [
+      "Dolphin"
+    ],
+    "reject": [
+      "Whales"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dolphin_drive_hunting",
+    "checked": true
+  },
+  {
+    "id": "sb-031",
+    "text": "Which instrument is a row of tied bamboo tubes?",
+    "answer": "Panpipes",
+    "accept": [
+      "Pan pipes",
+      "Pan flute",
+      "Panpipe"
+    ],
+    "reject": [
+      "Flute"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Music_of_the_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-032",
+    "text": "Which 1990s hit by Deep Forest used a Malaita lullaby?",
+    "answer": "Sweet Lullaby",
+    "accept": [],
+    "reject": [
+      "Enigma"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sweet_Lullaby",
+    "checked": true
+  },
+  {
+    "id": "sb-033",
+    "text": "Which 1998 war film was set on Guadalcanal?",
+    "answer": "Thin Red Line",
+    "accept": [
+      "The Thin Red Line"
+    ],
+    "reject": [
+      "Saving Private Ryan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)",
+    "checked": true
+  },
+  {
+    "id": "sb-034",
+    "text": "Which carved canoe figurehead wards off spirits?",
+    "answer": "Nguzunguzu",
+    "accept": [
+      "Nguzu nguzu",
+      "Nguzu-nguzu"
+    ],
+    "reject": [
+      "Totem"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nguzu_nguzu",
+    "checked": true
+  },
+  {
+    "id": "sb-035",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_the_Solomon_Islands",
+    "checked": true
+  },
+  {
+    "id": "sb-036",
+    "text": "What are the national footballers called?",
+    "answer": "Bonitos",
+    "accept": [
+      "The Bonitos"
+    ],
+    "reject": [
+      "Kurukuru"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sb-037",
+    "text": "What are the futsal players called?",
+    "answer": "Kurukuru",
+    "accept": [
+      "The Kurukuru"
+    ],
+    "reject": [
+      "Bonitos"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Solomon_Islands_national_futsal_team",
+    "checked": true
+  },
+  {
+    "id": "sb-038",
+    "text": "Which games did the capital host in 2023?",
+    "answer": "Pacific Games",
+    "accept": [
+      "The Pacific Games"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2023_Pacific_Games",
+    "checked": true
+  },
+  {
+    "id": "sb-039",
+    "text": "Which striker Benjamin was a futsal and football star?",
+    "answer": "Totori",
+    "accept": [
+      "Benjamin Totori"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Benjamin_Totori",
+    "checked": true
+  }
+]

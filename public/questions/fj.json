@@ -1,0 +1,604 @@
+[
+  {
+    "id": "fj-001",
+    "text": "Which country ruled Fiji from 1874?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Australia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colony_of_Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-002",
+    "text": "In which year did Fiji become independent?",
+    "answer": "1970",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1987"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-003",
+    "text": "From which country did sugar workers come after 1879?",
+    "answer": "India",
+    "accept": [],
+    "reject": [
+      "China"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indo-Fijians",
+    "checked": true
+  },
+  {
+    "id": "fj-004",
+    "text": "Which chief called himself king and signed the islands to Britain?",
+    "answer": "Cakobau",
+    "accept": [
+      "Seru Cakobau"
+    ],
+    "reject": [
+      "Mara"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seru_Epenisa_Cakobau",
+    "checked": true
+  },
+  {
+    "id": "fj-005",
+    "text": "Which practice were old Fijian warriors notorious for?",
+    "answer": "Cannibalism",
+    "accept": [
+      "Eating people",
+      "Cannibals"
+    ],
+    "reject": [
+      "Piracy"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-006",
+    "text": "What is the capital?",
+    "answer": "Suva",
+    "accept": [],
+    "reject": [
+      "Nadi",
+      "Lautoka"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suva",
+    "checked": true
+  },
+  {
+    "id": "fj-007",
+    "text": "Which town has the main international airport?",
+    "answer": "Nadi",
+    "accept": [
+      "Nandi"
+    ],
+    "reject": [
+      "Suva"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nadi",
+    "checked": true
+  },
+  {
+    "id": "fj-008",
+    "text": "Which is the largest island?",
+    "answer": "Viti Levu",
+    "accept": [],
+    "reject": [
+      "Vanua Levu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Viti_Levu",
+    "checked": true
+  },
+  {
+    "id": "fj-009",
+    "text": "Which is the second largest island?",
+    "answer": "Vanua Levu",
+    "accept": [],
+    "reject": [
+      "Taveuni"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vanua_Levu",
+    "checked": true
+  },
+  {
+    "id": "fj-010",
+    "text": "Which island is the Garden Island?",
+    "answer": "Taveuni",
+    "accept": [],
+    "reject": [
+      "Kadavu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taveuni",
+    "checked": true
+  },
+  {
+    "id": "fj-011",
+    "text": "Which old capital is on UNESCO's list?",
+    "answer": "Levuka",
+    "accept": [],
+    "reject": [
+      "Labasa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Levuka",
+    "checked": true
+  },
+  {
+    "id": "fj-012",
+    "text": "Which island was the setting for \"Cast Away\"?",
+    "answer": "Monuriki",
+    "accept": [],
+    "reject": [
+      "Mamanuca"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Monuriki",
+    "checked": true
+  },
+  {
+    "id": "fj-013",
+    "text": "Which highest mountain was once called Mount Victoria?",
+    "answer": "Tomanivi",
+    "accept": [
+      "Mount Tomanivi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Tomanivi",
+    "checked": true
+  },
+  {
+    "id": "fj-014",
+    "text": "Which island chain of resorts lies west of Nadi?",
+    "answer": "Mamanuca",
+    "accept": [
+      "Mamanuca Islands",
+      "Mamanucas",
+      "Yasawa"
+    ],
+    "reject": [
+      "Lau"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mamanuca_Islands",
+    "checked": true
+  },
+  {
+    "id": "fj-015",
+    "text": "Which city is the Sugar City?",
+    "answer": "Lautoka",
+    "accept": [],
+    "reject": [
+      "Nadi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lautoka",
+    "checked": true
+  },
+  {
+    "id": "fj-016",
+    "text": "Which imaginary line passes through Taveuni?",
+    "answer": "180th meridian",
+    "accept": [
+      "180",
+      "Date line",
+      "International Date Line",
+      "180 degrees",
+      "Meridian"
+    ],
+    "reject": [
+      "Equator"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taveuni",
+    "checked": true
+  },
+  {
+    "id": "fj-017",
+    "text": "Which ocean is Fiji in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "South Pacific"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-018",
+    "text": "Which muddy root drink is shared from a bowl?",
+    "answer": "Kava",
+    "accept": [
+      "Yaqona",
+      "Grog"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kava",
+    "checked": true
+  },
+  {
+    "id": "fj-019",
+    "text": "Which raw fish dish is in lime and coconut milk?",
+    "answer": "Kokoda",
+    "accept": [],
+    "reject": [
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "fj-020",
+    "text": "Which feast is cooked on hot stones underground?",
+    "answer": "Lovo",
+    "accept": [],
+    "reject": [
+      "Hangi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "fj-021",
+    "text": "Which creamy leaf and coconut dish is a side?",
+    "answer": "Rourou",
+    "accept": [
+      "Palusami"
+    ],
+    "reject": [
+      "Callaloo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "fj-022",
+    "text": "Which starchy root with big leaves is a staple?",
+    "answer": "Taro",
+    "accept": [
+      "Dalo"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taro",
+    "checked": true
+  },
+  {
+    "id": "fj-023",
+    "text": "Which curry wrap is a favourite lunch?",
+    "answer": "Roti",
+    "accept": [
+      "Roti parcel"
+    ],
+    "reject": [
+      "Taco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "fj-024",
+    "text": "Which square bottled product carries the country's name?",
+    "answer": "Water",
+    "accept": [
+      "Fiji Water",
+      "Mineral water"
+    ],
+    "reject": [
+      "Beer"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fiji_Water",
+    "checked": true
+  },
+  {
+    "id": "fj-025",
+    "text": "Which local lager is brewed at Suva and Lautoka?",
+    "answer": "Fiji Bitter",
+    "accept": [
+      "Fiji Gold",
+      "Bitter"
+    ],
+    "reject": [
+      "Tusker"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paradise_Beverages",
+    "checked": true
+  },
+  {
+    "id": "fj-026",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Fijian dollar",
+      "FJD",
+      "Fiji dollar"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fijian_dollar",
+    "checked": true
+  },
+  {
+    "id": "fj-027",
+    "text": "Which word means hello?",
+    "answer": "Bula",
+    "accept": [
+      "Ni sa bula"
+    ],
+    "reject": [
+      "Aloha",
+      "Talofa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bula",
+    "checked": true
+  },
+  {
+    "id": "fj-028",
+    "text": "Which word means thank you?",
+    "answer": "Vinaka",
+    "accept": [
+      "Vinaka vakalevu"
+    ],
+    "reject": [
+      "Bula"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fijian_language",
+    "checked": true
+  },
+  {
+    "id": "fj-029",
+    "text": "Which other flag is in the corner of the flag?",
+    "answer": "Union Jack",
+    "accept": [
+      "British",
+      "Union Flag",
+      "UK",
+      "British flag"
+    ],
+    "reject": [
+      "Australian",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-030",
+    "text": "Which sea animal's tooth is a precious gift?",
+    "answer": "Whale",
+    "accept": [
+      "Sperm whale",
+      "Whale's tooth",
+      "Tabua"
+    ],
+    "reject": [
+      "Shark"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tabua",
+    "checked": true
+  },
+  {
+    "id": "fj-031",
+    "text": "What do men wear like a skirt?",
+    "answer": "Sulu",
+    "accept": [
+      "Sulus",
+      "Lavalava"
+    ],
+    "reject": [
+      "Kilt"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Fiji",
+    "checked": true
+  },
+  {
+    "id": "fj-032",
+    "text": "Which war dance do the rugby team do?",
+    "answer": "Cibi",
+    "accept": [
+      "Bole",
+      "The Cibi"
+    ],
+    "reject": [
+      "Haka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cibi",
+    "checked": true
+  },
+  {
+    "id": "fj-033",
+    "text": "Which story and song dance is done sitting or standing?",
+    "answer": "Meke",
+    "accept": [],
+    "reject": [
+      "Hula"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Meke",
+    "checked": true
+  },
+  {
+    "id": "fj-034",
+    "text": "Which island's people walk on hot stones?",
+    "answer": "Beqa",
+    "accept": [],
+    "reject": [
+      "Rotuma"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Beqa",
+    "checked": true
+  },
+  {
+    "id": "fj-035",
+    "text": "Which bark cloth is called masi?",
+    "answer": "Tapa",
+    "accept": [
+      "Tapa cloth"
+    ],
+    "reject": [
+      "Silk"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tapa_cloth",
+    "checked": true
+  },
+  {
+    "id": "fj-036",
+    "text": "Which sevens medal did Fiji win in Rio, its first ever?",
+    "answer": "Gold",
+    "accept": [
+      "Gold medal"
+    ],
+    "reject": [
+      "Silver",
+      "Bronze"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fiji_at_the_2016_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "fj-037",
+    "text": "Which sport are Fijians world famous for?",
+    "answer": "Rugby",
+    "accept": [
+      "Rugby sevens",
+      "Rugby union",
+      "Sevens"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fiji_national_rugby_sevens_team",
+    "checked": true
+  },
+  {
+    "id": "fj-038",
+    "text": "Which English coach led them to Olympic gold?",
+    "answer": "Ben Ryan",
+    "accept": [
+      "Ryan"
+    ],
+    "reject": [
+      "Eddie Jones"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ben_Ryan_(rugby_union)",
+    "checked": true
+  },
+  {
+    "id": "fj-039",
+    "text": "Which golfer won three majors?",
+    "answer": "Vijay Singh",
+    "accept": [
+      "Singh"
+    ],
+    "reject": [
+      "Tiger Woods"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vijay_Singh",
+    "checked": true
+  },
+  {
+    "id": "fj-040",
+    "text": "Which player is called the king of sevens?",
+    "answer": "Waisale Serevi",
+    "accept": [
+      "Serevi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waisale_Serevi",
+    "checked": true
+  }
+]

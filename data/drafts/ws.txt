@@ -1,0 +1,40 @@
+Which country does the other half of the island chain belong to?|USA|United States;America;US|New Zealand;France|pl e|American Samoa|United States
+What was the country called until 1997?|Western Samoa||American Samoa|hi e|Samoa|1997
+In which year did Samoa become independent?|1962||1970;1975|hi e|Samoa|1962
+Which country ruled from 1914 to 1962?|New Zealand|NZ|Australia;USA|hi m|Samoa|New Zealand
+Which European country ruled before 1914?|Germany||France;Spain|hi m|German Samoa|German
+Which peaceful movement asked for self-rule?|Mau|The Mau;Mau movement|Mau Mau|hi h|Mau movement|(independence|non-violent|nonviolent)
+Which Scottish author is buried above the capital?|Stevenson|Robert Louis Stevenson|Walter Scott|hi m|Robert Louis Stevenson|Samoa
+What is the capital?|Apia||Pago Pago|pl e|Apia|capital
+Which is the bigger of the two main islands?|Savai'i|Savaii|Upolu|pl m|Savaiʻi|largest
+Which island is the capital on?|Upolu||Savai'i|pl m|Upolu|Apia
+Which hill holds a famous writer's grave?|Mount Vaea|Vaea||pl h|Mount Vaea|(Stevenson|tomb)
+Which blowholes shoot coconuts into the air?|Alofaaga|Alofaaga Blowholes;Taga||pl h|Taga, Samoa|(blowhole|coconut)
+Which highest mountain is a volcano on the bigger island?|Silisili|Mount Silisili|Vaea|pl h|Savaiʻi|Silisili
+What is an open-sided house called?|Fale|Fales|Bure;Marae|pl e|Fale|(open|house|fale)
+Which side of the date line did Samoa jump to in 2011?|West|Western;The west|East|pl m|International Date Line|(2011|west)
+Samoa skipped one day in 2011: 30 ...?|December|December 2011|January|ev h|International Date Line|December
+Which earth oven cooks the Sunday lunch?|Umu||Lovo;Hangi|fo e|Umu|(oven|stone)
+Which young taro leaf and coconut parcel is baked?|Palusami|Lu'au;Luau|Rourou|fo e|Palusami|(taro|coconut)
+Which raw fish salad has coconut cream?|Oka|Oka i'a;Oka ia|Kokoda;Ceviche|fo m|Samoan cuisine|(raw|coconut)
+Which sweet hot drink is made from local beans?|Koko Samoa|Koko;Cocoa;Koko samoa|Coffee|fo m|Samoan cuisine|([Kk]oko|cocoa)
+Which local lager is a favourite?|Vailima||Tusker|fo h|Vailima|(beer|Vailima)
+Which chop suey-like glass noodle dish is popular?|Sapasui|Chop suey|Chow mein|fo h|Sapasui|(sapasui|chop suey|[Ss]apasui)
+What currency is used?|Tala|Samoan tala;WST|Dollar;Pa'anga|ev e|Samoan tālā|currency
+What does "talofa" mean?|Hello|Hi;Greetings;Welcome|Goodbye;Thank you|ev e|Samoan language|(hello|[Tt]alofa|greeting)
+What is the "Samoan way" of life called?|Fa'a Samoa|Faa Samoa;Fa'asamoa;Faasamoa;Fa'a Sāmoa|Aloha|ev m|Faʻa Sāmoa|(way|Samoa)
+What is a family chief called?|Matai||Ali'i;Sultan|ev m|Faʻamatai|(chief|matai)
+Which five stars are on the flag?|Southern Cross|The Southern Cross;Crux|Orion|ev m|Flag of Samoa|Southern Cross
+Which side of the road did drivers switch to in 2009?|Left|The left;Left side|Right|ev m|Samoa|left
+Which wrap-around skirt do men and women wear?|Lavalava|Lava-lava;Lava lava|Sulu|ev e|Lavalava|skirt
+What is the men's waist-to-knee tattoo called?|Pe'a|Pea|Malu|cu e|Peʻa|tattoo
+What is the women's tattoo called?|Malu||Pe'a|cu h|Malu|(tattoo|women)
+Which slapping dance do men do?|Fa'ataupati|Faataupati;Slap dance|Siva|cu h|Fa'ataupati|slap
+Which graceful dance do women do?|Siva|Taualuga|Hula|cu m|Taualuga|(dance|Samoa)
+Which knife is spun with burning ends?|Fire knife|Fire;Siva afi;Nifo oti;Fireknife|Sword|cu m|Fire knife|(knife|Samoa)
+Which wrestler-actor "The Rock" has Samoan roots?|Dwayne Johnson|Johnson;The Rock|John Cena|cu e|Dwayne Johnson|Samoa
+What is the rugby union team called?|Manu Samoa|Manu|All Blacks;Ikale Tahi|sp e|Samoa national rugby union team|Manu Samoa
+Which team did Samoa shock at the 1991 Rugby World Cup?|Wales||England;Scotland|sp m|1991 Rugby World Cup|Wales
+Which heavyweight boxer, born here, fought Lennox Lewis?|David Tua|Tua|Joseph Parker|sp m|David Tua|Samoa
+Which weightlifter was awarded Olympic silver for 2008?|Ele Opeloge|Opeloge||sp h|Ele Opeloge|2008
+What is the rugby league team called?|Toa Samoa|Toa|Manu Samoa|sp h|Samoa national rugby league team|Toa Samoa

@@ -1,0 +1,628 @@
+[
+  {
+    "id": "to-001",
+    "text": "What is Tonga, unlike its Pacific neighbours?",
+    "answer": "Kingdom",
+    "accept": [
+      "A kingdom",
+      "Monarchy",
+      "A monarchy"
+    ],
+    "reject": [
+      "Republic"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-002",
+    "text": "Which captain called them the Friendly Islands?",
+    "answer": "Cook",
+    "accept": [
+      "James Cook",
+      "Captain Cook"
+    ],
+    "reject": [
+      "Bligh"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-003",
+    "text": "Which king united Tonga in 1845?",
+    "answer": "George Tupou I",
+    "accept": [
+      "Tupou",
+      "George Tupou",
+      "Tupou I",
+      "Taufa'ahau"
+    ],
+    "reject": [
+      "Tupou VI"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/George_Tupou_I",
+    "checked": true
+  },
+  {
+    "id": "to-004",
+    "text": "Which mutiny happened in Tongan waters in 1789?",
+    "answer": "Bounty",
+    "accept": [
+      "HMS Bounty",
+      "Mutiny on the Bounty",
+      "The Bounty"
+    ],
+    "reject": [
+      "Potemkin"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+    "checked": true
+  },
+  {
+    "id": "to-005",
+    "text": "Which much-loved queen rode in the rain in London in 1953?",
+    "answer": "Salote",
+    "accept": [
+      "Sālote",
+      "Queen Salote",
+      "Sālote Tupou III",
+      "Salote Tupou III"
+    ],
+    "reject": [
+      "Pomare"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S%C4%81lote_Tupou_III",
+    "checked": true
+  },
+  {
+    "id": "to-006",
+    "text": "In which year did British protection end?",
+    "answer": "1970",
+    "accept": [],
+    "reject": [
+      "1962",
+      "1978"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-007",
+    "text": "What is the capital?",
+    "answer": "Nuku'alofa",
+    "accept": [
+      "Nukualofa"
+    ],
+    "reject": [
+      "Neiafu",
+      "Apia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nuku%CA%BBalofa",
+    "checked": true
+  },
+  {
+    "id": "to-008",
+    "text": "Which is the main island?",
+    "answer": "Tongatapu",
+    "accept": [],
+    "reject": [
+      "Vava'u"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tongatapu",
+    "checked": true
+  },
+  {
+    "id": "to-009",
+    "text": "Which volcano erupted hugely in January 2022?",
+    "answer": "Hunga Tonga",
+    "accept": [
+      "Hunga Tonga-Hunga Ha'apai",
+      "Hunga Tonga Hunga Haapai",
+      "Hunga"
+    ],
+    "reject": [
+      "Tofua",
+      "Kao"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai_eruption_and_tsunami",
+    "checked": true
+  },
+  {
+    "id": "to-010",
+    "text": "Which northern island group is for sailing and whales?",
+    "answer": "Vava'u",
+    "accept": [
+      "Vavau"
+    ],
+    "reject": [
+      "Ha'apai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vava%CA%BBu",
+    "checked": true
+  },
+  {
+    "id": "to-011",
+    "text": "Which stone arch is called Tonga's Stonehenge?",
+    "answer": "Ha'amonga",
+    "accept": [
+      "Ha'amonga 'a Maui",
+      "Haamonga",
+      "Haamonga a Maui"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ha%CA%BBamonga_%CA%BBa_Maui",
+    "checked": true
+  },
+  {
+    "id": "to-012",
+    "text": "Which middle island group is flat and quiet?",
+    "answer": "Ha'apai",
+    "accept": [
+      "Haapai"
+    ],
+    "reject": [
+      "Vava'u"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ha%CA%BBapai",
+    "checked": true
+  },
+  {
+    "id": "to-013",
+    "text": "Which highest point is a cone-shaped volcano?",
+    "answer": "Kao",
+    "accept": [],
+    "reject": [
+      "Tofua"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kao_(island)",
+    "checked": true
+  },
+  {
+    "id": "to-014",
+    "text": "Which very deep sea trench lies to the east?",
+    "answer": "Tonga Trench",
+    "accept": [
+      "Tonga"
+    ],
+    "reject": [
+      "Mariana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tonga_Trench",
+    "checked": true
+  },
+  {
+    "id": "to-015",
+    "text": "Which ancient capital has royal tombs called langi?",
+    "answer": "Mu'a",
+    "accept": [
+      "Mua",
+      "Lapaha"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mu%CA%BBa_(Tongatapu)",
+    "checked": true
+  },
+  {
+    "id": "to-016",
+    "text": "Which ocean is it in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "South Pacific"
+    ],
+    "reject": [
+      "Indian"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-017",
+    "text": "Which taro leaf and corned beef parcel is Sunday lunch?",
+    "answer": "Lu pulu",
+    "accept": [
+      "Lu",
+      "Lu sipi",
+      "Lū pulu"
+    ],
+    "reject": [
+      "Oka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-018",
+    "text": "Which mild relaxing root drink is shared in circles?",
+    "answer": "Kava",
+    "accept": [],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kava",
+    "checked": true
+  },
+  {
+    "id": "to-019",
+    "text": "Which sweet coconut dumplings are for dessert?",
+    "answer": "Faikakai",
+    "accept": [
+      "Fai kakai"
+    ],
+    "reject": [
+      "Pani popo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-020",
+    "text": "Which orange vegetable was a big export to Japan?",
+    "answer": "Squash",
+    "accept": [
+      "Pumpkin",
+      "Pumpkins"
+    ],
+    "reject": [
+      "Carrot"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-021",
+    "text": "Which small roast animal is the star of a feast?",
+    "answer": "Pig",
+    "accept": [
+      "Suckling pig",
+      "Puaka",
+      "Piglet"
+    ],
+    "reject": [
+      "Lamb"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-022",
+    "text": "What currency is used?",
+    "answer": "Pa'anga",
+    "accept": [
+      "Paanga"
+    ],
+    "reject": [
+      "Dollar",
+      "Tala"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tongan_pa%CA%BBanga",
+    "checked": true
+  },
+  {
+    "id": "to-023",
+    "text": "What is banned by the constitution on Sundays?",
+    "answer": "Work",
+    "accept": [
+      "Working",
+      "Sport",
+      "Trade",
+      "Business"
+    ],
+    "reject": [
+      "Church"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-024",
+    "text": "What is on the flag's white corner?",
+    "answer": "Red cross",
+    "accept": [
+      "Cross"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-025",
+    "text": "Which woven mat is worn around the waist?",
+    "answer": "Ta'ovala",
+    "accept": [
+      "Taovala"
+    ],
+    "reject": [
+      "Lavalava"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ta%CA%BBovala",
+    "checked": true
+  },
+  {
+    "id": "to-026",
+    "text": "What does \"malo e lelei\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Hi",
+      "Greetings"
+    ],
+    "reject": [
+      "Goodbye",
+      "Thank you"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tongan_language",
+    "checked": true
+  },
+  {
+    "id": "to-027",
+    "text": "Which huge sea animals can you swim with from July?",
+    "answer": "Whales",
+    "accept": [
+      "Humpback whales",
+      "Humpbacks",
+      "Humpback whale",
+      "Whale"
+    ],
+    "reject": [
+      "Sharks"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vava%CA%BBu",
+    "checked": true
+  },
+  {
+    "id": "to-028",
+    "text": "Which religion is followed by almost everyone?",
+    "answer": "Christianity",
+    "accept": [
+      "Christian",
+      "Methodism",
+      "Methodist"
+    ],
+    "reject": [
+      "Islam"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Religion_in_Tonga",
+    "checked": true
+  },
+  {
+    "id": "to-029",
+    "text": "Which royal family of the ruler: House of ...?",
+    "answer": "Tupou",
+    "accept": [],
+    "reject": [
+      "Windsor"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tu%CA%BBi_Kanokupolu",
+    "checked": true
+  },
+  {
+    "id": "to-030",
+    "text": "Which seated group dance tells a story?",
+    "answer": "Lakalaka",
+    "accept": [
+      "Ma'ulu'ulu"
+    ],
+    "reject": [
+      "Haka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lakalaka",
+    "checked": true
+  },
+  {
+    "id": "to-031",
+    "text": "Which women's solo dance uses oiled arms?",
+    "answer": "Tau'olunga",
+    "accept": [
+      "Tauolunga"
+    ],
+    "reject": [
+      "Hula"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tau%CA%BBolunga",
+    "checked": true
+  },
+  {
+    "id": "to-032",
+    "text": "Which bark cloth is called ngatu?",
+    "answer": "Tapa",
+    "accept": [
+      "Tapa cloth"
+    ],
+    "reject": [
+      "Silk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tapa_cloth",
+    "checked": true
+  },
+  {
+    "id": "to-033",
+    "text": "Which 1980s US family band has Tongan roots?",
+    "answer": "The Jets",
+    "accept": [
+      "Jets"
+    ],
+    "reject": [
+      "Jackson 5"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jet",
+    "checked": true
+  },
+  {
+    "id": "to-034",
+    "text": "Who carried the flag shirtless and oiled in Rio?",
+    "answer": "Pita Taufatofua",
+    "accept": [
+      "Taufatofua",
+      "Pita"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pita_Taufatofua",
+    "checked": true
+  },
+  {
+    "id": "to-035",
+    "text": "Which winter sport did Tonga's taekwondo flag-bearer take up?",
+    "answer": "Skiing",
+    "accept": [
+      "Cross-country skiing",
+      "Ski",
+      "Cross country skiing",
+      "Cross-country"
+    ],
+    "reject": [
+      "Luge",
+      "Bobsleigh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pita_Taufatofua",
+    "checked": true
+  },
+  {
+    "id": "to-036",
+    "text": "What is the rugby union team called?",
+    "answer": "Ikale Tahi",
+    "accept": [
+      "'Ikale Tahi",
+      "Sea Eagles"
+    ],
+    "reject": [
+      "Manu Samoa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tonga_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "to-037",
+    "text": "Which team did Tonga beat at the 2011 Rugby World Cup?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Wales",
+      "England"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2011_Rugby_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "to-038",
+    "text": "Which war dance opens rugby matches?",
+    "answer": "Sipi Tau",
+    "accept": [
+      "Kailao",
+      "Sipitau"
+    ],
+    "reject": [
+      "Haka",
+      "Cibi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kailao",
+    "checked": true
+  },
+  {
+    "id": "to-039",
+    "text": "Which boxer won Tonga's only Olympic medal in 1996?",
+    "answer": "Paea Wolfgramm",
+    "accept": [
+      "Wolfgramm",
+      "Wolfgram"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paea_Wolfgramm",
+    "checked": true
+  },
+  {
+    "id": "to-040",
+    "text": "Which All Black legend Jonah had Tongan parents?",
+    "answer": "Lomu",
+    "accept": [
+      "Jonah Lomu"
+    ],
+    "reject": [
+      "Umaga"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jonah_Lomu",
+    "checked": true
+  }
+]

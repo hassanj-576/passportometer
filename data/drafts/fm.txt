@@ -1,0 +1,36 @@
+Which country ran the islands after World War II?|USA|United States;America;US|Japan;Britain|hi e|Trust Territory of the Pacific Islands|United States
+Which Asian country ruled between the World Wars?|Japan||China;Korea|hi e|South Seas Mandate|Japan
+Which European country sold the islands to Germany in 1899?|Spain||Portugal;France|hi m|Federated States of Micronesia|Spain
+In which year of the 1980s did independence arrive?|1986||1966;1996|hi m|Federated States of Micronesia|1986
+Which US pact sets the special friendship?|Compact|Free Association;Compact of Free Association;The Compact|NATO|hi h|Compact of Free Association|(Micronesia|Compact)
+Which 1944 US operation sank a fleet at Chuuk?|Hailstone|Operation Hailstone|Overlord|hi m|Operation Hailstone|1944
+What is the capital?|Palikir||Kolonia;Weno|pl e|Palikir|capital
+Which ocean is it in?|Pacific|Pacific Ocean;Western Pacific|Indian;Atlantic|pl e|Federated States of Micronesia|Pacific
+How many states are there?|4|Four|5;6|pl e|Federated States of Micronesia|four
+Which state is the capital in?|Pohnpei||Yap;Chuuk|pl m|Pohnpei State|(Palikir|capital)
+Which lagoon is a world-famous wreck dive?|Chuuk|Truk;Chuuk Lagoon;Truk Lagoon|Bikini|pl e|Chuuk Lagoon|(wreck|diving|dive)
+Which ruined stone city stands on canals?|Nan Madol|Nan Madol ruins|Lelu|pl m|Nan Madol|(canal|ruin)
+Which town was the old capital?|Kolonia||Weno|pl h|Kolonia|(capital|former)
+Which rocky peak rises above Kolonia harbour?|Sokehs|Sokehs Rock||pl h|Sokehs Island|(Sokehs)
+Which island group are they part of?|Caroline|Caroline Islands;Carolines|Mariana;Marshall|pl m|Caroline Islands|Micronesia
+Which island town is Chuuk's capital?|Weno|Moen|Kolonia|pl h|Weno|(Chuuk|capital)
+What giant stone objects are money on Yap?|Discs|Rai stones;Stone discs;Rai;Stones;Wheels;Disks|Statues|ev e|Rai stones|(disk|disc)
+From which island were most stone coins shipped?|Palau||Guam;Kosrae|ev m|Rai stones|Palau
+How many stars are on the flag?|4|Four|5;6|ev e|Flag of the Federated States of Micronesia|four
+What colour is the background of the flag?|Blue|Light blue|Green;Red|ev e|Flag of the Federated States of Micronesia|blue
+What currency is used?|US dollar|Dollar;USD;American dollar|Yen|ev e|Federated States of Micronesia|United States dollar
+Which official language links the states?|English||Japanese;Chuukese|ev m|Federated States of Micronesia|English
+Which web ending does the country sell to radio stations?|.fm|fm;dot fm|.am;.tv|ev m|.fm|Micronesia
+What traditional journeys used stars and no compass?|Navigation|Canoe voyages;Sailing;Voyaging;Wayfinding;Canoe|Hiking|cu m|Micronesian navigation|(star|navigation)
+Which master navigator sailed Hōkūleʻa to Tahiti in 1976?|Mau Piailug|Piailug;Mau||cu h|Mau Piailug|1976
+Which strong root drink is pounded on Pohnpei?|Sakau|Kava|Coffee|fo m|Kava|(sakau|Pohnpei)
+Which starchy tree fruit is a staple?|Breadfruit||Jackfruit|fo e|Breadfruit|(Pohnpei|Micronesia|Chuuk|Pacific)
+Which orange-fleshed fruit is Pohnpei proud of: karat ...?|Banana|Bananas|Mango;Papaya|fo h|Karat banana|(Pohnpei|karat|Karat)
+Which nut is chewed on Yap?|Betel|Betel nut;Areca;Areca nut|Peanut|fo e|Yap|betel
+Which big ocean fish is the main export?|Tuna|Fish|Salmon|fo e|Economy of the Federated States of Micronesia|(fish|tuna)
+Which yearly festival of dance is held in March?|Yap Day|Yap Day Festival|Liberation Day|cu h|Yap|(Yap Day|dance)
+Which building did men gather in on Yap?|Faluw|Men's house|Fale|cu h|Yap|(faluw|men's house|meeting)
+Which bat and ball sport is popular from Japanese times?|Baseball||Cricket|sp e|Micronesian Games|[Bb]aseball
+Which giant score did Fiji put past the under-23 footballers in 2015?|38-0|38;38–0|10-0|sp h|Micronesia national under-23 football team|38
+Which wrestler carried the flag at London 2012?|Keitani Graham|Graham||sp h|Keitani Graham|(wrestl|2012)
+Which games do the four states hold at home?|Micro Games|Micronesian Games;FSM Games|Olympics|sp m|Micronesian Games|Micronesia

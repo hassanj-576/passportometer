@@ -1,0 +1,611 @@
+[
+  {
+    "id": "ws-001",
+    "text": "Which country does the other half of the island chain belong to?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "New Zealand",
+      "France"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/American_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-002",
+    "text": "What was the country called until 1997?",
+    "answer": "Western Samoa",
+    "accept": [],
+    "reject": [
+      "American Samoa"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-003",
+    "text": "In which year did Samoa become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1970",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-004",
+    "text": "Which country ruled from 1914 to 1962?",
+    "answer": "New Zealand",
+    "accept": [
+      "NZ"
+    ],
+    "reject": [
+      "Australia",
+      "USA"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-005",
+    "text": "Which European country ruled before 1914?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-006",
+    "text": "Which peaceful movement asked for self-rule?",
+    "answer": "Mau",
+    "accept": [
+      "The Mau",
+      "Mau movement"
+    ],
+    "reject": [
+      "Mau Mau"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mau_movement",
+    "checked": true
+  },
+  {
+    "id": "ws-007",
+    "text": "Which Scottish author is buried above the capital?",
+    "answer": "Stevenson",
+    "accept": [
+      "Robert Louis Stevenson"
+    ],
+    "reject": [
+      "Walter Scott"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+    "checked": true
+  },
+  {
+    "id": "ws-008",
+    "text": "What is the capital?",
+    "answer": "Apia",
+    "accept": [],
+    "reject": [
+      "Pago Pago"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Apia",
+    "checked": true
+  },
+  {
+    "id": "ws-009",
+    "text": "Which is the bigger of the two main islands?",
+    "answer": "Savai'i",
+    "accept": [
+      "Savaii"
+    ],
+    "reject": [
+      "Upolu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Savai%CA%BBi",
+    "checked": true
+  },
+  {
+    "id": "ws-010",
+    "text": "Which island is the capital on?",
+    "answer": "Upolu",
+    "accept": [],
+    "reject": [
+      "Savai'i"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Upolu",
+    "checked": true
+  },
+  {
+    "id": "ws-011",
+    "text": "Which hill holds a famous writer's grave?",
+    "answer": "Mount Vaea",
+    "accept": [
+      "Vaea"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Vaea",
+    "checked": true
+  },
+  {
+    "id": "ws-012",
+    "text": "Which blowholes shoot coconuts into the air?",
+    "answer": "Alofaaga",
+    "accept": [
+      "Alofaaga Blowholes",
+      "Taga"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taga%2C_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-013",
+    "text": "Which highest mountain is a volcano on the bigger island?",
+    "answer": "Silisili",
+    "accept": [
+      "Mount Silisili"
+    ],
+    "reject": [
+      "Vaea"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Savai%CA%BBi",
+    "checked": true
+  },
+  {
+    "id": "ws-014",
+    "text": "What is an open-sided house called?",
+    "answer": "Fale",
+    "accept": [
+      "Fales"
+    ],
+    "reject": [
+      "Bure",
+      "Marae"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fale",
+    "checked": true
+  },
+  {
+    "id": "ws-015",
+    "text": "Which side of the date line did Samoa jump to in 2011?",
+    "answer": "West",
+    "accept": [
+      "Western",
+      "The west"
+    ],
+    "reject": [
+      "East"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/International_Date_Line",
+    "checked": true
+  },
+  {
+    "id": "ws-016",
+    "text": "Samoa skipped one day in 2011: 30 ...?",
+    "answer": "December",
+    "accept": [
+      "December 2011"
+    ],
+    "reject": [
+      "January"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/International_Date_Line",
+    "checked": true
+  },
+  {
+    "id": "ws-017",
+    "text": "Which earth oven cooks the Sunday lunch?",
+    "answer": "Umu",
+    "accept": [],
+    "reject": [
+      "Lovo",
+      "Hangi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Umu",
+    "checked": true
+  },
+  {
+    "id": "ws-018",
+    "text": "Which young taro leaf and coconut parcel is baked?",
+    "answer": "Palusami",
+    "accept": [
+      "Lu'au",
+      "Luau"
+    ],
+    "reject": [
+      "Rourou"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/L%C5%AB%CA%BBau_(food)",
+    "checked": true
+  },
+  {
+    "id": "ws-019",
+    "text": "Which raw fish salad has coconut cream?",
+    "answer": "Oka",
+    "accept": [
+      "Oka i'a",
+      "Oka ia"
+    ],
+    "reject": [
+      "Kokoda",
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-020",
+    "text": "Which sweet hot drink is made from local beans?",
+    "answer": "Koko Samoa",
+    "accept": [
+      "Koko",
+      "Cocoa",
+      "Koko samoa"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-021",
+    "text": "Which local lager is a favourite?",
+    "answer": "Vailima",
+    "accept": [],
+    "reject": [
+      "Tusker"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vailima",
+    "checked": true
+  },
+  {
+    "id": "ws-022",
+    "text": "Which chop suey-like glass noodle dish is popular?",
+    "answer": "Sapasui",
+    "accept": [
+      "Chop suey"
+    ],
+    "reject": [
+      "Chow mein"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chop_suey",
+    "checked": true
+  },
+  {
+    "id": "ws-023",
+    "text": "What currency is used?",
+    "answer": "Tala",
+    "accept": [
+      "Samoan tala",
+      "WST"
+    ],
+    "reject": [
+      "Dollar",
+      "Pa'anga"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samoan_t%C4%81l%C4%81",
+    "checked": true
+  },
+  {
+    "id": "ws-024",
+    "text": "What does \"talofa\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Hi",
+      "Greetings",
+      "Welcome"
+    ],
+    "reject": [
+      "Goodbye",
+      "Thank you"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samoan_language",
+    "checked": true
+  },
+  {
+    "id": "ws-025",
+    "text": "What is the \"Samoan way\" of life called?",
+    "answer": "Fa'a Samoa",
+    "accept": [
+      "Faa Samoa",
+      "Fa'asamoa",
+      "Faasamoa",
+      "Fa'a Sāmoa"
+    ],
+    "reject": [
+      "Aloha"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fa%CA%BBa_S%C4%81moa",
+    "checked": true
+  },
+  {
+    "id": "ws-026",
+    "text": "What is a family chief called?",
+    "answer": "Matai",
+    "accept": [],
+    "reject": [
+      "Ali'i",
+      "Sultan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fa%CA%BBamatai",
+    "checked": true
+  },
+  {
+    "id": "ws-027",
+    "text": "Which five stars are on the flag?",
+    "answer": "Southern Cross",
+    "accept": [
+      "The Southern Cross",
+      "Crux"
+    ],
+    "reject": [
+      "Orion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-028",
+    "text": "Which side of the road did drivers switch to in 2009?",
+    "answer": "Left",
+    "accept": [
+      "The left",
+      "Left side"
+    ],
+    "reject": [
+      "Right"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samoa",
+    "checked": true
+  },
+  {
+    "id": "ws-029",
+    "text": "Which wrap-around skirt do men and women wear?",
+    "answer": "Lavalava",
+    "accept": [
+      "Lava-lava",
+      "Lava lava"
+    ],
+    "reject": [
+      "Sulu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lavalava",
+    "checked": true
+  },
+  {
+    "id": "ws-030",
+    "text": "What is the men's waist-to-knee tattoo called?",
+    "answer": "Pe'a",
+    "accept": [
+      "Pea"
+    ],
+    "reject": [
+      "Malu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pe%CA%BBa",
+    "checked": true
+  },
+  {
+    "id": "ws-031",
+    "text": "What is the women's tattoo called?",
+    "answer": "Malu",
+    "accept": [],
+    "reject": [
+      "Pe'a"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malu",
+    "checked": true
+  },
+  {
+    "id": "ws-032",
+    "text": "Which slapping dance do men do?",
+    "answer": "Fa'ataupati",
+    "accept": [
+      "Faataupati",
+      "Slap dance"
+    ],
+    "reject": [
+      "Siva"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fa'ataupati",
+    "checked": true
+  },
+  {
+    "id": "ws-033",
+    "text": "Which graceful dance do women do?",
+    "answer": "Siva",
+    "accept": [
+      "Taualuga"
+    ],
+    "reject": [
+      "Hula"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taualuga",
+    "checked": true
+  },
+  {
+    "id": "ws-034",
+    "text": "Which knife is spun with burning ends?",
+    "answer": "Fire knife",
+    "accept": [
+      "Fire",
+      "Siva afi",
+      "Nifo oti",
+      "Fireknife"
+    ],
+    "reject": [
+      "Sword"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fire_knife",
+    "checked": true
+  },
+  {
+    "id": "ws-035",
+    "text": "Which wrestler-actor \"The Rock\" has Samoan roots?",
+    "answer": "Dwayne Johnson",
+    "accept": [
+      "Johnson",
+      "The Rock"
+    ],
+    "reject": [
+      "John Cena"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+    "checked": true
+  },
+  {
+    "id": "ws-036",
+    "text": "What is the rugby union team called?",
+    "answer": "Manu Samoa",
+    "accept": [
+      "Manu"
+    ],
+    "reject": [
+      "All Blacks",
+      "Ikale Tahi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samoa_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "ws-037",
+    "text": "Which team did Samoa shock at the 1991 Rugby World Cup?",
+    "answer": "Wales",
+    "accept": [],
+    "reject": [
+      "England",
+      "Scotland"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1991_Rugby_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ws-038",
+    "text": "Which heavyweight boxer, born here, fought Lennox Lewis?",
+    "answer": "David Tua",
+    "accept": [
+      "Tua"
+    ],
+    "reject": [
+      "Joseph Parker"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_Tua",
+    "checked": true
+  },
+  {
+    "id": "ws-039",
+    "text": "Which weightlifter was awarded Olympic silver for 2008?",
+    "answer": "Ele Opeloge",
+    "accept": [
+      "Opeloge"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ele_Opeloge",
+    "checked": true
+  },
+  {
+    "id": "ws-040",
+    "text": "What is the rugby league team called?",
+    "answer": "Toa Samoa",
+    "accept": [
+      "Toa"
+    ],
+    "reject": [
+      "Manu Samoa"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Samoa_national_rugby_league_team",
+    "checked": true
+  }
+]

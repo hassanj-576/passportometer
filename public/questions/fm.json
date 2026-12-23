@@ -1,0 +1,556 @@
+[
+  {
+    "id": "fm-001",
+    "text": "Which country ran the islands after World War II?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Japan",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands",
+    "checked": true
+  },
+  {
+    "id": "fm-002",
+    "text": "Which Asian country ruled between the World Wars?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China",
+      "Korea"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Seas_Mandate",
+    "checked": true
+  },
+  {
+    "id": "fm-003",
+    "text": "Which European country sold the islands to Germany in 1899?",
+    "answer": "Spain",
+    "accept": [],
+    "reject": [
+      "Portugal",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-004",
+    "text": "In which year of the 1980s did independence arrive?",
+    "answer": "1986",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1996"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-005",
+    "text": "Which US pact sets the special friendship?",
+    "answer": "Compact",
+    "accept": [
+      "Free Association",
+      "Compact of Free Association",
+      "The Compact"
+    ],
+    "reject": [
+      "NATO"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Compact_of_Free_Association",
+    "checked": true
+  },
+  {
+    "id": "fm-006",
+    "text": "Which 1944 US operation sank a fleet at Chuuk?",
+    "answer": "Hailstone",
+    "accept": [
+      "Operation Hailstone"
+    ],
+    "reject": [
+      "Overlord"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Operation_Hailstone",
+    "checked": true
+  },
+  {
+    "id": "fm-007",
+    "text": "What is the capital?",
+    "answer": "Palikir",
+    "accept": [],
+    "reject": [
+      "Kolonia",
+      "Weno"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palikir",
+    "checked": true
+  },
+  {
+    "id": "fm-008",
+    "text": "Which ocean is it in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "Western Pacific"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-009",
+    "text": "How many states are there?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "5",
+      "6"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-010",
+    "text": "Which state is the capital in?",
+    "answer": "Pohnpei",
+    "accept": [],
+    "reject": [
+      "Yap",
+      "Chuuk"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pohnpei_State",
+    "checked": true
+  },
+  {
+    "id": "fm-011",
+    "text": "Which lagoon is a world-famous wreck dive?",
+    "answer": "Chuuk",
+    "accept": [
+      "Truk",
+      "Chuuk Lagoon",
+      "Truk Lagoon"
+    ],
+    "reject": [
+      "Bikini"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chuuk_Lagoon",
+    "checked": true
+  },
+  {
+    "id": "fm-012",
+    "text": "Which ruined stone city stands on canals?",
+    "answer": "Nan Madol",
+    "accept": [
+      "Nan Madol ruins"
+    ],
+    "reject": [
+      "Lelu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nan_Madol",
+    "checked": true
+  },
+  {
+    "id": "fm-013",
+    "text": "Which town was the old capital?",
+    "answer": "Kolonia",
+    "accept": [],
+    "reject": [
+      "Weno"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kolonia",
+    "checked": true
+  },
+  {
+    "id": "fm-014",
+    "text": "Which rocky peak rises above Kolonia harbour?",
+    "answer": "Sokehs",
+    "accept": [
+      "Sokehs Rock"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Deke_Sokehs",
+    "checked": true
+  },
+  {
+    "id": "fm-015",
+    "text": "Which island group are they part of?",
+    "answer": "Caroline",
+    "accept": [
+      "Caroline Islands",
+      "Carolines"
+    ],
+    "reject": [
+      "Mariana",
+      "Marshall"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caroline_Islands",
+    "checked": true
+  },
+  {
+    "id": "fm-016",
+    "text": "Which island town is Chuuk's capital?",
+    "answer": "Weno",
+    "accept": [
+      "Moen"
+    ],
+    "reject": [
+      "Kolonia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Weno",
+    "checked": true
+  },
+  {
+    "id": "fm-017",
+    "text": "What giant stone objects are money on Yap?",
+    "answer": "Discs",
+    "accept": [
+      "Rai stones",
+      "Stone discs",
+      "Rai",
+      "Stones",
+      "Wheels",
+      "Disks"
+    ],
+    "reject": [
+      "Statues"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rai_stones",
+    "checked": true
+  },
+  {
+    "id": "fm-018",
+    "text": "From which island were most stone coins shipped?",
+    "answer": "Palau",
+    "accept": [],
+    "reject": [
+      "Guam",
+      "Kosrae"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rai_stones",
+    "checked": true
+  },
+  {
+    "id": "fm-019",
+    "text": "How many stars are on the flag?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "5",
+      "6"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-020",
+    "text": "What colour is the background of the flag?",
+    "answer": "Blue",
+    "accept": [
+      "Light blue"
+    ],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-021",
+    "text": "What currency is used?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "American dollar"
+    ],
+    "reject": [
+      "Yen"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-022",
+    "text": "Which official language links the states?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Japanese",
+      "Chuukese"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-023",
+    "text": "Which web ending does the country sell to radio stations?",
+    "answer": ".fm",
+    "accept": [
+      "fm",
+      "dot fm"
+    ],
+    "reject": [
+      ".am",
+      ".tv"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/.fm",
+    "checked": true
+  },
+  {
+    "id": "fm-024",
+    "text": "What traditional journeys used stars and no compass?",
+    "answer": "Navigation",
+    "accept": [
+      "Canoe voyages",
+      "Sailing",
+      "Voyaging",
+      "Wayfinding",
+      "Canoe"
+    ],
+    "reject": [
+      "Hiking"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Micronesian_navigation",
+    "checked": true
+  },
+  {
+    "id": "fm-025",
+    "text": "Which master navigator sailed Hōkūleʻa to Tahiti in 1976?",
+    "answer": "Mau Piailug",
+    "accept": [
+      "Piailug",
+      "Mau"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mau_Piailug",
+    "checked": true
+  },
+  {
+    "id": "fm-026",
+    "text": "Which strong root drink is pounded on Pohnpei?",
+    "answer": "Sakau",
+    "accept": [
+      "Kava"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kava",
+    "checked": true
+  },
+  {
+    "id": "fm-027",
+    "text": "Which starchy tree fruit is a staple?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Breadfruit",
+    "checked": true
+  },
+  {
+    "id": "fm-028",
+    "text": "Which orange-fleshed fruit is Pohnpei proud of: karat ...?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas"
+    ],
+    "reject": [
+      "Mango",
+      "Papaya"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karat_banana",
+    "checked": true
+  },
+  {
+    "id": "fm-029",
+    "text": "Which nut is chewed on Yap?",
+    "answer": "Betel",
+    "accept": [
+      "Betel nut",
+      "Areca",
+      "Areca nut"
+    ],
+    "reject": [
+      "Peanut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yap",
+    "checked": true
+  },
+  {
+    "id": "fm-030",
+    "text": "Which big ocean fish is the main export?",
+    "answer": "Tuna",
+    "accept": [
+      "Fish"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Federated_States_of_Micronesia",
+    "checked": true
+  },
+  {
+    "id": "fm-031",
+    "text": "Which yearly festival of dance is held in March?",
+    "answer": "Yap Day",
+    "accept": [
+      "Yap Day Festival"
+    ],
+    "reject": [
+      "Liberation Day"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yap",
+    "checked": true
+  },
+  {
+    "id": "fm-032",
+    "text": "Which building did men gather in on Yap?",
+    "answer": "Faluw",
+    "accept": [
+      "Men's house"
+    ],
+    "reject": [
+      "Fale"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yap",
+    "checked": true
+  },
+  {
+    "id": "fm-033",
+    "text": "Which bat and ball sport is popular from Japanese times?",
+    "answer": "Baseball",
+    "accept": [],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Micronesian_Games",
+    "checked": true
+  },
+  {
+    "id": "fm-034",
+    "text": "Which giant score did Fiji put past the under-23 footballers in 2015?",
+    "answer": "38-0",
+    "accept": [
+      "38",
+      "38–0"
+    ],
+    "reject": [
+      "10-0"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia_national_under-23_football_team",
+    "checked": true
+  },
+  {
+    "id": "fm-035",
+    "text": "Which wrestler carried the flag at London 2012?",
+    "answer": "Keitani Graham",
+    "accept": [
+      "Graham"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Keitani_Graham",
+    "checked": true
+  },
+  {
+    "id": "fm-036",
+    "text": "Which games do the four states hold at home?",
+    "answer": "Micro Games",
+    "accept": [
+      "Micronesian Games",
+      "FSM Games"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Micronesian_Games",
+    "checked": true
+  }
+]

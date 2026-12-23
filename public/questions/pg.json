@@ -1,0 +1,675 @@
+[
+  {
+    "id": "pg-001",
+    "text": "Which country ran Papua New Guinea until 1975?",
+    "answer": "Australia",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-002",
+    "text": "In which year did it become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1970",
+      "1962"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-003",
+    "text": "Who was the first prime minister?",
+    "answer": "Michael Somare",
+    "accept": [
+      "Somare"
+    ],
+    "reject": [
+      "Peter O'Neill"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michael_Somare",
+    "checked": true
+  },
+  {
+    "id": "pg-004",
+    "text": "Which jungle track did Australians and Japanese fight on?",
+    "answer": "Kokoda",
+    "accept": [
+      "Kokoda Track",
+      "Kokoda Trail"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+    "checked": true
+  },
+  {
+    "id": "pg-005",
+    "text": "Which European country ruled the north until 1914?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-006",
+    "text": "Which island fought to break away from 1988?",
+    "answer": "Bougainville",
+    "accept": [],
+    "reject": [
+      "Manus"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bougainville_conflict",
+    "checked": true
+  },
+  {
+    "id": "pg-007",
+    "text": "Which old farming site is on UNESCO's list?",
+    "answer": "Kuk",
+    "accept": [
+      "Kuk Swamp"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kuk_Swamp",
+    "checked": true
+  },
+  {
+    "id": "pg-008",
+    "text": "What is the capital?",
+    "answer": "Port Moresby",
+    "accept": [
+      "Moresby"
+    ],
+    "reject": [
+      "Lae"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_Moresby",
+    "checked": true
+  },
+  {
+    "id": "pg-009",
+    "text": "Which country shares the island of New Guinea?",
+    "answer": "Indonesia",
+    "accept": [],
+    "reject": [
+      "Australia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-010",
+    "text": "Which second city is an industrial port?",
+    "answer": "Lae",
+    "accept": [],
+    "reject": [
+      "Madang",
+      "Goroka"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lae",
+    "checked": true
+  },
+  {
+    "id": "pg-011",
+    "text": "Which highest mountain can be climbed at dawn?",
+    "answer": "Mount Wilhelm",
+    "accept": [
+      "Wilhelm"
+    ],
+    "reject": [
+      "Giluwe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Wilhelm",
+    "checked": true
+  },
+  {
+    "id": "pg-012",
+    "text": "Which great river is famous for carving?",
+    "answer": "Sepik",
+    "accept": [
+      "Sepik River"
+    ],
+    "reject": [
+      "Fly"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sepik",
+    "checked": true
+  },
+  {
+    "id": "pg-013",
+    "text": "Which town was buried by volcanoes in 1994?",
+    "answer": "Rabaul",
+    "accept": [],
+    "reject": [
+      "Kavieng"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rabaul",
+    "checked": true
+  },
+  {
+    "id": "pg-014",
+    "text": "Which volcano destroyed much of Rabaul?",
+    "answer": "Tavurvur",
+    "accept": [
+      "Vulcan"
+    ],
+    "reject": [
+      "Lamington"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tavurvur",
+    "checked": true
+  },
+  {
+    "id": "pg-015",
+    "text": "Which island group is named after a German chancellor?",
+    "answer": "Bismarck",
+    "accept": [
+      "Bismarck Archipelago"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bismarck_Archipelago",
+    "checked": true
+  },
+  {
+    "id": "pg-016",
+    "text": "Which sea lies off the south?",
+    "answer": "Coral Sea",
+    "accept": [
+      "Coral"
+    ],
+    "reject": [
+      "Tasman"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coral_Sea",
+    "checked": true
+  },
+  {
+    "id": "pg-017",
+    "text": "Which long southern river shares its name with an insect?",
+    "answer": "Fly",
+    "accept": [
+      "Fly River"
+    ],
+    "reject": [
+      "Sepik"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fly_River",
+    "checked": true
+  },
+  {
+    "id": "pg-018",
+    "text": "How many languages are spoken, about: 80, 300 or 840?",
+    "answer": "840",
+    "accept": [
+      "800",
+      "Over 800",
+      "850",
+      "839"
+    ],
+    "reject": [
+      "80",
+      "300"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-019",
+    "text": "Which English-based language do most people share?",
+    "answer": "Tok Pisin",
+    "accept": [
+      "Pidgin",
+      "Pisin",
+      "Pidgin English"
+    ],
+    "reject": [
+      "Hiri Motu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tok_Pisin",
+    "checked": true
+  },
+  {
+    "id": "pg-020",
+    "text": "Which third official language comes from trading voyages?",
+    "answer": "Hiri Motu",
+    "accept": [
+      "Motu",
+      "Police Motu"
+    ],
+    "reject": [
+      "Tok Pisin"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hiri_Motu",
+    "checked": true
+  },
+  {
+    "id": "pg-021",
+    "text": "Bird of ... what is on the flag?",
+    "answer": "Paradise",
+    "accept": [
+      "Bird of paradise",
+      "Bird-of-paradise",
+      "Raggiana",
+      "Kumul"
+    ],
+    "reject": [
+      "Prey"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-022",
+    "text": "What currency is used?",
+    "answer": "Kina",
+    "accept": [
+      "Papua New Guinean kina",
+      "PGK"
+    ],
+    "reject": [
+      "Toea",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinean_kina",
+    "checked": true
+  },
+  {
+    "id": "pg-023",
+    "text": "What was the kina originally?",
+    "answer": "Shell",
+    "accept": [
+      "A shell",
+      "Pearl shell",
+      "Sea shell"
+    ],
+    "reject": [
+      "Coin",
+      "Bead"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinean_kina",
+    "checked": true
+  },
+  {
+    "id": "pg-024",
+    "text": "What are there 100 of in a kina?",
+    "answer": "Toea",
+    "accept": [
+      "Toeas"
+    ],
+    "reject": [
+      "Cents",
+      "Pence"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinean_kina",
+    "checked": true
+  },
+  {
+    "id": "pg-025",
+    "text": "Which southern stars are on the flag?",
+    "answer": "Southern Cross",
+    "accept": [
+      "The Southern Cross",
+      "Crux"
+    ],
+    "reject": [
+      "Orion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-026",
+    "text": "Which flightless bird is large and dangerous?",
+    "answer": "Cassowary",
+    "accept": [
+      "Cassowaries"
+    ],
+    "reject": [
+      "Emu",
+      "Kiwi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cassowary",
+    "checked": true
+  },
+  {
+    "id": "pg-027",
+    "text": "Which marsupial climbs trees in the highlands?",
+    "answer": "Tree kangaroo",
+    "accept": [
+      "Tree-kangaroo",
+      "Tree kangaroos",
+      "Cuscus"
+    ],
+    "reject": [
+      "Koala"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tree-kangaroo",
+    "checked": true
+  },
+  {
+    "id": "pg-028",
+    "text": "Which orange highland root is the main food?",
+    "answer": "Sweet potato",
+    "accept": [
+      "Kaukau",
+      "Sweet potatoes"
+    ],
+    "reject": [
+      "Carrot",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sweet_potato",
+    "checked": true
+  },
+  {
+    "id": "pg-029",
+    "text": "Which earth oven feast has pork and roots?",
+    "answer": "Mumu",
+    "accept": [],
+    "reject": [
+      "Lovo",
+      "Hangi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mumu",
+    "checked": true
+  },
+  {
+    "id": "pg-030",
+    "text": "Which palm starch is eaten in the lowlands?",
+    "answer": "Sago",
+    "accept": [
+      "Saksak"
+    ],
+    "reject": [
+      "Taro"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sago",
+    "checked": true
+  },
+  {
+    "id": "pg-031",
+    "text": "Which hot drink is grown in the highlands?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-032",
+    "text": "Which nut is chewed and turns mouths red?",
+    "answer": "Betel",
+    "accept": [
+      "Betel nut",
+      "Buai",
+      "Areca nut",
+      "Areca"
+    ],
+    "reject": [
+      "Peanut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Areca_nut",
+    "checked": true
+  },
+  {
+    "id": "pg-033",
+    "text": "Which animal is a sign of wealth at weddings?",
+    "answer": "Pig",
+    "accept": [
+      "Pigs"
+    ],
+    "reject": [
+      "Cow",
+      "Goat"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bride_price",
+    "checked": true
+  },
+  {
+    "id": "pg-034",
+    "text": "Which highland festival gathers face-painted tribes each September?",
+    "answer": "Goroka Show",
+    "accept": [
+      "Goroka",
+      "Goroka Festival"
+    ],
+    "reject": [
+      "Hagen Show"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Goroka",
+    "checked": true
+  },
+  {
+    "id": "pg-035",
+    "text": "Which mud-covered men wear big clay masks?",
+    "answer": "Asaro",
+    "accept": [
+      "Asaro Mudmen",
+      "Mudmen",
+      "Mud men"
+    ],
+    "reject": [
+      "Huli"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asaro_Mudmen",
+    "checked": true
+  },
+  {
+    "id": "pg-036",
+    "text": "Which wigmen paint their faces yellow?",
+    "answer": "Huli",
+    "accept": [
+      "Huli wigmen"
+    ],
+    "reject": [
+      "Asaro"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Huli_people",
+    "checked": true
+  },
+  {
+    "id": "pg-037",
+    "text": "Which islands trade shells in the kula ring?",
+    "answer": "Trobriand",
+    "accept": [
+      "Trobriand Islands",
+      "Trobriands"
+    ],
+    "reject": [
+      "Bismarck"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kula_ring",
+    "checked": true
+  },
+  {
+    "id": "pg-038",
+    "text": "Which singer George is a Rabaul star with Not Drowning, Waving?",
+    "answer": "Telek",
+    "accept": [
+      "George Telek"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/George_Telek",
+    "checked": true
+  },
+  {
+    "id": "pg-039",
+    "text": "Which game with an English origin did islanders make their own?",
+    "answer": "Cricket",
+    "accept": [
+      "Trobriand cricket"
+    ],
+    "reject": [
+      "Rugby"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Trobriand_cricket",
+    "checked": true
+  },
+  {
+    "id": "pg-040",
+    "text": "Which sport is the national obsession?",
+    "answer": "Rugby league",
+    "accept": [
+      "League",
+      "Rugby"
+    ],
+    "reject": [
+      "Football",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rugby_league_in_Papua_New_Guinea",
+    "checked": true
+  },
+  {
+    "id": "pg-041",
+    "text": "What is the rugby league team called?",
+    "answer": "Kumuls",
+    "accept": [
+      "The Kumuls"
+    ],
+    "reject": [
+      "Hunters",
+      "Orchids"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea_national_rugby_league_team",
+    "checked": true
+  },
+  {
+    "id": "pg-042",
+    "text": "Which Melbourne Storm centre came from the highlands?",
+    "answer": "Justin Olam",
+    "accept": [
+      "Olam"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Justin_Olam",
+    "checked": true
+  },
+  {
+    "id": "pg-043",
+    "text": "What is the women's rugby league team called?",
+    "answer": "Orchids",
+    "accept": [
+      "The Orchids"
+    ],
+    "reject": [
+      "Kumuls"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea_women's_national_rugby_league_team",
+    "checked": true
+  },
+  {
+    "id": "pg-044",
+    "text": "What is the cricket team called?",
+    "answer": "Barramundis",
+    "accept": [
+      "The Barramundis"
+    ],
+    "reject": [
+      "Kumuls"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea_national_cricket_team",
+    "checked": true
+  }
+]

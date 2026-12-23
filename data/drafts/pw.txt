@@ -1,0 +1,36 @@
+Which country ran Palau after World War II?|USA|United States;America;US|Japan;Britain|hi e|Palau|United States
+In which year did Palau become independent?|1994||1986;1975|hi m|Palau|1994
+Which island saw a bloody battle in 1944?|Peleliu||Koror|hi e|Battle of Peleliu|1944
+Which Asian country ruled between the World Wars?|Japan||China|hi m|South Seas Mandate|Japan
+Which European country sold the islands to Germany in 1899?|Spain||Portugal;France|hi h|Palau|Spain
+Who was the first president, killed in 1985?|Haruo Remeliik|Remeliik||hi h|Haruo Remeliik|1985
+What is the capital since 2006?|Ngerulmud||Koror;Melekeok|pl e|Ngerulmud|capital
+Which town is the old capital and biggest?|Koror||Airai|pl e|Koror|(largest|capital)
+Which is the largest island?|Babeldaob|Babelthuap|Koror;Peleliu|pl m|Babeldaob|largest
+Which mushroom-shaped islands are on UNESCO's list?|Rock Islands|The Rock Islands;Chelbacheb||pl e|Rock Islands|(UNESCO|World Heritage)
+Which stingless animals fill a famous lake?|Jellyfish|Golden jellyfish|Stingrays;Sharks|pl e|Jellyfish Lake|jellyfish
+Which dive site is a wall and a hole: Blue ...?|Corner|Hole;Blue Corner;Blue Hole|Lagoon|pl m|Tourism in Palau|[Bb]lue [CH]
+Which southern island is reached after Peleliu?|Angaur||Kayangel|pl h|Angaur|(island|south)
+Which northern atoll is a state of its own?|Kayangel||Angaur|pl h|Kayangel|(atoll|north)
+Which ocean is Palau in?|Pacific|Pacific Ocean;Western Pacific|Indian;Atlantic|pl e|Palau|Pacific
+Which country lies to the west?|Philippines|The Philippines|Indonesia;Japan|pl h|Palau|Philippines
+What milky white mud do visitors smear on?|Limestone|Limestone mud;Coral mud|Volcanic ash|pl h|Rock Islands|(limestone|Milky)
+What is the yellow disc on the flag?|Moon|Full moon;The moon|Sun|ev e|Flag of Palau|moon
+What colour is the background of the flag?|Blue|Light blue|Red;Green|ev e|Flag of Palau|blue
+What currency is used?|US dollar|Dollar;USD;American dollar|Yen|ev e|Palau|United States dollar
+What do visitors sign in their passport?|Pledge|Palau Pledge;The Palau Pledge;A pledge;Promise|Contract|ev e|Tourism in Palau|[Pp]ledge
+What everyday lotion was banned in 2020 to save reefs?|Sunscreen|Sun cream;Suncream;Sunblock|Shampoo|ev m|Sunscreen|Palau
+Which animals got the world's first sanctuary here in 2009?|Sharks|Shark|Whales;Turtles|ev m|Shark sanctuary|Palau
+Which language is official with English?|Palauan||Japanese;Chamorro|ev e|Palauan language|official
+What does "alii" mean?|Hello|Hi|Goodbye;Thank you|ev m|Palauan language|([Aa]lii|[Hh]ello)
+Which shy sea mammal is protected here?|Dugong|Sea cow;Dugongs|Walrus;Seal|ev h|Dugong|Palau
+Which flying animal is cooked in soup?|Fruit bat|Bat;Bats;Fruit bats|Pigeon|fo e|Bat as food|Palau
+Which root vegetable is grown by women?|Taro||Potato;Carrot|fo e|Palau|taro
+Which nut is chewed with lime?|Betel|Betel nut;Areca;Areca nut|Peanut|fo m|Areca nut|(Palau|betel)
+Which soup is made of taro leaves and coconut?|Demok||Miso|fo h|Culture of Palau|([Dd]emok|taro)
+Which bento lunch comes from past rulers?|Japanese|Japan|Chinese|fo m|Culture of Palau|Japan
+What is a men's meeting house called?|Bai||Fale;Maneaba|cu m|Palau|[Bb]ai
+Who picks the male chiefs in the clans?|Women|Senior women;The women;Female elders|Priests;Men|cu m|Palau|(matrilineal|women|female)
+Which US reality TV show was filmed here in 2005?|Survivor|Survivor: Palau|Big Brother|cu m|Survivor: Palau|Palau
+Which bat and ball sport is the most popular?|Baseball||Cricket|sp e|Baseball in Palau|[Bb]aseball
+In which year did Palau first go to the Olympics?|2000||1996;2008|sp h|Palau at the Olympics|2000

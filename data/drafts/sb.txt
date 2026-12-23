@@ -1,0 +1,39 @@
+Which island saw a huge battle from 1942?|Guadalcanal||Malaita|hi e|Guadalcanal campaign|1942
+Which Spanish explorer named the islands in 1568?|Mendaña|Álvaro de Mendaña;Mendana;Alvaro de Mendana|Cook;Quirós|hi m|Álvaro de Mendaña de Neira|(1568|Solomon)
+Which rich biblical king are they named after?|Solomon|King Solomon|David|hi e|Solomon Islands|(King Solomon|Solomon)
+In which year did they become independent?|1978||1975;1980|hi m|Solomon Islands|1978
+Which future US president's boat was sunk here in 1943?|Kennedy|John F. Kennedy;JFK;John Kennedy|Bush;Nixon|hi e|Patrol torpedo boat PT-109|Kennedy
+Which country ruled the islands until 1978?|Britain|UK;United Kingdom;Great Britain;England|Australia;France|hi h|British Solomon Islands|Brit
+What is the capital?|Honiara||Gizo;Tulagi|pl e|Honiara|capital
+Which old capital was replaced after the war?|Tulagi||Auki|pl h|Tulagi|capital
+Which sound is full of sunken warships?|Ironbottom|Iron Bottom;Ironbottom Sound;Iron Bottom Sound||pl m|Ironbottom Sound|(ship|sunk)
+Which lagoon is one of the biggest saltwater ones?|Marovo|Marovo Lagoon|Roviana|pl m|Marovo Lagoon|(largest|lagoon)
+Which raised coral atoll is on UNESCO's list?|East Rennell|Rennell;Rennell Island|Ontong Java|pl m|East Rennell|(World Heritage|UNESCO)
+Which ocean are the islands in?|Pacific|Pacific Ocean;South Pacific|Indian|pl e|Solomon Islands|Pacific
+Which western town is a diving base?|Gizo|Ghizo|Munda|pl h|Gizo, Solomon Islands|(div|Western Province)
+Which underwater volcano holds sharks?|Kavachi||Savo|pl m|Kavachi|(shark|submarine)
+Which highest mountain is on Guadalcanal?|Popomanaseu|Mount Popomanaseu|Makarakomburu|pl h|Mount Popomanaseu|highest
+What is the Solomons' Lord Howe Atoll called now?|Ontong Java|Luangiua||pl h|Ontong Java Atoll|Lord Howe
+Which fish is canned and exported?|Tuna|SolTuna|Salmon|fo e|Economy of Solomon Islands|(tuna|fish)
+Which starchy roots are eaten daily: cassava, sweet potato and ...?|Taro|Yam;Yams|Wheat|fo e|Taro|Solomon Islands
+Which nut is a local delicacy, with a bird-like name?|Ngali|Ngali nut;Ngali nuts;Canarium|Cashew|fo h|Canarium indicum|(Solomon|ngali|nut)
+Which red-staining nut is chewed all day?|Betel|Betel nut;Areca;Areca nut|Peanut|fo m|Betel nut chewing|Solomon
+Which white fruit of a palm gives milk and copra?|Coconut|Coconuts|Dates|fo e|Copra|(coconut|Solomon)
+Which cooking method uses hot stones and leaves?|Earth oven|Motu;Stone oven;Hot stones|Grill|fo m|Earth oven|(stone|Pacific)
+What is the shared everyday language?|Pijin|Pidgin;Solomon Islands Pijin;Pisin|Bislama;English|ev e|Pijin language|Solomon
+What is the official language?|English||Pijin;French|ev e|Solomon Islands|English
+What currency is used?|Dollar|Solomon Islands dollar;SBD|Pound|ev e|Solomon Islands dollar|currency
+How many stars are on the flag?|5|Five|4;6|ev e|Flag of Solomon Islands|five
+What do people use as traditional money on Malaita?|Shells|Shell money;Shell;Shell necklaces|Gold|ev m|Malaita|shell
+Which reptile is feared in the rivers?|Crocodile|Crocodiles;Saltwater crocodile|Alligator|ev m|Saltwater crocodile|Solomon Islands
+Which rare trait do many dark-skinned islanders have?|Blond hair|Blonde hair;Blond;Blonde|Red hair|ev e|Blond|Solomon
+Which sea mammals were called ashore by drivers?|Dolphins|Dolphin|Whales|ev h|Dolphin drive hunting|Solomon
+Which instrument is a row of tied bamboo tubes?|Panpipes|Pan pipes;Pan flute;Panpipe|Flute|cu e|Music of Solomon Islands|(panpipe|pan pipe|pan flute)
+Which 1990s hit by Deep Forest used a Malaita lullaby?|Sweet Lullaby||Enigma|cu h|Sweet Lullaby|(Solomon|Malaita|Baegu)
+Which 1998 war film was set on Guadalcanal?|Thin Red Line|The Thin Red Line|Saving Private Ryan|cu m|The Thin Red Line (1998 film)|Guadalcanal
+Which carved canoe figurehead wards off spirits?|Nguzunguzu|Nguzu nguzu;Nguzu-nguzu|Totem|cu h|Nguzunguzu|(canoe|figurehead)
+Which sport is the most popular?|Football|Soccer|Rugby;Cricket|sp e|Sport in Solomon Islands|football
+What are the national footballers called?|Bonitos|The Bonitos|Kurukuru|sp m|Solomon Islands national football team|Bonito
+What are the futsal players called?|Kurukuru|The Kurukuru|Bonitos|sp h|Solomon Islands national futsal team|Kurukuru
+Which games did the capital host in 2023?|Pacific Games|The Pacific Games|Olympics|sp m|2023 Pacific Games|Honiara
+Which striker Benjamin was a futsal and football star?|Totori|Benjamin Totori||sp h|Benjamin Totori|Solomon

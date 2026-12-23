@@ -1,0 +1,585 @@
+[
+  {
+    "id": "nr-001",
+    "text": "What was the island called by the British?",
+    "answer": "Pleasant Island",
+    "accept": [
+      "Pleasant"
+    ],
+    "reject": [
+      "Ocean Island"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-002",
+    "text": "Which mineral made Nauru very rich?",
+    "answer": "Phosphate",
+    "accept": [
+      "Phosphates",
+      "Guano"
+    ],
+    "reject": [
+      "Gold",
+      "Oil"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Phosphate_mining_in_Banaba_and_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-003",
+    "text": "In which year did Nauru become independent?",
+    "answer": "1968",
+    "accept": [],
+    "reject": [
+      "1962",
+      "1978"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-004",
+    "text": "Which European country took the island in 1888?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-005",
+    "text": "Which country occupied the island in World War II?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "Germany",
+      "USA"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-006",
+    "text": "Who was the first president?",
+    "answer": "Hammer DeRoburt",
+    "accept": [
+      "DeRoburt",
+      "De Roburt",
+      "Hammer De Roburt"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hammer_DeRoburt",
+    "checked": true
+  },
+  {
+    "id": "nr-007",
+    "text": "What is unusual about the capital?",
+    "answer": "None",
+    "accept": [
+      "There is none",
+      "It has none",
+      "No capital",
+      "Has none"
+    ],
+    "reject": [
+      "Floating"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-008",
+    "text": "Which district holds the parliament?",
+    "answer": "Yaren",
+    "accept": [
+      "Yaren District"
+    ],
+    "reject": [
+      "Aiwo",
+      "Denigomodu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yaren",
+    "checked": true
+  },
+  {
+    "id": "nr-009",
+    "text": "Which ocean is Nauru in?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean",
+      "South Pacific"
+    ],
+    "reject": [
+      "Indian",
+      "Atlantic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-010",
+    "text": "What record does Nauru hold among the world's republics?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest"
+    ],
+    "reject": [
+      "Largest",
+      "Oldest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-011",
+    "text": "What is the mined-out middle of the island called?",
+    "answer": "Topside",
+    "accept": [],
+    "reject": [
+      "Bottomside"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-012",
+    "text": "Which lagoon is the only inland lake?",
+    "answer": "Buada",
+    "accept": [
+      "Buada Lagoon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buada_Lagoon",
+    "checked": true
+  },
+  {
+    "id": "nr-013",
+    "text": "Which pretty bay has the main beach?",
+    "answer": "Anibare",
+    "accept": [
+      "Anibare Bay"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anibare_Bay",
+    "checked": true
+  },
+  {
+    "id": "nr-014",
+    "text": "What is the highest point?",
+    "answer": "Command Ridge",
+    "accept": [
+      "Command"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Command_Ridge",
+    "checked": true
+  },
+  {
+    "id": "nr-015",
+    "text": "How long is the ring road, roughly: 19, 90 or 190 km?",
+    "answer": "19",
+    "accept": [
+      "20",
+      "19 km"
+    ],
+    "reject": [
+      "90",
+      "190"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-016",
+    "text": "Which invisible world line lies just north of the island?",
+    "answer": "Equator",
+    "accept": [
+      "The equator"
+    ],
+    "reject": [
+      "Tropic of Cancer"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-017",
+    "text": "How many stars are on the flag?",
+    "answer": "1",
+    "accept": [
+      "One"
+    ],
+    "reject": [
+      "12",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-018",
+    "text": "How many points does the flag's star have?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "5",
+      "6"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-019",
+    "text": "What colour line crosses the blue flag?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "White",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-020",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Australian dollar",
+      "AUD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-021",
+    "text": "What are the original clans or tribes counted as?",
+    "answer": "12",
+    "accept": [
+      "Twelve",
+      "12 tribes"
+    ],
+    "reject": [
+      "9",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauruans",
+    "checked": true
+  },
+  {
+    "id": "nr-022",
+    "text": "What is spoken besides English?",
+    "answer": "Nauruan",
+    "accept": [
+      "Nauru"
+    ],
+    "reject": [
+      "Gilbertese",
+      "Samoan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauruan_language",
+    "checked": true
+  },
+  {
+    "id": "nr-023",
+    "text": "What is the national airline called?",
+    "answer": "Nauru Airlines",
+    "accept": [
+      "Our Airline",
+      "Air Nauru"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru_Airlines",
+    "checked": true
+  },
+  {
+    "id": "nr-024",
+    "text": "Which building did Nauru own as a tower in Melbourne?",
+    "answer": "Nauru House",
+    "accept": [],
+    "reject": [
+      "Eureka Tower"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru_House",
+    "checked": true
+  },
+  {
+    "id": "nr-025",
+    "text": "Which seabird is caught at dusk with nets or lassos?",
+    "answer": "Noddy",
+    "accept": [
+      "Black noddy",
+      "Noddies"
+    ],
+    "reject": [
+      "Seagull",
+      "Frigatebird"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Black_noddy",
+    "checked": true
+  },
+  {
+    "id": "nr-026",
+    "text": "Which tree crop feeds many and grows by the beach?",
+    "answer": "Coconut",
+    "accept": [
+      "Coconuts"
+    ],
+    "reject": [
+      "Banana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-027",
+    "text": "Which spiky fruit tree is also used for mats?",
+    "answer": "Pandanus",
+    "accept": [
+      "Screwpine",
+      "Screw pine"
+    ],
+    "reject": [
+      "Pineapple"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-028",
+    "text": "Which fish sold by licence brings income?",
+    "answer": "Tuna",
+    "accept": [],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-029",
+    "text": "Which Asian takeaway food is found at almost every shop?",
+    "answer": "Chinese",
+    "accept": [
+      "Chinese food"
+    ],
+    "reject": [
+      "Indian",
+      "Thai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "nr-030",
+    "text": "Which imported tinned meat is common?",
+    "answer": "Spam",
+    "accept": [
+      "Corned beef",
+      "Tinned meat"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "nr-031",
+    "text": "Which seabird is tamed in a traditional sport?",
+    "answer": "Frigatebird",
+    "accept": [
+      "Frigate bird",
+      "Frigate",
+      "Frigatebirds"
+    ],
+    "reject": [
+      "Noddy",
+      "Pelican"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-032",
+    "text": "Which day in October celebrates 1,500 people?",
+    "answer": "Angam Day",
+    "accept": [
+      "Angam"
+    ],
+    "reject": [
+      "Constitution Day"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angam_Day",
+    "checked": true
+  },
+  {
+    "id": "nr-033",
+    "text": "Clans pass down through which parent?",
+    "answer": "Mother",
+    "accept": [
+      "Mothers",
+      "Mother's side"
+    ],
+    "reject": [
+      "Father"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nauruans",
+    "checked": true
+  },
+  {
+    "id": "nr-034",
+    "text": "Which sport is the national sport?",
+    "answer": "Aussie rules",
+    "accept": [
+      "Australian rules",
+      "Australian rules football",
+      "AFL",
+      "Footy",
+      "Australian football"
+    ],
+    "reject": [
+      "Rugby",
+      "Soccer"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Australian_rules_football_in_Nauru",
+    "checked": true
+  },
+  {
+    "id": "nr-035",
+    "text": "What is the main sports ground called?",
+    "answer": "Linkbelt Oval",
+    "accept": [
+      "Linkbelt"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Linkbelt_Oval",
+    "checked": true
+  },
+  {
+    "id": "nr-036",
+    "text": "Which strength sport has won Nauru most of its medals?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nauru_at_the_Commonwealth_Games",
+    "checked": true
+  },
+  {
+    "id": "nr-037",
+    "text": "Which weightlifter later became president?",
+    "answer": "Marcus Stephen",
+    "accept": [
+      "Stephen"
+    ],
+    "reject": [
+      "Baron Waqa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Stephen",
+    "checked": true
+  },
+  {
+    "id": "nr-038",
+    "text": "Which weightlifter Yukio won Commonwealth gold?",
+    "answer": "Yukio Peter",
+    "accept": [
+      "Peter"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yukio_Peter",
+    "checked": true
+  }
+]
