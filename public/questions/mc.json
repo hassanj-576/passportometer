@@ -1,0 +1,663 @@
+[
+  {
+    "id": "mc-001",
+    "text": "Which family has ruled since 1297?",
+    "answer": "Grimaldi",
+    "accept": [
+      "Grimaldis",
+      "The Grimaldis"
+    ],
+    "reject": [
+      "Bourbon",
+      "Savoy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/House_of_Grimaldi",
+    "checked": true
+  },
+  {
+    "id": "mc-002",
+    "text": "Which Hollywood star became princess in 1956?",
+    "answer": "Grace Kelly",
+    "accept": [
+      "Grace",
+      "Kelly",
+      "Princess Grace"
+    ],
+    "reject": [
+      "Audrey Hepburn"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grace_Kelly",
+    "checked": true
+  },
+  {
+    "id": "mc-003",
+    "text": "Which prince did she marry?",
+    "answer": "Rainier",
+    "accept": [
+      "Rainier III",
+      "Prince Rainier"
+    ],
+    "reject": [
+      "Albert",
+      "Louis"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rainier_III_of_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-004",
+    "text": "What disguise did François Grimaldi use to seize the fort?",
+    "answer": "Monk",
+    "accept": [
+      "A monk",
+      "Friar",
+      "Franciscan monk"
+    ],
+    "reject": [
+      "Knight"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Grimaldi",
+    "checked": true
+  },
+  {
+    "id": "mc-005",
+    "text": "Which country surrounds Monaco on land?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Italy",
+      "Spain"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-006",
+    "text": "Which ward holds the famous casino?",
+    "answer": "Monte Carlo",
+    "accept": [
+      "Monte-Carlo"
+    ],
+    "reject": [
+      "La Condamine"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monte_Carlo",
+    "checked": true
+  },
+  {
+    "id": "mc-007",
+    "text": "What do locals call the old town on the cliff?",
+    "answer": "The Rock",
+    "accept": [
+      "Rock",
+      "Le Rocher",
+      "Monaco-Ville",
+      "Rocher"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monaco-Ville",
+    "checked": true
+  },
+  {
+    "id": "mc-008",
+    "text": "Which harbour is full of superyachts?",
+    "answer": "Port Hercules",
+    "accept": [
+      "Port Hercule",
+      "Hercules",
+      "Hercule"
+    ],
+    "reject": [
+      "Fontvieille"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Port_Hercules",
+    "checked": true
+  },
+  {
+    "id": "mc-009",
+    "text": "Which district was built on land won from the sea?",
+    "answer": "Fontvieille",
+    "accept": [],
+    "reject": [
+      "Monte Carlo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fontvieille%2C_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-010",
+    "text": "Which museum with an aquarium did Jacques Cousteau run?",
+    "answer": "Oceanographic",
+    "accept": [
+      "Oceanographic Museum",
+      "Musée océanographique"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oceanographic_Museum_of_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-011",
+    "text": "Which sea is on the doorstep?",
+    "answer": "Mediterranean",
+    "accept": [
+      "Mediterranean Sea",
+      "The Mediterranean"
+    ],
+    "reject": [
+      "Adriatic"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-012",
+    "text": "Which is the only smaller country in the world?",
+    "answer": "Vatican City",
+    "accept": [
+      "Vatican",
+      "The Vatican"
+    ],
+    "reject": [
+      "San Marino"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-013",
+    "text": "Which architect built the opera house and part of the casino?",
+    "answer": "Garnier",
+    "accept": [
+      "Charles Garnier"
+    ],
+    "reject": [
+      "Eiffel"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Op%C3%A9ra_de_Monte-Carlo",
+    "checked": true
+  },
+  {
+    "id": "mc-014",
+    "text": "Which garden is full of cacti on a cliff?",
+    "answer": "Exotic Garden",
+    "accept": [
+      "Jardin Exotique",
+      "Exotic"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jardin_Exotique_de_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-015",
+    "text": "Which princess is buried in the cathedral next to Rainier?",
+    "answer": "Grace",
+    "accept": [
+      "Grace Kelly",
+      "Princess Grace"
+    ],
+    "reject": [
+      "Caroline",
+      "Stephanie"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_Immaculate",
+    "checked": true
+  },
+  {
+    "id": "mc-016",
+    "text": "Which tower is the tallest building: Tour ...?",
+    "answer": "Odéon",
+    "accept": [
+      "Odeon",
+      "Tour Odéon",
+      "Tour Odeon"
+    ],
+    "reject": [
+      "Eiffel"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Odeon_Tower",
+    "checked": true
+  },
+  {
+    "id": "mc-017",
+    "text": "Which chard-filled fried pastry is the national dish?",
+    "answer": "Barbajuan",
+    "accept": [
+      "Barbagiuan",
+      "Barbajuans",
+      "Barbagiuans"
+    ],
+    "reject": [
+      "Socca"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbajuan",
+    "checked": true
+  },
+  {
+    "id": "mc-018",
+    "text": "Which chickpea pancake is a Riviera snack?",
+    "answer": "Socca",
+    "accept": [
+      "Farinata"
+    ],
+    "reject": [
+      "Pissaladière"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Farinata",
+    "checked": true
+  },
+  {
+    "id": "mc-019",
+    "text": "Which flaming pancake is said to be invented in Monte Carlo?",
+    "answer": "Crêpe Suzette",
+    "accept": [
+      "Crepe Suzette",
+      "Crêpes Suzette",
+      "Crepes Suzette",
+      "Suzette"
+    ],
+    "reject": [
+      "Tarte Tatin"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cr%C3%AApes_Suzette",
+    "checked": true
+  },
+  {
+    "id": "mc-020",
+    "text": "Which salt cod stew is a local classic?",
+    "answer": "Stocafi",
+    "accept": [
+      "Stockfish",
+      "Stoccafisso",
+      "Estocafic",
+      "Stocafi (stockfish)"
+    ],
+    "reject": [
+      "Bouillabaisse"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stockfish",
+    "checked": true
+  },
+  {
+    "id": "mc-021",
+    "text": "Which chef's Louis XV restaurant has three stars?",
+    "answer": "Ducasse",
+    "accept": [
+      "Alain Ducasse"
+    ],
+    "reject": [
+      "Robuchon"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alain_Ducasse",
+    "checked": true
+  },
+  {
+    "id": "mc-022",
+    "text": "Which orange flower water flatbread has aniseed?",
+    "answer": "Fougasse",
+    "accept": [],
+    "reject": [
+      "Focaccia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fougasse_(bread)",
+    "checked": true
+  },
+  {
+    "id": "mc-023",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [],
+    "reject": [
+      "Italian",
+      "Monégasque"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-024",
+    "text": "Which old local language is taught at school?",
+    "answer": "Monégasque",
+    "accept": [
+      "Monegasque",
+      "Munegascu"
+    ],
+    "reject": [
+      "Occitan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_dialect",
+    "checked": true
+  },
+  {
+    "id": "mc-025",
+    "text": "What currency is used?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-026",
+    "text": "What tax do residents not pay?",
+    "answer": "Income tax",
+    "accept": [
+      "Income",
+      "Personal income tax"
+    ],
+    "reject": [
+      "VAT"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-027",
+    "text": "What are the flag's colours: red and ...?",
+    "answer": "White",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-028",
+    "text": "Which other country has nearly the same flag?",
+    "answer": "Indonesia",
+    "accept": [],
+    "reject": [
+      "Poland",
+      "Austria"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-029",
+    "text": "What are citizens not allowed to enter in their own town?",
+    "answer": "Casino",
+    "accept": [
+      "The casino",
+      "Casinos",
+      "Gaming rooms"
+    ],
+    "reject": [
+      "Palace"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monte_Carlo_Casino",
+    "checked": true
+  },
+  {
+    "id": "mc-030",
+    "text": "What is burned on 26 January for Sainte Dévote?",
+    "answer": "Boat",
+    "accept": [
+      "A boat",
+      "Fishing boat"
+    ],
+    "reject": [
+      "Bonfire",
+      "Effigy"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Devota",
+    "checked": true
+  },
+  {
+    "id": "mc-031",
+    "text": "Which ballet company did Diaghilev move here in 1911?",
+    "answer": "Ballets Russes",
+    "accept": [
+      "Ballet Russe",
+      "Ballets Russe"
+    ],
+    "reject": [
+      "Bolshoi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ballets_Russes",
+    "checked": true
+  },
+  {
+    "id": "mc-032",
+    "text": "Which 1995 Bond film visits the Monte Carlo casino?",
+    "answer": "GoldenEye",
+    "accept": [
+      "Golden Eye"
+    ],
+    "reject": [
+      "Skyfall"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/GoldenEye",
+    "checked": true
+  },
+  {
+    "id": "mc-033",
+    "text": "Which composer's opera \"L'enfant et les sortilèges\" premiered here?",
+    "answer": "Ravel",
+    "accept": [
+      "Maurice Ravel"
+    ],
+    "reject": [
+      "Debussy"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/L'enfant_et_les_sortil%C3%A8ges",
+    "checked": true
+  },
+  {
+    "id": "mc-034",
+    "text": "What kind of show has its big festival here each January?",
+    "answer": "Circus",
+    "accept": [
+      "The circus"
+    ],
+    "reject": [
+      "Opera",
+      "Ballet"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/International_Circus_Festival_of_Monte-Carlo",
+    "checked": true
+  },
+  {
+    "id": "mc-035",
+    "text": "Which motor race runs through the streets each spring?",
+    "answer": "Grand Prix",
+    "accept": [
+      "Monaco Grand Prix",
+      "Monaco GP",
+      "The Grand Prix"
+    ],
+    "reject": [
+      "Le Mans"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monaco_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "mc-036",
+    "text": "Which driver won the race six times?",
+    "answer": "Ayrton Senna",
+    "accept": [
+      "Senna"
+    ],
+    "reject": [
+      "Schumacher",
+      "Hill"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monaco_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "mc-037",
+    "text": "Which British driver was called Mr Monaco?",
+    "answer": "Graham Hill",
+    "accept": [
+      "Hill"
+    ],
+    "reject": [
+      "Jackie Stewart"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Graham_Hill",
+    "checked": true
+  },
+  {
+    "id": "mc-038",
+    "text": "Which local driver won his home race in 2024?",
+    "answer": "Leclerc",
+    "accept": [
+      "Charles Leclerc"
+    ],
+    "reject": [
+      "Verstappen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Charles_Leclerc",
+    "checked": true
+  },
+  {
+    "id": "mc-039",
+    "text": "What is the slowest bend in Formula One?",
+    "answer": "Hairpin",
+    "accept": [
+      "Loews",
+      "Loews hairpin",
+      "Grand Hotel hairpin",
+      "Fairmont hairpin",
+      "The hairpin"
+    ],
+    "reject": [
+      "Tabac"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+    "checked": true
+  },
+  {
+    "id": "mc-040",
+    "text": "Which tennis surface is the Monte Carlo Masters played on?",
+    "answer": "Clay",
+    "accept": [
+      "Clay court"
+    ],
+    "reject": [
+      "Grass",
+      "Hard"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters",
+    "checked": true
+  },
+  {
+    "id": "mc-041",
+    "text": "Which club beat Monaco in the 2004 Champions League final?",
+    "answer": "Porto",
+    "accept": [
+      "FC Porto"
+    ],
+    "reject": [
+      "Nice",
+      "Marseille"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
+    "checked": true
+  },
+  {
+    "id": "mc-042",
+    "text": "What kind of motor sport event comes here each January?",
+    "answer": "Rally",
+    "accept": [
+      "Monte Carlo Rally",
+      "Rallye",
+      "Car rally"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monte_Carlo_Rally",
+    "checked": true
+  }
+]

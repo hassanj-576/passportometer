@@ -1,0 +1,607 @@
+[
+  {
+    "id": "ni-001",
+    "text": "Which revolutionaries took power in 1979?",
+    "answer": "Sandinistas",
+    "accept": [
+      "Sandinista",
+      "FSLN"
+    ],
+    "reject": [
+      "Contras"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicaraguan_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ni-002",
+    "text": "Which family ruled for over forty years?",
+    "answer": "Somoza",
+    "accept": [
+      "The Somozas",
+      "Somozas"
+    ],
+    "reject": [
+      "Ortega",
+      "Chamorro"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somoza_family",
+    "checked": true
+  },
+  {
+    "id": "ni-003",
+    "text": "Which rebel leader in a big hat fought US marines?",
+    "answer": "Sandino",
+    "accept": [
+      "Augusto Sandino",
+      "Augusto César Sandino"
+    ],
+    "reject": [
+      "Somoza"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Augusto_C%C3%A9sar_Sandino",
+    "checked": true
+  },
+  {
+    "id": "ni-004",
+    "text": "Which American adventurer made himself president in 1856?",
+    "answer": "William Walker",
+    "accept": [
+      "Walker"
+    ],
+    "reject": [
+      "Vanderbilt"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/William_Walker_(filibuster)",
+    "checked": true
+  },
+  {
+    "id": "ni-005",
+    "text": "Which woman became president in 1990?",
+    "answer": "Chamorro",
+    "accept": [
+      "Violeta Chamorro",
+      "Violeta Barrios de Chamorro"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Violeta_Chamorro",
+    "checked": true
+  },
+  {
+    "id": "ni-006",
+    "text": "What is the capital?",
+    "answer": "Managua",
+    "accept": [],
+    "reject": [
+      "Granada",
+      "León"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Managua",
+    "checked": true
+  },
+  {
+    "id": "ni-007",
+    "text": "Which yellow-and-red colonial city sits by the great lake?",
+    "answer": "Granada",
+    "accept": [],
+    "reject": [
+      "León",
+      "Masaya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Granada%2C_Nicaragua",
+    "checked": true
+  },
+  {
+    "id": "ni-008",
+    "text": "Which university city has a huge white cathedral?",
+    "answer": "León",
+    "accept": [
+      "Leon"
+    ],
+    "reject": [
+      "Granada"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Le%C3%B3n%2C_Nicaragua",
+    "checked": true
+  },
+  {
+    "id": "ni-009",
+    "text": "Which island is made of two volcanoes?",
+    "answer": "Ometepe",
+    "accept": [],
+    "reject": [
+      "Corn Island"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ometepe",
+    "checked": true
+  },
+  {
+    "id": "ni-010",
+    "text": "Which ash-covered volcano do people slide down on boards?",
+    "answer": "Cerro Negro",
+    "accept": [],
+    "reject": [
+      "Masaya"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cerro_Negro",
+    "checked": true
+  },
+  {
+    "id": "ni-011",
+    "text": "Which volcano has a glowing lava lake near the capital?",
+    "answer": "Masaya",
+    "accept": [
+      "Masaya Volcano"
+    ],
+    "reject": [
+      "Momotombo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Masaya_Volcano",
+    "checked": true
+  },
+  {
+    "id": "ni-012",
+    "text": "Which word ends the surf town name \"San Juan del ...\"?",
+    "answer": "Sur",
+    "accept": [
+      "San Juan del Sur"
+    ],
+    "reject": [
+      "Norte"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Juan_del_Sur",
+    "checked": true
+  },
+  {
+    "id": "ni-013",
+    "text": "Which islands off the Caribbean coast are named after a crop?",
+    "answer": "Corn Islands",
+    "accept": [
+      "Corn Island",
+      "Big Corn",
+      "Little Corn"
+    ],
+    "reject": [
+      "Solentiname"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Corn_Islands",
+    "checked": true
+  },
+  {
+    "id": "ni-014",
+    "text": "Which river links the great lake to the Caribbean?",
+    "answer": "San Juan",
+    "accept": [
+      "San Juan River",
+      "Río San Juan"
+    ],
+    "reject": [
+      "Coco"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/San_Juan_River_(Nicaragua)",
+    "checked": true
+  },
+  {
+    "id": "ni-015",
+    "text": "Which Caribbean port is home to many Creoles?",
+    "answer": "Bluefields",
+    "accept": [],
+    "reject": [
+      "Rivas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bluefields",
+    "checked": true
+  },
+  {
+    "id": "ni-016",
+    "text": "Which cone volcano stands over the capital's lake?",
+    "answer": "Momotombo",
+    "accept": [],
+    "reject": [
+      "Mombacho"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Momotombo",
+    "checked": true
+  },
+  {
+    "id": "ni-017",
+    "text": "Which rice and beans mix is eaten every day?",
+    "answer": "Gallo pinto",
+    "accept": [],
+    "reject": [
+      "Moros"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gallo_pinto",
+    "checked": true
+  },
+  {
+    "id": "ni-018",
+    "text": "Which pork, yuca and cabbage dish is on a leaf?",
+    "answer": "Vigorón",
+    "accept": [
+      "Vigoron"
+    ],
+    "reject": [
+      "Nacatamal"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vigor%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ni-019",
+    "text": "Which big weekend tamale is full of pork and rice?",
+    "answer": "Nacatamal",
+    "accept": [
+      "Nacatamales"
+    ],
+    "reject": [
+      "Vigorón"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nacatamal",
+    "checked": true
+  },
+  {
+    "id": "ni-020",
+    "text": "Which soft cheese is rolled in a tortilla with onion?",
+    "answer": "Quesillo",
+    "accept": [
+      "Quesillos"
+    ],
+    "reject": [
+      "Quesadilla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Quesillo",
+    "checked": true
+  },
+  {
+    "id": "ni-021",
+    "text": "Which stew has beef, plantain and yuca steamed in leaves?",
+    "answer": "Baho",
+    "accept": [
+      "Vaho"
+    ],
+    "reject": [
+      "Indio viejo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ni-022",
+    "text": "Which maize stew is called \"old Indian\"?",
+    "answer": "Indio viejo",
+    "accept": [],
+    "reject": [
+      "Baho"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ni-023",
+    "text": "Which pink cacao and corn drink cools you?",
+    "answer": "Pinolillo",
+    "accept": [
+      "Pinol",
+      "Cacao",
+      "Tiste"
+    ],
+    "reject": [
+      "Horchata"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pinolillo",
+    "checked": true
+  },
+  {
+    "id": "ni-024",
+    "text": "Which rum brand means \"cane flower\"?",
+    "answer": "Flor de Caña",
+    "accept": [
+      "Flor de Cana"
+    ],
+    "reject": [
+      "Zacapa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flor_de_Ca%C3%B1a",
+    "checked": true
+  },
+  {
+    "id": "ni-025",
+    "text": "What currency is used?",
+    "answer": "Córdoba",
+    "accept": [
+      "Cordoba",
+      "Córdobas",
+      "Cordobas",
+      "NIO"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicaraguan_c%C3%B3rdoba",
+    "checked": true
+  },
+  {
+    "id": "ni-026",
+    "text": "What do people call themselves?",
+    "answer": "Nica",
+    "accept": [
+      "Nicas",
+      "Pinolero",
+      "Pinoleros"
+    ],
+    "reject": [
+      "Tico",
+      "Catracho"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicaraguans",
+    "checked": true
+  },
+  {
+    "id": "ni-027",
+    "text": "What sits in the triangle on the coat of arms: a row of what?",
+    "answer": "Volcanoes",
+    "accept": [
+      "Volcano",
+      "Five volcanoes"
+    ],
+    "reject": [
+      "Stars"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nicaragua",
+    "checked": true
+  },
+  {
+    "id": "ni-028",
+    "text": "What unusual fish lived in the great lake?",
+    "answer": "Shark",
+    "accept": [
+      "Sharks",
+      "Bull shark",
+      "Freshwater shark"
+    ],
+    "reject": [
+      "Whale"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Nicaragua",
+    "checked": true
+  },
+  {
+    "id": "ni-029",
+    "text": "Which bird is the national bird?",
+    "answer": "Guardabarranco",
+    "accept": [
+      "Motmot",
+      "Turquoise-browed motmot"
+    ],
+    "reject": [
+      "Quetzal"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Turquoise-browed_motmot",
+    "checked": true
+  },
+  {
+    "id": "ni-030",
+    "text": "Which poet is the father of modernismo?",
+    "answer": "Rubén Darío",
+    "accept": [
+      "Darío",
+      "Dario",
+      "Ruben Dario"
+    ],
+    "reject": [
+      "Cardenal"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Dar%C3%ADo",
+    "checked": true
+  },
+  {
+    "id": "ni-031",
+    "text": "Which priest and poet lived on Solentiname?",
+    "answer": "Cardenal",
+    "accept": [
+      "Ernesto Cardenal"
+    ],
+    "reject": [
+      "Darío"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ernesto_Cardenal",
+    "checked": true
+  },
+  {
+    "id": "ni-032",
+    "text": "Which poet and novelist wrote \"The Inhabited Woman\"?",
+    "answer": "Gioconda Belli",
+    "accept": [
+      "Belli"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gioconda_Belli",
+    "checked": true
+  },
+  {
+    "id": "ni-033",
+    "text": "Which masked drama mocks the Spanish governor?",
+    "answer": "El Güegüense",
+    "accept": [
+      "Güegüense",
+      "Gueguense",
+      "El Gueguense"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_G%C3%BCeg%C3%BCense",
+    "checked": true
+  },
+  {
+    "id": "ni-034",
+    "text": "Which market town sells hammocks and crafts?",
+    "answer": "Masaya",
+    "accept": [],
+    "reject": [
+      "Estelí"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Masaya",
+    "checked": true
+  },
+  {
+    "id": "ni-035",
+    "text": "Which rocker's ex-wife Bianca was born here?",
+    "answer": "Mick Jagger",
+    "accept": [
+      "Jagger"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bianca_Jagger",
+    "checked": true
+  },
+  {
+    "id": "ni-036",
+    "text": "Which northern city rolls famous cigars?",
+    "answer": "Estelí",
+    "accept": [
+      "Esteli"
+    ],
+    "reject": [
+      "Matagalpa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Estel%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "ni-037",
+    "text": "Which sport is the national favourite?",
+    "answer": "Baseball",
+    "accept": [
+      "Béisbol"
+    ],
+    "reject": [
+      "Football",
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicaragua",
+    "checked": true
+  },
+  {
+    "id": "ni-038",
+    "text": "Which pitcher threw a perfect game in 1991?",
+    "answer": "Dennis Martínez",
+    "accept": [
+      "Martínez",
+      "Martinez",
+      "Dennis Martinez"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dennis_Mart%C3%ADnez",
+    "checked": true
+  },
+  {
+    "id": "ni-039",
+    "text": "Which boxer won titles at three weights in the 1970s?",
+    "answer": "Alexis Argüello",
+    "accept": [
+      "Argüello",
+      "Arguello",
+      "Alexis Arguello"
+    ],
+    "reject": [
+      "Chocolatito"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alexis_Arg%C3%BCello",
+    "checked": true
+  },
+  {
+    "id": "ni-040",
+    "text": "Which boxer is nicknamed Chocolatito?",
+    "answer": "Román González",
+    "accept": [
+      "González",
+      "Gonzalez",
+      "Roman Gonzalez"
+    ],
+    "reject": [
+      "Argüello"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rom%C3%A1n_Gonz%C3%A1lez_(boxer)",
+    "checked": true
+  }
+]

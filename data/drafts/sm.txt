@@ -1,0 +1,44 @@
+Which stonecutter saint founded San Marino?|Marinus|Saint Marinus;Marino;San Marino|Peter;Leo|hi e|Saint Marinus|(stone|found)
+In which year is it said to have been founded?|301||1243;476|hi m|San Marino|301
+Which Italian hero hid here in 1849?|Garibaldi|Giuseppe Garibaldi|Mazzini;Cavour|hi m|History of San Marino|Garibaldi
+Which French general offered more land and was refused?|Napoleon|Napoléon;Napoleon Bonaparte;Bonaparte|De Gaulle|hi m|History of San Marino|Napoleon
+Which American president was made an honorary citizen in 1861?|Lincoln|Abraham Lincoln|Washington|hi h|History of San Marino|Lincoln
+What are the two heads of state called?|Captains Regent|Captain Regent;Capitani Reggenti;Captains;Regents|Consuls;Doges|hi m|Captains Regent|(two|heads of state)
+How many months do they serve?|6|Six|12;3|hi h|Captains Regent|six
+Which country surrounds it completely?|Italy|Italia|France|pl e|San Marino|Italy
+Which mountain carries the three towers?|Titano|Monte Titano;Mount Titano|Etna|pl e|Monte Titano|([Tt]ower|San Marino)
+What stands on each of the three peaks?|Towers|Tower;A tower;Castle|Church|pl e|Three Towers of San Marino|[Tt]ower
+Which is the largest town?|Serravalle|Dogana|Borgo Maggiore|pl m|Serravalle, San Marino|(largest|populat)
+Which town below the capital has a weekly market and cable car?|Borgo Maggiore|Borgo|Serravalle|pl m|Borgo Maggiore|(market|cable)
+Which is the oldest of the three towers?|Guaita||Cesta;Montale|pl m|Guaita|old
+Which second tower holds an arms museum?|Cesta|De La Fratta|Guaita;Montale|pl h|Three Towers of San Marino|(museum|Cesta)
+Which smallest tower is closed to visitors?|Montale||Guaita|pl h|Three Towers of San Marino|Montale
+Which nearby Italian beach city do people go to?|Rimini||Venice;Pisa|pl m|Rimini|San Marino
+What are the nine municipalities called?|Castles|Castelli;Castle|Cantons;Parishes|pl h|Municipalities of San Marino|(castell|castle)
+Which square holds the Palazzo Pubblico?|Liberty Square|Piazza della Libertà;Piazza della Liberta;Libertà;Liberty|San Marco|pl h|Palazzo Pubblico (San Marino)|Libert
+Which wafer cake is named after the peaks?|Torta Tre Monti|Tre Monti;Three Mountains;Torta tre monti|Tiramisu|fo m|Torta Tre Monti|(wafer|chocolate|hazelnut)
+Which flatbread is folded around ham and cheese?|Piadina|Piada|Focaccia|fo e|Piadina|(flatbread|bread)
+Which herb is roast rabbit cooked with?|Fennel|Wild fennel|Rosemary|fo h|Sammarinese cuisine|fennel
+Which dried-fruit and bran cake is for Christmas?|Bustrengo|Bustrengo cake|Panettone|fo h|Sammarinese cuisine|[Bb]ustrengo
+Which pasta parcels are served in broth?|Cappelletti|Tortellini|Ravioli;Gnocchi|fo m|Cappelletti|(broth|pasta)
+Which mountain gives its name to a chocolate and coffee cake?|Titano|Monte Titano;Torta Titano||fo h|Sammarinese cuisine|Titano
+Which red wine grape is grown on the slopes?|Sangiovese|Brugneto|Merlot|fo m|San Marino wine|Sangiovese
+Which layered or ribbon egg pasta comes with ragù?|Tagliatelle|Lasagne;Lasagna|Spaghetti|fo e|Tagliatelle|(egg|rag|Romagna)
+What is the official language?|Italian|Italiano|Latin;French|ev e|San Marino|Italian
+What currency is used?|Euro|Euros|Lira|ev e|San Marino|[Ee]uro
+What are the flag's colours: white and ...?|Light blue|Blue;Pale blue;Azure;Sky blue|Green;Red|ev e|Flag of San Marino|blue
+Which word is the national motto?|Libertas|Liberty;Freedom|Veritas|ev m|Coat of arms of San Marino|(LIBERTAS|Libertas)
+What did collectors come here to buy in little packs?|Stamps|Stamp;Postage stamps;Coins|Watches|ev e|Postage stamps and postal history of San Marino|stamp
+Which guards in green and red watch the palace?|Fortress Guard|Guard of the Rock;Guardie di Rocca;Fortress Guards|Swiss Guard|ev h|Military of San Marino|(Fortress|Rock)
+San Marino calls itself the world's oldest ... what?|Republic|Republics;Oldest republic|Kingdom|ev e|San Marino|oldest
+Which medieval weapon do men compete with on 3 September?|Crossbow|Crossbows;Balestra|Sword|cu m|Culture of San Marino|[Cc]rossbow
+Which singer took San Marino to its first Eurovision final in 2014?|Monetta|Valentina Monetta|Senhit|cu h|Valentina Monetta|2014
+Which saint's day is the national day in September?|3 September|3;September 3;3rd September|8 September|cu h|Saint Marinus|3 September
+At which Italian track was the San Marino Grand Prix held?|Imola||Monza;Misano|sp e|San Marino Grand Prix|Imola
+Which champion died at the 1994 San Marino Grand Prix?|Ayrton Senna|Senna;Ratzenberger|Prost|sp e|1994 San Marino Grand Prix|Senna
+Who scored after 8 seconds against England in 1993?|Gualtieri|Davide Gualtieri|Selva|sp h|Davide Gualtieri|(England|8\.3|seconds)
+Which team did San Marino beat in 2004 and 2024?|Liechtenstein||Andorra;Malta|sp m|San Marino national football team|Liechtenstein
+Who is the all-time top scorer?|Andy Selva|Selva|Gualtieri|sp h|Andy Selva|(top|goals)
+Which shooter won the first Olympic medal in Tokyo?|Perilli|Alessandra Perilli||sp m|Alessandra Perilli|(first|bronze)
+Which wrestler won bronze in Tokyo?|Myles Amine|Amine||sp h|Myles Amine|bronze
+Which motorbike series has a race named after San Marino?|MotoGP|Moto GP|Superbikes|sp m|San Marino and Rimini Riviera motorcycle Grand Prix|(Misano|MotoGP)

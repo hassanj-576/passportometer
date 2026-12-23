@@ -1,0 +1,619 @@
+[
+  {
+    "id": "gt-001",
+    "text": "Which ancient people built Tikal?",
+    "answer": "Maya",
+    "accept": [
+      "Mayan",
+      "The Maya",
+      "Mayans"
+    ],
+    "reject": [
+      "Aztec",
+      "Inca"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tikal",
+    "checked": true
+  },
+  {
+    "id": "gt-002",
+    "text": "Which conquistador founded the first Spanish capital?",
+    "answer": "Alvarado",
+    "accept": [
+      "Pedro de Alvarado"
+    ],
+    "reject": [
+      "Cortés",
+      "Pizarro"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pedro_de_Alvarado",
+    "checked": true
+  },
+  {
+    "id": "gt-003",
+    "text": "Which fruit company was powerful here in the 1900s?",
+    "answer": "United Fruit",
+    "accept": [
+      "United Fruit Company",
+      "UFCO",
+      "Chiquita"
+    ],
+    "reject": [
+      "Dole"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/United_Fruit_Company",
+    "checked": true
+  },
+  {
+    "id": "gt-004",
+    "text": "Which president was overthrown in the 1954 coup?",
+    "answer": "Árbenz",
+    "accept": [
+      "Arbenz",
+      "Jacobo Árbenz",
+      "Jacobo Arbenz"
+    ],
+    "reject": [
+      "Arévalo"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jacobo_%C3%81rbenz",
+    "checked": true
+  },
+  {
+    "id": "gt-005",
+    "text": "Which bird is on the flag?",
+    "answer": "Quetzal",
+    "accept": [
+      "Resplendent quetzal"
+    ],
+    "reject": [
+      "Macaw",
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Guatemala",
+    "checked": true
+  },
+  {
+    "id": "gt-006",
+    "text": "What currency is used?",
+    "answer": "Quetzal",
+    "accept": [
+      "Quetzales",
+      "GTQ"
+    ],
+    "reject": [
+      "Peso",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guatemalan_quetzal",
+    "checked": true
+  },
+  {
+    "id": "gt-007",
+    "text": "What is the capital?",
+    "answer": "Guatemala City",
+    "accept": [
+      "Guate",
+      "Ciudad de Guatemala",
+      "Guatemala"
+    ],
+    "reject": [
+      "Antigua"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guatemala_City",
+    "checked": true
+  },
+  {
+    "id": "gt-008",
+    "text": "Which cobbled colonial town was once the capital?",
+    "answer": "Antigua",
+    "accept": [
+      "Antigua Guatemala"
+    ],
+    "reject": [
+      "Flores"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+    "checked": true
+  },
+  {
+    "id": "gt-009",
+    "text": "Which lake is ringed by volcanoes and Maya villages?",
+    "answer": "Atitlán",
+    "accept": [
+      "Atitlan",
+      "Lake Atitlán",
+      "Lake Atitlan"
+    ],
+    "reject": [
+      "Izabal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "gt-010",
+    "text": "Which volcano near Antigua erupts almost every hour?",
+    "answer": "Fuego",
+    "accept": [
+      "Volcán de Fuego",
+      "Volcan de Fuego"
+    ],
+    "reject": [
+      "Agua",
+      "Pacaya"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Volc%C3%A1n_de_Fuego",
+    "checked": true
+  },
+  {
+    "id": "gt-011",
+    "text": "Which is the highest volcano in Central America?",
+    "answer": "Tajumulco",
+    "accept": [],
+    "reject": [
+      "Acatenango",
+      "Fuego"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco",
+    "checked": true
+  },
+  {
+    "id": "gt-012",
+    "text": "Which turquoise stepped pools sit over a river?",
+    "answer": "Semuc Champey",
+    "accept": [
+      "Semuc"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Semuc_Champey",
+    "checked": true
+  },
+  {
+    "id": "gt-013",
+    "text": "Which highland town has a huge Thursday and Sunday market?",
+    "answer": "Chichi",
+    "accept": [
+      "Chichicastenango"
+    ],
+    "reject": [
+      "Sololá"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chichicastenango",
+    "checked": true
+  },
+  {
+    "id": "gt-014",
+    "text": "Which island town is the base for Tikal?",
+    "answer": "Flores",
+    "accept": [],
+    "reject": [
+      "Livingston"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flores%2C_Pet%C3%A9n",
+    "checked": true
+  },
+  {
+    "id": "gt-015",
+    "text": "Which city do locals call Xela?",
+    "answer": "Quetzaltenango",
+    "accept": [
+      "Quezaltenango"
+    ],
+    "reject": [
+      "Cobán"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Quetzaltenango",
+    "checked": true
+  },
+  {
+    "id": "gt-016",
+    "text": "Which Garifuna town is reached only by boat?",
+    "answer": "Livingston",
+    "accept": [],
+    "reject": [
+      "Puerto Barrios"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Livingston%2C_Guatemala",
+    "checked": true
+  },
+  {
+    "id": "gt-017",
+    "text": "Which huge northern jungle region holds Tikal?",
+    "answer": "Petén",
+    "accept": [
+      "Peten",
+      "El Petén"
+    ],
+    "reject": [
+      "Izabal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pet%C3%A9n_Department",
+    "checked": true
+  },
+  {
+    "id": "gt-018",
+    "text": "Which thick spicy meat stew is a national dish?",
+    "answer": "Pepián",
+    "accept": [
+      "Pepian"
+    ],
+    "reject": [
+      "Kak'ik"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guatemalan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gt-019",
+    "text": "Which turkey soup comes from Cobán?",
+    "answer": "Kak'ik",
+    "accept": [
+      "Kakik",
+      "Kak ik"
+    ],
+    "reject": [
+      "Pepián"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guatemalan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "gt-020",
+    "text": "Which cold salad of many vegetables is for All Saints' Day?",
+    "answer": "Fiambre",
+    "accept": [],
+    "reject": [
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fiambre",
+    "checked": true
+  },
+  {
+    "id": "gt-021",
+    "text": "Which hard black drink bean is a top export?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Cacao"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Guatemala",
+    "checked": true
+  },
+  {
+    "id": "gt-022",
+    "text": "Which green spice pod is a big export?",
+    "answer": "Cardamom",
+    "accept": [
+      "Cardamomo"
+    ],
+    "reject": [
+      "Cinnamon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cardamom",
+    "checked": true
+  },
+  {
+    "id": "gt-023",
+    "text": "Which aged rum brand has a 23-year blend?",
+    "answer": "Zacapa",
+    "accept": [
+      "Ron Zacapa"
+    ],
+    "reject": [
+      "Botran"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ron_Zacapa_Centenario",
+    "checked": true
+  },
+  {
+    "id": "gt-024",
+    "text": "Which fried chicken chain began here in 1971?",
+    "answer": "Pollo Campero",
+    "accept": [
+      "Campero"
+    ],
+    "reject": [
+      "KFC"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pollo_Campero",
+    "checked": true
+  },
+  {
+    "id": "gt-025",
+    "text": "Which warm corn drink is sold on street corners?",
+    "answer": "Atol",
+    "accept": [
+      "Atole",
+      "Atol de elote"
+    ],
+    "reject": [
+      "Horchata"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atole",
+    "checked": true
+  },
+  {
+    "id": "gt-026",
+    "text": "Which writer won the 1967 Nobel Prize?",
+    "answer": "Asturias",
+    "accept": [
+      "Miguel Ángel Asturias",
+      "Miguel Angel Asturias"
+    ],
+    "reject": [
+      "Menchú"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Asturias",
+    "checked": true
+  },
+  {
+    "id": "gt-027",
+    "text": "Which Maya woman won the 1992 Nobel Peace Prize?",
+    "answer": "Menchú",
+    "accept": [
+      "Rigoberta Menchú",
+      "Menchu",
+      "Rigoberta Menchu"
+    ],
+    "reject": [
+      "Asturias"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rigoberta_Mench%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "gt-028",
+    "text": "What is the Maya book of creation?",
+    "answer": "Popol Vuh",
+    "accept": [
+      "Popol Wuj",
+      "Popol Vuj"
+    ],
+    "reject": [
+      "Dresden Codex"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Popol_Vuh",
+    "checked": true
+  },
+  {
+    "id": "gt-029",
+    "text": "What woven Maya blouse shows a woman's village?",
+    "answer": "Huipil",
+    "accept": [
+      "Güipil",
+      "Huipiles"
+    ],
+    "reject": [
+      "Poncho"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Huipil",
+    "checked": true
+  },
+  {
+    "id": "gt-030",
+    "text": "Which singer had a hit with \"Historia de Taxi\"?",
+    "answer": "Ricardo Arjona",
+    "accept": [
+      "Arjona"
+    ],
+    "reject": [
+      "Gaby Moreno"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ricardo_Arjona",
+    "checked": true
+  },
+  {
+    "id": "gt-031",
+    "text": "Which wooden keyed instrument is the national one?",
+    "answer": "Marimba",
+    "accept": [],
+    "reject": [
+      "Xylophone"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marimba",
+    "checked": true
+  },
+  {
+    "id": "gt-032",
+    "text": "Which giant objects fly in Sumpango in November?",
+    "answer": "Kites",
+    "accept": [
+      "Kite",
+      "Barriletes",
+      "Giant kites"
+    ],
+    "reject": [
+      "Balloons"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sumpango%2C_Sacatep%C3%A9quez",
+    "checked": true
+  },
+  {
+    "id": "gt-033",
+    "text": "What are laid on Antigua's streets at Easter?",
+    "answer": "Carpets",
+    "accept": [
+      "Carpet",
+      "Sawdust carpets",
+      "Alfombras"
+    ],
+    "reject": [
+      "Flowers"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Holy_Week_processions_in_Guatemala",
+    "checked": true
+  },
+  {
+    "id": "gt-034",
+    "text": "Which smoking folk saint is also called San Simón?",
+    "answer": "Maximón",
+    "accept": [
+      "Maximon"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maxim%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "gt-035",
+    "text": "What are the colourful old US school buses called?",
+    "answer": "Chicken buses",
+    "accept": [
+      "Chicken bus",
+      "Camionetas",
+      "Camioneta"
+    ],
+    "reject": [
+      "Tuk-tuks"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bus_transport_in_Central_America",
+    "checked": true
+  },
+  {
+    "id": "gt-036",
+    "text": "Which tiny dolls take away children's troubles?",
+    "answer": "Worry dolls",
+    "accept": [
+      "Worry doll",
+      "Muñecas quitapenas",
+      "Trouble dolls"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Worry_doll",
+    "checked": true
+  },
+  {
+    "id": "gt-037",
+    "text": "Which tree is the national tree, sacred to the Maya?",
+    "answer": "Ceiba",
+    "accept": [
+      "Kapok"
+    ],
+    "reject": [
+      "Mahogany",
+      "Pine"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ceiba",
+    "checked": true
+  },
+  {
+    "id": "gt-038",
+    "text": "Which walker won the first Olympic medal in 2012?",
+    "answer": "Barrondo",
+    "accept": [
+      "Erick Barrondo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Erick_Barrondo",
+    "checked": true
+  },
+  {
+    "id": "gt-039",
+    "text": "Which striker called \"El Pescadito\" scored for LA Galaxy?",
+    "answer": "Carlos Ruiz",
+    "accept": [
+      "Ruiz",
+      "El Pescadito"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Ruiz_(Guatemalan_footballer)",
+    "checked": true
+  },
+  {
+    "id": "gt-040",
+    "text": "Which shooter won the first gold in Paris 2024?",
+    "answer": "Ruano",
+    "accept": [
+      "Adriana Ruano",
+      "Adriana Ruano Oliva"
+    ],
+    "reject": [
+      "Barrondo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Adriana_Ruano",
+    "checked": true
+  }
+]

@@ -1,0 +1,38 @@
+Which ruined Maya city is famous for its stone stelae?|Copán|Copan;Copán Ruinas|Tikal|hi e|Copán|(stel|Maya)
+Which native chief fought the Spanish and is on the money?|Lempira||Tecún Umán|hi e|Lempira (Lenca ruler)|(Spanish|currency)
+Which explorer landed in Honduras in 1502?|Columbus|Christopher Columbus|Cortés|hi m|History of Honduras|Columbus
+Which country did Honduras fight in the 1969 "Football War"?|El Salvador|Salvador|Guatemala;Nicaragua|hi m|Football War|Salvador
+Which fruit did big American companies grow here?|Bananas|Banana|Pineapple|fo e|Banana republic|Honduras
+Which statesman tried to unite Central America?|Morazán|Francisco Morazán;Morazan;Francisco Morazan|Lempira|hi h|Francisco Morazán|(Federal Republic|unit)
+What is the capital?|Tegucigalpa|Tegus|San Pedro Sula|pl e|Tegucigalpa|capital
+Which northern city is the industrial centre?|San Pedro Sula|San Pedro|La Ceiba|pl m|San Pedro Sula|industr
+Which party city hosts a big May carnival?|La Ceiba|Ceiba|Tela|pl m|La Ceiba|[Cc]arnival
+Which largest Bay Island is a divers' favourite?|Roatán|Roatan|Utila|pl e|Roatán|(div|reef)
+Which small island is known for cheap diving and whale sharks?|Utila||Guanaja|pl m|Utila|(whale shark|div)
+Which lake is the only large natural one?|Yojoa|Lake Yojoa|Atitlán|pl m|Lake Yojoa|(largest|only)
+Which rainforest reserve is on UNESCO's list?|Río Plátano|Rio Platano|Pico Bonito|pl h|Río Plátano Biosphere Reserve|(UNESCO|World Heritage)
+Which eastern jungle coast is home to the Miskito?|Mosquitia|La Mosquitia;Mosquito Coast;Moskitia|Olancho|pl h|Mosquito Coast|(Miskito|Honduras)
+Which first capital city has a very old clock?|Comayagua||Gracias|pl h|Comayagua|(clock|capital)
+Which is the highest mountain?|Celaque|Cerro Las Minas;Las Minas|Pico Bonito|pl h|Cerro Las Minas|highest
+Which folded tortilla has beans, cream and cheese?|Baleada|Baleadas|Pupusa|fo e|Baleada|(tortilla|beans)
+Which coconut soup is made with a shellfish?|Conch soup|Sopa de caracol;Conch;Caracol|Lobster|fo m|Honduran cuisine|(conch|caracol)
+Which grilled mixed plate has beef, beans and plantain?|Plato típico|Plato tipico;Tipico|Baleada|fo h|Honduran cuisine|[Pp]lato t[ií]pico
+Which hot drink is a top export?|Coffee|Café|Tea;Cocoa|fo e|Coffee production in Honduras|coffee
+Which beer is named "lifesaver"?|Salva Vida|Salvavida||fo m|Honduran cuisine|Salva
+What currency is used?|Lempira|Lempiras;HNL|Peso;Quetzal|ev e|Honduran lempira|currency
+How many stars are on the flag?|5|Five|3;4|ev e|Flag of Honduras|five
+Which red bird is the national bird?|Scarlet macaw|Macaw;Guara roja;Guacamaya|Quetzal|ev e|Scarlet macaw|(national bird|Honduras)
+What tiny creature rains from the sky in Yoro?|Fish|Fishes;Peces|Frogs|ev m|Lluvia de peces|(fish|rain)
+What do people call themselves?|Catracho|Catrachos;Catracha|Chapín;Tico|ev e|Honduras|[Cc]atrach
+Which kind of flower is the national flower?|Orchid|Rhyncholaelia digbyana;Brassavola;Orchids|Rose|ev h|Rhyncholaelia digbyana|(national flower|Honduras)
+Which Afro-Caribbean people celebrate with punta?|Garifuna|Garífuna|Miskito;Lenca|cu e|Punta|Gar[ií]funa
+Which 1991 hit by Banda Blanca is about soup?|Sopa de caracol|Conch soup||cu m|Banda Blanca|[Cc]aracol
+Which pottery-making people live in the west?|Lenca||Garifuna;Maya|cu m|Lenca|(pottery|Honduras)
+Which "Ugly Betty" star has Honduran parents?|America Ferrera|Ferrera||cu e|America Ferrera|Hondura
+Which Honduran-born writer is famous for a one-line dinosaur story?|Monterroso|Augusto Monterroso||cu h|Augusto Monterroso|dinosaur
+Which painter showed little villages with red roofs?|Velásquez|Velasquez;José Antonio Velásquez||cu h|José Antonio Velásquez|(San Antonio de Oriente|primitiv|na[iï]ve)
+Which midfielder played for Tottenham and Wigan?|Palacios|Wilson Palacios|Figueroa;Suazo|sp m|Wilson Palacios|Wigan
+Which defender played over 180 times for Honduras?|Figueroa|Maynor Figueroa|Palacios|sp h|Maynor Figueroa|(caps|most)
+Which Honduran winger joined Celtic?|Izaguirre|Emilio Izaguirre|Palacios|sp m|Emilio Izaguirre|Celtic
+Which country did Honduras draw with at the 1982 World Cup?|Spain|España|Brazil|sp h|Honduras national football team|Spain
+Which club has the most league titles?|Olimpia|CD Olimpia;C.D. Olimpia|Motagua;Marathón|sp m|C.D. Olimpia|(most|successful)

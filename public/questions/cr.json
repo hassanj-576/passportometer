@@ -1,0 +1,617 @@
+[
+  {
+    "id": "cr-001",
+    "text": "What did Costa Rica get rid of in 1948?",
+    "answer": "Army",
+    "accept": [
+      "The army",
+      "Military",
+      "Its army",
+      "Armed forces"
+    ],
+    "reject": [
+      "Navy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-002",
+    "text": "Which president won the 1987 Nobel Peace Prize?",
+    "answer": "Óscar Arias",
+    "accept": [
+      "Arias",
+      "Oscar Arias"
+    ],
+    "reject": [
+      "Figueres"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%93scar_Arias",
+    "checked": true
+  },
+  {
+    "id": "cr-003",
+    "text": "Which leader won the 1948 civil war?",
+    "answer": "Figueres",
+    "accept": [
+      "José Figueres",
+      "Jose Figueres",
+      "Pepe Figueres"
+    ],
+    "reject": [
+      "Arias"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Figueres_Ferrer",
+    "checked": true
+  },
+  {
+    "id": "cr-004",
+    "text": "Which drummer boy burned down the enemy's hostel?",
+    "answer": "Santamaría",
+    "accept": [
+      "Juan Santamaría",
+      "Santamaria",
+      "Juan Santamaria"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa",
+    "checked": true
+  },
+  {
+    "id": "cr-005",
+    "text": "Which American invader was beaten in 1856?",
+    "answer": "William Walker",
+    "accept": [
+      "Walker"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Second_Battle_of_Rivas",
+    "checked": true
+  },
+  {
+    "id": "cr-006",
+    "text": "What does the country's name mean?",
+    "answer": "Rich Coast",
+    "accept": [
+      "The rich coast"
+    ],
+    "reject": [
+      "Green Coast"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-007",
+    "text": "What is the capital?",
+    "answer": "San José",
+    "accept": [
+      "San Jose"
+    ],
+    "reject": [
+      "Cartago",
+      "Limón"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Jos%C3%A9%2C_Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-008",
+    "text": "Which cone-shaped volcano rises over La Fortuna?",
+    "answer": "Arenal",
+    "accept": [
+      "Arenal Volcano"
+    ],
+    "reject": [
+      "Poás",
+      "Irazú"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arenal_Volcano",
+    "checked": true
+  },
+  {
+    "id": "cr-009",
+    "text": "Which old capital has the basilica of Los Ángeles?",
+    "answer": "Cartago",
+    "accept": [],
+    "reject": [
+      "Heredia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cartago%2C_Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-010",
+    "text": "Which misty cloud forest was home to the golden toad?",
+    "answer": "Monteverde",
+    "accept": [],
+    "reject": [
+      "Corcovado"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve",
+    "checked": true
+  },
+  {
+    "id": "cr-011",
+    "text": "Which wild southern peninsula holds Corcovado park?",
+    "answer": "Osa",
+    "accept": [
+      "Osa Peninsula"
+    ],
+    "reject": [
+      "Nicoya"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Osa_Peninsula",
+    "checked": true
+  },
+  {
+    "id": "cr-012",
+    "text": "Which canal-filled park is famous for green turtles?",
+    "answer": "Tortuguero",
+    "accept": [],
+    "reject": [
+      "Manuel Antonio"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tortuguero_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cr-013",
+    "text": "Which small beach park is full of sloths and monkeys?",
+    "answer": "Manuel Antonio",
+    "accept": [],
+    "reject": [
+      "Tortuguero"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manuel_Antonio_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cr-014",
+    "text": "Which highest volcano once showed both oceans?",
+    "answer": "Irazú",
+    "accept": [
+      "Irazu"
+    ],
+    "reject": [
+      "Arenal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iraz%C3%BA_Volcano",
+    "checked": true
+  },
+  {
+    "id": "cr-015",
+    "text": "Which is the highest mountain?",
+    "answer": "Chirripó",
+    "accept": [
+      "Chirripo",
+      "Cerro Chirripó"
+    ],
+    "reject": [
+      "Irazú"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cerro_Chirrip%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "cr-016",
+    "text": "Which island far out in the Pacific inspired treasure tales?",
+    "answer": "Cocos",
+    "accept": [
+      "Cocos Island",
+      "Isla del Coco",
+      "Coco"
+    ],
+    "reject": [
+      "Tortuga"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cocos_Island",
+    "checked": true
+  },
+  {
+    "id": "cr-017",
+    "text": "Which river turns bright sky blue?",
+    "answer": "Río Celeste",
+    "accept": [
+      "Celeste",
+      "Rio Celeste"
+    ],
+    "reject": [
+      "Pacuare"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Celeste_River",
+    "checked": true
+  },
+  {
+    "id": "cr-018",
+    "text": "Which Caribbean port hosts an October carnival?",
+    "answer": "Limón",
+    "accept": [
+      "Limon",
+      "Puerto Limón"
+    ],
+    "reject": [
+      "Puntarenas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lim%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "cr-019",
+    "text": "Which rice and beans dish is breakfast?",
+    "answer": "Gallo pinto",
+    "accept": [
+      "Pinto"
+    ],
+    "reject": [
+      "Casado"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gallo_pinto",
+    "checked": true
+  },
+  {
+    "id": "cr-020",
+    "text": "Which lunch plate has a name meaning \"married\"?",
+    "answer": "Casado",
+    "accept": [],
+    "reject": [
+      "Gallo pinto"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Casado",
+    "checked": true
+  },
+  {
+    "id": "cr-021",
+    "text": "Which brown sauce goes on everything?",
+    "answer": "Lizano",
+    "accept": [
+      "Salsa Lizano"
+    ],
+    "reject": [
+      "Tabasco"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lizano_sauce",
+    "checked": true
+  },
+  {
+    "id": "cr-022",
+    "text": "Which sugarcane spirit is sold as Cacique?",
+    "answer": "Guaro",
+    "accept": [],
+    "reject": [
+      "Rum",
+      "Pisco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guaro_(drink)",
+    "checked": true
+  },
+  {
+    "id": "cr-023",
+    "text": "Which cloth-filter coffee stand is traditional?",
+    "answer": "Chorreador",
+    "accept": [],
+    "reject": [
+      "Moka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chorreador",
+    "checked": true
+  },
+  {
+    "id": "cr-024",
+    "text": "Which palm fruit is boiled and sold by the road?",
+    "answer": "Pejibaye",
+    "accept": [
+      "Peach palm",
+      "Pejibayes"
+    ],
+    "reject": [
+      "Coconut"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bactris_gasipaes",
+    "checked": true
+  },
+  {
+    "id": "cr-025",
+    "text": "Which hot drink built the National Theatre?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Theatre_of_Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-026",
+    "text": "Which two-word phrase means hello, thanks and all good?",
+    "answer": "Pura vida",
+    "accept": [],
+    "reject": [
+      "Hakuna matata"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-027",
+    "text": "What do people call themselves?",
+    "answer": "Ticos",
+    "accept": [
+      "Tico",
+      "Tica",
+      "Ticas"
+    ],
+    "reject": [
+      "Nicas"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_Ricans",
+    "checked": true
+  },
+  {
+    "id": "cr-028",
+    "text": "What currency is used?",
+    "answer": "Colón",
+    "accept": [
+      "Colon",
+      "Colones",
+      "Costa Rican colón"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_Rican_col%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "cr-029",
+    "text": "Which slow animal is a national symbol?",
+    "answer": "Sloth",
+    "accept": [
+      "Sloths",
+      "Perezoso"
+    ],
+    "reject": [
+      "Turtle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sloth",
+    "checked": true
+  },
+  {
+    "id": "cr-030",
+    "text": "Which red-eyed creature is on every postcard?",
+    "answer": "Frog",
+    "accept": [
+      "Tree frog",
+      "Red-eyed tree frog"
+    ],
+    "reject": [
+      "Toucan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Red-eyed_tree_frog",
+    "checked": true
+  },
+  {
+    "id": "cr-031",
+    "text": "Which brown garden bird is the national bird?",
+    "answer": "Yigüirro",
+    "accept": [
+      "Yiguirro",
+      "Clay-colored thrush",
+      "Thrush"
+    ],
+    "reject": [
+      "Toucan",
+      "Quetzal"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clay-colored_thrush",
+    "checked": true
+  },
+  {
+    "id": "cr-032",
+    "text": "Which painted wooden vehicle is a craft symbol?",
+    "answer": "Oxcart",
+    "accept": [
+      "Ox cart",
+      "Carreta",
+      "Oxcarts",
+      "Cart"
+    ],
+    "reject": [
+      "Boat"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-033",
+    "text": "Which singer Chavela, a legend in Mexico, was born here?",
+    "answer": "Vargas",
+    "accept": [
+      "Chavela Vargas"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chavela_Vargas",
+    "checked": true
+  },
+  {
+    "id": "cr-034",
+    "text": "Which astronaut flew seven Shuttle missions?",
+    "answer": "Chang-Díaz",
+    "accept": [
+      "Franklin Chang-Díaz",
+      "Chang Diaz",
+      "Franklin Chang Díaz",
+      "Chang-Diaz",
+      "Chang"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Franklin_Chang-D%C3%ADaz",
+    "checked": true
+  },
+  {
+    "id": "cr-035",
+    "text": "Which stone objects of the Diquís are perfect balls?",
+    "answer": "Spheres",
+    "accept": [
+      "Stone spheres",
+      "Balls",
+      "Stone balls"
+    ],
+    "reject": [
+      "Heads"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stone_spheres_of_Costa_Rica",
+    "checked": true
+  },
+  {
+    "id": "cr-036",
+    "text": "Which goalkeeper won three Champions Leagues with Real Madrid?",
+    "answer": "Keylor Navas",
+    "accept": [
+      "Navas"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Keylor_Navas",
+    "checked": true
+  },
+  {
+    "id": "cr-037",
+    "text": "Which swimmer won the first gold in 1996?",
+    "answer": "Claudia Poll",
+    "accept": [
+      "Poll"
+    ],
+    "reject": [
+      "Sylvia Poll"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Claudia_Poll",
+    "checked": true
+  },
+  {
+    "id": "cr-038",
+    "text": "How far did Costa Rica go at the 2014 World Cup?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarter finals",
+      "Quarterfinals",
+      "Quarter final",
+      "Quarterfinal",
+      "Quarter-final"
+    ],
+    "reject": [
+      "Semi-finals",
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cr-039",
+    "text": "Which striker played for West Ham and Manchester City?",
+    "answer": "Wanchope",
+    "accept": [
+      "Paulo Wanchope"
+    ],
+    "reject": [
+      "Campbell",
+      "Ruiz"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paulo_Wanchope",
+    "checked": true
+  },
+  {
+    "id": "cr-040",
+    "text": "Which purple club from San José is the most successful?",
+    "answer": "Saprissa",
+    "accept": [
+      "Deportivo Saprissa"
+    ],
+    "reject": [
+      "Alajuelense"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Deportivo_Saprissa",
+    "checked": true
+  }
+]

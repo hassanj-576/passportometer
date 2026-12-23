@@ -1,0 +1,689 @@
+[
+  {
+    "id": "sm-001",
+    "text": "Which stonecutter saint founded San Marino?",
+    "answer": "Marinus",
+    "accept": [
+      "Saint Marinus",
+      "Marino",
+      "San Marino"
+    ],
+    "reject": [
+      "Peter",
+      "Leo"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Marinus",
+    "checked": true
+  },
+  {
+    "id": "sm-002",
+    "text": "In which year is it said to have been founded?",
+    "answer": "301",
+    "accept": [],
+    "reject": [
+      "1243",
+      "476"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-003",
+    "text": "Which Italian hero hid here in 1849?",
+    "answer": "Garibaldi",
+    "accept": [
+      "Giuseppe Garibaldi"
+    ],
+    "reject": [
+      "Mazzini",
+      "Cavour"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-004",
+    "text": "Which French general offered more land and was refused?",
+    "answer": "Napoleon",
+    "accept": [
+      "Napoléon",
+      "Napoleon Bonaparte",
+      "Bonaparte"
+    ],
+    "reject": [
+      "De Gaulle"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-005",
+    "text": "Which American president was made an honorary citizen in 1861?",
+    "answer": "Lincoln",
+    "accept": [
+      "Abraham Lincoln"
+    ],
+    "reject": [
+      "Washington"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/History_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-006",
+    "text": "What are the two heads of state called?",
+    "answer": "Captains Regent",
+    "accept": [
+      "Captain Regent",
+      "Capitani Reggenti",
+      "Captains",
+      "Regents"
+    ],
+    "reject": [
+      "Consuls",
+      "Doges"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Captains_Regent",
+    "checked": true
+  },
+  {
+    "id": "sm-007",
+    "text": "How many months do they serve?",
+    "answer": "6",
+    "accept": [
+      "Six"
+    ],
+    "reject": [
+      "12",
+      "3"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Captains_Regent",
+    "checked": true
+  },
+  {
+    "id": "sm-008",
+    "text": "Which country surrounds it completely?",
+    "answer": "Italy",
+    "accept": [
+      "Italia"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-009",
+    "text": "Which mountain carries the three towers?",
+    "answer": "Titano",
+    "accept": [
+      "Monte Titano",
+      "Mount Titano"
+    ],
+    "reject": [
+      "Etna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monte_Titano",
+    "checked": true
+  },
+  {
+    "id": "sm-010",
+    "text": "What stands on each of the three peaks?",
+    "answer": "Towers",
+    "accept": [
+      "Tower",
+      "A tower",
+      "Castle"
+    ],
+    "reject": [
+      "Church"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Three_Towers_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-011",
+    "text": "Which is the largest town?",
+    "answer": "Serravalle",
+    "accept": [
+      "Dogana"
+    ],
+    "reject": [
+      "Borgo Maggiore"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Serravalle%2C_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-012",
+    "text": "Which town below the capital has a weekly market and cable car?",
+    "answer": "Borgo Maggiore",
+    "accept": [
+      "Borgo"
+    ],
+    "reject": [
+      "Serravalle"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Borgo_Maggiore",
+    "checked": true
+  },
+  {
+    "id": "sm-013",
+    "text": "Which is the oldest of the three towers?",
+    "answer": "Guaita",
+    "accept": [],
+    "reject": [
+      "Cesta",
+      "Montale"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guaita",
+    "checked": true
+  },
+  {
+    "id": "sm-014",
+    "text": "Which second tower holds an arms museum?",
+    "answer": "Cesta",
+    "accept": [
+      "De La Fratta"
+    ],
+    "reject": [
+      "Guaita",
+      "Montale"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Three_Towers_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-015",
+    "text": "Which smallest tower is closed to visitors?",
+    "answer": "Montale",
+    "accept": [],
+    "reject": [
+      "Guaita"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Three_Towers_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-016",
+    "text": "Which nearby Italian beach city do people go to?",
+    "answer": "Rimini",
+    "accept": [],
+    "reject": [
+      "Venice",
+      "Pisa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rimini",
+    "checked": true
+  },
+  {
+    "id": "sm-017",
+    "text": "What are the nine municipalities called?",
+    "answer": "Castles",
+    "accept": [
+      "Castelli",
+      "Castle"
+    ],
+    "reject": [
+      "Cantons",
+      "Parishes"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Subdivisions_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-018",
+    "text": "Which square holds the Palazzo Pubblico?",
+    "answer": "Liberty Square",
+    "accept": [
+      "Piazza della Libertà",
+      "Piazza della Liberta",
+      "Libertà",
+      "Liberty"
+    ],
+    "reject": [
+      "San Marco"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palazzo_Pubblico_(San_Marino)",
+    "checked": true
+  },
+  {
+    "id": "sm-019",
+    "text": "Which wafer cake is named after the peaks?",
+    "answer": "Torta Tre Monti",
+    "accept": [
+      "Tre Monti",
+      "Three Mountains",
+      "Torta tre monti"
+    ],
+    "reject": [
+      "Tiramisu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Torta_Tre_Monti",
+    "checked": true
+  },
+  {
+    "id": "sm-020",
+    "text": "Which flatbread is folded around ham and cheese?",
+    "answer": "Piadina",
+    "accept": [
+      "Piada"
+    ],
+    "reject": [
+      "Focaccia"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Piadina_romagnola",
+    "checked": true
+  },
+  {
+    "id": "sm-021",
+    "text": "Which herb is roast rabbit cooked with?",
+    "answer": "Fennel",
+    "accept": [
+      "Wild fennel"
+    ],
+    "reject": [
+      "Rosemary"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sm-022",
+    "text": "Which dried-fruit and bran cake is for Christmas?",
+    "answer": "Bustrengo",
+    "accept": [
+      "Bustrengo cake"
+    ],
+    "reject": [
+      "Panettone"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sm-023",
+    "text": "Which pasta parcels are served in broth?",
+    "answer": "Cappelletti",
+    "accept": [
+      "Tortellini"
+    ],
+    "reject": [
+      "Ravioli",
+      "Gnocchi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cappelletti",
+    "checked": true
+  },
+  {
+    "id": "sm-024",
+    "text": "Which mountain gives its name to a chocolate and coffee cake?",
+    "answer": "Titano",
+    "accept": [
+      "Monte Titano",
+      "Torta Titano"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sm-025",
+    "text": "Which red wine grape is grown on the slopes?",
+    "answer": "Sangiovese",
+    "accept": [
+      "Brugneto"
+    ],
+    "reject": [
+      "Merlot"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sammarinese_wine",
+    "checked": true
+  },
+  {
+    "id": "sm-026",
+    "text": "Which layered or ribbon egg pasta comes with ragù?",
+    "answer": "Tagliatelle",
+    "accept": [
+      "Lasagne",
+      "Lasagna"
+    ],
+    "reject": [
+      "Spaghetti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tagliatelle",
+    "checked": true
+  },
+  {
+    "id": "sm-027",
+    "text": "What is the official language?",
+    "answer": "Italian",
+    "accept": [
+      "Italiano"
+    ],
+    "reject": [
+      "Latin",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-028",
+    "text": "What currency is used?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Lira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-029",
+    "text": "What are the flag's colours: white and ...?",
+    "answer": "Light blue",
+    "accept": [
+      "Blue",
+      "Pale blue",
+      "Azure",
+      "Sky blue"
+    ],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-030",
+    "text": "Which word is the national motto?",
+    "answer": "Libertas",
+    "accept": [
+      "Liberty",
+      "Freedom"
+    ],
+    "reject": [
+      "Veritas"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-031",
+    "text": "What did collectors come here to buy in little packs?",
+    "answer": "Stamps",
+    "accept": [
+      "Stamp",
+      "Postage stamps",
+      "Coins"
+    ],
+    "reject": [
+      "Watches"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-032",
+    "text": "Which guards in green and red watch the palace?",
+    "answer": "Fortress Guard",
+    "accept": [
+      "Guard of the Rock",
+      "Guardie di Rocca",
+      "Fortress Guards"
+    ],
+    "reject": [
+      "Swiss Guard"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sammarinese_Armed_Forces",
+    "checked": true
+  },
+  {
+    "id": "sm-033",
+    "text": "San Marino calls itself the world's oldest ... what?",
+    "answer": "Republic",
+    "accept": [
+      "Republics",
+      "Oldest republic"
+    ],
+    "reject": [
+      "Kingdom"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-034",
+    "text": "Which medieval weapon do men compete with on 3 September?",
+    "answer": "Crossbow",
+    "accept": [
+      "Crossbows",
+      "Balestra"
+    ],
+    "reject": [
+      "Sword"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "sm-035",
+    "text": "Which singer took San Marino to its first Eurovision final in 2014?",
+    "answer": "Monetta",
+    "accept": [
+      "Valentina Monetta"
+    ],
+    "reject": [
+      "Senhit"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Valentina_Monetta",
+    "checked": true
+  },
+  {
+    "id": "sm-036",
+    "text": "Which saint's day is the national day in September?",
+    "answer": "3 September",
+    "accept": [
+      "3",
+      "September 3",
+      "3rd September"
+    ],
+    "reject": [
+      "8 September"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saint_Marinus",
+    "checked": true
+  },
+  {
+    "id": "sm-037",
+    "text": "At which Italian track was the San Marino Grand Prix held?",
+    "answer": "Imola",
+    "accept": [],
+    "reject": [
+      "Monza",
+      "Misano"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Marino_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "sm-038",
+    "text": "Which champion died at the 1994 San Marino Grand Prix?",
+    "answer": "Ayrton Senna",
+    "accept": [
+      "Senna",
+      "Ratzenberger"
+    ],
+    "reject": [
+      "Prost"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1994_San_Marino_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "sm-039",
+    "text": "Who scored after 8 seconds against England in 1993?",
+    "answer": "Gualtieri",
+    "accept": [
+      "Davide Gualtieri"
+    ],
+    "reject": [
+      "Selva"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Davide_Gualtieri",
+    "checked": true
+  },
+  {
+    "id": "sm-040",
+    "text": "Which team did San Marino beat in 2004 and 2024?",
+    "answer": "Liechtenstein",
+    "accept": [],
+    "reject": [
+      "Andorra",
+      "Malta"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Marino_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sm-041",
+    "text": "Who is the all-time top scorer?",
+    "answer": "Andy Selva",
+    "accept": [
+      "Selva"
+    ],
+    "reject": [
+      "Gualtieri"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Andy_Selva",
+    "checked": true
+  },
+  {
+    "id": "sm-042",
+    "text": "Which shooter won the first Olympic medal in Tokyo?",
+    "answer": "Perilli",
+    "accept": [
+      "Alessandra Perilli"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alessandra_Perilli",
+    "checked": true
+  },
+  {
+    "id": "sm-043",
+    "text": "Which wrestler won bronze in Tokyo?",
+    "answer": "Myles Amine",
+    "accept": [
+      "Amine"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Myles_Amine",
+    "checked": true
+  },
+  {
+    "id": "sm-044",
+    "text": "Which motorbike series has a race named after San Marino?",
+    "answer": "MotoGP",
+    "accept": [
+      "Moto GP"
+    ],
+    "reject": [
+      "Superbikes"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Marino_and_Rimini_Riviera_motorcycle_Grand_Prix",
+    "checked": true
+  }
+]

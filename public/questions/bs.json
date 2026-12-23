@@ -1,0 +1,619 @@
+[
+  {
+    "id": "bs-001",
+    "text": "Where did Columbus first land in 1492?",
+    "answer": "San Salvador",
+    "accept": [
+      "San Salvador Island",
+      "Guanahani"
+    ],
+    "reject": [
+      "Nassau"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Salvador_Island",
+    "checked": true
+  },
+  {
+    "id": "bs-002",
+    "text": "In which year did the Bahamas become independent?",
+    "answer": "1973",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1981"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-003",
+    "text": "Which leader is called Father of the Nation?",
+    "answer": "Pindling",
+    "accept": [
+      "Lynden Pindling"
+    ],
+    "reject": [
+      "Ingraham"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lynden_Pindling",
+    "checked": true
+  },
+  {
+    "id": "bs-004",
+    "text": "Which pirate with a smoking beard had a base in Nassau?",
+    "answer": "Blackbeard",
+    "accept": [
+      "Edward Teach"
+    ],
+    "reject": [
+      "Captain Kidd"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blackbeard",
+    "checked": true
+  },
+  {
+    "id": "bs-005",
+    "text": "Which female pirate sailed with Calico Jack?",
+    "answer": "Anne Bonny",
+    "accept": [
+      "Mary Read",
+      "Bonny",
+      "Read"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anne_Bonny",
+    "checked": true
+  },
+  {
+    "id": "bs-006",
+    "text": "Which native people lived here first?",
+    "answer": "Lucayans",
+    "accept": [
+      "Lucayan",
+      "Taíno",
+      "Taino"
+    ],
+    "reject": [
+      "Caribs"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lucayan_people",
+    "checked": true
+  },
+  {
+    "id": "bs-007",
+    "text": "What is the capital?",
+    "answer": "Nassau",
+    "accept": [],
+    "reject": [
+      "Freeport"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nassau%2C_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-008",
+    "text": "Which second city is on Grand Bahama?",
+    "answer": "Freeport",
+    "accept": [],
+    "reject": [
+      "Nassau"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freeport%2C_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-009",
+    "text": "Which island chain has swimming pigs?",
+    "answer": "Exuma",
+    "accept": [
+      "Exumas",
+      "The Exumas",
+      "Big Major Cay"
+    ],
+    "reject": [
+      "Abaco"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pig_Beach",
+    "checked": true
+  },
+  {
+    "id": "bs-010",
+    "text": "Which pink resort has a giant water park?",
+    "answer": "Atlantis",
+    "accept": [
+      "Atlantis Paradise Island"
+    ],
+    "reject": [
+      "Baha Mar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Atlantis_Paradise_Island",
+    "checked": true
+  },
+  {
+    "id": "bs-011",
+    "text": "Which small island in the capital holds the big resort?",
+    "answer": "Paradise Island",
+    "accept": [
+      "Paradise"
+    ],
+    "reject": [
+      "Harbour Island"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paradise_Island",
+    "checked": true
+  },
+  {
+    "id": "bs-012",
+    "text": "Which is the largest island?",
+    "answer": "Andros",
+    "accept": [],
+    "reject": [
+      "New Providence",
+      "Abaco"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andros%2C_The_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-013",
+    "text": "Which island has a pink sand beach?",
+    "answer": "Harbour Island",
+    "accept": [
+      "Harbour"
+    ],
+    "reject": [
+      "Eleuthera",
+      "Exuma"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harbour_Island%2C_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-014",
+    "text": "Which deep blue hole is on Long Island?",
+    "answer": "Dean's",
+    "accept": [
+      "Dean's Blue Hole",
+      "Deans Blue Hole",
+      "Deans"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dean's_Blue_Hole",
+    "checked": true
+  },
+  {
+    "id": "bs-015",
+    "text": "Which highest hill is on Cat Island?",
+    "answer": "Mount Alvernia",
+    "accept": [
+      "Alvernia",
+      "Como Hill"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Alvernia",
+    "checked": true
+  },
+  {
+    "id": "bs-016",
+    "text": "Which stairs in Nassau have 65 steps?",
+    "answer": "Queen's",
+    "accept": [
+      "Queen's Staircase",
+      "Queens Staircase",
+      "The Queen's Staircase"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Queen's_Staircase",
+    "checked": true
+  },
+  {
+    "id": "bs-017",
+    "text": "Which island was Hemingway's fishing base?",
+    "answer": "Bimini",
+    "accept": [],
+    "reject": [
+      "Abaco"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bimini",
+    "checked": true
+  },
+  {
+    "id": "bs-018",
+    "text": "Which big shellfish is eaten raw, fried and in fritters?",
+    "answer": "Conch",
+    "accept": [
+      "Conchs"
+    ],
+    "reject": [
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-019",
+    "text": "What is cooked with rice as the everyday side dish?",
+    "answer": "Pigeon peas",
+    "accept": [
+      "Peas",
+      "Pigeon pea"
+    ],
+    "reject": [
+      "Beans"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-020",
+    "text": "Which fruit dough pudding comes with rum sauce?",
+    "answer": "Guava duff",
+    "accept": [
+      "Duff",
+      "Guava"
+    ],
+    "reject": [
+      "Bread pudding"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-021",
+    "text": "Which flat quick bread is baked in a pan?",
+    "answer": "Johnnycake",
+    "accept": [
+      "Johnny cake",
+      "Johnny bread"
+    ],
+    "reject": [
+      "Damper"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-022",
+    "text": "Which local beer is named after the sound of cowbells?",
+    "answer": "Kalik",
+    "accept": [
+      "Sands"
+    ],
+    "reject": [
+      "Corona"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-023",
+    "text": "Which gin and coconut water drink is \"Gully Wash\"?",
+    "answer": "Sky juice",
+    "accept": [
+      "Skyjuice",
+      "Sky Juice"
+    ],
+    "reject": [
+      "Goombay Smash"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-024",
+    "text": "Which dried fish or meat broth is a hangover breakfast?",
+    "answer": "Souse",
+    "accept": [
+      "Chicken souse",
+      "Boil fish",
+      "Boiled fish"
+    ],
+    "reject": [
+      "Stew"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bs-025",
+    "text": "Which drink mixes rums and juice at Miss Emily's bar?",
+    "answer": "Goombay Smash",
+    "accept": [
+      "Goombay"
+    ],
+    "reject": [
+      "Sky juice"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goombay_Smash",
+    "checked": true
+  },
+  {
+    "id": "bs-026",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Bahamian dollar",
+      "BSD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahamian_dollar",
+    "checked": true
+  },
+  {
+    "id": "bs-027",
+    "text": "Which pink bird is the national bird?",
+    "answer": "Flamingo",
+    "accept": [
+      "American flamingo",
+      "Flamingos"
+    ],
+    "reject": [
+      "Pelican"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/American_flamingo",
+    "checked": true
+  },
+  {
+    "id": "bs-028",
+    "text": "Which fish is the national fish?",
+    "answer": "Blue marlin",
+    "accept": [
+      "Marlin"
+    ],
+    "reject": [
+      "Tuna",
+      "Shark"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-029",
+    "text": "What shape on the flag is black?",
+    "answer": "Triangle",
+    "accept": [
+      "A triangle"
+    ],
+    "reject": [
+      "Star",
+      "Circle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Bahamas",
+    "checked": true
+  },
+  {
+    "id": "bs-030",
+    "text": "Which yellow flower is the national flower?",
+    "answer": "Yellow elder",
+    "accept": [
+      "Elder"
+    ],
+    "reject": [
+      "Hibiscus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tecoma_stans",
+    "checked": true
+  },
+  {
+    "id": "bs-031",
+    "text": "Which street parade is held on Boxing Day?",
+    "answer": "Junkanoo",
+    "accept": [],
+    "reject": [
+      "Carnival"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Junkanoo",
+    "checked": true
+  },
+  {
+    "id": "bs-032",
+    "text": "Which drum-led music gave the summer festival its name?",
+    "answer": "Goombay",
+    "accept": [
+      "Rake and scrape"
+    ],
+    "reject": [
+      "Calypso"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goombay",
+    "checked": true
+  },
+  {
+    "id": "bs-033",
+    "text": "Which music uses a saw scraped with a screwdriver?",
+    "answer": "Rake and scrape",
+    "accept": [
+      "Rake-and-scrape",
+      "Rake n scrape",
+      "Rake 'n' scrape"
+    ],
+    "reject": [
+      "Goombay"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rake-and-scrape",
+    "checked": true
+  },
+  {
+    "id": "bs-034",
+    "text": "Which actor won the 1964 Best Actor Oscar?",
+    "answer": "Sidney Poitier",
+    "accept": [
+      "Poitier"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+    "checked": true
+  },
+  {
+    "id": "bs-035",
+    "text": "Which animals did Baha Men ask about in 2000?",
+    "answer": "Dogs",
+    "accept": [
+      "Dog",
+      "Who let the dogs out"
+    ],
+    "reject": [
+      "Cats"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Who_Let_the_Dogs_Out",
+    "checked": true
+  },
+  {
+    "id": "bs-036",
+    "text": "Which rocker has a Bahamian grandmother and studio on Eleuthera?",
+    "answer": "Lenny Kravitz",
+    "accept": [
+      "Kravitz"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lenny_Kravitz",
+    "checked": true
+  },
+  {
+    "id": "bs-037",
+    "text": "Which feathered three-toed creature haunts Andros?",
+    "answer": "Chickcharney",
+    "accept": [
+      "Chickcharnie",
+      "Chickcharnies"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chickcharney",
+    "checked": true
+  },
+  {
+    "id": "bs-038",
+    "text": "Which runner dived over the line to win 400m gold in 2016?",
+    "answer": "Miller-Uibo",
+    "accept": [
+      "Shaunae Miller",
+      "Shaunae Miller-Uibo",
+      "Miller",
+      "Miller Uibo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shaunae_Miller-Uibo",
+    "checked": true
+  },
+  {
+    "id": "bs-039",
+    "text": "Which man won 400m gold in Tokyo?",
+    "answer": "Steven Gardiner",
+    "accept": [
+      "Gardiner"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Steven_Gardiner",
+    "checked": true
+  },
+  {
+    "id": "bs-040",
+    "text": "Which first pick of the 2018 NBA draft was born in Nassau?",
+    "answer": "Deandre Ayton",
+    "accept": [
+      "Ayton"
+    ],
+    "reject": [
+      "Buddy Hield"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Deandre_Ayton",
+    "checked": true
+  },
+  {
+    "id": "bs-041",
+    "text": "Which Bahamian guard is a three-point shooting star?",
+    "answer": "Buddy Hield",
+    "accept": [
+      "Hield"
+    ],
+    "reject": [
+      "Ayton"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buddy_Hield",
+    "checked": true
+  }
+]

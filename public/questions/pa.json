@@ -1,0 +1,638 @@
+[
+  {
+    "id": "pa-001",
+    "text": "Which waterway opened in 1914?",
+    "answer": "Panama Canal",
+    "accept": [
+      "Canal",
+      "The canal",
+      "The Panama Canal"
+    ],
+    "reject": [
+      "Suez Canal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "checked": true
+  },
+  {
+    "id": "pa-002",
+    "text": "Which country handed over the canal in 1999?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US",
+      "The United States"
+    ],
+    "reject": [
+      "France",
+      "Colombia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "checked": true
+  },
+  {
+    "id": "pa-003",
+    "text": "From which country did Panama split in 1903?",
+    "answer": "Colombia",
+    "accept": [],
+    "reject": [
+      "Costa Rica",
+      "Venezuela"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Secession_of_Panama_from_Colombia",
+    "checked": true
+  },
+  {
+    "id": "pa-004",
+    "text": "Which general was removed by the 1989 US invasion?",
+    "answer": "Noriega",
+    "accept": [
+      "Manuel Noriega"
+    ],
+    "reject": [
+      "Torrijos"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manuel_Noriega",
+    "checked": true
+  },
+  {
+    "id": "pa-005",
+    "text": "Which Welsh pirate sacked the old city in 1671?",
+    "answer": "Henry Morgan",
+    "accept": [
+      "Morgan",
+      "Captain Morgan"
+    ],
+    "reject": [
+      "Francis Drake"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henry_Morgan",
+    "checked": true
+  },
+  {
+    "id": "pa-006",
+    "text": "Which explorer crossed to the Pacific in 1513?",
+    "answer": "Balboa",
+    "accept": [
+      "Vasco Núñez de Balboa",
+      "Nunez de Balboa"
+    ],
+    "reject": [
+      "Columbus"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa",
+    "checked": true
+  },
+  {
+    "id": "pa-007",
+    "text": "Which general signed the canal treaty with Jimmy Carter?",
+    "answer": "Torrijos",
+    "accept": [
+      "Omar Torrijos"
+    ],
+    "reject": [
+      "Noriega"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Omar_Torrijos",
+    "checked": true
+  },
+  {
+    "id": "pa-008",
+    "text": "What is the capital?",
+    "answer": "Panama City",
+    "accept": [
+      "Ciudad de Panamá",
+      "Panama",
+      "Panamá"
+    ],
+    "reject": [
+      "Colón"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panama_City",
+    "checked": true
+  },
+  {
+    "id": "pa-009",
+    "text": "Which old quarter is full of cafés and churches?",
+    "answer": "Casco Viejo",
+    "accept": [
+      "Casco",
+      "Casco Antiguo",
+      "San Felipe"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Casco_Viejo%2C_Panama",
+    "checked": true
+  },
+  {
+    "id": "pa-010",
+    "text": "Which Caribbean island group is an overwater hotspot?",
+    "answer": "Bocas del Toro",
+    "accept": [
+      "Bocas"
+    ],
+    "reject": [
+      "San Blas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bocas_del_Toro_Province",
+    "checked": true
+  },
+  {
+    "id": "pa-011",
+    "text": "Which islands are home to the Guna people?",
+    "answer": "San Blas",
+    "accept": [
+      "San Blas Islands",
+      "Guna Yala"
+    ],
+    "reject": [
+      "Bocas del Toro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Blas_Islands",
+    "checked": true
+  },
+  {
+    "id": "pa-012",
+    "text": "Which roadless jungle gap blocks the highway?",
+    "answer": "Darién",
+    "accept": [
+      "Darien",
+      "Darién Gap",
+      "Darien Gap"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap",
+    "checked": true
+  },
+  {
+    "id": "pa-013",
+    "text": "Which cool mountain town grows coffee?",
+    "answer": "Boquete",
+    "accept": [],
+    "reject": [
+      "David"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boquete%2C_Chiriqu%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "pa-014",
+    "text": "Which port city is at the Atlantic end of the canal?",
+    "answer": "Colón",
+    "accept": [
+      "Colon"
+    ],
+    "reject": [
+      "David"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Col%C3%B3n%2C_Panama",
+    "checked": true
+  },
+  {
+    "id": "pa-015",
+    "text": "Which volcano is the highest point?",
+    "answer": "Barú",
+    "accept": [
+      "Baru",
+      "Volcán Barú"
+    ],
+    "reject": [
+      "Arenal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Bar%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "pa-016",
+    "text": "Which artificial lake do ships cross?",
+    "answer": "Gatun",
+    "accept": [
+      "Gatún",
+      "Gatun Lake",
+      "Lake Gatún"
+    ],
+    "reject": [
+      "Alajuela"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gatun_Lake",
+    "checked": true
+  },
+  {
+    "id": "pa-017",
+    "text": "Which bridge spans the Pacific entrance?",
+    "answer": "Americas",
+    "accept": [
+      "Bridge of the Americas",
+      "Puente de las Américas"
+    ],
+    "reject": [
+      "Centennial"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bridge_of_the_Americas",
+    "checked": true
+  },
+  {
+    "id": "pa-018",
+    "text": "Which museum by Frank Gehry celebrates nature?",
+    "answer": "Biomuseo",
+    "accept": [
+      "BioMuseo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Biomuseo",
+    "checked": true
+  },
+  {
+    "id": "pa-019",
+    "text": "Which chicken and yam soup cures everything?",
+    "answer": "Sancocho",
+    "accept": [],
+    "reject": [
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sancocho",
+    "checked": true
+  },
+  {
+    "id": "pa-020",
+    "text": "Which deep-fried corn bread is for breakfast?",
+    "answer": "Hojaldre",
+    "accept": [
+      "Hojaldra",
+      "Hojaldres",
+      "Tortilla",
+      "Carimañola"
+    ],
+    "reject": [
+      "Arepa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panamanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "pa-021",
+    "text": "Which yuca roll is stuffed with meat?",
+    "answer": "Carimañola",
+    "accept": [
+      "Carimanola",
+      "Carimañolas"
+    ],
+    "reject": [
+      "Tamal"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carima%C3%B1ola",
+    "checked": true
+  },
+  {
+    "id": "pa-022",
+    "text": "Which costly coffee variety made Boquete famous?",
+    "answer": "Geisha",
+    "accept": [
+      "Gesha"
+    ],
+    "reject": [
+      "Robusta",
+      "Bourbon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geisha_(coffee)",
+    "checked": true
+  },
+  {
+    "id": "pa-023",
+    "text": "Which shaved ice comes with syrup and milk?",
+    "answer": "Raspado",
+    "accept": [
+      "Raspao",
+      "Raspados"
+    ],
+    "reject": [
+      "Paleta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shaved_ice",
+    "checked": true
+  },
+  {
+    "id": "pa-024",
+    "text": "Which sugarcane spirit is the national liquor?",
+    "answer": "Seco",
+    "accept": [
+      "Seco Herrerano"
+    ],
+    "reject": [
+      "Rum",
+      "Guaro"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seco_Herrerano",
+    "checked": true
+  },
+  {
+    "id": "pa-025",
+    "text": "What currency is used for local coins?",
+    "answer": "Balboa",
+    "accept": [
+      "Balboas",
+      "Panamanian balboa",
+      "PAB"
+    ],
+    "reject": [
+      "Peso",
+      "Colón"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panamanian_balboa",
+    "checked": true
+  },
+  {
+    "id": "pa-026",
+    "text": "Which foreign banknotes are used every day?",
+    "answer": "US dollars",
+    "accept": [
+      "Dollar",
+      "Dollars",
+      "US dollar",
+      "USD",
+      "American dollars"
+    ],
+    "reject": [
+      "Euros"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panamanian_balboa",
+    "checked": true
+  },
+  {
+    "id": "pa-027",
+    "text": "Which country really makes the famous \"Panama\" hats?",
+    "answer": "Ecuador",
+    "accept": [],
+    "reject": [
+      "Colombia",
+      "Panama"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panama_hat",
+    "checked": true
+  },
+  {
+    "id": "pa-028",
+    "text": "How many stars are on the flag?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Panama",
+    "checked": true
+  },
+  {
+    "id": "pa-029",
+    "text": "Which eagle is the national bird?",
+    "answer": "Harpy",
+    "accept": [
+      "Harpy eagle"
+    ],
+    "reject": [
+      "Bald eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harpy_eagle",
+    "checked": true
+  },
+  {
+    "id": "pa-030",
+    "text": "Which golden amphibian is a lucky symbol?",
+    "answer": "Golden frog",
+    "accept": [
+      "Frog",
+      "Panamanian golden frog",
+      "Rana dorada"
+    ],
+    "reject": [
+      "Toad"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panamanian_golden_frog",
+    "checked": true
+  },
+  {
+    "id": "pa-031",
+    "text": "Which white frilly dress is the national costume?",
+    "answer": "Pollera",
+    "accept": [
+      "La pollera"
+    ],
+    "reject": [
+      "Huipil"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pollera",
+    "checked": true
+  },
+  {
+    "id": "pa-032",
+    "text": "Which layered cloth panels do Guna women sew?",
+    "answer": "Molas",
+    "accept": [
+      "Mola"
+    ],
+    "reject": [
+      "Polleras"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mola_(art_form)",
+    "checked": true
+  },
+  {
+    "id": "pa-033",
+    "text": "Which salsa star sang \"Pedro Navaja\"?",
+    "answer": "Rubén Blades",
+    "accept": [
+      "Blades",
+      "Ruben Blades"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Blades",
+    "checked": true
+  },
+  {
+    "id": "pa-034",
+    "text": "Which Spanish-language music style has early roots here?",
+    "answer": "Reggaeton",
+    "accept": [
+      "Reggaetón",
+      "Reggae en español",
+      "Reggae en Español"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Reggaeton",
+    "checked": true
+  },
+  {
+    "id": "pa-035",
+    "text": "Which town has the biggest carnival party?",
+    "answer": "Las Tablas",
+    "accept": [],
+    "reject": [
+      "Penonomé"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Las_Tablas%2C_Los_Santos",
+    "checked": true
+  },
+  {
+    "id": "pa-036",
+    "text": "Which folk music uses accordion and drums?",
+    "answer": "Típico",
+    "accept": [
+      "Tipico",
+      "Tamborito",
+      "Pindín",
+      "Cumbia"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Panama",
+    "checked": true
+  },
+  {
+    "id": "pa-037",
+    "text": "Which boxer was called Hands of Stone?",
+    "answer": "Roberto Durán",
+    "accept": [
+      "Durán",
+      "Duran",
+      "Roberto Duran"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roberto_Dur%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "pa-038",
+    "text": "Which Yankees closer has the most saves ever?",
+    "answer": "Mariano Rivera",
+    "accept": [
+      "Rivera"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mariano_Rivera",
+    "checked": true
+  },
+  {
+    "id": "pa-039",
+    "text": "Which long jumper won gold in Beijing 2008?",
+    "answer": "Irving Saladino",
+    "accept": [
+      "Saladino"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irving_Saladino",
+    "checked": true
+  },
+  {
+    "id": "pa-040",
+    "text": "Which year did Panama play its first World Cup?",
+    "answer": "2018",
+    "accept": [],
+    "reject": [
+      "2014",
+      "2022"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panama_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "pa-041",
+    "text": "Which batter had over 3,000 hits and seven batting titles?",
+    "answer": "Rod Carew",
+    "accept": [
+      "Carew"
+    ],
+    "reject": [
+      "Rivera"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rod_Carew",
+    "checked": true
+  }
+]

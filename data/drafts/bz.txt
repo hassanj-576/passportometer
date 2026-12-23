@@ -1,0 +1,38 @@
+Belize was once called British ... what?|Honduras|British Honduras|Guiana|hi e|British Honduras|1973
+In which year did Belize become independent?|1981||1973;1964|hi m|Belize|1981
+Which leader is called the Father of the Nation?|George Price|Price|Barrow|hi m|George Cadle Price|(father|Father|independence)
+Which 1798 battle saw off a Spanish fleet?|St George's|St George's Caye;St. George's Caye;St Georges Caye;Battle of St. George's Caye;St. George's||hi h|Battle of St. George's Caye|1798
+Which wood did the first British settlers cut for dye?|Logwood||Mahogany|hi h|Haematoxylum campechianum|(logwood|Belize)
+What is the capital?|Belmopan||Belize City|pl e|Belmopan|capital
+Which is the largest city?|Belize City||Belmopan;San Ignacio|pl e|Belize City|largest
+Which round sea sinkhole is a diver's dream?|Great Blue Hole|Blue Hole;The Blue Hole;The Great Blue Hole||pl e|Great Blue Hole|(sinkhole|div)
+Which backpacker island says "go slow"?|Caye Caulker|Caulker|Ambergris Caye|pl e|Caye Caulker|(island|[Ss]low)
+Which is the largest island, with San Pedro on it?|Ambergris Caye|Ambergris|Caye Caulker|pl m|Ambergris Caye|San Pedro
+Which Maya site gives the beer its temple logo?|Altun Ha||Caracol;Xunantunich|pl h|Altun Ha|(Belikin|temple|Temple)
+Which is the largest Maya site, deep in the jungle?|Caracol||Lamanai|pl m|Caracol|(largest|Maya)
+Which Maya ruin is reached by a hand-cranked ferry?|Xunantunich||Caracol|pl h|Xunantunich|(ferry|Mopan)
+Which cave has the sparkling "Crystal Maiden"?|ATM|ATM cave;Actun Tunichil Muknal||pl h|Actun Tunichil Muknal|(Crystal|Maiden|skeleton)
+Which sanctuary was the first made for jaguars?|Cockscomb|Cockscomb Basin||pl h|Cockscomb Basin Wildlife Sanctuary|jaguar
+Which peninsula village has a famous narrow sidewalk street?|Placencia||Hopkins|pl m|Placencia|(sidewalk|street)
+What is the huge coral system offshore called?|Barrier Reef|Belize Barrier Reef;The barrier reef;Reef||pl e|Belize Barrier Reef|reef
+Which fried bread is stuffed for breakfast?|Fry jack|Fry jacks;Fryjack;Fryjacks|Journey cake|fo e|Belizean cuisine|(fr[yi]|dough)
+Which Sunday plate has rice, beans and stew chicken?|Rice and beans|Rice & beans;Rice and beans with stew chicken|Tamales|fo m|Belizean cuisine|[Rr]ice
+Which hot sauce is made with carrots and habanero?|Marie Sharp's|Marie Sharps;Marie Sharp|Tabasco|fo m|Marie Sharp's|(carrot|habanero)
+Which beer is the national brew?|Belikin||Red Stripe|fo e|Belikin|(beer|brew)
+Which Garifuna dish has mashed plantain and fish soup?|Hudut||Sere|fo h|Belizean cuisine|[Hh]udut
+Which red spice paste colours the stew chicken?|Recado|Achiote;Recado rojo;Annatto|Paprika|fo h|Recado rojo|(achiote|annatto|Belize)
+Which spiny shellfish has its own summer festival?|Lobster|Spiny lobster|Conch|fo m|Belizean cuisine|[Ll]obster
+What is the official language?|English||Spanish;Kriol|ev e|Languages of Belize|English
+What currency is used?|Dollar|Belize dollar;BZD;Belizean dollar|Peso|ev e|Belize dollar|currency
+Which big-beaked bird is the national bird?|Toucan|Keel-billed toucan|Macaw|ev e|Keel-billed toucan|(national bird|Belize)
+Which animal, called mountain cow, is the national animal?|Tapir|Baird's tapir|Jaguar|ev m|Baird's tapir|(national animal|Belize|mountain cow)
+Which tree is on the flag, behind the two men?|Mahogany|Mahogany tree|Pine;Palm|ev m|Flag of Belize|mahogany
+Which side of the road do cars drive on?|Right|The right;Right side|Left|ev h|Transport in Belize|right
+Which Garifuna day falls on 19 November?|Settlement Day|Garifuna Settlement Day||cu m|Garifuna Settlement Day|November
+Which Kriol music uses a donkey's jawbone?|Brukdown||Punta|cu m|Brukdown|(jawbone|jaw)
+Which musician made the album "Wátina"?|Andy Palacio|Palacio||cu m|Andy Palacio|W[aá]tina
+Which writer's novel is "Beka Lamb"?|Zee Edgell|Edgell||cu h|Zee Edgell|Beka Lamb
+Which modern Garifuna party music began in Belize?|Punta rock|Punta|Reggaeton|cu m|Punta rock|Belize
+What is the football team called?|Jaguars|The Jaguars||sp m|Belize national football team|Jaguars
+Which sport did Milt Palacio play in the NBA?|Basketball||Baseball|sp e|Milt Palacio|basketball
+Which superstar gymnast also holds Belizean citizenship?|Biles|Simone Biles|Marion Jones|sp m|Simone Biles|Beliz

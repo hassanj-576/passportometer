@@ -1,0 +1,41 @@
+Which waterway opened in 1914?|Panama Canal|Canal;The canal;The Panama Canal|Suez Canal|hi e|Panama Canal|1914
+Which country handed over the canal in 1999?|USA|United States;America;US;The United States|France;Colombia|hi e|Panama Canal|1999
+From which country did Panama split in 1903?|Colombia||Costa Rica;Venezuela|hi m|Separation of Panama from Colombia|1903
+Which general was removed by the 1989 US invasion?|Noriega|Manuel Noriega|Torrijos|hi m|Manuel Noriega|1989
+Which Welsh pirate sacked the old city in 1671?|Henry Morgan|Morgan;Captain Morgan|Francis Drake|hi m|Henry Morgan|1671
+Which explorer crossed to the Pacific in 1513?|Balboa|Vasco Núñez de Balboa;Nunez de Balboa|Columbus|hi m|Vasco Núñez de Balboa|1513
+Which general signed the canal treaty with Jimmy Carter?|Torrijos|Omar Torrijos|Noriega|hi h|Omar Torrijos|Carter
+What is the capital?|Panama City|Ciudad de Panamá;Panama;Panamá|Colón|pl e|Panama City|capital
+Which old quarter is full of cafés and churches?|Casco Viejo|Casco;Casco Antiguo;San Felipe||pl e|Casco Viejo, Panama|(old|histor)
+Which Caribbean island group is an overwater hotspot?|Bocas del Toro|Bocas|San Blas|pl m|Bocas del Toro Province|(island|archipelago)
+Which islands are home to the Guna people?|San Blas|San Blas Islands;Guna Yala|Bocas del Toro|pl m|San Blas Islands|(Guna|Kuna)
+Which roadless jungle gap blocks the highway?|Darién|Darien;Darién Gap;Darien Gap||pl e|Darién Gap|(road|Highway)
+Which cool mountain town grows coffee?|Boquete||David|pl m|Boquete, Chiriquí|coffee
+Which port city is at the Atlantic end of the canal?|Colón|Colon|David|pl m|Colón, Panama|(Atlantic|Caribbean)
+Which volcano is the highest point?|Barú|Baru;Volcán Barú|Arenal|pl h|Volcán Barú|(highest|tallest)
+Which artificial lake do ships cross?|Gatun|Gatún;Gatun Lake;Lake Gatún|Alajuela|pl h|Gatun Lake|artificial
+Which bridge spans the Pacific entrance?|Americas|Bridge of the Americas;Puente de las Américas|Centennial|pl h|Bridge of the Americas|Pacific
+Which museum by Frank Gehry celebrates nature?|Biomuseo|BioMuseo||pl h|Biomuseo|Gehry
+Which chicken and yam soup cures everything?|Sancocho||Ceviche|fo e|Sancocho|Panam
+Which deep-fried corn bread is for breakfast?|Hojaldre|Hojaldra;Hojaldres;Tortilla;Carimañola|Arepa|fo m|Panamanian cuisine|(hojaldr|tortilla|carima)
+Which yuca roll is stuffed with meat?|Carimañola|Carimanola;Carimañolas|Tamal|fo m|Carimañola|(yuca|cassava)
+Which costly coffee variety made Boquete famous?|Geisha|Gesha|Robusta;Bourbon|fo m|Geisha (coffee)|Panama
+Which shaved ice comes with syrup and milk?|Raspado|Raspao;Raspados|Paleta|fo h|Raspado|(Panam|raspado|raspao)
+Which sugarcane spirit is the national liquor?|Seco|Seco Herrerano|Rum;Guaro|fo h|Seco Herrerano|(sugar|national)
+What currency is used for local coins?|Balboa|Balboas;Panamanian balboa;PAB|Peso;Colón|ev e|Panamanian balboa|currency
+Which foreign banknotes are used every day?|US dollars|Dollar;Dollars;US dollar;USD;American dollars|Euros|ev e|Panamanian balboa|dollar
+Which country really makes the famous "Panama" hats?|Ecuador||Colombia;Panama|ev e|Panama hat|Ecuador
+How many stars are on the flag?|2|Two|1;4|ev m|Flag of Panama|(two|stars)
+Which eagle is the national bird?|Harpy|Harpy eagle|Bald eagle|ev m|Harpy eagle|(national bird|Panama)
+Which golden amphibian is a lucky symbol?|Golden frog|Frog;Panamanian golden frog;Rana dorada|Toad|ev m|Panamanian golden frog|(luck|national)
+Which white frilly dress is the national costume?|Pollera|La pollera|Huipil|cu e|Pollera|Panam
+Which layered cloth panels do Guna women sew?|Molas|Mola|Polleras|cu m|Mola (art form)|(Guna|Kuna)
+Which salsa star sang "Pedro Navaja"?|Rubén Blades|Blades;Ruben Blades||cu e|Rubén Blades|Pedro Navaja
+Which Spanish-language music style has early roots here?|Reggaeton|Reggaetón;Reggae en español;Reggae en Español|Salsa|cu m|Reggaeton|Panama
+Which town has the biggest carnival party?|Las Tablas||Penonomé|cu h|Las Tablas, Los Santos|[Cc]arnival
+Which folk music uses accordion and drums?|Típico|Tipico;Tamborito;Pindín;Cumbia|Salsa|cu h|Music of Panama|(accordion|t[ií]pic)
+Which boxer was called Hands of Stone?|Roberto Durán|Durán;Duran;Roberto Duran||sp e|Roberto Durán|(Hands of Stone|Manos de Piedra)
+Which Yankees closer has the most saves ever?|Mariano Rivera|Rivera||sp e|Mariano Rivera|saves
+Which long jumper won gold in Beijing 2008?|Irving Saladino|Saladino||sp m|Irving Saladino|2008
+Which year did Panama play its first World Cup?|2018||2014;2022|sp m|Panama national football team|2018
+Which batter had over 3,000 hits and seven batting titles?|Rod Carew|Carew|Rivera|sp h|Rod Carew|3,0

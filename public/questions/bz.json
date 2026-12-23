@@ -1,0 +1,551 @@
+[
+  {
+    "id": "bz-001",
+    "text": "Belize was once called British ... what?",
+    "answer": "Honduras",
+    "accept": [
+      "British Honduras"
+    ],
+    "reject": [
+      "Guiana"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/British_Honduras",
+    "checked": true
+  },
+  {
+    "id": "bz-002",
+    "text": "In which year did Belize become independent?",
+    "answer": "1981",
+    "accept": [],
+    "reject": [
+      "1973",
+      "1964"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belize",
+    "checked": true
+  },
+  {
+    "id": "bz-003",
+    "text": "Which leader is called the Father of the Nation?",
+    "answer": "George Price",
+    "accept": [
+      "Price"
+    ],
+    "reject": [
+      "Barrow"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/George_Cadle_Price",
+    "checked": true
+  },
+  {
+    "id": "bz-004",
+    "text": "Which 1798 battle saw off a Spanish fleet?",
+    "answer": "St George's",
+    "accept": [
+      "St George's Caye",
+      "St. George's Caye",
+      "St Georges Caye",
+      "Battle of St. George's Caye",
+      "St. George's"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_St._George's_Caye",
+    "checked": true
+  },
+  {
+    "id": "bz-005",
+    "text": "Which wood did the first British settlers cut for dye?",
+    "answer": "Logwood",
+    "accept": [],
+    "reject": [
+      "Mahogany"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haematoxylum_campechianum",
+    "checked": true
+  },
+  {
+    "id": "bz-006",
+    "text": "What is the capital?",
+    "answer": "Belmopan",
+    "accept": [],
+    "reject": [
+      "Belize City"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belmopan",
+    "checked": true
+  },
+  {
+    "id": "bz-007",
+    "text": "Which is the largest city?",
+    "answer": "Belize City",
+    "accept": [],
+    "reject": [
+      "Belmopan",
+      "San Ignacio"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belize_City",
+    "checked": true
+  },
+  {
+    "id": "bz-008",
+    "text": "Which round sea sinkhole is a diver's dream?",
+    "answer": "Great Blue Hole",
+    "accept": [
+      "Blue Hole",
+      "The Blue Hole",
+      "The Great Blue Hole"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Blue_Hole",
+    "checked": true
+  },
+  {
+    "id": "bz-009",
+    "text": "Which backpacker island says \"go slow\"?",
+    "answer": "Caye Caulker",
+    "accept": [
+      "Caulker"
+    ],
+    "reject": [
+      "Ambergris Caye"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caye_Caulker",
+    "checked": true
+  },
+  {
+    "id": "bz-010",
+    "text": "Which is the largest island, with San Pedro on it?",
+    "answer": "Ambergris Caye",
+    "accept": [
+      "Ambergris"
+    ],
+    "reject": [
+      "Caye Caulker"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ambergris_Caye",
+    "checked": true
+  },
+  {
+    "id": "bz-011",
+    "text": "Which Maya site gives the beer its temple logo?",
+    "answer": "Altun Ha",
+    "accept": [],
+    "reject": [
+      "Caracol",
+      "Xunantunich"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Altun_Ha",
+    "checked": true
+  },
+  {
+    "id": "bz-012",
+    "text": "Which is the largest Maya site, deep in the jungle?",
+    "answer": "Caracol",
+    "accept": [],
+    "reject": [
+      "Lamanai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caracol",
+    "checked": true
+  },
+  {
+    "id": "bz-013",
+    "text": "Which Maya ruin is reached by a hand-cranked ferry?",
+    "answer": "Xunantunich",
+    "accept": [],
+    "reject": [
+      "Caracol"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Xunantunich",
+    "checked": true
+  },
+  {
+    "id": "bz-014",
+    "text": "Which cave has the sparkling \"Crystal Maiden\"?",
+    "answer": "ATM",
+    "accept": [
+      "ATM cave",
+      "Actun Tunichil Muknal"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Actun_Tunichil_Muknal",
+    "checked": true
+  },
+  {
+    "id": "bz-015",
+    "text": "Which sanctuary was the first made for jaguars?",
+    "answer": "Cockscomb",
+    "accept": [
+      "Cockscomb Basin"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cockscomb_Basin_Wildlife_Sanctuary",
+    "checked": true
+  },
+  {
+    "id": "bz-016",
+    "text": "Which peninsula village has a famous narrow sidewalk street?",
+    "answer": "Placencia",
+    "accept": [],
+    "reject": [
+      "Hopkins"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Placencia",
+    "checked": true
+  },
+  {
+    "id": "bz-017",
+    "text": "What is the huge coral system offshore called?",
+    "answer": "Barrier Reef",
+    "accept": [
+      "Belize Barrier Reef",
+      "The barrier reef",
+      "Reef"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belize_Barrier_Reef",
+    "checked": true
+  },
+  {
+    "id": "bz-018",
+    "text": "Which fried bread is stuffed for breakfast?",
+    "answer": "Fry jack",
+    "accept": [
+      "Fry jacks",
+      "Fryjack",
+      "Fryjacks"
+    ],
+    "reject": [
+      "Journey cake"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bz-019",
+    "text": "Which Sunday plate has rice, beans and stew chicken?",
+    "answer": "Rice and beans",
+    "accept": [
+      "Rice & beans",
+      "Rice and beans with stew chicken"
+    ],
+    "reject": [
+      "Tamales"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bz-020",
+    "text": "Which hot sauce is made with carrots and habanero?",
+    "answer": "Marie Sharp's",
+    "accept": [
+      "Marie Sharps",
+      "Marie Sharp"
+    ],
+    "reject": [
+      "Tabasco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marie_Sharp's",
+    "checked": true
+  },
+  {
+    "id": "bz-021",
+    "text": "Which beer is the national brew?",
+    "answer": "Belikin",
+    "accept": [],
+    "reject": [
+      "Red Stripe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belikin",
+    "checked": true
+  },
+  {
+    "id": "bz-022",
+    "text": "Which Garifuna dish has mashed plantain and fish soup?",
+    "answer": "Hudut",
+    "accept": [],
+    "reject": [
+      "Sere"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bz-023",
+    "text": "Which red spice paste colours the stew chicken?",
+    "answer": "Recado",
+    "accept": [
+      "Achiote",
+      "Recado rojo",
+      "Annatto"
+    ],
+    "reject": [
+      "Paprika"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Recado_rojo",
+    "checked": true
+  },
+  {
+    "id": "bz-024",
+    "text": "Which spiny shellfish has its own summer festival?",
+    "answer": "Lobster",
+    "accept": [
+      "Spiny lobster"
+    ],
+    "reject": [
+      "Conch"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bz-025",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Spanish",
+      "Kriol"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Belize",
+    "checked": true
+  },
+  {
+    "id": "bz-026",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Belize dollar",
+      "BZD",
+      "Belizean dollar"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belize_dollar",
+    "checked": true
+  },
+  {
+    "id": "bz-027",
+    "text": "Which big-beaked bird is the national bird?",
+    "answer": "Toucan",
+    "accept": [
+      "Keel-billed toucan"
+    ],
+    "reject": [
+      "Macaw"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Keel-billed_toucan",
+    "checked": true
+  },
+  {
+    "id": "bz-028",
+    "text": "Which animal, called mountain cow, is the national animal?",
+    "answer": "Tapir",
+    "accept": [
+      "Baird's tapir"
+    ],
+    "reject": [
+      "Jaguar"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baird's_tapir",
+    "checked": true
+  },
+  {
+    "id": "bz-029",
+    "text": "Which tree is on the flag, behind the two men?",
+    "answer": "Mahogany",
+    "accept": [
+      "Mahogany tree"
+    ],
+    "reject": [
+      "Pine",
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Belize",
+    "checked": true
+  },
+  {
+    "id": "bz-030",
+    "text": "Which side of the road do cars drive on?",
+    "answer": "Right",
+    "accept": [
+      "The right",
+      "Right side"
+    ],
+    "reject": [
+      "Left"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Belize",
+    "checked": true
+  },
+  {
+    "id": "bz-031",
+    "text": "Which Garifuna day falls on 19 November?",
+    "answer": "Settlement Day",
+    "accept": [
+      "Garifuna Settlement Day"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Garifuna_Settlement_Day",
+    "checked": true
+  },
+  {
+    "id": "bz-032",
+    "text": "Which Kriol music uses a donkey's jawbone?",
+    "answer": "Brukdown",
+    "accept": [],
+    "reject": [
+      "Punta"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brukdown",
+    "checked": true
+  },
+  {
+    "id": "bz-033",
+    "text": "Which musician made the album \"Wátina\"?",
+    "answer": "Andy Palacio",
+    "accept": [
+      "Palacio"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andy_Palacio",
+    "checked": true
+  },
+  {
+    "id": "bz-034",
+    "text": "Which writer's novel is \"Beka Lamb\"?",
+    "answer": "Zee Edgell",
+    "accept": [
+      "Edgell"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zee_Edgell",
+    "checked": true
+  },
+  {
+    "id": "bz-035",
+    "text": "Which modern Garifuna party music began in Belize?",
+    "answer": "Punta rock",
+    "accept": [
+      "Punta"
+    ],
+    "reject": [
+      "Reggaeton"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Punta_rock",
+    "checked": true
+  },
+  {
+    "id": "bz-036",
+    "text": "What is the football team called?",
+    "answer": "Jaguars",
+    "accept": [
+      "The Jaguars"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belize_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bz-037",
+    "text": "Which sport did Milt Palacio play in the NBA?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Milt_Palacio",
+    "checked": true
+  },
+  {
+    "id": "bz-038",
+    "text": "Which superstar gymnast also holds Belizean citizenship?",
+    "answer": "Biles",
+    "accept": [
+      "Simone Biles"
+    ],
+    "reject": [
+      "Marion Jones"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Simone_Biles",
+    "checked": true
+  }
+]

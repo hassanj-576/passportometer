@@ -1,0 +1,586 @@
+[
+  {
+    "id": "sr-001",
+    "text": "Which European country ruled Suriname?",
+    "answer": "Netherlands",
+    "accept": [
+      "The Netherlands",
+      "Holland",
+      "Dutch"
+    ],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Surinam_(Dutch_colony)",
+    "checked": true
+  },
+  {
+    "id": "sr-002",
+    "text": "In which year did Suriname become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-003",
+    "text": "Which American city did the Dutch swap for Suriname?",
+    "answer": "New York",
+    "accept": [
+      "New Amsterdam",
+      "Manhattan",
+      "New York City"
+    ],
+    "reject": [
+      "Boston"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)",
+    "checked": true
+  },
+  {
+    "id": "sr-004",
+    "text": "Which escaped slaves built free villages in the jungle?",
+    "answer": "Maroons",
+    "accept": [
+      "Maroon",
+      "Bushinengue"
+    ],
+    "reject": [
+      "Creoles"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maroons",
+    "checked": true
+  },
+  {
+    "id": "sr-005",
+    "text": "Which sergeant took power in a 1980 coup?",
+    "answer": "Bouterse",
+    "accept": [
+      "Dési Bouterse",
+      "Desi Bouterse"
+    ],
+    "reject": [
+      "Brunswijk"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/D%C3%A9si_Bouterse",
+    "checked": true
+  },
+  {
+    "id": "sr-006",
+    "text": "From which island did many workers come after 1890?",
+    "answer": "Java",
+    "accept": [],
+    "reject": [
+      "Bali",
+      "Sumatra"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Javanese_Surinamese",
+    "checked": true
+  },
+  {
+    "id": "sr-007",
+    "text": "Which freedom fighter wrote \"We Slaves of Suriname\"?",
+    "answer": "Anton de Kom",
+    "accept": [
+      "De Kom"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anton_de_Kom",
+    "checked": true
+  },
+  {
+    "id": "sr-008",
+    "text": "What is the capital?",
+    "answer": "Paramaribo",
+    "accept": [
+      "Parbo"
+    ],
+    "reject": [
+      "Georgetown",
+      "Nickerie"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paramaribo",
+    "checked": true
+  },
+  {
+    "id": "sr-009",
+    "text": "Which old fort is a museum on the river?",
+    "answer": "Zeelandia",
+    "accept": [
+      "Fort Zeelandia"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fort_Zeelandia_(Paramaribo)",
+    "checked": true
+  },
+  {
+    "id": "sr-010",
+    "text": "What covers more than 90% of the country?",
+    "answer": "Rainforest",
+    "accept": [
+      "Forest",
+      "Jungle",
+      "Trees"
+    ],
+    "reject": [
+      "Desert",
+      "Savannah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-011",
+    "text": "Which reservoir is one of the largest in the world?",
+    "answer": "Brokopondo",
+    "accept": [
+      "Brokopondo Reservoir",
+      "Van Blommestein"
+    ],
+    "reject": [
+      "Itaipu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brokopondo_Reservoir",
+    "checked": true
+  },
+  {
+    "id": "sr-012",
+    "text": "Which northeastern village sees sea turtles nest?",
+    "answer": "Galibi",
+    "accept": [],
+    "reject": [
+      "Albina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galibi%2C_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-013",
+    "text": "Which nature park has blue frogs and a view plateau?",
+    "answer": "Brownsberg",
+    "accept": [],
+    "reject": [
+      "Raleighvallen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brownsberg_Nature_Park",
+    "checked": true
+  },
+  {
+    "id": "sr-014",
+    "text": "Which river flows past the capital?",
+    "answer": "Suriname",
+    "accept": [
+      "Suriname River"
+    ],
+    "reject": [
+      "Marowijne"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Suriname_River",
+    "checked": true
+  },
+  {
+    "id": "sr-015",
+    "text": "Which is the highest mountain?",
+    "answer": "Julianatop",
+    "accept": [],
+    "reject": [
+      "Tafelberg"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Julianatop",
+    "checked": true
+  },
+  {
+    "id": "sr-016",
+    "text": "Which bridge crosses near the capital, named after a president?",
+    "answer": "Wijdenbosch",
+    "accept": [
+      "Jules Wijdenbosch",
+      "Wijdenbosch Bridge",
+      "Bosje Brug"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jules_Wijdenbosch_Bridge",
+    "checked": true
+  },
+  {
+    "id": "sr-017",
+    "text": "Which chicken and citrus root pie is for birthdays?",
+    "answer": "Pom",
+    "accept": [],
+    "reject": [
+      "Moksi alesi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pom_(dish)",
+    "checked": true
+  },
+  {
+    "id": "sr-018",
+    "text": "Which chicken curry wrap is eaten with long beans?",
+    "answer": "Roti",
+    "accept": [
+      "Roti kip"
+    ],
+    "reject": [
+      "Pom"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-019",
+    "text": "Which Javanese noodle dish is a street favourite?",
+    "answer": "Bami",
+    "accept": [
+      "Bami goreng",
+      "Bakmi"
+    ],
+    "reject": [
+      "Nasi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-020",
+    "text": "Which mixed rice dish has salted meat?",
+    "answer": "Moksi alesi",
+    "accept": [
+      "Moksi-alesi",
+      "Moksi"
+    ],
+    "reject": [
+      "Nasi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-021",
+    "text": "Which local beer comes in big \"djogo\" bottles?",
+    "answer": "Parbo",
+    "accept": [
+      "Parbo Bier"
+    ],
+    "reject": [
+      "Heineken"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Surinaamse_Brouwerij",
+    "checked": true
+  },
+  {
+    "id": "sr-022",
+    "text": "Which rum was long made at the Mariënburg plantation?",
+    "answer": "Borgoe",
+    "accept": [
+      "Borgoe 82"
+    ],
+    "reject": [
+      "El Dorado"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marienburg%2C_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-023",
+    "text": "Which fiery yellow pepper is named after a madam?",
+    "answer": "Madame Jeanette",
+    "accept": [
+      "Madam Jeanette"
+    ],
+    "reject": [
+      "Habanero"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madame_Jeanette",
+    "checked": true
+  },
+  {
+    "id": "sr-024",
+    "text": "Which fried split-pea snack is a flat fritter?",
+    "answer": "Bara",
+    "accept": [],
+    "reject": [
+      "Phulauri"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-025",
+    "text": "What is the official language?",
+    "answer": "Dutch",
+    "accept": [
+      "Nederlands"
+    ],
+    "reject": [
+      "English",
+      "Sranan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-026",
+    "text": "Which creole language do most people share?",
+    "answer": "Sranan",
+    "accept": [
+      "Sranan Tongo",
+      "Taki taki",
+      "Taki-taki"
+    ],
+    "reject": [
+      "Papiamento"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sranan_Tongo",
+    "checked": true
+  },
+  {
+    "id": "sr-027",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Surinamese dollar",
+      "SRD"
+    ],
+    "reject": [
+      "Guilder",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Surinamese_dollar",
+    "checked": true
+  },
+  {
+    "id": "sr-028",
+    "text": "What is in the middle of the flag?",
+    "answer": "Star",
+    "accept": [
+      "Yellow star",
+      "A star",
+      "Gold star"
+    ],
+    "reject": [
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Suriname",
+    "checked": true
+  },
+  {
+    "id": "sr-029",
+    "text": "What stands next door to the synagogue in the capital?",
+    "answer": "Mosque",
+    "accept": [
+      "A mosque"
+    ],
+    "reject": [
+      "Temple",
+      "Church"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Neveh_Shalom_Synagogue",
+    "checked": true
+  },
+  {
+    "id": "sr-030",
+    "text": "Which songbird is taken to Sunday singing contests?",
+    "answer": "Twatwa",
+    "accept": [
+      "Finch",
+      "Picolet",
+      "Seed finch",
+      "Rowti"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Large-billed_seed_finch",
+    "checked": true
+  },
+  {
+    "id": "sr-031",
+    "text": "Which Afro-Surinamese music has call and response?",
+    "answer": "Kaseko",
+    "accept": [
+      "Kawina"
+    ],
+    "reject": [
+      "Zouk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaseko",
+    "checked": true
+  },
+  {
+    "id": "sr-032",
+    "text": "Which Afro-Surinamese religion honours nature spirits?",
+    "answer": "Winti",
+    "accept": [],
+    "reject": [
+      "Vodou"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Winti",
+    "checked": true
+  },
+  {
+    "id": "sr-033",
+    "text": "Which spider hero stars in Creole tales?",
+    "answer": "Anansi",
+    "accept": [
+      "Anansi Tori",
+      "Ba Anansi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anansi",
+    "checked": true
+  },
+  {
+    "id": "sr-034",
+    "text": "Which big four-day walk is held each year in the capital?",
+    "answer": "Avondvierdaagse",
+    "accept": [
+      "AVD",
+      "Wandelmars"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Avondvierdaagse",
+    "checked": true
+  },
+  {
+    "id": "sr-035",
+    "text": "Which swimmer beat Matt Biondi to win gold in 1988?",
+    "answer": "Anthony Nesty",
+    "accept": [
+      "Nesty"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anthony_Nesty",
+    "checked": true
+  },
+  {
+    "id": "sr-036",
+    "text": "Which Dutch dreadlocked star was born in Paramaribo?",
+    "answer": "Edgar Davids",
+    "accept": [
+      "Davids"
+    ],
+    "reject": [
+      "Gullit"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edgar_Davids",
+    "checked": true
+  },
+  {
+    "id": "sr-037",
+    "text": "Which midfielder won the Champions League with three clubs?",
+    "answer": "Seedorf",
+    "accept": [
+      "Clarence Seedorf"
+    ],
+    "reject": [
+      "Davids"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Clarence_Seedorf",
+    "checked": true
+  },
+  {
+    "id": "sr-038",
+    "text": "Which kickboxer called Mr Perfect has Surinamese parents?",
+    "answer": "Ernesto Hoost",
+    "accept": [
+      "Hoost"
+    ],
+    "reject": [
+      "Remy Bonjasky"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ernesto_Hoost",
+    "checked": true
+  },
+  {
+    "id": "sr-039",
+    "text": "Which 800m runner won world silver in 1995?",
+    "answer": "Vriesde",
+    "accept": [
+      "Letitia Vriesde"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Letitia_Vriesde",
+    "checked": true
+  }
+]

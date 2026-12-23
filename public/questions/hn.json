@@ -1,0 +1,581 @@
+[
+  {
+    "id": "hn-001",
+    "text": "Which ruined Maya city is famous for its stone stelae?",
+    "answer": "Copán",
+    "accept": [
+      "Copan",
+      "Copán Ruinas"
+    ],
+    "reject": [
+      "Tikal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "hn-002",
+    "text": "Which native chief fought the Spanish and is on the money?",
+    "answer": "Lempira",
+    "accept": [],
+    "reject": [
+      "Tecún Umán"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lempira_(Lenca_ruler)",
+    "checked": true
+  },
+  {
+    "id": "hn-003",
+    "text": "Which explorer landed in Honduras in 1502?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus"
+    ],
+    "reject": [
+      "Cortés"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Honduras",
+    "checked": true
+  },
+  {
+    "id": "hn-004",
+    "text": "Which country did Honduras fight in the 1969 \"Football War\"?",
+    "answer": "El Salvador",
+    "accept": [
+      "Salvador"
+    ],
+    "reject": [
+      "Guatemala",
+      "Nicaragua"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Football_War",
+    "checked": true
+  },
+  {
+    "id": "hn-005",
+    "text": "Which fruit did big American companies grow here?",
+    "answer": "Bananas",
+    "accept": [
+      "Banana"
+    ],
+    "reject": [
+      "Pineapple"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banana_republic",
+    "checked": true
+  },
+  {
+    "id": "hn-006",
+    "text": "Which statesman tried to unite Central America?",
+    "answer": "Morazán",
+    "accept": [
+      "Francisco Morazán",
+      "Morazan",
+      "Francisco Morazan"
+    ],
+    "reject": [
+      "Lempira"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Moraz%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "hn-007",
+    "text": "What is the capital?",
+    "answer": "Tegucigalpa",
+    "accept": [
+      "Tegus"
+    ],
+    "reject": [
+      "San Pedro Sula"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tegucigalpa",
+    "checked": true
+  },
+  {
+    "id": "hn-008",
+    "text": "Which northern city is the industrial centre?",
+    "answer": "San Pedro Sula",
+    "accept": [
+      "San Pedro"
+    ],
+    "reject": [
+      "La Ceiba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Pedro_Sula",
+    "checked": true
+  },
+  {
+    "id": "hn-009",
+    "text": "Which party city hosts a big May carnival?",
+    "answer": "La Ceiba",
+    "accept": [
+      "Ceiba"
+    ],
+    "reject": [
+      "Tela"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_Ceiba",
+    "checked": true
+  },
+  {
+    "id": "hn-010",
+    "text": "Which largest Bay Island is a divers' favourite?",
+    "answer": "Roatán",
+    "accept": [
+      "Roatan"
+    ],
+    "reject": [
+      "Utila"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roat%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "hn-011",
+    "text": "Which small island is known for cheap diving and whale sharks?",
+    "answer": "Utila",
+    "accept": [],
+    "reject": [
+      "Guanaja"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Utila",
+    "checked": true
+  },
+  {
+    "id": "hn-012",
+    "text": "Which lake is the only large natural one?",
+    "answer": "Yojoa",
+    "accept": [
+      "Lake Yojoa"
+    ],
+    "reject": [
+      "Atitlán"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Yojoa",
+    "checked": true
+  },
+  {
+    "id": "hn-013",
+    "text": "Which rainforest reserve is on UNESCO's list?",
+    "answer": "Río Plátano",
+    "accept": [
+      "Rio Platano"
+    ],
+    "reject": [
+      "Pico Bonito"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve",
+    "checked": true
+  },
+  {
+    "id": "hn-014",
+    "text": "Which eastern jungle coast is home to the Miskito?",
+    "answer": "Mosquitia",
+    "accept": [
+      "La Mosquitia",
+      "Mosquito Coast",
+      "Moskitia"
+    ],
+    "reject": [
+      "Olancho"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mosquito_Coast",
+    "checked": true
+  },
+  {
+    "id": "hn-015",
+    "text": "Which first capital city has a very old clock?",
+    "answer": "Comayagua",
+    "accept": [],
+    "reject": [
+      "Gracias"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Comayagua",
+    "checked": true
+  },
+  {
+    "id": "hn-016",
+    "text": "Which is the highest mountain?",
+    "answer": "Celaque",
+    "accept": [
+      "Cerro Las Minas",
+      "Las Minas"
+    ],
+    "reject": [
+      "Pico Bonito"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cerro_Las_Minas",
+    "checked": true
+  },
+  {
+    "id": "hn-017",
+    "text": "Which folded tortilla has beans, cream and cheese?",
+    "answer": "Baleada",
+    "accept": [
+      "Baleadas"
+    ],
+    "reject": [
+      "Pupusa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baleada",
+    "checked": true
+  },
+  {
+    "id": "hn-018",
+    "text": "Which coconut soup is made with a shellfish?",
+    "answer": "Conch soup",
+    "accept": [
+      "Sopa de caracol",
+      "Conch",
+      "Caracol"
+    ],
+    "reject": [
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "checked": true
+  },
+  {
+    "id": "hn-019",
+    "text": "Which grilled mixed plate has beef, beans and plantain?",
+    "answer": "Plato típico",
+    "accept": [
+      "Plato tipico",
+      "Tipico"
+    ],
+    "reject": [
+      "Baleada"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "checked": true
+  },
+  {
+    "id": "hn-020",
+    "text": "Which hot drink is a top export?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Tea",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Honduras",
+    "checked": true
+  },
+  {
+    "id": "hn-021",
+    "text": "Which beer is named \"lifesaver\"?",
+    "answer": "Salva Vida",
+    "accept": [
+      "Salvavida"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "checked": true
+  },
+  {
+    "id": "hn-022",
+    "text": "What currency is used?",
+    "answer": "Lempira",
+    "accept": [
+      "Lempiras",
+      "HNL"
+    ],
+    "reject": [
+      "Peso",
+      "Quetzal"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Honduran_lempira",
+    "checked": true
+  },
+  {
+    "id": "hn-023",
+    "text": "How many stars are on the flag?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "3",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Honduras",
+    "checked": true
+  },
+  {
+    "id": "hn-024",
+    "text": "Which red bird is the national bird?",
+    "answer": "Scarlet macaw",
+    "accept": [
+      "Macaw",
+      "Guara roja",
+      "Guacamaya"
+    ],
+    "reject": [
+      "Quetzal"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Scarlet_macaw",
+    "checked": true
+  },
+  {
+    "id": "hn-025",
+    "text": "What tiny creature rains from the sky in Yoro?",
+    "answer": "Fish",
+    "accept": [
+      "Fishes",
+      "Peces"
+    ],
+    "reject": [
+      "Frogs"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lluvia_de_peces",
+    "checked": true
+  },
+  {
+    "id": "hn-026",
+    "text": "What do people call themselves?",
+    "answer": "Catracho",
+    "accept": [
+      "Catrachos",
+      "Catracha"
+    ],
+    "reject": [
+      "Chapín",
+      "Tico"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Honduras",
+    "checked": true
+  },
+  {
+    "id": "hn-027",
+    "text": "Which kind of flower is the national flower?",
+    "answer": "Orchid",
+    "accept": [
+      "Rhyncholaelia digbyana",
+      "Brassavola",
+      "Orchids"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rhyncholaelia_digbyana",
+    "checked": true
+  },
+  {
+    "id": "hn-028",
+    "text": "Which Afro-Caribbean people celebrate with punta?",
+    "answer": "Garifuna",
+    "accept": [
+      "Garífuna"
+    ],
+    "reject": [
+      "Miskito",
+      "Lenca"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Punta",
+    "checked": true
+  },
+  {
+    "id": "hn-029",
+    "text": "Which 1991 hit by Banda Blanca is about soup?",
+    "answer": "Sopa de caracol",
+    "accept": [
+      "Conch soup"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banda_Blanca",
+    "checked": true
+  },
+  {
+    "id": "hn-030",
+    "text": "Which pottery-making people live in the west?",
+    "answer": "Lenca",
+    "accept": [],
+    "reject": [
+      "Garifuna",
+      "Maya"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lenca",
+    "checked": true
+  },
+  {
+    "id": "hn-031",
+    "text": "Which \"Ugly Betty\" star has Honduran parents?",
+    "answer": "America Ferrera",
+    "accept": [
+      "Ferrera"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/America_Ferrera",
+    "checked": true
+  },
+  {
+    "id": "hn-032",
+    "text": "Which Honduran-born writer is famous for a one-line dinosaur story?",
+    "answer": "Monterroso",
+    "accept": [
+      "Augusto Monterroso"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Augusto_Monterroso",
+    "checked": true
+  },
+  {
+    "id": "hn-033",
+    "text": "Which painter showed little villages with red roofs?",
+    "answer": "Velásquez",
+    "accept": [
+      "Velasquez",
+      "José Antonio Velásquez"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Vel%C3%A1squez",
+    "checked": true
+  },
+  {
+    "id": "hn-034",
+    "text": "Which midfielder played for Tottenham and Wigan?",
+    "answer": "Palacios",
+    "accept": [
+      "Wilson Palacios"
+    ],
+    "reject": [
+      "Figueroa",
+      "Suazo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wilson_Palacios",
+    "checked": true
+  },
+  {
+    "id": "hn-035",
+    "text": "Which defender played over 180 times for Honduras?",
+    "answer": "Figueroa",
+    "accept": [
+      "Maynor Figueroa"
+    ],
+    "reject": [
+      "Palacios"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maynor_Figueroa",
+    "checked": true
+  },
+  {
+    "id": "hn-036",
+    "text": "Which Honduran winger joined Celtic?",
+    "answer": "Izaguirre",
+    "accept": [
+      "Emilio Izaguirre"
+    ],
+    "reject": [
+      "Palacios"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emilio_Izaguirre",
+    "checked": true
+  },
+  {
+    "id": "hn-037",
+    "text": "Which country did Honduras draw with at the 1982 World Cup?",
+    "answer": "Spain",
+    "accept": [
+      "España"
+    ],
+    "reject": [
+      "Brazil"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Honduras_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "hn-038",
+    "text": "Which club has the most league titles?",
+    "answer": "Olimpia",
+    "accept": [
+      "CD Olimpia",
+      "C.D. Olimpia"
+    ],
+    "reject": [
+      "Motagua",
+      "Marathón"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/C.D._Olimpia",
+    "checked": true
+  }
+]

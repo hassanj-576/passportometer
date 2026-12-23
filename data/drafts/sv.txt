@@ -1,0 +1,40 @@
+Which country did El Salvador fight in the 1969 "Football War"?|Honduras||Guatemala|hi e|Football War|Honduras
+Which archbishop was shot while saying Mass in 1980?|Romero|Óscar Romero;Oscar Romero;Saint Romero|Rivera|hi e|Óscar Romero|1980
+Which people founded Cuscatlán?|Pipil|Pipiles;Nahua|Maya;Lenca|hi m|Pipil people|Cu[sz]catl[aá]n
+In which year did the civil war end?|1992||1989;1996|hi m|Salvadoran Civil War|1992
+Which blue dye made the colony rich?|Indigo|Añil|Cochineal|hi h|History of El Salvador|[Ii]ndigo
+What is the capital?|San Salvador||Santa Ana|pl e|San Salvador|capital
+Which Maya village was preserved under volcanic ash?|Joya de Cerén|Joya de Ceren;Cerén;Ceren|Tazumal|pl m|Joya de Cerén|(ash|volcan)
+Which beach is a surfers' favourite, now called Surf City?|El Tunco|Tunco;El Zonte;La Libertad|El Cuco|pl m|Tourism in El Salvador|Tunco
+Which second city has a Gothic cathedral?|Santa Ana||San Miguel|pl m|Santa Ana, El Salvador|[Cc]athedral
+Which volcano was the "lighthouse of the Pacific"?|Izalco||Santa Ana;San Miguel|pl m|Izalco (volcano)|[Ll]ighthouse
+Which crater lake is popular with weekenders?|Coatepeque|Lake Coatepeque;Lago de Coatepeque|Ilopango|pl m|Lake Coatepeque|(crater|caldera)
+Which town is known for its indigo dyeing and cobbles?|Suchitoto||Ataco|pl h|Suchitoto|(cobble|indigo|colonial)
+Which Maya pyramid is in Chalchuapa?|Tazumal||San Andrés|pl h|Tazumal|(Chalchuapa|pyramid)
+Which is the largest volcano?|Santa Ana|Ilamatepec|Izalco|pl h|Santa Ana Volcano|(highest|largest)
+Which river is the longest?|Lempa||Goascorán|pl h|Lempa River|Lempa
+How does El Salvador rank by size on the Central American mainland?|Smallest|The smallest;Last|Largest|pl e|El Salvador|smallest
+Which stuffed corn cake is the national dish?|Pupusa|Pupusas|Arepa;Tamale|fo e|Pupusa|national dish
+Which pickled cabbage goes on top?|Curtido||Pikliz|fo e|Curtido|cabbage
+Which flower bud is a favourite filling?|Loroco||Izote|fo m|Loroco|(flower|bud)
+Which national flower is also eaten with eggs?|Izote|Flor de izote;Yucca|Loroco|fo m|Yucca gigantea|(national flower|El Salvador)
+Which boiled or fried root comes with pork?|Yuca|Yucca;Cassava;Yuca frita|Potato|fo m|Salvadoran cuisine|yuca
+Which sweet orange soda is a childhood taste?|Kolashanpan|Kolachampan;Cola Champan;Kolashampan|Inca Kola|fo m|Kolashanpan|(soda|soft drink|cola)
+Which cheesy pound cake is topped with sesame?|Quesadilla|Quesadilla salvadoreña|Semita|fo h|Salvadoran cuisine|(sesame|quesadilla)
+Which seed drink is ground from morro?|Horchata||Atol|fo h|Horchata|morro
+Which hot drink was the "golden grain" of the economy?|Coffee|Café|Tea|fo e|Coffee production in El Salvador|coffee
+What currency has been used since 2001?|US dollar|Dollar;USD;Dollars;American dollar|Colón;Peso|ev e|Economy of El Salvador|dollar
+Which currency did the dollar replace?|Colón|Colon;Salvadoran colón|Lempira|ev m|Salvadoran colón|2001
+Which cryptocurrency became legal tender in 2021?|Bitcoin|BTC|Ethereum;Dogecoin|ev e|Bitcoin in El Salvador|2021
+Which bird is the national bird?|Torogoz|Motmot;Turquoise-browed motmot;Talapo|Quetzal|ev h|Turquoise-browed motmot|El Salvador
+What does the country's name mean in English?|The Saviour|Saviour;Savior;The Savior|The Saint|ev e|El Salvador|[Ss]avio
+Which town's painter Fernando Llort made it famous for crafts?|La Palma||Ataco|cu m|Fernando Llort|La Palma
+Which revolutionary poet was killed in 1975?|Roque Dalton|Dalton||cu m|Roque Dalton|poet
+Which festival throws burning objects in Nejapa?|Fireballs|Balls of fire;Bolas de fuego;Fire balls;Las bolas de fuego|Stones|cu m|Nejapa|[Ff]ire
+Which writer was called Salarrué?|Salazar Arrué|Salvador Salazar Arrué;Salazar Arrue;Salazar|Dalton|cu h|Salarrué|Salazar
+Which ghostly woman of legend lures men at night?|Siguanaba|La Siguanaba;Ciguanaba|Llorona|cu m|Siguanaba|(woman|spirit)
+Which footballer called "Mágico" dazzled at Cádiz?|Mágico González|González;Gonzalez;Magico Gonzalez;Jorge González;Mágico;Magico||sp e|Mágico González|Cádiz
+Which year did the men last play a World Cup?|1982||1970;1986|sp m|El Salvador national football team|1982
+Which team beat El Salvador 10–1 in 1982?|Hungary||Belgium|sp h|El Salvador national football team|Hungary
+Which water sport put the country on the map?|Surfing|Surf|Diving|sp e|Tourism in El Salvador|[Ss]urf
+Which stadium is the biggest in Central America?|Cuscatlán|Cuscatlan;Estadio Cuscatlán|Azteca|sp m|Estadio Cuscatlán|(largest|Central America)

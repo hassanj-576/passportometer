@@ -1,0 +1,38 @@
+Which country's president is also co-prince of Andorra?|France|French;The French president|Spain;Italy|hi e|Co-princes of Andorra|(President of France|French [Pp]resident)
+Which diocese does the bishop co-prince come from?|Urgell|La Seu d'Urgell;Seu d'Urgell;Bishop of Urgell|Barcelona|hi m|Co-princes of Andorra|Urgell
+Which emperor is said to have founded Andorra?|Charlemagne||Napoleon|hi m|History of Andorra|Charlemagne
+Which Russian adventurer called himself king in 1934?|Boris|Boris Skossyreff;Skossyreff;Boris I|Rasputin|hi h|Boris Skossyreff|1934
+In which year did Andorra adopt its constitution?|1993||1278;1978|hi h|Andorra|1993
+What is the capital?|La Vella|Andorra la Vella;Andorra|Escaldes;Encamp|pl e|Andorra la Vella|capital
+Which mountains is the country in?|Pyrenees|The Pyrenees|Alps|pl e|Andorra|Pyrenees
+Which two countries border it: France and ...?|Spain|España|Italy;Portugal|pl e|Andorra|Spain
+Which is the largest ski area?|Grandvalira|Grand Valira|Pal Arinsal|pl e|Pas de la Casa|Grandvalira
+Which glass-spired spa is one of Europe's biggest?|Caldea||Inúu|pl m|Escaldes-Engordany|([Ss]pa|Caldea)
+Which is the highest mountain?|Coma Pedrosa|Comapedrosa;Pic de Coma Pedrosa||pl h|Coma Pedrosa|highest
+Which UNESCO valley covers a tenth of the country?|Madriu|Madriu-Perafita-Claror;Madriu Valley||pl m|Madriu-Perafita-Claror Valley|(UNESCO|World Heritage|glacial)
+Which highest border village is all shops and slopes?|Pas de la Casa|El Pas de la Casa|Ordino|pl m|Pas de la Casa|(ski|shop|border)
+How many parishes are there?|7|Seven|5;6|pl h|Parishes of Andorra|(seven|7)
+Which sanctuary honours the patron saint?|Meritxell|Our Lady of Meritxell|Montserrat|pl h|Our Lady of Meritxell|(patron|sanctuary)
+Which transport building does the country not have at all?|Airport|An airport|Lake|pl e|Transport in Andorra|airport
+Which potato and cabbage cake is fried with bacon?|Trinxat||Tortilla|fo e|Trinxat|(cabbage|potato)
+Which Christmas stew has a big meatball?|Escudella|Escudella i carn d'olla|Fabada|fo m|Escudella|([Mm]eat|stew)
+Which grilled spring onion is dipped in sauce?|Calçot|Calcot;Calçots;Calcots|Leek|fo m|Calçot|(onion|sauce)
+Which garlic and oil sauce goes with grilled meat?|Allioli|Aioli;Alioli|Mayonnaise|fo m|Aioli|(garlic|allioli)
+Which tomato-rubbed food is eaten with ham?|Bread|Pa amb tomàquet;Pa amb tomaquet;Tomato bread|Potato|fo e|Pa amb tomàquet|(bread|tomato)
+Which burnt sugar custard is for dessert?|Crema|Crema catalana|Flan|fo m|Crema catalana|(custard|burnt|sugar)
+What is the official language?|Catalan|Català;Catala|Spanish;French|ev e|Andorra|Catalan
+What currency is used?|Euro|Euros|Peseta;Franc|ev e|Andorra|[Ee]uro
+What do millions of visitors come to do, tax-free?|Shopping|Shop;Buy things|Gambling|ev e|Tourism in Andorra|(shop|duty|tax)
+What are the flag's colours: blue, yellow and ...?|Red||Green;White|ev e|Flag of Andorra|red
+Which farm animals are on the coat of arms?|Cows|Bulls;Cow;Oxen;Bull;Cattle|Lions|ev h|Coat of arms of Andorra|(cow|bull|cattle)
+Which plant was the main crop, now with a museum?|Tobacco|Tabac|Tea|ev m|Economy of Andorra|tobacco
+What does Andorra not have, so France and Spain defend it?|Army|An army;Military|Navy|ev m|Andorra|(army|military)
+Which September day honours the patron saint?|8|8 September;September 8;8th|11|ev h|Our Lady of Meritxell|8 September
+Which June fires light up the solstice?|Falles|Fallas;Sant Joan;Fire festival;Torches||cu m|Summer solstice fire festivals in the Pyrenees|(Pyrenees|torch|Andorra)
+Which Catalan circle dance is danced in the squares?|Sardana||Flamenco|cu m|Sardana|(circle|Catalan)
+Which song contest did Andorra last enter in 2009?|Eurovision|Eurovision Song Contest|Sanremo|cu m|Andorra in the Eurovision Song Contest|2009
+Which former Barça defender owns FC Andorra?|Gerard Piqué|Piqué;Pique;Gerard Pique|Puyol|sp e|FC Andorra|Piqu
+Which Spanish league has basketball club BC Andorra played in?|Liga ACB|ACB||sp h|BC Andorra|ACB
+Which snow sport World Cup finals came in 2019?|Alpine skiing|Skiing;Alpine;Ski|Snowboarding;Biathlon|sp m|Soldeu|[Ss]ki
+Which player scored to beat Macedonia in 2004?|Bernaus|Marc Bernaus||sp h|Andorra national football team|Bernaus
+Which record holder has played most for the national team?|Ildefons Lima|Lima||sp h|Ildefons Lima|(caps|most)

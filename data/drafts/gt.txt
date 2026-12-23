@@ -1,0 +1,40 @@
+Which ancient people built Tikal?|Maya|Mayan;The Maya;Mayans|Aztec;Inca|hi e|Tikal|Maya
+Which conquistador founded the first Spanish capital?|Alvarado|Pedro de Alvarado|Cortés;Pizarro|hi m|Pedro de Alvarado|Guatemala
+Which fruit company was powerful here in the 1900s?|United Fruit|United Fruit Company;UFCO;Chiquita|Dole|hi m|United Fruit Company|Guatemala
+Which president was overthrown in the 1954 coup?|Árbenz|Arbenz;Jacobo Árbenz;Jacobo Arbenz|Arévalo|hi h|Jacobo Árbenz|1954
+Which bird is on the flag?|Quetzal|Resplendent quetzal|Macaw;Parrot|ev e|Flag of Guatemala|quetzal
+What currency is used?|Quetzal|Quetzales;GTQ|Peso;Dollar|ev e|Guatemalan quetzal|currency
+What is the capital?|Guatemala City|Guate;Ciudad de Guatemala;Guatemala|Antigua|pl e|Guatemala City|capital
+Which cobbled colonial town was once the capital?|Antigua|Antigua Guatemala|Flores|pl e|Antigua Guatemala|capital
+Which lake is ringed by volcanoes and Maya villages?|Atitlán|Atitlan;Lake Atitlán;Lake Atitlan|Izabal|pl e|Lake Atitlán|volcano
+Which volcano near Antigua erupts almost every hour?|Fuego|Volcán de Fuego;Volcan de Fuego|Agua;Pacaya|pl m|Volcán de Fuego|(active|erupt)
+Which is the highest volcano in Central America?|Tajumulco||Acatenango;Fuego|pl h|Volcán Tajumulco|highest
+Which turquoise stepped pools sit over a river?|Semuc Champey|Semuc||pl m|Semuc Champey|(pool|limestone)
+Which highland town has a huge Thursday and Sunday market?|Chichi|Chichicastenango|Sololá|pl h|Chichicastenango|market
+Which island town is the base for Tikal?|Flores||Livingston|pl m|Flores, El Petén|island
+Which city do locals call Xela?|Quetzaltenango|Quezaltenango|Cobán|pl m|Quetzaltenango|Xela
+Which Garifuna town is reached only by boat?|Livingston||Puerto Barrios|pl h|Livingston, Guatemala|(boat|Gar[ií]funa)
+Which huge northern jungle region holds Tikal?|Petén|Peten;El Petén|Izabal|pl m|Petén Department|(Tikal|north)
+Which thick spicy meat stew is a national dish?|Pepián|Pepian|Kak'ik|fo e|Guatemalan cuisine|(stew|sauce)
+Which turkey soup comes from Cobán?|Kak'ik|Kakik;Kak ik|Pepián|fo h|Guatemalan cuisine|turkey
+Which cold salad of many vegetables is for All Saints' Day?|Fiambre||Ceviche|fo m|Fiambre|(salad|Saints)
+Which hard black drink bean is a top export?|Coffee|Café|Cacao|fo e|Coffee production in Guatemala|coffee
+Which green spice pod is a big export?|Cardamom|Cardamomo|Cinnamon|fo m|Cardamom|Guatemala
+Which aged rum brand has a 23-year blend?|Zacapa|Ron Zacapa|Botran|fo m|Ron Zacapa Centenario|rum
+Which fried chicken chain began here in 1971?|Pollo Campero|Campero|KFC|fo e|Pollo Campero|1971
+Which warm corn drink is sold on street corners?|Atol|Atole;Atol de elote|Horchata|fo m|Atole|(corn|maize)
+Which writer won the 1967 Nobel Prize?|Asturias|Miguel Ángel Asturias;Miguel Angel Asturias|Menchú|cu h|Miguel Ángel Asturias|1967
+Which Maya woman won the 1992 Nobel Peace Prize?|Menchú|Rigoberta Menchú;Menchu;Rigoberta Menchu|Asturias|pe e|Rigoberta Menchú|1992
+What is the Maya book of creation?|Popol Vuh|Popol Wuj;Popol Vuj|Dresden Codex|cu m|Popol Vuh|(creation|K.iche)
+What woven Maya blouse shows a woman's village?|Huipil|Güipil;Huipiles|Poncho|cu m|Huipil|(blouse|garment|Maya)
+Which singer had a hit with "Historia de Taxi"?|Ricardo Arjona|Arjona|Gaby Moreno|cu e|Ricardo Arjona|Taxi
+Which wooden keyed instrument is the national one?|Marimba||Xylophone|cu m|Marimba|Guatemala
+Which giant objects fly in Sumpango in November?|Kites|Kite;Barriletes;Giant kites|Balloons|cu e|Sumpango|kite
+What are laid on Antigua's streets at Easter?|Carpets|Carpet;Sawdust carpets;Alfombras|Flowers|cu m|Holy Week in Guatemala|carpet
+Which smoking folk saint is also called San Simón?|Maximón|Maximon||cu h|Maximón|(smok|cigar|Sim[oó]n)
+What are the colourful old US school buses called?|Chicken buses|Chicken bus;Camionetas;Camioneta|Tuk-tuks|ev e|Chicken bus|bus
+Which tiny dolls take away children's troubles?|Worry dolls|Worry doll;Muñecas quitapenas;Trouble dolls||ev e|Worry doll|Guatemala
+Which tree is the national tree, sacred to the Maya?|Ceiba|Kapok|Mahogany;Pine|ev h|Ceiba|(national|Guatemala)
+Which walker won the first Olympic medal in 2012?|Barrondo|Erick Barrondo||sp m|Erick Barrondo|2012
+Which striker called "El Pescadito" scored for LA Galaxy?|Carlos Ruiz|Ruiz;El Pescadito||sp m|Carlos Ruiz (Guatemalan footballer)|(Galaxy|Pescadito)
+Which shooter won the first gold in Paris 2024?|Ruano|Adriana Ruano;Adriana Ruano Oliva|Barrondo|sp h|Adriana Ruano|2024

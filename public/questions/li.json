@@ -1,0 +1,645 @@
+[
+  {
+    "id": "li-001",
+    "text": "Which family rules the principality?",
+    "answer": "Liechtenstein",
+    "accept": [
+      "House of Liechtenstein"
+    ],
+    "reject": [
+      "Grimaldi",
+      "Habsburg"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/House_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-002",
+    "text": "In which year did it become a principality of the Empire?",
+    "answer": "1719",
+    "accept": [],
+    "reject": [
+      "1806",
+      "1866"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-003",
+    "text": "In which year could women first vote nationally?",
+    "answer": "1984",
+    "accept": [],
+    "reject": [
+      "1971",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-004",
+    "text": "How many of the 80 soldiers came home from the last war?",
+    "answer": "81",
+    "accept": [
+      "Eighty-one",
+      "81 men"
+    ],
+    "reject": [
+      "80",
+      "79"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Military_history_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-005",
+    "text": "In which year was the army abolished?",
+    "answer": "1868",
+    "accept": [],
+    "reject": [
+      "1918",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Military_history_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-006",
+    "text": "What is the capital?",
+    "answer": "Vaduz",
+    "accept": [],
+    "reject": [
+      "Schaan",
+      "Balzers"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vaduz",
+    "checked": true
+  },
+  {
+    "id": "li-007",
+    "text": "Which two countries surround it: Austria and ...?",
+    "answer": "Switzerland",
+    "accept": [],
+    "reject": [
+      "Germany",
+      "Italy"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-008",
+    "text": "Which river is the western border?",
+    "answer": "Rhine",
+    "accept": [
+      "The Rhine",
+      "Rhein"
+    ],
+    "reject": [
+      "Danube",
+      "Inn"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-009",
+    "text": "Which is the largest town?",
+    "answer": "Schaan",
+    "accept": [],
+    "reject": [
+      "Vaduz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Schaan",
+    "checked": true
+  },
+  {
+    "id": "li-010",
+    "text": "Which ski resort is high in the mountains?",
+    "answer": "Malbun",
+    "accept": [],
+    "reject": [
+      "Davos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malbun",
+    "checked": true
+  },
+  {
+    "id": "li-011",
+    "text": "Which castle does the prince live in?",
+    "answer": "Vaduz",
+    "accept": [
+      "Vaduz Castle",
+      "Schloss Vaduz"
+    ],
+    "reject": [
+      "Gutenberg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vaduz_Castle",
+    "checked": true
+  },
+  {
+    "id": "li-012",
+    "text": "Which castle stands on a hill in Balzers?",
+    "answer": "Gutenberg",
+    "accept": [
+      "Gutenberg Castle",
+      "Burg Gutenberg"
+    ],
+    "reject": [
+      "Vaduz"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gutenberg_Castle",
+    "checked": true
+  },
+  {
+    "id": "li-013",
+    "text": "Which is the highest mountain?",
+    "answer": "Grauspitz",
+    "accept": [
+      "Vorder Grauspitz"
+    ],
+    "reject": [
+      "Naafkopf"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Grauspitz",
+    "checked": true
+  },
+  {
+    "id": "li-014",
+    "text": "How many municipalities are there?",
+    "answer": "11",
+    "accept": [
+      "Eleven"
+    ],
+    "reject": [
+      "7",
+      "9"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Municipalities_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-015",
+    "text": "How many borders must you cross to reach the sea?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "3"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Landlocked_country",
+    "checked": true
+  },
+  {
+    "id": "li-016",
+    "text": "Which cheesy small dumplings come with apple sauce?",
+    "answer": "Käsknöpfle",
+    "accept": [
+      "Kasknopfle",
+      "Käsknöpfli",
+      "Kasespatzle",
+      "Käsespätzle",
+      "Kaesknoepfle"
+    ],
+    "reject": [
+      "Rösti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "checked": true
+  },
+  {
+    "id": "li-017",
+    "text": "Which cornmeal dish is a farmer's breakfast?",
+    "answer": "Ribel",
+    "accept": [
+      "Rebel",
+      "Polenta",
+      "Rheintaler Ribel"
+    ],
+    "reject": [
+      "Porridge"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "checked": true
+  },
+  {
+    "id": "li-018",
+    "text": "Which breaded meat is on every menu?",
+    "answer": "Schnitzel",
+    "accept": [
+      "Wiener schnitzel"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "checked": true
+  },
+  {
+    "id": "li-019",
+    "text": "Which cheese is melted in a pot to share?",
+    "answer": "Fondue",
+    "accept": [
+      "Cheese fondue"
+    ],
+    "reject": [
+      "Raclette"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fondue",
+    "checked": true
+  },
+  {
+    "id": "li-020",
+    "text": "Which fried potato pancake came from the Swiss neighbour?",
+    "answer": "Rösti",
+    "accept": [
+      "Rosti",
+      "Roesti"
+    ],
+    "reject": [
+      "Schnitzel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/R%C3%B6sti",
+    "checked": true
+  },
+  {
+    "id": "li-021",
+    "text": "Which red grape does the prince grow?",
+    "answer": "Pinot noir",
+    "accept": [
+      "Pinot",
+      "Blauburgunder"
+    ],
+    "reject": [
+      "Merlot"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_wine",
+    "checked": true
+  },
+  {
+    "id": "li-022",
+    "text": "Which finger-shaped potato noodles are eaten in the region?",
+    "answer": "Schupfnudeln",
+    "accept": [
+      "Schupfnudla",
+      "Schupfnudel"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Schupfnudel",
+    "checked": true
+  },
+  {
+    "id": "li-023",
+    "text": "What is the official language?",
+    "answer": "German",
+    "accept": [
+      "Deutsch"
+    ],
+    "reject": [
+      "French",
+      "Italian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-024",
+    "text": "What currency is used?",
+    "answer": "Swiss franc",
+    "accept": [
+      "Franc",
+      "Francs",
+      "Swiss francs",
+      "CHF"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-025",
+    "text": "What sits on the flag's blue half?",
+    "answer": "Crown",
+    "accept": [
+      "A crown",
+      "Gold crown"
+    ],
+    "reject": [
+      "Star",
+      "Cross"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-026",
+    "text": "Which country turned up in 1936 with the same flag?",
+    "answer": "Haiti",
+    "accept": [
+      "Haïti"
+    ],
+    "reject": [
+      "Monaco"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-027",
+    "text": "Which red tool maker is the biggest employer?",
+    "answer": "Hilti",
+    "accept": [],
+    "reject": [
+      "Bosch",
+      "Makita"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hilti",
+    "checked": true
+  },
+  {
+    "id": "li-028",
+    "text": "Which dental company makes false teeth for the world?",
+    "answer": "Ivoclar",
+    "accept": [
+      "Ivoclar Vivadent"
+    ],
+    "reject": [
+      "Colgate"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ivoclar",
+    "checked": true
+  },
+  {
+    "id": "li-029",
+    "text": "Which country's anthem has the same tune?",
+    "answer": "United Kingdom",
+    "accept": [
+      "UK",
+      "Britain",
+      "England",
+      "Great Britain",
+      "God Save the King",
+      "God Save the Queen"
+    ],
+    "reject": [
+      "Germany",
+      "Austria"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oben_am_jungen_Rhein",
+    "checked": true
+  },
+  {
+    "id": "li-030",
+    "text": "On which August day is the national holiday?",
+    "answer": "15",
+    "accept": [
+      "15 August",
+      "August 15",
+      "15th"
+    ],
+    "reject": [
+      "1"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-031",
+    "text": "Which collectors' items made the postal museum famous?",
+    "answer": "Stamps",
+    "accept": [
+      "Stamp",
+      "Postage stamps"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-032",
+    "text": "Which black cube in the capital is full of modern art?",
+    "answer": "Kunstmuseum",
+    "accept": [
+      "Kunstmuseum Liechtenstein",
+      "Art museum"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kunstmuseum_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-033",
+    "text": "Which composer born in Vaduz wrote organ sonatas?",
+    "answer": "Rheinberger",
+    "accept": [
+      "Josef Rheinberger"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Josef_Rheinberger",
+    "checked": true
+  },
+  {
+    "id": "li-034",
+    "text": "Which rented-out item was offered on Airbnb in 2011?",
+    "answer": "Country",
+    "accept": [
+      "The country",
+      "The whole country",
+      "Whole country"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-035",
+    "text": "What is lit on the mountains the Sunday after Carnival?",
+    "answer": "Bonfires",
+    "accept": [
+      "Bonfire",
+      "Funken",
+      "Fire",
+      "Funkensonntag",
+      "Fires"
+    ],
+    "reject": [
+      "Candles"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bonfire",
+    "checked": true
+  },
+  {
+    "id": "li-036",
+    "text": "Which family won most of the ski medals?",
+    "answer": "Wenzel",
+    "accept": [
+      "Wenzels"
+    ],
+    "reject": [
+      "Frommelt"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hanni_Wenzel",
+    "checked": true
+  },
+  {
+    "id": "li-037",
+    "text": "Which skier won two golds in Lake Placid 1980?",
+    "answer": "Hanni Wenzel",
+    "accept": [
+      "Wenzel"
+    ],
+    "reject": [
+      "Tina Weirather"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanni_Wenzel",
+    "checked": true
+  },
+  {
+    "id": "li-038",
+    "text": "Which skier won bronze in 2018, like mum before?",
+    "answer": "Tina Weirather",
+    "accept": [
+      "Weirather"
+    ],
+    "reject": [
+      "Hanni Wenzel"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tina_Weirather",
+    "checked": true
+  },
+  {
+    "id": "li-039",
+    "text": "Which club plays in the Swiss league from the capital?",
+    "answer": "FC Vaduz",
+    "accept": [
+      "Vaduz"
+    ],
+    "reject": [
+      "Balzers"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/FC_Vaduz",
+    "checked": true
+  },
+  {
+    "id": "li-040",
+    "text": "Which striker is the record scorer for the national team?",
+    "answer": "Mario Frick",
+    "accept": [
+      "Frick"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "li-041",
+    "text": "Which neighbour do all clubs play their league in?",
+    "answer": "Switzerland",
+    "accept": [],
+    "reject": [
+      "Austria"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Liechtenstein",
+    "checked": true
+  },
+  {
+    "id": "li-042",
+    "text": "Which team did Liechtenstein draw 2–2 with in 2004?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "Italy"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liechtenstein_national_football_team",
+    "checked": true
+  }
+]

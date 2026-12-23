@@ -1,0 +1,618 @@
+[
+  {
+    "id": "gy-001",
+    "text": "Which country did many sugar workers come from after 1838?",
+    "answer": "India",
+    "accept": [],
+    "reject": [
+      "China",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indo-Guyanese",
+    "checked": true
+  },
+  {
+    "id": "gy-002",
+    "text": "In which year did Guyana become independent?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [
+      "1962",
+      "1970"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-003",
+    "text": "Which 1763 slave revolt leader is a national hero?",
+    "answer": "Cuffy",
+    "accept": [
+      "Kofi",
+      "Coffy"
+    ],
+    "reject": [
+      "Quamina"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Berbice_Rebellion",
+    "checked": true
+  },
+  {
+    "id": "gy-004",
+    "text": "Which leader led the country from 1964 to 1985?",
+    "answer": "Burnham",
+    "accept": [
+      "Forbes Burnham"
+    ],
+    "reject": [
+      "Jagan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Forbes_Burnham",
+    "checked": true
+  },
+  {
+    "id": "gy-005",
+    "text": "Which dentist and his American wife both became president?",
+    "answer": "Jagan",
+    "accept": [
+      "Cheddi Jagan",
+      "Janet Jagan",
+      "The Jagans"
+    ],
+    "reject": [
+      "Burnham"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cheddi_Jagan",
+    "checked": true
+  },
+  {
+    "id": "gy-006",
+    "text": "Which European power ruled before the British?",
+    "answer": "Netherlands",
+    "accept": [
+      "Dutch",
+      "Holland",
+      "The Netherlands",
+      "The Dutch"
+    ],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dutch_colonisation_of_the_Guianas",
+    "checked": true
+  },
+  {
+    "id": "gy-007",
+    "text": "Which other name did the colony have before independence?",
+    "answer": "British Guiana",
+    "accept": [],
+    "reject": [
+      "British Honduras"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/British_Guiana",
+    "checked": true
+  },
+  {
+    "id": "gy-008",
+    "text": "What is the capital?",
+    "answer": "Georgetown",
+    "accept": [],
+    "reject": [
+      "Linden",
+      "Paramaribo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Georgetown%2C_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-009",
+    "text": "Which huge single-drop waterfall is the pride of the country?",
+    "answer": "Kaieteur",
+    "accept": [
+      "Kaieteur Falls"
+    ],
+    "reject": [
+      "Angel Falls"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+    "checked": true
+  },
+  {
+    "id": "gy-010",
+    "text": "Which is the longest river?",
+    "answer": "Essequibo",
+    "accept": [
+      "The Essequibo"
+    ],
+    "reject": [
+      "Demerara",
+      "Berbice"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Essequibo_River",
+    "checked": true
+  },
+  {
+    "id": "gy-011",
+    "text": "Which river gives its name to brown sugar?",
+    "answer": "Demerara",
+    "accept": [],
+    "reject": [
+      "Essequibo",
+      "Berbice"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brown_sugar",
+    "checked": true
+  },
+  {
+    "id": "gy-012",
+    "text": "Which tall wooden building is a cathedral?",
+    "answer": "St George's",
+    "accept": [
+      "St. George's Cathedral",
+      "St Georges",
+      "St George's Cathedral",
+      "St. George's"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._George's_Cathedral%2C_Georgetown",
+    "checked": true
+  },
+  {
+    "id": "gy-013",
+    "text": "Which flat-topped mountain is shared by three countries?",
+    "answer": "Roraima",
+    "accept": [
+      "Mount Roraima"
+    ],
+    "reject": [
+      "Kaieteur"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Roraima",
+    "checked": true
+  },
+  {
+    "id": "gy-014",
+    "text": "Which savannah is known for ranches and rodeos?",
+    "answer": "Rupununi",
+    "accept": [
+      "The Rupununi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rupununi",
+    "checked": true
+  },
+  {
+    "id": "gy-015",
+    "text": "Which rainforest reserve has a canopy walkway?",
+    "answer": "Iwokrama",
+    "accept": [],
+    "reject": [
+      "Kanuku"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iwokrama_Forest",
+    "checked": true
+  },
+  {
+    "id": "gy-016",
+    "text": "Which northern beach do sea turtles nest on?",
+    "answer": "Shell Beach",
+    "accept": [],
+    "reject": [
+      "63 Beach"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shell_Beach%2C_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-017",
+    "text": "Which town grew up around bauxite mining?",
+    "answer": "Linden",
+    "accept": [],
+    "reject": [
+      "Bartica"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Linden%2C_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-018",
+    "text": "Which market has a tall iron clock tower?",
+    "answer": "Stabroek",
+    "accept": [
+      "Stabroek Market"
+    ],
+    "reject": [
+      "Bourda"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stabroek_Market",
+    "checked": true
+  },
+  {
+    "id": "gy-019",
+    "text": "Which meat stew with cassareep is for Christmas?",
+    "answer": "Pepperpot",
+    "accept": [],
+    "reject": [
+      "Cook-up"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guyanese_pepperpot",
+    "checked": true
+  },
+  {
+    "id": "gy-020",
+    "text": "Which one-pot rice dish is for New Year's Eve?",
+    "answer": "Cook-up rice",
+    "accept": [
+      "Cook up",
+      "Cook-up",
+      "Cook up rice",
+      "Cookup rice",
+      "Cookup"
+    ],
+    "reject": [
+      "Pepperpot"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-021",
+    "text": "Which dark cassava syrup is the secret of the stew?",
+    "answer": "Cassareep",
+    "accept": [
+      "Casareep"
+    ],
+    "reject": [
+      "Molasses"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cassareep",
+    "checked": true
+  },
+  {
+    "id": "gy-022",
+    "text": "Which rum brand has 12 and 15 year old bottles?",
+    "answer": "El Dorado",
+    "accept": [
+      "Eldorado"
+    ],
+    "reject": [
+      "Appleton"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Demerara_Distillers",
+    "checked": true
+  },
+  {
+    "id": "gy-023",
+    "text": "Which flaky curry bread is clapped by hand?",
+    "answer": "Roti",
+    "accept": [
+      "Oil roti",
+      "Paratha"
+    ],
+    "reject": [
+      "Naan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roti",
+    "checked": true
+  },
+  {
+    "id": "gy-024",
+    "text": "Which coconut stew has root vegetables and dumplings?",
+    "answer": "Metemgee",
+    "accept": [
+      "Metem",
+      "Metagee"
+    ],
+    "reject": [
+      "Pepperpot"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-025",
+    "text": "Which black liquid was found offshore in 2015?",
+    "answer": "Oil",
+    "accept": [
+      "Crude oil",
+      "Petroleum"
+    ],
+    "reject": [
+      "Tar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-026",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Spanish",
+      "Dutch"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-027",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Guyanese dollar",
+      "Guyana dollar",
+      "GYD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guyanese_dollar",
+    "checked": true
+  },
+  {
+    "id": "gy-028",
+    "text": "The flag is called the Golden ... what?",
+    "answer": "Arrowhead",
+    "accept": [
+      "Golden Arrowhead",
+      "Arrow head",
+      "The Golden Arrowhead"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Guyana",
+    "checked": true
+  },
+  {
+    "id": "gy-029",
+    "text": "Which smelly crested bird is the national bird?",
+    "answer": "Hoatzin",
+    "accept": [
+      "Canje pheasant"
+    ],
+    "reject": [
+      "Toucan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hoatzin",
+    "checked": true
+  },
+  {
+    "id": "gy-030",
+    "text": "Which giant floating leaf is the national flower?",
+    "answer": "Water lily",
+    "accept": [
+      "Victoria amazonica",
+      "Victoria Regia",
+      "Waterlily",
+      "Lily",
+      "Victoria lily"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria_amazonica",
+    "checked": true
+  },
+  {
+    "id": "gy-031",
+    "text": "Which big February party is for Republic Day?",
+    "answer": "Mashramani",
+    "accept": [
+      "Mash"
+    ],
+    "reject": [
+      "Diwali"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mashramani",
+    "checked": true
+  },
+  {
+    "id": "gy-032",
+    "text": "Which colourful powder festival is called Phagwah here?",
+    "answer": "Holi",
+    "accept": [
+      "Phagwah"
+    ],
+    "reject": [
+      "Diwali"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Holi",
+    "checked": true
+  },
+  {
+    "id": "gy-033",
+    "text": "Which singer of \"Electric Avenue\" was born here?",
+    "answer": "Eddy Grant",
+    "accept": [
+      "Grant"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eddy_Grant",
+    "checked": true
+  },
+  {
+    "id": "gy-034",
+    "text": "Which \"Black Panther\" star was born in Georgetown?",
+    "answer": "Letitia Wright",
+    "accept": [
+      "Wright"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Letitia_Wright",
+    "checked": true
+  },
+  {
+    "id": "gy-035",
+    "text": "Which writer of \"To Sir, With Love\" was Guyanese?",
+    "answer": "Braithwaite",
+    "accept": [
+      "E. R. Braithwaite",
+      "ER Braithwaite"
+    ],
+    "reject": [
+      "Carter"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/E._R._Braithwaite",
+    "checked": true
+  },
+  {
+    "id": "gy-036",
+    "text": "Which poet wrote \"Poems of Resistance\"?",
+    "answer": "Martin Carter",
+    "accept": [
+      "Carter"
+    ],
+    "reject": [
+      "Harris"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Martin_Carter",
+    "checked": true
+  },
+  {
+    "id": "gy-037",
+    "text": "Which captain led the West Indies to two World Cups?",
+    "answer": "Clive Lloyd",
+    "accept": [
+      "Lloyd"
+    ],
+    "reject": [
+      "Kanhai"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Clive_Lloyd",
+    "checked": true
+  },
+  {
+    "id": "gy-038",
+    "text": "Which left-hander crabbed his way to 11,000 Test runs?",
+    "answer": "Chanderpaul",
+    "accept": [
+      "Shivnarine Chanderpaul"
+    ],
+    "reject": [
+      "Hooper"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shivnarine_Chanderpaul",
+    "checked": true
+  },
+  {
+    "id": "gy-039",
+    "text": "Which spinner was the first to 300 Test wickets?",
+    "answer": "Lance Gibbs",
+    "accept": [
+      "Gibbs"
+    ],
+    "reject": [
+      "Bishoo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lance_Gibbs",
+    "checked": true
+  },
+  {
+    "id": "gy-040",
+    "text": "Which T20 league team do fans cheer?",
+    "answer": "Amazon Warriors",
+    "accept": [
+      "Guyana Amazon Warriors",
+      "Warriors"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guyana_Amazon_Warriors",
+    "checked": true
+  },
+  {
+    "id": "gy-041",
+    "text": "Which boxer won Guyana's only Olympic medal in 1980?",
+    "answer": "Michael Anthony",
+    "accept": [
+      "Michael Parris",
+      "Parris",
+      "Anthony"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Michael_Anthony_(boxer)",
+    "checked": true
+  }
+]

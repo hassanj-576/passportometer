@@ -1,0 +1,611 @@
+[
+  {
+    "id": "sv-001",
+    "text": "Which country did El Salvador fight in the 1969 \"Football War\"?",
+    "answer": "Honduras",
+    "accept": [],
+    "reject": [
+      "Guatemala"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_War",
+    "checked": true
+  },
+  {
+    "id": "sv-002",
+    "text": "Which archbishop was shot while saying Mass in 1980?",
+    "answer": "Romero",
+    "accept": [
+      "Óscar Romero",
+      "Oscar Romero",
+      "Saint Romero"
+    ],
+    "reject": [
+      "Rivera"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C3%93scar_Romero",
+    "checked": true
+  },
+  {
+    "id": "sv-003",
+    "text": "Which people founded Cuscatlán?",
+    "answer": "Pipil",
+    "accept": [
+      "Pipiles",
+      "Nahua"
+    ],
+    "reject": [
+      "Maya",
+      "Lenca"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pipil_people",
+    "checked": true
+  },
+  {
+    "id": "sv-004",
+    "text": "In which year did the civil war end?",
+    "answer": "1992",
+    "accept": [],
+    "reject": [
+      "1989",
+      "1996"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salvadoran_Civil_War",
+    "checked": true
+  },
+  {
+    "id": "sv-005",
+    "text": "Which blue dye made the colony rich?",
+    "answer": "Indigo",
+    "accept": [
+      "Añil"
+    ],
+    "reject": [
+      "Cochineal"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/History_of_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-006",
+    "text": "What is the capital?",
+    "answer": "San Salvador",
+    "accept": [],
+    "reject": [
+      "Santa Ana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-007",
+    "text": "Which Maya village was preserved under volcanic ash?",
+    "answer": "Joya de Cerén",
+    "accept": [
+      "Joya de Ceren",
+      "Cerén",
+      "Ceren"
+    ],
+    "reject": [
+      "Tazumal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joya_de_Cer%C3%A9n",
+    "checked": true
+  },
+  {
+    "id": "sv-008",
+    "text": "Which beach is a surfers' favourite, now called Surf City?",
+    "answer": "El Tunco",
+    "accept": [
+      "Tunco",
+      "El Zonte",
+      "La Libertad"
+    ],
+    "reject": [
+      "El Cuco"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tourism_in_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-009",
+    "text": "Which second city has a Gothic cathedral?",
+    "answer": "Santa Ana",
+    "accept": [],
+    "reject": [
+      "San Miguel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Santa_Ana%2C_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-010",
+    "text": "Which volcano was the \"lighthouse of the Pacific\"?",
+    "answer": "Izalco",
+    "accept": [],
+    "reject": [
+      "Santa Ana",
+      "San Miguel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Izalco_(volcano)",
+    "checked": true
+  },
+  {
+    "id": "sv-011",
+    "text": "Which crater lake is popular with weekenders?",
+    "answer": "Coatepeque",
+    "accept": [
+      "Lake Coatepeque",
+      "Lago de Coatepeque"
+    ],
+    "reject": [
+      "Ilopango"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coatepeque_Caldera",
+    "checked": true
+  },
+  {
+    "id": "sv-012",
+    "text": "Which town is known for its indigo dyeing and cobbles?",
+    "answer": "Suchitoto",
+    "accept": [],
+    "reject": [
+      "Ataco"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Suchitoto",
+    "checked": true
+  },
+  {
+    "id": "sv-013",
+    "text": "Which Maya pyramid is in Chalchuapa?",
+    "answer": "Tazumal",
+    "accept": [],
+    "reject": [
+      "San Andrés"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tazumal",
+    "checked": true
+  },
+  {
+    "id": "sv-014",
+    "text": "Which is the largest volcano?",
+    "answer": "Santa Ana",
+    "accept": [
+      "Ilamatepec"
+    ],
+    "reject": [
+      "Izalco"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Santa_Ana_Volcano",
+    "checked": true
+  },
+  {
+    "id": "sv-015",
+    "text": "Which river is the longest?",
+    "answer": "Lempa",
+    "accept": [],
+    "reject": [
+      "Goascorán"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lempa_River",
+    "checked": true
+  },
+  {
+    "id": "sv-016",
+    "text": "How does El Salvador rank by size on the Central American mainland?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest",
+      "Last"
+    ],
+    "reject": [
+      "Largest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-017",
+    "text": "Which stuffed corn cake is the national dish?",
+    "answer": "Pupusa",
+    "accept": [
+      "Pupusas"
+    ],
+    "reject": [
+      "Arepa",
+      "Tamale"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pupusa",
+    "checked": true
+  },
+  {
+    "id": "sv-018",
+    "text": "Which pickled cabbage goes on top?",
+    "answer": "Curtido",
+    "accept": [],
+    "reject": [
+      "Pikliz"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Curtido",
+    "checked": true
+  },
+  {
+    "id": "sv-019",
+    "text": "Which flower bud is a favourite filling?",
+    "answer": "Loroco",
+    "accept": [],
+    "reject": [
+      "Izote"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Echites_panduratus",
+    "checked": true
+  },
+  {
+    "id": "sv-020",
+    "text": "Which national flower is also eaten with eggs?",
+    "answer": "Izote",
+    "accept": [
+      "Flor de izote",
+      "Yucca"
+    ],
+    "reject": [
+      "Loroco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yucca_gigantea",
+    "checked": true
+  },
+  {
+    "id": "sv-021",
+    "text": "Which boiled or fried root comes with pork?",
+    "answer": "Yuca",
+    "accept": [
+      "Yucca",
+      "Cassava",
+      "Yuca frita"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sv-022",
+    "text": "Which sweet orange soda is a childhood taste?",
+    "answer": "Kolashanpan",
+    "accept": [
+      "Kolachampan",
+      "Cola Champan",
+      "Kolashampan"
+    ],
+    "reject": [
+      "Inca Kola"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kolashanpan",
+    "checked": true
+  },
+  {
+    "id": "sv-023",
+    "text": "Which cheesy pound cake is topped with sesame?",
+    "answer": "Quesadilla",
+    "accept": [
+      "Quesadilla salvadoreña"
+    ],
+    "reject": [
+      "Semita"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sv-024",
+    "text": "Which seed drink is ground from morro?",
+    "answer": "Horchata",
+    "accept": [],
+    "reject": [
+      "Atol"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Horchata",
+    "checked": true
+  },
+  {
+    "id": "sv-025",
+    "text": "Which hot drink was the \"golden grain\" of the economy?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-026",
+    "text": "What currency has been used since 2001?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "Dollars",
+      "American dollar"
+    ],
+    "reject": [
+      "Colón",
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-027",
+    "text": "Which currency did the dollar replace?",
+    "answer": "Colón",
+    "accept": [
+      "Colon",
+      "Salvadoran colón"
+    ],
+    "reject": [
+      "Lempira"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salvadoran_col%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "sv-028",
+    "text": "Which cryptocurrency became legal tender in 2021?",
+    "answer": "Bitcoin",
+    "accept": [
+      "BTC"
+    ],
+    "reject": [
+      "Ethereum",
+      "Dogecoin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-029",
+    "text": "Which bird is the national bird?",
+    "answer": "Torogoz",
+    "accept": [
+      "Motmot",
+      "Turquoise-browed motmot",
+      "Talapo"
+    ],
+    "reject": [
+      "Quetzal"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Turquoise-browed_motmot",
+    "checked": true
+  },
+  {
+    "id": "sv-030",
+    "text": "What does the country's name mean in English?",
+    "answer": "The Saviour",
+    "accept": [
+      "Saviour",
+      "Savior",
+      "The Savior"
+    ],
+    "reject": [
+      "The Saint"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-031",
+    "text": "Which town's painter Fernando Llort made it famous for crafts?",
+    "answer": "La Palma",
+    "accept": [],
+    "reject": [
+      "Ataco"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Llort",
+    "checked": true
+  },
+  {
+    "id": "sv-032",
+    "text": "Which revolutionary poet was killed in 1975?",
+    "answer": "Roque Dalton",
+    "accept": [
+      "Dalton"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roque_Dalton",
+    "checked": true
+  },
+  {
+    "id": "sv-033",
+    "text": "Which festival throws burning objects in Nejapa?",
+    "answer": "Fireballs",
+    "accept": [
+      "Balls of fire",
+      "Bolas de fuego",
+      "Fire balls",
+      "Las bolas de fuego"
+    ],
+    "reject": [
+      "Stones"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nejapa",
+    "checked": true
+  },
+  {
+    "id": "sv-034",
+    "text": "Which writer was called Salarrué?",
+    "answer": "Salazar Arrué",
+    "accept": [
+      "Salvador Salazar Arrué",
+      "Salazar Arrue",
+      "Salazar"
+    ],
+    "reject": [
+      "Dalton"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salarru%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "sv-035",
+    "text": "Which ghostly woman of legend lures men at night?",
+    "answer": "Siguanaba",
+    "accept": [
+      "La Siguanaba",
+      "Ciguanaba"
+    ],
+    "reject": [
+      "Llorona"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sihuanaba",
+    "checked": true
+  },
+  {
+    "id": "sv-036",
+    "text": "Which footballer called \"Mágico\" dazzled at Cádiz?",
+    "answer": "Mágico González",
+    "accept": [
+      "González",
+      "Gonzalez",
+      "Magico Gonzalez",
+      "Jorge González",
+      "Mágico",
+      "Magico"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A1gico_Gonz%C3%A1lez",
+    "checked": true
+  },
+  {
+    "id": "sv-037",
+    "text": "Which year did the men last play a World Cup?",
+    "answer": "1982",
+    "accept": [],
+    "reject": [
+      "1970",
+      "1986"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_Salvador_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sv-038",
+    "text": "Which team beat El Salvador 10–1 in 1982?",
+    "answer": "Hungary",
+    "accept": [],
+    "reject": [
+      "Belgium"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_Salvador_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sv-039",
+    "text": "Which water sport put the country on the map?",
+    "answer": "Surfing",
+    "accept": [
+      "Surf"
+    ],
+    "reject": [
+      "Diving"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tourism_in_El_Salvador",
+    "checked": true
+  },
+  {
+    "id": "sv-040",
+    "text": "Which stadium is the biggest in Central America?",
+    "answer": "Cuscatlán",
+    "accept": [
+      "Cuscatlan",
+      "Estadio Cuscatlán"
+    ],
+    "reject": [
+      "Azteca"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuscatl%C3%A1n_Stadium",
+    "checked": true
+  }
+]

@@ -1,0 +1,42 @@
+Which family rules the principality?|Liechtenstein|House of Liechtenstein|Grimaldi;Habsburg|hi e|House of Liechtenstein|(family|principality)
+In which year did it become a principality of the Empire?|1719||1806;1866|hi h|Liechtenstein|1719
+In which year could women first vote nationally?|1984||1971;1945|hi m|Women's suffrage in Liechtenstein|1984
+How many of the 80 soldiers came home from the last war?|81|Eighty-one;81 men|80;79|hi m|Military of Liechtenstein|(81|80)
+In which year was the army abolished?|1868||1918;1945|hi h|Military of Liechtenstein|1868
+What is the capital?|Vaduz||Schaan;Balzers|pl e|Vaduz|capital
+Which two countries surround it: Austria and ...?|Switzerland||Germany;Italy|pl e|Liechtenstein|Switzerland
+Which river is the western border?|Rhine|The Rhine;Rhein|Danube;Inn|pl e|Liechtenstein|Rhine
+Which is the largest town?|Schaan||Vaduz|pl m|Schaan|largest
+Which ski resort is high in the mountains?|Malbun||Davos|pl m|Malbun|[Ss]ki
+Which castle does the prince live in?|Vaduz|Vaduz Castle;Schloss Vaduz|Gutenberg|pl m|Vaduz Castle|(residence|[Pp]rince)
+Which castle stands on a hill in Balzers?|Gutenberg|Gutenberg Castle;Burg Gutenberg|Vaduz|pl h|Gutenberg Castle|Balzers
+Which is the highest mountain?|Grauspitz|Vorder Grauspitz|Naafkopf|pl h|Grauspitz|highest
+How many municipalities are there?|11|Eleven|7;9|pl h|Municipalities of Liechtenstein|(eleven|11)
+How many borders must you cross to reach the sea?|2|Two|1;3|pl m|Landlocked country|Liechtenstein
+Which cheesy small dumplings come with apple sauce?|Käsknöpfle|Kasknopfle;Käsknöpfli;Kasespatzle;Käsespätzle;Kaesknoepfle|Rösti|fo e|Liechtenstein cuisine|(K[äa]sknöpfle|dumpling)
+Which cornmeal dish is a farmer's breakfast?|Ribel|Rebel;Polenta;Rheintaler Ribel|Porridge|fo m|Liechtenstein cuisine|(corn|maize|[Rr]ibel)
+Which breaded meat is on every menu?|Schnitzel|Wiener schnitzel||fo e|Liechtenstein cuisine|[Ss]chnitzel
+Which cheese is melted in a pot to share?|Fondue|Cheese fondue|Raclette|fo m|Fondue|(cheese|Swiss)
+Which fried potato pancake came from the Swiss neighbour?|Rösti|Rosti;Roesti|Schnitzel|fo e|Rösti|(potato|Switzerland)
+Which red grape does the prince grow?|Pinot noir|Pinot;Blauburgunder|Merlot|fo h|Liechtenstein wine|Pinot
+Which finger-shaped potato noodles are eaten in the region?|Schupfnudeln|Schupfnudla;Schupfnudel||fo h|Schupfnudel|(potato|noodle)
+What is the official language?|German|Deutsch|French;Italian|ev e|Liechtenstein|German
+What currency is used?|Swiss franc|Franc;Francs;Swiss francs;CHF|Euro|ev e|Liechtenstein|Swiss franc
+What sits on the flag's blue half?|Crown|A crown;Gold crown|Star;Cross|ev e|Flag of Liechtenstein|crown
+Which country turned up in 1936 with the same flag?|Haiti|Haïti|Monaco|ev m|Flag of Liechtenstein|Haiti
+Which red tool maker is the biggest employer?|Hilti||Bosch;Makita|ev e|Hilti|Schaan
+Which dental company makes false teeth for the world?|Ivoclar|Ivoclar Vivadent|Colgate|ev h|Ivoclar Vivadent|(dent|Schaan)
+Which country's anthem has the same tune?|United Kingdom|UK;Britain;England;Great Britain;God Save the King;God Save the Queen|Germany;Austria|ev m|Oben am jungen Rhein|God Save
+On which August day is the national holiday?|15|15 August;August 15;15th|1|ev m|Culture of Liechtenstein|15
+Which collectors' items made the postal museum famous?|Stamps|Stamp;Postage stamps||cu e|Postage stamps and postal history of Liechtenstein|stamp
+Which black cube in the capital is full of modern art?|Kunstmuseum|Kunstmuseum Liechtenstein;Art museum||cu m|Kunstmuseum Liechtenstein|(black|modern)
+Which composer born in Vaduz wrote organ sonatas?|Rheinberger|Josef Rheinberger||cu h|Josef Rheinberger|(organ|Vaduz)
+Which rented-out item was offered on Airbnb in 2011?|Country|The country;The whole country;Whole country||cu m|Liechtenstein|(rent|Airbnb)
+What is lit on the mountains the Sunday after Carnival?|Bonfires|Bonfire;Funken;Fire;Funkensonntag;Fires|Candles|cu h|Funken|([Ff]ire|Funken)
+Which family won most of the ski medals?|Wenzel|Wenzels|Frommelt|sp e|Hanni Wenzel|(Andreas|gold)
+Which skier won two golds in Lake Placid 1980?|Hanni Wenzel|Wenzel|Tina Weirather|sp m|Hanni Wenzel|1980
+Which skier won bronze in 2018, like mum before?|Tina Weirather|Weirather|Hanni Wenzel|sp m|Tina Weirather|2018
+Which club plays in the Swiss league from the capital?|FC Vaduz|Vaduz|Balzers|sp m|FC Vaduz|Swiss
+Which striker is the record scorer for the national team?|Mario Frick|Frick||sp h|Liechtenstein national football team|Mario Frick
+Which neighbour do all clubs play their league in?|Switzerland||Austria|sp m|Football in Liechtenstein|Swi
+Which team did Liechtenstein draw 2–2 with in 2004?|Portugal||Spain;Italy|sp h|Liechtenstein national football team|Portugal

@@ -1,0 +1,40 @@
+Which revolutionaries took power in 1979?|Sandinistas|Sandinista;FSLN|Contras|hi e|Nicaraguan Revolution|1979
+Which family ruled for over forty years?|Somoza|The Somozas;Somozas|Ortega;Chamorro|hi m|Somoza family|(rule|dictator)
+Which rebel leader in a big hat fought US marines?|Sandino|Augusto Sandino;Augusto César Sandino|Somoza|hi e|Augusto César Sandino|(Marines|United States)
+Which American adventurer made himself president in 1856?|William Walker|Walker|Vanderbilt|hi m|William Walker (filibuster)|1856
+Which woman became president in 1990?|Chamorro|Violeta Chamorro;Violeta Barrios de Chamorro||hi m|Violeta Chamorro|1990
+What is the capital?|Managua||Granada;León|pl e|Managua|capital
+Which yellow-and-red colonial city sits by the great lake?|Granada||León;Masaya|pl e|Granada, Nicaragua|[Ll]ake
+Which university city has a huge white cathedral?|León|Leon|Granada|pl m|León, Nicaragua|([Cc]athedral)
+Which island is made of two volcanoes?|Ometepe||Corn Island|pl e|Ometepe|volcano
+Which ash-covered volcano do people slide down on boards?|Cerro Negro||Masaya|pl m|Cerro Negro|(board|sand)
+Which volcano has a glowing lava lake near the capital?|Masaya|Masaya Volcano|Momotombo|pl m|Masaya Volcano|lava
+Which word ends the surf town name "San Juan del ..."?|Sur|San Juan del Sur|Norte|pl m|San Juan del Sur|(Christ|surf)
+Which islands off the Caribbean coast are named after a crop?|Corn Islands|Corn Island;Big Corn;Little Corn|Solentiname|pl h|Corn Islands|(Caribbean|island)
+Which river links the great lake to the Caribbean?|San Juan|San Juan River;Río San Juan|Coco|pl h|San Juan River (Nicaragua)|Caribbean
+Which Caribbean port is home to many Creoles?|Bluefields||Rivas|pl h|Bluefields|(Creole|Caribbean)
+Which cone volcano stands over the capital's lake?|Momotombo||Mombacho|pl h|Momotombo|[Ll]ake
+Which rice and beans mix is eaten every day?|Gallo pinto||Moros|fo e|Gallo pinto|(rice|beans)
+Which pork, yuca and cabbage dish is on a leaf?|Vigorón|Vigoron|Nacatamal|fo e|Vigorón|(yuca|pork)
+Which big weekend tamale is full of pork and rice?|Nacatamal|Nacatamales|Vigorón|fo m|Nacatamal|(pork|tamal)
+Which soft cheese is rolled in a tortilla with onion?|Quesillo|Quesillos|Quesadilla|fo m|Quesillo|(Nicaragua|tortilla|onion)
+Which stew has beef, plantain and yuca steamed in leaves?|Baho|Vaho|Indio viejo|fo h|Nicaraguan cuisine|(beef|yuca|baho|vaho)
+Which maize stew is called "old Indian"?|Indio viejo||Baho|fo h|Nicaraguan cuisine|[Ii]ndio viejo
+Which pink cacao and corn drink cools you?|Pinolillo|Pinol;Cacao;Tiste|Horchata|fo m|Pinolillo|(cacao|corn)
+Which rum brand means "cane flower"?|Flor de Caña|Flor de Cana|Zacapa|fo m|Flor de Caña|rum
+What currency is used?|Córdoba|Cordoba;Córdobas;Cordobas;NIO|Peso|ev e|Nicaraguan córdoba|currency
+What do people call themselves?|Nica|Nicas;Pinolero;Pinoleros|Tico;Catracho|ev e|Nicaraguans|(Nica|pinoler)
+What sits in the triangle on the coat of arms: a row of what?|Volcanoes|Volcano;Five volcanoes|Stars|ev m|Flag of Nicaragua|volcano
+What unusual fish lived in the great lake?|Shark|Sharks;Bull shark;Freshwater shark|Whale|ev m|Lake Nicaragua|shark
+Which bird is the national bird?|Guardabarranco|Motmot;Turquoise-browed motmot|Quetzal|ev h|Turquoise-browed motmot|Nicaragua
+Which poet is the father of modernismo?|Rubén Darío|Darío;Dario;Ruben Dario|Cardenal|cu e|Rubén Darío|modernis
+Which priest and poet lived on Solentiname?|Cardenal|Ernesto Cardenal|Darío|cu m|Ernesto Cardenal|Solentiname
+Which poet and novelist wrote "The Inhabited Woman"?|Gioconda Belli|Belli||cu h|Gioconda Belli|Inhabited Woman
+Which masked drama mocks the Spanish governor?|El Güegüense|Güegüense;Gueguense;El Gueguense||cu h|El Güegüense|(Spanish|satir)
+Which market town sells hammocks and crafts?|Masaya||Estelí|cu m|Masaya|(craft|hammock)
+Which rocker's ex-wife Bianca was born here?|Mick Jagger|Jagger||cu m|Bianca Jagger|Mick
+Which northern city rolls famous cigars?|Estelí|Esteli|Matagalpa|cu m|Estelí|cigar
+Which sport is the national favourite?|Baseball|Béisbol|Football;Boxing|sp e|Sport in Nicaragua|popular
+Which pitcher threw a perfect game in 1991?|Dennis Martínez|Martínez;Martinez;Dennis Martinez||sp m|Dennis Martínez|perfect game
+Which boxer won titles at three weights in the 1970s?|Alexis Argüello|Argüello;Arguello;Alexis Arguello|Chocolatito|sp h|Alexis Argüello|three
+Which boxer is nicknamed Chocolatito?|Román González|González;Gonzalez;Roman Gonzalez|Argüello|sp m|Román González (boxer)|Chocolatito

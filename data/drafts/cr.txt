@@ -1,0 +1,40 @@
+What did Costa Rica get rid of in 1948?|Army|The army;Military;Its army;Armed forces|Navy|hi e|Costa Rica|(army|military)
+Which president won the 1987 Nobel Peace Prize?|Óscar Arias|Arias;Oscar Arias|Figueres|hi m|Óscar Arias|1987
+Which leader won the 1948 civil war?|Figueres|José Figueres;Jose Figueres;Pepe Figueres|Arias|hi h|José Figueres Ferrer|1948
+Which drummer boy burned down the enemy's hostel?|Santamaría|Juan Santamaría;Santamaria;Juan Santamaria||hi m|Juan Santamaría|(drummer|torch|fire)
+Which American invader was beaten in 1856?|William Walker|Walker||hi h|Second Battle of Rivas|Walker
+What does the country's name mean?|Rich Coast|The rich coast|Green Coast|ev e|Costa Rica|rich coast
+What is the capital?|San José|San Jose|Cartago;Limón|pl e|San José, Costa Rica|capital
+Which cone-shaped volcano rises over La Fortuna?|Arenal|Arenal Volcano|Poás;Irazú|pl e|Arenal Volcano|Fortuna
+Which old capital has the basilica of Los Ángeles?|Cartago||Heredia|pl m|Cartago, Costa Rica|([Bb]asilica|capital)
+Which misty cloud forest was home to the golden toad?|Monteverde||Corcovado|pl e|Monteverde Cloud Forest Reserve|(cloud|toad)
+Which wild southern peninsula holds Corcovado park?|Osa|Osa Peninsula|Nicoya|pl m|Osa Peninsula|Corcovado
+Which canal-filled park is famous for green turtles?|Tortuguero||Manuel Antonio|pl m|Tortuguero National Park|turtle
+Which small beach park is full of sloths and monkeys?|Manuel Antonio||Tortuguero|pl m|Manuel Antonio National Park|(monkey|sloth|beach)
+Which highest volcano once showed both oceans?|Irazú|Irazu|Arenal|pl h|Irazú Volcano|(highest|ocean)
+Which is the highest mountain?|Chirripó|Chirripo;Cerro Chirripó|Irazú|pl m|Cerro Chirripó|highest
+Which island far out in the Pacific inspired treasure tales?|Cocos|Cocos Island;Isla del Coco;Coco|Tortuga|pl h|Cocos Island|treasure
+Which river turns bright sky blue?|Río Celeste|Celeste;Rio Celeste|Pacuare|pl m|Celeste River|(blue|turquoise)
+Which Caribbean port hosts an October carnival?|Limón|Limon;Puerto Limón|Puntarenas|pl h|Limón|[Cc]arnival
+Which rice and beans dish is breakfast?|Gallo pinto|Pinto|Casado|fo e|Gallo pinto|Costa Rica
+Which lunch plate has a name meaning "married"?|Casado||Gallo pinto|fo e|Casado|(married|rice)
+Which brown sauce goes on everything?|Lizano|Salsa Lizano|Tabasco|fo e|Salsa Lizano|(sauce|Costa Rica)
+Which sugarcane spirit is sold as Cacique?|Guaro||Rum;Pisco|fo m|Guaro (drink)|(sugar|Cacique)
+Which cloth-filter coffee stand is traditional?|Chorreador||Moka|fo h|Chorreador|coffee
+Which palm fruit is boiled and sold by the road?|Pejibaye|Peach palm;Pejibayes|Coconut|fo h|Bactris gasipaes|(pejibaye|Costa Rica)
+Which hot drink built the National Theatre?|Coffee|Café|Tea|fo m|National Theatre of Costa Rica|coffee
+Which two-word phrase means hello, thanks and all good?|Pura vida||Hakuna matata|ev e|Costa Rica|[Pp]ura [Vv]ida
+What do people call themselves?|Ticos|Tico;Tica;Ticas|Nicas|ev e|Costa Ricans|[Tt]ico
+What currency is used?|Colón|Colon;Colones;Costa Rican colón|Peso|ev e|Costa Rican colón|currency
+Which slow animal is a national symbol?|Sloth|Sloths;Perezoso|Turtle|ev m|Sloth|Costa Rica
+Which red-eyed creature is on every postcard?|Frog|Tree frog;Red-eyed tree frog|Toucan|ev e|Red-eyed tree frog|(Costa Rica|frog)
+Which brown garden bird is the national bird?|Yigüirro|Yiguirro;Clay-colored thrush;Thrush|Toucan;Quetzal|ev h|Clay-colored thrush|(national bird|yig)
+Which painted wooden vehicle is a craft symbol?|Oxcart|Ox cart;Carreta;Oxcarts;Cart|Boat|cu e|Culture of Costa Rica|(oxcart|ox-cart|ox cart|carreta)
+Which singer Chavela, a legend in Mexico, was born here?|Vargas|Chavela Vargas||cu m|Chavela Vargas|Costa Rica
+Which astronaut flew seven Shuttle missions?|Chang-Díaz|Franklin Chang-Díaz;Chang Diaz;Franklin Chang Díaz;Chang-Diaz;Chang||pe m|Franklin Chang-Díaz|seven
+Which stone objects of the Diquís are perfect balls?|Spheres|Stone spheres;Balls;Stone balls|Heads|cu m|Stone spheres of Costa Rica|spher
+Which goalkeeper won three Champions Leagues with Real Madrid?|Keylor Navas|Navas||sp e|Keylor Navas|Real Madrid
+Which swimmer won the first gold in 1996?|Claudia Poll|Poll|Sylvia Poll|sp m|Claudia Poll|1996
+How far did Costa Rica go at the 2014 World Cup?|Quarter-finals|Quarter finals;Quarterfinals;Quarter final;Quarterfinal;Quarter-final|Semi-finals;Final|sp m|Costa Rica national football team|quarter
+Which striker played for West Ham and Manchester City?|Wanchope|Paulo Wanchope|Campbell;Ruiz|sp h|Paulo Wanchope|West Ham
+Which purple club from San José is the most successful?|Saprissa|Deportivo Saprissa|Alajuelense|sp m|Deportivo Saprissa|(purple|successful|most)

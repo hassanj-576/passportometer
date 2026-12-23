@@ -1,0 +1,586 @@
+[
+  {
+    "id": "ad-001",
+    "text": "Which country's president is also co-prince of Andorra?",
+    "answer": "France",
+    "accept": [
+      "French",
+      "The French president"
+    ],
+    "reject": [
+      "Spain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Co-princes_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-002",
+    "text": "Which diocese does the bishop co-prince come from?",
+    "answer": "Urgell",
+    "accept": [
+      "La Seu d'Urgell",
+      "Seu d'Urgell",
+      "Bishop of Urgell"
+    ],
+    "reject": [
+      "Barcelona"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Co-princes_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-003",
+    "text": "Which emperor is said to have founded Andorra?",
+    "answer": "Charlemagne",
+    "accept": [],
+    "reject": [
+      "Napoleon"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-004",
+    "text": "Which Russian adventurer called himself king in 1934?",
+    "answer": "Boris",
+    "accept": [
+      "Boris Skossyreff",
+      "Skossyreff",
+      "Boris I"
+    ],
+    "reject": [
+      "Rasputin"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boris_Skossyreff",
+    "checked": true
+  },
+  {
+    "id": "ad-005",
+    "text": "In which year did Andorra adopt its constitution?",
+    "answer": "1993",
+    "accept": [],
+    "reject": [
+      "1278",
+      "1978"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-006",
+    "text": "What is the capital?",
+    "answer": "La Vella",
+    "accept": [
+      "Andorra la Vella",
+      "Andorra"
+    ],
+    "reject": [
+      "Escaldes",
+      "Encamp"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andorra_la_Vella",
+    "checked": true
+  },
+  {
+    "id": "ad-007",
+    "text": "Which mountains is the country in?",
+    "answer": "Pyrenees",
+    "accept": [
+      "The Pyrenees"
+    ],
+    "reject": [
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-008",
+    "text": "Which two countries border it: France and ...?",
+    "answer": "Spain",
+    "accept": [
+      "España"
+    ],
+    "reject": [
+      "Italy",
+      "Portugal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-009",
+    "text": "Which is the largest ski area?",
+    "answer": "Grandvalira",
+    "accept": [
+      "Grand Valira"
+    ],
+    "reject": [
+      "Pal Arinsal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/El_Pas_de_la_Casa",
+    "checked": true
+  },
+  {
+    "id": "ad-010",
+    "text": "Which glass-spired spa is one of Europe's biggest?",
+    "answer": "Caldea",
+    "accept": [],
+    "reject": [
+      "Inúu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Escaldes%E2%80%93Engordany",
+    "checked": true
+  },
+  {
+    "id": "ad-011",
+    "text": "Which is the highest mountain?",
+    "answer": "Coma Pedrosa",
+    "accept": [
+      "Comapedrosa",
+      "Pic de Coma Pedrosa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coma_Pedrosa",
+    "checked": true
+  },
+  {
+    "id": "ad-012",
+    "text": "Which UNESCO valley covers a tenth of the country?",
+    "answer": "Madriu",
+    "accept": [
+      "Madriu-Perafita-Claror",
+      "Madriu Valley"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madriu-Perafita-Claror_Valley",
+    "checked": true
+  },
+  {
+    "id": "ad-013",
+    "text": "Which highest border village is all shops and slopes?",
+    "answer": "Pas de la Casa",
+    "accept": [
+      "El Pas de la Casa"
+    ],
+    "reject": [
+      "Ordino"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_Pas_de_la_Casa",
+    "checked": true
+  },
+  {
+    "id": "ad-014",
+    "text": "How many parishes are there?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "5",
+      "6"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Parishes_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-015",
+    "text": "Which sanctuary honours the patron saint?",
+    "answer": "Meritxell",
+    "accept": [
+      "Our Lady of Meritxell"
+    ],
+    "reject": [
+      "Montserrat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Meritxell",
+    "checked": true
+  },
+  {
+    "id": "ad-016",
+    "text": "Which transport building does the country not have at all?",
+    "answer": "Airport",
+    "accept": [
+      "An airport"
+    ],
+    "reject": [
+      "Lake"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-017",
+    "text": "Which potato and cabbage cake is fried with bacon?",
+    "answer": "Trinxat",
+    "accept": [],
+    "reject": [
+      "Tortilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trinxat",
+    "checked": true
+  },
+  {
+    "id": "ad-018",
+    "text": "Which Christmas stew has a big meatball?",
+    "answer": "Escudella",
+    "accept": [
+      "Escudella i carn d'olla"
+    ],
+    "reject": [
+      "Fabada"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Escudella",
+    "checked": true
+  },
+  {
+    "id": "ad-019",
+    "text": "Which grilled spring onion is dipped in sauce?",
+    "answer": "Calçot",
+    "accept": [
+      "Calcot",
+      "Calçots",
+      "Calcots"
+    ],
+    "reject": [
+      "Leek"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cal%C3%A7ot",
+    "checked": true
+  },
+  {
+    "id": "ad-020",
+    "text": "Which garlic and oil sauce goes with grilled meat?",
+    "answer": "Allioli",
+    "accept": [
+      "Aioli",
+      "Alioli"
+    ],
+    "reject": [
+      "Mayonnaise"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aioli",
+    "checked": true
+  },
+  {
+    "id": "ad-021",
+    "text": "Which tomato-rubbed food is eaten with ham?",
+    "answer": "Bread",
+    "accept": [
+      "Pa amb tomàquet",
+      "Pa amb tomaquet",
+      "Tomato bread"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet",
+    "checked": true
+  },
+  {
+    "id": "ad-022",
+    "text": "Which burnt sugar custard is for dessert?",
+    "answer": "Crema",
+    "accept": [
+      "Crema catalana"
+    ],
+    "reject": [
+      "Flan"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crema_catalana",
+    "checked": true
+  },
+  {
+    "id": "ad-023",
+    "text": "What is the official language?",
+    "answer": "Catalan",
+    "accept": [
+      "Català",
+      "Catala"
+    ],
+    "reject": [
+      "Spanish",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-024",
+    "text": "What currency is used?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Peseta",
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-025",
+    "text": "What do millions of visitors come to do, tax-free?",
+    "answer": "Shopping",
+    "accept": [
+      "Shop",
+      "Buy things"
+    ],
+    "reject": [
+      "Gambling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tourism_in_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-026",
+    "text": "What are the flag's colours: blue, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-027",
+    "text": "Which farm animals are on the coat of arms?",
+    "answer": "Cows",
+    "accept": [
+      "Bulls",
+      "Cow",
+      "Oxen",
+      "Bull",
+      "Cattle"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-028",
+    "text": "Which plant was the main crop, now with a museum?",
+    "answer": "Tobacco",
+    "accept": [
+      "Tabac"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-029",
+    "text": "What does Andorra not have, so France and Spain defend it?",
+    "answer": "Army",
+    "accept": [
+      "An army",
+      "Military"
+    ],
+    "reject": [
+      "Navy"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-030",
+    "text": "Which September day honours the patron saint?",
+    "answer": "8",
+    "accept": [
+      "8 September",
+      "September 8",
+      "8th"
+    ],
+    "reject": [
+      "11"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Meritxell",
+    "checked": true
+  },
+  {
+    "id": "ad-031",
+    "text": "Which June fires light up the solstice?",
+    "answer": "Falles",
+    "accept": [
+      "Fallas",
+      "Sant Joan",
+      "Fire festival",
+      "Torches"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Summer_solstice_fire_festivals_in_the_Pyrenees",
+    "checked": true
+  },
+  {
+    "id": "ad-032",
+    "text": "Which Catalan circle dance is danced in the squares?",
+    "answer": "Sardana",
+    "accept": [],
+    "reject": [
+      "Flamenco"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sardana",
+    "checked": true
+  },
+  {
+    "id": "ad-033",
+    "text": "Which song contest did Andorra last enter in 2009?",
+    "answer": "Eurovision",
+    "accept": [
+      "Eurovision Song Contest"
+    ],
+    "reject": [
+      "Sanremo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andorra_in_the_Eurovision_Song_Contest",
+    "checked": true
+  },
+  {
+    "id": "ad-034",
+    "text": "Which former Barça defender owns FC Andorra?",
+    "answer": "Gerard Piqué",
+    "accept": [
+      "Piqué",
+      "Pique",
+      "Gerard Pique"
+    ],
+    "reject": [
+      "Puyol"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/FC_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-035",
+    "text": "Which Spanish league has basketball club BC Andorra played in?",
+    "answer": "Liga ACB",
+    "accept": [
+      "ACB"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/BC_Andorra",
+    "checked": true
+  },
+  {
+    "id": "ad-036",
+    "text": "Which snow sport World Cup finals came in 2019?",
+    "answer": "Alpine skiing",
+    "accept": [
+      "Skiing",
+      "Alpine",
+      "Ski"
+    ],
+    "reject": [
+      "Snowboarding",
+      "Biathlon"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soldeu",
+    "checked": true
+  },
+  {
+    "id": "ad-037",
+    "text": "Which player scored to beat Macedonia in 2004?",
+    "answer": "Bernaus",
+    "accept": [
+      "Marc Bernaus"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Andorra_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ad-038",
+    "text": "Which record holder has played most for the national team?",
+    "answer": "Ildefons Lima",
+    "accept": [
+      "Lima"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ildefons_Lima",
+    "checked": true
+  }
+]

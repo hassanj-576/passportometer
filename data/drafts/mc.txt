@@ -1,0 +1,42 @@
+Which family has ruled since 1297?|Grimaldi|Grimaldis;The Grimaldis|Bourbon;Savoy|hi e|House of Grimaldi|1297
+Which Hollywood star became princess in 1956?|Grace Kelly|Grace;Kelly;Princess Grace|Audrey Hepburn|hi e|Grace Kelly|1956
+Which prince did she marry?|Rainier|Rainier III;Prince Rainier|Albert;Louis|hi m|Rainier III, Prince of Monaco|(Grace|Kelly)
+What disguise did François Grimaldi use to seize the fort?|Monk|A monk;Friar;Franciscan monk|Knight|hi h|François Grimaldi|(monk|friar|Franciscan)
+Which country surrounds Monaco on land?|France||Italy;Spain|pl e|Monaco|France
+Which ward holds the famous casino?|Monte Carlo|Monte-Carlo|La Condamine|pl e|Monte Carlo|[Cc]asino
+What do locals call the old town on the cliff?|The Rock|Rock;Le Rocher;Monaco-Ville;Rocher||pl m|Monaco City|Rock
+Which harbour is full of superyachts?|Port Hercules|Port Hercule;Hercules;Hercule|Fontvieille|pl m|Port Hercules|(harbou?r|port|yacht)
+Which district was built on land won from the sea?|Fontvieille||Monte Carlo|pl m|Fontvieille, Monaco|(reclaim|sea)
+Which museum with an aquarium did Jacques Cousteau run?|Oceanographic|Oceanographic Museum;Musée océanographique||pl m|Oceanographic Museum of Monaco|Cousteau
+Which sea is on the doorstep?|Mediterranean|Mediterranean Sea;The Mediterranean|Adriatic|pl e|Monaco|Mediterranean
+Which is the only smaller country in the world?|Vatican City|Vatican;The Vatican|San Marino|pl e|Monaco|Vatican
+Which architect built the opera house and part of the casino?|Garnier|Charles Garnier|Eiffel|pl h|Opéra de Monte-Carlo|Garnier
+Which garden is full of cacti on a cliff?|Exotic Garden|Jardin Exotique;Exotic||pl h|Jardin Exotique de Monaco|(cact|succulent)
+Which princess is buried in the cathedral next to Rainier?|Grace|Grace Kelly;Princess Grace|Caroline;Stephanie|pl h|Cathedral of Our Lady Immaculate|Grace
+Which tower is the tallest building: Tour ...?|Odéon|Odeon;Tour Odéon;Tour Odeon|Eiffel|pl h|Tour Odéon|(tall|storey)
+Which chard-filled fried pastry is the national dish?|Barbajuan|Barbagiuan;Barbajuans;Barbagiuans|Socca|fo m|Barbajuan|(chard|national)
+Which chickpea pancake is a Riviera snack?|Socca|Farinata|Pissaladière|fo m|Farinata|(socca|Nice)
+Which flaming pancake is said to be invented in Monte Carlo?|Crêpe Suzette|Crepe Suzette;Crêpes Suzette;Crepes Suzette;Suzette|Tarte Tatin|fo m|Crêpe Suzette|Monte Carlo
+Which salt cod stew is a local classic?|Stocafi|Stockfish;Stoccafisso;Estocafic;Stocafi (stockfish)|Bouillabaisse|fo h|Stockfish|(cod|stock)
+Which chef's Louis XV restaurant has three stars?|Ducasse|Alain Ducasse|Robuchon|fo h|Alain Ducasse|(Louis XV)
+Which orange flower water flatbread has aniseed?|Fougasse||Focaccia|fo h|Fougasse (bread)|(Mon[ae]|orange|anise)
+What is the official language?|French||Italian;Monégasque|ev e|Monaco|French
+Which old local language is taught at school?|Monégasque|Monegasque;Munegascu|Occitan|ev m|Monégasque dialect|(school|Monaco)
+What currency is used?|Euro|Euros|Franc|ev e|Monaco|[Ee]uro
+What tax do residents not pay?|Income tax|Income;Personal income tax|VAT|ev e|Monaco|income tax
+What are the flag's colours: red and ...?|White||Blue|ev e|Flag of Monaco|white
+Which other country has nearly the same flag?|Indonesia||Poland;Austria|ev m|Flag of Monaco|Indonesia
+What are citizens not allowed to enter in their own town?|Casino|The casino;Casinos;Gaming rooms|Palace|ev m|Monte Carlo Casino|(citizens|forbid|Mon[ée]gasque)
+What is burned on 26 January for Sainte Dévote?|Boat|A boat;Fishing boat|Bonfire;Effigy|cu h|Saint Devota|boat
+Which ballet company did Diaghilev move here in 1911?|Ballets Russes|Ballet Russe;Ballets Russe|Bolshoi|cu h|Ballets Russes|Monte
+Which 1995 Bond film visits the Monte Carlo casino?|GoldenEye|Golden Eye|Skyfall|cu m|GoldenEye|Monte Carlo
+Which composer's opera "L'enfant et les sortilèges" premiered here?|Ravel|Maurice Ravel|Debussy|cu h|L'enfant et les sortilèges|Ravel
+What kind of show has its big festival here each January?|Circus|The circus|Opera;Ballet|cu m|International Circus Festival of Monte-Carlo|[Cc]ircus
+Which motor race runs through the streets each spring?|Grand Prix|Monaco Grand Prix;Monaco GP;The Grand Prix|Le Mans|sp e|Monaco Grand Prix|street
+Which driver won the race six times?|Ayrton Senna|Senna|Schumacher;Hill|sp m|Monaco Grand Prix|Senna
+Which British driver was called Mr Monaco?|Graham Hill|Hill|Jackie Stewart|sp h|Graham Hill|Monaco
+Which local driver won his home race in 2024?|Leclerc|Charles Leclerc|Verstappen|sp e|Charles Leclerc|2024
+What is the slowest bend in Formula One?|Hairpin|Loews;Loews hairpin;Grand Hotel hairpin;Fairmont hairpin;The hairpin|Tabac|sp m|Circuit de Monaco|[Hh]airpin
+Which tennis surface is the Monte Carlo Masters played on?|Clay|Clay court|Grass;Hard|sp m|Monte-Carlo Masters|clay
+Which club beat Monaco in the 2004 Champions League final?|Porto|FC Porto|Nice;Marseille|sp e|AS Monaco FC|2004
+What kind of motor sport event comes here each January?|Rally|Monte Carlo Rally;Rallye;Car rally||sp m|Monte Carlo Rally|[Rr]ally

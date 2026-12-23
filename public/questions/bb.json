@@ -1,0 +1,635 @@
+[
+  {
+    "id": "bb-001",
+    "text": "What is the nickname for this once very British island?",
+    "answer": "Little England",
+    "accept": [],
+    "reject": [
+      "Little Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Little_England",
+    "checked": true
+  },
+  {
+    "id": "bb-002",
+    "text": "In which year did Barbados become a republic?",
+    "answer": "2021",
+    "accept": [],
+    "reject": [
+      "1966",
+      "2012"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-003",
+    "text": "In which year did Barbados become independent?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [
+      "1962",
+      "2021"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-004",
+    "text": "Which leader of an 1816 revolt is a national hero?",
+    "answer": "Bussa",
+    "accept": [],
+    "reject": [
+      "Cuffy"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bussa's_rebellion",
+    "checked": true
+  },
+  {
+    "id": "bb-005",
+    "text": "Which US president visited as a teenager in 1751?",
+    "answer": "Washington",
+    "accept": [
+      "George Washington"
+    ],
+    "reject": [
+      "Jefferson"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/George_Washington_House_(Barbados)",
+    "checked": true
+  },
+  {
+    "id": "bb-006",
+    "text": "Who was the first prime minister?",
+    "answer": "Errol Barrow",
+    "accept": [
+      "Barrow"
+    ],
+    "reject": [
+      "Adams"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Errol_Barrow",
+    "checked": true
+  },
+  {
+    "id": "bb-007",
+    "text": "Which crop made the island rich?",
+    "answer": "Sugar",
+    "accept": [
+      "Sugarcane",
+      "Sugar cane"
+    ],
+    "reject": [
+      "Cotton",
+      "Bananas"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/History_of_Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-008",
+    "text": "What is the capital?",
+    "answer": "Bridgetown",
+    "accept": [],
+    "reject": [
+      "Speightstown",
+      "Oistins"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bridgetown",
+    "checked": true
+  },
+  {
+    "id": "bb-009",
+    "text": "Which fishing town has a famous Friday fish fry?",
+    "answer": "Oistins",
+    "accept": [],
+    "reject": [
+      "Holetown"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oistins",
+    "checked": true
+  },
+  {
+    "id": "bb-010",
+    "text": "Which east coast beach is loved by surfers?",
+    "answer": "Bathsheba",
+    "accept": [
+      "Soup Bowl"
+    ],
+    "reject": [
+      "Crane Beach"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bathsheba%2C_Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-011",
+    "text": "Which limestone cave has a tram ride?",
+    "answer": "Harrison's Cave",
+    "accept": [
+      "Harrisons Cave",
+      "Harrison's"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harrison's_Cave",
+    "checked": true
+  },
+  {
+    "id": "bb-012",
+    "text": "What is the wealthy west coast called?",
+    "answer": "Platinum Coast",
+    "accept": [
+      "The Platinum Coast"
+    ],
+    "reject": [
+      "Gold Coast"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_James%2C_Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-013",
+    "text": "Which town was the first English settlement?",
+    "answer": "Holetown",
+    "accept": [
+      "Jamestown"
+    ],
+    "reject": [
+      "Speightstown"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Holetown",
+    "checked": true
+  },
+  {
+    "id": "bb-014",
+    "text": "Which is the highest point?",
+    "answer": "Mount Hillaby",
+    "accept": [
+      "Hillaby"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Hillaby",
+    "checked": true
+  },
+  {
+    "id": "bb-015",
+    "text": "Which Jacobean plantation house still makes rum?",
+    "answer": "St Nicholas",
+    "accept": [
+      "St Nicholas Abbey",
+      "St. Nicholas Abbey",
+      "Saint Nicholas Abbey",
+      "St. Nicholas"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/St_Nicholas_Abbey",
+    "checked": true
+  },
+  {
+    "id": "bb-016",
+    "text": "How many parishes are there?",
+    "answer": "11",
+    "accept": [
+      "Eleven"
+    ],
+    "reject": [
+      "12",
+      "10"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Parishes_of_Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-017",
+    "text": "Which south coast street is packed with bars at night?",
+    "answer": "St Lawrence Gap",
+    "accept": [
+      "St. Lawrence Gap",
+      "Lawrence Gap",
+      "The Gap",
+      "St Lawrence",
+      "Gap"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lawrence_Gap",
+    "checked": true
+  },
+  {
+    "id": "bb-018",
+    "text": "Which cornmeal and okra dish goes with fish?",
+    "answer": "Cou-cou",
+    "accept": [
+      "Cou cou",
+      "Coucou",
+      "Cou-cou and flying fish"
+    ],
+    "reject": [
+      "Callaloo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cou-cou",
+    "checked": true
+  },
+  {
+    "id": "bb-019",
+    "text": "Which airborne fish is on the menu and the coins?",
+    "answer": "Flying fish",
+    "accept": [
+      "Flying-fish"
+    ],
+    "reject": [
+      "Mahi mahi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flying_fish",
+    "checked": true
+  },
+  {
+    "id": "bb-020",
+    "text": "Which rum has been made here since 1703?",
+    "answer": "Mount Gay",
+    "accept": [
+      "Mount Gay Rum"
+    ],
+    "reject": [
+      "Cockspur"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Gay_Rum",
+    "checked": true
+  },
+  {
+    "id": "bb-021",
+    "text": "What goes inside the sandwich called \"bread and two\"?",
+    "answer": "Fishcakes",
+    "accept": [
+      "Fish cakes",
+      "Two fish cakes",
+      "Fish cake"
+    ],
+    "reject": [
+      "Ham"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bb-022",
+    "text": "Which baked pasta dish is a Sunday must?",
+    "answer": "Macaroni pie",
+    "accept": [
+      "Mac pie",
+      "Macaroni cheese",
+      "Macaroni"
+    ],
+    "reject": [
+      "Lasagne"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bb-023",
+    "text": "Which pickled pork and sweet potato is for Saturday?",
+    "answer": "Pudding & souse",
+    "accept": [
+      "Pudding and souse",
+      "Souse"
+    ],
+    "reject": [
+      "Pepperpot"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bb-024",
+    "text": "Which coconut and pumpkin parcel is for November?",
+    "answer": "Conkies",
+    "accept": [
+      "Conkie"
+    ],
+    "reject": [
+      "Pastelles"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Conkie",
+    "checked": true
+  },
+  {
+    "id": "bb-025",
+    "text": "Which citrus fruit was first bred here?",
+    "answer": "Grapefruit",
+    "accept": [
+      "Grape fruit"
+    ],
+    "reject": [
+      "Lime",
+      "Orange"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grapefruit",
+    "checked": true
+  },
+  {
+    "id": "bb-026",
+    "text": "What is on the flag?",
+    "answer": "Trident",
+    "accept": [
+      "A trident",
+      "Broken trident"
+    ],
+    "reject": [
+      "Star",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Barbados",
+    "checked": true
+  },
+  {
+    "id": "bb-027",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Barbadian dollar",
+      "Barbados dollar",
+      "BBD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barbadian_dollar",
+    "checked": true
+  },
+  {
+    "id": "bb-028",
+    "text": "What do locals call themselves?",
+    "answer": "Bajans",
+    "accept": [
+      "Bajan"
+    ],
+    "reject": [
+      "Barbies"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barbadians",
+    "checked": true
+  },
+  {
+    "id": "bb-029",
+    "text": "Which green animals were brought from West Africa?",
+    "answer": "Monkeys",
+    "accept": [
+      "Green monkey",
+      "Green monkeys",
+      "Monkey"
+    ],
+    "reject": [
+      "Parrots"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Green_monkey",
+    "checked": true
+  },
+  {
+    "id": "bb-030",
+    "text": "Which bearded tree may have named the island?",
+    "answer": "Fig",
+    "accept": [
+      "Fig tree",
+      "Bearded fig",
+      "Bearded fig tree"
+    ],
+    "reject": [
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ficus_citrifolia",
+    "checked": true
+  },
+  {
+    "id": "bb-031",
+    "text": "What are the small movable wooden homes called?",
+    "answer": "Chattel houses",
+    "accept": [
+      "Chattel house"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chattel_house",
+    "checked": true
+  },
+  {
+    "id": "bb-032",
+    "text": "Which summer festival ends the sugar harvest?",
+    "answer": "Crop Over",
+    "accept": [
+      "Cropover",
+      "Crop-over"
+    ],
+    "reject": [
+      "Mashramani"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Crop_Over",
+    "checked": true
+  },
+  {
+    "id": "bb-033",
+    "text": "Which singer of \"Umbrella\" is a national hero?",
+    "answer": "Rihanna",
+    "accept": [
+      "Robyn Fenty",
+      "Rihanna Fenty"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rihanna",
+    "checked": true
+  },
+  {
+    "id": "bb-034",
+    "text": "Which fife-and-drum bands play at Bajan festivals?",
+    "answer": "Tuk band",
+    "accept": [
+      "Tuk",
+      "Tuk bands"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tuk_band",
+    "checked": true
+  },
+  {
+    "id": "bb-035",
+    "text": "Which writer's novel is \"In the Castle of My Skin\"?",
+    "answer": "George Lamming",
+    "accept": [
+      "Lamming"
+    ],
+    "reject": [
+      "Brathwaite"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/George_Lamming",
+    "checked": true
+  },
+  {
+    "id": "bb-036",
+    "text": "Which woman is called the Queen of Soca?",
+    "answer": "Alison Hinds",
+    "accept": [
+      "Hinds"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alison_Hinds",
+    "checked": true
+  },
+  {
+    "id": "bb-037",
+    "text": "Who hit six sixes in an over in 1968?",
+    "answer": "Sobers",
+    "accept": [
+      "Garfield Sobers",
+      "Garry Sobers",
+      "Sir Garfield Sobers"
+    ],
+    "reject": [
+      "Weekes"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garfield_Sobers",
+    "checked": true
+  },
+  {
+    "id": "bb-038",
+    "text": "Which trio of batsmen all had surnames starting with W?",
+    "answer": "Three Ws",
+    "accept": [
+      "The Three Ws",
+      "3 Ws",
+      "Worrell, Weekes, Walcott"
+    ],
+    "reject": [
+      "Big Three"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Everton_Weekes",
+    "checked": true
+  },
+  {
+    "id": "bb-039",
+    "text": "Which fast bowler took 376 Test wickets?",
+    "answer": "Marshall",
+    "accept": [
+      "Malcolm Marshall"
+    ],
+    "reject": [
+      "Garner"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malcolm_Marshall",
+    "checked": true
+  },
+  {
+    "id": "bb-040",
+    "text": "Which sprinter won 100m bronze in Sydney 2000?",
+    "answer": "Thompson",
+    "accept": [
+      "Obadele Thompson"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Obadele_Thompson",
+    "checked": true
+  },
+  {
+    "id": "bb-041",
+    "text": "Which cricket ground is the most famous?",
+    "answer": "Kensington Oval",
+    "accept": [
+      "Kensington"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kensington_Oval",
+    "checked": true
+  },
+  {
+    "id": "bb-042",
+    "text": "Which hurdler won world gold in Berlin 2009?",
+    "answer": "Ryan Brathwaite",
+    "accept": [
+      "Brathwaite"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ryan_Brathwaite",
+    "checked": true
+  }
+]
