@@ -1,0 +1,627 @@
+[
+  {
+    "id": "bo-001",
+    "text": "Which liberator is the country named after?",
+    "answer": "Bolívar",
+    "accept": [
+      "Simón Bolívar",
+      "Bolivar",
+      "Simon Bolivar"
+    ],
+    "reject": [
+      "Sucre"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bolivia",
+    "checked": true
+  },
+  {
+    "id": "bo-002",
+    "text": "Which silver mountain made Potosí rich?",
+    "answer": "Cerro Rico",
+    "accept": [],
+    "reject": [
+      "Illimani"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cerro_Rico",
+    "checked": true
+  },
+  {
+    "id": "bo-003",
+    "text": "Which ancient lake-side culture built the Gate of the Sun?",
+    "answer": "Tiwanaku",
+    "accept": [
+      "Tiahuanaco",
+      "Tihuanaco"
+    ],
+    "reject": [
+      "Inca"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gate_of_the_Sun",
+    "checked": true
+  },
+  {
+    "id": "bo-004",
+    "text": "Which revolutionary was killed in La Higuera in 1967?",
+    "answer": "Che Guevara",
+    "accept": [
+      "Che",
+      "Guevara",
+      "Ernesto Guevara"
+    ],
+    "reject": [
+      "Castro"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Che_Guevara",
+    "checked": true
+  },
+  {
+    "id": "bo-005",
+    "text": "Which metal were the powerful mines of the 1900s known for?",
+    "answer": "Tin",
+    "accept": [
+      "Estaño"
+    ],
+    "reject": [
+      "Gold",
+      "Copper"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Iturri_Pati%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "bo-006",
+    "text": "Which year did Bolivia declare independence?",
+    "answer": "1825",
+    "accept": [],
+    "reject": [
+      "1810",
+      "1821"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bolivian_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "bo-007",
+    "text": "Which city is the seat of government?",
+    "answer": "La Paz",
+    "accept": [],
+    "reject": [
+      "Sucre",
+      "Santa Cruz"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Paz",
+    "checked": true
+  },
+  {
+    "id": "bo-008",
+    "text": "Which city is the constitutional capital?",
+    "answer": "Sucre",
+    "accept": [],
+    "reject": [
+      "La Paz"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sucre",
+    "checked": true
+  },
+  {
+    "id": "bo-009",
+    "text": "Which giant salt flat becomes a mirror?",
+    "answer": "Uyuni",
+    "accept": [
+      "Salar de Uyuni",
+      "Salar"
+    ],
+    "reject": [
+      "Atacama"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+    "checked": true
+  },
+  {
+    "id": "bo-010",
+    "text": "Which high lake is home to the navy?",
+    "answer": "Titicaca",
+    "accept": [
+      "Lake Titicaca"
+    ],
+    "reject": [
+      "Poopó"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "checked": true
+  },
+  {
+    "id": "bo-011",
+    "text": "Which lowland city is the largest?",
+    "answer": "Santa Cruz",
+    "accept": [
+      "Santa Cruz de la Sierra"
+    ],
+    "reject": [
+      "Cochabamba"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra",
+    "checked": true
+  },
+  {
+    "id": "bo-012",
+    "text": "Which road north of the capital is called Death Road?",
+    "answer": "Yungas",
+    "accept": [
+      "North Yungas",
+      "Yungas Road",
+      "Camino de la Muerte",
+      "North Yungas Road"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yungas_Road",
+    "checked": true
+  },
+  {
+    "id": "bo-013",
+    "text": "Which very high city sits on the plateau above La Paz?",
+    "answer": "El Alto",
+    "accept": [],
+    "reject": [
+      "Oruro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_Alto",
+    "checked": true
+  },
+  {
+    "id": "bo-014",
+    "text": "Which train graveyard town is near the salt flat?",
+    "answer": "Uyuni",
+    "accept": [],
+    "reject": [
+      "Tupiza"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uyuni",
+    "checked": true
+  },
+  {
+    "id": "bo-015",
+    "text": "Which snowy mountain watches over La Paz?",
+    "answer": "Illimani",
+    "accept": [],
+    "reject": [
+      "Sajama"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Illimani",
+    "checked": true
+  },
+  {
+    "id": "bo-016",
+    "text": "Which is the highest mountain?",
+    "answer": "Sajama",
+    "accept": [
+      "Nevado Sajama"
+    ],
+    "reject": [
+      "Illimani"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nevado_Sajama",
+    "checked": true
+  },
+  {
+    "id": "bo-017",
+    "text": "Which island is the Inca sun's birthplace?",
+    "answer": "Isla del Sol",
+    "accept": [
+      "Island of the Sun",
+      "Sun Island"
+    ],
+    "reject": [
+      "Taquile"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Isla_del_Sol",
+    "checked": true
+  },
+  {
+    "id": "bo-018",
+    "text": "Which cloud-forest national park is hugely rich in wildlife?",
+    "answer": "Madidi",
+    "accept": [],
+    "reject": [
+      "Noel Kempff"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Madidi_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bo-019",
+    "text": "What is the public transport system in the sky called?",
+    "answer": "Mi Teleférico",
+    "accept": [
+      "Teleférico",
+      "Teleferico",
+      "Cable car",
+      "Mi Teleferico",
+      "Cable cars"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
+    "checked": true
+  },
+  {
+    "id": "bo-020",
+    "text": "Which juicy baked pastry holds soup inside?",
+    "answer": "Salteña",
+    "accept": [
+      "Saltena",
+      "Salteñas",
+      "Saltenas"
+    ],
+    "reject": [
+      "Tucumana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salte%C3%B1a",
+    "checked": true
+  },
+  {
+    "id": "bo-021",
+    "text": "Which grain-like food called the mother grain is grown here?",
+    "answer": "Quinoa",
+    "accept": [
+      "Quinua"
+    ],
+    "reject": [
+      "Maize"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Quinoa",
+    "checked": true
+  },
+  {
+    "id": "bo-022",
+    "text": "Which freeze-dried potatoes last for years?",
+    "answer": "Chuño",
+    "accept": [
+      "Chuno"
+    ],
+    "reject": [
+      "Quinoa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chu%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "bo-023",
+    "text": "Which beef, sausage and chips pile feeds a table?",
+    "answer": "Pique macho",
+    "accept": [
+      "Pique a lo macho",
+      "Pique"
+    ],
+    "reject": [
+      "Silpancho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pique_macho",
+    "checked": true
+  },
+  {
+    "id": "bo-024",
+    "text": "Which breaded beef on rice comes from Cochabamba?",
+    "answer": "Silpancho",
+    "accept": [],
+    "reject": [
+      "Pique macho"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Silpancho",
+    "checked": true
+  },
+  {
+    "id": "bo-025",
+    "text": "Which purple corn drink is thick and hot?",
+    "answer": "Api",
+    "accept": [
+      "Api morado"
+    ],
+    "reject": [
+      "Chicha"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bolivian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bo-026",
+    "text": "Which grape spirit is the national drink?",
+    "answer": "Singani",
+    "accept": [],
+    "reject": [
+      "Pisco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Singani",
+    "checked": true
+  },
+  {
+    "id": "bo-027",
+    "text": "Which leaf is chewed for altitude?",
+    "answer": "Coca",
+    "accept": [
+      "Coca leaf",
+      "Coca leaves"
+    ],
+    "reject": [
+      "Tobacco"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coca",
+    "checked": true
+  },
+  {
+    "id": "bo-028",
+    "text": "Which peanut dish starts many lunches?",
+    "answer": "Peanut soup",
+    "accept": [
+      "Sopa de maní",
+      "Sopa de mani",
+      "Soup"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peanut_soup",
+    "checked": true
+  },
+  {
+    "id": "bo-029",
+    "text": "Which mining town holds the great carnival?",
+    "answer": "Oruro",
+    "accept": [],
+    "reject": [
+      "Potosí"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carnaval_de_Oruro",
+    "checked": true
+  },
+  {
+    "id": "bo-030",
+    "text": "Which dance has devils in horned masks?",
+    "answer": "Diablada",
+    "accept": [
+      "La Diablada"
+    ],
+    "reject": [
+      "Morenada"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diablada",
+    "checked": true
+  },
+  {
+    "id": "bo-031",
+    "text": "Which small guitar was once made from armadillo shell?",
+    "answer": "Charango",
+    "accept": [],
+    "reject": [
+      "Cuatro"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charango",
+    "checked": true
+  },
+  {
+    "id": "bo-032",
+    "text": "What kind of hat do cholita women wear?",
+    "answer": "Bowler",
+    "accept": [
+      "Bowler hat",
+      "Bombín",
+      "Bombin"
+    ],
+    "reject": [
+      "Panama",
+      "Sombrero"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bowler_hat",
+    "checked": true
+  },
+  {
+    "id": "bo-033",
+    "text": "What do wrestlers called cholitas wear in the ring?",
+    "answer": "Skirts",
+    "accept": [
+      "Skirt",
+      "Pollera",
+      "Polleras"
+    ],
+    "reject": [
+      "Masks"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fighting_Cholitas",
+    "checked": true
+  },
+  {
+    "id": "bo-034",
+    "text": "Which January fair sells tiny versions of dreams?",
+    "answer": "Alasitas",
+    "accept": [
+      "Alasita"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alasitas",
+    "checked": true
+  },
+  {
+    "id": "bo-035",
+    "text": "Which god of plenty carries lots of goods?",
+    "answer": "Ekeko",
+    "accept": [
+      "Equeco"
+    ],
+    "reject": [
+      "Pachamama"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ekeko",
+    "checked": true
+  },
+  {
+    "id": "bo-036",
+    "text": "Which Earth Mother gets the first sip of a drink?",
+    "answer": "Pachamama",
+    "accept": [],
+    "reject": [
+      "Ekeko"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pachamama",
+    "checked": true
+  },
+  {
+    "id": "bo-037",
+    "text": "What are the flag's colours: red, yellow and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bolivia",
+    "checked": true
+  },
+  {
+    "id": "bo-038",
+    "text": "What currency is used?",
+    "answer": "Boliviano",
+    "accept": [
+      "Bolivianos",
+      "BOB"
+    ],
+    "reject": [
+      "Peso",
+      "Sol"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bolivian_boliviano",
+    "checked": true
+  },
+  {
+    "id": "bo-039",
+    "text": "Which team did Bolivia beat 6–1 in 2009?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [
+      "Brazil"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bolivia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bo-040",
+    "text": "Which midfielder nicknamed El Diablo played in Washington?",
+    "answer": "Etcheverry",
+    "accept": [
+      "Marco Etcheverry"
+    ],
+    "reject": [
+      "Moreno"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marco_Etcheverry",
+    "checked": true
+  },
+  {
+    "id": "bo-041",
+    "text": "Which stadium is feared because of its altitude?",
+    "answer": "Hernando Siles",
+    "accept": [
+      "Estadio Hernando Siles",
+      "Siles"
+    ],
+    "reject": [
+      "Maracanã"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hernando_Siles_Stadium",
+    "checked": true
+  },
+  {
+    "id": "bo-042",
+    "text": "Which World Cup did Bolivia last play in the 1990s?",
+    "answer": "1994",
+    "accept": [
+      "USA 94",
+      "USA 1994"
+    ],
+    "reject": [
+      "1998",
+      "1990"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bolivia_national_football_team",
+    "checked": true
+  }
+]

@@ -1,0 +1,644 @@
+[
+  {
+    "id": "ve-001",
+    "text": "Which liberator was born in Caracas in 1783?",
+    "answer": "Bolívar",
+    "accept": [
+      "Simón Bolívar",
+      "Bolivar",
+      "Simon Bolivar"
+    ],
+    "reject": [
+      "San Martín",
+      "Miranda"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "checked": true
+  },
+  {
+    "id": "ve-002",
+    "text": "What Italian city is the country named after?",
+    "answer": "Venice",
+    "accept": [
+      "Venezia"
+    ],
+    "reject": [
+      "Rome",
+      "Verona"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Venezuela",
+    "checked": true
+  },
+  {
+    "id": "ve-003",
+    "text": "Which 1821 battle won independence?",
+    "answer": "Carabobo",
+    "accept": [
+      "Battle of Carabobo"
+    ],
+    "reject": [
+      "Boyacá"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Carabobo",
+    "checked": true
+  },
+  {
+    "id": "ve-004",
+    "text": "Which general called the Precursor signed independence in 1811?",
+    "answer": "Miranda",
+    "accept": [
+      "Francisco de Miranda"
+    ],
+    "reject": [
+      "Bolívar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Francisco_de_Miranda",
+    "checked": true
+  },
+  {
+    "id": "ve-005",
+    "text": "Which black liquid was struck in a gusher in 1922?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Petróleo"
+    ],
+    "reject": [
+      "Tar"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/History_of_the_Venezuelan_oil_industry",
+    "checked": true
+  },
+  {
+    "id": "ve-006",
+    "text": "What is the capital of Venezuela?",
+    "answer": "Caracas",
+    "accept": [],
+    "reject": [
+      "Maracaibo",
+      "Bogotá"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caracas",
+    "checked": true
+  },
+  {
+    "id": "ve-007",
+    "text": "Which is the world's highest waterfall?",
+    "answer": "Angel Falls",
+    "accept": [
+      "Angel",
+      "Salto Ángel",
+      "Salto Angel",
+      "Kerepakupai Merú"
+    ],
+    "reject": [
+      "Iguazú"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "checked": true
+  },
+  {
+    "id": "ve-008",
+    "text": "Which flat-topped mountains rise from the jungle?",
+    "answer": "Tepuis",
+    "accept": [
+      "Tepui",
+      "Tepuy",
+      "Tepuyes"
+    ],
+    "reject": [
+      "Mesas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tepui",
+    "checked": true
+  },
+  {
+    "id": "ve-009",
+    "text": "Which tepui inspired \"The Lost World\"?",
+    "answer": "Roraima",
+    "accept": [
+      "Mount Roraima"
+    ],
+    "reject": [
+      "Auyán-tepui"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Roraima",
+    "checked": true
+  },
+  {
+    "id": "ve-010",
+    "text": "Which giant lake has record-breaking lightning?",
+    "answer": "Maracaibo",
+    "accept": [
+      "Lake Maracaibo"
+    ],
+    "reject": [
+      "Valencia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+    "checked": true
+  },
+  {
+    "id": "ve-011",
+    "text": "Which great river's delta is in the east?",
+    "answer": "Orinoco",
+    "accept": [
+      "The Orinoco"
+    ],
+    "reject": [
+      "Amazon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Orinoco",
+    "checked": true
+  },
+  {
+    "id": "ve-012",
+    "text": "Which Caribbean island is a duty-free escape?",
+    "answer": "Margarita",
+    "accept": [
+      "Isla Margarita",
+      "Margarita Island",
+      "Isla de Margarita"
+    ],
+    "reject": [
+      "Aruba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Margarita_Island",
+    "checked": true
+  },
+  {
+    "id": "ve-013",
+    "text": "Which turquoise island park is made of coral?",
+    "answer": "Los Roques",
+    "accept": [
+      "Los Roques archipelago"
+    ],
+    "reject": [
+      "Margarita"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Los_Roques_Archipelago",
+    "checked": true
+  },
+  {
+    "id": "ve-014",
+    "text": "Which Andean city has a very high cable car?",
+    "answer": "Mérida",
+    "accept": [
+      "Merida"
+    ],
+    "reject": [
+      "San Cristóbal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A9rida%2C_M%C3%A9rida",
+    "checked": true
+  },
+  {
+    "id": "ve-015",
+    "text": "Which is the highest mountain?",
+    "answer": "Pico Bolívar",
+    "accept": [
+      "Bolívar Peak",
+      "Pico Bolivar",
+      "Bolívar"
+    ],
+    "reject": [
+      "Ávila"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pico_Bol%C3%ADvar",
+    "checked": true
+  },
+  {
+    "id": "ve-016",
+    "text": "Which mountain park separates Caracas from the sea?",
+    "answer": "El Ávila",
+    "accept": [
+      "Ávila",
+      "El Avila",
+      "Avila",
+      "Waraira Repano"
+    ],
+    "reject": [
+      "Bolívar"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_%C3%81vila_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ve-017",
+    "text": "Which desert dunes are near Coro?",
+    "answer": "Médanos",
+    "accept": [
+      "Medanos",
+      "Médanos de Coro",
+      "Medanos de Coro"
+    ],
+    "reject": [
+      "Atacama"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A9danos_de_Coro_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ve-018",
+    "text": "Which vast grassy plains have cowboys?",
+    "answer": "Llanos",
+    "accept": [
+      "Los Llanos"
+    ],
+    "reject": [
+      "Pampas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Llanos",
+    "checked": true
+  },
+  {
+    "id": "ve-019",
+    "text": "Which round corn bread is stuffed with everything?",
+    "answer": "Arepa",
+    "accept": [
+      "Arepas"
+    ],
+    "reject": [
+      "Tortilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arepa",
+    "checked": true
+  },
+  {
+    "id": "ve-020",
+    "text": "Which dish has black beans, beef, rice and plantain?",
+    "answer": "Pabellón",
+    "accept": [
+      "Pabellon",
+      "Pabellón criollo",
+      "Pabellon criollo"
+    ],
+    "reject": [
+      "Asado negro"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pabell%C3%B3n_criollo",
+    "checked": true
+  },
+  {
+    "id": "ve-021",
+    "text": "Which Christmas parcel is wrapped in plantain leaves?",
+    "answer": "Hallaca",
+    "accept": [
+      "Hallacas"
+    ],
+    "reject": [
+      "Tamal"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hallaca",
+    "checked": true
+  },
+  {
+    "id": "ve-022",
+    "text": "Which sweet corn pancake is filled with cheese?",
+    "answer": "Cachapa",
+    "accept": [
+      "Cachapas"
+    ],
+    "reject": [
+      "Arepa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cachapa",
+    "checked": true
+  },
+  {
+    "id": "ve-023",
+    "text": "Which cheese-filled fried sticks are at every party?",
+    "answer": "Tequeños",
+    "accept": [
+      "Tequeno",
+      "Tequeño",
+      "Tequenos"
+    ],
+    "reject": [
+      "Empanadas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Teque%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "ve-024",
+    "text": "Which ham-filled bread is for Christmas?",
+    "answer": "Pan de jamón",
+    "accept": [
+      "Pan de jamon"
+    ],
+    "reject": [
+      "Hallaca"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ve-025",
+    "text": "Which cold cinnamon rice drink is a treat?",
+    "answer": "Chicha",
+    "accept": [
+      "Chicha venezolana",
+      "Chicha de arroz"
+    ],
+    "reject": [
+      "Horchata"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chicha",
+    "checked": true
+  },
+  {
+    "id": "ve-026",
+    "text": "Which bean grown here makes prized chocolate?",
+    "answer": "Cacao",
+    "accept": [
+      "Cocoa",
+      "Criollo"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chuao",
+    "checked": true
+  },
+  {
+    "id": "ve-027",
+    "text": "Which four-stringed instrument plays joropo?",
+    "answer": "Cuatro",
+    "accept": [],
+    "reject": [
+      "Guitar",
+      "Ukulele"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuatro_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "ve-028",
+    "text": "Which fast harp dance is the national dance?",
+    "answer": "Joropo",
+    "accept": [],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joropo",
+    "checked": true
+  },
+  {
+    "id": "ve-029",
+    "text": "Which conductor came from El Sistema?",
+    "answer": "Dudamel",
+    "accept": [
+      "Gustavo Dudamel"
+    ],
+    "reject": [
+      "Abreu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gustavo_Dudamel",
+    "checked": true
+  },
+  {
+    "id": "ve-030",
+    "text": "Which beauty contest has Venezuela won seven times?",
+    "answer": "Miss Universe",
+    "accept": [],
+    "reject": [
+      "Miss World"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miss_Venezuela",
+    "checked": true
+  },
+  {
+    "id": "ve-031",
+    "text": "Which novelist was president and wrote \"Doña Bárbara\"?",
+    "answer": "Rómulo Gallegos",
+    "accept": [
+      "Gallegos",
+      "Romulo Gallegos"
+    ],
+    "reject": [
+      "Uslar Pietri"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/R%C3%B3mulo_Gallegos",
+    "checked": true
+  },
+  {
+    "id": "ve-032",
+    "text": "Which architect's university campus is on UNESCO's list?",
+    "answer": "Villanueva",
+    "accept": [
+      "Carlos Raúl Villanueva",
+      "Carlos Raul Villanueva"
+    ],
+    "reject": [
+      "Niemeyer"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Ra%C3%BAl_Villanueva",
+    "checked": true
+  },
+  {
+    "id": "ve-033",
+    "text": "Which sport is more popular than football?",
+    "answer": "Baseball",
+    "accept": [
+      "Béisbol"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baseball_in_Venezuela",
+    "checked": true
+  },
+  {
+    "id": "ve-034",
+    "text": "Which hitter won the Triple Crown in 2012?",
+    "answer": "Miguel Cabrera",
+    "accept": [
+      "Cabrera",
+      "Miggy"
+    ],
+    "reject": [
+      "Altuve"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miguel_Cabrera",
+    "checked": true
+  },
+  {
+    "id": "ve-035",
+    "text": "Which small second baseman won MVP in 2017?",
+    "answer": "Altuve",
+    "accept": [
+      "José Altuve",
+      "Jose Altuve"
+    ],
+    "reject": [
+      "Cabrera"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jose_Altuve",
+    "checked": true
+  },
+  {
+    "id": "ve-036",
+    "text": "Which triple jumper won gold in Tokyo?",
+    "answer": "Yulimar Rojas",
+    "accept": [
+      "Rojas"
+    ],
+    "reject": [
+      "Ibargüen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yulimar_Rojas",
+    "checked": true
+  },
+  {
+    "id": "ve-037",
+    "text": "Which fencer won gold in 2012 and rode the Tube?",
+    "answer": "Rubén Limardo",
+    "accept": [
+      "Limardo",
+      "Ruben Limardo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Limardo",
+    "checked": true
+  },
+  {
+    "id": "ve-038",
+    "text": "Which team colour gives the football team its nickname?",
+    "answer": "Red wine",
+    "accept": [
+      "Vinotinto",
+      "La Vinotinto",
+      "Burgundy",
+      "Wine red",
+      "Maroon"
+    ],
+    "reject": [
+      "Yellow"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Venezuela_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ve-039",
+    "text": "Which racing driver won the 2012 Spanish Grand Prix?",
+    "answer": "Maldonado",
+    "accept": [
+      "Pastor Maldonado"
+    ],
+    "reject": [
+      "Montoya"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pastor_Maldonado",
+    "checked": true
+  },
+  {
+    "id": "ve-040",
+    "text": "What currency is used?",
+    "answer": "Bolívar",
+    "accept": [
+      "Bolivar",
+      "Bolívares",
+      "Bolivares",
+      "Bolos"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Venezuelan_bol%C3%ADvar",
+    "checked": true
+  },
+  {
+    "id": "ve-041",
+    "text": "What are the flag's colours: yellow, blue and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Venezuela",
+    "checked": true
+  }
+]

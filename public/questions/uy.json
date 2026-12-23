@@ -1,0 +1,639 @@
+[
+  {
+    "id": "uy-001",
+    "text": "Which hero is honoured with a mausoleum in the capital?",
+    "answer": "Artigas",
+    "accept": [
+      "José Artigas",
+      "Jose Artigas",
+      "José Gervasio Artigas"
+    ],
+    "reject": [
+      "Bolívar",
+      "Lavalleja"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Gervasio_Artigas",
+    "checked": true
+  },
+  {
+    "id": "uy-002",
+    "text": "How many \"Orientals\" landed in 1825 to start the revolt?",
+    "answer": "33",
+    "accept": [
+      "Thirty-three",
+      "Thirty three",
+      "Treinta y Tres"
+    ],
+    "reject": [
+      "12",
+      "100"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thirty-Three_Orientals",
+    "checked": true
+  },
+  {
+    "id": "uy-003",
+    "text": "Which country did Uruguay break from in 1828?",
+    "answer": "Brazil",
+    "accept": [
+      "Brasil"
+    ],
+    "reject": [
+      "Spain",
+      "Argentina"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cisplatine_War",
+    "checked": true
+  },
+  {
+    "id": "uy-004",
+    "text": "Which indigenous warriors lived here before the Spanish?",
+    "answer": "Charrúa",
+    "accept": [
+      "Charrua",
+      "Charrúas",
+      "Charruas"
+    ],
+    "reject": [
+      "Guaraní",
+      "Inca"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charr%C3%BAa",
+    "checked": true
+  },
+  {
+    "id": "uy-005",
+    "text": "Which president lived simply and drove a blue Beetle?",
+    "answer": "Mujica",
+    "accept": [
+      "José Mujica",
+      "Pepe Mujica",
+      "Jose Mujica"
+    ],
+    "reject": [
+      "Vázquez"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mujica",
+    "checked": true
+  },
+  {
+    "id": "uy-006",
+    "text": "Which 1939 battle ended with a German ship scuttled?",
+    "answer": "River Plate",
+    "accept": [
+      "Battle of the River Plate",
+      "Graf Spee"
+    ],
+    "reject": [
+      "Jutland"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate",
+    "checked": true
+  },
+  {
+    "id": "uy-007",
+    "text": "What is the capital of Uruguay?",
+    "answer": "Montevideo",
+    "accept": [],
+    "reject": [
+      "Punta del Este",
+      "Asunción"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montevideo",
+    "checked": true
+  },
+  {
+    "id": "uy-008",
+    "text": "Which glamorous beach resort has a giant hand?",
+    "answer": "Punta del Este",
+    "accept": [
+      "Punta"
+    ],
+    "reject": [
+      "Piriápolis"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Punta_del_Este",
+    "checked": true
+  },
+  {
+    "id": "uy-009",
+    "text": "Which old Portuguese town is a ferry from Buenos Aires?",
+    "answer": "Colonia",
+    "accept": [
+      "Colonia del Sacramento"
+    ],
+    "reject": [
+      "Salto"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colonia_del_Sacramento",
+    "checked": true
+  },
+  {
+    "id": "uy-010",
+    "text": "Which wide river mouth lies to the south?",
+    "answer": "Río de la Plata",
+    "accept": [
+      "River Plate",
+      "Rio de la Plata",
+      "Plata"
+    ],
+    "reject": [
+      "Amazon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C3%ADo_de_la_Plata",
+    "checked": true
+  },
+  {
+    "id": "uy-011",
+    "text": "Which off-grid beach village has a sea lion colony?",
+    "answer": "Cabo Polonio",
+    "accept": [],
+    "reject": [
+      "Punta del Diablo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cabo_Polonio",
+    "checked": true
+  },
+  {
+    "id": "uy-012",
+    "text": "Which waterfront promenade do people walk with mate?",
+    "answer": "Rambla",
+    "accept": [
+      "La Rambla",
+      "The Rambla"
+    ],
+    "reject": [
+      "Malecón"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rambla_of_Montevideo",
+    "checked": true
+  },
+  {
+    "id": "uy-013",
+    "text": "Which meatpacking town is on UNESCO's list?",
+    "answer": "Fray Bentos",
+    "accept": [],
+    "reject": [
+      "Paysandú"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fray_Bentos",
+    "checked": true
+  },
+  {
+    "id": "uy-014",
+    "text": "Which white sculpted house-hotel did Páez Vilaró build?",
+    "answer": "Casapueblo",
+    "accept": [],
+    "reject": [
+      "Palacio Salvo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Casapueblo",
+    "checked": true
+  },
+  {
+    "id": "uy-015",
+    "text": "Which 1928 tower was once the tallest in South America?",
+    "answer": "Palacio Salvo",
+    "accept": [
+      "Salvo Palace",
+      "Salvo"
+    ],
+    "reject": [
+      "Casapueblo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palacio_Salvo",
+    "checked": true
+  },
+  {
+    "id": "uy-016",
+    "text": "Which herbal drink do people carry with a thermos?",
+    "answer": "Mate",
+    "accept": [
+      "Maté",
+      "Yerba mate"
+    ],
+    "reject": [
+      "Coffee",
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "checked": true
+  },
+  {
+    "id": "uy-017",
+    "text": "Which giant steak sandwich is the national dish?",
+    "answer": "Chivito",
+    "accept": [],
+    "reject": [
+      "Milanesa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chivito_(sandwich)",
+    "checked": true
+  },
+  {
+    "id": "uy-018",
+    "text": "Which grilled meat feast is a way of life?",
+    "answer": "Asado",
+    "accept": [
+      "Barbecue",
+      "Parrilla",
+      "Parrillada"
+    ],
+    "reject": [
+      "Chivito"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asado",
+    "checked": true
+  },
+  {
+    "id": "uy-019",
+    "text": "Which caramel spread fills alfajores?",
+    "answer": "Dulce de leche",
+    "accept": [
+      "Dulce"
+    ],
+    "reject": [
+      "Nutella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alfajor",
+    "checked": true
+  },
+  {
+    "id": "uy-020",
+    "text": "Which red grape is the national star?",
+    "answer": "Tannat",
+    "accept": [],
+    "reject": [
+      "Malbec"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tannat",
+    "checked": true
+  },
+  {
+    "id": "uy-021",
+    "text": "Which chickpea flour flatbread goes with pizza?",
+    "answer": "Fainá",
+    "accept": [
+      "Faina",
+      "Farinata"
+    ],
+    "reject": [
+      "Focaccia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Farinata",
+    "checked": true
+  },
+  {
+    "id": "uy-022",
+    "text": "Which seaweed fritters are sold on the coast?",
+    "answer": "Buñuelos",
+    "accept": [
+      "Buñuelos de algas",
+      "Bunuelos",
+      "Seaweed"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uruguayan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "uy-023",
+    "text": "Which drum-led music comes from Afro-Uruguayans?",
+    "answer": "Candombe",
+    "accept": [],
+    "reject": [
+      "Samba",
+      "Murga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Candombe",
+    "checked": true
+  },
+  {
+    "id": "uy-024",
+    "text": "Which satirical carnival singing group wears make-up?",
+    "answer": "Murga",
+    "accept": [
+      "Murgas"
+    ],
+    "reject": [
+      "Candombe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Murga",
+    "checked": true
+  },
+  {
+    "id": "uy-025",
+    "text": "Which tango was written by a Montevideo student in 1916?",
+    "answer": "La Cumparsita",
+    "accept": [
+      "Cumparsita"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_cumparsita",
+    "checked": true
+  },
+  {
+    "id": "uy-026",
+    "text": "Who wrote \"Open Veins of Latin America\"?",
+    "answer": "Galeano",
+    "accept": [
+      "Eduardo Galeano"
+    ],
+    "reject": [
+      "Benedetti"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eduardo_Galeano",
+    "checked": true
+  },
+  {
+    "id": "uy-027",
+    "text": "Which poet and novelist wrote \"The Truce\"?",
+    "answer": "Benedetti",
+    "accept": [
+      "Mario Benedetti"
+    ],
+    "reject": [
+      "Galeano",
+      "Onetti"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mario_Benedetti",
+    "checked": true
+  },
+  {
+    "id": "uy-028",
+    "text": "Which singer of \"Al otro lado del río\" won an Oscar?",
+    "answer": "Jorge Drexler",
+    "accept": [
+      "Drexler"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jorge_Drexler",
+    "checked": true
+  },
+  {
+    "id": "uy-029",
+    "text": "Which substance is in the title of the 2023 Andes survivors film?",
+    "answer": "Snow",
+    "accept": [
+      "Nieve",
+      "Society of the Snow",
+      "La sociedad de la nieve"
+    ],
+    "reject": [
+      "Ice"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Society_of_the_Snow",
+    "checked": true
+  },
+  {
+    "id": "uy-030",
+    "text": "Which year did Uruguay host and win the first World Cup?",
+    "answer": "1930",
+    "accept": [],
+    "reject": [
+      "1950",
+      "1934"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "uy-031",
+    "text": "What is the name for the 1950 shock win in Brazil?",
+    "answer": "Maracanazo",
+    "accept": [
+      "Maracanaço",
+      "Maracana",
+      "Maracanã"
+    ],
+    "reject": [
+      "Mineirazo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
+    "checked": true
+  },
+  {
+    "id": "uy-032",
+    "text": "Which striker bit opponents and scored for Barcelona?",
+    "answer": "Suárez",
+    "accept": [
+      "Luis Suárez",
+      "Suarez",
+      "Luis Suarez"
+    ],
+    "reject": [
+      "Cavani",
+      "Forlán"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "uy-033",
+    "text": "Which long-haired striker is PSG's old goal king?",
+    "answer": "Cavani",
+    "accept": [
+      "Edinson Cavani"
+    ],
+    "reject": [
+      "Suárez"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edinson_Cavani",
+    "checked": true
+  },
+  {
+    "id": "uy-034",
+    "text": "Which player won the 2010 Golden Ball?",
+    "answer": "Forlán",
+    "accept": [
+      "Forlan",
+      "Diego Forlán",
+      "Diego Forlan"
+    ],
+    "reject": [
+      "Suárez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diego_Forl%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "uy-035",
+    "text": "Which yellow and black club is one of the big two?",
+    "answer": "Peñarol",
+    "accept": [
+      "Penarol"
+    ],
+    "reject": [
+      "Nacional"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pe%C3%B1arol",
+    "checked": true
+  },
+  {
+    "id": "uy-036",
+    "text": "Which captain led the 1950 champions?",
+    "answer": "Obdulio Varela",
+    "accept": [
+      "Varela",
+      "Obdulio"
+    ],
+    "reject": [
+      "Schiaffino"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Obdulio_Varela",
+    "checked": true
+  },
+  {
+    "id": "uy-037",
+    "text": "Which stadium was built for the 1930 tournament?",
+    "answer": "Centenario",
+    "accept": [
+      "Estadio Centenario"
+    ],
+    "reject": [
+      "Maracanã"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Estadio_Centenario",
+    "checked": true
+  },
+  {
+    "id": "uy-038",
+    "text": "What shines in the corner of the flag?",
+    "answer": "Sun",
+    "accept": [
+      "The sun",
+      "Sun of May"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Uruguay",
+    "checked": true
+  },
+  {
+    "id": "uy-039",
+    "text": "What currency is used?",
+    "answer": "Peso",
+    "accept": [
+      "Uruguayan peso",
+      "UYU"
+    ],
+    "reject": [
+      "Real"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uruguayan_peso",
+    "checked": true
+  },
+  {
+    "id": "uy-040",
+    "text": "On which day of the month do families eat gnocchi?",
+    "answer": "29",
+    "accept": [
+      "29th",
+      "The 29th"
+    ],
+    "reject": [
+      "1",
+      "13"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gnocchi",
+    "checked": true
+  },
+  {
+    "id": "uy-041",
+    "text": "Which plant did Uruguay fully legalise first in 2013?",
+    "answer": "Cannabis",
+    "accept": [
+      "Marijuana",
+      "Weed",
+      "Marihuana"
+    ],
+    "reject": [
+      "Coca"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cannabis_in_Uruguay",
+    "checked": true
+  }
+]

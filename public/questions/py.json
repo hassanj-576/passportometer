@@ -1,0 +1,588 @@
+[
+  {
+    "id": "py-001",
+    "text": "Which 1864 war was fought against three neighbours?",
+    "answer": "Triple Alliance",
+    "accept": [
+      "War of the Triple Alliance",
+      "Paraguayan War",
+      "The Triple Alliance"
+    ],
+    "reject": [
+      "Chaco War"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paraguayan_War",
+    "checked": true
+  },
+  {
+    "id": "py-002",
+    "text": "Which 1930s war was fought against Bolivia?",
+    "answer": "Chaco",
+    "accept": [
+      "Chaco War",
+      "The Chaco War"
+    ],
+    "reject": [
+      "Triple Alliance"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chaco_War",
+    "checked": true
+  },
+  {
+    "id": "py-003",
+    "text": "Which general ruled from 1954 to 1989?",
+    "answer": "Stroessner",
+    "accept": [
+      "Alfredo Stroessner"
+    ],
+    "reject": [
+      "Francia"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alfredo_Stroessner",
+    "checked": true
+  },
+  {
+    "id": "py-004",
+    "text": "Which Catholic order built mission towns?",
+    "answer": "Jesuits",
+    "accept": [
+      "Jesuit"
+    ],
+    "reject": [
+      "Franciscans"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jesuit_Missions_of_La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1_and_Jes%C3%BAs_de_Tavarangue",
+    "checked": true
+  },
+  {
+    "id": "py-005",
+    "text": "Which leader called Supremo closed the borders?",
+    "answer": "Francia",
+    "accept": [
+      "José Gaspar Rodríguez de Francia",
+      "Dr Francia",
+      "Rodríguez de Francia"
+    ],
+    "reject": [
+      "López"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Gaspar_Rodr%C3%ADguez_de_Francia",
+    "checked": true
+  },
+  {
+    "id": "py-006",
+    "text": "Which marshal died in battle in 1870?",
+    "answer": "López",
+    "accept": [
+      "Lopez",
+      "Francisco Solano López",
+      "Solano López",
+      "Solano Lopez"
+    ],
+    "reject": [
+      "Stroessner"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Solano_L%C3%B3pez",
+    "checked": true
+  },
+  {
+    "id": "py-007",
+    "text": "Which Irish partner led women through the war?",
+    "answer": "Eliza Lynch",
+    "accept": [
+      "Lynch",
+      "Elisa Lynch"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eliza_Lynch",
+    "checked": true
+  },
+  {
+    "id": "py-008",
+    "text": "What is the capital of Paraguay?",
+    "answer": "Asunción",
+    "accept": [
+      "Asuncion"
+    ],
+    "reject": [
+      "Ciudad del Este",
+      "Montevideo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asunci%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "py-009",
+    "text": "Which giant dam is shared with Brazil?",
+    "answer": "Itaipu",
+    "accept": [
+      "Itaipú",
+      "Itaipu Dam"
+    ],
+    "reject": [
+      "Yacyretá"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+    "checked": true
+  },
+  {
+    "id": "py-010",
+    "text": "Which shopping city sits by the Brazilian border?",
+    "answer": "Ciudad del Este",
+    "accept": [],
+    "reject": [
+      "Encarnación"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ciudad_del_Este",
+    "checked": true
+  },
+  {
+    "id": "py-011",
+    "text": "Which hot dry region fills the west?",
+    "answer": "Chaco",
+    "accept": [
+      "Gran Chaco",
+      "The Chaco"
+    ],
+    "reject": [
+      "Pampas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gran_Chaco",
+    "checked": true
+  },
+  {
+    "id": "py-012",
+    "text": "Which southern city is the carnival capital?",
+    "answer": "Encarnación",
+    "accept": [
+      "Encarnacion"
+    ],
+    "reject": [
+      "Asunción"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Encarnaci%C3%B3n%2C_Paraguay",
+    "checked": true
+  },
+  {
+    "id": "py-013",
+    "text": "Which river splits the country in two?",
+    "answer": "Paraguay",
+    "accept": [
+      "Paraguay River",
+      "Río Paraguay"
+    ],
+    "reject": [
+      "Paraná",
+      "Pilcomayo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paraguay_River",
+    "checked": true
+  },
+  {
+    "id": "py-014",
+    "text": "Which lake is said to have turned blue by a blessing?",
+    "answer": "Ypacaraí",
+    "accept": [
+      "Ypacarai",
+      "Lake Ypacaraí"
+    ],
+    "reject": [
+      "Ypoá"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ypacara%C3%AD_Lake",
+    "checked": true
+  },
+  {
+    "id": "py-015",
+    "text": "Which town draws a huge pilgrimage every December?",
+    "answer": "Caacupé",
+    "accept": [
+      "Caacupe"
+    ],
+    "reject": [
+      "Luque"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caacup%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "py-016",
+    "text": "Which German-speaking religious farmers settled the Chaco?",
+    "answer": "Mennonites",
+    "accept": [
+      "Mennonite"
+    ],
+    "reject": [
+      "Amish"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mennonites_in_Paraguay",
+    "checked": true
+  },
+  {
+    "id": "py-017",
+    "text": "Which cold herbal drink is sipped all day?",
+    "answer": "Tereré",
+    "accept": [
+      "Terere"
+    ],
+    "reject": [
+      "Mate"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Terer%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "py-018",
+    "text": "Which \"soup\" is really a solid corn bread?",
+    "answer": "Sopa paraguaya",
+    "accept": [
+      "Paraguayan soup",
+      "Sopa"
+    ],
+    "reject": [
+      "Chipa guasu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sopa_paraguaya",
+    "checked": true
+  },
+  {
+    "id": "py-019",
+    "text": "Which cheesy ring bread is sold on buses?",
+    "answer": "Chipa",
+    "accept": [
+      "Chipá"
+    ],
+    "reject": [
+      "Mbejú"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chipa",
+    "checked": true
+  },
+  {
+    "id": "py-020",
+    "text": "Which cheese and starch pancake is eaten in winter?",
+    "answer": "Mbejú",
+    "accept": [
+      "Mbeju"
+    ],
+    "reject": [
+      "Chipa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mbeju",
+    "checked": true
+  },
+  {
+    "id": "py-021",
+    "text": "Which fresh corn cake is softer than the solid soup?",
+    "answer": "Chipa guasu",
+    "accept": [
+      "Chipa guazú",
+      "Chipa guazu"
+    ],
+    "reject": [
+      "Mbejú"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chipa_guasu",
+    "checked": true
+  },
+  {
+    "id": "py-022",
+    "text": "Which sweet leaf plant comes from here?",
+    "answer": "Stevia",
+    "accept": [
+      "Ka'a he'ẽ",
+      "Kaa hee"
+    ],
+    "reject": [
+      "Sugar cane"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stevia_rebaudiana",
+    "checked": true
+  },
+  {
+    "id": "py-023",
+    "text": "Which grilled meat feast is for Sundays?",
+    "answer": "Asado",
+    "accept": [
+      "Barbecue",
+      "BBQ"
+    ],
+    "reject": [
+      "Feijoada"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asado",
+    "checked": true
+  },
+  {
+    "id": "py-024",
+    "text": "Which native language do most people speak?",
+    "answer": "Guaraní",
+    "accept": [
+      "Guarani"
+    ],
+    "reject": [
+      "Quechua",
+      "Aymara"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paraguayan_guaran%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "py-025",
+    "text": "Which lace is called \"spider web\"?",
+    "answer": "Ñandutí",
+    "accept": [
+      "Nanduti",
+      "Ñanduti"
+    ],
+    "reject": [
+      "Ao po'i"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%91andut%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "py-026",
+    "text": "Which stringed instrument is the national one?",
+    "answer": "Harp",
+    "accept": [
+      "Paraguayan harp",
+      "Arpa"
+    ],
+    "reject": [
+      "Guitar",
+      "Charango"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paraguayan_harp",
+    "checked": true
+  },
+  {
+    "id": "py-027",
+    "text": "Which novelist wrote \"I, the Supreme\"?",
+    "answer": "Roa Bastos",
+    "accept": [
+      "Augusto Roa Bastos",
+      "Bastos"
+    ],
+    "reject": [
+      "Neruda"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Augusto_Roa_Bastos",
+    "checked": true
+  },
+  {
+    "id": "py-028",
+    "text": "Which orchestra plays instruments made from rubbish?",
+    "answer": "Recycled",
+    "accept": [
+      "Recycled Orchestra",
+      "Cateura",
+      "Landfill Harmonic",
+      "Recycled Orchestra of Cateura"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Landfill_Harmonic",
+    "checked": true
+  },
+  {
+    "id": "py-029",
+    "text": "Which guitarist and composer wrote \"La Catedral\"?",
+    "answer": "Barrios",
+    "accept": [
+      "Agustín Barrios",
+      "Agustin Barrios",
+      "Mangoré",
+      "Mangore"
+    ],
+    "reject": [
+      "Segovia"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Barrios",
+    "checked": true
+  },
+  {
+    "id": "py-030",
+    "text": "What is unusual about the two sides of the flag?",
+    "answer": "Different",
+    "accept": [
+      "They are different",
+      "Two emblems",
+      "Not the same",
+      "They're different"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+    "checked": true
+  },
+  {
+    "id": "py-031",
+    "text": "What currency is used?",
+    "answer": "Guaraní",
+    "accept": [
+      "Guarani",
+      "Guaranies",
+      "PYG"
+    ],
+    "reject": [
+      "Peso",
+      "Real"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paraguayan_guaran%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "py-032",
+    "text": "Which goalkeeper took free kicks and scored?",
+    "answer": "Chilavert",
+    "accept": [
+      "José Luis Chilavert",
+      "Jose Luis Chilavert"
+    ],
+    "reject": [
+      "Bobadilla"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Chilavert",
+    "checked": true
+  },
+  {
+    "id": "py-033",
+    "text": "Which forward from Asunción played for Bayern and City?",
+    "answer": "Santa Cruz",
+    "accept": [
+      "Roque Santa Cruz",
+      "Roque"
+    ],
+    "reject": [
+      "Cardozo",
+      "Valdez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roque_Santa_Cruz",
+    "checked": true
+  },
+  {
+    "id": "py-034",
+    "text": "Which club has won three Copa Libertadores titles?",
+    "answer": "Olimpia",
+    "accept": [
+      "Club Olimpia"
+    ],
+    "reject": [
+      "Cerro Porteño"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Club_Olimpia",
+    "checked": true
+  },
+  {
+    "id": "py-035",
+    "text": "Which blue and red club is Olimpia's great rival?",
+    "answer": "Cerro Porteño",
+    "accept": [
+      "Cerro Porteno",
+      "Cerro"
+    ],
+    "reject": [
+      "Olimpia",
+      "Libertad"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cerro_Porte%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "py-036",
+    "text": "Which team knocked Paraguay out in 2010's quarter-final?",
+    "answer": "Spain",
+    "accept": [
+      "España"
+    ],
+    "reject": [
+      "Germany"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paraguay_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "py-037",
+    "text": "Which football body has its base in Luque?",
+    "answer": "CONMEBOL",
+    "accept": [],
+    "reject": [
+      "FIFA"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/CONMEBOL",
+    "checked": true
+  }
+]

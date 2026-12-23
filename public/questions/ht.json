@@ -1,0 +1,648 @@
+[
+  {
+    "id": "ht-001",
+    "text": "Which leader of the slave revolt was captured in 1802?",
+    "answer": "Toussaint",
+    "accept": [
+      "Toussaint Louverture",
+      "Louverture",
+      "Toussaint L'Ouverture"
+    ],
+    "reject": [
+      "Dessalines"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toussaint_Louverture",
+    "checked": true
+  },
+  {
+    "id": "ht-002",
+    "text": "In which year did Haiti become independent?",
+    "answer": "1804",
+    "accept": [],
+    "reject": [
+      "1791",
+      "1844"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ht-003",
+    "text": "Which general declared independence and became emperor?",
+    "answer": "Dessalines",
+    "accept": [
+      "Jean-Jacques Dessalines"
+    ],
+    "reject": [
+      "Toussaint",
+      "Christophe"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jean-Jacques_Dessalines",
+    "checked": true
+  },
+  {
+    "id": "ht-004",
+    "text": "Which king built the Citadelle?",
+    "answer": "Christophe",
+    "accept": [
+      "Henri Christophe",
+      "Henry Christophe"
+    ],
+    "reject": [
+      "Pétion"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henri_Christophe",
+    "checked": true
+  },
+  {
+    "id": "ht-005",
+    "text": "What was the colony called under France?",
+    "answer": "Saint-Domingue",
+    "accept": [
+      "Saint Domingue",
+      "St Domingue"
+    ],
+    "reject": [
+      "Hispaniola"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint-Domingue",
+    "checked": true
+  },
+  {
+    "id": "ht-006",
+    "text": "Which people lived here when Columbus came?",
+    "answer": "Taíno",
+    "accept": [
+      "Taino",
+      "Arawak"
+    ],
+    "reject": [
+      "Maya",
+      "Inca"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ta%C3%ADno",
+    "checked": true
+  },
+  {
+    "id": "ht-007",
+    "text": "Which country made Haiti pay a huge debt for its freedom?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "USA"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haitian_independence_debt",
+    "checked": true
+  },
+  {
+    "id": "ht-008",
+    "text": "What is the capital of Haiti?",
+    "answer": "Port-au-Prince",
+    "accept": [
+      "Port au Prince"
+    ],
+    "reject": [
+      "Cap-Haïtien"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port-au-Prince",
+    "checked": true
+  },
+  {
+    "id": "ht-009",
+    "text": "Which giant mountaintop fortress is in the north?",
+    "answer": "Citadelle",
+    "accept": [
+      "Citadelle Laferrière",
+      "The Citadelle",
+      "Citadelle Laferriere",
+      "Laferrière"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Citadelle_Laferri%C3%A8re",
+    "checked": true
+  },
+  {
+    "id": "ht-010",
+    "text": "Which ruined palace stands below the fortress?",
+    "answer": "Sans-Souci",
+    "accept": [
+      "Sans Souci",
+      "Sanssouci"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sans-Souci_Palace",
+    "checked": true
+  },
+  {
+    "id": "ht-011",
+    "text": "Which northern city is the second largest?",
+    "answer": "Cap-Haïtien",
+    "accept": [
+      "Cap Haitien",
+      "Cap-Haitien",
+      "Le Cap"
+    ],
+    "reject": [
+      "Jacmel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cap-Ha%C3%AFtien",
+    "checked": true
+  },
+  {
+    "id": "ht-012",
+    "text": "Which southern town is famous for papier-mâché carnival?",
+    "answer": "Jacmel",
+    "accept": [],
+    "reject": [
+      "Gonaïves"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jacmel",
+    "checked": true
+  },
+  {
+    "id": "ht-013",
+    "text": "Which island was once a pirate base?",
+    "answer": "Tortuga",
+    "accept": [
+      "La Tortue",
+      "Île de la Tortue"
+    ],
+    "reject": [
+      "Gonâve"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tortuga",
+    "checked": true
+  },
+  {
+    "id": "ht-014",
+    "text": "Which is the highest mountain?",
+    "answer": "Pic la Selle",
+    "accept": [
+      "La Selle",
+      "Chaîne de la Selle"
+    ],
+    "reject": [
+      "Macaya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pic_la_Selle",
+    "checked": true
+  },
+  {
+    "id": "ht-015",
+    "text": "Which large island lies in the bay by the capital?",
+    "answer": "Gonâve",
+    "accept": [
+      "Gonave",
+      "La Gonâve"
+    ],
+    "reject": [
+      "Tortuga"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gon%C3%A2ve_Island",
+    "checked": true
+  },
+  {
+    "id": "ht-016",
+    "text": "Which turquoise waterfall pool is near Jacmel?",
+    "answer": "Bassin Bleu",
+    "accept": [
+      "Bassin-Bleu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jacmel",
+    "checked": true
+  },
+  {
+    "id": "ht-017",
+    "text": "Which waterfall draws pilgrims each July?",
+    "answer": "Saut-d'Eau",
+    "accept": [
+      "Saut d'Eau",
+      "Sodo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saut-d'Eau",
+    "checked": true
+  },
+  {
+    "id": "ht-018",
+    "text": "Which pumpkin soup is eaten on 1 January?",
+    "answer": "Soup joumou",
+    "accept": [
+      "Joumou",
+      "Soupe joumou",
+      "Pumpkin soup",
+      "Squash soup"
+    ],
+    "reject": [
+      "Bouillon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soup_joumou",
+    "checked": true
+  },
+  {
+    "id": "ht-019",
+    "text": "Which fried pork cubes come with spicy slaw?",
+    "answer": "Griot",
+    "accept": [
+      "Griyo"
+    ],
+    "reject": [
+      "Tassot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Griot_(food)",
+    "checked": true
+  },
+  {
+    "id": "ht-020",
+    "text": "Which spicy pickled cabbage goes with fried food?",
+    "answer": "Pikliz",
+    "accept": [],
+    "reject": [
+      "Coleslaw"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pikliz",
+    "checked": true
+  },
+  {
+    "id": "ht-021",
+    "text": "Which twice-fried plantains are a side dish?",
+    "answer": "Bannann peze",
+    "accept": [
+      "Banane pesée",
+      "Banan peze",
+      "Tostones",
+      "Plantains"
+    ],
+    "reject": [
+      "Fries"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tostones",
+    "checked": true
+  },
+  {
+    "id": "ht-022",
+    "text": "Which black mushrooms colour a special rice?",
+    "answer": "Djon djon",
+    "accept": [
+      "Djondjon",
+      "Djon-djon",
+      "Diri ak djon djon"
+    ],
+    "reject": [
+      "Truffles"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ht-023",
+    "text": "Which rum has been made since 1862?",
+    "answer": "Barbancourt",
+    "accept": [
+      "Rhum Barbancourt"
+    ],
+    "reject": [
+      "Bacardi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rhum_Barbancourt",
+    "checked": true
+  },
+  {
+    "id": "ht-024",
+    "text": "Which raw sugarcane spirit is strong and clear?",
+    "answer": "Clairin",
+    "accept": [
+      "Kleren"
+    ],
+    "reject": [
+      "Rhum"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clairin",
+    "checked": true
+  },
+  {
+    "id": "ht-025",
+    "text": "Which root is used in the spicy fritters called accra?",
+    "answer": "Malanga",
+    "accept": [
+      "Taro",
+      "Malanga root"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ht-026",
+    "text": "Which peanut butter comes spicy with chilli?",
+    "answer": "Mamba",
+    "accept": [
+      "Manba"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ht-027",
+    "text": "What are the two official languages: French and ...?",
+    "answer": "Creole",
+    "accept": [
+      "Haitian Creole",
+      "Kreyòl",
+      "Kreyol"
+    ],
+    "reject": [
+      "English",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+    "checked": true
+  },
+  {
+    "id": "ht-028",
+    "text": "What currency is used?",
+    "answer": "Gourde",
+    "accept": [
+      "Haitian gourde",
+      "Goud"
+    ],
+    "reject": [
+      "Franc",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haitian_gourde",
+    "checked": true
+  },
+  {
+    "id": "ht-029",
+    "text": "What are the flag's two colours: blue and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Haiti",
+    "checked": true
+  },
+  {
+    "id": "ht-030",
+    "text": "Which tree stands on the coat of arms?",
+    "answer": "Palm",
+    "accept": [
+      "Palm tree",
+      "Royal palm"
+    ],
+    "reject": [
+      "Pine"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Haiti",
+    "checked": true
+  },
+  {
+    "id": "ht-031",
+    "text": "What are the brightly painted shared taxis called?",
+    "answer": "Tap taps",
+    "accept": [
+      "Tap tap",
+      "Tap-tap",
+      "Taptap",
+      "Tap-taps"
+    ],
+    "reject": [
+      "Matatu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tap_tap",
+    "checked": true
+  },
+  {
+    "id": "ht-032",
+    "text": "Which day in May is Flag Day?",
+    "answer": "18",
+    "accept": [
+      "18 May",
+      "May 18",
+      "18th"
+    ],
+    "reject": [
+      "1"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Haiti",
+    "checked": true
+  },
+  {
+    "id": "ht-033",
+    "text": "Which religion blends African spirits and saints?",
+    "answer": "Vodou",
+    "accept": [
+      "Voodoo",
+      "Vodun"
+    ],
+    "reject": [
+      "Santería"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haitian_Vodou",
+    "checked": true
+  },
+  {
+    "id": "ht-034",
+    "text": "Which Fugees rapper was born in Croix-des-Bouquets?",
+    "answer": "Wyclef Jean",
+    "accept": [
+      "Wyclef"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wyclef_Jean",
+    "checked": true
+  },
+  {
+    "id": "ht-035",
+    "text": "Which slow dance music is played by big bands?",
+    "answer": "Kompa",
+    "accept": [
+      "Compas",
+      "Konpa"
+    ],
+    "reject": [
+      "Zouk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Compas",
+    "checked": true
+  },
+  {
+    "id": "ht-036",
+    "text": "Which carnival street music uses bamboo horns?",
+    "answer": "Rara",
+    "accept": [
+      "Rara music"
+    ],
+    "reject": [
+      "Kompa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rara",
+    "checked": true
+  },
+  {
+    "id": "ht-037",
+    "text": "Which novelist wrote \"Breath, Eyes, Memory\"?",
+    "answer": "Danticat",
+    "accept": [
+      "Edwidge Danticat"
+    ],
+    "reject": [
+      "Laferrière"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Edwidge_Danticat",
+    "checked": true
+  },
+  {
+    "id": "ht-038",
+    "text": "Which artist painted skulls and crowns with Haitian roots?",
+    "answer": "Basquiat",
+    "accept": [
+      "Jean-Michel Basquiat"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+    "checked": true
+  },
+  {
+    "id": "ht-039",
+    "text": "Which sculptures in Croix-des-Bouquets are cut from drums?",
+    "answer": "Metal",
+    "accept": [
+      "Steel",
+      "Iron",
+      "Oil drum",
+      "Metalwork"
+    ],
+    "reject": [
+      "Wood"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Croix-des-Bouquets",
+    "checked": true
+  },
+  {
+    "id": "ht-040",
+    "text": "Which tennis star has a Haitian father?",
+    "answer": "Naomi Osaka",
+    "accept": [
+      "Osaka"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+    "checked": true
+  },
+  {
+    "id": "ht-041",
+    "text": "Which World Cup did Haiti play in the 1970s?",
+    "answer": "1974",
+    "accept": [],
+    "reject": [
+      "1978",
+      "1970"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Haiti_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ht-042",
+    "text": "Who scored against Italy's Dino Zoff in 1974?",
+    "answer": "Sanon",
+    "accept": [
+      "Emmanuel Sanon",
+      "Manno Sanon"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emmanuel_Sanon",
+    "checked": true
+  }
+]

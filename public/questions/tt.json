@@ -1,0 +1,655 @@
+[
+  {
+    "id": "tt-001",
+    "text": "Who arrived as indentured workers from 1845?",
+    "answer": "Indians",
+    "accept": [
+      "Indian",
+      "Indentured labourers",
+      "Indian labourers",
+      "Indentured workers"
+    ],
+    "reject": [
+      "Chinese"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indo%E2%80%93Trinidadians_and_Tobagonians",
+    "checked": true
+  },
+  {
+    "id": "tt-002",
+    "text": "In which year did the country become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1976"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-003",
+    "text": "Which scholar was the first prime minister?",
+    "answer": "Eric Williams",
+    "accept": [
+      "Williams"
+    ],
+    "reject": [
+      "Panday"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eric_Williams",
+    "checked": true
+  },
+  {
+    "id": "tt-004",
+    "text": "Which explorer named the larger island in 1498?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus"
+    ],
+    "reject": [
+      "Raleigh"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trinidad",
+    "checked": true
+  },
+  {
+    "id": "tt-005",
+    "text": "Which European power held the big island until 1797?",
+    "answer": "Spain",
+    "accept": [
+      "Spanish"
+    ],
+    "reject": [
+      "France",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/History_of_Trinidad_and_Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-006",
+    "text": "What is the capital?",
+    "answer": "Port of Spain",
+    "accept": [],
+    "reject": [
+      "San Fernando",
+      "Scarborough"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_of_Spain",
+    "checked": true
+  },
+  {
+    "id": "tt-007",
+    "text": "Which is the smaller island?",
+    "answer": "Tobago",
+    "accept": [],
+    "reject": [
+      "Trinidad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-008",
+    "text": "Which lake is full of natural asphalt?",
+    "answer": "Pitch Lake",
+    "accept": [
+      "La Brea",
+      "Pitch",
+      "The Pitch Lake"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pitch_Lake",
+    "checked": true
+  },
+  {
+    "id": "tt-009",
+    "text": "Which beach is known for shark sandwiches?",
+    "answer": "Maracas",
+    "accept": [
+      "Maracas Beach",
+      "Maracas Bay"
+    ],
+    "reject": [
+      "Las Cuevas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bake_and_shark",
+    "checked": true
+  },
+  {
+    "id": "tt-010",
+    "text": "Which swamp turns red with birds at sunset?",
+    "answer": "Caroni",
+    "accept": [
+      "Caroni Swamp"
+    ],
+    "reject": [
+      "Nariva"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caroni_Swamp",
+    "checked": true
+  },
+  {
+    "id": "tt-011",
+    "text": "Which reef in Tobago is seen by glass-bottom boat?",
+    "answer": "Buccoo",
+    "accept": [
+      "Buccoo Reef"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buccoo_Reef",
+    "checked": true
+  },
+  {
+    "id": "tt-012",
+    "text": "Which southern city is the industrial centre?",
+    "answer": "San Fernando",
+    "accept": [],
+    "reject": [
+      "Arima"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Fernando%2C_Trinidad_and_Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-013",
+    "text": "Which shallow warm pool of sea is off Tobago?",
+    "answer": "Nylon Pool",
+    "accept": [
+      "The Nylon Pool"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nylon_Pool",
+    "checked": true
+  },
+  {
+    "id": "tt-014",
+    "text": "Which huge round park is the capital's heart?",
+    "answer": "Savannah",
+    "accept": [
+      "Queen's Park Savannah",
+      "The Savannah",
+      "Queens Park Savannah"
+    ],
+    "reject": [
+      "Woodford Square"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Queen's_Park_Savannah",
+    "checked": true
+  },
+  {
+    "id": "tt-015",
+    "text": "Which is the highest mountain?",
+    "answer": "El Cerro",
+    "accept": [
+      "Cerro del Aripo",
+      "El Cerro del Aripo",
+      "Aripo"
+    ],
+    "reject": [
+      "El Tucuche"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_Cerro_del_Aripo",
+    "checked": true
+  },
+  {
+    "id": "tt-016",
+    "text": "Which street breakfast is two soft baras with channa?",
+    "answer": "Doubles",
+    "accept": [
+      "Double"
+    ],
+    "reject": [
+      "Roti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doubles_(food)",
+    "checked": true
+  },
+  {
+    "id": "tt-017",
+    "text": "Which curry wrap comes in soft or flaky bread?",
+    "answer": "Roti",
+    "accept": [
+      "Dhalpuri",
+      "Buss up shut"
+    ],
+    "reject": [
+      "Doubles"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roti",
+    "checked": true
+  },
+  {
+    "id": "tt-018",
+    "text": "Which rice, pigeon peas and coconut dish is browned in sugar?",
+    "answer": "Pelau",
+    "accept": [],
+    "reject": [
+      "Callaloo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pelau",
+    "checked": true
+  },
+  {
+    "id": "tt-019",
+    "text": "Which fried shark sandwich is for the beach?",
+    "answer": "Bake and shark",
+    "accept": [
+      "Shark and bake"
+    ],
+    "reject": [
+      "Doubles"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bake_and_shark",
+    "checked": true
+  },
+  {
+    "id": "tt-020",
+    "text": "Which green leaf and okra dish is for Sundays?",
+    "answer": "Callaloo",
+    "accept": [],
+    "reject": [
+      "Pelau"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Callaloo",
+    "checked": true
+  },
+  {
+    "id": "tt-021",
+    "text": "Which aromatic cocktail bitters are made here?",
+    "answer": "Angostura",
+    "accept": [
+      "Angostura bitters"
+    ],
+    "reject": [
+      "Campari"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angostura_bitters",
+    "checked": true
+  },
+  {
+    "id": "tt-022",
+    "text": "Which herb is like strong coriander?",
+    "answer": "Shado beni",
+    "accept": [
+      "Culantro",
+      "Bandhania",
+      "Chadon beni"
+    ],
+    "reject": [
+      "Basil"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eryngium_foetidum",
+    "checked": true
+  },
+  {
+    "id": "tt-023",
+    "text": "Which Christmas parcels are wrapped in banana leaf?",
+    "answer": "Pastelles",
+    "accept": [
+      "Pastelle"
+    ],
+    "reject": [
+      "Tamales"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hallaca",
+    "checked": true
+  },
+  {
+    "id": "tt-024",
+    "text": "Which instrument was made from oil drums?",
+    "answer": "Steelpan",
+    "accept": [
+      "Steel pan",
+      "Pan",
+      "Steel drum",
+      "Steel drums",
+      "Steelpans"
+    ],
+    "reject": [
+      "Tassa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Steelpan",
+    "checked": true
+  },
+  {
+    "id": "tt-025",
+    "text": "Which witty song style did Mighty Sparrow sing?",
+    "answer": "Calypso",
+    "accept": [],
+    "reject": [
+      "Soca",
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Calypso_music",
+    "checked": true
+  },
+  {
+    "id": "tt-026",
+    "text": "Which faster party music did Lord Shorty invent?",
+    "answer": "Soca",
+    "accept": [],
+    "reject": [
+      "Calypso",
+      "Chutney"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soca_music",
+    "checked": true
+  },
+  {
+    "id": "tt-027",
+    "text": "Which pre-dawn carnival party covers people in mud?",
+    "answer": "J'ouvert",
+    "accept": [
+      "Jouvert",
+      "Jouvay"
+    ],
+    "reject": [
+      "Panorama"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/J'ouvert",
+    "checked": true
+  },
+  {
+    "id": "tt-028",
+    "text": "Which under-the-pole dance is a party game?",
+    "answer": "Limbo",
+    "accept": [],
+    "reject": [
+      "Bele"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "checked": true
+  },
+  {
+    "id": "tt-029",
+    "text": "Which Nobel-winning writer wrote \"A House for Mr Biswas\"?",
+    "answer": "Naipaul",
+    "accept": [
+      "V. S. Naipaul",
+      "VS Naipaul"
+    ],
+    "reject": [
+      "Walcott"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+    "checked": true
+  },
+  {
+    "id": "tt-030",
+    "text": "Which rapper of \"Super Bass\" was born in Port of Spain?",
+    "answer": "Nicki Minaj",
+    "accept": [
+      "Minaj"
+    ],
+    "reject": [
+      "Cardi B"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicki_Minaj",
+    "checked": true
+  },
+  {
+    "id": "tt-031",
+    "text": "Which carnival characters walk on tall stilts?",
+    "answer": "Moko jumbies",
+    "accept": [
+      "Moko jumbie",
+      "Mocko jumbie",
+      "Moko Jumbies"
+    ],
+    "reject": [
+      "Midnight robbers"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moko_jumbie",
+    "checked": true
+  },
+  {
+    "id": "tt-032",
+    "text": "Which steelband contest is held at carnival?",
+    "answer": "Panorama",
+    "accept": [
+      "The Panorama"
+    ],
+    "reject": [
+      "J'ouvert"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Panorama_(music_competition)",
+    "checked": true
+  },
+  {
+    "id": "tt-033",
+    "text": "Which two colours join black on the flag: white and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Trinidad_and_Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-034",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Trinidad and Tobago dollar",
+      "TT dollar",
+      "TTD"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_dollar",
+    "checked": true
+  },
+  {
+    "id": "tt-035",
+    "text": "Which red bird is a national bird?",
+    "answer": "Scarlet ibis",
+    "accept": [
+      "Ibis",
+      "The scarlet ibis"
+    ],
+    "reject": [
+      "Flamingo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Scarlet_ibis",
+    "checked": true
+  },
+  {
+    "id": "tt-036",
+    "text": "What does \"liming\" mean?",
+    "answer": "Hanging out",
+    "accept": [
+      "Hang out",
+      "Chilling",
+      "Relaxing",
+      "Socialising",
+      "Socializing",
+      "Chilling out",
+      "Doing nothing"
+    ],
+    "reject": [
+      "Cooking"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+    "checked": true
+  },
+  {
+    "id": "tt-037",
+    "text": "Which Hindu festival of lights is a public holiday?",
+    "answer": "Diwali",
+    "accept": [
+      "Divali",
+      "Deepavali"
+    ],
+    "reject": [
+      "Holi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diwali",
+    "checked": true
+  },
+  {
+    "id": "tt-038",
+    "text": "Which batsman made 400 not out in a Test?",
+    "answer": "Brian Lara",
+    "accept": [
+      "Lara"
+    ],
+    "reject": [
+      "Gayle"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara",
+    "checked": true
+  },
+  {
+    "id": "tt-039",
+    "text": "Which striker starred with Andy Cole at Manchester United?",
+    "answer": "Dwight Yorke",
+    "accept": [
+      "Yorke"
+    ],
+    "reject": [
+      "Latapy"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dwight_Yorke",
+    "checked": true
+  },
+  {
+    "id": "tt-040",
+    "text": "Which World Cup did the Soca Warriors play in?",
+    "answer": "2006",
+    "accept": [],
+    "reject": [
+      "2002",
+      "2010"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "tt-041",
+    "text": "Which sprinter won 100m gold in Montreal in 1976?",
+    "answer": "Hasely Crawford",
+    "accept": [
+      "Crawford"
+    ],
+    "reject": [
+      "Boldon"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hasely_Crawford",
+    "checked": true
+  },
+  {
+    "id": "tt-042",
+    "text": "Which sprinter won four medals in 1996 and 2000?",
+    "answer": "Ato Boldon",
+    "accept": [
+      "Boldon"
+    ],
+    "reject": [
+      "Crawford"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ato_Boldon",
+    "checked": true
+  },
+  {
+    "id": "tt-043",
+    "text": "Which teenager won javelin gold in 2012?",
+    "answer": "Keshorn Walcott",
+    "accept": [
+      "Walcott"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Keshorn_Walcott",
+    "checked": true
+  }
+]

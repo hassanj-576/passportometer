@@ -1,0 +1,583 @@
+[
+  {
+    "id": "do-001",
+    "text": "Which explorer landed on the island in 1492?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus",
+      "Colón"
+    ],
+    "reject": [
+      "Cortés"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hispaniola",
+    "checked": true
+  },
+  {
+    "id": "do-002",
+    "text": "Which country shares the island?",
+    "answer": "Haiti",
+    "accept": [
+      "Haití"
+    ],
+    "reject": [
+      "Cuba",
+      "Jamaica"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hispaniola",
+    "checked": true
+  },
+  {
+    "id": "do-003",
+    "text": "From which country did it become independent in 1844?",
+    "answer": "Haiti",
+    "accept": [
+      "Haití"
+    ],
+    "reject": [
+      "Spain",
+      "USA"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "do-004",
+    "text": "Which founding father led La Trinitaria?",
+    "answer": "Duarte",
+    "accept": [
+      "Juan Pablo Duarte"
+    ],
+    "reject": [
+      "Mella",
+      "Sánchez"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juan_Pablo_Duarte",
+    "checked": true
+  },
+  {
+    "id": "do-005",
+    "text": "Which dictator ruled from 1930 to 1961?",
+    "answer": "Trujillo",
+    "accept": [
+      "Rafael Trujillo"
+    ],
+    "reject": [
+      "Balaguer"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rafael_Trujillo",
+    "checked": true
+  },
+  {
+    "id": "do-006",
+    "text": "What code name did the Mirabal sisters use?",
+    "answer": "Butterflies",
+    "accept": [
+      "Las Mariposas",
+      "Mariposas",
+      "The Butterflies"
+    ],
+    "reject": [
+      "Roses"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mirabal_sisters",
+    "checked": true
+  },
+  {
+    "id": "do-007",
+    "text": "What is the capital of the Dominican Republic?",
+    "answer": "Santo Domingo",
+    "accept": [],
+    "reject": [
+      "Santiago",
+      "San Juan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Santo_Domingo",
+    "checked": true
+  },
+  {
+    "id": "do-008",
+    "text": "Which eastern resort area is full of all-inclusive hotels?",
+    "answer": "Punta Cana",
+    "accept": [],
+    "reject": [
+      "Puerto Plata"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Punta_Cana",
+    "checked": true
+  },
+  {
+    "id": "do-009",
+    "text": "Which is the highest mountain in the Caribbean?",
+    "answer": "Pico Duarte",
+    "accept": [
+      "Duarte"
+    ],
+    "reject": [
+      "La Pelona"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pico_Duarte",
+    "checked": true
+  },
+  {
+    "id": "do-010",
+    "text": "Which peninsula do humpback whales visit?",
+    "answer": "Samaná",
+    "accept": [
+      "Samana"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saman%C3%A1_Bay",
+    "checked": true
+  },
+  {
+    "id": "do-011",
+    "text": "Which salty lake lies below sea level and has crocodiles?",
+    "answer": "Enriquillo",
+    "accept": [
+      "Lake Enriquillo"
+    ],
+    "reject": [
+      "Oviedo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Enriquillo",
+    "checked": true
+  },
+  {
+    "id": "do-012",
+    "text": "Which second city is in the Cibao valley?",
+    "answer": "Santiago",
+    "accept": [
+      "Santiago de los Caballeros"
+    ],
+    "reject": [
+      "La Vega"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros",
+    "checked": true
+  },
+  {
+    "id": "do-013",
+    "text": "Which island is a classic day trip from Bayahibe?",
+    "answer": "Saona",
+    "accept": [
+      "Isla Saona",
+      "Saona Island"
+    ],
+    "reject": [
+      "Catalina"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saona_Island",
+    "checked": true
+  },
+  {
+    "id": "do-014",
+    "text": "Which colonial street was the first in the Americas?",
+    "answer": "Las Damas",
+    "accept": [
+      "Calle Las Damas"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo)",
+    "checked": true
+  },
+  {
+    "id": "do-015",
+    "text": "Which plate of rice, beans and meat is \"the flag\"?",
+    "answer": "La bandera",
+    "accept": [
+      "Bandera",
+      "La bandera dominicana"
+    ],
+    "reject": [
+      "Sancocho"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+    "checked": true
+  },
+  {
+    "id": "do-016",
+    "text": "Which mashed plantains are eaten at breakfast?",
+    "answer": "Mangú",
+    "accept": [
+      "Mangu"
+    ],
+    "reject": [
+      "Mofongo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mang%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "do-017",
+    "text": "Which rich stew uses up to seven meats?",
+    "answer": "Sancocho",
+    "accept": [],
+    "reject": [
+      "Asopao"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sancocho",
+    "checked": true
+  },
+  {
+    "id": "do-018",
+    "text": "Which rum, wine, bark and herb mix is a \"tonic\"?",
+    "answer": "Mamajuana",
+    "accept": [
+      "Mama Juana"
+    ],
+    "reject": [
+      "Brugal"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mama_Juana",
+    "checked": true
+  },
+  {
+    "id": "do-019",
+    "text": "Which juice and milk drink means \"to die dreaming\"?",
+    "answer": "Morir soñando",
+    "accept": [
+      "Morir sonando"
+    ],
+    "reject": [
+      "Batida"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Morir_so%C3%B1ando",
+    "checked": true
+  },
+  {
+    "id": "do-020",
+    "text": "Which sweet bean dessert is made at Easter?",
+    "answer": "Habichuelas",
+    "accept": [
+      "Habichuelas con dulce",
+      "Sweet beans",
+      "Beans"
+    ],
+    "reject": [
+      "Flan"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Habichuelas_con_dulce",
+    "checked": true
+  },
+  {
+    "id": "do-021",
+    "text": "Which fried salami, cheese and eggs breakfast is called three ...?",
+    "answer": "Golpes",
+    "accept": [
+      "Los tres golpes",
+      "Hits",
+      "Tres golpes"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mang%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "do-022",
+    "text": "Which blue stone is found only here?",
+    "answer": "Larimar",
+    "accept": [],
+    "reject": [
+      "Amber",
+      "Turquoise"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Larimar",
+    "checked": true
+  },
+  {
+    "id": "do-023",
+    "text": "What currency is used?",
+    "answer": "Peso",
+    "accept": [
+      "Dominican peso",
+      "DOP"
+    ],
+    "reject": [
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominican_peso",
+    "checked": true
+  },
+  {
+    "id": "do-024",
+    "text": "Which book is open on the flag's coat of arms?",
+    "answer": "Bible",
+    "accept": [
+      "The Bible"
+    ],
+    "reject": [
+      "Constitution"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Dominican_Republic",
+    "checked": true
+  },
+  {
+    "id": "do-025",
+    "text": "What is a small neighbourhood corner shop called?",
+    "answer": "Colmado",
+    "accept": [
+      "Colmados"
+    ],
+    "reject": [
+      "Bodega"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/General_store",
+    "checked": true
+  },
+  {
+    "id": "do-026",
+    "text": "Which fast two-step dance is the national dance?",
+    "answer": "Merengue",
+    "accept": [],
+    "reject": [
+      "Bachata",
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Merengue_music",
+    "checked": true
+  },
+  {
+    "id": "do-027",
+    "text": "Which guitar music of heartbreak did Aventura make global?",
+    "answer": "Bachata",
+    "accept": [],
+    "reject": [
+      "Merengue"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bachata_(music)",
+    "checked": true
+  },
+  {
+    "id": "do-028",
+    "text": "Which singer is the King of Bachata?",
+    "answer": "Romeo Santos",
+    "accept": [
+      "Romeo"
+    ],
+    "reject": [
+      "Prince Royce"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Romeo_Santos",
+    "checked": true
+  },
+  {
+    "id": "do-029",
+    "text": "Which singer made \"Ojalá que llueva café\"?",
+    "answer": "Guerra",
+    "accept": [
+      "Juan Luis Guerra"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Luis_Guerra",
+    "checked": true
+  },
+  {
+    "id": "do-030",
+    "text": "Which writer won a Pulitzer for \"Oscar Wao\"?",
+    "answer": "Junot Díaz",
+    "accept": [
+      "Díaz",
+      "Diaz",
+      "Junot Diaz"
+    ],
+    "reject": [
+      "Julia Alvarez"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Junot_D%C3%ADaz",
+    "checked": true
+  },
+  {
+    "id": "do-031",
+    "text": "Which fashion designer dressed America's First Ladies?",
+    "answer": "De la Renta",
+    "accept": [
+      "Oscar de la Renta"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oscar_de_la_Renta",
+    "checked": true
+  },
+  {
+    "id": "do-032",
+    "text": "Which actor played Uhura in \"Star Trek\" and Gamora?",
+    "answer": "Zoe Saldaña",
+    "accept": [
+      "Saldaña",
+      "Zoe Saldana",
+      "Saldana"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zoe_Salda%C3%B1a",
+    "checked": true
+  },
+  {
+    "id": "do-033",
+    "text": "Which February party has devils with whips in La Vega?",
+    "answer": "Carnival",
+    "accept": [
+      "Carnaval"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+    "checked": true
+  },
+  {
+    "id": "do-034",
+    "text": "Which sport sends hundreds of Dominicans to the US?",
+    "answer": "Baseball",
+    "accept": [
+      "Béisbol",
+      "Pelota"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baseball_in_the_Dominican_Republic",
+    "checked": true
+  },
+  {
+    "id": "do-035",
+    "text": "Which Red Sox slugger was called Big Papi?",
+    "answer": "David Ortiz",
+    "accept": [
+      "Ortiz",
+      "Big Papi"
+    ],
+    "reject": [
+      "Ramírez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_Ortiz",
+    "checked": true
+  },
+  {
+    "id": "do-036",
+    "text": "Which pitcher won three Cy Young awards by 2000?",
+    "answer": "Pedro Martínez",
+    "accept": [
+      "Martínez",
+      "Martinez",
+      "Pedro Martinez"
+    ],
+    "reject": [
+      "Marichal"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez",
+    "checked": true
+  },
+  {
+    "id": "do-037",
+    "text": "Which hurdler won Olympic gold in 2004 and 2012?",
+    "answer": "Félix Sánchez",
+    "accept": [
+      "Sánchez",
+      "Sanchez",
+      "Felix Sanchez"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez",
+    "checked": true
+  },
+  {
+    "id": "do-038",
+    "text": "Which woman won 400m gold in Paris?",
+    "answer": "Paulino",
+    "accept": [
+      "Marileidy Paulino"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marileidy_Paulino",
+    "checked": true
+  },
+  {
+    "id": "do-039",
+    "text": "Which giant first baseman hit 700 home runs?",
+    "answer": "Albert Pujols",
+    "accept": [
+      "Pujols"
+    ],
+    "reject": [
+      "Ortiz"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albert_Pujols",
+    "checked": true
+  }
+]

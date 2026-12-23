@@ -1,0 +1,39 @@
+Which explorer landed on the island in 1492?|Columbus|Christopher Columbus;Colón|Cortés|hi e|Hispaniola|Columbus
+Which country shares the island?|Haiti|Haití|Cuba;Jamaica|pl e|Hispaniola|Haiti
+From which country did it become independent in 1844?|Haiti|Haití|Spain;USA|hi m|Dominican War of Independence|1844
+Which founding father led La Trinitaria?|Duarte|Juan Pablo Duarte|Mella;Sánchez|hi h|Juan Pablo Duarte|Trinitaria
+Which dictator ruled from 1930 to 1961?|Trujillo|Rafael Trujillo|Balaguer|hi m|Rafael Trujillo|1961
+What code name did the Mirabal sisters use?|Butterflies|Las Mariposas;Mariposas;The Butterflies|Roses|hi m|Mirabal sisters|([Bb]utterfl|Mariposas)
+What is the capital of the Dominican Republic?|Santo Domingo||Santiago;San Juan|pl e|Santo Domingo|capital
+Which eastern resort area is full of all-inclusive hotels?|Punta Cana||Puerto Plata|pl e|Punta Cana|resort
+Which is the highest mountain in the Caribbean?|Pico Duarte|Duarte|La Pelona|pl m|Pico Duarte|highest
+Which peninsula do humpback whales visit?|Samaná|Samana||pl m|Samaná Bay|whale
+Which salty lake lies below sea level and has crocodiles?|Enriquillo|Lake Enriquillo|Oviedo|pl h|Lake Enriquillo|(crocodile|below sea)
+Which second city is in the Cibao valley?|Santiago|Santiago de los Caballeros|La Vega|pl m|Santiago de los Caballeros|second
+Which island is a classic day trip from Bayahibe?|Saona|Isla Saona;Saona Island|Catalina|pl h|Saona Island|(tourist|day)
+Which colonial street was the first in the Americas?|Las Damas|Calle Las Damas||pl h|Ciudad Colonial (Santo Domingo)|(oldest|first|Damas)
+Which plate of rice, beans and meat is "the flag"?|La bandera|Bandera;La bandera dominicana|Sancocho|fo e|Dominican Republic cuisine|(bandera|Bandera)
+Which mashed plantains are eaten at breakfast?|Mangú|Mangu|Mofongo|fo e|Mangú|plantain
+Which rich stew uses up to seven meats?|Sancocho||Asopao|fo m|Sancocho|(stew|meat)
+Which rum, wine, bark and herb mix is a "tonic"?|Mamajuana|Mama Juana|Brugal|fo h|Mama Juana|(bark|rum)
+Which juice and milk drink means "to die dreaming"?|Morir soñando|Morir sonando|Batida|fo m|Morir soñando|(milk|orange)
+Which sweet bean dessert is made at Easter?|Habichuelas|Habichuelas con dulce;Sweet beans;Beans|Flan|fo h|Habichuelas con dulce|(Easter|Lent|bean)
+Which fried salami, cheese and eggs breakfast is called three ...?|Golpes|Los tres golpes;Hits;Tres golpes||fo m|Mangú|(golpes|hits)
+Which blue stone is found only here?|Larimar||Amber;Turquoise|ev m|Larimar|(blue|only)
+What currency is used?|Peso|Dominican peso;DOP|Dollar|ev e|Dominican peso|currency
+Which book is open on the flag's coat of arms?|Bible|The Bible|Constitution|ev m|Flag of the Dominican Republic|Bible
+What is a small neighbourhood corner shop called?|Colmado|Colmados|Bodega|ev m|Colmado|colmado
+Which fast two-step dance is the national dance?|Merengue||Bachata;Salsa|cu e|Merengue music|(national|dance)
+Which guitar music of heartbreak did Aventura make global?|Bachata||Merengue|cu e|Bachata (music)|(Aventura|guitar)
+Which singer is the King of Bachata?|Romeo Santos|Romeo|Prince Royce|cu m|Romeo Santos|(King of Bachata|bachata)
+Which singer made "Ojalá que llueva café"?|Guerra|Juan Luis Guerra||cu m|Juan Luis Guerra|café
+Which writer won a Pulitzer for "Oscar Wao"?|Junot Díaz|Díaz;Diaz;Junot Diaz|Julia Alvarez|cu h|Junot Díaz|Oscar Wao
+Which fashion designer dressed America's First Ladies?|De la Renta|Oscar de la Renta||pe m|Oscar de la Renta|(First Lad|Kennedy)
+Which actor played Uhura in "Star Trek" and Gamora?|Zoe Saldaña|Saldaña;Zoe Saldana;Saldana||cu m|Zoe Saldaña|(Dominican|Gamora)
+Which February party has devils with whips in La Vega?|Carnival|Carnaval||cu e|Carnival in the Dominican Republic|La Vega
+Which sport sends hundreds of Dominicans to the US?|Baseball|Béisbol;Pelota|Basketball|sp e|Baseball in the Dominican Republic|Major League
+Which Red Sox slugger was called Big Papi?|David Ortiz|Ortiz;Big Papi|Ramírez|sp m|David Ortiz|Big Papi
+Which pitcher won three Cy Young awards by 2000?|Pedro Martínez|Martínez;Martinez;Pedro Martinez|Marichal|sp h|Pedro Martínez|Cy Young
+Which hurdler won Olympic gold in 2004 and 2012?|Félix Sánchez|Sánchez;Sanchez;Felix Sanchez||sp h|Félix Sánchez|(2004|hurdle)
+Which woman won 400m gold in Paris?|Paulino|Marileidy Paulino||sp m|Marileidy Paulino|2024
+Which giant first baseman hit 700 home runs?|Albert Pujols|Pujols|Ortiz|sp m|Albert Pujols|700

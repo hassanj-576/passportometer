@@ -1,0 +1,40 @@
+Which general ruled Chile from 1973 to 1990?|Pinochet|Augusto Pinochet|Allende;Frei|hi e|Augusto Pinochet|1973
+Which liberator of Chile has an Irish surname?|O'Higgins|Bernardo O'Higgins;OHiggins|San Martín;Bolívar|hi e|Bernardo O'Higgins|Chile
+In which year were the 33 trapped miners rescued?|2010||2008;2012|hi m|2010 Copiapó mining accident|2010
+Which president died in the 1973 coup?|Allende|Salvador Allende|Pinochet|hi m|Salvador Allende|1973
+Which people of the south resisted the Spanish for centuries?|Mapuche|Mapuches;Araucanians|Inca;Aymara|hi m|Mapuche|(Spanish|resist)
+What is the capital of Chile?|Santiago|Santiago de Chile|Valparaíso;Lima|pl e|Santiago|capital
+Which desert is the driest non-polar one?|Atacama|Atacama Desert|Patagonia;Sahara|pl e|Atacama Desert|driest
+Which island has giant stone heads?|Easter Island|Rapa Nui;Isla de Pascua;Easter|Chiloé|pl e|Easter Island|(moai|statues)
+Which hilly port has painted houses and old lifts?|Valparaíso|Valparaiso;Valpo|Viña del Mar|pl m|Valparaíso|(funicular|hill)
+Which national park in Patagonia has granite towers?|Paine|Torres del Paine|Los Glaciares|pl m|Torres del Paine National Park|(granite|Patagonia)
+Which mountain range runs down the whole east?|Andes|The Andes;Los Andes|Alps;Rockies|pl e|Andes|Chile
+Which desert town is a base for salt flats and geysers?|San Pedro|San Pedro de Atacama|Calama|pl m|San Pedro de Atacama|(salt|geyser|El Tatio)
+Which island has wooden churches and stilt houses?|Chiloé|Chiloe;Chiloé Island;Chiloe Island|Easter Island|pl m|Chiloé Island|church
+Which cape is the feared tip of South America?|Cape Horn|Horn;Cabo de Hornos|Good Hope|pl h|Cape Horn|(southern|Chile)
+Which is the highest active volcano on Earth?|Ojos del Salado||Villarrica|pl h|Ojos del Salado|highest
+Which city calls itself the end of the world, by the strait?|Punta Arenas||Puerto Montt|pl h|Punta Arenas|[Ss]trait
+Which hill is home to the Very Large Telescope?|Paranal|Cerro Paranal|La Silla;ALMA|pl h|Paranal Observatory|Very Large Telescope
+Which red grape was rediscovered here in 1994?|Carménère|Carmenere|Malbec|fo m|Carménère|1994
+Which grape brandy does Chile argue about with Peru?|Pisco||Aguardiente|fo e|Pisco|Chile
+Which baked pastry with beef, egg and olive is loved?|Empanada|Empanadas;Empanada de pino;Pino|Tamale|fo e|Empanada|(pino|Chile)
+Which beef pie is topped with sweet mash?|Pastel choclo|Pastel de choclo;Corn pie|Humitas|fo m|Pastel de choclo|corn
+Which hot dog is topped with avocado and tomato?|Completo|Italiano;Completo italiano|Choripán|fo e|Completo|(avocado|tomato)
+Which sweet drink has a dried peach and wheat?|Mote|Mote con huesillo;Mote con huesillos|Terremoto|fo m|Mote con huesillo|(peach|wheat)
+Which fried bread is eaten when it rains?|Sopaipilla|Sopaipillas|Empanada|fo h|Sopaipilla|(rain|Chile)
+Which poet wrote "Twenty Love Poems"?|Neruda|Pablo Neruda|Mistral;Parra|cu e|Pablo Neruda|Twenty Love Poems
+Which poet was Latin America's first Nobel winner in 1945?|Mistral|Gabriela Mistral|Neruda|cu h|Gabriela Mistral|1945
+Who wrote "The House of the Spirits"?|Isabel Allende|Allende|Bolaño|cu m|Isabel Allende|House of the Spirits
+Which singer of "Gracias a la vida" collected folk songs?|Violeta Parra|Parra|Víctor Jara|cu h|Violeta Parra|Gracias a la vida
+Which "Mandalorian" actor was born in Santiago?|Pedro Pascal|Pascal||cu e|Pedro Pascal|Santiago
+Which singing festival is held in a seaside resort each February?|Viña del Mar|Vina del Mar;Viña|Lollapalooza|cu m|Viña del Mar International Song Festival|February
+Which handkerchief dance is the national dance?|Cueca|La cueca|Tango;Marinera|cu m|Cueca|(handkerchief|national dance)
+Which striker is nicknamed "Boy Wonder"?|Alexis Sánchez|Sánchez;Sanchez;Alexis;Alexis Sanchez|Vidal;Zamorano|sp e|Alexis Sánchez|(Boy Wonder|Niño Maravilla)
+Which mohawked midfielder is nicknamed King Arturo?|Arturo Vidal|Vidal|Sánchez|sp m|Arturo Vidal|(King|midfield)
+Which tournament did Chile win in 2015 and 2016?|Copa América|Copa America|World Cup|sp m|Chile national football team|2016
+Which tennis player won two golds in Athens?|Nicolás Massú|Massú;Massu;Nicolas Massu|González;Ríos|sp h|Nicolás Massú|2004
+Which left-handed player was world number one in 1998?|Marcelo Ríos|Ríos;Rios;Marcelo Rios|Massú|sp h|Marcelo Ríos|1998
+Which September dates are the big national party?|18 September|18;September 18;Dieciocho;18th September;Fiestas Patrias;18 and 19|12|ev m|Fiestas Patrias (Chile)|18
+What does the flag have in its blue square?|Star|A star;White star;One star|Sun|ev e|Flag of Chile|star
+What currency is used?|Peso|Chilean peso;CLP|Sol|ev e|Chilean peso|currency
+Which metal is the country the top producer of?|Copper|Cobre|Gold;Silver|ev m|Mining in Chile|copper

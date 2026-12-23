@@ -1,0 +1,40 @@
+Which line gives Ecuador its name?|Equator|The equator;Ecuador|Tropic|hi e|Ecuador|[Ee]quator
+Which last Inca prince was born in the north?|Atahualpa||Huáscar;Pachacuti|hi m|Atahualpa|(Quito|Ecuador)
+Which 1822 battle on a volcano freed Quito?|Pichincha|Battle of Pichincha|Ayacucho|hi m|Battle of Pichincha|1822
+Which general gave his name to the old currency?|Sucre|Antonio José de Sucre;Antonio Jose de Sucre|Bolívar|hi m|Antonio José de Sucre|Ecuador
+Which woman saved Bolívar's life?|Manuela Sáenz|Sáenz;Saenz;Manuela Saenz|Policarpa|hi h|Manuela Sáenz|(Libertador|assassinat)
+What is the capital of Ecuador?|Quito||Guayaquil;Cuenca|pl e|Quito|capital
+Which big port city is on the Guayas river?|Guayaquil||Manta|pl e|Guayaquil|Guayas
+Which islands gave Darwin ideas about evolution?|Galápagos|Galapagos;Galapagos Islands;Galápagos Islands|Easter Island|pl e|Galápagos Islands|Darwin
+Which cone-shaped volcano is near the capital?|Cotopaxi||Tungurahua|pl m|Cotopaxi|volcano
+Which mountain's summit is farthest from Earth's centre?|Chimborazo||Cotopaxi;Everest|pl m|Chimborazo|farthest
+Which southern city has blue cathedral domes?|Cuenca||Loja|pl m|Cuenca, Ecuador|[Cc]athedral
+Which monument marks latitude zero?|Mitad del Mundo|Middle of the World||pl m|Ciudad Mitad del Mundo|[Ee]quator
+Which market town sells ponchos on Saturdays?|Otavalo||Riobamba|pl m|Otavalo (city)|market
+Which spa town has a swing over the edge?|Baños|Banos;Baños de Agua Santa|Mindo|pl h|Baños de Agua Santa|(swing|hot spring|spa)
+Which rainforest park is one of the most biodiverse?|Yasuní|Yasuni;Yasuní National Park|Cajas|pl h|Yasuní National Park|(biodivers|divers)
+Which Inca ruins are the largest in the country?|Ingapirca||Machu Picchu|pl h|Ingapirca|largest
+Which hat has always come from here?|Panama hat|Panama;Toquilla;Montecristi|Sombrero|ev e|Panama hat|Ecuador
+What currency is used?|US dollar|Dollar;American dollar;USD;Dollars|Sucre;Peso|ev e|Economy of Ecuador|dollar
+Which bird spreads its wings on the coat of arms?|Condor|Andean condor;Cóndor|Eagle|ev m|Coat of arms of Ecuador|condor
+Which flowers does Ecuador ship worldwide for Valentine's?|Roses|Rose|Tulips|ev m|Economy of Ecuador|(rose|flower)
+Which yellow fruit is the top food export?|Banana|Bananas|Pineapple|ev e|Banana production in Ecuador|banana
+Which giant animal named George was the last of his kind?|Tortoise|Turtle;Galápagos tortoise;Lonesome George|Iguana|ev m|Lonesome George|tortoise
+Which funny-footed blue bird dances on the islands?|Booby|Blue-footed booby;Boobies|Penguin|ev m|Blue-footed booby|Gal[áa]pagos
+Which tuna and onion soup cures a hangover?|Encebollado||Ceviche|fo m|Encebollado|(tuna|onion)
+Which plantain balls are eaten at breakfast?|Bolón|Bolon;Bolón de verde;Bolones|Patacones|fo m|Ecuadorian cuisine|(plantain|bol[oó]n)
+Which roasted animal is a mountain party dish?|Guinea pig|Cuy|Llama|fo e|Guinea pig|Ecuador
+Which potato patties are filled with cheese?|Llapingachos|Llapingacho|Humitas|fo m|Llapingacho|(potato|cheese)
+Which Easter soup has twelve grains and cod?|Fanesca||Locro|fo m|Fanesca|(Easter|Holy Week|cod)
+Which purple drink goes with bread babies in November?|Colada morada||Chicha|fo h|Colada morada|(Dead|purple|November)
+Which potato and cheese soup has avocado?|Locro|Locro de papa|Fanesca|fo h|Locro|(potato|Ecuador)
+Which whole-roasted pig is served with mote?|Hornado||Fritada|fo h|Hornado|pig
+Which painter showed suffering hands and faces?|Guayasamín|Guayasamin;Oswaldo Guayasamín;Oswaldo Guayasamin|Botero|cu m|Oswaldo Guayasamín|(suffer|poverty|paint)
+Which novel about indigenous life did Jorge Icaza write?|Huasipungo||Cumandá|cu h|Huasipungo|Icaza
+Which Chelsea midfielder came from Independiente del Valle?|Caicedo|Moisés Caicedo;Moises Caicedo|Valencia|sp e|Moisés Caicedo|Independiente
+Which Ecuadorian right-back captained Manchester United?|Valencia|Antonio Valencia|Caicedo|sp m|Antonio Valencia|Manchester United
+Which striker scored the opening goal of the 2022 World Cup?|Enner Valencia|Valencia|Caicedo|sp m|Enner Valencia|2022
+Which cyclist won the 2019 Giro and Tokyo gold?|Carapaz|Richard Carapaz|Quintana|sp e|Richard Carapaz|2019
+Which race walker won gold in Atlanta 1996?|Jefferson Pérez|Pérez;Perez;Jefferson Perez||sp h|Jefferson Pérez|1996
+Which weightlifter won gold in Tokyo?|Neisi Dajomes|Dajomes||sp h|Neisi Dajomes|2020
+Which club won the 2008 Copa Libertadores?|LDU Quito|LDU;Liga de Quito;Liga|Barcelona|sp m|LDU Quito|2008

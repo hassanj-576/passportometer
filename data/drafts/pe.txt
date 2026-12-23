@@ -1,0 +1,42 @@
+Which empire was ruled from Cusco?|Inca|Incas;Incan;The Incas|Aztec;Maya|hi e|Inca Empire|Cusc?z?o
+Which Spanish conquistador captured Atahualpa?|Pizarro|Francisco Pizarro|Cortés|hi e|Francisco Pizarro|Atahualpa
+Which last Sapa Inca filled a room with gold?|Atahualpa||Pachacuti;Huáscar|hi m|Atahualpa|(gold|room)
+Which Inca ruler probably built Machu Picchu?|Pachacuti|Pachacutec|Atahualpa|hi h|Pachacuti|Machu Picchu
+Which knotted strings recorded Inca numbers?|Quipu|Quipus;Khipu;Khipus|Abacus|hi h|Quipu|knot
+Which general declared independence in 1821?|San Martín|José de San Martín;San Martin;Jose de San Martin|Bolívar|hi m|José de San Martín|1821
+What is the capital of Peru?|Lima||Cusco;Arequipa|pl e|Lima|capital
+Which lost city sits on a mountain ridge?|Machu Picchu|Machupicchu|Choquequirao|pl e|Machu Picchu|ridge
+Which giant desert drawings are seen from planes?|Nazca Lines|Nazca;Nasca;Nasca Lines|Paracas|pl e|Nazca lines|(desert|air)
+Which high lake is shared with Bolivia?|Titicaca|Lake Titicaca|Junín|pl e|Lake Titicaca|Bolivia
+Which "White City" sits below El Misti?|Arequipa||Trujillo|pl m|Arequipa|(White City|Misti|white)
+Which jungle city can't be reached by road?|Iquitos||Pucallpa|pl m|Iquitos|road
+Which deep canyon is home to condors?|Colca|Colca Canyon|Cotahuasi|pl m|Colca Canyon|condor
+Which is the highest mountain?|Huascarán|Huascaran|Misti|pl h|Huascarán|highest
+Which striped mountain became an Instagram star?|Vinicunca|Rainbow Mountain;Montaña de Siete Colores||pl m|Vinicunca|(Rainbow|colou?r)
+Which mud-brick Chimú city is near Trujillo?|Chan Chan|Chanchan|Caral|pl h|Chan Chan|(adobe|Chim)
+Which people live on floating reed islands?|Uros|The Uros;Uru;Uros people|Taquile|pl h|Uros|reed
+Which raw fish dish is "cooked" in lime?|Ceviche|Cebiche;Seviche|Tiradito|fo e|Ceviche|(lime|citrus)
+Which stir-fry mixes beef, onion, tomato and chips?|Lomo saltado|Lomo|Ají de gallina|fo m|Lomo saltado|(beef|stir)
+Which yellow soda beats Coca-Cola here?|Inca Kola|Inka Cola;Inca Cola;Inka Kola||fo e|Inca Kola|(yellow|Coca-Cola)
+Which cocktail has egg white and lime?|Pisco sour|Pisco|Mojito|fo e|Pisco sour|egg white
+Which small furry animal is roasted as "cuy"?|Guinea pig|Guinea pigs|Rabbit|fo e|Guinea pig|(cuy|Peru)
+Which grilled beef heart skewers are street food?|Anticuchos|Anticucho|Picarones|fo m|Anticucho|heart
+Which layered mashed potato dish is served cold?|Causa|Causa limeña;Causa rellena|Papa a la huancaína|fo h|Peruvian cuisine|(potato|causa)
+Which purple corn drink is sweet?|Chicha morada|Chicha|Emoliente|fo m|Chicha morada|(purple|corn)
+Which Chinese-Peruvian food style has fried rice?|Chifa||Nikkei|fo m|Chifa|(Chinese|rice)
+Which creamy yellow chicken stew uses chilli?|Ají de gallina|Aji de gallina|Seco|fo h|Ají de gallina|chicken
+Which writer won the 2010 Nobel Prize?|Vargas Llosa|Mario Vargas Llosa;Llosa|Vallejo|cu e|Mario Vargas Llosa|2010
+Which poet wrote "Trilce"?|Vallejo|César Vallejo;Cesar Vallejo|Neruda|cu h|César Vallejo|Trilce
+Which bear from "darkest Peru" loves marmalade?|Paddington|Paddington Bear||cu e|Paddington Bear|(Peru|marmalade)
+Which soprano had a five-octave voice?|Yma Sumac|Sumac|Susana Baca|cu h|Yma Sumac|octave
+Which flute song did Simon & Garfunkel borrow?|El Cóndor Pasa|El Condor Pasa;Condor Pasa||cu m|El Cóndor Pasa (song)|(Simon|Garfunkel)
+Which photographer took famous portraits of Princess Diana?|Mario Testino|Testino||cu m|Mario Testino|Diana
+Which striker is called "El Depredador"?|Guerrero|Paolo Guerrero|Pizarro;Farfán|sp e|Paolo Guerrero|Depredador
+Which Bayern striker scored nearly 200 Bundesliga goals?|Claudio Pizarro|Pizarro|Guerrero|sp m|Claudio Pizarro|Bundesliga
+Which 1970s number ten is the greatest Peruvian player?|Cubillas|Teófilo Cubillas;Teofilo Cubillas|Chumpitaz|sp m|Teófilo Cubillas|(greatest|best)
+Which women's team won Olympic silver in 1988?|Volleyball|Vóley|Football|sp h|Peru women's national volleyball team|1988
+Which surfer was the 2004 women's world champion?|Mulánovich|Sofía Mulánovich;Mulanovich;Sofia Mulanovich||sp h|Sofía Mulánovich|2004
+Which animal with soft wool is on the coat of arms?|Vicuña|Vicuna|Llama;Alpaca|ev m|Coat of arms of Peru|vicu
+What currency is used?|Sol|Soles;Peruvian sol;Nuevo sol;PEN|Peso|ev e|Peruvian sol|currency
+Which language of the Incas is still spoken?|Quechua|Runasimi|Aymara|ev e|Quechuan languages|Inca
+Which July dates celebrate independence?|28 July|July 28;28;28 and 29 July;28th July|4 July|ev h|Fiestas Patrias (Peru)|28

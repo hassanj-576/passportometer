@@ -1,0 +1,600 @@
+[
+  {
+    "id": "ec-001",
+    "text": "Which line gives Ecuador its name?",
+    "answer": "Equator",
+    "accept": [
+      "The equator",
+      "Ecuador"
+    ],
+    "reject": [
+      "Tropic"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-002",
+    "text": "Which last Inca prince was born in the north?",
+    "answer": "Atahualpa",
+    "accept": [],
+    "reject": [
+      "Huáscar",
+      "Pachacuti"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atahualpa",
+    "checked": true
+  },
+  {
+    "id": "ec-003",
+    "text": "Which 1822 battle on a volcano freed Quito?",
+    "answer": "Pichincha",
+    "accept": [
+      "Battle of Pichincha"
+    ],
+    "reject": [
+      "Ayacucho"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Pichincha",
+    "checked": true
+  },
+  {
+    "id": "ec-004",
+    "text": "Which general gave his name to the old currency?",
+    "answer": "Sucre",
+    "accept": [
+      "Antonio José de Sucre",
+      "Antonio Jose de Sucre"
+    ],
+    "reject": [
+      "Bolívar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_de_Sucre",
+    "checked": true
+  },
+  {
+    "id": "ec-005",
+    "text": "Which woman saved Bolívar's life?",
+    "answer": "Manuela Sáenz",
+    "accept": [
+      "Sáenz",
+      "Saenz",
+      "Manuela Saenz"
+    ],
+    "reject": [
+      "Policarpa"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Manuela_S%C3%A1enz",
+    "checked": true
+  },
+  {
+    "id": "ec-006",
+    "text": "What is the capital of Ecuador?",
+    "answer": "Quito",
+    "accept": [],
+    "reject": [
+      "Guayaquil",
+      "Cuenca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Quito",
+    "checked": true
+  },
+  {
+    "id": "ec-007",
+    "text": "Which big port city is on the Guayas river?",
+    "answer": "Guayaquil",
+    "accept": [],
+    "reject": [
+      "Manta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guayaquil",
+    "checked": true
+  },
+  {
+    "id": "ec-008",
+    "text": "Which islands gave Darwin ideas about evolution?",
+    "answer": "Galápagos",
+    "accept": [
+      "Galapagos",
+      "Galapagos Islands",
+      "Galápagos Islands"
+    ],
+    "reject": [
+      "Easter Island"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+    "checked": true
+  },
+  {
+    "id": "ec-009",
+    "text": "Which cone-shaped volcano is near the capital?",
+    "answer": "Cotopaxi",
+    "accept": [],
+    "reject": [
+      "Tungurahua"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cotopaxi",
+    "checked": true
+  },
+  {
+    "id": "ec-010",
+    "text": "Which mountain's summit is farthest from Earth's centre?",
+    "answer": "Chimborazo",
+    "accept": [],
+    "reject": [
+      "Cotopaxi",
+      "Everest"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chimborazo",
+    "checked": true
+  },
+  {
+    "id": "ec-011",
+    "text": "Which southern city has blue cathedral domes?",
+    "answer": "Cuenca",
+    "accept": [],
+    "reject": [
+      "Loja"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuenca%2C_Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-012",
+    "text": "Which monument marks latitude zero?",
+    "answer": "Mitad del Mundo",
+    "accept": [
+      "Middle of the World"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ciudad_Mitad_del_Mundo",
+    "checked": true
+  },
+  {
+    "id": "ec-013",
+    "text": "Which market town sells ponchos on Saturdays?",
+    "answer": "Otavalo",
+    "accept": [],
+    "reject": [
+      "Riobamba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Otavalo_(city)",
+    "checked": true
+  },
+  {
+    "id": "ec-014",
+    "text": "Which spa town has a swing over the edge?",
+    "answer": "Baños",
+    "accept": [
+      "Banos",
+      "Baños de Agua Santa"
+    ],
+    "reject": [
+      "Mindo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ba%C3%B1os_de_Agua_Santa",
+    "checked": true
+  },
+  {
+    "id": "ec-015",
+    "text": "Which rainforest park is one of the most biodiverse?",
+    "answer": "Yasuní",
+    "accept": [
+      "Yasuni",
+      "Yasuní National Park"
+    ],
+    "reject": [
+      "Cajas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yasun%C3%AD_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ec-016",
+    "text": "Which Inca ruins are the largest in the country?",
+    "answer": "Ingapirca",
+    "accept": [],
+    "reject": [
+      "Machu Picchu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ingapirca",
+    "checked": true
+  },
+  {
+    "id": "ec-017",
+    "text": "Which hat has always come from here?",
+    "answer": "Panama hat",
+    "accept": [
+      "Panama",
+      "Toquilla",
+      "Montecristi"
+    ],
+    "reject": [
+      "Sombrero"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panama_hat",
+    "checked": true
+  },
+  {
+    "id": "ec-018",
+    "text": "What currency is used?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "American dollar",
+      "USD",
+      "Dollars"
+    ],
+    "reject": [
+      "Sucre",
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-019",
+    "text": "Which bird spreads its wings on the coat of arms?",
+    "answer": "Condor",
+    "accept": [
+      "Andean condor",
+      "Cóndor"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-020",
+    "text": "Which flowers does Ecuador ship worldwide for Valentine's?",
+    "answer": "Roses",
+    "accept": [
+      "Rose"
+    ],
+    "reject": [
+      "Tulips"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-021",
+    "text": "Which yellow fruit is the top food export?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas"
+    ],
+    "reject": [
+      "Pineapple"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banana_production_in_Ecuador",
+    "checked": true
+  },
+  {
+    "id": "ec-022",
+    "text": "Which giant animal named George was the last of his kind?",
+    "answer": "Tortoise",
+    "accept": [
+      "Turtle",
+      "Galápagos tortoise",
+      "Lonesome George"
+    ],
+    "reject": [
+      "Iguana"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lonesome_George",
+    "checked": true
+  },
+  {
+    "id": "ec-023",
+    "text": "Which funny-footed blue bird dances on the islands?",
+    "answer": "Booby",
+    "accept": [
+      "Blue-footed booby",
+      "Boobies"
+    ],
+    "reject": [
+      "Penguin"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Blue-footed_booby",
+    "checked": true
+  },
+  {
+    "id": "ec-024",
+    "text": "Which tuna and onion soup cures a hangover?",
+    "answer": "Encebollado",
+    "accept": [],
+    "reject": [
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Encebollado",
+    "checked": true
+  },
+  {
+    "id": "ec-025",
+    "text": "Which plantain balls are eaten at breakfast?",
+    "answer": "Bolón",
+    "accept": [
+      "Bolon",
+      "Bolón de verde",
+      "Bolones"
+    ],
+    "reject": [
+      "Patacones"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ecuadorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ec-026",
+    "text": "Which roasted animal is a mountain party dish?",
+    "answer": "Guinea pig",
+    "accept": [
+      "Cuy"
+    ],
+    "reject": [
+      "Llama"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea_pig",
+    "checked": true
+  },
+  {
+    "id": "ec-027",
+    "text": "Which potato patties are filled with cheese?",
+    "answer": "Llapingachos",
+    "accept": [
+      "Llapingacho"
+    ],
+    "reject": [
+      "Humitas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Llapingacho",
+    "checked": true
+  },
+  {
+    "id": "ec-028",
+    "text": "Which Easter soup has twelve grains and cod?",
+    "answer": "Fanesca",
+    "accept": [],
+    "reject": [
+      "Locro"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fanesca",
+    "checked": true
+  },
+  {
+    "id": "ec-029",
+    "text": "Which purple drink goes with bread babies in November?",
+    "answer": "Colada morada",
+    "accept": [],
+    "reject": [
+      "Chicha"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Colada_morada",
+    "checked": true
+  },
+  {
+    "id": "ec-030",
+    "text": "Which potato and cheese soup has avocado?",
+    "answer": "Locro",
+    "accept": [
+      "Locro de papa"
+    ],
+    "reject": [
+      "Fanesca"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Locro",
+    "checked": true
+  },
+  {
+    "id": "ec-031",
+    "text": "Which whole-roasted pig is served with mote?",
+    "answer": "Hornado",
+    "accept": [],
+    "reject": [
+      "Fritada"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hornado",
+    "checked": true
+  },
+  {
+    "id": "ec-032",
+    "text": "Which painter showed suffering hands and faces?",
+    "answer": "Guayasamín",
+    "accept": [
+      "Guayasamin",
+      "Oswaldo Guayasamín",
+      "Oswaldo Guayasamin"
+    ],
+    "reject": [
+      "Botero"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oswaldo_Guayasam%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "ec-033",
+    "text": "Which novel about indigenous life did Jorge Icaza write?",
+    "answer": "Huasipungo",
+    "accept": [],
+    "reject": [
+      "Cumandá"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Huasipungo",
+    "checked": true
+  },
+  {
+    "id": "ec-034",
+    "text": "Which Chelsea midfielder came from Independiente del Valle?",
+    "answer": "Caicedo",
+    "accept": [
+      "Moisés Caicedo",
+      "Moises Caicedo"
+    ],
+    "reject": [
+      "Valencia"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mois%C3%A9s_Caicedo",
+    "checked": true
+  },
+  {
+    "id": "ec-035",
+    "text": "Which Ecuadorian right-back captained Manchester United?",
+    "answer": "Valencia",
+    "accept": [
+      "Antonio Valencia"
+    ],
+    "reject": [
+      "Caicedo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antonio_Valencia",
+    "checked": true
+  },
+  {
+    "id": "ec-036",
+    "text": "Which striker scored the opening goal of the 2022 World Cup?",
+    "answer": "Enner Valencia",
+    "accept": [
+      "Valencia"
+    ],
+    "reject": [
+      "Caicedo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Enner_Valencia",
+    "checked": true
+  },
+  {
+    "id": "ec-037",
+    "text": "Which cyclist won the 2019 Giro and Tokyo gold?",
+    "answer": "Carapaz",
+    "accept": [
+      "Richard Carapaz"
+    ],
+    "reject": [
+      "Quintana"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Richard_Carapaz",
+    "checked": true
+  },
+  {
+    "id": "ec-038",
+    "text": "Which race walker won gold in Atlanta 1996?",
+    "answer": "Jefferson Pérez",
+    "accept": [
+      "Pérez",
+      "Perez",
+      "Jefferson Perez"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jefferson_P%C3%A9rez",
+    "checked": true
+  },
+  {
+    "id": "ec-039",
+    "text": "Which weightlifter won gold in Tokyo?",
+    "answer": "Neisi Dajomes",
+    "accept": [
+      "Dajomes"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Neisi_D%C3%A1jomes",
+    "checked": true
+  },
+  {
+    "id": "ec-040",
+    "text": "Which club won the 2008 Copa Libertadores?",
+    "answer": "LDU Quito",
+    "accept": [
+      "LDU",
+      "Liga de Quito",
+      "Liga"
+    ],
+    "reject": [
+      "Barcelona"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/LDU_Quito",
+    "checked": true
+  }
+]

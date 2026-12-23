@@ -1,0 +1,42 @@
+Which leader of the slave revolt was captured in 1802?|Toussaint|Toussaint Louverture;Louverture;Toussaint L'Ouverture|Dessalines|hi e|Toussaint Louverture|1802
+In which year did Haiti become independent?|1804||1791;1844|hi e|Haitian Declaration of Independence|1804
+Which general declared independence and became emperor?|Dessalines|Jean-Jacques Dessalines|Toussaint;Christophe|hi m|Jean-Jacques Dessalines|[Ee]mperor
+Which king built the Citadelle?|Christophe|Henri Christophe;Henry Christophe|Pétion|hi m|Henri Christophe|(Citadel|King)
+What was the colony called under France?|Saint-Domingue|Saint Domingue;St Domingue|Hispaniola|hi m|Saint-Domingue|(France|French)
+Which people lived here when Columbus came?|Taíno|Taino;Arawak|Maya;Inca|hi m|Taíno|(Hispaniola|Haiti)
+Which country made Haiti pay a huge debt for its freedom?|France||Spain;USA|hi h|Haiti indemnity controversy|France
+What is the capital of Haiti?|Port-au-Prince|Port au Prince|Cap-Haïtien|pl e|Port-au-Prince|capital
+Which giant mountaintop fortress is in the north?|Citadelle|Citadelle Laferrière;The Citadelle;Citadelle Laferriere;Laferrière||pl e|Citadelle Laferrière|(fortress|mountain)
+Which ruined palace stands below the fortress?|Sans-Souci|Sans Souci;Sanssouci||pl m|Sans-Souci Palace|(ruin|palace|Palace)
+Which northern city is the second largest?|Cap-Haïtien|Cap Haitien;Cap-Haitien;Le Cap|Jacmel|pl m|Cap-Haïtien|north
+Which southern town is famous for papier-mâché carnival?|Jacmel||Gonaïves|pl m|Jacmel|(papier|[Cc]arnival)
+Which island was once a pirate base?|Tortuga|La Tortue;Île de la Tortue|Gonâve|pl m|Tortuga (Haiti)|(pirate|buccaneer)
+Which is the highest mountain?|Pic la Selle|La Selle;Chaîne de la Selle|Macaya|pl h|Pic la Selle|highest
+Which large island lies in the bay by the capital?|Gonâve|Gonave;La Gonâve|Tortuga|pl h|Gonâve Island|(bay|Port-au-Prince|gulf)
+Which turquoise waterfall pool is near Jacmel?|Bassin Bleu|Bassin-Bleu||pl h|Jacmel|Bassin
+Which waterfall draws pilgrims each July?|Saut-d'Eau|Saut d'Eau;Sodo||pl h|Saut-d'Eau|(pilgrim|July)
+Which pumpkin soup is eaten on 1 January?|Soup joumou|Joumou;Soupe joumou;Pumpkin soup;Squash soup|Bouillon|fo e|Soup joumou|(1 January|January|[Ii]ndependence)
+Which fried pork cubes come with spicy slaw?|Griot|Griyo|Tassot|fo e|Griot (food)|pork
+Which spicy pickled cabbage goes with fried food?|Pikliz||Coleslaw|fo m|Pikliz|(pickled|cabbage)
+Which twice-fried plantains are a side dish?|Bannann peze|Banane pesée;Banan peze;Tostones;Plantains|Fries|fo m|Tostones|(Haiti|peze)
+Which black mushrooms colour a special rice?|Djon djon|Djondjon;Djon-djon;Diri ak djon djon|Truffles|fo h|Haitian cuisine|(djon|mushroom)
+Which rum has been made since 1862?|Barbancourt|Rhum Barbancourt|Bacardi|fo m|Rhum Barbancourt|1862
+Which raw sugarcane spirit is strong and clear?|Clairin|Kleren|Rhum|fo h|Clairin|(sugar|spirit)
+Which root is used in the spicy fritters called accra?|Malanga|Taro;Malanga root|Potato|fo h|Haitian cuisine|malanga
+Which peanut butter comes spicy with chilli?|Mamba|Manba||fo h|Haitian cuisine|(mamba|manba|peanut)
+What are the two official languages: French and ...?|Creole|Haitian Creole;Kreyòl;Kreyol|English;Spanish|ev e|Haitian Creole|official
+What currency is used?|Gourde|Haitian gourde;Goud|Franc;Dollar|ev e|Haitian gourde|currency
+What are the flag's two colours: blue and ...?|Red||White|ev e|Flag of Haiti|red
+Which tree stands on the coat of arms?|Palm|Palm tree;Royal palm|Pine|ev m|Coat of arms of Haiti|palm
+What are the brightly painted shared taxis called?|Tap taps|Tap tap;Tap-tap;Taptap;Tap-taps|Matatu|ev m|Tap tap|(taxi|bus|painted)
+Which day in May is Flag Day?|18|18 May;May 18;18th|1|ev h|Flag of Haiti|18 May
+Which religion blends African spirits and saints?|Vodou|Voodoo;Vodun|Santería|cu e|Haitian Vodou|African
+Which Fugees rapper was born in Croix-des-Bouquets?|Wyclef Jean|Wyclef||cu e|Wyclef Jean|Croix-des-Bouquets
+Which slow dance music is played by big bands?|Kompa|Compas;Konpa|Zouk|cu m|Compas|(dance|music)
+Which carnival street music uses bamboo horns?|Rara|Rara music|Kompa|cu m|Rara|(bamboo|vaksen|vaccine|horn|trumpet|Haiti)
+Which novelist wrote "Breath, Eyes, Memory"?|Danticat|Edwidge Danticat|Laferrière|cu h|Edwidge Danticat|Breath, Eyes
+Which artist painted skulls and crowns with Haitian roots?|Basquiat|Jean-Michel Basquiat||cu m|Jean-Michel Basquiat|Haiti
+Which sculptures in Croix-des-Bouquets are cut from drums?|Metal|Steel;Iron;Oil drum;Metalwork|Wood|cu h|Croix-des-Bouquets|(metal|iron|steel)
+Which tennis star has a Haitian father?|Naomi Osaka|Osaka||sp e|Naomi Osaka|Haiti
+Which World Cup did Haiti play in the 1970s?|1974||1978;1970|sp m|Haiti national football team|1974
+Who scored against Italy's Dino Zoff in 1974?|Sanon|Emmanuel Sanon;Manno Sanon||sp h|Emmanuel Sanon|(Italy|Zoff)

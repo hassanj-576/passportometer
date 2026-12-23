@@ -1,0 +1,642 @@
+[
+  {
+    "id": "pe-001",
+    "text": "Which empire was ruled from Cusco?",
+    "answer": "Inca",
+    "accept": [
+      "Incas",
+      "Incan",
+      "The Incas"
+    ],
+    "reject": [
+      "Aztec",
+      "Maya"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "checked": true
+  },
+  {
+    "id": "pe-002",
+    "text": "Which Spanish conquistador captured Atahualpa?",
+    "answer": "Pizarro",
+    "accept": [
+      "Francisco Pizarro"
+    ],
+    "reject": [
+      "Cortés"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+    "checked": true
+  },
+  {
+    "id": "pe-003",
+    "text": "Which last Sapa Inca filled a room with gold?",
+    "answer": "Atahualpa",
+    "accept": [],
+    "reject": [
+      "Pachacuti",
+      "Huáscar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atahualpa",
+    "checked": true
+  },
+  {
+    "id": "pe-004",
+    "text": "Which Inca ruler probably built Machu Picchu?",
+    "answer": "Pachacuti",
+    "accept": [
+      "Pachacutec"
+    ],
+    "reject": [
+      "Atahualpa"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pachacuti",
+    "checked": true
+  },
+  {
+    "id": "pe-005",
+    "text": "Which knotted strings recorded Inca numbers?",
+    "answer": "Quipu",
+    "accept": [
+      "Quipus",
+      "Khipu",
+      "Khipus"
+    ],
+    "reject": [
+      "Abacus"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Quipu",
+    "checked": true
+  },
+  {
+    "id": "pe-006",
+    "text": "Which general declared independence in 1821?",
+    "answer": "San Martín",
+    "accept": [
+      "José de San Martín",
+      "San Martin",
+      "Jose de San Martin"
+    ],
+    "reject": [
+      "Bolívar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "pe-007",
+    "text": "What is the capital of Peru?",
+    "answer": "Lima",
+    "accept": [],
+    "reject": [
+      "Cusco",
+      "Arequipa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lima",
+    "checked": true
+  },
+  {
+    "id": "pe-008",
+    "text": "Which lost city sits on a mountain ridge?",
+    "answer": "Machu Picchu",
+    "accept": [
+      "Machupicchu"
+    ],
+    "reject": [
+      "Choquequirao"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "checked": true
+  },
+  {
+    "id": "pe-009",
+    "text": "Which giant desert drawings are seen from planes?",
+    "answer": "Nazca Lines",
+    "accept": [
+      "Nazca",
+      "Nasca",
+      "Nasca Lines"
+    ],
+    "reject": [
+      "Paracas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nazca_lines",
+    "checked": true
+  },
+  {
+    "id": "pe-010",
+    "text": "Which high lake is shared with Bolivia?",
+    "answer": "Titicaca",
+    "accept": [
+      "Lake Titicaca"
+    ],
+    "reject": [
+      "Junín"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "checked": true
+  },
+  {
+    "id": "pe-011",
+    "text": "Which \"White City\" sits below El Misti?",
+    "answer": "Arequipa",
+    "accept": [],
+    "reject": [
+      "Trujillo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arequipa",
+    "checked": true
+  },
+  {
+    "id": "pe-012",
+    "text": "Which jungle city can't be reached by road?",
+    "answer": "Iquitos",
+    "accept": [],
+    "reject": [
+      "Pucallpa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iquitos",
+    "checked": true
+  },
+  {
+    "id": "pe-013",
+    "text": "Which deep canyon is home to condors?",
+    "answer": "Colca",
+    "accept": [
+      "Colca Canyon"
+    ],
+    "reject": [
+      "Cotahuasi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Colca_Canyon",
+    "checked": true
+  },
+  {
+    "id": "pe-014",
+    "text": "Which is the highest mountain?",
+    "answer": "Huascarán",
+    "accept": [
+      "Huascaran"
+    ],
+    "reject": [
+      "Misti"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Huascar%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "pe-015",
+    "text": "Which striped mountain became an Instagram star?",
+    "answer": "Vinicunca",
+    "accept": [
+      "Rainbow Mountain",
+      "Montaña de Siete Colores"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vinicunca",
+    "checked": true
+  },
+  {
+    "id": "pe-016",
+    "text": "Which mud-brick Chimú city is near Trujillo?",
+    "answer": "Chan Chan",
+    "accept": [
+      "Chanchan"
+    ],
+    "reject": [
+      "Caral"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chan_Chan",
+    "checked": true
+  },
+  {
+    "id": "pe-017",
+    "text": "Which people live on floating reed islands?",
+    "answer": "Uros",
+    "accept": [
+      "The Uros",
+      "Uru",
+      "Uros people"
+    ],
+    "reject": [
+      "Taquile"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uru_people",
+    "checked": true
+  },
+  {
+    "id": "pe-018",
+    "text": "Which raw fish dish is \"cooked\" in lime?",
+    "answer": "Ceviche",
+    "accept": [
+      "Cebiche",
+      "Seviche"
+    ],
+    "reject": [
+      "Tiradito"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ceviche",
+    "checked": true
+  },
+  {
+    "id": "pe-019",
+    "text": "Which stir-fry mixes beef, onion, tomato and chips?",
+    "answer": "Lomo saltado",
+    "accept": [
+      "Lomo"
+    ],
+    "reject": [
+      "Ají de gallina"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lomo_saltado",
+    "checked": true
+  },
+  {
+    "id": "pe-020",
+    "text": "Which yellow soda beats Coca-Cola here?",
+    "answer": "Inca Kola",
+    "accept": [
+      "Inka Cola",
+      "Inca Cola",
+      "Inka Kola"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Inca_Kola",
+    "checked": true
+  },
+  {
+    "id": "pe-021",
+    "text": "Which cocktail has egg white and lime?",
+    "answer": "Pisco sour",
+    "accept": [
+      "Pisco"
+    ],
+    "reject": [
+      "Mojito"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pisco_sour",
+    "checked": true
+  },
+  {
+    "id": "pe-022",
+    "text": "Which small furry animal is roasted as \"cuy\"?",
+    "answer": "Guinea pig",
+    "accept": [
+      "Guinea pigs"
+    ],
+    "reject": [
+      "Rabbit"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea_pig",
+    "checked": true
+  },
+  {
+    "id": "pe-023",
+    "text": "Which grilled beef heart skewers are street food?",
+    "answer": "Anticuchos",
+    "accept": [
+      "Anticucho"
+    ],
+    "reject": [
+      "Picarones"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anticucho",
+    "checked": true
+  },
+  {
+    "id": "pe-024",
+    "text": "Which layered mashed potato dish is served cold?",
+    "answer": "Causa",
+    "accept": [
+      "Causa limeña",
+      "Causa rellena"
+    ],
+    "reject": [
+      "Papa a la huancaína"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peruvian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "pe-025",
+    "text": "Which purple corn drink is sweet?",
+    "answer": "Chicha morada",
+    "accept": [
+      "Chicha"
+    ],
+    "reject": [
+      "Emoliente"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chicha_morada",
+    "checked": true
+  },
+  {
+    "id": "pe-026",
+    "text": "Which Chinese-Peruvian food style has fried rice?",
+    "answer": "Chifa",
+    "accept": [],
+    "reject": [
+      "Nikkei"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chifa",
+    "checked": true
+  },
+  {
+    "id": "pe-027",
+    "text": "Which creamy yellow chicken stew uses chilli?",
+    "answer": "Ají de gallina",
+    "accept": [
+      "Aji de gallina"
+    ],
+    "reject": [
+      "Seco"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+    "checked": true
+  },
+  {
+    "id": "pe-028",
+    "text": "Which writer won the 2010 Nobel Prize?",
+    "answer": "Vargas Llosa",
+    "accept": [
+      "Mario Vargas Llosa",
+      "Llosa"
+    ],
+    "reject": [
+      "Vallejo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mario_Vargas_Llosa",
+    "checked": true
+  },
+  {
+    "id": "pe-029",
+    "text": "Which poet wrote \"Trilce\"?",
+    "answer": "Vallejo",
+    "accept": [
+      "César Vallejo",
+      "Cesar Vallejo"
+    ],
+    "reject": [
+      "Neruda"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C%C3%A9sar_Vallejo",
+    "checked": true
+  },
+  {
+    "id": "pe-030",
+    "text": "Which bear from \"darkest Peru\" loves marmalade?",
+    "answer": "Paddington",
+    "accept": [
+      "Paddington Bear"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paddington_Bear",
+    "checked": true
+  },
+  {
+    "id": "pe-031",
+    "text": "Which soprano had a five-octave voice?",
+    "answer": "Yma Sumac",
+    "accept": [
+      "Sumac"
+    ],
+    "reject": [
+      "Susana Baca"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yma_Sumac",
+    "checked": true
+  },
+  {
+    "id": "pe-032",
+    "text": "Which flute song did Simon & Garfunkel borrow?",
+    "answer": "El Cóndor Pasa",
+    "accept": [
+      "El Condor Pasa",
+      "Condor Pasa"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_C%C3%B3ndor_Pasa_(song)",
+    "checked": true
+  },
+  {
+    "id": "pe-033",
+    "text": "Which photographer took famous portraits of Princess Diana?",
+    "answer": "Mario Testino",
+    "accept": [
+      "Testino"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mario_Testino",
+    "checked": true
+  },
+  {
+    "id": "pe-034",
+    "text": "Which striker is called \"El Depredador\"?",
+    "answer": "Guerrero",
+    "accept": [
+      "Paolo Guerrero"
+    ],
+    "reject": [
+      "Pizarro",
+      "Farfán"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paolo_Guerrero",
+    "checked": true
+  },
+  {
+    "id": "pe-035",
+    "text": "Which Bayern striker scored nearly 200 Bundesliga goals?",
+    "answer": "Claudio Pizarro",
+    "accept": [
+      "Pizarro"
+    ],
+    "reject": [
+      "Guerrero"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Claudio_Pizarro",
+    "checked": true
+  },
+  {
+    "id": "pe-036",
+    "text": "Which 1970s number ten is the greatest Peruvian player?",
+    "answer": "Cubillas",
+    "accept": [
+      "Teófilo Cubillas",
+      "Teofilo Cubillas"
+    ],
+    "reject": [
+      "Chumpitaz"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Te%C3%B3filo_Cubillas",
+    "checked": true
+  },
+  {
+    "id": "pe-037",
+    "text": "Which women's team won Olympic silver in 1988?",
+    "answer": "Volleyball",
+    "accept": [
+      "Vóley"
+    ],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peru_women's_national_volleyball_team",
+    "checked": true
+  },
+  {
+    "id": "pe-038",
+    "text": "Which surfer was the 2004 women's world champion?",
+    "answer": "Mulánovich",
+    "accept": [
+      "Sofía Mulánovich",
+      "Mulanovich",
+      "Sofia Mulanovich"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sof%C3%ADa_Mul%C3%A1novich",
+    "checked": true
+  },
+  {
+    "id": "pe-039",
+    "text": "Which animal with soft wool is on the coat of arms?",
+    "answer": "Vicuña",
+    "accept": [
+      "Vicuna"
+    ],
+    "reject": [
+      "Llama",
+      "Alpaca"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Peru",
+    "checked": true
+  },
+  {
+    "id": "pe-040",
+    "text": "What currency is used?",
+    "answer": "Sol",
+    "accept": [
+      "Soles",
+      "Peruvian sol",
+      "Nuevo sol",
+      "PEN"
+    ],
+    "reject": [
+      "Peso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Peruvian_sol",
+    "checked": true
+  },
+  {
+    "id": "pe-041",
+    "text": "Which language of the Incas is still spoken?",
+    "answer": "Quechua",
+    "accept": [
+      "Runasimi"
+    ],
+    "reject": [
+      "Aymara"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Quechuan_languages",
+    "checked": true
+  },
+  {
+    "id": "pe-042",
+    "text": "Which July dates celebrate independence?",
+    "answer": "28 July",
+    "accept": [
+      "July 28",
+      "28",
+      "28 and 29 July",
+      "28th July"
+    ],
+    "reject": [
+      "4 July"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fiestas_Patrias_(Peru)",
+    "checked": true
+  }
+]

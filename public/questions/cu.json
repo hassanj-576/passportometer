@@ -1,0 +1,593 @@
+[
+  {
+    "id": "cu-001",
+    "text": "Which revolutionary took power in 1959?",
+    "answer": "Castro",
+    "accept": [
+      "Fidel Castro",
+      "Fidel"
+    ],
+    "reject": [
+      "Batista",
+      "Che Guevara"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fidel_Castro",
+    "checked": true
+  },
+  {
+    "id": "cu-002",
+    "text": "Which bay was the scene of a failed 1961 invasion?",
+    "answer": "Bay of Pigs",
+    "accept": [
+      "Pigs",
+      "Playa Girón",
+      "Bahía de Cochinos"
+    ],
+    "reject": [
+      "Guantánamo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion",
+    "checked": true
+  },
+  {
+    "id": "cu-003",
+    "text": "Which poet and hero gave his name to Havana's airport?",
+    "answer": "José Martí",
+    "accept": [
+      "Martí",
+      "Marti",
+      "Jose Marti"
+    ],
+    "reject": [
+      "Maceo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "cu-004",
+    "text": "What nearly caused nuclear war in October 1962?",
+    "answer": "Missiles",
+    "accept": [
+      "Soviet missiles",
+      "Missile crisis",
+      "Cuban Missile Crisis",
+      "Nuclear missiles"
+    ],
+    "reject": [
+      "Sugar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+    "checked": true
+  },
+  {
+    "id": "cu-005",
+    "text": "Which boat carried 82 rebels from Mexico in 1956?",
+    "answer": "Granma",
+    "accept": [],
+    "reject": [
+      "Maine"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Landing_of_the_Granma",
+    "checked": true
+  },
+  {
+    "id": "cu-006",
+    "text": "Which planter freed his slaves and began the 1868 war?",
+    "answer": "Céspedes",
+    "accept": [
+      "Carlos Manuel de Céspedes",
+      "Cespedes"
+    ],
+    "reject": [
+      "Martí"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Manuel_de_C%C3%A9spedes",
+    "checked": true
+  },
+  {
+    "id": "cu-007",
+    "text": "What is the capital of Cuba?",
+    "answer": "Havana",
+    "accept": [
+      "La Habana",
+      "Habana"
+    ],
+    "reject": [
+      "Santiago"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Havana",
+    "checked": true
+  },
+  {
+    "id": "cu-008",
+    "text": "Which seawall drive is where Havana meets at night?",
+    "answer": "Malecón",
+    "accept": [
+      "Malecon",
+      "El Malecón"
+    ],
+    "reject": [
+      "Rambla"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malec%C3%B3n%2C_Havana",
+    "checked": true
+  },
+  {
+    "id": "cu-009",
+    "text": "Which beach resort is on a long peninsula?",
+    "answer": "Varadero",
+    "accept": [],
+    "reject": [
+      "Trinidad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Varadero",
+    "checked": true
+  },
+  {
+    "id": "cu-010",
+    "text": "Which valley of tobacco has round green hills?",
+    "answer": "Viñales",
+    "accept": [
+      "Vinales"
+    ],
+    "reject": [
+      "Trinidad"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vi%C3%B1ales_Valley",
+    "checked": true
+  },
+  {
+    "id": "cu-011",
+    "text": "Which colonial town of coloured houses made its money from sugar?",
+    "answer": "Trinidad",
+    "accept": [],
+    "reject": [
+      "Cienfuegos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trinidad%2C_Cuba",
+    "checked": true
+  },
+  {
+    "id": "cu-012",
+    "text": "Which eastern city is the second largest?",
+    "answer": "Santiago",
+    "accept": [
+      "Santiago de Cuba"
+    ],
+    "reject": [
+      "Camagüey"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Santiago_de_Cuba",
+    "checked": true
+  },
+  {
+    "id": "cu-013",
+    "text": "Which town has Che Guevara's mausoleum?",
+    "answer": "Santa Clara",
+    "accept": [],
+    "reject": [
+      "Holguín"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Che_Guevara_Mausoleum",
+    "checked": true
+  },
+  {
+    "id": "cu-014",
+    "text": "Which domed Havana building looks like Washington's?",
+    "answer": "Capitolio",
+    "accept": [
+      "El Capitolio",
+      "Capitol"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Capitol_of_Cuba",
+    "checked": true
+  },
+  {
+    "id": "cu-015",
+    "text": "Which mountains hid the rebels in the 1950s?",
+    "answer": "Sierra Maestra",
+    "accept": [],
+    "reject": [
+      "Escambray"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Maestra",
+    "checked": true
+  },
+  {
+    "id": "cu-016",
+    "text": "Which cocktail mixes rum, mint, lime and soda?",
+    "answer": "Mojito",
+    "accept": [],
+    "reject": [
+      "Daiquiri"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mojito",
+    "checked": true
+  },
+  {
+    "id": "cu-017",
+    "text": "Which rum and lime cocktail is named after a beach?",
+    "answer": "Daiquiri",
+    "accept": [
+      "Daiquirí"
+    ],
+    "reject": [
+      "Mojito"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daiquiri",
+    "checked": true
+  },
+  {
+    "id": "cu-018",
+    "text": "Which rum and cola drink toasts freedom?",
+    "answer": "Cuba libre",
+    "accept": [],
+    "reject": [
+      "Mojito"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rum_and_Coke",
+    "checked": true
+  },
+  {
+    "id": "cu-019",
+    "text": "Which shredded beef dish means \"old clothes\"?",
+    "answer": "Ropa vieja",
+    "accept": [],
+    "reject": [
+      "Picadillo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ropa_vieja",
+    "checked": true
+  },
+  {
+    "id": "cu-020",
+    "text": "Which rice and black bean dish has a Moorish name?",
+    "answer": "Moros",
+    "accept": [
+      "Moros y cristianos",
+      "Congrí",
+      "Congri"
+    ],
+    "reject": [
+      "Ropa vieja"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moros_y_Cristianos_(dish)",
+    "checked": true
+  },
+  {
+    "id": "cu-021",
+    "text": "Which pressed sandwich has ham, pork and pickles?",
+    "answer": "Cuban",
+    "accept": [
+      "Cubano",
+      "Cuban sandwich"
+    ],
+    "reject": [
+      "Club"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuban_sandwich",
+    "checked": true
+  },
+  {
+    "id": "cu-022",
+    "text": "Which twice-fried plantain slices are a side dish?",
+    "answer": "Tostones",
+    "accept": [
+      "Chatinos",
+      "Tachinos"
+    ],
+    "reject": [
+      "Chips"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tostones",
+    "checked": true
+  },
+  {
+    "id": "cu-023",
+    "text": "Which rum brand has a bat but left the island?",
+    "answer": "Bacardi",
+    "accept": [
+      "Bacardí"
+    ],
+    "reject": [
+      "Havana Club"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bacardi",
+    "checked": true
+  },
+  {
+    "id": "cu-024",
+    "text": "What rolled product is the world's most famous from here?",
+    "answer": "Cigars",
+    "accept": [
+      "Cigar",
+      "Habanos",
+      "Cuban cigars"
+    ],
+    "reject": [
+      "Cigarettes"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cigar",
+    "checked": true
+  },
+  {
+    "id": "cu-025",
+    "text": "What do Cubans drive that are called \"yank tanks\"?",
+    "answer": "Old cars",
+    "accept": [
+      "Classic cars",
+      "American cars",
+      "Vintage cars",
+      "Almendrones",
+      "Cars"
+    ],
+    "reject": [
+      "Tanks"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yank_tank",
+    "checked": true
+  },
+  {
+    "id": "cu-026",
+    "text": "What currency is used?",
+    "answer": "Peso",
+    "accept": [
+      "Cuban peso",
+      "CUP"
+    ],
+    "reject": [
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuban_peso",
+    "checked": true
+  },
+  {
+    "id": "cu-027",
+    "text": "What sits in the red triangle on the flag?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "White star",
+      "Lone star"
+    ],
+    "reject": [
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cuba",
+    "checked": true
+  },
+  {
+    "id": "cu-028",
+    "text": "Which 1950s dance is named after the sound of dancers' feet?",
+    "answer": "Cha-cha-cha",
+    "accept": [
+      "Cha cha cha",
+      "Chachacha",
+      "Cha-cha",
+      "Chacha"
+    ],
+    "reject": [
+      "Mambo",
+      "Rumba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+    "checked": true
+  },
+  {
+    "id": "cu-029",
+    "text": "Which album made old Havana musicians famous in 1997?",
+    "answer": "Buena Vista",
+    "accept": [
+      "Buena Vista Social Club"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)",
+    "checked": true
+  },
+  {
+    "id": "cu-030",
+    "text": "Which singer shouted \"¡Azúcar!\"?",
+    "answer": "Celia Cruz",
+    "accept": [
+      "Cruz"
+    ],
+    "reject": [
+      "Gloria Estefan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Celia_Cruz",
+    "checked": true
+  },
+  {
+    "id": "cu-031",
+    "text": "Which song sings of a country girl from Guantánamo?",
+    "answer": "Guantanamera",
+    "accept": [],
+    "reject": [
+      "Chan Chan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guantanamera",
+    "checked": true
+  },
+  {
+    "id": "cu-032",
+    "text": "Which American author wrote about an old man and the sea here?",
+    "answer": "Hemingway",
+    "accept": [
+      "Ernest Hemingway"
+    ],
+    "reject": [
+      "Graham Greene"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+    "checked": true
+  },
+  {
+    "id": "cu-033",
+    "text": "Which ballerina led the national ballet for decades?",
+    "answer": "Alicia Alonso",
+    "accept": [
+      "Alonso"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alicia_Alonso",
+    "checked": true
+  },
+  {
+    "id": "cu-034",
+    "text": "Which sport is the national passion?",
+    "answer": "Baseball",
+    "accept": [
+      "Pelota",
+      "Béisbol"
+    ],
+    "reject": [
+      "Football",
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baseball_in_Cuba",
+    "checked": true
+  },
+  {
+    "id": "cu-035",
+    "text": "Which wrestler won gold at five Olympics in a row?",
+    "answer": "Mijaín López",
+    "accept": [
+      "López",
+      "Lopez",
+      "Mijain Lopez"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mija%C3%ADn_L%C3%B3pez",
+    "checked": true
+  },
+  {
+    "id": "cu-036",
+    "text": "Which high jumper is the only one over eight feet?",
+    "answer": "Sotomayor",
+    "accept": [
+      "Javier Sotomayor"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Javier_Sotomayor",
+    "checked": true
+  },
+  {
+    "id": "cu-037",
+    "text": "Which heavyweight boxer turned down millions to stay amateur?",
+    "answer": "Stevenson",
+    "accept": [
+      "Teófilo Stevenson",
+      "Teofilo Stevenson"
+    ],
+    "reject": [
+      "Savón"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Te%C3%B3filo_Stevenson",
+    "checked": true
+  },
+  {
+    "id": "cu-038",
+    "text": "Which runner won 400m and 800m in 1976?",
+    "answer": "Juantorena",
+    "accept": [
+      "Alberto Juantorena"
+    ],
+    "reject": [
+      "Quirot"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alberto_Juantorena",
+    "checked": true
+  },
+  {
+    "id": "cu-039",
+    "text": "Which chess champion ruled from 1921 to 1927?",
+    "answer": "Capablanca",
+    "accept": [
+      "José Raúl Capablanca",
+      "Jose Raul Capablanca"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca",
+    "checked": true
+  }
+]

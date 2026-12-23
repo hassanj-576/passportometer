@@ -1,0 +1,622 @@
+[
+  {
+    "id": "jm-001",
+    "text": "Which Maroon leader is the only woman national hero?",
+    "answer": "Nanny",
+    "accept": [
+      "Queen Nanny",
+      "Nanny of the Maroons"
+    ],
+    "reject": [
+      "Mary Seacole"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nanny_of_the_Maroons",
+    "checked": true
+  },
+  {
+    "id": "jm-002",
+    "text": "In which year did Jamaica become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1966"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamaica",
+    "checked": true
+  },
+  {
+    "id": "jm-003",
+    "text": "Which black leader founded the UNIA?",
+    "answer": "Garvey",
+    "accept": [
+      "Marcus Garvey"
+    ],
+    "reject": [
+      "Bogle",
+      "Manley"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Garvey",
+    "checked": true
+  },
+  {
+    "id": "jm-004",
+    "text": "Which pirate port sank in the 1692 earthquake?",
+    "answer": "Port Royal",
+    "accept": [],
+    "reject": [
+      "Kingston"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Port_Royal",
+    "checked": true
+  },
+  {
+    "id": "jm-005",
+    "text": "Which deacon led the 1865 Morant Bay uprising?",
+    "answer": "Paul Bogle",
+    "accept": [
+      "Bogle"
+    ],
+    "reject": [
+      "Sam Sharpe"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paul_Bogle",
+    "checked": true
+  },
+  {
+    "id": "jm-006",
+    "text": "What is the capital of Jamaica?",
+    "answer": "Kingston",
+    "accept": [],
+    "reject": [
+      "Montego Bay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kingston%2C_Jamaica",
+    "checked": true
+  },
+  {
+    "id": "jm-007",
+    "text": "Which beach town is famous for cliffs and sunsets?",
+    "answer": "Negril",
+    "accept": [],
+    "reject": [
+      "Ocho Rios"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Negril",
+    "checked": true
+  },
+  {
+    "id": "jm-008",
+    "text": "Which northern resort city is called MoBay?",
+    "answer": "Montego Bay",
+    "accept": [
+      "Montego"
+    ],
+    "reject": [
+      "Negril"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montego_Bay",
+    "checked": true
+  },
+  {
+    "id": "jm-009",
+    "text": "Which waterfall do tourists climb hand in hand?",
+    "answer": "Dunn's River",
+    "accept": [
+      "Dunn's River Falls",
+      "Dunns River"
+    ],
+    "reject": [
+      "YS Falls"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dunn's_River_Falls",
+    "checked": true
+  },
+  {
+    "id": "jm-010",
+    "text": "Which mountains grow famous coffee?",
+    "answer": "Blue Mountains",
+    "accept": [
+      "Blue Mountain",
+      "The Blue Mountains"
+    ],
+    "reject": [
+      "John Crow"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blue_Mountains_(Jamaica)",
+    "checked": true
+  },
+  {
+    "id": "jm-011",
+    "text": "Which cockpit-shaped hills hid the Maroons?",
+    "answer": "Cockpit Country",
+    "accept": [
+      "Cockpit"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cockpit_Country",
+    "checked": true
+  },
+  {
+    "id": "jm-012",
+    "text": "Which town was home to Ian Fleming's Goldeneye?",
+    "answer": "Oracabessa",
+    "accept": [],
+    "reject": [
+      "Port Antonio"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goldeneye_(estate)",
+    "checked": true
+  },
+  {
+    "id": "jm-013",
+    "text": "Which spicy smoky chicken is cooked over pimento wood?",
+    "answer": "Jerk",
+    "accept": [
+      "Jerk chicken"
+    ],
+    "reject": [
+      "Curry"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jerk_(cooking)",
+    "checked": true
+  },
+  {
+    "id": "jm-014",
+    "text": "Which fruit is cooked with saltfish as the national dish?",
+    "answer": "Ackee",
+    "accept": [
+      "Akee"
+    ],
+    "reject": [
+      "Breadfruit",
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ackee_and_saltfish",
+    "checked": true
+  },
+  {
+    "id": "jm-015",
+    "text": "Which spicy filled pastry is yellow and flaky?",
+    "answer": "Patty",
+    "accept": [
+      "Jamaican patty",
+      "Beef patty",
+      "Patties"
+    ],
+    "reject": [
+      "Empanada"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamaican_patty",
+    "checked": true
+  },
+  {
+    "id": "jm-016",
+    "text": "Which fried dough sticks go with fish?",
+    "answer": "Festival",
+    "accept": [
+      "Festivals"
+    ],
+    "reject": [
+      "Bammy"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Festival_(food)",
+    "checked": true
+  },
+  {
+    "id": "jm-017",
+    "text": "Which round cassava bread is soaked in coconut milk?",
+    "answer": "Bammy",
+    "accept": [],
+    "reject": [
+      "Festival"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bammy",
+    "checked": true
+  },
+  {
+    "id": "jm-018",
+    "text": "Which leafy green is like spinach?",
+    "answer": "Callaloo",
+    "accept": [],
+    "reject": [
+      "Cabbage"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Callaloo",
+    "checked": true
+  },
+  {
+    "id": "jm-019",
+    "text": "Which red hibiscus drink is made at Christmas?",
+    "answer": "Sorrel",
+    "accept": [],
+    "reject": [
+      "Ting"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "jm-020",
+    "text": "Which spirit is sold as Appleton and Wray?",
+    "answer": "Rum",
+    "accept": [],
+    "reject": [
+      "Whisky"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/J._Wray_%26_Nephew_Ltd.",
+    "checked": true
+  },
+  {
+    "id": "jm-021",
+    "text": "Which hot pepper has a hat-like name?",
+    "answer": "Scotch bonnet",
+    "accept": [
+      "Scotch bonnets"
+    ],
+    "reject": [
+      "Habanero"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Scotch_bonnet",
+    "checked": true
+  },
+  {
+    "id": "jm-022",
+    "text": "Which lager in a stubby bottle is the island's own?",
+    "answer": "Red Stripe",
+    "accept": [],
+    "reject": [
+      "Carib"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Red_Stripe",
+    "checked": true
+  },
+  {
+    "id": "jm-023",
+    "text": "Who sang \"No Woman, No Cry\"?",
+    "answer": "Bob Marley",
+    "accept": [
+      "Marley"
+    ],
+    "reject": [
+      "Peter Tosh"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/No_Woman%2C_No_Cry",
+    "checked": true
+  },
+  {
+    "id": "jm-024",
+    "text": "Which music style came from ska and rocksteady?",
+    "answer": "Reggae",
+    "accept": [],
+    "reject": [
+      "Dancehall",
+      "Soca"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Reggae",
+    "checked": true
+  },
+  {
+    "id": "jm-025",
+    "text": "Which faith sees Haile Selassie as holy?",
+    "answer": "Rastafari",
+    "accept": [
+      "Rastafarian",
+      "Rasta",
+      "Rastafarianism"
+    ],
+    "reject": [
+      "Voodoo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rastafari",
+    "checked": true
+  },
+  {
+    "id": "jm-026",
+    "text": "Which singer of \"Mr. Boombastic\" is from Kingston?",
+    "answer": "Shaggy",
+    "accept": [],
+    "reject": [
+      "Sean Paul"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shaggy_(musician)",
+    "checked": true
+  },
+  {
+    "id": "jm-027",
+    "text": "Which singer made \"Get Busy\" and \"Temperature\"?",
+    "answer": "Sean Paul",
+    "accept": [],
+    "reject": [
+      "Shaggy"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sean_Paul",
+    "checked": true
+  },
+  {
+    "id": "jm-028",
+    "text": "How do they come, in the title of Jimmy Cliff's 1972 film?",
+    "answer": "Harder",
+    "accept": [
+      "The Harder They Come",
+      "Harder They Come"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Harder_They_Come",
+    "checked": true
+  },
+  {
+    "id": "jm-029",
+    "text": "Which poet called Miss Lou championed patois?",
+    "answer": "Louise Bennett",
+    "accept": [
+      "Miss Lou",
+      "Louise Bennett-Coverley",
+      "Bennett"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Louise_Bennett-Coverley",
+    "checked": true
+  },
+  {
+    "id": "jm-030",
+    "text": "Which trickster spider stars in folk stories?",
+    "answer": "Anansi",
+    "accept": [
+      "Anancy",
+      "Brer Anansi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anansi",
+    "checked": true
+  },
+  {
+    "id": "jm-031",
+    "text": "What is the everyday spoken language called?",
+    "answer": "Patois",
+    "accept": [
+      "Patwa",
+      "Jamaican Patois",
+      "Creole"
+    ],
+    "reject": [
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamaican_Patois",
+    "checked": true
+  },
+  {
+    "id": "jm-032",
+    "text": "What are the flag's colours: black, green and ...?",
+    "answer": "Gold",
+    "accept": [
+      "Yellow"
+    ],
+    "reject": [
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Jamaica",
+    "checked": true
+  },
+  {
+    "id": "jm-033",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Jamaican dollar",
+      "JMD"
+    ],
+    "reject": [
+      "Peso",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamaican_dollar",
+    "checked": true
+  },
+  {
+    "id": "jm-034",
+    "text": "Which is the national motto: \"Out of Many, One ...\"?",
+    "answer": "People",
+    "accept": [],
+    "reject": [
+      "Nation",
+      "Love"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Jamaica",
+    "checked": true
+  },
+  {
+    "id": "jm-035",
+    "text": "Who is the world's fastest man over 100 metres?",
+    "answer": "Usain Bolt",
+    "accept": [
+      "Bolt"
+    ],
+    "reject": [
+      "Yohan Blake"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "checked": true
+  },
+  {
+    "id": "jm-036",
+    "text": "Which sprinter called the Pocket Rocket won 100m gold in 2008?",
+    "answer": "Fraser-Pryce",
+    "accept": [
+      "Shelly-Ann Fraser-Pryce",
+      "Shelly-Ann",
+      "Fraser Pryce",
+      "Shelly Ann Fraser Pryce"
+    ],
+    "reject": [
+      "Thompson-Herah"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce",
+    "checked": true
+  },
+  {
+    "id": "jm-037",
+    "text": "Which woman won the sprint double in Rio and Tokyo?",
+    "answer": "Thompson-Herah",
+    "accept": [
+      "Elaine Thompson-Herah",
+      "Elaine Thompson",
+      "Thompson"
+    ],
+    "reject": [
+      "Fraser-Pryce"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elaine_Thompson-Herah",
+    "checked": true
+  },
+  {
+    "id": "jm-038",
+    "text": "Which winter sport did Jamaica enter in 1988?",
+    "answer": "Bobsleigh",
+    "accept": [
+      "Bobsled",
+      "Bob sled"
+    ],
+    "reject": [
+      "Skiing",
+      "Luge"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamaica_national_bobsleigh_team",
+    "checked": true
+  },
+  {
+    "id": "jm-039",
+    "text": "Which West Indies opener is called Universe Boss?",
+    "answer": "Chris Gayle",
+    "accept": [
+      "Gayle"
+    ],
+    "reject": [
+      "Walsh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chris_Gayle",
+    "checked": true
+  },
+  {
+    "id": "jm-040",
+    "text": "Which fast bowler called Whispering Death terrified batsmen?",
+    "answer": "Michael Holding",
+    "accept": [
+      "Holding"
+    ],
+    "reject": [
+      "Courtney Walsh"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Michael_Holding",
+    "checked": true
+  },
+  {
+    "id": "jm-041",
+    "text": "What is the men's football team called?",
+    "answer": "Reggae Boyz",
+    "accept": [
+      "The Reggae Boyz"
+    ],
+    "reject": [
+      "Socceroos"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jamaica_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "jm-042",
+    "text": "Which year did the men play their first World Cup?",
+    "answer": "1998",
+    "accept": [],
+    "reject": [
+      "2002",
+      "1994"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jamaica_national_football_team",
+    "checked": true
+  }
+]

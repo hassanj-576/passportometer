@@ -1,0 +1,635 @@
+[
+  {
+    "id": "cl-001",
+    "text": "Which general ruled Chile from 1973 to 1990?",
+    "answer": "Pinochet",
+    "accept": [
+      "Augusto Pinochet"
+    ],
+    "reject": [
+      "Allende",
+      "Frei"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Augusto_Pinochet",
+    "checked": true
+  },
+  {
+    "id": "cl-002",
+    "text": "Which liberator of Chile has an Irish surname?",
+    "answer": "O'Higgins",
+    "accept": [
+      "Bernardo O'Higgins",
+      "OHiggins"
+    ],
+    "reject": [
+      "San Martín",
+      "Bolívar"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bernardo_O'Higgins",
+    "checked": true
+  },
+  {
+    "id": "cl-003",
+    "text": "In which year were the 33 trapped miners rescued?",
+    "answer": "2010",
+    "accept": [],
+    "reject": [
+      "2008",
+      "2012"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident",
+    "checked": true
+  },
+  {
+    "id": "cl-004",
+    "text": "Which president died in the 1973 coup?",
+    "answer": "Allende",
+    "accept": [
+      "Salvador Allende"
+    ],
+    "reject": [
+      "Pinochet"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salvador_Allende",
+    "checked": true
+  },
+  {
+    "id": "cl-005",
+    "text": "Which people of the south resisted the Spanish for centuries?",
+    "answer": "Mapuche",
+    "accept": [
+      "Mapuches",
+      "Araucanians"
+    ],
+    "reject": [
+      "Inca",
+      "Aymara"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mapuche",
+    "checked": true
+  },
+  {
+    "id": "cl-006",
+    "text": "What is the capital of Chile?",
+    "answer": "Santiago",
+    "accept": [
+      "Santiago de Chile"
+    ],
+    "reject": [
+      "Valparaíso",
+      "Lima"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Santiago",
+    "checked": true
+  },
+  {
+    "id": "cl-007",
+    "text": "Which desert is the driest non-polar one?",
+    "answer": "Atacama",
+    "accept": [
+      "Atacama Desert"
+    ],
+    "reject": [
+      "Patagonia",
+      "Sahara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "checked": true
+  },
+  {
+    "id": "cl-008",
+    "text": "Which island has giant stone heads?",
+    "answer": "Easter Island",
+    "accept": [
+      "Rapa Nui",
+      "Isla de Pascua",
+      "Easter"
+    ],
+    "reject": [
+      "Chiloé"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Easter_Island",
+    "checked": true
+  },
+  {
+    "id": "cl-009",
+    "text": "Which hilly port has painted houses and old lifts?",
+    "answer": "Valparaíso",
+    "accept": [
+      "Valparaiso",
+      "Valpo"
+    ],
+    "reject": [
+      "Viña del Mar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Valpara%C3%ADso",
+    "checked": true
+  },
+  {
+    "id": "cl-010",
+    "text": "Which national park in Patagonia has granite towers?",
+    "answer": "Paine",
+    "accept": [
+      "Torres del Paine"
+    ],
+    "reject": [
+      "Los Glaciares"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cl-011",
+    "text": "Which mountain range runs down the whole east?",
+    "answer": "Andes",
+    "accept": [
+      "The Andes",
+      "Los Andes"
+    ],
+    "reject": [
+      "Alps",
+      "Rockies"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "checked": true
+  },
+  {
+    "id": "cl-012",
+    "text": "Which desert town is a base for salt flats and geysers?",
+    "answer": "San Pedro",
+    "accept": [
+      "San Pedro de Atacama"
+    ],
+    "reject": [
+      "Calama"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Pedro_de_Atacama",
+    "checked": true
+  },
+  {
+    "id": "cl-013",
+    "text": "Which island has wooden churches and stilt houses?",
+    "answer": "Chiloé",
+    "accept": [
+      "Chiloe",
+      "Chiloé Island",
+      "Chiloe Island"
+    ],
+    "reject": [
+      "Easter Island"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chilo%C3%A9_Island",
+    "checked": true
+  },
+  {
+    "id": "cl-014",
+    "text": "Which cape is the feared tip of South America?",
+    "answer": "Cape Horn",
+    "accept": [
+      "Horn",
+      "Cabo de Hornos"
+    ],
+    "reject": [
+      "Good Hope"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Horn",
+    "checked": true
+  },
+  {
+    "id": "cl-015",
+    "text": "Which is the highest active volcano on Earth?",
+    "answer": "Ojos del Salado",
+    "accept": [],
+    "reject": [
+      "Villarrica"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ojos_del_Salado",
+    "checked": true
+  },
+  {
+    "id": "cl-016",
+    "text": "Which city calls itself the end of the world, by the strait?",
+    "answer": "Punta Arenas",
+    "accept": [],
+    "reject": [
+      "Puerto Montt"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Punta_Arenas",
+    "checked": true
+  },
+  {
+    "id": "cl-017",
+    "text": "Which hill is home to the Very Large Telescope?",
+    "answer": "Paranal",
+    "accept": [
+      "Cerro Paranal"
+    ],
+    "reject": [
+      "La Silla",
+      "ALMA"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paranal_Observatory",
+    "checked": true
+  },
+  {
+    "id": "cl-018",
+    "text": "Which red grape was rediscovered here in 1994?",
+    "answer": "Carménère",
+    "accept": [
+      "Carmenere"
+    ],
+    "reject": [
+      "Malbec"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re",
+    "checked": true
+  },
+  {
+    "id": "cl-019",
+    "text": "Which grape brandy does Chile argue about with Peru?",
+    "answer": "Pisco",
+    "accept": [],
+    "reject": [
+      "Aguardiente"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pisco",
+    "checked": true
+  },
+  {
+    "id": "cl-020",
+    "text": "Which baked pastry with beef, egg and olive is loved?",
+    "answer": "Empanada",
+    "accept": [
+      "Empanadas",
+      "Empanada de pino",
+      "Pino"
+    ],
+    "reject": [
+      "Tamale"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Empanada",
+    "checked": true
+  },
+  {
+    "id": "cl-021",
+    "text": "Which beef pie is topped with sweet mash?",
+    "answer": "Pastel choclo",
+    "accept": [
+      "Pastel de choclo",
+      "Corn pie"
+    ],
+    "reject": [
+      "Humitas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pastel_de_choclo",
+    "checked": true
+  },
+  {
+    "id": "cl-022",
+    "text": "Which hot dog is topped with avocado and tomato?",
+    "answer": "Completo",
+    "accept": [
+      "Italiano",
+      "Completo italiano"
+    ],
+    "reject": [
+      "Choripán"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Completo",
+    "checked": true
+  },
+  {
+    "id": "cl-023",
+    "text": "Which sweet drink has a dried peach and wheat?",
+    "answer": "Mote",
+    "accept": [
+      "Mote con huesillo",
+      "Mote con huesillos"
+    ],
+    "reject": [
+      "Terremoto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mote_con_huesillo",
+    "checked": true
+  },
+  {
+    "id": "cl-024",
+    "text": "Which fried bread is eaten when it rains?",
+    "answer": "Sopaipilla",
+    "accept": [
+      "Sopaipillas"
+    ],
+    "reject": [
+      "Empanada"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sopaipilla",
+    "checked": true
+  },
+  {
+    "id": "cl-025",
+    "text": "Which poet wrote \"Twenty Love Poems\"?",
+    "answer": "Neruda",
+    "accept": [
+      "Pablo Neruda"
+    ],
+    "reject": [
+      "Mistral",
+      "Parra"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+    "checked": true
+  },
+  {
+    "id": "cl-026",
+    "text": "Which poet was Latin America's first Nobel winner in 1945?",
+    "answer": "Mistral",
+    "accept": [
+      "Gabriela Mistral"
+    ],
+    "reject": [
+      "Neruda"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gabriela_Mistral",
+    "checked": true
+  },
+  {
+    "id": "cl-027",
+    "text": "Who wrote \"The House of the Spirits\"?",
+    "answer": "Isabel Allende",
+    "accept": [
+      "Allende"
+    ],
+    "reject": [
+      "Bolaño"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isabel_Allende",
+    "checked": true
+  },
+  {
+    "id": "cl-028",
+    "text": "Which singer of \"Gracias a la vida\" collected folk songs?",
+    "answer": "Violeta Parra",
+    "accept": [
+      "Parra"
+    ],
+    "reject": [
+      "Víctor Jara"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Violeta_Parra",
+    "checked": true
+  },
+  {
+    "id": "cl-029",
+    "text": "Which \"Mandalorian\" actor was born in Santiago?",
+    "answer": "Pedro Pascal",
+    "accept": [
+      "Pascal"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pedro_Pascal",
+    "checked": true
+  },
+  {
+    "id": "cl-030",
+    "text": "Which singing festival is held in a seaside resort each February?",
+    "answer": "Viña del Mar",
+    "accept": [
+      "Vina del Mar",
+      "Viña"
+    ],
+    "reject": [
+      "Lollapalooza"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vi%C3%B1a_del_Mar_International_Song_Festival",
+    "checked": true
+  },
+  {
+    "id": "cl-031",
+    "text": "Which handkerchief dance is the national dance?",
+    "answer": "Cueca",
+    "accept": [
+      "La cueca"
+    ],
+    "reject": [
+      "Tango",
+      "Marinera"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cueca",
+    "checked": true
+  },
+  {
+    "id": "cl-032",
+    "text": "Which striker is nicknamed \"Boy Wonder\"?",
+    "answer": "Alexis Sánchez",
+    "accept": [
+      "Sánchez",
+      "Sanchez",
+      "Alexis",
+      "Alexis Sanchez"
+    ],
+    "reject": [
+      "Vidal",
+      "Zamorano"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alexis_S%C3%A1nchez",
+    "checked": true
+  },
+  {
+    "id": "cl-033",
+    "text": "Which mohawked midfielder is nicknamed King Arturo?",
+    "answer": "Arturo Vidal",
+    "accept": [
+      "Vidal"
+    ],
+    "reject": [
+      "Sánchez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arturo_Vidal",
+    "checked": true
+  },
+  {
+    "id": "cl-034",
+    "text": "Which tournament did Chile win in 2015 and 2016?",
+    "answer": "Copa América",
+    "accept": [
+      "Copa America"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chile_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cl-035",
+    "text": "Which tennis player won two golds in Athens?",
+    "answer": "Nicolás Massú",
+    "accept": [
+      "Massú",
+      "Massu",
+      "Nicolas Massu"
+    ],
+    "reject": [
+      "González",
+      "Ríos"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Mass%C3%BA",
+    "checked": true
+  },
+  {
+    "id": "cl-036",
+    "text": "Which left-handed player was world number one in 1998?",
+    "answer": "Marcelo Ríos",
+    "accept": [
+      "Ríos",
+      "Rios",
+      "Marcelo Rios"
+    ],
+    "reject": [
+      "Massú"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marcelo_R%C3%ADos",
+    "checked": true
+  },
+  {
+    "id": "cl-037",
+    "text": "Which September dates are the big national party?",
+    "answer": "18 September",
+    "accept": [
+      "18",
+      "September 18",
+      "Dieciocho",
+      "18th September",
+      "Fiestas Patrias",
+      "18 and 19"
+    ],
+    "reject": [
+      "12"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fiestas_Patrias_(Chile)",
+    "checked": true
+  },
+  {
+    "id": "cl-038",
+    "text": "What does the flag have in its blue square?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "White star",
+      "One star"
+    ],
+    "reject": [
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Chile",
+    "checked": true
+  },
+  {
+    "id": "cl-039",
+    "text": "What currency is used?",
+    "answer": "Peso",
+    "accept": [
+      "Chilean peso",
+      "CLP"
+    ],
+    "reject": [
+      "Sol"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chilean_peso",
+    "checked": true
+  },
+  {
+    "id": "cl-040",
+    "text": "Which metal is the country the top producer of?",
+    "answer": "Copper",
+    "accept": [
+      "Cobre"
+    ],
+    "reject": [
+      "Gold",
+      "Silver"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mining_in_Chile",
+    "checked": true
+  }
+]

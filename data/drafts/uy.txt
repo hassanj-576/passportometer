@@ -1,0 +1,41 @@
+Which hero is honoured with a mausoleum in the capital?|Artigas|José Artigas;Jose Artigas;José Gervasio Artigas|Bolívar;Lavalleja|hi e|José Gervasio Artigas|Montevideo
+How many "Orientals" landed in 1825 to start the revolt?|33|Thirty-three;Thirty three;Treinta y Tres|12;100|hi m|Thirty-Three Orientals|1825
+Which country did Uruguay break from in 1828?|Brazil|Brasil|Spain;Argentina|hi m|Cisplatine War|Brazil
+Which indigenous warriors lived here before the Spanish?|Charrúa|Charrua;Charrúas;Charruas|Guaraní;Inca|hi m|Charrúa|Uruguay
+Which president lived simply and drove a blue Beetle?|Mujica|José Mujica;Pepe Mujica;Jose Mujica|Vázquez|hi e|José Mujica|Beetle
+Which 1939 battle ended with a German ship scuttled?|River Plate|Battle of the River Plate;Graf Spee|Jutland|hi h|Battle of the River Plate|1939
+What is the capital of Uruguay?|Montevideo||Punta del Este;Asunción|pl e|Montevideo|capital
+Which glamorous beach resort has a giant hand?|Punta del Este|Punta|Piriápolis|pl e|Punta del Este|(resort|hand)
+Which old Portuguese town is a ferry from Buenos Aires?|Colonia|Colonia del Sacramento|Salto|pl e|Colonia del Sacramento|Portuguese
+Which wide river mouth lies to the south?|Río de la Plata|River Plate;Rio de la Plata;Plata|Amazon|pl m|Río de la Plata|Uruguay
+Which off-grid beach village has a sea lion colony?|Cabo Polonio||Punta del Diablo|pl m|Cabo Polonio|(sea lion|electric)
+Which waterfront promenade do people walk with mate?|Rambla|La Rambla;The Rambla|Malecón|pl m|Rambla of Montevideo|(promenade|avenue)
+Which meatpacking town is on UNESCO's list?|Fray Bentos||Paysandú|pl h|Fray Bentos|(UNESCO|World Heritage)
+Which white sculpted house-hotel did Páez Vilaró build?|Casapueblo||Palacio Salvo|pl h|Casapueblo|Vilar
+Which 1928 tower was once the tallest in South America?|Palacio Salvo|Salvo Palace;Salvo|Casapueblo|pl h|Palacio Salvo|tallest
+Which herbal drink do people carry with a thermos?|Mate|Maté;Yerba mate|Coffee;Tea|fo e|Mate (drink)|Uruguay
+Which giant steak sandwich is the national dish?|Chivito||Milanesa|fo e|Chivito (sandwich)|(steak|beef|sandwich)
+Which grilled meat feast is a way of life?|Asado|Barbecue;Parrilla;Parrillada|Chivito|fo e|Asado|Uruguay
+Which caramel spread fills alfajores?|Dulce de leche|Dulce|Nutella|fo e|Alfajor|dulce de leche
+Which red grape is the national star?|Tannat||Malbec|fo m|Tannat|Uruguay
+Which chickpea flour flatbread goes with pizza?|Fainá|Faina;Farinata|Focaccia|fo h|Farinata|(fain|Uruguay)
+Which seaweed fritters are sold on the coast?|Buñuelos|Buñuelos de algas;Bunuelos;Seaweed||fo h|Uruguayan cuisine|(seaweed|buñuelos|algae)
+Which drum-led music comes from Afro-Uruguayans?|Candombe||Samba;Murga|cu m|Candombe|drum
+Which satirical carnival singing group wears make-up?|Murga|Murgas|Candombe|cu m|Murga|[Cc]arnival
+Which tango was written by a Montevideo student in 1916?|La Cumparsita|Cumparsita||cu m|La cumparsita|1916
+Who wrote "Open Veins of Latin America"?|Galeano|Eduardo Galeano|Benedetti|cu m|Eduardo Galeano|Open Veins
+Which poet and novelist wrote "The Truce"?|Benedetti|Mario Benedetti|Galeano;Onetti|cu h|Mario Benedetti|(Truce|tregua)
+Which singer of "Al otro lado del río" won an Oscar?|Jorge Drexler|Drexler||cu h|Jorge Drexler|(Oscar|Academy)
+Which substance is in the title of the 2023 Andes survivors film?|Snow|Nieve;Society of the Snow;La sociedad de la nieve|Ice|cu e|Society of the Snow|1972
+Which year did Uruguay host and win the first World Cup?|1930||1950;1934|sp e|1930 FIFA World Cup|Uruguay
+What is the name for the 1950 shock win in Brazil?|Maracanazo|Maracanaço;Maracana;Maracanã|Mineirazo|sp m|Uruguay v Brazil (1950 FIFA World Cup)|Maracana
+Which striker bit opponents and scored for Barcelona?|Suárez|Luis Suárez;Suarez;Luis Suarez|Cavani;Forlán|sp e|Uruguay national football team|Suárez
+Which long-haired striker is PSG's old goal king?|Cavani|Edinson Cavani|Suárez|sp e|Edinson Cavani|Paris Saint-Germain
+Which player won the 2010 Golden Ball?|Forlán|Forlan;Diego Forlán;Diego Forlan|Suárez|sp m|Diego Forlán|2010
+Which yellow and black club is one of the big two?|Peñarol|Penarol|Nacional|sp m|Peñarol|(yellow|black)
+Which captain led the 1950 champions?|Obdulio Varela|Varela;Obdulio|Schiaffino|sp h|Obdulio Varela|1950
+Which stadium was built for the 1930 tournament?|Centenario|Estadio Centenario|Maracanã|sp m|Estadio Centenario|1930
+What shines in the corner of the flag?|Sun|The sun;Sun of May|Star|ev e|Flag of Uruguay|[Ss]un
+What currency is used?|Peso|Uruguayan peso;UYU|Real|ev e|Uruguayan peso|currency
+On which day of the month do families eat gnocchi?|29|29th;The 29th|1;13|ev h|Gnocchi|29
+Which plant did Uruguay fully legalise first in 2013?|Cannabis|Marijuana;Weed;Marihuana|Coca|ev m|Cannabis in Uruguay|2013

@@ -1,0 +1,39 @@
+Which revolutionary took power in 1959?|Castro|Fidel Castro;Fidel|Batista;Che Guevara|hi e|Fidel Castro|1959
+Which bay was the scene of a failed 1961 invasion?|Bay of Pigs|Pigs;Playa Girón;Bahía de Cochinos|Guantánamo|hi m|Bay of Pigs Invasion|1961
+Which poet and hero gave his name to Havana's airport?|José Martí|Martí;Marti;Jose Marti|Maceo|hi m|José Martí|(airport|Airport|poet)
+What nearly caused nuclear war in October 1962?|Missiles|Soviet missiles;Missile crisis;Cuban Missile Crisis;Nuclear missiles|Sugar|hi m|Cuban Missile Crisis|missile
+Which boat carried 82 rebels from Mexico in 1956?|Granma||Maine|hi h|Granma (yacht)|1956
+Which planter freed his slaves and began the 1868 war?|Céspedes|Carlos Manuel de Céspedes;Cespedes|Martí|hi h|Carlos Manuel de Céspedes|1868
+What is the capital of Cuba?|Havana|La Habana;Habana|Santiago|pl e|Havana|capital
+Which seawall drive is where Havana meets at night?|Malecón|Malecon;El Malecón|Rambla|pl m|Malecón, Havana|(seawall|esplanade)
+Which beach resort is on a long peninsula?|Varadero||Trinidad|pl e|Varadero|(resort|beach)
+Which valley of tobacco has round green hills?|Viñales|Vinales|Trinidad|pl m|Viñales Valley|tobacco
+Which colonial town of coloured houses made its money from sugar?|Trinidad||Cienfuegos|pl m|Trinidad, Cuba|sugar
+Which eastern city is the second largest?|Santiago|Santiago de Cuba|Camagüey|pl m|Santiago de Cuba|second
+Which town has Che Guevara's mausoleum?|Santa Clara||Holguín|pl m|Che Guevara Mausoleum|Santa Clara
+Which domed Havana building looks like Washington's?|Capitolio|El Capitolio;Capitol||pl m|El Capitolio|(Washington|United States Capitol)
+Which mountains hid the rebels in the 1950s?|Sierra Maestra||Escambray|pl h|Sierra Maestra|(guerrilla|rebel|Castro)
+Which cocktail mixes rum, mint, lime and soda?|Mojito||Daiquiri|fo e|Mojito|mint
+Which rum and lime cocktail is named after a beach?|Daiquiri|Daiquirí|Mojito|fo m|Daiquiri|(beach|mine)
+Which rum and cola drink toasts freedom?|Cuba libre||Mojito|fo m|Cuba libre|(cola|rum)
+Which shredded beef dish means "old clothes"?|Ropa vieja||Picadillo|fo e|Ropa vieja|old clothes
+Which rice and black bean dish has a Moorish name?|Moros|Moros y cristianos;Congrí;Congri|Ropa vieja|fo h|Platillo Moros y Cristianos|(rice|beans)
+Which pressed sandwich has ham, pork and pickles?|Cuban|Cubano;Cuban sandwich|Club|fo m|Cuban sandwich|(ham|pickle)
+Which twice-fried plantain slices are a side dish?|Tostones|Chatinos;Tachinos|Chips|fo m|Tostones|(fried|plantain)
+Which rum brand has a bat but left the island?|Bacardi|Bacardí|Havana Club|fo h|Bacardi|bat
+What rolled product is the world's most famous from here?|Cigars|Cigar;Habanos;Cuban cigars|Cigarettes|ev e|Cigar|Cuba
+What do Cubans drive that are called "yank tanks"?|Old cars|Classic cars;American cars;Vintage cars;Almendrones;Cars|Tanks|ev e|Yank tank|(1950s|classic|American)
+What currency is used?|Peso|Cuban peso;CUP|Dollar|ev e|Cuban peso|currency
+What sits in the red triangle on the flag?|Star|A star;White star;Lone star|Sun|ev e|Flag of Cuba|star
+Which 1950s dance is named after the sound of dancers' feet?|Cha-cha-cha|Cha cha cha;Chachacha;Cha-cha;Chacha|Mambo;Rumba|cu m|Cha-cha-cha (dance)|Cuba
+Which album made old Havana musicians famous in 1997?|Buena Vista|Buena Vista Social Club||cu m|Buena Vista Social Club (album)|1997
+Which singer shouted "¡Azúcar!"?|Celia Cruz|Cruz|Gloria Estefan|cu m|Celia Cruz|Azúcar
+Which song sings of a country girl from Guantánamo?|Guantanamera||Chan Chan|cu e|Guantanamera|(Guantánamo|song)
+Which American author wrote about an old man and the sea here?|Hemingway|Ernest Hemingway|Graham Greene|cu m|The Old Man and the Sea|Hemingway
+Which ballerina led the national ballet for decades?|Alicia Alonso|Alonso||cu h|Alicia Alonso|(ballet|Ballet)
+Which sport is the national passion?|Baseball|Pelota;Béisbol|Football;Boxing|sp e|Baseball in Cuba|popular
+Which wrestler won gold at five Olympics in a row?|Mijaín López|López;Lopez;Mijain Lopez||sp m|Mijaín López|five
+Which high jumper is the only one over eight feet?|Sotomayor|Javier Sotomayor||sp m|Javier Sotomayor|(8 ft|eight|2.45)
+Which heavyweight boxer turned down millions to stay amateur?|Stevenson|Teófilo Stevenson;Teofilo Stevenson|Savón|sp h|Teófilo Stevenson|(amateur|million)
+Which runner won 400m and 800m in 1976?|Juantorena|Alberto Juantorena|Quirot|sp h|Alberto Juantorena|1976
+Which chess champion ruled from 1921 to 1927?|Capablanca|José Raúl Capablanca;Jose Raul Capablanca||sp h|José Raúl Capablanca|1927

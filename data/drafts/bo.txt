@@ -1,0 +1,42 @@
+Which liberator is the country named after?|Bolívar|Simón Bolívar;Bolivar;Simon Bolivar|Sucre|hi e|Bolivia|Bol[ií]var
+Which silver mountain made Potosí rich?|Cerro Rico||Illimani|hi m|Cerro Rico|silver
+Which ancient lake-side culture built the Gate of the Sun?|Tiwanaku|Tiahuanaco;Tihuanaco|Inca|hi m|Gate of the Sun|Ti[aw]
+Which revolutionary was killed in La Higuera in 1967?|Che Guevara|Che;Guevara;Ernesto Guevara|Castro|hi e|Che Guevara|La Higuera
+Which metal were the powerful mines of the 1900s known for?|Tin|Estaño|Gold;Copper|hi m|Simón Iturri Patiño|tin
+Which year did Bolivia declare independence?|1825||1810;1821|hi h|Bolivian War of Independence|1825
+Which city is the seat of government?|La Paz||Sucre;Santa Cruz|pl e|La Paz|seat
+Which city is the constitutional capital?|Sucre||La Paz|pl e|Sucre|capital
+Which giant salt flat becomes a mirror?|Uyuni|Salar de Uyuni;Salar|Atacama|pl e|Salar de Uyuni|(mirror|salt)
+Which high lake is home to the navy?|Titicaca|Lake Titicaca|Poopó|pl e|Lake Titicaca|Bolivia
+Which lowland city is the largest?|Santa Cruz|Santa Cruz de la Sierra|Cochabamba|pl e|Santa Cruz de la Sierra|largest
+Which road north of the capital is called Death Road?|Yungas|North Yungas;Yungas Road;Camino de la Muerte;North Yungas Road||pl m|Yungas Road|(dangerous|Death)
+Which very high city sits on the plateau above La Paz?|El Alto||Oruro|pl m|El Alto|La Paz
+Which train graveyard town is near the salt flat?|Uyuni||Tupiza|pl m|Uyuni|train
+Which snowy mountain watches over La Paz?|Illimani||Sajama|pl m|Illimani|La Paz
+Which is the highest mountain?|Sajama|Nevado Sajama|Illimani|pl h|Nevado Sajama|highest
+Which island is the Inca sun's birthplace?|Isla del Sol|Island of the Sun;Sun Island|Taquile|pl h|Isla del Sol|(sun|Sun)
+Which cloud-forest national park is hugely rich in wildlife?|Madidi||Noel Kempff|pl h|Madidi National Park|(biodivers|species)
+What is the public transport system in the sky called?|Mi Teleférico|Teleférico;Teleferico;Cable car;Mi Teleferico;Cable cars||ev e|Mi Teleférico|cable
+Which juicy baked pastry holds soup inside?|Salteña|Saltena;Salteñas;Saltenas|Tucumana|fo e|Salteña|(pastry|baked|juic)
+Which grain-like food called the mother grain is grown here?|Quinoa|Quinua|Maize|fo e|Quinoa|Bolivia
+Which freeze-dried potatoes last for years?|Chuño|Chuno|Quinoa|fo m|Chuño|(freeze|potato)
+Which beef, sausage and chips pile feeds a table?|Pique macho|Pique a lo macho;Pique|Silpancho|fo m|Pique macho|(beef|sausage)
+Which breaded beef on rice comes from Cochabamba?|Silpancho||Pique macho|fo h|Silpancho|Cochabamba
+Which purple corn drink is thick and hot?|Api|Api morado|Chicha|fo h|Bolivian cuisine|(corn|purple)
+Which grape spirit is the national drink?|Singani||Pisco|fo m|Singani|(grape|national)
+Which leaf is chewed for altitude?|Coca|Coca leaf;Coca leaves|Tobacco|fo e|Coca|(altitude|Bolivia)
+Which peanut dish starts many lunches?|Peanut soup|Sopa de maní;Sopa de mani;Soup||fo h|Peanut soup|Bolivia
+Which mining town holds the great carnival?|Oruro||Potosí|cu m|Carnival of Oruro|Oruro
+Which dance has devils in horned masks?|Diablada|La Diablada|Morenada|cu m|Diablada|(devil|mask)
+Which small guitar was once made from armadillo shell?|Charango||Cuatro|cu m|Charango|armadillo
+What kind of hat do cholita women wear?|Bowler|Bowler hat;Bombín;Bombin|Panama;Sombrero|cu e|Bowler hat|Bolivia
+What do wrestlers called cholitas wear in the ring?|Skirts|Skirt;Pollera;Polleras|Masks|cu h|Fighting Cholitas|(skirt|pollera)
+Which January fair sells tiny versions of dreams?|Alasitas|Alasita||ev m|Alasitas|(miniature|January)
+Which god of plenty carries lots of goods?|Ekeko|Equeco|Pachamama|cu h|Ekeko|(abundance|god)
+Which Earth Mother gets the first sip of a drink?|Pachamama||Ekeko|ev m|Pachamama|([Ee]arth|[Mm]other)
+What are the flag's colours: red, yellow and ...?|Green||Blue|ev e|Flag of Bolivia|green
+What currency is used?|Boliviano|Bolivianos;BOB|Peso;Sol|ev e|Bolivian boliviano|currency
+Which team did Bolivia beat 6–1 in 2009?|Argentina||Brazil|sp m|Bolivia national football team|Argentina
+Which midfielder nicknamed El Diablo played in Washington?|Etcheverry|Marco Etcheverry|Moreno|sp h|Marco Etcheverry|Diablo
+Which stadium is feared because of its altitude?|Hernando Siles|Estadio Hernando Siles;Siles|Maracanã|sp m|Estadio Hernando Siles|altitude
+Which World Cup did Bolivia last play in the 1990s?|1994|USA 94;USA 1994|1998;1990|sp m|Bolivia national football team|1994

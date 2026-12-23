@@ -1,0 +1,37 @@
+Which 1864 war was fought against three neighbours?|Triple Alliance|War of the Triple Alliance;Paraguayan War;The Triple Alliance|Chaco War|hi e|Paraguayan War|1864
+Which 1930s war was fought against Bolivia?|Chaco|Chaco War;The Chaco War|Triple Alliance|hi m|Chaco War|Bolivia
+Which general ruled from 1954 to 1989?|Stroessner|Alfredo Stroessner|Francia|hi m|Alfredo Stroessner|1954
+Which Catholic order built mission towns?|Jesuits|Jesuit|Franciscans|hi m|Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue|Jesuit
+Which leader called Supremo closed the borders?|Francia|José Gaspar Rodríguez de Francia;Dr Francia;Rodríguez de Francia|López|hi h|José Gaspar Rodríguez de Francia|Supreme
+Which marshal died in battle in 1870?|López|Lopez;Francisco Solano López;Solano López;Solano Lopez|Stroessner|hi m|Francisco Solano López|1870
+Which Irish partner led women through the war?|Eliza Lynch|Lynch;Elisa Lynch||hi h|Eliza Lynch|Irish
+What is the capital of Paraguay?|Asunción|Asuncion|Ciudad del Este;Montevideo|pl e|Asunción|capital
+Which giant dam is shared with Brazil?|Itaipu|Itaipú;Itaipu Dam|Yacyretá|pl e|Itaipu Dam|Brazil
+Which shopping city sits by the Brazilian border?|Ciudad del Este||Encarnación|pl m|Ciudad del Este|(border|Brazil)
+Which hot dry region fills the west?|Chaco|Gran Chaco;The Chaco|Pampas|pl m|Gran Chaco|Paraguay
+Which southern city is the carnival capital?|Encarnación|Encarnacion|Asunción|pl m|Encarnación, Paraguay|[Cc]arnival
+Which river splits the country in two?|Paraguay|Paraguay River;Río Paraguay|Paraná;Pilcomayo|pl m|Paraguay River|(divid|Paraguay)
+Which lake is said to have turned blue by a blessing?|Ypacaraí|Ypacarai;Lake Ypacaraí|Ypoá|pl h|Ypacaraí Lake|(lake|bless)
+Which town draws a huge pilgrimage every December?|Caacupé|Caacupe|Luque|pl m|Caacupé|(Virgin|pilgrim)
+Which German-speaking religious farmers settled the Chaco?|Mennonites|Mennonite|Amish|hi h|Mennonites in Paraguay|Chaco
+Which cold herbal drink is sipped all day?|Tereré|Terere|Mate|fo e|Tereré|cold
+Which "soup" is really a solid corn bread?|Sopa paraguaya|Paraguayan soup;Sopa|Chipa guasu|fo e|Sopa paraguaya|(corn|solid|bread)
+Which cheesy ring bread is sold on buses?|Chipa|Chipá|Mbejú|fo e|Chipa|(cheese|bread)
+Which cheese and starch pancake is eaten in winter?|Mbejú|Mbeju|Chipa|fo m|Mbejú|(starch|cheese)
+Which fresh corn cake is softer than the solid soup?|Chipa guasu|Chipa guazú;Chipa guazu|Mbejú|fo h|Chipa guasu|corn
+Which sweet leaf plant comes from here?|Stevia|Ka'a he'ẽ;Kaa hee|Sugar cane|fo m|Stevia rebaudiana|Paraguay
+Which grilled meat feast is for Sundays?|Asado|Barbecue;BBQ|Feijoada|fo e|Asado|Paraguay
+Which native language do most people speak?|Guaraní|Guarani|Quechua;Aymara|ev e|Paraguayan Guarani|(official|Paraguay)
+Which lace is called "spider web"?|Ñandutí|Nanduti;Ñanduti|Ao po'i|cu m|Ñandutí|(spider|lace)
+Which stringed instrument is the national one?|Harp|Paraguayan harp;Arpa|Guitar;Charango|cu e|Paraguayan harp|(national|harp)
+Which novelist wrote "I, the Supreme"?|Roa Bastos|Augusto Roa Bastos;Bastos|Neruda|cu h|Augusto Roa Bastos|I,? the Supreme
+Which orchestra plays instruments made from rubbish?|Recycled|Recycled Orchestra;Cateura;Landfill Harmonic;Recycled Orchestra of Cateura||cu m|Landfill Harmonic|(recycl|landfill)
+Which guitarist and composer wrote "La Catedral"?|Barrios|Agustín Barrios;Agustin Barrios;Mangoré;Mangore|Segovia|cu h|Agustín Barrios|(La Catedral|guitarist)
+What is unusual about the two sides of the flag?|Different|They are different;Two emblems;Not the same;They're different||ev e|Flag of Paraguay|(different|differ)
+What currency is used?|Guaraní|Guarani;Guaranies;PYG|Peso;Real|ev e|Paraguayan guaraní|currency
+Which goalkeeper took free kicks and scored?|Chilavert|José Luis Chilavert;Jose Luis Chilavert|Bobadilla|sp e|José Luis Chilavert|free.kick
+Which forward from Asunción played for Bayern and City?|Santa Cruz|Roque Santa Cruz;Roque|Cardozo;Valdez|sp m|Roque Santa Cruz|Bayern
+Which club has won three Copa Libertadores titles?|Olimpia|Club Olimpia|Cerro Porteño|sp m|Club Olimpia|three
+Which blue and red club is Olimpia's great rival?|Cerro Porteño|Cerro Porteno;Cerro|Olimpia;Libertad|sp m|Cerro Porteño|(rival|Olimpia)
+Which team knocked Paraguay out in 2010's quarter-final?|Spain|España|Germany|sp h|Paraguay national football team|Spain
+Which football body has its base in Luque?|CONMEBOL||FIFA|sp h|CONMEBOL|Luque

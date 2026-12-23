@@ -1,0 +1,42 @@
+Which Maroon leader is the only woman national hero?|Nanny|Queen Nanny;Nanny of the Maroons|Mary Seacole|hi m|Queen Nanny|(Maroon|hero)
+In which year did Jamaica become independent?|1962||1960;1966|hi e|Jamaica|1962
+Which black leader founded the UNIA?|Garvey|Marcus Garvey|Bogle;Manley|hi m|Marcus Garvey|(UNIA|Universal Negro)
+Which pirate port sank in the 1692 earthquake?|Port Royal||Kingston|hi h|Port Royal|1692
+Which deacon led the 1865 Morant Bay uprising?|Paul Bogle|Bogle|Sam Sharpe|hi h|Paul Bogle|1865
+What is the capital of Jamaica?|Kingston||Montego Bay|pl e|Kingston, Jamaica|capital
+Which beach town is famous for cliffs and sunsets?|Negril||Ocho Rios|pl e|Negril|(cliff|beach)
+Which northern resort city is called MoBay?|Montego Bay|Montego|Negril|pl e|Montego Bay|resort
+Which waterfall do tourists climb hand in hand?|Dunn's River|Dunn's River Falls;Dunns River|YS Falls|pl m|Dunn's River Falls|climb
+Which mountains grow famous coffee?|Blue Mountains|Blue Mountain;The Blue Mountains|John Crow|pl e|Blue Mountains (Jamaica)|coffee
+Which cockpit-shaped hills hid the Maroons?|Cockpit Country|Cockpit||pl h|Cockpit Country|Maroon
+Which town was home to Ian Fleming's Goldeneye?|Oracabessa||Port Antonio|pl h|Goldeneye (estate)|Oracabessa
+Which spicy smoky chicken is cooked over pimento wood?|Jerk|Jerk chicken|Curry|fo e|Jerk (cooking)|pimento
+Which fruit is cooked with saltfish as the national dish?|Ackee|Akee|Breadfruit;Mango|fo e|Ackee and saltfish|national dish
+Which spicy filled pastry is yellow and flaky?|Patty|Jamaican patty;Beef patty;Patties|Empanada|fo e|Jamaican patty|(pastry|yellow)
+Which fried dough sticks go with fish?|Festival|Festivals|Bammy|fo m|Festival (food)|(fried|dough)
+Which round cassava bread is soaked in coconut milk?|Bammy||Festival|fo h|Bammy|cassava
+Which leafy green is like spinach?|Callaloo||Cabbage|fo m|Callaloo|(Jamaica|spinach|leaf)
+Which red hibiscus drink is made at Christmas?|Sorrel||Ting|fo m|Hibiscus tea|(sorrel|Jamaica)
+Which spirit is sold as Appleton and Wray?|Rum||Whisky|fo e|Appleton Estate|rum
+Which hot pepper has a hat-like name?|Scotch bonnet|Scotch bonnets|Habanero|fo m|Scotch bonnet|pepper
+Which lager in a stubby bottle is the island's own?|Red Stripe||Carib|fo m|Red Stripe|(lager|Jamaica)
+Who sang "No Woman, No Cry"?|Bob Marley|Marley|Peter Tosh|cu e|No Woman, No Cry|Marley
+Which music style came from ska and rocksteady?|Reggae||Dancehall;Soca|cu e|Reggae|(ska|rocksteady)
+Which faith sees Haile Selassie as holy?|Rastafari|Rastafarian;Rasta;Rastafarianism|Voodoo|cu m|Rastafari|Selassie
+Which singer of "Mr. Boombastic" is from Kingston?|Shaggy||Sean Paul|cu h|Shaggy (musician)|Kingston
+Which singer made "Get Busy" and "Temperature"?|Sean Paul||Shaggy|cu m|Sean Paul|Temperature
+How do they come, in the title of Jimmy Cliff's 1972 film?|Harder|The Harder They Come;Harder They Come||cu h|The Harder They Come|Cliff
+Which poet called Miss Lou championed patois?|Louise Bennett|Miss Lou;Louise Bennett-Coverley;Bennett||cu h|Louise Bennett-Coverley|(Miss Lou|Patois|patois)
+Which trickster spider stars in folk stories?|Anansi|Anancy;Brer Anansi||cu m|Anansi|Jamaica
+What is the everyday spoken language called?|Patois|Patwa;Jamaican Patois;Creole|English|ev e|Jamaican Patois|(spoken|Creole)
+What are the flag's colours: black, green and ...?|Gold|Yellow|Red|ev e|Flag of Jamaica|gold
+What currency is used?|Dollar|Jamaican dollar;JMD|Peso;Pound|ev e|Jamaican dollar|currency
+Which is the national motto: "Out of Many, One ..."?|People||Nation;Love|ev m|Coat of arms of Jamaica|One People
+Who is the world's fastest man over 100 metres?|Usain Bolt|Bolt|Yohan Blake|sp e|Usain Bolt|100
+Which sprinter called the Pocket Rocket won 100m gold in 2008?|Fraser-Pryce|Shelly-Ann Fraser-Pryce;Shelly-Ann;Fraser Pryce;Shelly Ann Fraser Pryce|Thompson-Herah|sp m|Shelly-Ann Fraser-Pryce|2008
+Which woman won the sprint double in Rio and Tokyo?|Thompson-Herah|Elaine Thompson-Herah;Elaine Thompson;Thompson|Fraser-Pryce|sp m|Elaine Thompson-Herah|2020
+Which winter sport did Jamaica enter in 1988?|Bobsleigh|Bobsled;Bob sled|Skiing;Luge|sp e|Jamaica national bobsleigh team|1988
+Which West Indies opener is called Universe Boss?|Chris Gayle|Gayle|Walsh|sp m|Chris Gayle|([Uu]niverse|opening|opener)
+Which fast bowler called Whispering Death terrified batsmen?|Michael Holding|Holding|Courtney Walsh|sp h|Michael Holding|Whispering Death
+What is the men's football team called?|Reggae Boyz|The Reggae Boyz|Socceroos|sp m|Jamaica national football team|Reggae Boyz
+Which year did the men play their first World Cup?|1998||2002;1994|sp h|Jamaica national football team|1998

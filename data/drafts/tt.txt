@@ -1,0 +1,43 @@
+Who arrived as indentured workers from 1845?|Indians|Indian;Indentured labourers;Indian labourers;Indentured workers|Chinese|hi m|Indo-Trinidadians and Tobagonians|1845
+In which year did the country become independent?|1962||1966;1976|hi e|Trinidad and Tobago|1962
+Which scholar was the first prime minister?|Eric Williams|Williams|Panday|hi m|Eric Williams|[Pp]rime [Mm]inister
+Which explorer named the larger island in 1498?|Columbus|Christopher Columbus|Raleigh|hi e|Trinidad|Columbus
+Which European power held the big island until 1797?|Spain|Spanish|France;Britain|hi h|History of Trinidad and Tobago|1797
+What is the capital?|Port of Spain||San Fernando;Scarborough|pl e|Port of Spain|capital
+Which is the smaller island?|Tobago||Trinidad|pl e|Tobago|island
+Which lake is full of natural asphalt?|Pitch Lake|La Brea;Pitch;The Pitch Lake||pl e|Pitch Lake|asphalt
+Which beach is known for shark sandwiches?|Maracas|Maracas Beach;Maracas Bay|Las Cuevas|pl m|Bake and shark|Maracas
+Which swamp turns red with birds at sunset?|Caroni|Caroni Swamp|Nariva|pl m|Caroni Swamp|(ibis|bird)
+Which reef in Tobago is seen by glass-bottom boat?|Buccoo|Buccoo Reef||pl m|Buccoo Reef|(glass|reef)
+Which southern city is the industrial centre?|San Fernando||Arima|pl m|San Fernando, Trinidad and Tobago|(south|industr|oil)
+Which shallow warm pool of sea is off Tobago?|Nylon Pool|The Nylon Pool||pl h|Nylon Pool|(shallow|Tobago)
+Which huge round park is the capital's heart?|Savannah|Queen's Park Savannah;The Savannah;Queens Park Savannah|Woodford Square|pl h|Queen's Park Savannah|Port of Spain
+Which is the highest mountain?|El Cerro|Cerro del Aripo;El Cerro del Aripo;Aripo|El Tucuche|pl h|El Cerro del Aripo|highest
+Which street breakfast is two soft baras with channa?|Doubles|Double|Roti|fo e|Doubles (food)|(bara|chickpea|channa)
+Which curry wrap comes in soft or flaky bread?|Roti|Dhalpuri;Buss up shut|Doubles|fo e|Roti|Trinidad
+Which rice, pigeon peas and coconut dish is browned in sugar?|Pelau||Callaloo|fo m|Pelau|(pigeon peas|rice)
+Which fried shark sandwich is for the beach?|Bake and shark|Shark and bake|Doubles|fo e|Bake and shark|shark
+Which green leaf and okra dish is for Sundays?|Callaloo||Pelau|fo m|Callaloo|(okra|Trinidad)
+Which aromatic cocktail bitters are made here?|Angostura|Angostura bitters|Campari|fo m|Angostura bitters|Trinidad
+Which herb is like strong coriander?|Shado beni|Culantro;Bandhania;Chadon beni|Basil|fo h|Eryngium foetidum|(Trinidad|shado|culantro)
+Which Christmas parcels are wrapped in banana leaf?|Pastelles|Pastelle|Tamales|fo h|Hallaca|(pastelle|Trinidad)
+Which instrument was made from oil drums?|Steelpan|Steel pan;Pan;Steel drum;Steel drums;Steelpans|Tassa|cu e|Steelpan|(oil|drum)
+Which witty song style did Mighty Sparrow sing?|Calypso||Soca;Reggae|cu e|Calypso music|Sparrow
+Which faster party music did Lord Shorty invent?|Soca||Calypso;Chutney|cu m|Soca music|Shorty
+Which pre-dawn carnival party covers people in mud?|J'ouvert|Jouvert;Jouvay|Panorama|cu m|J'ouvert|(mud|dawn)
+Which under-the-pole dance is a party game?|Limbo||Bele|cu e|Limbo (dance)|Trinidad
+Which Nobel-winning writer wrote "A House for Mr Biswas"?|Naipaul|V. S. Naipaul;VS Naipaul|Walcott|cu m|V. S. Naipaul|Biswas
+Which rapper of "Super Bass" was born in Port of Spain?|Nicki Minaj|Minaj|Cardi B|cu e|Nicki Minaj|Port of Spain
+Which carnival characters walk on tall stilts?|Moko jumbies|Moko jumbie;Mocko jumbie;Moko Jumbies|Midnight robbers|cu h|Moko jumbie|stilt
+Which steelband contest is held at carnival?|Panorama|The Panorama|J'ouvert|cu h|Panorama (music competition)|(steel|band)
+Which two colours join black on the flag: white and ...?|Red||Blue;Green|ev e|Flag of Trinidad and Tobago|red
+What currency is used?|Dollar|Trinidad and Tobago dollar;TT dollar;TTD|Pound|ev e|Trinidad and Tobago dollar|currency
+Which red bird is a national bird?|Scarlet ibis|Ibis;The scarlet ibis|Flamingo|ev m|Scarlet ibis|national bird
+What does "liming" mean?|Hanging out|Hang out;Chilling;Relaxing;Socialising;Socializing;Chilling out;Doing nothing|Cooking|ev m|Trinidad and Tobago|(lim|social)
+Which Hindu festival of lights is a public holiday?|Diwali|Divali;Deepavali|Holi|ev m|Diwali|Trinidad
+Which batsman made 400 not out in a Test?|Brian Lara|Lara|Gayle|sp e|Brian Lara|400
+Which striker starred with Andy Cole at Manchester United?|Dwight Yorke|Yorke|Latapy|sp e|Dwight Yorke|Cole
+Which World Cup did the Soca Warriors play in?|2006||2002;2010|sp m|Trinidad and Tobago national football team|2006
+Which sprinter won 100m gold in Montreal in 1976?|Hasely Crawford|Crawford|Boldon|sp h|Hasely Crawford|1976
+Which sprinter won four medals in 1996 and 2000?|Ato Boldon|Boldon|Crawford|sp h|Ato Boldon|(four|2000)
+Which teenager won javelin gold in 2012?|Keshorn Walcott|Walcott||sp h|Keshorn Walcott|2012
