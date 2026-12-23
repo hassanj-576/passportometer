@@ -7,7 +7,7 @@ const pakistan = findCountry("pk")!;
 afterEach(() => vi.unstubAllGlobals());
 
 test("share text", () =>
-  expect(shareText(pakistan, 3)).toBe("I got 3/10 on Pakistan. Official status: Tourist. Would your country let you in?"));
+  expect(shareText(pakistan, 3)).toBe("I got 3/10 on Pakistan. Official status: Tourist. Are you passport worthy?"));
 test("X link carries the text and the result address", () => {
   const url = new URL(xPostUrl(pakistan, 3));
   expect(url.origin + url.pathname).toBe("https://x.com/intent/post");

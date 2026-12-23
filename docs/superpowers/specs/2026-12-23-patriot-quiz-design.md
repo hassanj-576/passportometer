@@ -1,6 +1,6 @@
 # Patriot quiz: design
 
-Working title. The real name and domain are still to be picked and must be easy to swap in.
+The game is called **Passportometer**, with the line "Are you passport worthy?" (Hassan). The domain is still to be picked and must be easy to swap in.
 
 Items marked **(call)** were decided by Claude, not by Hassan, and are open to change.
 

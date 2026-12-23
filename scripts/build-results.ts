@@ -13,7 +13,7 @@ function withPreview(index: string, title: string, image: string, page: string):
     `<meta property="og:type" content="website" />`,
     `<meta property="og:url" content="${page}" />`,
     `<meta property="og:title" content="${text}" />`,
-    `<meta property="og:description" content="Would your country let you in?" />`,
+    `<meta property="og:description" content="${SITE.tagline}" />`,
     `<meta property="og:image" content="${image}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,

@@ -9,7 +9,7 @@ import { h } from "./dom.ts";
 const resultUrl = (country: Country, score: number) => `${SITE.url}/${country.code}/${score}`;
 
 export function shareText(country: Country, score: number): string {
-  return `I got ${score}/10 on ${country.name}. Official status: ${RANKS[score]!.rank}. Would your country let you in?`;
+  return `I got ${score}/10 on ${country.name}. Official status: ${RANKS[score]!.rank}. ${SITE.tagline}`;
 }
 
 export function xPostUrl(country: Country, score: number): string {

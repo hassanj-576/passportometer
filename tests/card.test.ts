@@ -31,7 +31,7 @@ test("names with & are escaped", () => {
   expect(svg).not.toMatch(/&(?!amp;|lt;|gt;|quot;|#)/);
 });
 
-const index = "<!doctype html><html><head><title>Passport Check</title></head><body></body></html>";
+const index = "<!doctype html><html><head><title>Passportometer</title></head><body></body></html>";
 test("result page has an absolute image address and the large card type", () => {
   const html = resultHtml(index, pakistan, 3, "https://example.org");
   expect(html).toContain('<meta property="og:image" content="https://example.org/cards/pk-3.png"');
@@ -42,7 +42,7 @@ test("result page has an absolute image address and the large card type", () => 
 test("the home page has its own preview", () =>
   expect(homeHtml(index, "https://example.org")).toContain('content="https://example.org/cards/home.png"'));
 test("a long site address still fits the wide card", () => {
-  const svg = card({ siteLabel: "passport-check.some-longer-name.workers.dev" });
-  const [, size, text] = /font-size="(\d+)"[^>]*>(Would your[^<]*)</.exec(svg)!;
+  const svg = card({ siteLabel: "passportometer.some-longer-name.workers.dev" });
+  const [, size, text] = /font-size="(\d+)"[^>]*>(Are you passport[^<]*)</.exec(svg)!;
   expect(Number(size) * text!.length * 0.56).toBeLessThanOrEqual(1100);
 });

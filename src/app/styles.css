@@ -30,6 +30,7 @@ button, a { cursor: pointer; touch-action: manipulation; }
 .checking { margin: auto; font-size: 22px; }
 
 /* Landing */
+.brand { background: #fff; border-radius: 99px; padding: 5px 18px; font-weight: 600; }
 .landing { display: grid; justify-items: center; gap: 18px; text-align: center; }
 .landing p, .holder p { text-wrap: balance; }
 .landing h1 { font-size: clamp(32px, 9vw, 44px); }

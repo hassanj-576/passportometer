@@ -1,5 +1,6 @@
 import { COUNTRIES } from "../../shared/countries.ts";
 import { normalise } from "../../shared/marking.ts";
+import { SITE } from "../../shared/site.ts";
 import type { Country } from "../../shared/types.ts";
 import { flag, h } from "../dom.ts";
 
@@ -21,7 +22,8 @@ export function showLanding(root: HTMLElement, { country, missing, onPick, onSta
   function showCover(c: Country) {
     root.replaceChildren(
       h("div", { class: "screen landing" },
-        h("h1", {}, "Would your country let you in?"),
+        h("p", { class: "brand" }, SITE.name),
+        h("h1", {}, SITE.tagline),
         h("div", { class: "cover" }, h("span", { class: "emblem" }, flag(c.code)), h("strong", {}, c.name), h("span", {}, "Passport")),
         h("p", {}, "10 questions, 15 seconds each. Spelling can be a bit off."),
         h("button", { class: "main", type: "button", onclick: () => onStart(c) }, "Start"),

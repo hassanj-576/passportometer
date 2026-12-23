@@ -1,4 +1,5 @@
 import { RANKS } from "./ranks.ts";
+import { SITE } from "./site.ts";
 import type { Country } from "./types.ts";
 
 export interface CardOptions {
@@ -11,8 +12,6 @@ export interface CardOptions {
   /** @font-face rules, needed when the browser draws the card. */
   fontCss?: string;
 }
-
-const HOOK = "Would your country let you in?";
 
 export function verdictFor(score: number): { top: string; bottom: string; colour: string } {
   if (score <= 4) return { top: "Entry not advised", bottom: "Try again soon", colour: "#d9483f" };
@@ -68,7 +67,7 @@ const placeStamp = (score: number, cx: number, cy: number, size: number) =>
 
 export function cardSvg({ country, score, shape, flagSvg, siteLabel, fontCss = "" }: CardOptions): string {
   const { joke } = RANKS[score]!;
-  const footer = `${HOOK} ${siteLabel}`;
+  const footer = `${SITE.tagline} ${siteLabel}`;
   const [w, h] = shape === "wide" ? [1200, 630] : [1080, 1920];
   const body =
     shape === "wide"
@@ -85,7 +84,7 @@ ${placeStamp(score, 866, 285, 416)}</g>
 <text x="540" y="622" font-size="${fit(country.name, 780, 104)}" font-weight="600">${escape(country.name)}</text>
 ${lines(wrap(joke, 30), 540, 698, 48, 58, 'font-weight="500"')}</g>
 ${placeStamp(score, 540, 1138, 570)}</g>
-<g text-anchor="middle" font-weight="600"><text x="540" y="1570" font-size="56">${HOOK}</text><text x="540" y="1645" font-size="${fit(siteLabel, 900, 50)}">${escape(siteLabel)}</text></g>`;
+<g text-anchor="middle" font-weight="600"><text x="540" y="1570" font-size="56">${SITE.tagline}</text><text x="540" y="1645" font-size="${fit(siteLabel, 900, 50)}">${escape(siteLabel)}</text></g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${fontCss && `<style>${fontCss}</style>`}<rect width="${w}" height="${h}" fill="${country.tint}"/><g fill="${country.ink}" font-family="Fredoka">${body}</g></svg>`;
 }
 
@@ -95,5 +94,5 @@ export function homeCardSvg(countries: Country[], siteLabel: string): string {
     const x = 690 + i * 85;
     return `<g transform="rotate(${-14 + i * 14} ${x + 120} 520)"><rect x="${x}" y="150" width="240" height="330" rx="38" fill="${c.accent}"/><circle cx="${x + 120}" cy="290" r="56" fill="none" stroke="${c.tint}" stroke-width="10"/><rect x="${x + 65}" y="395" width="110" height="16" rx="8" fill="${c.tint}"/></g>`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#dfe6fb"/>${covers.join("")}<g fill="#2d3354" font-family="Fredoka" font-weight="600">${lines(["Would your", "country let", "you in?"], 80, 210, 98, 108)}<text x="80" y="540" font-size="38" font-weight="500">${escape(`10 questions. ${siteLabel}`)}</text></g></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#dfe6fb"/>${covers.join("")}<g fill="#2d3354" font-family="Fredoka" font-weight="600">${lines(["Are you", "passport", "worthy?"], 80, 210, 98, 108)}<text x="80" y="540" font-size="38" font-weight="500">${escape(`10 questions. ${siteLabel}`)}</text></g></svg>`;
 }

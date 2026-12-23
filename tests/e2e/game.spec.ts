@@ -100,7 +100,7 @@ test("questions that fail to load can be retried", async ({ page }) => {
 test("a shared result leads to the visitor's own game", async ({ page }) => {
   await visit(page, "pk", "/pk/3");
   await expect(page.getByRole("img", { name: "Tourist, 3 out of 10" })).toBeVisible();
-  await page.getByRole("link", { name: "Would your country let you in?" }).click();
+  await page.getByRole("link", { name: "Are you passport worthy?" }).click();
   await expect(page.getByRole("button", { name: "Start" })).toBeVisible();
 });
 
@@ -260,4 +260,11 @@ test("the timer changes shade as it drains and gets urgent below 7 seconds", asy
     await page.clock.runFor(1000);
   }
   expect(shades.size).toBeGreaterThanOrEqual(12);
+});
+
+test("the landing page shows the game's name", async ({ page }) => {
+  await visit(page, "pk");
+  await expect(page.getByText("Passportometer", { exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Are you passport worthy?" })).toBeVisible();
+  await expect(page).toHaveTitle("Passportometer");
 });
