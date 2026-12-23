@@ -119,7 +119,8 @@ Approaches considered for the questions:
 Technical choices **(call)**:
 
 - TypeScript, built with Vite into static files.
-- Cloudflare for hosting, with one small Worker that supplies the visitor's country, adds the preview tags to result links, and receives "This is wrong" reports.
+- Cloudflare for hosting, with one small Worker that supplies the visitor's country and receives "This is wrong" reports.
+- Result pages such as `/pk/3` are made in advance as plain files with their preview tags. Plain files are free and unlimited on Cloudflare; Worker requests are capped at 100,000 a day on the free plan. Past that cap, visitors pick their country from the list.
 - Reports store the question id and the typed answer. No IP address or other personal data.
 - Tests cover answer marking, the timer, question picking and the question files. Final checks happen on a real phone and with a real X link preview.
 
