@@ -6,7 +6,7 @@ export default defineConfig({
   workers: 4,
   timeout: 20_000,
   use: { baseURL: "http://localhost:5174" },
-  webServer: { command: "npm run dev -- --port 5174 --strictPort", port: 5174, reuseExistingServer: true },
+  webServer: { command: "npm run dev -- --port 5174 --strictPort --bypass-lock", port: 5174, reuseExistingServer: true },
   projects: [
     { name: "phone", use: { ...devices["iPhone 13"], defaultBrowserType: "chromium", browserName: "chromium" } },
     { name: "iphone", use: { ...devices["iPhone 13"] } },

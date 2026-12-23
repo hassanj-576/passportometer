@@ -33,7 +33,7 @@ const loading = new Map<string, Promise<Question[]>>();
 function loadQuestions(code: string): Promise<Question[]> {
   let request = loading.get(code);
   if (!request) {
-    request = fetch(`/questions/${code}.json`).then((r) => {
+    request = fetch(`/questions/${code}.json`, { signal: AbortSignal.timeout(10_000) }).then((r) => {
       if (!r.ok) throw new Error(`Questions: ${r.status}`);
       return r.json() as Promise<Question[]>;
     });
@@ -45,11 +45,12 @@ function loadQuestions(code: string): Promise<Question[]> {
 /** Questions that have arrived. Starting straight from a tap lets phones open the keyboard. */
 const ready = new Map<string, Question[]>();
 
-function landing(country: Country | null) {
+function landing(country: Country | null, missing: string | null = null) {
   if (country?.ready) void loadQuestions(country.code).catch(() => {});
   go(country, () =>
     showLanding(root, {
       country,
+      missing,
       onPick: (picked) => {
         saveCountry(picked.code);
         landing(picked);
@@ -62,20 +63,23 @@ function landing(country: Country | null) {
 function start(country: Country) {
   const pool = ready.get(country.code);
   if (pool) return quiz(country, pool);
+  notice(country, h("h1", { role: "status" }, "Opening your passport…"));
   loadQuestions(country.code).then(
-    (questions) => quiz(country, questions),
-    () =>
-      go(country, () => {
-        root.replaceChildren(
-          h("div", { class: "screen landing" },
-            h("h1", {}, "Couldn't load the questions."),
-            h("p", {}, "Check your connection, then try again."),
-            h("button", { class: "main", type: "button", onclick: () => start(country) }, "Try again"),
-          ),
-        );
-        return () => {};
-      }),
+    // Wait for a tap: phones only open the keyboard straight after one, and the clock starts at once.
+    () => notice(country, h("h1", {}, "Your passport is ready."), tapToStart("I'm ready")),
+    () => notice(country, h("h1", {}, "Couldn't load the questions."), h("p", {}, "Check your connection, then try again."), tapToStart("Try again")),
   );
+
+  function tapToStart(label: string) {
+    return h("button", { class: "main", type: "button", onclick: () => start(country) }, label);
+  }
+}
+
+function notice(country: Country, ...content: HTMLElement[]) {
+  go(country, () => {
+    root.replaceChildren(h("div", { class: "screen landing" }, ...content));
+    return () => {};
+  });
 }
 
 function quiz(country: Country, pool: Question[]) {
@@ -95,7 +99,16 @@ async function open() {
   if (location.pathname !== "/") history.replaceState(null, "", "/");
   root.replaceChildren(h("p", { class: "checking", role: "status" }, "Checking your papers…"));
   const code = loadCountry() ?? (await detectCountry());
-  landing((code && findCountry(code)) || null);
+  const country = (code && findCountry(code)) || null;
+  landing(country, code && !country ? regionName(code) : null);
+}
+
+function regionName(code: string): string | null {
+  try {
+    return new Intl.DisplayNames(["en"], { type: "region", fallback: "none" }).of(code.toUpperCase()) ?? null;
+  } catch {
+    return null;
+  }
 }
 
 void open();

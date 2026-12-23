@@ -71,3 +71,13 @@ test("links still work when the image can't be drawn", async ({ page }) => {
   await expect(page.getByRole("link", { name: "Post on X" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Copy link" })).toBeVisible();
 });
+
+test("links appear when the image never finishes loading", async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  await fakeShareMenu(page, "accept");
+  await visit(page, "pk");
+  // Only the card's own request hangs, not the flag shown on the page.
+  await page.route("**/flags/pk.svg", (r) => (r.request().resourceType() === "fetch" ? undefined : r.continue()));
+  await play(page, () => null);
+  await expect(page.getByRole("link", { name: "Post on X" })).toBeVisible({ timeout: 8000 });
+});

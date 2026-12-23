@@ -23,6 +23,8 @@ export interface Country {
   /** Lowercase ISO code. */
   code: string;
   name: string;
+  /** Other names people search for. */
+  aliases?: string[];
   tint: string;
   accent: string;
   ink: string;

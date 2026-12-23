@@ -41,3 +41,8 @@ test("result page has an absolute image address and the large card type", () => 
 });
 test("the home page has its own preview", () =>
   expect(homeHtml(index, "https://example.org")).toContain('content="https://example.org/cards/home.png"'));
+test("a long site address still fits the wide card", () => {
+  const svg = card({ siteLabel: "passport-check.some-longer-name.workers.dev" });
+  const [, size, text] = /font-size="(\d+)"[^>]*>(Would your[^<]*)</.exec(svg)!;
+  expect(Number(size) * text!.length * 0.56).toBeLessThanOrEqual(1100);
+});

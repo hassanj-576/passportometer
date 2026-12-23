@@ -3,7 +3,13 @@
     "id": "pk-001",
     "text": "In which year did Pakistan become independent?",
     "answer": "1947",
-    "accept": [],
+    "accept": [
+      "14 August 1947",
+      "14th August 1947",
+      "August 14 1947",
+      "August 14th 1947",
+      "August 1947"
+    ],
     "reject": [],
     "subject": "history",
     "difficulty": "easy",
@@ -18,7 +24,9 @@
       "Muhammad Ali Jinnah",
       "Mohammad Ali Jinnah",
       "Mohammed Ali Jinnah",
-      "M. A. Jinnah"
+      "M. A. Jinnah",
+      "Muhammad Jinnah",
+      "Ali Jinnah"
     ],
     "reject": [],
     "subject": "history",
@@ -95,7 +103,11 @@
     "accept": [
       "Choudhry Rahmat Ali",
       "Chaudhry Rahmat Ali",
-      "Chaudhary Rahmat Ali"
+      "Chaudhary Rahmat Ali",
+      "Rehmat Ali",
+      "Ch Rahmat Ali",
+      "Ch Rehmat Ali",
+      "Chaudhry Rehmat Ali"
     ],
     "reject": [],
     "subject": "history",
@@ -111,7 +123,9 @@
       "Imran"
     ],
     "reject": [
-      "Younis Khan"
+      "Younis Khan",
+      "Irfan Khan",
+      "Irfan"
     ],
     "subject": "sport",
     "difficulty": "easy",
@@ -351,7 +365,8 @@
       "Chagla",
       "Ahmed G. Chagla",
       "Ahmad G. Chagla",
-      "Ahmed Ghulamali Chagla"
+      "Ahmed Ghulamali Chagla",
+      "A. G. Chagla"
     ],
     "reject": [
       "Hafeez Jalandhari"
@@ -379,7 +394,9 @@
     "accept": [
       "Sharmeen Obaid-Chinoy",
       "Sharmeen",
-      "Obaid-Chinoy"
+      "Obaid-Chinoy",
+      "Chinoy",
+      "Sharmeen Chinoy"
     ],
     "reject": [],
     "subject": "culture",
@@ -451,7 +468,8 @@
     "answer": "Multan",
     "accept": [],
     "reject": [
-      "Mardan"
+      "Mardan",
+      "Sultan"
     ],
     "subject": "places",
     "difficulty": "medium",
@@ -506,7 +524,11 @@
       "Salam",
       "Abdul Salam"
     ],
-    "reject": [],
+    "reject": [
+      "Abdul Kalam",
+      "Kalam",
+      "APJ Abdul Kalam"
+    ],
     "subject": "people",
     "difficulty": "medium",
     "source": "https://en.wikipedia.org/wiki/Abdus_Salam",
@@ -518,7 +540,11 @@
     "answer": "Edhi",
     "accept": [
       "Abdul Sattar Edhi",
-      "Sattar Edhi"
+      "Sattar Edhi",
+      "Abdul Sattar",
+      "Abdul Edhi",
+      "Edhi sahab",
+      "Edhi sahib"
     ],
     "reject": [],
     "subject": "people",
@@ -532,7 +558,9 @@
     "answer": "Benazir Bhutto",
     "accept": [
       "Benazir",
-      "Bhutto"
+      "Bhutto",
+      "Benazeer",
+      "Benazeer Bhutto"
     ],
     "reject": [
       "Fatima Bhutto"
@@ -548,7 +576,8 @@
     "answer": "Allama Iqbal",
     "accept": [
       "Iqbal",
-      "Muhammad Iqbal"
+      "Muhammad Iqbal",
+      "Allama Muhammad Iqbal"
     ],
     "reject": [
       "Faiz"
@@ -596,7 +625,10 @@
     "accept": [
       "Rupees",
       "Pakistani rupee",
-      "PKR"
+      "PKR",
+      "Rs",
+      "Rupay",
+      "Rupaya"
     ],
     "reject": [],
     "subject": "everyday",
@@ -606,12 +638,13 @@
   },
   {
     "id": "pk-043",
-    "text": "Pakistan is famous for covering which vehicles in colourful painted art?",
+    "text": "Which big goods vehicles does Pakistan famously cover in colourful painted art?",
     "answer": "Trucks",
     "accept": [
       "Truck",
       "Lorries",
-      "Lorry"
+      "Lorry",
+      "Truck art"
     ],
     "reject": [],
     "subject": "everyday",
@@ -626,7 +659,8 @@
     "accept": [
       "Salwar kameez",
       "Shalwar qameez",
-      "Shalwar"
+      "Shalwar",
+      "Kameez shalwar"
     ],
     "reject": [],
     "subject": "everyday",

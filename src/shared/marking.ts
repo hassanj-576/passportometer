@@ -38,7 +38,14 @@ function allowance(candidate: string): number {
   return candidate.length <= 7 ? 1 : 2;
 }
 
+const TITLE = /^\s*(dr|sir|mr|mrs|ms|prof|professor)\b\.?\s+/i;
+
+/** Marks an answer. A title in front of a name ("Dr Salam") is ignored. */
 export function isCorrect(q: Pick<Question, "answer" | "accept" | "reject">, typed: string): boolean {
+  return matches(q, typed) || (TITLE.test(typed) && matches(q, typed.replace(TITLE, "")));
+}
+
+function matches(q: Pick<Question, "answer" | "accept" | "reject">, typed: string): boolean {
   const given = normalise(typed);
   if (!given) return false;
   const right = [q.answer, ...q.accept].map(normalise);

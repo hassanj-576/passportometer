@@ -21,7 +21,7 @@ export function canShareImage(file: File): boolean {
 }
 
 async function load(url: string): Promise<Response> {
-  const response = await fetch(url);
+  const response = await fetch(url, { signal: AbortSignal.timeout(5000) });
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   return response;
 }

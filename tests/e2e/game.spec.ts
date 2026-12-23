@@ -82,7 +82,7 @@ test("the country list appears when the lookup fails", async ({ page }) => {
 
 test("a country that isn't ready offers the list", async ({ page }) => {
   await visit(page, "tr");
-  await expect(page.getByText("The officer for Türkiye isn't on duty yet. Pick another passport.")).toBeVisible();
+  await expect(page.getByText("The Türkiye officer isn't on duty yet. Pick another passport.")).toBeVisible();
   await expect(page.getByRole("searchbox")).toBeVisible();
 });
 
@@ -93,6 +93,7 @@ test("questions that fail to load can be retried", async ({ page }) => {
   await expect(page.getByText("Couldn't load the questions.")).toBeVisible();
   await page.unroute("**/questions/pk.json");
   await page.getByRole("button", { name: "Try again" }).click();
+  await page.getByRole("button", { name: "I'm ready" }).click();
   await expect(page.getByText("1 of 10", { exact: true })).toBeVisible();
 });
 
@@ -188,4 +189,43 @@ test("animations never make the page wider than the screen", async ({ page }) =>
     return most;
   });
   expect(widest).toBeLessThanOrEqual(page.viewportSize()!.width);
+});
+
+test("a double tap on Next doesn't skip the following question", async ({ page }) => {
+  await visit(page, "pk");
+  await page.getByRole("button", { name: "Start" }).click();
+  await page.getByRole("button", { name: "Skip" }).click();
+  await page.waitForTimeout(650);
+  const next = (await page.getByRole("button", { name: "Next" }).boundingBox())!;
+  const spot = [next.x + 30, next.y + next.height / 2] as const;
+  await page.mouse.click(...spot);
+  await page.waitForTimeout(120);
+  await page.mouse.click(...spot);
+  await page.waitForTimeout(300);
+  await expect(page.getByText("2 of 10", { exact: true })).toBeVisible();
+  await expect(page.getByRole("status")).toHaveText("");
+});
+
+test("a visitor from a country we don't have yet is told so", async ({ page }) => {
+  await visit(page, "us");
+  await expect(page.getByText("The United States officer isn't on duty yet. Pick another passport.")).toBeVisible();
+  await page.getByRole("searchbox").fill("India");
+  await expect(page.getByText("Not open yet. Ready so far: Pakistan.")).toBeVisible();
+  await page.getByRole("searchbox").fill("turkey");
+  await expect(page.getByRole("listitem")).toHaveText(/Türkiye/);
+});
+
+test("slow questions show progress, then wait for a tap before the clock starts", async ({ page }) => {
+  let release = () => {};
+  const held = new Promise<void>((resolve) => (release = resolve));
+  await page.route("**/questions/pk.json", async (r) => {
+    await held;
+    await r.continue();
+  });
+  await visit(page, "pk");
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByText("Opening your passport…")).toBeVisible();
+  release();
+  await page.getByRole("button", { name: "I'm ready" }).click();
+  await expect(page.getByRole("textbox")).toBeFocused();
 });

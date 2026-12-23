@@ -10,7 +10,9 @@
     "check:questions": "tsx scripts/check-questions.ts",
     "predev": "tsx scripts/copy-flags.ts",
     "prebuild": "tsx scripts/copy-flags.ts",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "predeploy": "tsx scripts/check-address.ts",
+    "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",

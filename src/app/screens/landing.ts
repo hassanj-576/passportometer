@@ -6,13 +6,16 @@ import { flag, h } from "../dom.ts";
 interface LandingProps {
   /** The visitor's country, or null if it isn't known. */
   country: Country | null;
+  /** Name of the visitor's country when it isn't in the game yet. */
+  missing: string | null;
   onPick(country: Country): void;
   onStart(country: Country): void;
 }
 
-export function showLanding(root: HTMLElement, { country, onPick, onStart }: LandingProps): () => void {
+export function showLanding(root: HTMLElement, { country, missing, onPick, onStart }: LandingProps): () => void {
+  const absent = country?.name ?? missing;
   if (country?.ready) showCover(country);
-  else showList(country ? `The officer for ${country.name} isn't on duty yet. Pick another passport.` : "Pick your passport");
+  else showList(absent ? `The ${absent} officer isn't on duty yet. Pick another passport.` : "Pick your passport");
   return () => root.replaceChildren();
 
   function showCover(c: Country) {
@@ -32,7 +35,7 @@ export function showLanding(root: HTMLElement, { country, onPick, onStart }: Lan
     const search = h("input", { type: "search", placeholder: "Search countries", "aria-label": "Search countries", oninput: fill });
     function fill() {
       const wanted = normalise(search.value);
-      const found = COUNTRIES.filter((c) => normalise(c.name).includes(wanted));
+      const found = COUNTRIES.filter((c) => [c.name, ...(c.aliases ?? [])].some((n) => normalise(n).includes(wanted)));
       list.replaceChildren(
         ...found.map((c) =>
           h("li", {},
@@ -40,7 +43,7 @@ export function showLanding(root: HTMLElement, { country, onPick, onStart }: Lan
           ),
         ),
       );
-      if (found.length === 0) list.append(h("p", {}, "No country by that name. Check the spelling?"));
+      if (found.length === 0) list.append(h("p", {}, `Not open yet. Ready so far: ${COUNTRIES.filter((c) => c.ready).map((c) => c.name).join(", ")}.`));
     }
     fill();
     root.replaceChildren(h("div", { class: "screen picker" }, h("h1", {}, title), search, list));

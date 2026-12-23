@@ -34,11 +34,10 @@ The first time, log in with `npx wrangler login`, run `npx wrangler d1 create pa
 npx wrangler d1 execute passport-check --remote --file worker/schema.sql
 ```
 
-Every time, build with the real address. It's printed on the cards and used in every shared link:
+Every time, give the real address. It's printed on the cards and used in every shared link:
 
 ```sh
-VITE_SITE_URL=https://your-address npm run build
-npx wrangler deploy
+VITE_SITE_URL=https://your-address npm run deploy
 ```
 
 ## Read "This is wrong" reports

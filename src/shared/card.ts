@@ -68,6 +68,7 @@ const placeStamp = (score: number, cx: number, cy: number, size: number) =>
 
 export function cardSvg({ country, score, shape, flagSvg, siteLabel, fontCss = "" }: CardOptions): string {
   const { joke } = RANKS[score]!;
+  const footer = `${HOOK} ${siteLabel}`;
   const [w, h] = shape === "wide" ? [1200, 630] : [1080, 1920];
   const body =
     shape === "wide"
@@ -77,7 +78,7 @@ ${placeFlag(flagSvg, 180, 156, 62)}
 <text x="114" y="306" font-size="${fit(country.name, 440, 72)}" font-weight="600">${escape(country.name)}</text>
 ${lines(wrap(joke, 23), 114, 366, 37, 45, 'font-weight="500"')}
 ${placeStamp(score, 866, 285, 416)}</g>
-<text x="600" y="588" font-size="35" font-weight="600" text-anchor="middle">${escape(`${HOOK} ${siteLabel}`)}</text>`
+<text x="600" y="588" font-size="${fit(footer, 1100, 35)}" font-weight="600" text-anchor="middle">${escape(footer)}</text>`
       : `<defs><linearGradient id="fold" x2="0" y2="1"><stop offset=".42" stop-color="#000" stop-opacity="0"/><stop offset=".46" stop-color="#000" stop-opacity=".09"/><stop offset=".5" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
 <g transform="rotate(-2 540 870)"><rect x="90" y="270" width="900" height="1200" rx="90" fill="#fff"/><rect x="90" y="270" width="900" height="1200" rx="90" fill="url(#fold)"/>
 <g text-anchor="middle">${placeFlag(flagSvg, 540, 420, 92)}

@@ -11,7 +11,7 @@ interface QuizProps {
   onDone(score: number): void;
 }
 
-/** After marking, taps are ignored this long, so a double tap can't hide the answer. */
+/** After each change, taps are ignored this long, so a double tap can't hide the answer or skip a question. */
 const GUARD_MS = 600;
 const RIGHT_PAUSE_MS = 1500;
 const RING = 2 * Math.PI * 42;
@@ -71,7 +71,10 @@ export function showQuiz(root: HTMLElement, { country, questions, onDone }: Quiz
     box.value = "";
     status.textContent = "";
     report.hidden = true;
+    // Skip appears where "Next" just was, so a double tap must not hit it.
     skip.hidden = false;
+    skip.disabled = true;
+    later(() => (skip.disabled = false), GUARD_MS);
     go.textContent = "Stamp it";
     spot.className = "spot";
     page.classList.remove("right", "wrong");
