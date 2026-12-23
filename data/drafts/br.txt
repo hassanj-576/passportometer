@@ -49,7 +49,7 @@ Which three-time F1 champion won in 1981, 1983 and 1987?|Piquet|Nelson Piquet|Se
 Who was Brazil's first Formula One world champion?|Fittipaldi|Emerson Fittipaldi;Emerson|Senna|sp h|Emerson Fittipaldi|(first Brazilian|youngest)~1972
 Which tennis player won the French Open three times?|Kuerten|Gustavo Kuerten;Guga||sp m|Gustavo Kuerten|French Open
 Which stadium hosted the 1950 and 2014 World Cup finals?|Maracanã|Maracana|Morumbi|sp e|Maracanã Stadium|1950
-Which country broke Brazilian hearts there in 1950?|Uruguay||Argentina|sp m|Maracanazo|Uruguay
+Which country broke Brazilian hearts at the Maracanã in 1950?|Uruguay||Argentina|sp m|Maracanazo|Uruguay
 Which martial art did the Gracie family develop?|Jiu-jitsu|Brazilian jiu-jitsu;Jiu jitsu;BJJ|Capoeira;Judo|sp e|Brazilian jiu-jitsu|Gracie
 Which gymnast won floor gold in Paris 2024?|Rebeca Andrade|Rebeca;Andrade|Daiane|sp m|Rebeca Andrade|floor.{0,80}gold~gold.{0,80}floor
 Which teenage skateboarder won Olympic silver in 2021?|Rayssa Leal|Rayssa;Leal;Fadinha||sp m|Rayssa Leal|silver
@@ -61,7 +61,7 @@ What five-a-side indoor football is loved here?|Futsal|Futebol de salão||sp m|F
 Which black bean and pork stew is the national dish?|Feijoada||Moqueca|fo e|Feijoada (Brazilian dish)|bean
 Which little cheese bread balls are breakfast heaven?|Pão de queijo|Pao de queijo|Coxinha|fo e|Pão de queijo|cheese
 Which cocktail mixes cachaça, lime and sugar?|Caipirinha||Mojito|fo e|Caipirinha|lime
-Which sugarcane spirit is in that cocktail?|Cachaça|Cachaca;Pinga|Rum|fo e|Cachaça|sugarcane
+Which sugarcane spirit goes into a caipirinha?|Cachaça|Cachaca;Pinga|Rum|fo e|Cachaça|sugarcane
 Which chocolate balls appear at every birthday?|Brigadeiro|Brigadeiros|Beijinho|fo e|Brigadeiro|(chocolate|birthday)
 Which teardrop-shaped fried snack has chicken inside?|Coxinha|Coxinhas|Pastel|fo e|Coxinha|chicken
 Which purple Amazon berry is eaten in bowls?|Açaí|Acai|Guaraná|fo e|Açaí na tigela|açaí

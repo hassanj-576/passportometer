@@ -1,0 +1,2124 @@
+[
+  {
+    "id": "it-001",
+    "text": "Which general was killed on the Ides of March?",
+    "answer": "Julius Caesar",
+    "accept": [
+      "Caesar"
+    ],
+    "reject": [
+      "Augustus",
+      "Nero"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "checked": true
+  },
+  {
+    "id": "it-002",
+    "text": "Who was the first Roman emperor?",
+    "answer": "Augustus",
+    "accept": [
+      "Octavian",
+      "Caesar Augustus"
+    ],
+    "reject": [
+      "Julius Caesar",
+      "Nero"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "checked": true
+  },
+  {
+    "id": "it-003",
+    "text": "Who founded Rome after killing twin brother Remus?",
+    "answer": "Romulus",
+    "accept": [
+      "Romulus of Rome"
+    ],
+    "reject": [
+      "Remus"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Romulus_and_Remus",
+    "checked": true
+  },
+  {
+    "id": "it-004",
+    "text": "Which volcano buried Pompeii?",
+    "answer": "Vesuvius",
+    "accept": [
+      "Mount Vesuvius",
+      "Vesuvio"
+    ],
+    "reject": [
+      "Etna",
+      "Stromboli"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pompeii",
+    "checked": true
+  },
+  {
+    "id": "it-005",
+    "text": "Which red-shirted general helped unify the country?",
+    "answer": "Garibaldi",
+    "accept": [
+      "Giuseppe Garibaldi"
+    ],
+    "reject": [
+      "Mazzini",
+      "Cavour"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+    "checked": true
+  },
+  {
+    "id": "it-006",
+    "text": "What was the unification movement called?",
+    "answer": "Risorgimento",
+    "accept": [
+      "Il Risorgimento"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Unification_of_Italy",
+    "checked": true
+  },
+  {
+    "id": "it-007",
+    "text": "In which year was the Kingdom of Italy proclaimed?",
+    "answer": "1861",
+    "accept": [],
+    "reject": [
+      "1871"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Italy",
+    "checked": true
+  },
+  {
+    "id": "it-008",
+    "text": "Which banking family ruled Florence?",
+    "answer": "Medici",
+    "accept": [
+      "The Medici",
+      "de' Medici",
+      "Medicis"
+    ],
+    "reject": [
+      "Borgia",
+      "Sforza"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/House_of_Medici",
+    "checked": true
+  },
+  {
+    "id": "it-009",
+    "text": "Which dictator was called Il Duce?",
+    "answer": "Mussolini",
+    "accept": [
+      "Benito Mussolini"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+    "checked": true
+  },
+  {
+    "id": "it-010",
+    "text": "In which year did Italians vote to become a republic?",
+    "answer": "1946",
+    "accept": [],
+    "reject": [
+      "1945",
+      "1948"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1946_Italian_institutional_referendum",
+    "checked": true
+  },
+  {
+    "id": "it-011",
+    "text": "Which Venetian travelled to Kublai Khan's court?",
+    "answer": "Marco Polo",
+    "accept": [
+      "Polo"
+    ],
+    "reject": [
+      "Columbus"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marco_Polo",
+    "checked": true
+  },
+  {
+    "id": "it-012",
+    "text": "Which writer of \"The Prince\" gave his name to scheming?",
+    "answer": "Machiavelli",
+    "accept": [
+      "Niccolò Machiavelli",
+      "Niccolo Machiavelli"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "checked": true
+  },
+  {
+    "id": "it-013",
+    "text": "Which people lived in Tuscany before the Romans?",
+    "answer": "Etruscans",
+    "accept": [
+      "Etruscan",
+      "The Etruscans"
+    ],
+    "reject": [
+      "Samnites"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Etruscan_civilization",
+    "checked": true
+  },
+  {
+    "id": "it-014",
+    "text": "Which Piedmont statesman became the first prime minister of Italy?",
+    "answer": "Cavour",
+    "accept": [
+      "Camillo Benso",
+      "Count of Cavour",
+      "Camillo Cavour"
+    ],
+    "reject": [
+      "Garibaldi"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Camillo_Benso%2C_Count_of_Cavour",
+    "checked": true
+  },
+  {
+    "id": "it-015",
+    "text": "What is the capital of Italy?",
+    "answer": "Rome",
+    "accept": [
+      "Roma"
+    ],
+    "reject": [
+      "Milan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "checked": true
+  },
+  {
+    "id": "it-016",
+    "text": "Which arena hosted gladiators in Rome?",
+    "answer": "Colosseum",
+    "accept": [
+      "The Colosseum",
+      "Coliseum",
+      "Colosseo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colosseum",
+    "checked": true
+  },
+  {
+    "id": "it-017",
+    "text": "Which city has canals and gondolas?",
+    "answer": "Venice",
+    "accept": [
+      "Venezia"
+    ],
+    "reject": [
+      "Verona"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Venice",
+    "checked": true
+  },
+  {
+    "id": "it-018",
+    "text": "Which city has a leaning tower?",
+    "answer": "Pisa",
+    "accept": [],
+    "reject": [
+      "Bologna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "checked": true
+  },
+  {
+    "id": "it-019",
+    "text": "Which city is the fashion and finance capital?",
+    "answer": "Milan",
+    "accept": [
+      "Milano"
+    ],
+    "reject": [
+      "Rome",
+      "Turin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Milan",
+    "checked": true
+  },
+  {
+    "id": "it-020",
+    "text": "Which city is the birthplace of the Renaissance?",
+    "answer": "Florence",
+    "accept": [
+      "Firenze"
+    ],
+    "reject": [
+      "Siena"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Florence",
+    "checked": true
+  },
+  {
+    "id": "it-021",
+    "text": "Which fountain do people throw coins into?",
+    "answer": "Trevi",
+    "accept": [
+      "Trevi Fountain",
+      "Fontana di Trevi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+    "checked": true
+  },
+  {
+    "id": "it-022",
+    "text": "Which tiny state is inside Rome?",
+    "answer": "Vatican",
+    "accept": [
+      "Vatican City",
+      "The Vatican"
+    ],
+    "reject": [
+      "San Marino"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "it-023",
+    "text": "Which mountaintop republic is surrounded by Italy?",
+    "answer": "San Marino",
+    "accept": [],
+    "reject": [
+      "Monaco"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Marino",
+    "checked": true
+  },
+  {
+    "id": "it-024",
+    "text": "Which is the largest island?",
+    "answer": "Sicily",
+    "accept": [
+      "Sicilia"
+    ],
+    "reject": [
+      "Sardinia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sicily",
+    "checked": true
+  },
+  {
+    "id": "it-025",
+    "text": "Which second island has the Costa Smeralda?",
+    "answer": "Sardinia",
+    "accept": [
+      "Sardegna"
+    ],
+    "reject": [
+      "Sicily"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sardinia",
+    "checked": true
+  },
+  {
+    "id": "it-026",
+    "text": "Which volcano on Sicily is Europe's tallest active one?",
+    "answer": "Etna",
+    "accept": [
+      "Mount Etna"
+    ],
+    "reject": [
+      "Vesuvius"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Etna",
+    "checked": true
+  },
+  {
+    "id": "it-027",
+    "text": "Which river flows through Rome?",
+    "answer": "Tiber",
+    "accept": [
+      "The Tiber",
+      "Tevere"
+    ],
+    "reject": [
+      "Arno",
+      "Po"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tiber",
+    "checked": true
+  },
+  {
+    "id": "it-028",
+    "text": "Which is the longest river?",
+    "answer": "Po",
+    "accept": [
+      "The Po",
+      "River Po"
+    ],
+    "reject": [
+      "Tiber",
+      "Arno"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Po_(river)",
+    "checked": true
+  },
+  {
+    "id": "it-029",
+    "text": "Which river runs under the Ponte Vecchio?",
+    "answer": "Arno",
+    "accept": [
+      "The Arno"
+    ],
+    "reject": [
+      "Tiber"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ponte_Vecchio",
+    "checked": true
+  },
+  {
+    "id": "it-030",
+    "text": "Which northern lake is loved by film stars?",
+    "answer": "Como",
+    "accept": [
+      "Lake Como"
+    ],
+    "reject": [
+      "Garda"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Como",
+    "checked": true
+  },
+  {
+    "id": "it-031",
+    "text": "Which is the largest lake?",
+    "answer": "Garda",
+    "accept": [
+      "Lake Garda"
+    ],
+    "reject": [
+      "Como",
+      "Maggiore"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Garda",
+    "checked": true
+  },
+  {
+    "id": "it-032",
+    "text": "Which cliffside coast has Positano?",
+    "answer": "Amalfi",
+    "accept": [
+      "Amalfi Coast",
+      "Costiera Amalfitana"
+    ],
+    "reject": [
+      "Cinque Terre"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amalfi_Coast",
+    "checked": true
+  },
+  {
+    "id": "it-033",
+    "text": "Which five colourful villages cling to the Ligurian cliffs?",
+    "answer": "Cinque Terre",
+    "accept": [
+      "The Cinque Terre"
+    ],
+    "reject": [
+      "Amalfi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cinque_Terre",
+    "checked": true
+  },
+  {
+    "id": "it-034",
+    "text": "Which island near Naples has a Blue Grotto?",
+    "answer": "Capri",
+    "accept": [],
+    "reject": [
+      "Ischia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)",
+    "checked": true
+  },
+  {
+    "id": "it-035",
+    "text": "Which cave city in Basilicata was Bond's film set?",
+    "answer": "Matera",
+    "accept": [],
+    "reject": [
+      "Bari"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Matera",
+    "checked": true
+  },
+  {
+    "id": "it-036",
+    "text": "Which town has cone-roofed trulli houses?",
+    "answer": "Alberobello",
+    "accept": [],
+    "reject": [
+      "Ostuni"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alberobello",
+    "checked": true
+  },
+  {
+    "id": "it-037",
+    "text": "Which city of Romeo and Juliet has a Roman arena?",
+    "answer": "Verona",
+    "accept": [],
+    "reject": [
+      "Padua"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Verona",
+    "checked": true
+  },
+  {
+    "id": "it-038",
+    "text": "Which jagged pale mountains are in the northeast?",
+    "answer": "Dolomites",
+    "accept": [
+      "The Dolomites",
+      "Dolomiti"
+    ],
+    "reject": [
+      "Apennines"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dolomites",
+    "checked": true
+  },
+  {
+    "id": "it-039",
+    "text": "Which mountains form the spine of the country?",
+    "answer": "Apennines",
+    "accept": [
+      "The Apennines",
+      "Appennini",
+      "Apennine"
+    ],
+    "reject": [
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Apennine_Mountains",
+    "checked": true
+  },
+  {
+    "id": "it-040",
+    "text": "Which city is home to Fiat and a famous shroud?",
+    "answer": "Turin",
+    "accept": [
+      "Torino"
+    ],
+    "reject": [
+      "Milan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turin",
+    "checked": true
+  },
+  {
+    "id": "it-041",
+    "text": "Which city has Europe's oldest university?",
+    "answer": "Bologna",
+    "accept": [],
+    "reject": [
+      "Padua"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/University_of_Bologna",
+    "checked": true
+  },
+  {
+    "id": "it-042",
+    "text": "Which city has a horse race around its main square?",
+    "answer": "Siena",
+    "accept": [],
+    "reject": [
+      "Lucca"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+    "checked": true
+  },
+  {
+    "id": "it-043",
+    "text": "Which port city was Columbus's home?",
+    "answer": "Genoa",
+    "accept": [
+      "Genova"
+    ],
+    "reject": [
+      "Venice"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Genoa",
+    "checked": true
+  },
+  {
+    "id": "it-044",
+    "text": "What shape is the country said to look like?",
+    "answer": "Boot",
+    "accept": [
+      "A boot",
+      "High-heeled boot"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Italy",
+    "checked": true
+  },
+  {
+    "id": "it-045",
+    "text": "How many regions are there?",
+    "answer": "20",
+    "accept": [
+      "Twenty"
+    ],
+    "reject": [
+      "21"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Regions_of_Italy",
+    "checked": true
+  },
+  {
+    "id": "it-046",
+    "text": "Which town was buried alongside Pompeii?",
+    "answer": "Herculaneum",
+    "accept": [
+      "Ercolano"
+    ],
+    "reject": [
+      "Ostia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Herculaneum",
+    "checked": true
+  },
+  {
+    "id": "it-047",
+    "text": "Which Greek ruins stand at Agrigento: Valley of the ...?",
+    "answer": "Temples",
+    "accept": [
+      "Valley of the Temples"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Valle_dei_Templi",
+    "checked": true
+  },
+  {
+    "id": "it-048",
+    "text": "Which Byzantine mosaic city was once the empire's western capital?",
+    "answer": "Ravenna",
+    "accept": [],
+    "reject": [
+      "Ferrara"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ravenna",
+    "checked": true
+  },
+  {
+    "id": "it-049",
+    "text": "How many men's World Cups has Italy won?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "it-050",
+    "text": "What is the football team nicknamed?",
+    "answer": "Azzurri",
+    "accept": [
+      "Gli Azzurri",
+      "The Azzurri",
+      "The Blues"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "it-051",
+    "text": "Which defender captained the 2006 world champions?",
+    "answer": "Cannavaro",
+    "accept": [
+      "Fabio Cannavaro"
+    ],
+    "reject": [
+      "Totti",
+      "Buffon"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fabio_Cannavaro",
+    "checked": true
+  },
+  {
+    "id": "it-052",
+    "text": "Which goalkeeper played for Italy 176 times?",
+    "answer": "Buffon",
+    "accept": [
+      "Gianluigi Buffon",
+      "Gigi Buffon"
+    ],
+    "reject": [
+      "Zoff",
+      "Donnarumma"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+    "checked": true
+  },
+  {
+    "id": "it-053",
+    "text": "Which defender did Zidane headbutt in the 2006 final?",
+    "answer": "Materazzi",
+    "accept": [
+      "Marco Materazzi"
+    ],
+    "reject": [
+      "Gattuso"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marco_Materazzi",
+    "checked": true
+  },
+  {
+    "id": "it-054",
+    "text": "Which ponytailed star missed the penalty in the 1994 final?",
+    "answer": "Roberto Baggio",
+    "accept": [
+      "Baggio"
+    ],
+    "reject": [
+      "Baresi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+    "checked": true
+  },
+  {
+    "id": "it-055",
+    "text": "Which midfielder was called the Maestro and chipped England?",
+    "answer": "Pirlo",
+    "accept": [
+      "Andrea Pirlo"
+    ],
+    "reject": [
+      "Totti"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andrea_Pirlo",
+    "checked": true
+  },
+  {
+    "id": "it-056",
+    "text": "Who spent his entire career at Roma, wearing number 10?",
+    "answer": "Totti",
+    "accept": [
+      "Francesco Totti"
+    ],
+    "reject": [
+      "De Rossi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francesco_Totti",
+    "checked": true
+  },
+  {
+    "id": "it-057",
+    "text": "Which defender spent 25 seasons with AC Milan?",
+    "answer": "Maldini",
+    "accept": [
+      "Paolo Maldini"
+    ],
+    "reject": [
+      "Baresi",
+      "Nesta"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paolo_Maldini",
+    "checked": true
+  },
+  {
+    "id": "it-058",
+    "text": "Which 1982 striker won the Golden Boot?",
+    "answer": "Paolo Rossi",
+    "accept": [
+      "Rossi"
+    ],
+    "reject": [
+      "Altobelli"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paolo_Rossi",
+    "checked": true
+  },
+  {
+    "id": "it-059",
+    "text": "Which Turin club is called the Old Lady?",
+    "answer": "Juventus",
+    "accept": [
+      "Juve"
+    ],
+    "reject": [
+      "Torino"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+    "checked": true
+  },
+  {
+    "id": "it-060",
+    "text": "Which two clubs share San Siro?",
+    "answer": "Milan and Inter",
+    "accept": [
+      "Inter and Milan",
+      "AC Milan and Inter Milan",
+      "Inter Milan and AC Milan",
+      "Inter",
+      "AC Milan",
+      "Inter Milan"
+    ],
+    "reject": [
+      "Juventus"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_Siro",
+    "checked": true
+  },
+  {
+    "id": "it-061",
+    "text": "Which goalkeeper was player of the tournament at Euro 2020?",
+    "answer": "Donnarumma",
+    "accept": [
+      "Gianluigi Donnarumma",
+      "Gigio"
+    ],
+    "reject": [
+      "Buffon"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gianluigi_Donnarumma",
+    "checked": true
+  },
+  {
+    "id": "it-062",
+    "text": "Which MotoGP rider called the Doctor wore 46?",
+    "answer": "Rossi",
+    "accept": [
+      "Valentino Rossi",
+      "Vale"
+    ],
+    "reject": [
+      "Biaggi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Valentino_Rossi",
+    "checked": true
+  },
+  {
+    "id": "it-063",
+    "text": "Which red Formula One team comes from Maranello?",
+    "answer": "Ferrari",
+    "accept": [
+      "Scuderia Ferrari"
+    ],
+    "reject": [
+      "Alfa Romeo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+    "checked": true
+  },
+  {
+    "id": "it-064",
+    "text": "Which circuit is the Temple of Speed?",
+    "answer": "Monza",
+    "accept": [],
+    "reject": [
+      "Imola",
+      "Mugello"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Monza_Circuit",
+    "checked": true
+  },
+  {
+    "id": "it-065",
+    "text": "Which tennis star won the 2024 Australian Open?",
+    "answer": "Sinner",
+    "accept": [
+      "Jannik Sinner",
+      "Jannik"
+    ],
+    "reject": [
+      "Berrettini"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jannik_Sinner",
+    "checked": true
+  },
+  {
+    "id": "it-066",
+    "text": "Which sprinter won 100m gold in Tokyo?",
+    "answer": "Jacobs",
+    "accept": [
+      "Marcell Jacobs",
+      "Lamont Marcell Jacobs"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marcell_Jacobs",
+    "checked": true
+  },
+  {
+    "id": "it-067",
+    "text": "Which high jumper shared Olympic gold with Barshim?",
+    "answer": "Tamberi",
+    "accept": [
+      "Gianmarco Tamberi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gianmarco_Tamberi",
+    "checked": true
+  },
+  {
+    "id": "it-068",
+    "text": "Which cyclist is called the Pirate?",
+    "answer": "Pantani",
+    "accept": [
+      "Marco Pantani"
+    ],
+    "reject": [
+      "Nibali"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marco_Pantani",
+    "checked": true
+  },
+  {
+    "id": "it-069",
+    "text": "Which cyclist called the Champion of Champions won five Giros?",
+    "answer": "Coppi",
+    "accept": [
+      "Fausto Coppi"
+    ],
+    "reject": [
+      "Bartali"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fausto_Coppi",
+    "checked": true
+  },
+  {
+    "id": "it-070",
+    "text": "What colour jersey does the Giro leader wear?",
+    "answer": "Pink",
+    "accept": [
+      "Maglia rosa"
+    ],
+    "reject": [
+      "Yellow"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Giro_d'Italia",
+    "checked": true
+  },
+  {
+    "id": "it-071",
+    "text": "Which skier called La Bomba won Olympic slaloms?",
+    "answer": "Tomba",
+    "accept": [
+      "Alberto Tomba"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alberto_Tomba",
+    "checked": true
+  },
+  {
+    "id": "it-072",
+    "text": "Which swimmer called the Divine won 200m freestyle gold in 2008?",
+    "answer": "Pellegrini",
+    "accept": [
+      "Federica Pellegrini"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federica_Pellegrini",
+    "checked": true
+  },
+  {
+    "id": "it-073",
+    "text": "Which volleyball star won Olympic gold in 2024?",
+    "answer": "Egonu",
+    "accept": [
+      "Paola Egonu"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paola_Egonu",
+    "checked": true
+  },
+  {
+    "id": "it-074",
+    "text": "In which year did Milan and Cortina host the Winter Olympics?",
+    "answer": "2026",
+    "accept": [],
+    "reject": [
+      "2006"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+    "checked": true
+  },
+  {
+    "id": "it-075",
+    "text": "Which pizza has tomato, mozzarella and basil?",
+    "answer": "Margherita",
+    "accept": [
+      "Pizza Margherita",
+      "Margarita"
+    ],
+    "reject": [
+      "Marinara"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+    "checked": true
+  },
+  {
+    "id": "it-076",
+    "text": "Which city invented pizza?",
+    "answer": "Naples",
+    "accept": [
+      "Napoli"
+    ],
+    "reject": [
+      "Rome"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Neapolitan_pizza",
+    "checked": true
+  },
+  {
+    "id": "it-077",
+    "text": "Which Roman pasta has egg, guanciale and pecorino?",
+    "answer": "Carbonara",
+    "accept": [
+      "Spaghetti alla carbonara"
+    ],
+    "reject": [
+      "Amatriciana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carbonara",
+    "checked": true
+  },
+  {
+    "id": "it-078",
+    "text": "Which ingredient must never go in carbonara?",
+    "answer": "Cream",
+    "accept": [
+      "Panna",
+      "Heavy cream"
+    ],
+    "reject": [
+      "Egg"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carbonara",
+    "checked": true
+  },
+  {
+    "id": "it-079",
+    "text": "Which Roman pasta has only cheese and black pepper?",
+    "answer": "Cacio e pepe",
+    "accept": [
+      "Cacio pepe"
+    ],
+    "reject": [
+      "Carbonara"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cacio_e_pepe",
+    "checked": true
+  },
+  {
+    "id": "it-080",
+    "text": "Which green basil sauce comes from Genoa?",
+    "answer": "Pesto",
+    "accept": [
+      "Pesto alla genovese"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pesto",
+    "checked": true
+  },
+  {
+    "id": "it-081",
+    "text": "Which layered pasta is baked with ragù?",
+    "answer": "Lasagne",
+    "accept": [
+      "Lasagna"
+    ],
+    "reject": [
+      "Cannelloni"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lasagna",
+    "checked": true
+  },
+  {
+    "id": "it-082",
+    "text": "Which coffee-soaked dessert's name means \"pick me up\"?",
+    "answer": "Tiramisu",
+    "accept": [
+      "Tiramisù"
+    ],
+    "reject": [
+      "Panna cotta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tiramisu",
+    "checked": true
+  },
+  {
+    "id": "it-083",
+    "text": "What is Italian ice cream called?",
+    "answer": "Gelato",
+    "accept": [],
+    "reject": [
+      "Sorbetto"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gelato",
+    "checked": true
+  },
+  {
+    "id": "it-084",
+    "text": "Which creamy northern rice dish is stirred with stock?",
+    "answer": "Risotto",
+    "accept": [],
+    "reject": [
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Risotto",
+    "checked": true
+  },
+  {
+    "id": "it-085",
+    "text": "Which yellow cornmeal is a northern staple?",
+    "answer": "Polenta",
+    "accept": [],
+    "reject": [
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Polenta",
+    "checked": true
+  },
+  {
+    "id": "it-086",
+    "text": "Which Sicilian fried rice balls are a street food?",
+    "answer": "Arancini",
+    "accept": [
+      "Arancino",
+      "Arancina",
+      "Arancine"
+    ],
+    "reject": [
+      "Supplì"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arancini",
+    "checked": true
+  },
+  {
+    "id": "it-087",
+    "text": "Which Sicilian tubes are filled with ricotta?",
+    "answer": "Cannoli",
+    "accept": [
+      "Cannolo"
+    ],
+    "reject": [
+      "Sfogliatella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cannoli",
+    "checked": true
+  },
+  {
+    "id": "it-088",
+    "text": "Which hard cheese comes from around Parma and Reggio Emilia?",
+    "answer": "Parmesan",
+    "accept": [
+      "Parmigiano",
+      "Parmigiano Reggiano",
+      "Parmigiano-Reggiano"
+    ],
+    "reject": [
+      "Grana Padano",
+      "Pecorino"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Parmesan",
+    "checked": true
+  },
+  {
+    "id": "it-089",
+    "text": "Which cured ham is Parma's pride?",
+    "answer": "Prosciutto",
+    "accept": [
+      "Prosciutto di Parma",
+      "Parma ham"
+    ],
+    "reject": [
+      "Speck"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prosciutto",
+    "checked": true
+  },
+  {
+    "id": "it-090",
+    "text": "Which creamy-centred cheese is a mozzarella from Puglia?",
+    "answer": "Burrata",
+    "accept": [],
+    "reject": [
+      "Ricotta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burrata",
+    "checked": true
+  },
+  {
+    "id": "it-091",
+    "text": "Which blue cheese is from near Milan?",
+    "answer": "Gorgonzola",
+    "accept": [],
+    "reject": [
+      "Taleggio"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gorgonzola",
+    "checked": true
+  },
+  {
+    "id": "it-092",
+    "text": "Which strong small coffee is drunk standing at the bar?",
+    "answer": "Espresso",
+    "accept": [
+      "Caffè",
+      "Caffe"
+    ],
+    "reject": [
+      "Cappuccino"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Espresso",
+    "checked": true
+  },
+  {
+    "id": "it-093",
+    "text": "Which coffee should you never order after lunch?",
+    "answer": "Cappuccino",
+    "accept": [],
+    "reject": [
+      "Espresso"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cappuccino",
+    "checked": true
+  },
+  {
+    "id": "it-094",
+    "text": "Which orange spritz aperitif is from Padua?",
+    "answer": "Aperol",
+    "accept": [
+      "Aperol spritz"
+    ],
+    "reject": [
+      "Campari"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aperol",
+    "checked": true
+  },
+  {
+    "id": "it-095",
+    "text": "Which lemon liqueur comes from Sorrento and Amalfi?",
+    "answer": "Limoncello",
+    "accept": [],
+    "reject": [
+      "Grappa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Limoncello",
+    "checked": true
+  },
+  {
+    "id": "it-096",
+    "text": "Which sparkling wine comes from Veneto?",
+    "answer": "Prosecco",
+    "accept": [],
+    "reject": [
+      "Lambrusco"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prosecco",
+    "checked": true
+  },
+  {
+    "id": "it-097",
+    "text": "Which red wine from Tuscany came in straw bottles?",
+    "answer": "Chianti",
+    "accept": [],
+    "reject": [
+      "Barolo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chianti",
+    "checked": true
+  },
+  {
+    "id": "it-098",
+    "text": "Which king of wines comes from Piedmont's Nebbiolo grape?",
+    "answer": "Barolo",
+    "accept": [],
+    "reject": [
+      "Chianti"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Barolo",
+    "checked": true
+  },
+  {
+    "id": "it-099",
+    "text": "What are Ascoli's fried stuffed olives called: olive all'...?",
+    "answer": "Ascolana",
+    "accept": [
+      "Olive all'ascolana",
+      "Olive ascolane",
+      "Ascoli olives",
+      "All'ascolana"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olive_all'ascolana",
+    "checked": true
+  },
+  {
+    "id": "it-100",
+    "text": "Which ear-shaped pasta comes from Puglia?",
+    "answer": "Orecchiette",
+    "accept": [],
+    "reject": [
+      "Trofie"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orecchiette",
+    "checked": true
+  },
+  {
+    "id": "it-101",
+    "text": "Which Milanese veal shank comes with marrow?",
+    "answer": "Ossobuco",
+    "accept": [
+      "Osso buco"
+    ],
+    "reject": [
+      "Cotoletta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ossobuco",
+    "checked": true
+  },
+  {
+    "id": "it-102",
+    "text": "Which hazelnut chocolate spread began in Alba?",
+    "answer": "Nutella",
+    "accept": [],
+    "reject": [
+      "Gianduja"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nutella",
+    "checked": true
+  },
+  {
+    "id": "it-103",
+    "text": "Which domed cake is eaten at Christmas?",
+    "answer": "Panettone",
+    "accept": [],
+    "reject": [
+      "Colomba",
+      "Pandoro"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panettone",
+    "checked": true
+  },
+  {
+    "id": "it-104",
+    "text": "Which star-shaped Christmas cake comes from Verona?",
+    "answer": "Pandoro",
+    "accept": [],
+    "reject": [
+      "Panettone"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pandoro",
+    "checked": true
+  },
+  {
+    "id": "it-105",
+    "text": "Which dove-shaped cake is eaten at Easter?",
+    "answer": "Colomba",
+    "accept": [
+      "Colomba pasquale"
+    ],
+    "reject": [
+      "Panettone"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Colomba_pasquale",
+    "checked": true
+  },
+  {
+    "id": "it-106",
+    "text": "Which fragrant fungus from Alba costs a fortune?",
+    "answer": "White truffle",
+    "accept": [
+      "Truffle",
+      "Truffles",
+      "Tartufo",
+      "White truffles"
+    ],
+    "reject": [
+      "Porcini"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Truffle",
+    "checked": true
+  },
+  {
+    "id": "it-107",
+    "text": "Who painted the \"Mona Lisa\"?",
+    "answer": "Leonardo",
+    "accept": [
+      "Leonardo da Vinci",
+      "Da Vinci"
+    ],
+    "reject": [
+      "Michelangelo",
+      "Raphael"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "checked": true
+  },
+  {
+    "id": "it-108",
+    "text": "Who painted the Sistine Chapel ceiling?",
+    "answer": "Michelangelo",
+    "accept": [],
+    "reject": [
+      "Raphael",
+      "Leonardo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+    "checked": true
+  },
+  {
+    "id": "it-109",
+    "text": "Who painted \"The Birth of Venus\"?",
+    "answer": "Botticelli",
+    "accept": [
+      "Sandro Botticelli"
+    ],
+    "reject": [
+      "Titian"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Birth_of_Venus",
+    "checked": true
+  },
+  {
+    "id": "it-110",
+    "text": "Which violent painter mastered light and dark?",
+    "answer": "Caravaggio",
+    "accept": [],
+    "reject": [
+      "Canaletto"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caravaggio",
+    "checked": true
+  },
+  {
+    "id": "it-111",
+    "text": "Who wrote \"The Divine Comedy\"?",
+    "answer": "Dante",
+    "accept": [
+      "Dante Alighieri"
+    ],
+    "reject": [
+      "Petrarch",
+      "Boccaccio"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "checked": true
+  },
+  {
+    "id": "it-112",
+    "text": "Who composed \"The Four Seasons\"?",
+    "answer": "Vivaldi",
+    "accept": [
+      "Antonio Vivaldi"
+    ],
+    "reject": [
+      "Verdi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+    "checked": true
+  },
+  {
+    "id": "it-113",
+    "text": "Who composed \"La Traviata\" and \"Aida\"?",
+    "answer": "Verdi",
+    "accept": [
+      "Giuseppe Verdi"
+    ],
+    "reject": [
+      "Puccini",
+      "Rossini"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+    "checked": true
+  },
+  {
+    "id": "it-114",
+    "text": "Who composed \"La Bohème\" and \"Tosca\"?",
+    "answer": "Puccini",
+    "accept": [
+      "Giacomo Puccini"
+    ],
+    "reject": [
+      "Verdi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giacomo_Puccini",
+    "checked": true
+  },
+  {
+    "id": "it-115",
+    "text": "Which tenor made \"Nessun dorma\" a stadium hit?",
+    "answer": "Pavarotti",
+    "accept": [
+      "Luciano Pavarotti"
+    ],
+    "reject": [
+      "Bocelli"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luciano_Pavarotti",
+    "checked": true
+  },
+  {
+    "id": "it-116",
+    "text": "Which blind tenor sang \"Time to Say Goodbye\"?",
+    "answer": "Bocelli",
+    "accept": [
+      "Andrea Bocelli"
+    ],
+    "reject": [
+      "Pavarotti"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andrea_Bocelli",
+    "checked": true
+  },
+  {
+    "id": "it-117",
+    "text": "Which Milan opera house is world famous?",
+    "answer": "La Scala",
+    "accept": [
+      "Scala",
+      "Teatro alla Scala"
+    ],
+    "reject": [
+      "San Carlo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_Scala",
+    "checked": true
+  },
+  {
+    "id": "it-118",
+    "text": "Which festival chooses the country's best song in February?",
+    "answer": "Sanremo",
+    "accept": [
+      "San Remo",
+      "Festival di Sanremo"
+    ],
+    "reject": [
+      "Eurovision"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sanremo_Music_Festival",
+    "checked": true
+  },
+  {
+    "id": "it-119",
+    "text": "Which rock band won Eurovision in 2021?",
+    "answer": "Måneskin",
+    "accept": [
+      "Maneskin"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A5neskin",
+    "checked": true
+  },
+  {
+    "id": "it-120",
+    "text": "Which director made \"La Dolce Vita\"?",
+    "answer": "Fellini",
+    "accept": [
+      "Federico Fellini"
+    ],
+    "reject": [
+      "De Sica",
+      "Rossellini"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federico_Fellini",
+    "checked": true
+  },
+  {
+    "id": "it-121",
+    "text": "Which composer whistled up spaghetti western scores?",
+    "answer": "Morricone",
+    "accept": [
+      "Ennio Morricone"
+    ],
+    "reject": [
+      "Rota"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ennio_Morricone",
+    "checked": true
+  },
+  {
+    "id": "it-122",
+    "text": "Which actor-director jumped on chairs after an Oscar for \"Life Is Beautiful\"?",
+    "answer": "Benigni",
+    "accept": [
+      "Roberto Benigni"
+    ],
+    "reject": [
+      "Moretti"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roberto_Benigni",
+    "checked": true
+  },
+  {
+    "id": "it-123",
+    "text": "Which actor from Naples won an Oscar for \"Two Women\"?",
+    "answer": "Sophia Loren",
+    "accept": [
+      "Loren",
+      "Sofia Loren"
+    ],
+    "reject": [
+      "Lollobrigida"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sophia_Loren",
+    "checked": true
+  },
+  {
+    "id": "it-124",
+    "text": "Which wooden puppet's nose grows?",
+    "answer": "Pinocchio",
+    "accept": [],
+    "reject": [
+      "Geppetto"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pinocchio",
+    "checked": true
+  },
+  {
+    "id": "it-125",
+    "text": "Which secretive author wrote \"My Brilliant Friend\"?",
+    "answer": "Elena Ferrante",
+    "accept": [
+      "Ferrante"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elena_Ferrante",
+    "checked": true
+  },
+  {
+    "id": "it-126",
+    "text": "Who wrote \"The Name of the Rose\"?",
+    "answer": "Umberto Eco",
+    "accept": [
+      "Eco"
+    ],
+    "reject": [
+      "Calvino"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Umberto_Eco",
+    "checked": true
+  },
+  {
+    "id": "it-127",
+    "text": "Which astronomer was tried for saying Earth moves?",
+    "answer": "Galileo",
+    "accept": [
+      "Galileo Galilei"
+    ],
+    "reject": [
+      "Copernicus"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "checked": true
+  },
+  {
+    "id": "it-128",
+    "text": "Which inventor pioneered radio?",
+    "answer": "Marconi",
+    "accept": [
+      "Guglielmo Marconi"
+    ],
+    "reject": [
+      "Volta"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "checked": true
+  },
+  {
+    "id": "it-129",
+    "text": "Who invented the electric battery?",
+    "answer": "Volta",
+    "accept": [
+      "Alessandro Volta"
+    ],
+    "reject": [
+      "Galvani"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+    "checked": true
+  },
+  {
+    "id": "it-130",
+    "text": "Which physicist built the first nuclear reactor?",
+    "answer": "Fermi",
+    "accept": [
+      "Enrico Fermi"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+    "checked": true
+  },
+  {
+    "id": "it-131",
+    "text": "Which teacher created child-led schools?",
+    "answer": "Montessori",
+    "accept": [
+      "Maria Montessori"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maria_Montessori",
+    "checked": true
+  },
+  {
+    "id": "it-132",
+    "text": "Which saint from Assisi loved animals?",
+    "answer": "Francis",
+    "accept": [
+      "Saint Francis",
+      "St Francis",
+      "Francis of Assisi",
+      "San Francesco"
+    ],
+    "reject": [
+      "Anthony"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+    "checked": true
+  },
+  {
+    "id": "it-133",
+    "text": "Which designer from Piacenza dressed Hollywood in soft suits?",
+    "answer": "Armani",
+    "accept": [
+      "Giorgio Armani"
+    ],
+    "reject": [
+      "Versace",
+      "Valentino"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giorgio_Armani",
+    "checked": true
+  },
+  {
+    "id": "it-134",
+    "text": "Which designer from Calabria used a Medusa logo?",
+    "answer": "Versace",
+    "accept": [
+      "Gianni Versace",
+      "Donatella Versace"
+    ],
+    "reject": [
+      "Armani"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gianni_Versace",
+    "checked": true
+  },
+  {
+    "id": "it-135",
+    "text": "What currency came before the euro?",
+    "answer": "Lira",
+    "accept": [
+      "Italian lira",
+      "Lire"
+    ],
+    "reject": [
+      "Peseta"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italian_lira",
+    "checked": true
+  },
+  {
+    "id": "it-136",
+    "text": "Which three colours are on the flag: green, white and ...?",
+    "answer": "Red",
+    "accept": [
+      "Rosso"
+    ],
+    "reject": [
+      "Orange"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Italy",
+    "checked": true
+  },
+  {
+    "id": "it-137",
+    "text": "Which scooter's name means \"wasp\"?",
+    "answer": "Vespa",
+    "accept": [],
+    "reject": [
+      "Lambretta"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vespa",
+    "checked": true
+  },
+  {
+    "id": "it-138",
+    "text": "Which tiny Fiat is a national icon?",
+    "answer": "500",
+    "accept": [
+      "Cinquecento",
+      "Fiat 500"
+    ],
+    "reject": [
+      "Panda"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fiat_500",
+    "checked": true
+  },
+  {
+    "id": "it-139",
+    "text": "What does \"ciao\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Hello and goodbye",
+      "Goodbye",
+      "Hi",
+      "Bye",
+      "Hi and bye"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ciao",
+    "checked": true
+  },
+  {
+    "id": "it-140",
+    "text": "Which August holiday empties the cities?",
+    "answer": "Ferragosto",
+    "accept": [],
+    "reject": [
+      "Pasquetta"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ferragosto",
+    "checked": true
+  },
+  {
+    "id": "it-141",
+    "text": "Which witch brings children sweets on 6 January?",
+    "answer": "Befana",
+    "accept": [
+      "La Befana"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Befana",
+    "checked": true
+  },
+  {
+    "id": "it-142",
+    "text": "Which number is unlucky instead of 13?",
+    "answer": "17",
+    "accept": [
+      "Seventeen"
+    ],
+    "reject": [
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Heptadecaphobia",
+    "checked": true
+  },
+  {
+    "id": "it-143",
+    "text": "What does the slogan \"SPQR\" name: the Senate and ...?",
+    "answer": "People",
+    "accept": [
+      "The people",
+      "Roman people",
+      "The Roman people",
+      "People of Rome"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/SPQR",
+    "checked": true
+  }
+]

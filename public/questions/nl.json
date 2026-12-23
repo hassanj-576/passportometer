@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "nl-001",
+    "text": "Which prince led the revolt against Spain?",
+    "answer": "William",
+    "accept": [
+      "William of Orange",
+      "William the Silent",
+      "Willem van Oranje",
+      "Willem"
+    ],
+    "reject": [
+      "Maurice"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/William_the_Silent",
+    "checked": true
+  },
+  {
+    "id": "nl-002",
+    "text": "Which flower caused a price craze in the 1630s?",
+    "answer": "Tulip",
+    "accept": [
+      "Tulips",
+      "Tulpen"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tulip_mania",
+    "checked": true
+  },
+  {
+    "id": "nl-003",
+    "text": "Which trading company was known as the VOC?",
+    "answer": "East India",
+    "accept": [
+      "Dutch East India Company",
+      "East India Company",
+      "Dutch East India"
+    ],
+    "reject": [
+      "West India"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+    "checked": true
+  },
+  {
+    "id": "nl-004",
+    "text": "Which girl wrote a diary while hiding in Amsterdam?",
+    "answer": "Anne Frank",
+    "accept": [
+      "Anne",
+      "Frank"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anne_Frank",
+    "checked": true
+  },
+  {
+    "id": "nl-005",
+    "text": "Which queen reigned from 1980 to 2013?",
+    "answer": "Beatrix",
+    "accept": [
+      "Queen Beatrix"
+    ],
+    "reject": [
+      "Juliana",
+      "Wilhelmina"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beatrix_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-006",
+    "text": "Which wartime queen broadcast from London?",
+    "answer": "Wilhelmina",
+    "accept": [
+      "Queen Wilhelmina"
+    ],
+    "reject": [
+      "Juliana",
+      "Beatrix"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wilhelmina_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-007",
+    "text": "Which revolt against Spain lasted from 1568 to 1648?",
+    "answer": "Dutch Revolt",
+    "accept": [
+      "Eighty Years' War",
+      "Eighty Years War",
+      "80 Years War",
+      "Eighty Years"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eighty_Years'_War",
+    "checked": true
+  },
+  {
+    "id": "nl-008",
+    "text": "Which city's centre was bombed flat in May 1940?",
+    "answer": "Rotterdam",
+    "accept": [],
+    "reject": [
+      "The Hague",
+      "Arnhem"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_bombing_of_Rotterdam",
+    "checked": true
+  },
+  {
+    "id": "nl-009",
+    "text": "Which 1944 battle was \"a bridge too far\"?",
+    "answer": "Arnhem",
+    "accept": [
+      "Battle of Arnhem"
+    ],
+    "reject": [
+      "Nijmegen"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Arnhem",
+    "checked": true
+  },
+  {
+    "id": "nl-010",
+    "text": "Which admiral burned the English fleet on the Medway?",
+    "answer": "De Ruyter",
+    "accept": [
+      "Michiel de Ruyter",
+      "Ruyter"
+    ],
+    "reject": [
+      "Tromp"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Michiel_de_Ruyter",
+    "checked": true
+  },
+  {
+    "id": "nl-011",
+    "text": "What is the capital of the Netherlands?",
+    "answer": "Amsterdam",
+    "accept": [],
+    "reject": [
+      "The Hague",
+      "Rotterdam"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amsterdam",
+    "checked": true
+  },
+  {
+    "id": "nl-012",
+    "text": "Which city is the seat of government?",
+    "answer": "The Hague",
+    "accept": [
+      "Den Haag",
+      "Hague",
+      "'s-Gravenhage"
+    ],
+    "reject": [
+      "Amsterdam"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Hague",
+    "checked": true
+  },
+  {
+    "id": "nl-013",
+    "text": "Which city has Europe's largest port?",
+    "answer": "Rotterdam",
+    "accept": [],
+    "reject": [
+      "Antwerp",
+      "Amsterdam"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+    "checked": true
+  },
+  {
+    "id": "nl-014",
+    "text": "Which museum shows Rembrandt's greatest work in Amsterdam?",
+    "answer": "Rijksmuseum",
+    "accept": [
+      "The Rijksmuseum"
+    ],
+    "reject": [
+      "Stedelijk"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rijksmuseum",
+    "checked": true
+  },
+  {
+    "id": "nl-015",
+    "text": "Which spring garden near Lisse blooms with bulbs?",
+    "answer": "Keukenhof",
+    "accept": [],
+    "reject": [
+      "Hortus"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Keukenhof",
+    "checked": true
+  },
+  {
+    "id": "nl-016",
+    "text": "Which windmill village has 19 mills?",
+    "answer": "Kinderdijk",
+    "accept": [],
+    "reject": [
+      "Zaanse Schans"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kinderdijk",
+    "checked": true
+  },
+  {
+    "id": "nl-017",
+    "text": "Which village without roads is called the Dutch Venice?",
+    "answer": "Giethoorn",
+    "accept": [],
+    "reject": [
+      "Volendam"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giethoorn",
+    "checked": true
+  },
+  {
+    "id": "nl-018",
+    "text": "Which university city has the tallest church tower?",
+    "answer": "Utrecht",
+    "accept": [],
+    "reject": [
+      "Leiden"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dom_Tower_of_Utrecht",
+    "checked": true
+  },
+  {
+    "id": "nl-019",
+    "text": "Which city makes blue and white pottery?",
+    "answer": "Delft",
+    "accept": [],
+    "reject": [
+      "Gouda"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Delftware",
+    "checked": true
+  },
+  {
+    "id": "nl-020",
+    "text": "Which southern city gave its name to an EU treaty?",
+    "answer": "Maastricht",
+    "accept": [],
+    "reject": [
+      "Eindhoven"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
+    "checked": true
+  },
+  {
+    "id": "nl-021",
+    "text": "Which city is home to Philips and PSV?",
+    "answer": "Eindhoven",
+    "accept": [],
+    "reject": [
+      "Tilburg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eindhoven",
+    "checked": true
+  },
+  {
+    "id": "nl-022",
+    "text": "Which airport is the country's largest?",
+    "answer": "Schiphol",
+    "accept": [
+      "Amsterdam Schiphol"
+    ],
+    "reject": [
+      "Eindhoven"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol",
+    "checked": true
+  },
+  {
+    "id": "nl-023",
+    "text": "Which newest province was reclaimed from the sea?",
+    "answer": "Flevoland",
+    "accept": [],
+    "reject": [
+      "Zeeland"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flevoland",
+    "checked": true
+  },
+  {
+    "id": "nl-024",
+    "text": "What is land reclaimed from water called?",
+    "answer": "Polder",
+    "accept": [
+      "Polders"
+    ],
+    "reject": [
+      "Dike"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Polder",
+    "checked": true
+  },
+  {
+    "id": "nl-025",
+    "text": "Which lake was once the Zuiderzee?",
+    "answer": "IJsselmeer",
+    "accept": [
+      "Ijsselmeer"
+    ],
+    "reject": [
+      "Markermeer"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/IJsselmeer",
+    "checked": true
+  },
+  {
+    "id": "nl-026",
+    "text": "Which 32-kilometre dam closed off the Zuiderzee?",
+    "answer": "Afsluitdijk",
+    "accept": [],
+    "reject": [
+      "Oosterscheldekering"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afsluitdijk",
+    "checked": true
+  },
+  {
+    "id": "nl-027",
+    "text": "How many provinces are there?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "11"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-028",
+    "text": "Which is the largest Wadden island?",
+    "answer": "Texel",
+    "accept": [],
+    "reject": [
+      "Terschelling",
+      "Ameland"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Texel",
+    "checked": true
+  },
+  {
+    "id": "nl-029",
+    "text": "Which is the highest point on the mainland?",
+    "answer": "Vaalserberg",
+    "accept": [
+      "Vaals"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vaalserberg",
+    "checked": true
+  },
+  {
+    "id": "nl-030",
+    "text": "Which forest park has the Kröller-Müller Museum?",
+    "answer": "Hoge Veluwe",
+    "accept": [
+      "De Hoge Veluwe",
+      "Veluwe"
+    ],
+    "reject": [
+      "Biesbosch"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kr%C3%B6ller-M%C3%BCller_Museum",
+    "checked": true
+  },
+  {
+    "id": "nl-031",
+    "text": "Which seaside district of The Hague has a pier?",
+    "answer": "Scheveningen",
+    "accept": [],
+    "reject": [
+      "Zandvoort"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Scheveningen",
+    "checked": true
+  },
+  {
+    "id": "nl-032",
+    "text": "Which Rotterdam bridge is nicknamed the Swan?",
+    "answer": "Erasmusbrug",
+    "accept": [
+      "Erasmus Bridge",
+      "Erasmus"
+    ],
+    "reject": [
+      "Willemsbrug"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Erasmusbrug",
+    "checked": true
+  },
+  {
+    "id": "nl-033",
+    "text": "Which yellow tilted homes are in Rotterdam?",
+    "answer": "Cube houses",
+    "accept": [
+      "Cube house",
+      "Kubuswoningen",
+      "Cubes"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cube_house",
+    "checked": true
+  },
+  {
+    "id": "nl-034",
+    "text": "Which university is the country's oldest?",
+    "answer": "Leiden",
+    "accept": [
+      "Leiden University",
+      "Leyden"
+    ],
+    "reject": [
+      "Utrecht",
+      "Groningen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leiden_University",
+    "checked": true
+  },
+  {
+    "id": "nl-035",
+    "text": "Which northern city has the Martini Tower?",
+    "answer": "Groningen",
+    "accept": [],
+    "reject": [
+      "Leeuwarden"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Martinitoren",
+    "checked": true
+  },
+  {
+    "id": "nl-036",
+    "text": "What is Friesland's capital?",
+    "answer": "Leeuwarden",
+    "accept": [
+      "Ljouwert"
+    ],
+    "reject": [
+      "Groningen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leeuwarden",
+    "checked": true
+  },
+  {
+    "id": "nl-037",
+    "text": "Which theme park in Kaatsheuvel is full of fairy tales?",
+    "answer": "Efteling",
+    "accept": [
+      "De Efteling"
+    ],
+    "reject": [
+      "Walibi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Efteling",
+    "checked": true
+  },
+  {
+    "id": "nl-038",
+    "text": "Which Caribbean island has Willemstad as its capital?",
+    "answer": "Curaçao",
+    "accept": [
+      "Curacao"
+    ],
+    "reject": [
+      "Aruba",
+      "Bonaire"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Willemstad",
+    "checked": true
+  },
+  {
+    "id": "nl-039",
+    "text": "Which cheese city has a Friday market with carriers?",
+    "answer": "Alkmaar",
+    "accept": [],
+    "reject": [
+      "Gouda",
+      "Edam"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alkmaar",
+    "checked": true
+  },
+  {
+    "id": "nl-040",
+    "text": "What colour do the national teams wear?",
+    "answer": "Orange",
+    "accept": [
+      "Oranje"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "nl-041",
+    "text": "Who invented a turn and wore number 14?",
+    "answer": "Cruyff",
+    "accept": [
+      "Johan Cruyff",
+      "Cruijff",
+      "Johan Cruijff"
+    ],
+    "reject": [
+      "Van Basten"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+    "checked": true
+  },
+  {
+    "id": "nl-042",
+    "text": "Who volleyed the famous Euro 1988 final goal?",
+    "answer": "Van Basten",
+    "accept": [
+      "Marco van Basten",
+      "Basten"
+    ],
+    "reject": [
+      "Gullit"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+    "checked": true
+  },
+  {
+    "id": "nl-043",
+    "text": "Which dreadlocked captain lifted Euro 1988?",
+    "answer": "Gullit",
+    "accept": [
+      "Ruud Gullit"
+    ],
+    "reject": [
+      "Rijkaard"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ruud_Gullit",
+    "checked": true
+  },
+  {
+    "id": "nl-044",
+    "text": "Which flying header scorer beat Spain in 2014?",
+    "answer": "Van Persie",
+    "accept": [
+      "Robin van Persie",
+      "Persie"
+    ],
+    "reject": [
+      "Robben"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Robin_van_Persie",
+    "checked": true
+  },
+  {
+    "id": "nl-045",
+    "text": "Which left-footed winger loved cutting inside for Bayern?",
+    "answer": "Robben",
+    "accept": [
+      "Arjen Robben"
+    ],
+    "reject": [
+      "Sneijder"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arjen_Robben",
+    "checked": true
+  },
+  {
+    "id": "nl-046",
+    "text": "Which striker feared flying at Arsenal?",
+    "answer": "Bergkamp",
+    "accept": [
+      "Dennis Bergkamp"
+    ],
+    "reject": [
+      "Overmars"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dennis_Bergkamp",
+    "checked": true
+  },
+  {
+    "id": "nl-047",
+    "text": "Which Liverpool defender captains the national team?",
+    "answer": "Van Dijk",
+    "accept": [
+      "Virgil van Dijk",
+      "Virgil",
+      "Dijk"
+    ],
+    "reject": [
+      "De Ligt"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+    "checked": true
+  },
+  {
+    "id": "nl-048",
+    "text": "Which Amsterdam club has won four Champions Leagues or European Cups?",
+    "answer": "Ajax",
+    "accept": [
+      "AFC Ajax"
+    ],
+    "reject": [
+      "Feyenoord",
+      "PSV"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "checked": true
+  },
+  {
+    "id": "nl-049",
+    "text": "Which club plays at De Kuip?",
+    "answer": "Feyenoord",
+    "accept": [],
+    "reject": [
+      "Ajax",
+      "Sparta"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/De_Kuip",
+    "checked": true
+  },
+  {
+    "id": "nl-050",
+    "text": "Which attacking style is linked with 1970s Ajax?",
+    "answer": "Total Football",
+    "accept": [
+      "Totaalvoetbal"
+    ],
+    "reject": [
+      "Tiki-taka"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Total_Football",
+    "checked": true
+  },
+  {
+    "id": "nl-051",
+    "text": "Which coach led the 1974 team and pioneered Total Football?",
+    "answer": "Rinus Michels",
+    "accept": [
+      "Michels"
+    ],
+    "reject": [
+      "Van Gaal"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rinus_Michels",
+    "checked": true
+  },
+  {
+    "id": "nl-052",
+    "text": "Which woman was named FIFA's best in 2017?",
+    "answer": "Lieke Martens",
+    "accept": [
+      "Martens"
+    ],
+    "reject": [
+      "Miedema"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lieke_Martens",
+    "checked": true
+  },
+  {
+    "id": "nl-053",
+    "text": "Which driver won his first F1 title in 2021?",
+    "answer": "Verstappen",
+    "accept": [
+      "Max Verstappen",
+      "Max"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Max_Verstappen",
+    "checked": true
+  },
+  {
+    "id": "nl-054",
+    "text": "Which seaside circuit hosts the Dutch Grand Prix?",
+    "answer": "Zandvoort",
+    "accept": [],
+    "reject": [
+      "Assen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
+    "checked": true
+  },
+  {
+    "id": "nl-055",
+    "text": "Which circuit is called the Cathedral of motorcycling?",
+    "answer": "Assen",
+    "accept": [
+      "TT Circuit Assen"
+    ],
+    "reject": [
+      "Zandvoort"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/TT_Circuit_Assen",
+    "checked": true
+  },
+  {
+    "id": "nl-056",
+    "text": "In which ice sport do the Dutch win most medals?",
+    "answer": "Speed skating",
+    "accept": [
+      "Skating",
+      "Speedskating",
+      "Ice skating"
+    ],
+    "reject": [
+      "Hockey"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Speed_skating",
+    "checked": true
+  },
+  {
+    "id": "nl-057",
+    "text": "Which 200km race crosses 11 Frisian cities on ice?",
+    "answer": "Elfstedentocht",
+    "accept": [
+      "Eleven cities tour",
+      "Eleven Cities",
+      "11 cities tour"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elfstedentocht",
+    "checked": true
+  },
+  {
+    "id": "nl-058",
+    "text": "Who won speed skating gold at five Olympics?",
+    "answer": "Ireen Wüst",
+    "accept": [
+      "Ireen Wust",
+      "Wüst",
+      "Wust"
+    ],
+    "reject": [
+      "Schulting"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ireen_W%C3%BCst",
+    "checked": true
+  },
+  {
+    "id": "nl-059",
+    "text": "Which skater won the 5000m at three Olympics running?",
+    "answer": "Sven Kramer",
+    "accept": [
+      "Kramer"
+    ],
+    "reject": [
+      "Bergsma"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sven_Kramer",
+    "checked": true
+  },
+  {
+    "id": "nl-060",
+    "text": "Which runner fell, got up and won in Tokyo?",
+    "answer": "Sifan Hassan",
+    "accept": [
+      "Hassan",
+      "Sifan"
+    ],
+    "reject": [
+      "Bol"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sifan_Hassan",
+    "checked": true
+  },
+  {
+    "id": "nl-061",
+    "text": "Which 400m hurdler anchors the mixed relay?",
+    "answer": "Femke Bol",
+    "accept": [
+      "Bol",
+      "Femke"
+    ],
+    "reject": [
+      "Schippers"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Femke_Broeders-Bol",
+    "checked": true
+  },
+  {
+    "id": "nl-062",
+    "text": "Which swimmer won three golds in Sydney?",
+    "answer": "De Bruijn",
+    "accept": [
+      "Inge de Bruijn",
+      "Van den Hoogenband"
+    ],
+    "reject": [
+      "Kromowidjojo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Inge_de_Bruijn",
+    "checked": true
+  },
+  {
+    "id": "nl-063",
+    "text": "Which athlete won four golds in 1948?",
+    "answer": "Blankers-Koen",
+    "accept": [
+      "Fanny Blankers-Koen",
+      "Blankers Koen",
+      "Fanny Blankers Koen"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen",
+    "checked": true
+  },
+  {
+    "id": "nl-064",
+    "text": "Which gymnast won high bar gold in London?",
+    "answer": "Zonderland",
+    "accept": [
+      "Epke Zonderland",
+      "Epke"
+    ],
+    "reject": [
+      "Van Gelder"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Epke_Zonderland",
+    "checked": true
+  },
+  {
+    "id": "nl-065",
+    "text": "Which cyclist is a grandson of Raymond Poulidor?",
+    "answer": "Van der Poel",
+    "accept": [
+      "Mathieu van der Poel",
+      "Poel"
+    ],
+    "reject": [
+      "Van Aert"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mathieu_van_der_Poel",
+    "checked": true
+  },
+  {
+    "id": "nl-066",
+    "text": "Which darts player is called Mighty Mike?",
+    "answer": "Van Gerwen",
+    "accept": [
+      "Michael van Gerwen",
+      "MVG",
+      "Gerwen"
+    ],
+    "reject": [
+      "Van Barneveld"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michael_van_Gerwen",
+    "checked": true
+  },
+  {
+    "id": "nl-067",
+    "text": "Which cheese comes in big yellow wheels from South Holland?",
+    "answer": "Gouda",
+    "accept": [],
+    "reject": [
+      "Edam"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gouda_cheese",
+    "checked": true
+  },
+  {
+    "id": "nl-068",
+    "text": "Which round cheese is coated in red wax?",
+    "answer": "Edam",
+    "accept": [
+      "Edammer"
+    ],
+    "reject": [
+      "Gouda"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edam_cheese",
+    "checked": true
+  },
+  {
+    "id": "nl-069",
+    "text": "Which thin syrup-filled waffle sits on a coffee cup?",
+    "answer": "Stroopwafel",
+    "accept": [
+      "Stroopwafels"
+    ],
+    "reject": [
+      "Poffertjes"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stroopwafel",
+    "checked": true
+  },
+  {
+    "id": "nl-070",
+    "text": "Which raw fish is eaten with onions?",
+    "answer": "Herring",
+    "accept": [
+      "Haring",
+      "Soused herring"
+    ],
+    "reject": [
+      "Eel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soused_herring",
+    "checked": true
+  },
+  {
+    "id": "nl-071",
+    "text": "Which crisp fried meat balls go with mustard?",
+    "answer": "Bitterballen",
+    "accept": [
+      "Bitterbal"
+    ],
+    "reject": [
+      "Kroket"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bitterballen",
+    "checked": true
+  },
+  {
+    "id": "nl-072",
+    "text": "Which meat snack comes from a wall at FEBO?",
+    "answer": "Kroket",
+    "accept": [
+      "Croquette",
+      "Kroketten",
+      "Croquettes"
+    ],
+    "reject": [
+      "Bitterbal"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/FEBO",
+    "checked": true
+  },
+  {
+    "id": "nl-073",
+    "text": "Which tiny fluffy pancakes come with powdered sugar?",
+    "answer": "Poffertjes",
+    "accept": [
+      "Poffertje"
+    ],
+    "reject": [
+      "Pannenkoeken"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Poffertjes",
+    "checked": true
+  },
+  {
+    "id": "nl-074",
+    "text": "Which salty black sweet do the Dutch adore?",
+    "answer": "Liquorice",
+    "accept": [
+      "Drop",
+      "Licorice",
+      "Zoute drop",
+      "Salty liquorice"
+    ],
+    "reject": [
+      "Marzipan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salty_liquorice",
+    "checked": true
+  },
+  {
+    "id": "nl-075",
+    "text": "Which chocolate sprinkles go on bread?",
+    "answer": "Hagelslag",
+    "accept": [
+      "Sprinkles"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hagelslag",
+    "checked": true
+  },
+  {
+    "id": "nl-076",
+    "text": "Which fried dough balls are eaten at New Year?",
+    "answer": "Oliebollen",
+    "accept": [
+      "Oliebol",
+      "Olliebollen"
+    ],
+    "reject": [
+      "Bitterballen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oliebol",
+    "checked": true
+  },
+  {
+    "id": "nl-077",
+    "text": "Which mash comes with vegetables and smoked sausage?",
+    "answer": "Stamppot",
+    "accept": [
+      "Boerenkool",
+      "Hutspot"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stamppot",
+    "checked": true
+  },
+  {
+    "id": "nl-078",
+    "text": "Which thick pea soup is eaten in winter?",
+    "answer": "Snert",
+    "accept": [
+      "Erwtensoep",
+      "Pea soup"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pea_soup",
+    "checked": true
+  },
+  {
+    "id": "nl-079",
+    "text": "Which skinless fried sausage is cut open for toppings?",
+    "answer": "Frikandel",
+    "accept": [
+      "Frikadel",
+      "Frikandellen"
+    ],
+    "reject": [
+      "Kroket"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frikandel",
+    "checked": true
+  },
+  {
+    "id": "nl-080",
+    "text": "Which Indonesian feast of many small dishes became Dutch?",
+    "answer": "Rijsttafel",
+    "accept": [
+      "Rice table"
+    ],
+    "reject": [
+      "Nasi goreng"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rijsttafel",
+    "checked": true
+  },
+  {
+    "id": "nl-081",
+    "text": "Which juniper spirit came before gin?",
+    "answer": "Jenever",
+    "accept": [
+      "Genever",
+      "Dutch gin"
+    ],
+    "reject": [
+      "Advocaat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jenever",
+    "checked": true
+  },
+  {
+    "id": "nl-082",
+    "text": "Which thick egg liqueur is yellow?",
+    "answer": "Advocaat",
+    "accept": [],
+    "reject": [
+      "Jenever"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Advocaat",
+    "checked": true
+  },
+  {
+    "id": "nl-083",
+    "text": "Which green-bottled beer started in Amsterdam?",
+    "answer": "Heineken",
+    "accept": [],
+    "reject": [
+      "Grolsch",
+      "Amstel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Heineken",
+    "checked": true
+  },
+  {
+    "id": "nl-084",
+    "text": "Which fries dish with shawarma and cheese began in Rotterdam?",
+    "answer": "Kapsalon",
+    "accept": [],
+    "reject": [
+      "Patatje oorlog"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kapsalon",
+    "checked": true
+  },
+  {
+    "id": "nl-085",
+    "text": "Which battered fish chunks are a market snack?",
+    "answer": "Kibbeling",
+    "accept": [],
+    "reject": [
+      "Lekkerbekje"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kibbeling",
+    "checked": true
+  },
+  {
+    "id": "nl-086",
+    "text": "Which small spiced biscuits are thrown at Sinterklaas?",
+    "answer": "Pepernoten",
+    "accept": [
+      "Kruidnoten",
+      "Kruidnoot",
+      "Pepernoot"
+    ],
+    "reject": [
+      "Speculaas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pepernoot",
+    "checked": true
+  },
+  {
+    "id": "nl-087",
+    "text": "Which aniseed sprinkles on rusk mark a birth?",
+    "answer": "Muisjes",
+    "accept": [
+      "Beschuit met muisjes"
+    ],
+    "reject": [
+      "Hagelslag"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muisjes",
+    "checked": true
+  },
+  {
+    "id": "nl-088",
+    "text": "What is Limburg's fruit tart called?",
+    "answer": "Vlaai",
+    "accept": [
+      "Limburgse vlaai"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vlaai",
+    "checked": true
+  },
+  {
+    "id": "nl-089",
+    "text": "Which orange pastry is eaten on King's Day?",
+    "answer": "Tompouce",
+    "accept": [
+      "Tompoes",
+      "Tompouces"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tompouce",
+    "checked": true
+  },
+  {
+    "id": "nl-090",
+    "text": "Who painted \"The Night Watch\"?",
+    "answer": "Rembrandt",
+    "accept": [
+      "Rembrandt van Rijn"
+    ],
+    "reject": [
+      "Vermeer",
+      "Frans Hals"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "checked": true
+  },
+  {
+    "id": "nl-091",
+    "text": "Who painted \"Girl with a Pearl Earring\"?",
+    "answer": "Vermeer",
+    "accept": [
+      "Johannes Vermeer"
+    ],
+    "reject": [
+      "Rembrandt"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "checked": true
+  },
+  {
+    "id": "nl-092",
+    "text": "Which artist from Zundert painted \"Sunflowers\"?",
+    "answer": "Van Gogh",
+    "accept": [
+      "Vincent van Gogh",
+      "Vincent",
+      "Gogh"
+    ],
+    "reject": [
+      "Mondrian"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "checked": true
+  },
+  {
+    "id": "nl-093",
+    "text": "Which painter used grids of red, blue and yellow?",
+    "answer": "Mondrian",
+    "accept": [
+      "Piet Mondrian",
+      "Mondriaan"
+    ],
+    "reject": [
+      "Van Doesburg"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Piet_Mondrian",
+    "checked": true
+  },
+  {
+    "id": "nl-094",
+    "text": "Which artist drew impossible stairs?",
+    "answer": "Escher",
+    "accept": [
+      "M. C. Escher",
+      "MC Escher"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M._C._Escher",
+    "checked": true
+  },
+  {
+    "id": "nl-095",
+    "text": "Which jolly painter showed messy households?",
+    "answer": "Jan Steen",
+    "accept": [
+      "Steen"
+    ],
+    "reject": [
+      "Vermeer"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "checked": true
+  },
+  {
+    "id": "nl-096",
+    "text": "Which rabbit did Dick Bruna draw?",
+    "answer": "Miffy",
+    "accept": [
+      "Nijntje"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miffy",
+    "checked": true
+  },
+  {
+    "id": "nl-097",
+    "text": "Which DJ opened the 2004 Olympics?",
+    "answer": "Tiësto",
+    "accept": [
+      "Tiesto",
+      "DJ Tiësto"
+    ],
+    "reject": [
+      "Armin van Buuren"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ti%C3%ABsto",
+    "checked": true
+  },
+  {
+    "id": "nl-098",
+    "text": "Which DJ hosts \"A State of Trance\"?",
+    "answer": "Van Buuren",
+    "accept": [
+      "Armin van Buuren",
+      "Armin"
+    ],
+    "reject": [
+      "Tiësto"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Armin_van_Buuren",
+    "checked": true
+  },
+  {
+    "id": "nl-099",
+    "text": "Which DJ made \"Animals\" as a teenager?",
+    "answer": "Martin Garrix",
+    "accept": [
+      "Garrix"
+    ],
+    "reject": [
+      "Hardwell"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Martin_Garrix",
+    "checked": true
+  },
+  {
+    "id": "nl-100",
+    "text": "Which band had a hit with \"Radar Love\"?",
+    "answer": "Golden Earring",
+    "accept": [],
+    "reject": [
+      "Shocking Blue"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Radar_Love",
+    "checked": true
+  },
+  {
+    "id": "nl-101",
+    "text": "Which band first recorded \"Venus\"?",
+    "answer": "Shocking Blue",
+    "accept": [],
+    "reject": [
+      "Bananarama",
+      "Golden Earring"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shocking_Blue",
+    "checked": true
+  },
+  {
+    "id": "nl-102",
+    "text": "Who won Eurovision 2019 with \"Arcade\"?",
+    "answer": "Duncan Laurence",
+    "accept": [
+      "Laurence"
+    ],
+    "reject": [
+      "Joost"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Duncan_Laurence",
+    "checked": true
+  },
+  {
+    "id": "nl-103",
+    "text": "Which TV format locked strangers in a house in 1999?",
+    "answer": "Big Brother",
+    "accept": [],
+    "reject": [
+      "The Voice"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Big_Brother_(Dutch_TV_series)",
+    "checked": true
+  },
+  {
+    "id": "nl-104",
+    "text": "Which director made \"RoboCop\" and \"Black Book\"?",
+    "answer": "Verhoeven",
+    "accept": [
+      "Paul Verhoeven"
+    ],
+    "reject": [
+      "De Bont"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paul_Verhoeven",
+    "checked": true
+  },
+  {
+    "id": "nl-105",
+    "text": "Which actor gave \"Blade Runner\" its tears in rain?",
+    "answer": "Rutger Hauer",
+    "accept": [
+      "Hauer"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rutger_Hauer",
+    "checked": true
+  },
+  {
+    "id": "nl-106",
+    "text": "Which boy put his finger in the dike in a story?",
+    "answer": "Hans Brinker",
+    "accept": [
+      "Hans",
+      "Brinker"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hans_Brinker%2C_or_The_Silver_Skates",
+    "checked": true
+  },
+  {
+    "id": "nl-107",
+    "text": "Which humanist wrote \"In Praise of Folly\"?",
+    "answer": "Erasmus",
+    "accept": [
+      "Desiderius Erasmus"
+    ],
+    "reject": [
+      "Spinoza"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Erasmus",
+    "checked": true
+  },
+  {
+    "id": "nl-108",
+    "text": "Which lens grinder first saw microbes?",
+    "answer": "Van Leeuwenhoek",
+    "accept": [
+      "Leeuwenhoek",
+      "Antonie van Leeuwenhoek",
+      "Antoni van Leeuwenhoek"
+    ],
+    "reject": [
+      "Huygens"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+    "checked": true
+  },
+  {
+    "id": "nl-109",
+    "text": "Who invented the pendulum clock?",
+    "answer": "Huygens",
+    "accept": [
+      "Christiaan Huygens"
+    ],
+    "reject": [
+      "Galileo"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christiaan_Huygens",
+    "checked": true
+  },
+  {
+    "id": "nl-110",
+    "text": "Which lens-grinding philosopher wrote \"Ethics\"?",
+    "answer": "Spinoza",
+    "accept": [
+      "Baruch Spinoza"
+    ],
+    "reject": [
+      "Erasmus"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza",
+    "checked": true
+  },
+  {
+    "id": "nl-111",
+    "text": "Which explorer gave his name to an Australian island state?",
+    "answer": "Tasman",
+    "accept": [
+      "Abel Tasman"
+    ],
+    "reject": [
+      "Barentsz"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+    "checked": true
+  },
+  {
+    "id": "nl-112",
+    "text": "Which explorer wintered on Nova Zembla?",
+    "answer": "Barentsz",
+    "accept": [
+      "Willem Barentsz",
+      "Barents",
+      "Willem Barents"
+    ],
+    "reject": [
+      "Tasman"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Willem_Barentsz",
+    "checked": true
+  },
+  {
+    "id": "nl-113",
+    "text": "Which dancer was shot as a spy in 1917?",
+    "answer": "Mata Hari",
+    "accept": [],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mata_Hari",
+    "checked": true
+  },
+  {
+    "id": "nl-114",
+    "text": "Which Alexander became king in 2013: ...-Alexander?",
+    "answer": "Willem",
+    "accept": [
+      "Willem-Alexander",
+      "Willem Alexander",
+      "King Willem-Alexander"
+    ],
+    "reject": [
+      "Bernhard"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-115",
+    "text": "Which queen consort was born in Argentina?",
+    "answer": "Máxima",
+    "accept": [
+      "Maxima",
+      "Queen Máxima",
+      "Queen Maxima"
+    ],
+    "reject": [
+      "Beatrix"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Queen_M%C3%A1xima_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-116",
+    "text": "What does everyone wear on King's Day?",
+    "answer": "Orange",
+    "accept": [
+      "Oranje",
+      "Orange clothes"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Koningsdag",
+    "checked": true
+  },
+  {
+    "id": "nl-117",
+    "text": "What is ridden more here than anywhere else?",
+    "answer": "Bicycle",
+    "accept": [
+      "Bike",
+      "Bikes",
+      "Bicycles",
+      "Fiets",
+      "Cycle",
+      "Fietsen"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cycling_in_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-118",
+    "text": "Which wooden shoes are a souvenir?",
+    "answer": "Clogs",
+    "accept": [
+      "Clog",
+      "Klompen",
+      "Klomp"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Clog",
+    "checked": true
+  },
+  {
+    "id": "nl-119",
+    "text": "Who arrives by steamboat with presents in November?",
+    "answer": "Sinterklaas",
+    "accept": [
+      "Saint Nicholas",
+      "St Nicholas",
+      "Sint"
+    ],
+    "reject": [
+      "Santa Claus"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sinterklaas",
+    "checked": true
+  },
+  {
+    "id": "nl-120",
+    "text": "What cosy word has no English translation?",
+    "answer": "Gezellig",
+    "accept": [
+      "Gezelligheid"
+    ],
+    "reject": [
+      "Hygge"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gezelligheid",
+    "checked": true
+  },
+  {
+    "id": "nl-121",
+    "text": "What currency came before the euro?",
+    "answer": "Guilder",
+    "accept": [
+      "Gulden",
+      "Dutch guilder"
+    ],
+    "reject": [
+      "Florin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dutch_guilder",
+    "checked": true
+  },
+  {
+    "id": "nl-122",
+    "text": "What is the national anthem?",
+    "answer": "Wilhelmus",
+    "accept": [
+      "Het Wilhelmus",
+      "The Wilhelmus"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wilhelmus",
+    "checked": true
+  },
+  {
+    "id": "nl-123",
+    "text": "Which three colours are on the flag: red, white and ...?",
+    "answer": "Blue",
+    "accept": [
+      "Blauw"
+    ],
+    "reject": [
+      "Orange"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "nl-124",
+    "text": "Which day in May celebrates liberation?",
+    "answer": "5 May",
+    "accept": [
+      "May 5",
+      "Fifth of May",
+      "5th May",
+      "5",
+      "May 5th"
+    ],
+    "reject": [
+      "4 May"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liberation_Day_(Netherlands)",
+    "checked": true
+  },
+  {
+    "id": "nl-125",
+    "text": "Which big blue supermarket chain is called \"Albert ...\"?",
+    "answer": "Heijn",
+    "accept": [
+      "Albert Heijn"
+    ],
+    "reject": [
+      "Jumbo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albert_Heijn",
+    "checked": true
+  },
+  {
+    "id": "nl-126",
+    "text": "Which transport smart card has the letters OV?",
+    "answer": "OV-chipkaart",
+    "accept": [
+      "OV chipkaart",
+      "Chipkaart",
+      "OV card"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/OV-chipkaart",
+    "checked": true
+  }
+]

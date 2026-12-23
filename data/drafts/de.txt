@@ -1,0 +1,128 @@
+In which year did the Berlin Wall fall?|1989||1990;1991|hi e|Berlin Wall|1989
+In which year was Germany reunified?|1990||1989|hi e|German reunification|1990
+Which chancellor was called the Iron Chancellor?|Bismarck|Otto von Bismarck|Adenauer;Kohl|hi e|Otto von Bismarck|Iron Chancellor
+Which monk began the Reformation in Wittenberg?|Luther|Martin Luther||hi e|Martin Luther|Wittenberg
+Who invented the movable-type printing press?|Gutenberg|Johannes Gutenberg||hi e|Johannes Gutenberg|movable
+Who was West Germany's first chancellor?|Adenauer|Konrad Adenauer|Brandt;Erhard|hi m|Konrad Adenauer|first
+Which chancellor led the country to reunification?|Kohl|Helmut Kohl|Schmidt;Brandt|hi m|Helmut Kohl|reunification
+Which chancellor knelt in Warsaw in 1970?|Brandt|Willy Brandt|Schmidt|hi m|Kniefall von Warschau|Brandt
+Which republic came between the Kaiser and 1933?|Weimar|Weimar Republic||hi m|Weimar Republic|1933
+Which Prussian king was called Old Fritz?|Frederick II|Frederick the Great;Frederick;Friedrich;Friedrich II|Wilhelm I|hi m|Frederick the Great|Fritz
+Which leader beat Rome's legions in the Teutoburg Forest?|Arminius|Hermann||hi h|Battle of the Teutoburg Forest|Arminius
+Which merchant league joined Hamburg, Lübeck and Bremen?|Hanseatic|Hanse;Hansa;Hanseatic League||hi m|Hanseatic League|Lübeck
+Which airlift fed a blockaded city in 1948?|Berlin|Berlin Airlift||hi m|Berlin Blockade|airlift
+Which sister and brother led the White Rose resistance?|Scholl|Sophie and Hans Scholl;The Scholls;Sophie Scholl;Hans and Sophie Scholl||hi h|White Rose|Scholl
+What is the capital of Germany?|Berlin||Bonn;Munich|pl e|Berlin|capital
+What was the capital of West Germany?|Bonn||Frankfurt;Berlin|pl m|Bonn|capital
+Which gate is Berlin's best-known landmark?|Brandenburg|Brandenburg Gate|Checkpoint Charlie|pl e|Brandenburg Gate|Berlin
+Which city holds Oktoberfest?|Munich|München;Munchen|Stuttgart|pl e|Oktoberfest|Munich
+Which fairy-tale castle inspired Disney?|Neuschwanstein||Hohenzollern|pl e|Neuschwanstein Castle|Disney
+Which cathedral city lies on the Rhine and loves carnival?|Cologne|Köln;Koln|Düsseldorf|pl e|Cologne|Rhine
+Which port is the second largest city?|Hamburg||Munich|pl e|Hamburg|second
+Which city is the banking centre with skyscrapers?|Frankfurt|Frankfurt am Main|Munich|pl e|Frankfurt|(bank|financ)
+Which forest is known for cuckoo clocks?|Black Forest|The Black Forest;Schwarzwald|Bavarian Forest|pl e|Black Forest|cuckoo
+What is the highest mountain?|Zugspitze||Watzmann|pl e|Zugspitze|highest
+Which river passes Cologne and Düsseldorf?|Rhine|The Rhine;Rhein|Elbe;Danube|pl e|Rhine|Cologne
+Which river flows through Dresden and Hamburg?|Elbe|The Elbe|Rhine;Spree|pl m|Elbe|Hamburg
+Which river runs through central Berlin?|Spree|The Spree|Havel;Elbe|pl m|Spree (river)|Berlin
+Which big southern state is the home of lederhosen?|Bavaria|Bayern|Saxony|pl e|Bavaria|(state|southeast)
+Which Saxon city was rebuilt around the Frauenkirche?|Dresden||Leipzig|pl m|Dresden Frauenkirche|Dresden
+Which city is home to Mercedes and Porsche?|Stuttgart||Munich;Wolfsburg|pl m|Stuttgart|Porsche
+Which town is built around Volkswagen?|Wolfsburg||Ingolstadt|pl m|Wolfsburg|Volkswagen
+Which city is the home of BMW?|Munich|München;Munchen|Stuttgart|pl m|BMW|Munich
+Which university town has a famous ruined castle?|Heidelberg||Tübingen|pl m|Heidelberg Castle|ruin
+Which island has white chalk cliffs?|Rügen|Rugen|Sylt|pl m|Rügen|chalk
+Which North Sea island is for the wealthy?|Sylt||Rügen|pl h|Sylt|North Sea
+Which state capital in Lower Saxony hosts huge trade fairs?|Hanover|Hannover|Leipzig|pl h|Hanover|(fair|Fair)
+Which medieval walled town is on the Romantic Road?|Rothenburg|Rothenburg ob der Tauber|Bamberg|pl m|Rothenburg ob der Tauber|(medieval|Romantic Road)
+Which town's musicians were a donkey, dog, cat and rooster?|Bremen||Hamelin|pl m|Town Musicians of Bremen|(donkey|Bremen)
+Which concert hall in Hamburg looks like waves?|Elbphilharmonie|Elphi||pl m|Elbphilharmonie|wave
+Which big lake borders Austria and Switzerland?|Constance|Lake Constance;Bodensee|Chiemsee|pl m|Lake Constance|Austria
+Which Berlin museum quarter sits on an island?|Museum Island|Museumsinsel||pl m|Museum Island|Berlin
+How many federal states are there?|16|Sixteen|15|pl m|States of Germany|16~sixteen
+Which is the smallest state?|Bremen|Free Hanseatic City of Bremen|Saarland|pl h|Bremen (state)|smallest
+Which ancient city on the Moselle has the Porta Nigra?|Trier||Koblenz|pl h|Porta Nigra|Trier
+Which Pied Piper town lost its children in legend?|Hamelin|Hameln|Bremen|pl m|Pied Piper of Hamelin|Hamelin
+How many men's World Cups has Germany won?|4|Four|3;5|sp e|Germany national football team|four (FIFA )?World Cup~four times
+Which club is the most successful in the Bundesliga?|Bayern Munich|Bayern;FC Bayern;Bayern München|Dortmund|sp e|FC Bayern Munich|successful
+Which club has the Yellow Wall of fans?|Dortmund|Borussia Dortmund;BVB|Schalke|sp e|Westfalenstadion|Yellow Wall
+Who scored the winning goal in the 2014 final?|Götze|Gotze;Mario Götze;Goetze;Mario Gotze|Müller;Klose|sp e|2014 FIFA World Cup final|Götze
+Which country did Germany thrash 7-1 in 2014?|Brazil||Argentina|sp e|Brazil v Germany (2014 FIFA World Cup)|7.1
+Which striker scored 16 World Cup goals?|Klose|Miroslav Klose|Gerd Müller|sp e|Miroslav Klose|World Cup.{0,80}16 goals~16 goals.{0,80}World Cup~all-time.{0,80}World Cup
+Who was nicknamed Der Kaiser?|Beckenbauer|Franz Beckenbauer|Matthäus|sp e|Franz Beckenbauer|Kaiser
+Who was called Der Bomber?|Gerd Müller|Müller;Muller;Gerd Muller;Mueller|Klose|sp m|Gerd Müller|Bomber
+Which sweeper-style goalkeeper won the 2014 Golden Glove?|Neuer|Manuel Neuer|Kahn;Lehmann|sp e|Manuel Neuer|Golden Glove
+Which goalkeeper was voted best player of the 2002 World Cup?|Kahn|Oliver Kahn|Neuer|sp m|Oliver Kahn|2002
+Who captained the 1990 World Cup winners?|Matthäus|Lothar Matthäus;Matthaus;Matthaeus;Lothar Matthaus|Klinsmann|sp m|Lothar Matthäus|captain
+Which club went unbeaten to win the 2024 title?|Leverkusen|Bayer Leverkusen;Bayer 04 Leverkusen|Leipzig|sp m|Bayer 04 Leverkusen|(unbeaten|undefeated)
+Which midfielder retired after Euro 2024 as a Real Madrid great?|Toni Kroos|Kroos|Özil|sp m|Toni Kroos|2024
+Who won seven F1 titles, five with Ferrari?|Schumacher|Michael Schumacher|Vettel|sp e|Michael Schumacher|seven
+Which driver won four F1 titles with Red Bull?|Vettel|Sebastian Vettel|Rosberg;Schumacher|sp e|Sebastian Vettel|four
+Which tennis star won all four majors and Olympic gold in 1988?|Steffi Graf|Graf|Kerber|sp e|Steffi Graf|1988
+Which redhead won Wimbledon at 17?|Boris Becker|Becker|Stich|sp e|Boris Becker|17
+Which basketball legend spent 21 seasons with Dallas?|Nowitzki|Dirk Nowitzki;Dirk|Schröder|sp e|Dirk Nowitzki|21
+Which boxer beat Joe Louis in 1936?|Max Schmeling|Schmeling||sp m|Max Schmeling|1936
+Which biathlete won double gold in 2018?|Dahlmeier|Laura Dahlmeier|Neuner|sp h|Laura Dahlmeier|2018
+Which skater won figure skating gold in 1984 and 1988?|Katarina Witt|Witt||sp m|Katarina Witt|1988
+Which race track is called the Green Hell?|Nürburgring|Nurburgring;Nordschleife|Hockenheim|sp m|Nürburgring|Green Hell
+Which stadium was built for the 1936 Olympics?|Olympiastadion|Olympic Stadium;Berlin Olympic Stadium||sp h|Olympiastadion (Berlin)|1936
+Which sausage is covered in curry ketchup?|Currywurst||Bratwurst|fo e|Currywurst|curry
+Which knotted bread is sprinkled with salt?|Pretzel|Brezel;Breze;Pretzels|Brötchen|fo e|Pretzel|salt
+Which pickled cabbage is a side dish?|Sauerkraut|Kraut|Kimchi|fo e|Sauerkraut|cabbage
+Which breaded cutlet is eaten with lemon?|Schnitzel|Wiener Schnitzel||fo e|Schnitzel|bread
+Which cake has cherries, cream and kirsch?|Black Forest|Black Forest gateau;Black Forest cake;Schwarzwälder Kirschtorte||fo e|Black Forest gateau|(cherr|[Kk]irsch)
+Which Turkish-Berlin street food is in flatbread?|Döner|Doner;Döner kebab;Doner kebab;Kebab|Currywurst|fo e|Doner kebab|Berlin
+Which white sausage must be eaten before noon?|Weisswurst|Weißwurst|Bratwurst|fo m|Weisswurst|noon
+Which marinated pot roast tastes sweet and sour?|Sauerbraten||Rouladen|fo m|Sauerbraten|marinat
+Which Swabian egg noodles come with cheese?|Spätzle|Spaetzle;Spatzle;Käsespätzle|Maultaschen|fo m|Spätzle|Swabia
+Which Swabian dumplings hide meat from God?|Maultaschen|Maultasche|Spätzle|fo h|Maultasche|Swabia
+Which spiced biscuit hearts are sold at Christmas markets?|Gingerbread|Lebkuchen|Stollen|fo e|Lebkuchen|(ginger|Christmas)
+Which fruit loaf from Dresden is eaten at Christmas?|Stollen|Christstollen;Dresdner Stollen|Lebkuchen|fo m|Stollen|Dresden
+Which hot spiced wine warms Christmas markets?|Glühwein|Gluhwein;Mulled wine;Gluehwein||fo e|Mulled wine|Glühwein
+Which white wine grape is Germany's best known?|Riesling||Gewürztraminer|fo m|Riesling|German
+Which beer purity law dates from 1516?|Reinheitsgebot|Purity law||fo m|Reinheitsgebot|1516
+Which light clear beer is Cologne's own?|Kölsch|Kolsch;Koelsch|Altbier;Pils|fo m|Kölsch (beer)|Cologne
+Which dark beer belongs to Düsseldorf?|Altbier|Alt|Kölsch|fo h|Altbier|Düsseldorf
+What sweet treat is a Berliner?|Doughnut|Donut;Krapfen;Pfannkuchen;Jam doughnut||fo h|Berliner (doughnut)|(doughnut|Krapfen)
+Which gummy bears come from Bonn?|Haribo|||fo e|Haribo|Bonn
+Which layered tree cake looks like rings?|Baumkuchen||Stollen|fo h|Baumkuchen|ring
+Which apple juice and fizzy water mix is popular?|Apfelschorle|Schorle;Apfelsaftschorle||fo m|Apfelschorle|apple
+Which round dumplings go with Bavarian roast pork?|Knödel|Knodel;Klöße;Kloesse;Kartoffelknödel|Spätzle|fo m|Knödel|(pork|southern Germany|German)
+Which roasted pork knuckle is Bavarian?|Schweinshaxe|Haxe;Haxn;Pork knuckle|Eisbein|fo m|Schweinshaxe|pork
+Which deaf composer wrote "Ode to Joy" into his Ninth?|Beethoven|Ludwig van Beethoven|Bach;Brahms|cu e|Ludwig van Beethoven|Ninth
+Which composer wrote the Brandenburg Concertos?|Bach|Johann Sebastian Bach;J. S. Bach|Handel|cu m|Johann Sebastian Bach|Brandenburg
+Which composer wrote the "Ring" operas?|Wagner|Richard Wagner|Strauss|cu m|Richard Wagner|Ring
+Who wrote "Faust"?|Goethe|Johann Wolfgang von Goethe;Johann Wolfgang Goethe|Schiller|cu e|Johann Wolfgang von Goethe|Faust
+Which brothers collected "Snow White" and "Hansel and Gretel"?|Grimm|Brothers Grimm;The Brothers Grimm;The Grimms||cu e|Brothers Grimm|Snow White
+Which electronic band made "Autobahn"?|Kraftwerk||Tangerine Dream|cu m|Kraftwerk|Autobahn
+Which fire-loving band sings "Du hast"?|Rammstein||Scorpions|cu e|Rammstein|Du hast
+Which Hanover band whistled "Wind of Change"?|Scorpions|The Scorpions|Rammstein|cu e|Scorpions (band)|Wind of Change
+Who sang about 99 balloons?|Nena|||cu e|99 Luftballons|Nena
+Which design school did Walter Gropius found?|Bauhaus||Werkbund|cu m|Bauhaus|Gropius
+In which film does a son hide the Wall's fall from his mother?|Good Bye Lenin|Good Bye, Lenin!;Goodbye Lenin||cu m|Good Bye, Lenin!|mother
+Which Netflix series sends Winden's families through time?|Dark||1899|cu m|Dark (TV series)|time
+Which novelist wrote "The Tin Drum"?|Günter Grass|Grass;Gunter Grass;Guenter Grass|Böll|cu m|Günter Grass|Tin Drum
+Which novelist wrote "The Magic Mountain"?|Thomas Mann|Mann|Hesse|cu h|Thomas Mann|Magic Mountain
+Who wrote "Emil and the Detectives"?|Kästner|Erich Kästner;Kastner;Erich Kastner;Kaestner|Ende|cu h|Erich Kästner|Emil
+Which Sunday-night crime show has run since 1970?|Tatort||Derrick|cu m|Tatort|1970
+Who starred in "The Blue Angel" and conquered Hollywood?|Dietrich|Marlene Dietrich||cu h|Marlene Dietrich|Blue Angel
+Which artist made the self-portrait in a fur coat in 1500?|Dürer|Durer;Albrecht Dürer;Albrecht Durer;Duerer|Cranach|cu h|Albrecht Dürer|1500
+Which physicist from Ulm gave us E=mc²?|Einstein|Albert Einstein|Planck|pe e|Albert Einstein|Ulm
+Which philosopher wrote "Das Kapital"?|Marx|Karl Marx|Engels;Hegel|pe e|Karl Marx|Kapital
+Which chancellor served from 2005 to 2021?|Merkel|Angela Merkel|Schröder|pe e|Angela Merkel|2005
+Which physicist discovered X-rays?|Röntgen|Rontgen;Wilhelm Röntgen;Wilhelm Rontgen;Roentgen|Hertz|pe m|Wilhelm Röntgen|X-ray
+Who drove the first long car trip in 1888?|Bertha Benz|Benz||pe m|Bertha Benz|1888
+Which brothers from Herzogenaurach founded Adidas and Puma?|Dassler|The Dasslers;Dassler brothers;Adi and Rudolf Dassler||pe m|Dassler brothers feud|Herzogenaurach
+Which philosopher from Königsberg wrote "Critique of Pure Reason"?|Kant|Immanuel Kant|Hegel|pe m|Immanuel Kant|Pure Reason
+Who founded BioNTech with Özlem Türeci?|Şahin|Sahin;Uğur Şahin;Ugur Sahin||pe h|Uğur Şahin|BioNTech
+Which astronaut commanded the space station in 2018?|Alexander Gerst|Gerst||pe h|Alexander Gerst|2018
+What currency came before the euro?|Mark|Deutsche Mark;Deutschmark;D-Mark;German mark|Franc|ev e|Deutsche Mark|euro
+Which three colours are on the flag: black, red and ...?|Gold|Yellow|White|ev e|Flag of Germany|gold
+Which bird is on the coat of arms?|Eagle|Bundesadler;Federal eagle|Rooster|ev e|Coat of arms of Germany|eagle
+Which motorways are famous for no speed limit?|Autobahn|Autobahnen;The Autobahn||ev e|Autobahn|speed limit
+What sweet-filled cone do children get on their first school day?|Schultüte|Schultute;Zuckertüte;School cone||ev h|Schultüte|school
+What bottle deposit do people get back at shops?|Pfand|||ev m|Container-deposit legislation|Pfand
+Which national day falls on 3 October?|Unity Day|German Unity Day;Day of German Unity;Tag der Deutschen Einheit||ev m|German Unity Day|3 October
+What is the bar regulars' table called?|Stammtisch|||ev h|Stammtisch|regular
+What do you say for "cheers"?|Prost|Prosit;Zum Wohl||ev e|Toast (honor)|[Pp]rost
+Which TV sketch about Miss Sophie is New Year's tradition?|Dinner for One|||ev h|Dinner for One|New Year

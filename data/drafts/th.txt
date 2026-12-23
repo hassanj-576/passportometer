@@ -28,7 +28,7 @@ Which backpacker street is in Bangkok?|Khaosan|Khao San Road;Khao San;Khaosan Ro
 Which huge weekend market has thousands of stalls?|Chatuchak|Jatujak;JJ Market;Chatuchak Market||pl m|Chatuchak Weekend Market|stall
 Which province has the bridge on the River Kwai?|Kanchanaburi||Ratchaburi|pl m|The Bridge over the River Kwai|Kanchanaburi
 Which province's cave trapped 12 boys in 2018?|Chiang Rai||Chiang Mai|pl m|Tham Luang cave rescue|Chiang Rai
-What is the name of that cave?|Tham Luang|Tham Luang Nang Non||pl h|Tham Luang cave rescue|Tham Luang
+In which cave was a boys' football team trapped in 2018?|Tham Luang|Tham Luang Nang Non||pl h|Tham Luang cave rescue|Tham Luang
 Which province is home to James Bond Island?|Phang Nga|Phangnga|Krabi|pl h|Khao Phing Kan|Phang Nga
 What is the northeastern region called?|Isan|Isaan;Esan|Lanna|pl m|Isan|northeast
 Which town has a yearly feast for its monkeys?|Lopburi|Lop Buri||pl m|Lopburi|(festival|feast|banquet|buffet)
@@ -80,7 +80,7 @@ Which Chiang Mai festival releases sky lanterns?|Yi Peng|Yee Peng|Songkran|cu m|
 What is the greeting with pressed palms called?|Wai|The wai|Sawasdee|cu e|Thai greeting|palms
 What does "mai pen rai" mean?|Never mind|It's okay;No worries;No problem;It's ok;That's okay;You're welcome;It doesn't matter;Doesn't matter||cu m|Culture of Thailand|mai pen rai
 Which Thai epic retells the Ramayana?|Ramakien|Ramakian||cu m|Ramakien|Ramayana
-Which masked dance drama tells that epic?|Khon||Likay|cu m|Khon|mask
+Which masked dance drama tells the Ramakien?|Khon||Likay|cu m|Khon|mask
 Which Blackpink member comes from Buriram?|Lisa|Lalisa;Lalisa Manobal|Jennie|cu e|Lisa (rapper)|Buriram
 Which director won the Palme d'Or for "Uncle Boonmee"?|Apichatpong|Apichatpong Weerasethakul;Weerasethakul||cu h|Apichatpong Weerasethakul|Uncle Boonmee
 Which HBO series set its third season on Koh Samui?|White Lotus|The White Lotus||cu m|The White Lotus season 3|Thailand

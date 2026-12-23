@@ -1,0 +1,1895 @@
+[
+  {
+    "id": "de-001",
+    "text": "In which year did the Berlin Wall fall?",
+    "answer": "1989",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1991"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "checked": true
+  },
+  {
+    "id": "de-002",
+    "text": "In which year was Germany reunified?",
+    "answer": "1990",
+    "accept": [],
+    "reject": [
+      "1989"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/German_reunification",
+    "checked": true
+  },
+  {
+    "id": "de-003",
+    "text": "Which chancellor was called the Iron Chancellor?",
+    "answer": "Bismarck",
+    "accept": [
+      "Otto von Bismarck"
+    ],
+    "reject": [
+      "Adenauer",
+      "Kohl"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+    "checked": true
+  },
+  {
+    "id": "de-004",
+    "text": "Which monk began the Reformation in Wittenberg?",
+    "answer": "Luther",
+    "accept": [
+      "Martin Luther"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "checked": true
+  },
+  {
+    "id": "de-005",
+    "text": "Who invented the movable-type printing press?",
+    "answer": "Gutenberg",
+    "accept": [
+      "Johannes Gutenberg"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "checked": true
+  },
+  {
+    "id": "de-006",
+    "text": "Who was West Germany's first chancellor?",
+    "answer": "Adenauer",
+    "accept": [
+      "Konrad Adenauer"
+    ],
+    "reject": [
+      "Brandt",
+      "Erhard"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Konrad_Adenauer",
+    "checked": true
+  },
+  {
+    "id": "de-007",
+    "text": "Which chancellor led the country to reunification?",
+    "answer": "Kohl",
+    "accept": [
+      "Helmut Kohl"
+    ],
+    "reject": [
+      "Schmidt",
+      "Brandt"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Helmut_Kohl",
+    "checked": true
+  },
+  {
+    "id": "de-008",
+    "text": "Which chancellor knelt in Warsaw in 1970?",
+    "answer": "Brandt",
+    "accept": [
+      "Willy Brandt"
+    ],
+    "reject": [
+      "Schmidt"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kniefall_von_Warschau",
+    "checked": true
+  },
+  {
+    "id": "de-009",
+    "text": "Which republic came between the Kaiser and 1933?",
+    "answer": "Weimar",
+    "accept": [
+      "Weimar Republic"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Weimar_Republic",
+    "checked": true
+  },
+  {
+    "id": "de-010",
+    "text": "Which Prussian king was called Old Fritz?",
+    "answer": "Frederick II",
+    "accept": [
+      "Frederick the Great",
+      "Frederick",
+      "Friedrich",
+      "Friedrich II"
+    ],
+    "reject": [
+      "Wilhelm I"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+    "checked": true
+  },
+  {
+    "id": "de-011",
+    "text": "Which leader beat Rome's legions in the Teutoburg Forest?",
+    "answer": "Arminius",
+    "accept": [
+      "Hermann"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest",
+    "checked": true
+  },
+  {
+    "id": "de-012",
+    "text": "Which merchant league joined Hamburg, Lübeck and Bremen?",
+    "answer": "Hanseatic",
+    "accept": [
+      "Hanse",
+      "Hansa",
+      "Hanseatic League"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanseatic_League",
+    "checked": true
+  },
+  {
+    "id": "de-013",
+    "text": "Which airlift fed a blockaded city in 1948?",
+    "answer": "Berlin",
+    "accept": [
+      "Berlin Airlift"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+    "checked": true
+  },
+  {
+    "id": "de-014",
+    "text": "Which sister and brother led the White Rose resistance?",
+    "answer": "Scholl",
+    "accept": [
+      "Sophie and Hans Scholl",
+      "The Scholls",
+      "Sophie Scholl",
+      "Hans and Sophie Scholl"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/White_Rose",
+    "checked": true
+  },
+  {
+    "id": "de-015",
+    "text": "What is the capital of Germany?",
+    "answer": "Berlin",
+    "accept": [],
+    "reject": [
+      "Bonn",
+      "Munich"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Berlin",
+    "checked": true
+  },
+  {
+    "id": "de-016",
+    "text": "What was the capital of West Germany?",
+    "answer": "Bonn",
+    "accept": [],
+    "reject": [
+      "Frankfurt",
+      "Berlin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bonn",
+    "checked": true
+  },
+  {
+    "id": "de-017",
+    "text": "Which gate is Berlin's best-known landmark?",
+    "answer": "Brandenburg",
+    "accept": [
+      "Brandenburg Gate"
+    ],
+    "reject": [
+      "Checkpoint Charlie"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+    "checked": true
+  },
+  {
+    "id": "de-018",
+    "text": "Which city holds Oktoberfest?",
+    "answer": "Munich",
+    "accept": [
+      "München",
+      "Munchen"
+    ],
+    "reject": [
+      "Stuttgart"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oktoberfest",
+    "checked": true
+  },
+  {
+    "id": "de-019",
+    "text": "Which fairy-tale castle inspired Disney?",
+    "answer": "Neuschwanstein",
+    "accept": [],
+    "reject": [
+      "Hohenzollern"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+    "checked": true
+  },
+  {
+    "id": "de-020",
+    "text": "Which cathedral city lies on the Rhine and loves carnival?",
+    "answer": "Cologne",
+    "accept": [
+      "Köln",
+      "Koln"
+    ],
+    "reject": [
+      "Düsseldorf"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cologne",
+    "checked": true
+  },
+  {
+    "id": "de-021",
+    "text": "Which port is the second largest city?",
+    "answer": "Hamburg",
+    "accept": [],
+    "reject": [
+      "Munich"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hamburg",
+    "checked": true
+  },
+  {
+    "id": "de-022",
+    "text": "Which city is the banking centre with skyscrapers?",
+    "answer": "Frankfurt",
+    "accept": [
+      "Frankfurt am Main"
+    ],
+    "reject": [
+      "Munich"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Frankfurt",
+    "checked": true
+  },
+  {
+    "id": "de-023",
+    "text": "Which forest is known for cuckoo clocks?",
+    "answer": "Black Forest",
+    "accept": [
+      "The Black Forest",
+      "Schwarzwald"
+    ],
+    "reject": [
+      "Bavarian Forest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Black_Forest",
+    "checked": true
+  },
+  {
+    "id": "de-024",
+    "text": "What is the highest mountain?",
+    "answer": "Zugspitze",
+    "accept": [],
+    "reject": [
+      "Watzmann"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zugspitze",
+    "checked": true
+  },
+  {
+    "id": "de-025",
+    "text": "Which river passes Cologne and Düsseldorf?",
+    "answer": "Rhine",
+    "accept": [
+      "The Rhine",
+      "Rhein"
+    ],
+    "reject": [
+      "Elbe",
+      "Danube"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rhine",
+    "checked": true
+  },
+  {
+    "id": "de-026",
+    "text": "Which river flows through Dresden and Hamburg?",
+    "answer": "Elbe",
+    "accept": [
+      "The Elbe"
+    ],
+    "reject": [
+      "Rhine",
+      "Spree"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elbe",
+    "checked": true
+  },
+  {
+    "id": "de-027",
+    "text": "Which river runs through central Berlin?",
+    "answer": "Spree",
+    "accept": [
+      "The Spree"
+    ],
+    "reject": [
+      "Havel",
+      "Elbe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spree_(river)",
+    "checked": true
+  },
+  {
+    "id": "de-028",
+    "text": "Which big southern state is the home of lederhosen?",
+    "answer": "Bavaria",
+    "accept": [
+      "Bayern"
+    ],
+    "reject": [
+      "Saxony"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bavaria",
+    "checked": true
+  },
+  {
+    "id": "de-029",
+    "text": "Which Saxon city was rebuilt around the Frauenkirche?",
+    "answer": "Dresden",
+    "accept": [],
+    "reject": [
+      "Leipzig"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frauenkirche%2C_Dresden",
+    "checked": true
+  },
+  {
+    "id": "de-030",
+    "text": "Which city is home to Mercedes and Porsche?",
+    "answer": "Stuttgart",
+    "accept": [],
+    "reject": [
+      "Munich",
+      "Wolfsburg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stuttgart",
+    "checked": true
+  },
+  {
+    "id": "de-031",
+    "text": "Which town is built around Volkswagen?",
+    "answer": "Wolfsburg",
+    "accept": [],
+    "reject": [
+      "Ingolstadt"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wolfsburg",
+    "checked": true
+  },
+  {
+    "id": "de-032",
+    "text": "Which city is the home of BMW?",
+    "answer": "Munich",
+    "accept": [
+      "München",
+      "Munchen"
+    ],
+    "reject": [
+      "Stuttgart"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/BMW",
+    "checked": true
+  },
+  {
+    "id": "de-033",
+    "text": "Which university town has a famous ruined castle?",
+    "answer": "Heidelberg",
+    "accept": [],
+    "reject": [
+      "Tübingen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+    "checked": true
+  },
+  {
+    "id": "de-034",
+    "text": "Which island has white chalk cliffs?",
+    "answer": "Rügen",
+    "accept": [
+      "Rugen"
+    ],
+    "reject": [
+      "Sylt"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C3%BCgen",
+    "checked": true
+  },
+  {
+    "id": "de-035",
+    "text": "Which North Sea island is for the wealthy?",
+    "answer": "Sylt",
+    "accept": [],
+    "reject": [
+      "Rügen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sylt",
+    "checked": true
+  },
+  {
+    "id": "de-036",
+    "text": "Which state capital in Lower Saxony hosts huge trade fairs?",
+    "answer": "Hanover",
+    "accept": [
+      "Hannover"
+    ],
+    "reject": [
+      "Leipzig"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hanover",
+    "checked": true
+  },
+  {
+    "id": "de-037",
+    "text": "Which medieval walled town is on the Romantic Road?",
+    "answer": "Rothenburg",
+    "accept": [
+      "Rothenburg ob der Tauber"
+    ],
+    "reject": [
+      "Bamberg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber",
+    "checked": true
+  },
+  {
+    "id": "de-038",
+    "text": "Which town's musicians were a donkey, dog, cat and rooster?",
+    "answer": "Bremen",
+    "accept": [],
+    "reject": [
+      "Hamelin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Town_Musicians_of_Bremen",
+    "checked": true
+  },
+  {
+    "id": "de-039",
+    "text": "Which concert hall in Hamburg looks like waves?",
+    "answer": "Elbphilharmonie",
+    "accept": [
+      "Elphi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+    "checked": true
+  },
+  {
+    "id": "de-040",
+    "text": "Which big lake borders Austria and Switzerland?",
+    "answer": "Constance",
+    "accept": [
+      "Lake Constance",
+      "Bodensee"
+    ],
+    "reject": [
+      "Chiemsee"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Constance",
+    "checked": true
+  },
+  {
+    "id": "de-041",
+    "text": "Which Berlin museum quarter sits on an island?",
+    "answer": "Museum Island",
+    "accept": [
+      "Museumsinsel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Museum_Island",
+    "checked": true
+  },
+  {
+    "id": "de-042",
+    "text": "How many federal states are there?",
+    "answer": "16",
+    "accept": [
+      "Sixteen"
+    ],
+    "reject": [
+      "15"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/States_of_Germany",
+    "checked": true
+  },
+  {
+    "id": "de-043",
+    "text": "Which is the smallest state?",
+    "answer": "Bremen",
+    "accept": [
+      "Free Hanseatic City of Bremen"
+    ],
+    "reject": [
+      "Saarland"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bremen_(state)",
+    "checked": true
+  },
+  {
+    "id": "de-044",
+    "text": "Which ancient city on the Moselle has the Porta Nigra?",
+    "answer": "Trier",
+    "accept": [],
+    "reject": [
+      "Koblenz"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Porta_Nigra",
+    "checked": true
+  },
+  {
+    "id": "de-045",
+    "text": "Which Pied Piper town lost its children in legend?",
+    "answer": "Hamelin",
+    "accept": [
+      "Hameln"
+    ],
+    "reject": [
+      "Bremen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "checked": true
+  },
+  {
+    "id": "de-046",
+    "text": "How many men's World Cups has Germany won?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "de-047",
+    "text": "Which club is the most successful in the Bundesliga?",
+    "answer": "Bayern Munich",
+    "accept": [
+      "Bayern",
+      "FC Bayern",
+      "Bayern München"
+    ],
+    "reject": [
+      "Dortmund"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "checked": true
+  },
+  {
+    "id": "de-048",
+    "text": "Which club has the Yellow Wall of fans?",
+    "answer": "Dortmund",
+    "accept": [
+      "Borussia Dortmund",
+      "BVB"
+    ],
+    "reject": [
+      "Schalke"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Westfalenstadion",
+    "checked": true
+  },
+  {
+    "id": "de-049",
+    "text": "Who scored the winning goal in the 2014 final?",
+    "answer": "Götze",
+    "accept": [
+      "Gotze",
+      "Mario Götze",
+      "Goetze",
+      "Mario Gotze"
+    ],
+    "reject": [
+      "Müller",
+      "Klose"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "de-050",
+    "text": "Which country did Germany thrash 7-1 in 2014?",
+    "answer": "Brazil",
+    "accept": [],
+    "reject": [
+      "Argentina"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+    "checked": true
+  },
+  {
+    "id": "de-051",
+    "text": "Which striker scored 16 World Cup goals?",
+    "answer": "Klose",
+    "accept": [
+      "Miroslav Klose"
+    ],
+    "reject": [
+      "Gerd Müller"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miroslav_Klose",
+    "checked": true
+  },
+  {
+    "id": "de-052",
+    "text": "Who was nicknamed Der Kaiser?",
+    "answer": "Beckenbauer",
+    "accept": [
+      "Franz Beckenbauer"
+    ],
+    "reject": [
+      "Matthäus"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Franz_Beckenbauer",
+    "checked": true
+  },
+  {
+    "id": "de-053",
+    "text": "Who was called Der Bomber?",
+    "answer": "Gerd Müller",
+    "accept": [
+      "Müller",
+      "Muller",
+      "Gerd Muller",
+      "Mueller"
+    ],
+    "reject": [
+      "Klose"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gerd_M%C3%BCller",
+    "checked": true
+  },
+  {
+    "id": "de-054",
+    "text": "Which sweeper-style goalkeeper won the 2014 Golden Glove?",
+    "answer": "Neuer",
+    "accept": [
+      "Manuel Neuer"
+    ],
+    "reject": [
+      "Kahn",
+      "Lehmann"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manuel_Neuer",
+    "checked": true
+  },
+  {
+    "id": "de-055",
+    "text": "Which goalkeeper was voted best player of the 2002 World Cup?",
+    "answer": "Kahn",
+    "accept": [
+      "Oliver Kahn"
+    ],
+    "reject": [
+      "Neuer"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oliver_Kahn",
+    "checked": true
+  },
+  {
+    "id": "de-056",
+    "text": "Who captained the 1990 World Cup winners?",
+    "answer": "Matthäus",
+    "accept": [
+      "Lothar Matthäus",
+      "Matthaus",
+      "Matthaeus",
+      "Lothar Matthaus"
+    ],
+    "reject": [
+      "Klinsmann"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us",
+    "checked": true
+  },
+  {
+    "id": "de-057",
+    "text": "Which club went unbeaten to win the 2024 title?",
+    "answer": "Leverkusen",
+    "accept": [
+      "Bayer Leverkusen",
+      "Bayer 04 Leverkusen"
+    ],
+    "reject": [
+      "Leipzig"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+    "checked": true
+  },
+  {
+    "id": "de-058",
+    "text": "Which midfielder retired after Euro 2024 as a Real Madrid great?",
+    "answer": "Toni Kroos",
+    "accept": [
+      "Kroos"
+    ],
+    "reject": [
+      "Özil"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toni_Kroos",
+    "checked": true
+  },
+  {
+    "id": "de-059",
+    "text": "Who won seven F1 titles, five with Ferrari?",
+    "answer": "Schumacher",
+    "accept": [
+      "Michael Schumacher"
+    ],
+    "reject": [
+      "Vettel"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+    "checked": true
+  },
+  {
+    "id": "de-060",
+    "text": "Which driver won four F1 titles with Red Bull?",
+    "answer": "Vettel",
+    "accept": [
+      "Sebastian Vettel"
+    ],
+    "reject": [
+      "Rosberg",
+      "Schumacher"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sebastian_Vettel",
+    "checked": true
+  },
+  {
+    "id": "de-061",
+    "text": "Which tennis star won all four majors and Olympic gold in 1988?",
+    "answer": "Steffi Graf",
+    "accept": [
+      "Graf"
+    ],
+    "reject": [
+      "Kerber"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Steffi_Graf",
+    "checked": true
+  },
+  {
+    "id": "de-062",
+    "text": "Which redhead won Wimbledon at 17?",
+    "answer": "Boris Becker",
+    "accept": [
+      "Becker"
+    ],
+    "reject": [
+      "Stich"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boris_Becker",
+    "checked": true
+  },
+  {
+    "id": "de-063",
+    "text": "Which basketball legend spent 21 seasons with Dallas?",
+    "answer": "Nowitzki",
+    "accept": [
+      "Dirk Nowitzki",
+      "Dirk"
+    ],
+    "reject": [
+      "Schröder"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dirk_Nowitzki",
+    "checked": true
+  },
+  {
+    "id": "de-064",
+    "text": "Which boxer beat Joe Louis in 1936?",
+    "answer": "Max Schmeling",
+    "accept": [
+      "Schmeling"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Max_Schmeling",
+    "checked": true
+  },
+  {
+    "id": "de-065",
+    "text": "Which biathlete won double gold in 2018?",
+    "answer": "Dahlmeier",
+    "accept": [
+      "Laura Dahlmeier"
+    ],
+    "reject": [
+      "Neuner"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laura_Dahlmeier",
+    "checked": true
+  },
+  {
+    "id": "de-066",
+    "text": "Which skater won figure skating gold in 1984 and 1988?",
+    "answer": "Katarina Witt",
+    "accept": [
+      "Witt"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katarina_Witt",
+    "checked": true
+  },
+  {
+    "id": "de-067",
+    "text": "Which race track is called the Green Hell?",
+    "answer": "Nürburgring",
+    "accept": [
+      "Nurburgring",
+      "Nordschleife"
+    ],
+    "reject": [
+      "Hockenheim"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+    "checked": true
+  },
+  {
+    "id": "de-068",
+    "text": "Which stadium was built for the 1936 Olympics?",
+    "answer": "Olympiastadion",
+    "accept": [
+      "Olympic Stadium",
+      "Berlin Olympic Stadium"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olympiastadion_(Berlin)",
+    "checked": true
+  },
+  {
+    "id": "de-069",
+    "text": "Which sausage is covered in curry ketchup?",
+    "answer": "Currywurst",
+    "accept": [],
+    "reject": [
+      "Bratwurst"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Currywurst",
+    "checked": true
+  },
+  {
+    "id": "de-070",
+    "text": "Which knotted bread is sprinkled with salt?",
+    "answer": "Pretzel",
+    "accept": [
+      "Brezel",
+      "Breze",
+      "Pretzels"
+    ],
+    "reject": [
+      "Brötchen"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pretzel",
+    "checked": true
+  },
+  {
+    "id": "de-071",
+    "text": "Which pickled cabbage is a side dish?",
+    "answer": "Sauerkraut",
+    "accept": [
+      "Kraut"
+    ],
+    "reject": [
+      "Kimchi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sauerkraut",
+    "checked": true
+  },
+  {
+    "id": "de-072",
+    "text": "Which breaded cutlet is eaten with lemon?",
+    "answer": "Schnitzel",
+    "accept": [
+      "Wiener Schnitzel"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Schnitzel",
+    "checked": true
+  },
+  {
+    "id": "de-073",
+    "text": "Which cake has cherries, cream and kirsch?",
+    "answer": "Black Forest",
+    "accept": [
+      "Black Forest gateau",
+      "Black Forest cake",
+      "Schwarzwälder Kirschtorte"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Black_Forest_gateau",
+    "checked": true
+  },
+  {
+    "id": "de-074",
+    "text": "Which Turkish-Berlin street food is in flatbread?",
+    "answer": "Döner",
+    "accept": [
+      "Doner",
+      "Döner kebab",
+      "Doner kebab",
+      "Kebab"
+    ],
+    "reject": [
+      "Currywurst"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doner_kebab",
+    "checked": true
+  },
+  {
+    "id": "de-075",
+    "text": "Which white sausage must be eaten before noon?",
+    "answer": "Weisswurst",
+    "accept": [
+      "Weißwurst"
+    ],
+    "reject": [
+      "Bratwurst"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wei%C3%9Fwurst",
+    "checked": true
+  },
+  {
+    "id": "de-076",
+    "text": "Which marinated pot roast tastes sweet and sour?",
+    "answer": "Sauerbraten",
+    "accept": [],
+    "reject": [
+      "Rouladen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sauerbraten",
+    "checked": true
+  },
+  {
+    "id": "de-077",
+    "text": "Which Swabian egg noodles come with cheese?",
+    "answer": "Spätzle",
+    "accept": [
+      "Spaetzle",
+      "Spatzle",
+      "Käsespätzle"
+    ],
+    "reject": [
+      "Maultaschen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sp%C3%A4tzle",
+    "checked": true
+  },
+  {
+    "id": "de-078",
+    "text": "Which Swabian dumplings hide meat from God?",
+    "answer": "Maultaschen",
+    "accept": [
+      "Maultasche"
+    ],
+    "reject": [
+      "Spätzle"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maultasche",
+    "checked": true
+  },
+  {
+    "id": "de-079",
+    "text": "Which spiced biscuit hearts are sold at Christmas markets?",
+    "answer": "Gingerbread",
+    "accept": [
+      "Lebkuchen"
+    ],
+    "reject": [
+      "Stollen"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lebkuchen",
+    "checked": true
+  },
+  {
+    "id": "de-080",
+    "text": "Which fruit loaf from Dresden is eaten at Christmas?",
+    "answer": "Stollen",
+    "accept": [
+      "Christstollen",
+      "Dresdner Stollen"
+    ],
+    "reject": [
+      "Lebkuchen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stollen",
+    "checked": true
+  },
+  {
+    "id": "de-081",
+    "text": "Which hot spiced wine warms Christmas markets?",
+    "answer": "Glühwein",
+    "accept": [
+      "Gluhwein",
+      "Mulled wine",
+      "Gluehwein"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mulled_wine",
+    "checked": true
+  },
+  {
+    "id": "de-082",
+    "text": "Which white wine grape is Germany's best known?",
+    "answer": "Riesling",
+    "accept": [],
+    "reject": [
+      "Gewürztraminer"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Riesling",
+    "checked": true
+  },
+  {
+    "id": "de-083",
+    "text": "Which beer purity law dates from 1516?",
+    "answer": "Reinheitsgebot",
+    "accept": [
+      "Purity law"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Reinheitsgebot",
+    "checked": true
+  },
+  {
+    "id": "de-084",
+    "text": "Which light clear beer is Cologne's own?",
+    "answer": "Kölsch",
+    "accept": [
+      "Kolsch",
+      "Koelsch"
+    ],
+    "reject": [
+      "Altbier",
+      "Pils"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/K%C3%B6lsch_(beer)",
+    "checked": true
+  },
+  {
+    "id": "de-085",
+    "text": "Which dark beer belongs to Düsseldorf?",
+    "answer": "Altbier",
+    "accept": [
+      "Alt"
+    ],
+    "reject": [
+      "Kölsch"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Altbier",
+    "checked": true
+  },
+  {
+    "id": "de-086",
+    "text": "What sweet treat is a Berliner?",
+    "answer": "Doughnut",
+    "accept": [
+      "Donut",
+      "Krapfen",
+      "Pfannkuchen",
+      "Jam doughnut"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Berliner_(doughnut)",
+    "checked": true
+  },
+  {
+    "id": "de-087",
+    "text": "Which gummy bears come from Bonn?",
+    "answer": "Haribo",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haribo",
+    "checked": true
+  },
+  {
+    "id": "de-088",
+    "text": "Which layered tree cake looks like rings?",
+    "answer": "Baumkuchen",
+    "accept": [],
+    "reject": [
+      "Stollen"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baumkuchen",
+    "checked": true
+  },
+  {
+    "id": "de-089",
+    "text": "Which apple juice and fizzy water mix is popular?",
+    "answer": "Apfelschorle",
+    "accept": [
+      "Schorle",
+      "Apfelsaftschorle"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Apfelschorle",
+    "checked": true
+  },
+  {
+    "id": "de-090",
+    "text": "Which round dumplings go with Bavarian roast pork?",
+    "answer": "Knödel",
+    "accept": [
+      "Knodel",
+      "Klöße",
+      "Kloesse",
+      "Kartoffelknödel"
+    ],
+    "reject": [
+      "Spätzle"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kn%C3%B6del",
+    "checked": true
+  },
+  {
+    "id": "de-091",
+    "text": "Which roasted pork knuckle is Bavarian?",
+    "answer": "Schweinshaxe",
+    "accept": [
+      "Haxe",
+      "Haxn",
+      "Pork knuckle"
+    ],
+    "reject": [
+      "Eisbein"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Schweinshaxe",
+    "checked": true
+  },
+  {
+    "id": "de-092",
+    "text": "Which deaf composer wrote \"Ode to Joy\" into his Ninth?",
+    "answer": "Beethoven",
+    "accept": [
+      "Ludwig van Beethoven"
+    ],
+    "reject": [
+      "Bach",
+      "Brahms"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "checked": true
+  },
+  {
+    "id": "de-093",
+    "text": "Which composer wrote the Brandenburg Concertos?",
+    "answer": "Bach",
+    "accept": [
+      "Johann Sebastian Bach",
+      "J. S. Bach"
+    ],
+    "reject": [
+      "Handel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "checked": true
+  },
+  {
+    "id": "de-094",
+    "text": "Which composer wrote the \"Ring\" operas?",
+    "answer": "Wagner",
+    "accept": [
+      "Richard Wagner"
+    ],
+    "reject": [
+      "Strauss"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Richard_Wagner",
+    "checked": true
+  },
+  {
+    "id": "de-095",
+    "text": "Who wrote \"Faust\"?",
+    "answer": "Goethe",
+    "accept": [
+      "Johann Wolfgang von Goethe",
+      "Johann Wolfgang Goethe"
+    ],
+    "reject": [
+      "Schiller"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+    "checked": true
+  },
+  {
+    "id": "de-096",
+    "text": "Which brothers collected \"Snow White\" and \"Hansel and Gretel\"?",
+    "answer": "Grimm",
+    "accept": [
+      "Brothers Grimm",
+      "The Brothers Grimm",
+      "The Grimms"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brothers_Grimm",
+    "checked": true
+  },
+  {
+    "id": "de-097",
+    "text": "Which electronic band made \"Autobahn\"?",
+    "answer": "Kraftwerk",
+    "accept": [],
+    "reject": [
+      "Tangerine Dream"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kraftwerk",
+    "checked": true
+  },
+  {
+    "id": "de-098",
+    "text": "Which fire-loving band sings \"Du hast\"?",
+    "answer": "Rammstein",
+    "accept": [],
+    "reject": [
+      "Scorpions"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rammstein",
+    "checked": true
+  },
+  {
+    "id": "de-099",
+    "text": "Which Hanover band whistled \"Wind of Change\"?",
+    "answer": "Scorpions",
+    "accept": [
+      "The Scorpions"
+    ],
+    "reject": [
+      "Rammstein"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Scorpions_(band)",
+    "checked": true
+  },
+  {
+    "id": "de-100",
+    "text": "Who sang about 99 balloons?",
+    "answer": "Nena",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/99_Luftballons",
+    "checked": true
+  },
+  {
+    "id": "de-101",
+    "text": "Which design school did Walter Gropius found?",
+    "answer": "Bauhaus",
+    "accept": [],
+    "reject": [
+      "Werkbund"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bauhaus",
+    "checked": true
+  },
+  {
+    "id": "de-102",
+    "text": "In which film does a son hide the Wall's fall from his mother?",
+    "answer": "Good Bye Lenin",
+    "accept": [
+      "Good Bye, Lenin!",
+      "Goodbye Lenin"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Good_Bye%2C_Lenin!",
+    "checked": true
+  },
+  {
+    "id": "de-103",
+    "text": "Which Netflix series sends Winden's families through time?",
+    "answer": "Dark",
+    "accept": [],
+    "reject": [
+      "1899"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+    "checked": true
+  },
+  {
+    "id": "de-104",
+    "text": "Which novelist wrote \"The Tin Drum\"?",
+    "answer": "Günter Grass",
+    "accept": [
+      "Grass",
+      "Gunter Grass",
+      "Guenter Grass"
+    ],
+    "reject": [
+      "Böll"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/G%C3%BCnter_Grass",
+    "checked": true
+  },
+  {
+    "id": "de-105",
+    "text": "Which novelist wrote \"The Magic Mountain\"?",
+    "answer": "Thomas Mann",
+    "accept": [
+      "Mann"
+    ],
+    "reject": [
+      "Hesse"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Mann",
+    "checked": true
+  },
+  {
+    "id": "de-106",
+    "text": "Who wrote \"Emil and the Detectives\"?",
+    "answer": "Kästner",
+    "accept": [
+      "Erich Kästner",
+      "Kastner",
+      "Erich Kastner",
+      "Kaestner"
+    ],
+    "reject": [
+      "Ende"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Erich_K%C3%A4stner",
+    "checked": true
+  },
+  {
+    "id": "de-107",
+    "text": "Which Sunday-night crime show has run since 1970?",
+    "answer": "Tatort",
+    "accept": [],
+    "reject": [
+      "Derrick"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tatort",
+    "checked": true
+  },
+  {
+    "id": "de-108",
+    "text": "Who starred in \"The Blue Angel\" and conquered Hollywood?",
+    "answer": "Dietrich",
+    "accept": [
+      "Marlene Dietrich"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marlene_Dietrich",
+    "checked": true
+  },
+  {
+    "id": "de-109",
+    "text": "Which artist made the self-portrait in a fur coat in 1500?",
+    "answer": "Dürer",
+    "accept": [
+      "Durer",
+      "Albrecht Dürer",
+      "Albrecht Durer",
+      "Duerer"
+    ],
+    "reject": [
+      "Cranach"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer",
+    "checked": true
+  },
+  {
+    "id": "de-110",
+    "text": "Which physicist from Ulm gave us E=mc²?",
+    "answer": "Einstein",
+    "accept": [
+      "Albert Einstein"
+    ],
+    "reject": [
+      "Planck"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "checked": true
+  },
+  {
+    "id": "de-111",
+    "text": "Which philosopher wrote \"Das Kapital\"?",
+    "answer": "Marx",
+    "accept": [
+      "Karl Marx"
+    ],
+    "reject": [
+      "Engels",
+      "Hegel"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Karl_Marx",
+    "checked": true
+  },
+  {
+    "id": "de-112",
+    "text": "Which chancellor served from 2005 to 2021?",
+    "answer": "Merkel",
+    "accept": [
+      "Angela Merkel"
+    ],
+    "reject": [
+      "Schröder"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angela_Merkel",
+    "checked": true
+  },
+  {
+    "id": "de-113",
+    "text": "Which physicist discovered X-rays?",
+    "answer": "Röntgen",
+    "accept": [
+      "Rontgen",
+      "Wilhelm Röntgen",
+      "Wilhelm Rontgen",
+      "Roentgen"
+    ],
+    "reject": [
+      "Hertz"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+    "checked": true
+  },
+  {
+    "id": "de-114",
+    "text": "Who drove the first long car trip in 1888?",
+    "answer": "Bertha Benz",
+    "accept": [
+      "Benz"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bertha_Benz",
+    "checked": true
+  },
+  {
+    "id": "de-115",
+    "text": "Which brothers from Herzogenaurach founded Adidas and Puma?",
+    "answer": "Dassler",
+    "accept": [
+      "The Dasslers",
+      "Dassler brothers",
+      "Adi and Rudolf Dassler"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dassler_brothers_feud",
+    "checked": true
+  },
+  {
+    "id": "de-116",
+    "text": "Which philosopher from Königsberg wrote \"Critique of Pure Reason\"?",
+    "answer": "Kant",
+    "accept": [
+      "Immanuel Kant"
+    ],
+    "reject": [
+      "Hegel"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "checked": true
+  },
+  {
+    "id": "de-117",
+    "text": "Who founded BioNTech with Özlem Türeci?",
+    "answer": "Şahin",
+    "accept": [
+      "Sahin",
+      "Uğur Şahin",
+      "Ugur Sahin"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/U%C4%9Fur_%C5%9Eahin",
+    "checked": true
+  },
+  {
+    "id": "de-118",
+    "text": "Which astronaut commanded the space station in 2018?",
+    "answer": "Alexander Gerst",
+    "accept": [
+      "Gerst"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Gerst",
+    "checked": true
+  },
+  {
+    "id": "de-119",
+    "text": "What currency came before the euro?",
+    "answer": "Mark",
+    "accept": [
+      "Deutsche Mark",
+      "Deutschmark",
+      "D-Mark",
+      "German mark"
+    ],
+    "reject": [
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Deutsche_Mark",
+    "checked": true
+  },
+  {
+    "id": "de-120",
+    "text": "Which three colours are on the flag: black, red and ...?",
+    "answer": "Gold",
+    "accept": [
+      "Yellow"
+    ],
+    "reject": [
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Germany",
+    "checked": true
+  },
+  {
+    "id": "de-121",
+    "text": "Which bird is on the coat of arms?",
+    "answer": "Eagle",
+    "accept": [
+      "Bundesadler",
+      "Federal eagle"
+    ],
+    "reject": [
+      "Rooster"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Germany",
+    "checked": true
+  },
+  {
+    "id": "de-122",
+    "text": "Which motorways are famous for no speed limit?",
+    "answer": "Autobahn",
+    "accept": [
+      "Autobahnen",
+      "The Autobahn"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Autobahn",
+    "checked": true
+  },
+  {
+    "id": "de-123",
+    "text": "What sweet-filled cone do children get on their first school day?",
+    "answer": "Schultüte",
+    "accept": [
+      "Schultute",
+      "Zuckertüte",
+      "School cone"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Schult%C3%BCte",
+    "checked": true
+  },
+  {
+    "id": "de-124",
+    "text": "What bottle deposit do people get back at shops?",
+    "answer": "Pfand",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Container-deposit_legislation",
+    "checked": true
+  },
+  {
+    "id": "de-125",
+    "text": "Which national day falls on 3 October?",
+    "answer": "Unity Day",
+    "accept": [
+      "German Unity Day",
+      "Day of German Unity",
+      "Tag der Deutschen Einheit"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_Unity_Day",
+    "checked": true
+  },
+  {
+    "id": "de-126",
+    "text": "What is the bar regulars' table called?",
+    "answer": "Stammtisch",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stammtisch",
+    "checked": true
+  },
+  {
+    "id": "de-127",
+    "text": "What do you say for \"cheers\"?",
+    "answer": "Prost",
+    "accept": [
+      "Prosit",
+      "Zum Wohl"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toast_(salutation)",
+    "checked": true
+  },
+  {
+    "id": "de-128",
+    "text": "Which TV sketch about Miss Sophie is New Year's tradition?",
+    "answer": "Dinner for One",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dinner_for_One",
+    "checked": true
+  }
+]

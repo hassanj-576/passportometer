@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "es-001",
+    "text": "Which navigator sailed for Spain in 1492?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus",
+      "Colón",
+      "Cristóbal Colón"
+    ],
+    "reject": [
+      "Magellan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "checked": true
+  },
+  {
+    "id": "es-002",
+    "text": "Which queen and Ferdinand united the kingdoms?",
+    "answer": "Isabella",
+    "accept": [
+      "Isabella I",
+      "Isabel",
+      "Queen Isabella",
+      "Isabella of Castile"
+    ],
+    "reject": [
+      "Juana"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+    "checked": true
+  },
+  {
+    "id": "es-003",
+    "text": "Which last Muslim city fell in 1492?",
+    "answer": "Granada",
+    "accept": [],
+    "reject": [
+      "Córdoba",
+      "Seville"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Granada_War",
+    "checked": true
+  },
+  {
+    "id": "es-004",
+    "text": "Which general ruled as dictator until 1975?",
+    "answer": "Franco",
+    "accept": [
+      "Francisco Franco"
+    ],
+    "reject": [
+      "Primo de Rivera"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Franco",
+    "checked": true
+  },
+  {
+    "id": "es-005",
+    "text": "In which year did the Civil War begin?",
+    "answer": "1936",
+    "accept": [],
+    "reject": [
+      "1939"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
+    "checked": true
+  },
+  {
+    "id": "es-006",
+    "text": "Which king took the throne after the dictatorship?",
+    "answer": "Juan Carlos",
+    "accept": [
+      "Juan Carlos I",
+      "King Juan Carlos"
+    ],
+    "reject": [
+      "Felipe"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+    "checked": true
+  },
+  {
+    "id": "es-007",
+    "text": "Which town's bombing did Picasso paint?",
+    "answer": "Guernica",
+    "accept": [
+      "Gernika"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+    "checked": true
+  },
+  {
+    "id": "es-008",
+    "text": "Which fleet did Philip II send against England?",
+    "answer": "Armada",
+    "accept": [
+      "Spanish Armada",
+      "The Armada"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Armada",
+    "checked": true
+  },
+  {
+    "id": "es-009",
+    "text": "What was Muslim Spain called?",
+    "answer": "Al-Andalus",
+    "accept": [
+      "Andalus",
+      "Al Andalus"
+    ],
+    "reject": [
+      "Andalusia"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Andalus",
+    "checked": true
+  },
+  {
+    "id": "es-010",
+    "text": "Which Castilian knight conquered Valencia in 1094?",
+    "answer": "El Cid",
+    "accept": [
+      "Cid",
+      "Rodrigo Díaz de Vivar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_Cid",
+    "checked": true
+  },
+  {
+    "id": "es-011",
+    "text": "Which conquistador toppled the Inca?",
+    "answer": "Pizarro",
+    "accept": [
+      "Francisco Pizarro"
+    ],
+    "reject": [
+      "Cortés"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+    "checked": true
+  },
+  {
+    "id": "es-012",
+    "text": "Which 1812 constitution city resisted Napoleon?",
+    "answer": "Cádiz",
+    "accept": [
+      "Cadiz"
+    ],
+    "reject": [
+      "Seville"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Constitution_of_1812",
+    "checked": true
+  },
+  {
+    "id": "es-013",
+    "text": "What is the capital of Spain?",
+    "answer": "Madrid",
+    "accept": [],
+    "reject": [
+      "Barcelona"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madrid",
+    "checked": true
+  },
+  {
+    "id": "es-014",
+    "text": "Which city has the Sagrada Família?",
+    "answer": "Barcelona",
+    "accept": [],
+    "reject": [
+      "Madrid"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+    "checked": true
+  },
+  {
+    "id": "es-015",
+    "text": "Which Moorish palace overlooks Granada?",
+    "answer": "Alhambra",
+    "accept": [
+      "The Alhambra",
+      "La Alhambra"
+    ],
+    "reject": [
+      "Alcázar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alhambra",
+    "checked": true
+  },
+  {
+    "id": "es-016",
+    "text": "Which city has the Giralda tower?",
+    "answer": "Seville",
+    "accept": [
+      "Sevilla"
+    ],
+    "reject": [
+      "Córdoba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giralda",
+    "checked": true
+  },
+  {
+    "id": "es-017",
+    "text": "Which Andalusian city has a mosque-cathedral with striped arches?",
+    "answer": "Córdoba",
+    "accept": [
+      "Cordoba"
+    ],
+    "reject": [
+      "Seville"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba",
+    "checked": true
+  },
+  {
+    "id": "es-018",
+    "text": "Which city has a futuristic City of Arts and Sciences?",
+    "answer": "Valencia",
+    "accept": [],
+    "reject": [
+      "Alicante"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/City_of_Arts_and_Sciences",
+    "checked": true
+  },
+  {
+    "id": "es-019",
+    "text": "Which Basque city has a titanium Guggenheim?",
+    "answer": "Bilbao",
+    "accept": [],
+    "reject": [
+      "San Sebastián"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao",
+    "checked": true
+  },
+  {
+    "id": "es-020",
+    "text": "Which island is known for superclubs?",
+    "answer": "Ibiza",
+    "accept": [
+      "Eivissa"
+    ],
+    "reject": [
+      "Mallorca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ibiza",
+    "checked": true
+  },
+  {
+    "id": "es-021",
+    "text": "Which is the biggest Balearic island?",
+    "answer": "Mallorca",
+    "accept": [
+      "Majorca"
+    ],
+    "reject": [
+      "Menorca",
+      "Ibiza"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mallorca",
+    "checked": true
+  },
+  {
+    "id": "es-022",
+    "text": "Which volcano is Spain's highest mountain?",
+    "answer": "Teide",
+    "accept": [
+      "Mount Teide",
+      "El Teide"
+    ],
+    "reject": [
+      "Mulhacén",
+      "Aneto"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teide",
+    "checked": true
+  },
+  {
+    "id": "es-023",
+    "text": "On which island is Mount Teide?",
+    "answer": "Tenerife",
+    "accept": [],
+    "reject": [
+      "Gran Canaria",
+      "Lanzarote"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teide",
+    "checked": true
+  },
+  {
+    "id": "es-024",
+    "text": "Which city has a towering Roman aqueduct?",
+    "answer": "Segovia",
+    "accept": [],
+    "reject": [
+      "Ávila"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+    "checked": true
+  },
+  {
+    "id": "es-025",
+    "text": "Which pilgrims' city is the end of the Camino?",
+    "answer": "Santiago",
+    "accept": [
+      "Santiago de Compostela",
+      "Compostela"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+    "checked": true
+  },
+  {
+    "id": "es-026",
+    "text": "Which Madrid museum shows \"Las Meninas\"?",
+    "answer": "Prado",
+    "accept": [
+      "The Prado",
+      "Museo del Prado",
+      "El Prado"
+    ],
+    "reject": [
+      "Reina Sofía",
+      "Thyssen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Las_Meninas",
+    "checked": true
+  },
+  {
+    "id": "es-027",
+    "text": "Which street in Barcelona is a tree-lined tourist parade?",
+    "answer": "La Rambla",
+    "accept": [
+      "Rambla",
+      "Las Ramblas",
+      "Ramblas"
+    ],
+    "reject": [
+      "Gran Via"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Rambla%2C_Barcelona",
+    "checked": true
+  },
+  {
+    "id": "es-028",
+    "text": "Which park did Gaudí fill with mosaic benches?",
+    "answer": "Park Güell",
+    "accept": [
+      "Parc Güell",
+      "Park Guell",
+      "Parc Guell",
+      "Güell",
+      "Guell"
+    ],
+    "reject": [
+      "Retiro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Park_G%C3%BCell",
+    "checked": true
+  },
+  {
+    "id": "es-029",
+    "text": "Which river flows through Seville?",
+    "answer": "Guadalquivir",
+    "accept": [
+      "Rio Guadalquivir"
+    ],
+    "reject": [
+      "Ebro",
+      "Tagus"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guadalquivir",
+    "checked": true
+  },
+  {
+    "id": "es-030",
+    "text": "What is the longest river entirely in Spain?",
+    "answer": "Ebro",
+    "accept": [
+      "The Ebro"
+    ],
+    "reject": [
+      "Tagus",
+      "Guadalquivir"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ebro",
+    "checked": true
+  },
+  {
+    "id": "es-031",
+    "text": "Which city has Spain's oldest university?",
+    "answer": "Salamanca",
+    "accept": [],
+    "reject": [
+      "Valladolid"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/University_of_Salamanca",
+    "checked": true
+  },
+  {
+    "id": "es-032",
+    "text": "Which old capital on a hill above the Tagus inspired El Greco?",
+    "answer": "Toledo",
+    "accept": [],
+    "reject": [
+      "Segovia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Toledo%2C_Spain",
+    "checked": true
+  },
+  {
+    "id": "es-033",
+    "text": "Which Andalusian town has a bridge over a deep gorge?",
+    "answer": "Ronda",
+    "accept": [],
+    "reject": [
+      "Mijas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ronda",
+    "checked": true
+  },
+  {
+    "id": "es-034",
+    "text": "Which British territory sits at the southern tip?",
+    "answer": "Gibraltar",
+    "accept": [],
+    "reject": [
+      "Ceuta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gibraltar",
+    "checked": true
+  },
+  {
+    "id": "es-035",
+    "text": "Which two Spanish cities lie in North Africa: Ceuta and ...?",
+    "answer": "Melilla",
+    "accept": [],
+    "reject": [
+      "Tangier"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melilla",
+    "checked": true
+  },
+  {
+    "id": "es-036",
+    "text": "Which Atlantic islands are off Morocco?",
+    "answer": "Canary Islands",
+    "accept": [
+      "Canaries",
+      "Canary",
+      "The Canaries",
+      "Islas Canarias"
+    ],
+    "reject": [
+      "Balearics"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Canary_Islands",
+    "checked": true
+  },
+  {
+    "id": "es-037",
+    "text": "Which Costa has Marbella and Málaga?",
+    "answer": "Costa del Sol",
+    "accept": [
+      "Del Sol"
+    ],
+    "reject": [
+      "Costa Brava"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Costa_del_Sol",
+    "checked": true
+  },
+  {
+    "id": "es-038",
+    "text": "Which city hosts the running of the bulls?",
+    "answer": "Pamplona",
+    "accept": [
+      "Iruña"
+    ],
+    "reject": [
+      "Bilbao"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Running_of_the_bulls",
+    "checked": true
+  },
+  {
+    "id": "es-039",
+    "text": "Which Almería desert starred in spaghetti westerns?",
+    "answer": "Tabernas",
+    "accept": [
+      "Tabernas Desert"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tabernas_Desert",
+    "checked": true
+  },
+  {
+    "id": "es-040",
+    "text": "Which Basque beach city has La Concha bay?",
+    "answer": "San Sebastián",
+    "accept": [
+      "San Sebastian",
+      "Donostia"
+    ],
+    "reject": [
+      "Bilbao"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Sebasti%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "es-041",
+    "text": "Which town has hanging houses over a cliff?",
+    "answer": "Cuenca",
+    "accept": [],
+    "reject": [
+      "Teruel"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuenca%2C_Spain",
+    "checked": true
+  },
+  {
+    "id": "es-042",
+    "text": "Which walkway near Málaga was the world's scariest path?",
+    "answer": "El Caminito",
+    "accept": [
+      "Caminito del Rey",
+      "El Caminito del Rey",
+      "Caminito"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Caminito_del_Rey",
+    "checked": true
+  },
+  {
+    "id": "es-043",
+    "text": "How many autonomous communities are there?",
+    "answer": "17",
+    "accept": [
+      "Seventeen"
+    ],
+    "reject": [
+      "19",
+      "50"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
+    "checked": true
+  },
+  {
+    "id": "es-044",
+    "text": "In which year did Spain first win the men's World Cup?",
+    "answer": "2010",
+    "accept": [],
+    "reject": [
+      "2006",
+      "2014"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "es-045",
+    "text": "Who scored Spain's winner in the 2010 World Cup final?",
+    "answer": "Iniesta",
+    "accept": [
+      "Andrés Iniesta",
+      "Andres Iniesta"
+    ],
+    "reject": [
+      "Villa",
+      "Torres"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+    "checked": true
+  },
+  {
+    "id": "es-046",
+    "text": "Which goalkeeper captained the 2010 world champions?",
+    "answer": "Casillas",
+    "accept": [
+      "Iker Casillas",
+      "Iker"
+    ],
+    "reject": [
+      "Valdés"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
+    "checked": true
+  },
+  {
+    "id": "es-047",
+    "text": "Which teenager starred at Euro 2024?",
+    "answer": "Lamine Yamal",
+    "accept": [
+      "Yamal",
+      "Lamine"
+    ],
+    "reject": [
+      "Pedri",
+      "Gavi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+    "checked": true
+  },
+  {
+    "id": "es-048",
+    "text": "Which midfielder won the 2024 Ballon d'Or?",
+    "answer": "Rodri",
+    "accept": [
+      "Rodrigo Hernández"
+    ],
+    "reject": [
+      "Pedri"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rodri",
+    "checked": true
+  },
+  {
+    "id": "es-049",
+    "text": "What is Real Madrid against Barcelona called?",
+    "answer": "El Clásico",
+    "accept": [
+      "El Clasico",
+      "Clásico",
+      "Clasico"
+    ],
+    "reject": [
+      "Derbi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico",
+    "checked": true
+  },
+  {
+    "id": "es-050",
+    "text": "Which club plays at the Bernabéu?",
+    "answer": "Real Madrid",
+    "accept": [
+      "Madrid"
+    ],
+    "reject": [
+      "Atlético"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)",
+    "checked": true
+  },
+  {
+    "id": "es-051",
+    "text": "Which woman won the Ballon d'Or in 2021 and 2022?",
+    "answer": "Alexia Putellas",
+    "accept": [
+      "Putellas",
+      "Alexia"
+    ],
+    "reject": [
+      "Bonmatí"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas",
+    "checked": true
+  },
+  {
+    "id": "es-052",
+    "text": "Which Barcelona midfielder won the women's Ballon d'Or in 2023?",
+    "answer": "Bonmatí",
+    "accept": [
+      "Bonmati",
+      "Aitana Bonmatí",
+      "Aitana Bonmati",
+      "Aitana"
+    ],
+    "reject": [
+      "Putellas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "es-053",
+    "text": "In which year did the women win their first World Cup?",
+    "answer": "2023",
+    "accept": [],
+    "reject": [
+      "2019"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spain_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "es-054",
+    "text": "Which left-hander won 14 French Opens?",
+    "answer": "Nadal",
+    "accept": [
+      "Rafael Nadal",
+      "Rafa Nadal",
+      "Rafa"
+    ],
+    "reject": [
+      "Alcaraz",
+      "Ferrer"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+    "checked": true
+  },
+  {
+    "id": "es-055",
+    "text": "Which Murcian won Wimbledon in 2023?",
+    "answer": "Alcaraz",
+    "accept": [
+      "Carlos Alcaraz"
+    ],
+    "reject": [
+      "Nadal"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
+    "checked": true
+  },
+  {
+    "id": "es-056",
+    "text": "Which driver won F1 titles in 2005 and 2006?",
+    "answer": "Alonso",
+    "accept": [
+      "Fernando Alonso"
+    ],
+    "reject": [
+      "Sainz"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+    "checked": true
+  },
+  {
+    "id": "es-057",
+    "text": "Which MotoGP star from Cervera wears number 93?",
+    "answer": "Márquez",
+    "accept": [
+      "Marc Márquez",
+      "Marc Marquez",
+      "Marquez"
+    ],
+    "reject": [
+      "Lorenzo",
+      "Pedrosa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez",
+    "checked": true
+  },
+  {
+    "id": "es-058",
+    "text": "Which cyclist won five Tours in a row from 1991?",
+    "answer": "Indurain",
+    "accept": [
+      "Miguel Indurain",
+      "Induráin"
+    ],
+    "reject": [
+      "Contador"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miguel_Indur%C3%A1in",
+    "checked": true
+  },
+  {
+    "id": "es-059",
+    "text": "Which 7-foot centre won NBA titles with the Lakers?",
+    "answer": "Gasol",
+    "accept": [
+      "Pau Gasol"
+    ],
+    "reject": [
+      "Marc Gasol"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pau_Gasol",
+    "checked": true
+  },
+  {
+    "id": "es-060",
+    "text": "Which badminton player won gold in Rio?",
+    "answer": "Carolina Marín",
+    "accept": [
+      "Carolina Marin",
+      "Marín",
+      "Marin"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carolina_Mar%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "es-061",
+    "text": "Which golfer won the Masters in 1980 and 1983?",
+    "answer": "Ballesteros",
+    "accept": [
+      "Seve Ballesteros",
+      "Seve"
+    ],
+    "reject": [
+      "Olazábal",
+      "Rahm"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seve_Ballesteros",
+    "checked": true
+  },
+  {
+    "id": "es-062",
+    "text": "Which city hosted the 1992 Olympics?",
+    "answer": "Barcelona",
+    "accept": [],
+    "reject": [
+      "Madrid",
+      "Seville"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "es-063",
+    "text": "Which fast Basque ball game uses a curved basket?",
+    "answer": "Jai alai",
+    "accept": [
+      "Pelota",
+      "Cesta punta",
+      "Basque pelota",
+      "Zesta punta"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jai_alai",
+    "checked": true
+  },
+  {
+    "id": "es-064",
+    "text": "Which rice dish comes from Valencia?",
+    "answer": "Paella",
+    "accept": [],
+    "reject": [
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paella",
+    "checked": true
+  },
+  {
+    "id": "es-065",
+    "text": "Which potato omelette divides people over onion?",
+    "answer": "Tortilla",
+    "accept": [
+      "Tortilla española",
+      "Spanish omelette",
+      "Tortilla de patatas"
+    ],
+    "reject": [
+      "Frittata"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spanish_omelette",
+    "checked": true
+  },
+  {
+    "id": "es-066",
+    "text": "Which cold tomato soup comes from Andalusia?",
+    "answer": "Gazpacho",
+    "accept": [],
+    "reject": [
+      "Salmorejo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gazpacho",
+    "checked": true
+  },
+  {
+    "id": "es-067",
+    "text": "Which thicker, creamier cold soup is Córdoba's?",
+    "answer": "Salmorejo",
+    "accept": [],
+    "reject": [
+      "Gazpacho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salmorejo",
+    "checked": true
+  },
+  {
+    "id": "es-068",
+    "text": "What are small bar snacks called?",
+    "answer": "Tapas",
+    "accept": [
+      "Tapa",
+      "Pinchos",
+      "Pintxos"
+    ],
+    "reject": [
+      "Raciones"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tapas",
+    "checked": true
+  },
+  {
+    "id": "es-069",
+    "text": "Which cured ham comes from black pigs?",
+    "answer": "Jamón ibérico",
+    "accept": [
+      "Jamon iberico",
+      "Iberico",
+      "Ibérico",
+      "Jamon",
+      "Jamón",
+      "Iberian ham"
+    ],
+    "reject": [
+      "Serrano"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jam%C3%B3n_ib%C3%A9rico",
+    "checked": true
+  },
+  {
+    "id": "es-070",
+    "text": "Which red paprika sausage is in many dishes?",
+    "answer": "Chorizo",
+    "accept": [],
+    "reject": [
+      "Morcilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chorizo",
+    "checked": true
+  },
+  {
+    "id": "es-071",
+    "text": "Which fried potatoes come with spicy sauce?",
+    "answer": "Patatas bravas",
+    "accept": [
+      "Bravas",
+      "Papas bravas"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Patatas_bravas",
+    "checked": true
+  },
+  {
+    "id": "es-072",
+    "text": "Which wine punch has chopped fruit?",
+    "answer": "Sangria",
+    "accept": [
+      "Sangría"
+    ],
+    "reject": [
+      "Tinto de verano"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sangria",
+    "checked": true
+  },
+  {
+    "id": "es-073",
+    "text": "Which fried dough is dunked in hot chocolate?",
+    "answer": "Churros",
+    "accept": [
+      "Churro",
+      "Porras"
+    ],
+    "reject": [
+      "Buñuelos"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Churro",
+    "checked": true
+  },
+  {
+    "id": "es-074",
+    "text": "Which sheep's cheese comes from La Mancha?",
+    "answer": "Manchego",
+    "accept": [
+      "Queso manchego"
+    ],
+    "reject": [
+      "Cabrales"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manchego",
+    "checked": true
+  },
+  {
+    "id": "es-075",
+    "text": "Which blue cheese ripens in Asturian caves?",
+    "answer": "Cabrales",
+    "accept": [],
+    "reject": [
+      "Manchego"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cabrales_cheese",
+    "checked": true
+  },
+  {
+    "id": "es-076",
+    "text": "Which Galician dish is sprinkled with paprika and olive oil?",
+    "answer": "Octopus",
+    "accept": [
+      "Pulpo",
+      "Pulpo a la gallega",
+      "Pulpo á feira"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Polbo_%C3%A1_feira",
+    "checked": true
+  },
+  {
+    "id": "es-077",
+    "text": "Which Asturian bean stew has chorizo and black pudding?",
+    "answer": "Fabada",
+    "accept": [
+      "Fabada asturiana"
+    ],
+    "reject": [
+      "Cocido"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fabada_asturiana",
+    "checked": true
+  },
+  {
+    "id": "es-078",
+    "text": "Which chickpea stew is Madrid's own?",
+    "answer": "Cocido",
+    "accept": [
+      "Cocido madrileño",
+      "Cocido madrileno"
+    ],
+    "reject": [
+      "Fabada"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cocido_madrile%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "es-079",
+    "text": "Which fortified wine comes from Jerez?",
+    "answer": "Sherry",
+    "accept": [
+      "Jerez",
+      "Vino de Jerez"
+    ],
+    "reject": [
+      "Port"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sherry",
+    "checked": true
+  },
+  {
+    "id": "es-080",
+    "text": "Which sparkling wine comes mostly from Catalonia?",
+    "answer": "Cava",
+    "accept": [],
+    "reject": [
+      "Champagne",
+      "Prosecco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cava_(Spanish_wine)",
+    "checked": true
+  },
+  {
+    "id": "es-081",
+    "text": "Which northern region is best known for red wine?",
+    "answer": "Rioja",
+    "accept": [
+      "La Rioja"
+    ],
+    "reject": [
+      "Navarra"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rioja_DOCa",
+    "checked": true
+  },
+  {
+    "id": "es-082",
+    "text": "Which milky tiger nut drink is Valencia's favourite?",
+    "answer": "Horchata",
+    "accept": [
+      "Orxata",
+      "Horchata de chufa"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Horchata",
+    "checked": true
+  },
+  {
+    "id": "es-083",
+    "text": "Which Catalan burnt custard resembles crème brûlée?",
+    "answer": "Crema catalana",
+    "accept": [],
+    "reject": [
+      "Flan"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crema_catalana",
+    "checked": true
+  },
+  {
+    "id": "es-084",
+    "text": "Which almond nougat is eaten at Christmas?",
+    "answer": "Turrón",
+    "accept": [
+      "Turron"
+    ],
+    "reject": [
+      "Polvorón"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turr%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "es-085",
+    "text": "Which ring-shaped cake is eaten on 6 January?",
+    "answer": "Roscón",
+    "accept": [
+      "Roscón de Reyes",
+      "Roscon",
+      "Roscon de Reyes"
+    ],
+    "reject": [
+      "Turrón"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_cake",
+    "checked": true
+  },
+  {
+    "id": "es-086",
+    "text": "Which garlic prawns sizzle in oil?",
+    "answer": "Gambas",
+    "accept": [
+      "Gambas al ajillo",
+      "Al ajillo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gambas_al_ajillo",
+    "checked": true
+  },
+  {
+    "id": "es-087",
+    "text": "Which sausage-spiced soft spread comes from Mallorca?",
+    "answer": "Sobrassada",
+    "accept": [
+      "Sobrasada"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sobrassada",
+    "checked": true
+  },
+  {
+    "id": "es-088",
+    "text": "Which dough spiral is Mallorca's sweet souvenir?",
+    "answer": "Ensaïmada",
+    "accept": [
+      "Ensaimada"
+    ],
+    "reject": [
+      "Churro"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ensa%C3%AFmada",
+    "checked": true
+  },
+  {
+    "id": "es-089",
+    "text": "Which toasted bread rubbed with tomato is Catalan?",
+    "answer": "Pa amb tomàquet",
+    "accept": [
+      "Pan con tomate",
+      "Pa amb tomaquet",
+      "Pantumaca"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet",
+    "checked": true
+  },
+  {
+    "id": "es-090",
+    "text": "Which grilled spring onions are dipped in romesco?",
+    "answer": "Calçots",
+    "accept": [
+      "Calcots",
+      "Calçot",
+      "Calcot"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cal%C3%A7ot",
+    "checked": true
+  },
+  {
+    "id": "es-091",
+    "text": "What do people eat 12 of at midnight on New Year's Eve?",
+    "answer": "Grapes",
+    "accept": [
+      "Grape",
+      "Uvas"
+    ],
+    "reject": [
+      "Olives"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+    "checked": true
+  },
+  {
+    "id": "es-092",
+    "text": "Which passionate Andalusian art mixes guitar, song and dance?",
+    "answer": "Flamenco",
+    "accept": [],
+    "reject": [
+      "Sardana"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flamenco",
+    "checked": true
+  },
+  {
+    "id": "es-093",
+    "text": "Who wrote \"Don Quixote\"?",
+    "answer": "Cervantes",
+    "accept": [
+      "Miguel de Cervantes"
+    ],
+    "reject": [
+      "Lope de Vega"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+    "checked": true
+  },
+  {
+    "id": "es-094",
+    "text": "Who was Don Quixote's squire?",
+    "answer": "Sancho Panza",
+    "accept": [
+      "Sancho",
+      "Panza"
+    ],
+    "reject": [
+      "Rocinante"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sancho_Panza",
+    "checked": true
+  },
+  {
+    "id": "es-095",
+    "text": "Which painter from Málaga co-founded Cubism?",
+    "answer": "Picasso",
+    "accept": [
+      "Pablo Picasso"
+    ],
+    "reject": [
+      "Dalí",
+      "Miró"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "checked": true
+  },
+  {
+    "id": "es-096",
+    "text": "Which moustached artist painted melting clocks?",
+    "answer": "Dalí",
+    "accept": [
+      "Dali",
+      "Salvador Dalí",
+      "Salvador Dali"
+    ],
+    "reject": [
+      "Picasso"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "es-097",
+    "text": "Which court artist painted \"Las Meninas\"?",
+    "answer": "Velázquez",
+    "accept": [
+      "Velazquez",
+      "Diego Velázquez",
+      "Diego Velazquez"
+    ],
+    "reject": [
+      "Goya"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Las_Meninas",
+    "checked": true
+  },
+  {
+    "id": "es-098",
+    "text": "Which artist painted \"The Third of May 1808\"?",
+    "answer": "Goya",
+    "accept": [
+      "Francisco Goya",
+      "Francisco de Goya"
+    ],
+    "reject": [
+      "Velázquez"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
+    "checked": true
+  },
+  {
+    "id": "es-099",
+    "text": "Which architect designed the unfinished basilica in Barcelona?",
+    "answer": "Gaudí",
+    "accept": [
+      "Gaudi",
+      "Antoni Gaudí",
+      "Antoni Gaudi",
+      "Antonio Gaudi"
+    ],
+    "reject": [
+      "Calatrava"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD",
+    "checked": true
+  },
+  {
+    "id": "es-100",
+    "text": "Which director made \"All About My Mother\"?",
+    "answer": "Almodóvar",
+    "accept": [
+      "Almodovar",
+      "Pedro Almodóvar",
+      "Pedro Almodovar"
+    ],
+    "reject": [
+      "Buñuel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pedro_Almod%C3%B3var",
+    "checked": true
+  },
+  {
+    "id": "es-101",
+    "text": "Which actor won an Oscar for \"Vicky Cristina Barcelona\"?",
+    "answer": "Penélope Cruz",
+    "accept": [
+      "Penelope Cruz",
+      "Cruz",
+      "Penélope",
+      "Penelope"
+    ],
+    "reject": [
+      "Javier Bardem"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pen%C3%A9lope_Cruz",
+    "checked": true
+  },
+  {
+    "id": "es-102",
+    "text": "Which actor won an Oscar for \"No Country for Old Men\"?",
+    "answer": "Javier Bardem",
+    "accept": [
+      "Bardem"
+    ],
+    "reject": [
+      "Banderas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Javier_Bardem",
+    "checked": true
+  },
+  {
+    "id": "es-103",
+    "text": "Which series has robbers in red suits and Dalí masks?",
+    "answer": "Money Heist",
+    "accept": [
+      "La casa de papel",
+      "Casa de papel"
+    ],
+    "reject": [
+      "Élite"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Money_Heist",
+    "checked": true
+  },
+  {
+    "id": "es-104",
+    "text": "Which 1990s duo gave us \"Macarena\"?",
+    "answer": "Los del Río",
+    "accept": [
+      "Los del Rio",
+      "Del Rio"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Macarena",
+    "checked": true
+  },
+  {
+    "id": "es-105",
+    "text": "Which Catalan singer made \"El Mal Querer\"?",
+    "answer": "Rosalía",
+    "accept": [
+      "Rosalia"
+    ],
+    "reject": [
+      "Aitana"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rosal%C3%ADa",
+    "checked": true
+  },
+  {
+    "id": "es-106",
+    "text": "Which singer of \"Hey!\" was a goalkeeper once?",
+    "answer": "Julio Iglesias",
+    "accept": [
+      "Julio"
+    ],
+    "reject": [
+      "Enrique Iglesias"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Julio_Iglesias",
+    "checked": true
+  },
+  {
+    "id": "es-107",
+    "text": "Which poet of \"Blood Wedding\" was killed in 1936?",
+    "answer": "Lorca",
+    "accept": [
+      "García Lorca",
+      "Federico García Lorca",
+      "Garcia Lorca",
+      "Federico Garcia Lorca"
+    ],
+    "reject": [
+      "Machado"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca",
+    "checked": true
+  },
+  {
+    "id": "es-108",
+    "text": "Which Valencia festival burns giant puppets?",
+    "answer": "Fallas",
+    "accept": [
+      "Las Fallas",
+      "Falles"
+    ],
+    "reject": [
+      "San Fermín"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fallas",
+    "checked": true
+  },
+  {
+    "id": "es-109",
+    "text": "In which festival do people throw tomatoes?",
+    "answer": "La Tomatina",
+    "accept": [
+      "Tomatina"
+    ],
+    "reject": [
+      "Fallas"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Tomatina",
+    "checked": true
+  },
+  {
+    "id": "es-110",
+    "text": "What is Holy Week, with its hooded processions, called?",
+    "answer": "Semana Santa",
+    "accept": [
+      "Semana Santa de Sevilla"
+    ],
+    "reject": [
+      "Fallas",
+      "Holy Week"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Holy_Week_in_Spain",
+    "checked": true
+  },
+  {
+    "id": "es-111",
+    "text": "Which castle-building in Catalonia uses people?",
+    "answer": "Castells",
+    "accept": [
+      "Human towers",
+      "Castell",
+      "Castellers"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Castell",
+    "checked": true
+  },
+  {
+    "id": "es-112",
+    "text": "Which guitarist wrote the \"Concierto de Aranjuez\"?",
+    "answer": "Rodrigo",
+    "accept": [
+      "Joaquín Rodrigo",
+      "Joaquin Rodrigo"
+    ],
+    "reject": [
+      "Paco de Lucía"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Concierto_de_Aranjuez",
+    "checked": true
+  },
+  {
+    "id": "es-113",
+    "text": "Which flamenco guitarist came from Algeciras?",
+    "answer": "Paco de Lucía",
+    "accept": [
+      "Paco de Lucia",
+      "Paco",
+      "De Lucía"
+    ],
+    "reject": [
+      "Tomatito"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paco_de_Luc%C3%ADa",
+    "checked": true
+  },
+  {
+    "id": "es-114",
+    "text": "Which scientist won a Nobel for drawing neurons?",
+    "answer": "Ramón y Cajal",
+    "accept": [
+      "Cajal",
+      "Ramon y Cajal",
+      "Santiago Ramón y Cajal",
+      "Santiago Ramon y Cajal"
+    ],
+    "reject": [
+      "Ochoa"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+    "checked": true
+  },
+  {
+    "id": "es-115",
+    "text": "Which founder of Zara was once the world's richest?",
+    "answer": "Ortega",
+    "accept": [
+      "Amancio Ortega"
+    ],
+    "reject": [
+      "Roig"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amancio_Ortega",
+    "checked": true
+  },
+  {
+    "id": "es-116",
+    "text": "Which chef made foam famous at El Bulli?",
+    "answer": "Ferran Adrià",
+    "accept": [
+      "Ferran Adria",
+      "Adrià",
+      "Adria"
+    ],
+    "reject": [
+      "José Andrés"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ferran_Adri%C3%A0",
+    "checked": true
+  },
+  {
+    "id": "es-117",
+    "text": "What currency came before the euro?",
+    "answer": "Peseta",
+    "accept": [
+      "Pesetas"
+    ],
+    "reject": [
+      "Escudo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spanish_peseta",
+    "checked": true
+  },
+  {
+    "id": "es-118",
+    "text": "What does the national anthem not have?",
+    "answer": "Lyrics",
+    "accept": [
+      "Words",
+      "Any words",
+      "Any lyrics",
+      "Letra"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marcha_Real",
+    "checked": true
+  },
+  {
+    "id": "es-119",
+    "text": "Which two colours are on the flag: red and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Spain",
+    "checked": true
+  },
+  {
+    "id": "es-120",
+    "text": "Which afternoon nap is a famous habit?",
+    "answer": "Siesta",
+    "accept": [
+      "A siesta"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siesta",
+    "checked": true
+  },
+  {
+    "id": "es-121",
+    "text": "Which punctuation mark goes upside down?",
+    "answer": "Question mark",
+    "accept": [
+      "Question marks",
+      "Exclamation mark",
+      "Exclamation marks"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Upside-down_question_and_exclamation_marks",
+    "checked": true
+  },
+  {
+    "id": "es-122",
+    "text": "Which language is spoken in San Sebastián besides Spanish?",
+    "answer": "Basque",
+    "accept": [
+      "Euskara",
+      "Euskera"
+    ],
+    "reject": [
+      "Catalan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basque_language",
+    "checked": true
+  },
+  {
+    "id": "es-123",
+    "text": "What Christmas lottery is \"the Fat One\"?",
+    "answer": "El Gordo",
+    "accept": [
+      "Gordo"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Christmas_Lottery",
+    "checked": true
+  },
+  {
+    "id": "es-124",
+    "text": "Who brings children presents on 6 January?",
+    "answer": "Three Kings",
+    "accept": [
+      "The Three Kings",
+      "Reyes Magos",
+      "Three Wise Men",
+      "Los Reyes Magos",
+      "The Magi",
+      "Wise Men"
+    ],
+    "reject": [
+      "Santa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
+    "checked": true
+  },
+  {
+    "id": "es-125",
+    "text": "What black shape of an animal stands on roadside hills?",
+    "answer": "Bull",
+    "accept": [
+      "Osborne bull",
+      "A bull",
+      "Toro"
+    ],
+    "reject": [
+      "Donkey"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Osborne_bull",
+    "checked": true
+  },
+  {
+    "id": "es-126",
+    "text": "What is the high-speed train called?",
+    "answer": "AVE",
+    "accept": [],
+    "reject": [
+      "TGV"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/AVE",
+    "checked": true
+  },
+  {
+    "id": "es-127",
+    "text": "What wooden shells click in a dancer's hands?",
+    "answer": "Castanets",
+    "accept": [
+      "Castanet",
+      "Castañuelas"
+    ],
+    "reject": [
+      "Fan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Castanets",
+    "checked": true
+  },
+  {
+    "id": "es-128",
+    "text": "What is the after-dinner table chat called?",
+    "answer": "Sobremesa",
+    "accept": [],
+    "reject": [
+      "Siesta"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sobremesa",
+    "checked": true
+  }
+]

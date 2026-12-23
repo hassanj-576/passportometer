@@ -38,7 +38,7 @@ What is the most popular sport?|Football|Soccer|Badminton|sp e|Football in Vietn
 What is the football team nicknamed?|Golden Star|Golden Star Warriors;Golden Dragons;Golden Stars||sp m|Vietnam national football team|Golden (Star|Dragon)
 Which Korean coach led Vietnam to the 2018 regional title?|Park Hang-seo|Park;Park Hang Seo;Hang-seo Park|Hiddink|sp m|Park Hang-seo|2018
 Who won Vietnam's first Olympic gold, in 2016?|Hoang Xuan Vinh|Hoàng Xuân Vinh;Xuan Vinh;Vinh||sp m|Hoàng Xuân Vinh|first
-In which sport was that first Olympic gold won?|Shooting|Air pistol;Pistol;Pistol shooting|Taekwondo|sp m|Hoàng Xuân Vinh|pistol
+In which sport did Vietnam win its first Olympic gold?|Shooting|Air pistol;Pistol;Pistol shooting|Taekwondo|sp m|Hoàng Xuân Vinh|pistol
 Which winger was the star of Vietnam's 2018 team?|Quang Hai|Nguyen Quang Hai;Nguyễn Quang Hải;Hai|Cong Phuong|sp h|Nguyễn Quang Hải (footballer, born 1997)|2018
 Which woman footballer is Vietnam's top goalscorer?|Huynh Nhu|Huỳnh Như;Nhu||sp h|Huỳnh Như|goal
 What is the regional football cup, won in 2008 and 2018?|AFF Cup|AFF;AFF Championship;ASEAN Championship;AFF Suzuki Cup;Suzuki Cup;ASEAN Cup|Asian Cup|sp m|ASEAN Championship|Vietnam

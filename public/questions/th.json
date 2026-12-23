@@ -441,7 +441,7 @@
   },
   {
     "id": "th-031",
-    "text": "What is the name of that cave?",
+    "text": "In which cave was a boys' football team trapped in 2018?",
     "answer": "Tham Luang",
     "accept": [
       "Tham Luang Nang Non"
@@ -1228,7 +1228,7 @@
   },
   {
     "id": "th-083",
-    "text": "Which masked dance drama tells that epic?",
+    "text": "Which masked dance drama tells the Ramakien?",
     "answer": "Khon",
     "accept": [],
     "reject": [

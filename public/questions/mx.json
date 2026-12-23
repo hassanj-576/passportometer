@@ -463,7 +463,7 @@
   },
   {
     "id": "mx-031",
-    "text": "What is that huge canyon called?",
+    "text": "What is the huge canyon in Chihuahua called?",
     "answer": "Copper Canyon",
     "accept": [
       "Barranca del Cobre",
@@ -1332,7 +1332,7 @@
   },
   {
     "id": "mx-090",
-    "text": "Which skeleton lady in a fancy hat is its icon?",
+    "text": "Which skeleton lady in a fancy hat is a Day of the Dead icon?",
     "answer": "Catrina",
     "accept": [
       "La Catrina",
@@ -1662,7 +1662,7 @@
   },
   {
     "id": "mx-112",
-    "text": "What plant is that eagle standing on?",
+    "text": "What plant is the eagle on the Mexican flag standing on?",
     "answer": "Cactus",
     "accept": [
       "A cactus",

@@ -78,6 +78,13 @@ test.each([
   ["vn", "baguette sandwich", ["banh mi", "Bánh mì"]],
   ["mx", "famous unibrow", ["Frida Kahlo", "frida"]],
   ["br", "Corcovado", ["Christ the Redeemer", "Cristo Redentor"]],
+  ["ar", "Hand of God", ["maradona", "Diego Armando Maradona", "Maradonna"]],
+  ["fr", "prehistoric paintings", ["lascaux", "Lascaux caves", "lascau"]],
+  ["de", "Oktoberfest", ["München", "munich", "Munchen"]],
+  ["es", "melting clocks", ["dali", "Salvador Dalí", "Dalì"]],
+  ["it", "pick me up", ["tiramisu", "Tiramisù", "tiramasu"]],
+  ["nl", "Sunflowers", ["van gogh", "Vincent van Gogh", "Van Goch"]],
+  ["pt", "custard tart", ["nata", "pasteis de nata", "pastel de belem"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });
@@ -105,6 +112,9 @@ test.each([
   ["jp", "raw fish without rice", ["Sushi"]],
   ["mx", "boy in a barrel", ["Chespirito"]],
   ["br", "capital of Brazil", ["Rio de Janeiro"]],
+  ["fr", "1998 final", ["Thierry Henry"]],
+  ["es", "14 French Opens", ["Alcaraz"]],
+  ["nl", "seat of government", ["Amsterdam"]],
 ])("%s: %s refuses look-alikes", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
 });

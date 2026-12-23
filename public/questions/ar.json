@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "ar-001",
+    "text": "On which date in July is Independence Day?",
+    "answer": "9",
+    "accept": [
+      "9th",
+      "July 9",
+      "9 July",
+      "The 9th"
+    ],
+    "reject": [
+      "25"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Argentine_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ar-002",
+    "text": "Which general crossed the Andes to free Chile?",
+    "answer": "San Martín",
+    "accept": [
+      "San Martin",
+      "José de San Martín",
+      "Jose de San Martin"
+    ],
+    "reject": [
+      "Bolívar",
+      "Belgrano"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "ar-003",
+    "text": "Who created the national flag?",
+    "answer": "Belgrano",
+    "accept": [
+      "Manuel Belgrano"
+    ],
+    "reject": [
+      "San Martín"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Argentina",
+    "checked": true
+  },
+  {
+    "id": "ar-004",
+    "text": "Which first lady was called Evita?",
+    "answer": "Eva Perón",
+    "accept": [
+      "Eva Peron",
+      "Eva",
+      "Evita Perón",
+      "Eva Duarte",
+      "Perón",
+      "Peron"
+    ],
+    "reject": [
+      "Isabel"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eva_Per%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ar-005",
+    "text": "Which general was president three times from 1946?",
+    "answer": "Perón",
+    "accept": [
+      "Peron",
+      "Juan Perón",
+      "Juan Peron",
+      "Juan Domingo Perón"
+    ],
+    "reject": [
+      "Videla"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Juan_Per%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ar-006",
+    "text": "Which month of 1810 gives its name to the revolution?",
+    "answer": "May",
+    "accept": [
+      "Mayo"
+    ],
+    "reject": [
+      "July"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/May_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ar-007",
+    "text": "Which group of women in white headscarves sought missing children?",
+    "answer": "Mothers",
+    "accept": [
+      "Mothers of the Plaza de Mayo",
+      "Madres",
+      "Madres de Plaza de Mayo",
+      "Mothers of Plaza de Mayo"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mothers_of_Plaza_de_Mayo",
+    "checked": true
+  },
+  {
+    "id": "ar-008",
+    "text": "In which year did democracy return with Alfonsín?",
+    "answer": "1983",
+    "accept": [],
+    "reject": [
+      "1976"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "ar-009",
+    "text": "Which strongman of the 1830s made people wear red?",
+    "answer": "Rosas",
+    "accept": [
+      "Juan Manuel de Rosas",
+      "Manuel de Rosas"
+    ],
+    "reject": [
+      "Urquiza"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juan_Manuel_de_Rosas",
+    "checked": true
+  },
+  {
+    "id": "ar-010",
+    "text": "Which teacher-president championed public schools?",
+    "answer": "Sarmiento",
+    "accept": [
+      "Domingo Sarmiento",
+      "Domingo Faustino Sarmiento"
+    ],
+    "reject": [
+      "Mitre"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Domingo_Faustino_Sarmiento",
+    "checked": true
+  },
+  {
+    "id": "ar-011",
+    "text": "Which mountain battle did San Martín win in 1817?",
+    "answer": "Chacabuco",
+    "accept": [],
+    "reject": [
+      "Maipú"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Chacabuco",
+    "checked": true
+  },
+  {
+    "id": "ar-012",
+    "text": "What is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "accept": [
+      "CABA"
+    ],
+    "reject": [
+      "Córdoba"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Buenos_Aires",
+    "checked": true
+  },
+  {
+    "id": "ar-013",
+    "text": "Which mountain is the highest in the Americas?",
+    "answer": "Aconcagua",
+    "accept": [],
+    "reject": [
+      "Fitz Roy"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aconcagua",
+    "checked": true
+  },
+  {
+    "id": "ar-014",
+    "text": "Which windswept southern region is shared with Chile?",
+    "answer": "Patagonia",
+    "accept": [],
+    "reject": [
+      "Pampas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Patagonia",
+    "checked": true
+  },
+  {
+    "id": "ar-015",
+    "text": "Which waterfalls lie on the border with Brazil?",
+    "answer": "Iguazú",
+    "accept": [
+      "Iguazu",
+      "Iguazu Falls",
+      "Iguaçu",
+      "Cataratas"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+    "checked": true
+  },
+  {
+    "id": "ar-016",
+    "text": "Which glacier near El Calafate breaks off huge ice?",
+    "answer": "Perito Moreno",
+    "accept": [
+      "Perito Moreno Glacier"
+    ],
+    "reject": [
+      "Upsala"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+    "checked": true
+  },
+  {
+    "id": "ar-017",
+    "text": "Which city calls itself the end of the world?",
+    "answer": "Ushuaia",
+    "accept": [],
+    "reject": [
+      "Río Gallegos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ushuaia",
+    "checked": true
+  },
+  {
+    "id": "ar-018",
+    "text": "Which grassy plains are cattle country?",
+    "answer": "Pampas",
+    "accept": [
+      "The Pampas",
+      "Pampa"
+    ],
+    "reject": [
+      "Patagonia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pampas",
+    "checked": true
+  },
+  {
+    "id": "ar-019",
+    "text": "Which city is the capital of Malbec wine country?",
+    "answer": "Mendoza",
+    "accept": [],
+    "reject": [
+      "Salta",
+      "San Juan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mendoza%2C_Argentina",
+    "checked": true
+  },
+  {
+    "id": "ar-020",
+    "text": "Which lakeside ski town is famous for chocolate?",
+    "answer": "Bariloche",
+    "accept": [
+      "San Carlos de Bariloche"
+    ],
+    "reject": [
+      "Ushuaia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bariloche",
+    "checked": true
+  },
+  {
+    "id": "ar-021",
+    "text": "Which river city is the birthplace of Messi and Che Guevara?",
+    "answer": "Rosario",
+    "accept": [],
+    "reject": [
+      "Santa Fe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rosario",
+    "checked": true
+  },
+  {
+    "id": "ar-022",
+    "text": "Which university city is in the central sierras?",
+    "answer": "Córdoba",
+    "accept": [
+      "Cordoba"
+    ],
+    "reject": [
+      "Rosario"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/C%C3%B3rdoba%2C_Argentina",
+    "checked": true
+  },
+  {
+    "id": "ar-023",
+    "text": "Which colourful street is the pride of La Boca?",
+    "answer": "Caminito",
+    "accept": [],
+    "reject": [
+      "Florida"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caminito",
+    "checked": true
+  },
+  {
+    "id": "ar-024",
+    "text": "Which avenue with the Obelisk is among the widest in the world?",
+    "answer": "9 de Julio",
+    "accept": [
+      "Nueve de Julio",
+      "Avenida 9 de Julio",
+      "9th of July"
+    ],
+    "reject": [
+      "Corrientes"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Avenida_9_de_Julio",
+    "checked": true
+  },
+  {
+    "id": "ar-025",
+    "text": "Which presidential palace is painted pink?",
+    "answer": "Casa Rosada",
+    "accept": [
+      "The Pink House",
+      "Pink House",
+      "La Casa Rosada"
+    ],
+    "reject": [
+      "Congress"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Casa_Rosada",
+    "checked": true
+  },
+  {
+    "id": "ar-026",
+    "text": "Which grand opera house has perfect acoustics?",
+    "answer": "Teatro Colón",
+    "accept": [
+      "Colón",
+      "Colon",
+      "Teatro Colon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teatro_Col%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ar-027",
+    "text": "Which cemetery holds Evita's tomb?",
+    "answer": "Recoleta",
+    "accept": [
+      "La Recoleta",
+      "Recoleta Cemetery"
+    ],
+    "reject": [
+      "Chacarita"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_Recoleta_Cemetery",
+    "checked": true
+  },
+  {
+    "id": "ar-028",
+    "text": "Which antiques-market neighbourhood is home to tango bars?",
+    "answer": "San Telmo",
+    "accept": [
+      "Santelmo"
+    ],
+    "reject": [
+      "Palermo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Telmo%2C_Buenos_Aires",
+    "checked": true
+  },
+  {
+    "id": "ar-029",
+    "text": "Which neighbourhood has the parks and trendy bars?",
+    "answer": "Palermo",
+    "accept": [],
+    "reject": [
+      "Recoleta"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palermo%2C_Buenos_Aires",
+    "checked": true
+  },
+  {
+    "id": "ar-030",
+    "text": "Which wide river separates the capital from Uruguay?",
+    "answer": "Río de la Plata",
+    "accept": [
+      "Rio de la Plata",
+      "River Plate",
+      "La Plata",
+      "Plata"
+    ],
+    "reject": [
+      "Paraná"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C3%ADo_de_la_Plata",
+    "checked": true
+  },
+  {
+    "id": "ar-031",
+    "text": "Which seaside city is packed every January?",
+    "answer": "Mar del Plata",
+    "accept": [
+      "Mardel"
+    ],
+    "reject": [
+      "Pinamar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mar_del_Plata",
+    "checked": true
+  },
+  {
+    "id": "ar-032",
+    "text": "Which jagged peak near El Chaltén is a climber's dream?",
+    "answer": "Fitz Roy",
+    "accept": [
+      "Mount Fitz Roy",
+      "Monte Fitz Roy"
+    ],
+    "reject": [
+      "Aconcagua"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fitz_Roy",
+    "checked": true
+  },
+  {
+    "id": "ar-033",
+    "text": "Which northern province has a train to the clouds?",
+    "answer": "Salta",
+    "accept": [],
+    "reject": [
+      "Jujuy"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tren_a_las_Nubes",
+    "checked": true
+  },
+  {
+    "id": "ar-034",
+    "text": "Which peninsula is known for southern right whales?",
+    "answer": "Valdés",
+    "accept": [
+      "Valdes",
+      "Península Valdés",
+      "Peninsula Valdes"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula",
+    "checked": true
+  },
+  {
+    "id": "ar-035",
+    "text": "Which cave in Santa Cruz is covered in ancient handprints?",
+    "answer": "Las Manos",
+    "accept": [
+      "Cueva de las Manos",
+      "Cave of the Hands",
+      "Cave of Hands"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos",
+    "checked": true
+  },
+  {
+    "id": "ar-036",
+    "text": "Which southern archipelago, \"Tierra del ...\", is split with Chile?",
+    "answer": "Fuego",
+    "accept": [
+      "Tierra del Fuego"
+    ],
+    "reject": [
+      "Falklands"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tierra_del_Fuego",
+    "checked": true
+  },
+  {
+    "id": "ar-037",
+    "text": "Which coloured hill stands at Purmamarca?",
+    "answer": "Seven Colours",
+    "accept": [
+      "Seven Colors",
+      "Cerro de los Siete Colores",
+      "Hill of Seven Colours",
+      "Seven Colors Hill"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cerro_de_los_Siete_Colores",
+    "checked": true
+  },
+  {
+    "id": "ar-038",
+    "text": "Which Welsh-speaking settlement province lies in Patagonia?",
+    "answer": "Chubut",
+    "accept": [],
+    "reject": [
+      "Neuquén"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Y_Wladfa",
+    "checked": true
+  },
+  {
+    "id": "ar-039",
+    "text": "Which Chilean-border pass road runs to Santiago under Aconcagua?",
+    "answer": "Uspallata",
+    "accept": [
+      "Uspallata Pass",
+      "Cristo Redentor",
+      "Libertadores"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uspallata_Pass",
+    "checked": true
+  },
+  {
+    "id": "ar-040",
+    "text": "Who captained Argentina to the 2022 World Cup?",
+    "answer": "Messi",
+    "accept": [
+      "Lionel Messi",
+      "Leo Messi",
+      "Leo"
+    ],
+    "reject": [
+      "Di María"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "checked": true
+  },
+  {
+    "id": "ar-041",
+    "text": "Who scored the Hand of God goal?",
+    "answer": "Maradona",
+    "accept": [
+      "Diego Maradona",
+      "Diego Armando Maradona",
+      "Diego",
+      "El Diego"
+    ],
+    "reject": [
+      "Messi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Diego_Maradona",
+    "checked": true
+  },
+  {
+    "id": "ar-042",
+    "text": "Which country did Argentina beat in the 2022 final?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Croatia",
+      "Netherlands"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "ar-043",
+    "text": "In which year did Argentina win its first World Cup, at home?",
+    "answer": "1978",
+    "accept": [],
+    "reject": [
+      "1986"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ar-044",
+    "text": "Which goalkeeper is called Dibu?",
+    "answer": "Martínez",
+    "accept": [
+      "Emiliano Martínez",
+      "Emiliano Martinez",
+      "Martinez",
+      "Dibu Martínez",
+      "Dibu Martinez"
+    ],
+    "reject": [
+      "Romero"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez",
+    "checked": true
+  },
+  {
+    "id": "ar-045",
+    "text": "Which coach won the 2022 World Cup?",
+    "answer": "Scaloni",
+    "accept": [
+      "Lionel Scaloni"
+    ],
+    "reject": [
+      "Sampaoli"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Scaloni",
+    "checked": true
+  },
+  {
+    "id": "ar-046",
+    "text": "Which winger scored in three winning finals from 2021 to 2022?",
+    "answer": "Di María",
+    "accept": [
+      "Di Maria",
+      "Ángel Di María",
+      "Angel Di Maria",
+      "Fideo"
+    ],
+    "reject": [
+      "Messi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%81ngel_Di_Mar%C3%ADa",
+    "checked": true
+  },
+  {
+    "id": "ar-047",
+    "text": "What is the national team nicknamed?",
+    "answer": "Albiceleste",
+    "accept": [
+      "La Albiceleste",
+      "Scaloneta",
+      "La Scaloneta"
+    ],
+    "reject": [
+      "Seleção"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ar-048",
+    "text": "Which club plays at La Bombonera?",
+    "answer": "Boca Juniors",
+    "accept": [
+      "Boca"
+    ],
+    "reject": [
+      "River Plate"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Bombonera",
+    "checked": true
+  },
+  {
+    "id": "ar-049",
+    "text": "Which club is Boca's great rival?",
+    "answer": "River Plate",
+    "accept": [
+      "River"
+    ],
+    "reject": [
+      "Racing",
+      "Independiente"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico",
+    "checked": true
+  },
+  {
+    "id": "ar-050",
+    "text": "What is the Boca Juniors against River Plate derby called?",
+    "answer": "Superclásico",
+    "accept": [
+      "Superclasico",
+      "El Superclásico"
+    ],
+    "reject": [
+      "Clásico"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico",
+    "checked": true
+  },
+  {
+    "id": "ar-051",
+    "text": "Which striker was called Batigol?",
+    "answer": "Batistuta",
+    "accept": [
+      "Gabriel Batistuta"
+    ],
+    "reject": [
+      "Crespo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+    "checked": true
+  },
+  {
+    "id": "ar-052",
+    "text": "Which 1978 striker was top scorer and the final's hero?",
+    "answer": "Kempes",
+    "accept": [
+      "Mario Kempes"
+    ],
+    "reject": [
+      "Luque"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kempes",
+    "checked": true
+  },
+  {
+    "id": "ar-053",
+    "text": "Which country did Maradona beat with the Goal of the Century?",
+    "answer": "England",
+    "accept": [
+      "The English"
+    ],
+    "reject": [
+      "Belgium"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goal_of_the_century",
+    "checked": true
+  },
+  {
+    "id": "ar-054",
+    "text": "Which Italian club worships Maradona?",
+    "answer": "Napoli",
+    "accept": [
+      "Naples",
+      "SSC Napoli"
+    ],
+    "reject": [
+      "Juventus"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Diego_Maradona",
+    "checked": true
+  },
+  {
+    "id": "ar-055",
+    "text": "Which national sport on horseback is named after a duck?",
+    "answer": "Pato",
+    "accept": [
+      "El pato"
+    ],
+    "reject": [
+      "Polo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pato",
+    "checked": true
+  },
+  {
+    "id": "ar-056",
+    "text": "Which horseback mallet sport does Argentina dominate?",
+    "answer": "Polo",
+    "accept": [],
+    "reject": [
+      "Pato"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Polo",
+    "checked": true
+  },
+  {
+    "id": "ar-057",
+    "text": "What is the rugby team nicknamed?",
+    "answer": "Pumas",
+    "accept": [
+      "Los Pumas",
+      "The Pumas"
+    ],
+    "reject": [
+      "Leonas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Argentina_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "ar-058",
+    "text": "What is the women's hockey team nicknamed?",
+    "answer": "Leonas",
+    "accept": [
+      "Las Leonas",
+      "Lionesses"
+    ],
+    "reject": [
+      "Pumas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Argentina_women's_national_field_hockey_team",
+    "checked": true
+  },
+  {
+    "id": "ar-059",
+    "text": "Which hockey player is called the Maradona of her sport?",
+    "answer": "Luciana Aymar",
+    "accept": [
+      "Aymar",
+      "Lucha"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luciana_Aymar",
+    "checked": true
+  },
+  {
+    "id": "ar-060",
+    "text": "Which basketball star won four NBA titles with San Antonio?",
+    "answer": "Ginóbili",
+    "accept": [
+      "Ginobili",
+      "Manu Ginóbili",
+      "Manu Ginobili",
+      "Manu"
+    ],
+    "reject": [
+      "Scola"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manu_Gin%C3%B3bili",
+    "checked": true
+  },
+  {
+    "id": "ar-061",
+    "text": "In which year did the basketball team win Olympic gold?",
+    "answer": "2004",
+    "accept": [],
+    "reject": [
+      "2008"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Argentina_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "ar-062",
+    "text": "Which tennis player won the 2009 US Open?",
+    "answer": "Del Potro",
+    "accept": [
+      "Juan Martín del Potro",
+      "Juan Martin del Potro",
+      "Delpo"
+    ],
+    "reject": [
+      "Nalbandian"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Mart%C3%ADn_del_Potro",
+    "checked": true
+  },
+  {
+    "id": "ar-063",
+    "text": "Which tennis great won four majors in the 1970s?",
+    "answer": "Vilas",
+    "accept": [
+      "Guillermo Vilas"
+    ],
+    "reject": [
+      "Sabatini"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guillermo_Vilas",
+    "checked": true
+  },
+  {
+    "id": "ar-064",
+    "text": "Which tennis star won the 1990 US Open?",
+    "answer": "Sabatini",
+    "accept": [
+      "Gabriela Sabatini",
+      "Gaby Sabatini"
+    ],
+    "reject": [
+      "Dulko"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gabriela_Sabatini",
+    "checked": true
+  },
+  {
+    "id": "ar-065",
+    "text": "Who won five F1 titles in the 1950s?",
+    "answer": "Fangio",
+    "accept": [
+      "Juan Manuel Fangio"
+    ],
+    "reject": [
+      "Reutemann"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio",
+    "checked": true
+  },
+  {
+    "id": "ar-066",
+    "text": "Which boxer won the middleweight title and knocked out Benvenuti?",
+    "answer": "Monzón",
+    "accept": [
+      "Monzon",
+      "Carlos Monzón",
+      "Carlos Monzon"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Monz%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "ar-067",
+    "text": "Which weekend barbecue is sacred?",
+    "answer": "Asado",
+    "accept": [
+      "El asado",
+      "Parrilla"
+    ],
+    "reject": [
+      "Churrasco"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asado",
+    "checked": true
+  },
+  {
+    "id": "ar-068",
+    "text": "Which green herb sauce goes on steak?",
+    "answer": "Chimichurri",
+    "accept": [],
+    "reject": [
+      "Salsa criolla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chimichurri",
+    "checked": true
+  },
+  {
+    "id": "ar-069",
+    "text": "Which bitter tea is shared through one metal straw?",
+    "answer": "Mate",
+    "accept": [
+      "Yerba mate",
+      "Maté"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "checked": true
+  },
+  {
+    "id": "ar-070",
+    "text": "What is the metal straw for drinking mate called?",
+    "answer": "Bombilla",
+    "accept": [],
+    "reject": [
+      "Gourd"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "checked": true
+  },
+  {
+    "id": "ar-071",
+    "text": "Which caramel spread is put on everything?",
+    "answer": "Dulce de leche",
+    "accept": [
+      "Manjar"
+    ],
+    "reject": [
+      "Nutella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dulce_de_leche",
+    "checked": true
+  },
+  {
+    "id": "ar-072",
+    "text": "Which sandwich biscuit is filled with dulce de leche?",
+    "answer": "Alfajor",
+    "accept": [
+      "Alfajores"
+    ],
+    "reject": [
+      "Medialuna"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alfajor",
+    "checked": true
+  },
+  {
+    "id": "ar-073",
+    "text": "Which stuffed pastries are baked or fried?",
+    "answer": "Empanadas",
+    "accept": [
+      "Empanada"
+    ],
+    "reject": [
+      "Arepas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Empanada",
+    "checked": true
+  },
+  {
+    "id": "ar-074",
+    "text": "Which red grape made its home here?",
+    "answer": "Malbec",
+    "accept": [],
+    "reject": [
+      "Merlot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malbec",
+    "checked": true
+  },
+  {
+    "id": "ar-075",
+    "text": "Which breaded cutlet is loved with chips?",
+    "answer": "Milanesa",
+    "accept": [
+      "Milanesas"
+    ],
+    "reject": [
+      "Schnitzel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Milanesa",
+    "checked": true
+  },
+  {
+    "id": "ar-076",
+    "text": "Which milanesa is topped with ham, cheese and tomato sauce?",
+    "answer": "Napolitana",
+    "accept": [
+      "A la napolitana",
+      "Milanesa napolitana"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milanesa",
+    "checked": true
+  },
+  {
+    "id": "ar-077",
+    "text": "Which chorizo sandwich is sold outside stadiums?",
+    "answer": "Choripán",
+    "accept": [
+      "Choripan",
+      "Chori"
+    ],
+    "reject": [
+      "Bondiola"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chorip%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "ar-078",
+    "text": "Which blood sausage is grilled too?",
+    "answer": "Morcilla",
+    "accept": [],
+    "reject": [
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Blood_sausage",
+    "checked": true
+  },
+  {
+    "id": "ar-079",
+    "text": "Which crispy glands are a grill delicacy?",
+    "answer": "Sweetbreads",
+    "accept": [
+      "Mollejas",
+      "Sweetbread",
+      "Molleja"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sweetbread",
+    "checked": true
+  },
+  {
+    "id": "ar-080",
+    "text": "Which grilled cheese starts the barbecue?",
+    "answer": "Provoleta",
+    "accept": [
+      "Provolone"
+    ],
+    "reject": [
+      "Mozzarella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Provoleta",
+    "checked": true
+  },
+  {
+    "id": "ar-081",
+    "text": "Which hearty corn stew is eaten on 25 May?",
+    "answer": "Locro",
+    "accept": [],
+    "reject": [
+      "Puchero"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Locro",
+    "checked": true
+  },
+  {
+    "id": "ar-082",
+    "text": "Which sweet croissants go with coffee?",
+    "answer": "Medialunas",
+    "accept": [
+      "Medialuna",
+      "Facturas"
+    ],
+    "reject": [
+      "Alfajores"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Croissant",
+    "checked": true
+  },
+  {
+    "id": "ar-083",
+    "text": "Which potato dumplings are eaten on the 29th?",
+    "answer": "Gnocchi",
+    "accept": [
+      "Ñoquis",
+      "Noquis",
+      "Ñoqui"
+    ],
+    "reject": [
+      "Ravioli"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gnocchi",
+    "checked": true
+  },
+  {
+    "id": "ar-084",
+    "text": "Which herbal liqueur is mixed with cola?",
+    "answer": "Fernet",
+    "accept": [
+      "Fernet Branca",
+      "Fernet-Branca"
+    ],
+    "reject": [
+      "Campari"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fernet",
+    "checked": true
+  },
+  {
+    "id": "ar-085",
+    "text": "Which chickpea flatbread is laid on pizza?",
+    "answer": "Fainá",
+    "accept": [
+      "Faina",
+      "Farinata"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Farinata",
+    "checked": true
+  },
+  {
+    "id": "ar-086",
+    "text": "Which thick Buenos Aires pizza is covered in cheese and onions?",
+    "answer": "Fugazzeta",
+    "accept": [
+      "Fugazza",
+      "Fugazetta"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fugazza",
+    "checked": true
+  },
+  {
+    "id": "ar-087",
+    "text": "Which white wine grape smells of flowers in Salta?",
+    "answer": "Torrontés",
+    "accept": [
+      "Torrontes"
+    ],
+    "reject": [
+      "Chardonnay"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Torront%C3%A9s",
+    "checked": true
+  },
+  {
+    "id": "ar-088",
+    "text": "Which stuffed flank steak's name means \"kill hunger\"?",
+    "answer": "Matambre",
+    "accept": [
+      "Matambre arrollado"
+    ],
+    "reject": [
+      "Vacío"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Matambre",
+    "checked": true
+  },
+  {
+    "id": "ar-089",
+    "text": "Which passionate dance was born in the port?",
+    "answer": "Tango",
+    "accept": [],
+    "reject": [
+      "Milonga",
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tango",
+    "checked": true
+  },
+  {
+    "id": "ar-090",
+    "text": "Which singer is the legend of tango, killed in a 1935 crash?",
+    "answer": "Gardel",
+    "accept": [
+      "Carlos Gardel"
+    ],
+    "reject": [
+      "Piazzolla"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Gardel",
+    "checked": true
+  },
+  {
+    "id": "ar-091",
+    "text": "Which composer created \"Libertango\"?",
+    "answer": "Piazzolla",
+    "accept": [
+      "Astor Piazzolla"
+    ],
+    "reject": [
+      "Gardel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Astor_Piazzolla",
+    "checked": true
+  },
+  {
+    "id": "ar-092",
+    "text": "Which squeezebox gives tango its sound?",
+    "answer": "Bandoneon",
+    "accept": [
+      "Bandoneón"
+    ],
+    "reject": [
+      "Accordion"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bandoneon",
+    "checked": true
+  },
+  {
+    "id": "ar-093",
+    "text": "Which band sang \"De Música Ligera\"?",
+    "answer": "Soda Stereo",
+    "accept": [],
+    "reject": [
+      "Sumo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/De_M%C3%BAsica_Ligera",
+    "checked": true
+  },
+  {
+    "id": "ar-094",
+    "text": "Who was Soda Stereo's singer?",
+    "answer": "Cerati",
+    "accept": [
+      "Gustavo Cerati"
+    ],
+    "reject": [
+      "Charly García"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gustavo_Cerati",
+    "checked": true
+  },
+  {
+    "id": "ar-095",
+    "text": "Which rock genius with a two-coloured moustache led Sui Generis?",
+    "answer": "Charly García",
+    "accept": [
+      "Charly Garcia",
+      "Charly",
+      "García"
+    ],
+    "reject": [
+      "Spinetta"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charly_Garc%C3%ADa",
+    "checked": true
+  },
+  {
+    "id": "ar-096",
+    "text": "Which folk singer was the Voice of Latin America?",
+    "answer": "Mercedes Sosa",
+    "accept": [
+      "Sosa",
+      "La Negra"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mercedes_Sosa",
+    "checked": true
+  },
+  {
+    "id": "ar-097",
+    "text": "Which comic girl hates soup?",
+    "answer": "Mafalda",
+    "accept": [],
+    "reject": [
+      "Susanita"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mafalda",
+    "checked": true
+  },
+  {
+    "id": "ar-098",
+    "text": "Who drew Mafalda?",
+    "answer": "Quino",
+    "accept": [
+      "Joaquín Salvador Lavado"
+    ],
+    "reject": [
+      "Fontanarrosa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mafalda",
+    "checked": true
+  },
+  {
+    "id": "ar-099",
+    "text": "Which blind writer penned \"Ficciones\"?",
+    "answer": "Borges",
+    "accept": [
+      "Jorge Luis Borges"
+    ],
+    "reject": [
+      "Cortázar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges",
+    "checked": true
+  },
+  {
+    "id": "ar-100",
+    "text": "Which author wrote \"Hopscotch\"?",
+    "answer": "Cortázar",
+    "accept": [
+      "Cortazar",
+      "Julio Cortázar",
+      "Julio Cortazar"
+    ],
+    "reject": [
+      "Borges",
+      "Sabato"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Julio_Cort%C3%A1zar",
+    "checked": true
+  },
+  {
+    "id": "ar-101",
+    "text": "Which epic poem tells of a gaucho?",
+    "answer": "Martín Fierro",
+    "accept": [
+      "Martin Fierro",
+      "El gaucho Martín Fierro"
+    ],
+    "reject": [
+      "Don Segundo Sombra"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Fierro",
+    "checked": true
+  },
+  {
+    "id": "ar-102",
+    "text": "Which 2009 thriller won an Oscar?",
+    "answer": "The Secret",
+    "accept": [
+      "The Secret in Their Eyes",
+      "El secreto de sus ojos",
+      "Secret in Their Eyes"
+    ],
+    "reject": [
+      "Nine Queens"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes",
+    "checked": true
+  },
+  {
+    "id": "ar-103",
+    "text": "Which actor stars in \"Nine Queens\" and \"Wild Tales\"?",
+    "answer": "Ricardo Darín",
+    "accept": [
+      "Ricardo Darin",
+      "Darín",
+      "Darin"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ricardo_Dar%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "ar-104",
+    "text": "Which cowboy of the pampas is a national icon?",
+    "answer": "Gaucho",
+    "accept": [
+      "Gauchos"
+    ],
+    "reject": [
+      "Vaquero"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gaucho",
+    "checked": true
+  },
+  {
+    "id": "ar-105",
+    "text": "Which producer made a hit session with Shakira?",
+    "answer": "Bizarrap",
+    "accept": [
+      "Biza"
+    ],
+    "reject": [
+      "Duki"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bizarrap",
+    "checked": true
+  },
+  {
+    "id": "ar-106",
+    "text": "Which musical tells Eva Perón's story?",
+    "answer": "Evita",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Evita_(musical)",
+    "checked": true
+  },
+  {
+    "id": "ar-107",
+    "text": "Which pope came from Buenos Aires?",
+    "answer": "Francis",
+    "accept": [
+      "Pope Francis",
+      "Bergoglio",
+      "Jorge Bergoglio",
+      "Francisco"
+    ],
+    "reject": [
+      "Benedict"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pope_Francis",
+    "checked": true
+  },
+  {
+    "id": "ar-108",
+    "text": "Which revolutionary doctor was born in Rosario?",
+    "answer": "Che Guevara",
+    "accept": [
+      "Che",
+      "Guevara",
+      "Ernesto Guevara",
+      "Ernesto Che Guevara"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Che_Guevara",
+    "checked": true
+  },
+  {
+    "id": "ar-109",
+    "text": "Which surgeon developed the heart bypass?",
+    "answer": "Favaloro",
+    "accept": [
+      "René Favaloro",
+      "Rene Favaloro"
+    ],
+    "reject": [
+      "Houssay"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Favaloro",
+    "checked": true
+  },
+  {
+    "id": "ar-110",
+    "text": "Which queen of the Netherlands is Argentine?",
+    "answer": "Máxima",
+    "accept": [
+      "Maxima",
+      "Queen Máxima",
+      "Queen Maxima"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Queen_M%C3%A1xima_of_the_Netherlands",
+    "checked": true
+  },
+  {
+    "id": "ar-111",
+    "text": "Which scientist won the 1947 Nobel Prize in medicine?",
+    "answer": "Houssay",
+    "accept": [
+      "Bernardo Houssay"
+    ],
+    "reject": [
+      "Leloir",
+      "Milstein"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bernardo_Houssay",
+    "checked": true
+  },
+  {
+    "id": "ar-112",
+    "text": "Which biochemist won a Nobel for monoclonal antibodies?",
+    "answer": "Milstein",
+    "accept": [
+      "César Milstein",
+      "Cesar Milstein"
+    ],
+    "reject": [
+      "Leloir"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C%C3%A9sar_Milstein",
+    "checked": true
+  },
+  {
+    "id": "ar-113",
+    "text": "What did policeman Juan Vucetich use to catch criminals?",
+    "answer": "Fingerprints",
+    "accept": [
+      "Fingerprinting",
+      "Fingerprint",
+      "Dactyloscopy"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juan_Vucetich",
+    "checked": true
+  },
+  {
+    "id": "ar-114",
+    "text": "What currency do people use?",
+    "answer": "Peso",
+    "accept": [
+      "Argentine peso",
+      "Pesos",
+      "ARS"
+    ],
+    "reject": [
+      "Real",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Argentine_peso",
+    "checked": true
+  },
+  {
+    "id": "ar-115",
+    "text": "What has a face on the flag?",
+    "answer": "The sun",
+    "accept": [
+      "Sun",
+      "Sun of May",
+      "The Sun of May"
+    ],
+    "reject": [
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Argentina",
+    "checked": true
+  },
+  {
+    "id": "ar-116",
+    "text": "Which two colours are on the flag: white and ...?",
+    "answer": "Light blue",
+    "accept": [
+      "Sky blue",
+      "Blue",
+      "Celeste"
+    ],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Argentina",
+    "checked": true
+  },
+  {
+    "id": "ar-117",
+    "text": "What do Argentines call buses?",
+    "answer": "Colectivo",
+    "accept": [
+      "Colectivos",
+      "Bondi",
+      "El bondi"
+    ],
+    "reject": [
+      "Guagua"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colectivo",
+    "checked": true
+  },
+  {
+    "id": "ar-118",
+    "text": "Which little word means \"hey\" or \"mate\"?",
+    "answer": "Che",
+    "accept": [],
+    "reject": [
+      "Boludo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Che_(interjection)",
+    "checked": true
+  },
+  {
+    "id": "ar-119",
+    "text": "What word do locals use for \"you\" instead of \"tú\"?",
+    "answer": "Vos",
+    "accept": [],
+    "reject": [
+      "Usted"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Voseo",
+    "checked": true
+  },
+  {
+    "id": "ar-120",
+    "text": "What is Buenos Aires street slang called?",
+    "answer": "Lunfardo",
+    "accept": [],
+    "reject": [
+      "Voseo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lunfardo",
+    "checked": true
+  },
+  {
+    "id": "ar-121",
+    "text": "What are people from the capital called?",
+    "answer": "Porteños",
+    "accept": [
+      "Porteño",
+      "Portenos",
+      "Porteno"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Porte%C3%B1o",
+    "checked": true
+  },
+  {
+    "id": "ar-122",
+    "text": "What is a tango dance event called?",
+    "answer": "Milonga",
+    "accept": [],
+    "reject": [
+      "Peña"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milonga_(dance_event)",
+    "checked": true
+  },
+  {
+    "id": "ar-123",
+    "text": "Which flower is the national flower?",
+    "answer": "Ceibo",
+    "accept": [
+      "Seibo",
+      "Erythrina crista-galli",
+      "Cockspur coral"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Erythrina_crista-galli",
+    "checked": true
+  },
+  {
+    "id": "ar-124",
+    "text": "Which bird builds mud ovens and is the national bird?",
+    "answer": "Hornero",
+    "accept": [
+      "Rufous hornero",
+      "Ovenbird"
+    ],
+    "reject": [
+      "Condor"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rufous_hornero",
+    "checked": true
+  }
+]

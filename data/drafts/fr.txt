@@ -1,0 +1,130 @@
+Which prison was stormed on 14 July 1789?|Bastille|The Bastille;La Bastille||hi e|Storming of the Bastille|1789
+Which emperor lost at Waterloo?|Napoleon|Napoleon Bonaparte;Bonaparte;Napoléon|Louis XIV|hi e|Napoleon|Waterloo
+Which king was called the Sun King?|Louis XIV|Louis 14|Louis XVI|hi e|Louis XIV|Sun King
+Which queen is wrongly quoted saying "Let them eat cake"?|Antoinette|Marie Antoinette;Marie-Antoinette||hi e|Marie Antoinette|cake
+Which peasant girl led armies against the English?|Joan of Arc|Jeanne d'Arc;Joan||hi e|Joan of Arc|English
+Which general led Free France from London?|De Gaulle|Charles de Gaulle|Pétain|hi e|Charles de Gaulle|Free France
+Which Gaulish chief fought Julius Caesar?|Vercingetorix||Asterix|hi m|Vercingetorix|Caesar
+Who was crowned emperor on Christmas Day 800?|Charlemagne|Charles the Great|Clovis|hi m|Charlemagne|800
+Which lawyer led the Reign of Terror?|Robespierre|Maximilien Robespierre|Danton;Marat|hi h|Maximilien Robespierre|Terror
+Which cardinal ran the country for Louis XIII?|Richelieu|Cardinal Richelieu|Mazarin|hi m|Cardinal Richelieu|Louis XIII
+Which Frankish king was baptised at Reims?|Clovis|Clovis I|Charlemagne|hi h|Clovis I|bapti
+Which captain's false conviction split the nation in the 1890s?|Dreyfus|Alfred Dreyfus||hi h|Dreyfus affair|Dreyfus
+Which month of 1968 is famous for student protests?|May|Mai||hi m|May 68|1968
+Which Resistance leader was betrayed at Caluire?|Jean Moulin|Moulin||hi h|Jean Moulin|Caluire
+What is the capital of France?|Paris||Lyon|pl e|Paris|capital
+Which iron tower was built in 1889?|Eiffel Tower|Eiffel;The Eiffel Tower;Tour Eiffel||pl e|Eiffel Tower|1889
+Which museum has a glass pyramid?|Louvre|The Louvre;Le Louvre|Orsay|pl e|Louvre|pyramid
+Which river flows through Paris?|Seine|The Seine;La Seine|Loire;Rhône|pl e|Seine|Paris
+Which cathedral burned in 2019?|Notre-Dame|Notre Dame;Notre-Dame de Paris|Sacré-Cœur|pl e|Notre-Dame de Paris|2019
+Which palace has the Hall of Mirrors?|Versailles|Palace of Versailles|Fontainebleau|pl e|Palace of Versailles|Hall of Mirrors
+Which port is the second largest city?|Marseille|Marseilles|Lyon|pl e|Marseille|second
+Which tidal island has an abbey on top?|Mont St-Michel|Mont-Saint-Michel;Mont Saint Michel;Mont St Michel||pl e|Mont-Saint-Michel|abbey~tidal
+Which mountain is the highest in the Alps?|Mont Blanc|||pl e|Mont Blanc|highest
+Which city is known for silk, bouchons and two rivers?|Lyon|Lyons|Dijon|pl m|Lyon|silk
+Which Riviera city has the Promenade des Anglais?|Nice||Cannes|pl e|Nice|Promenade des Anglais
+Which city holds the film festival with the Palme d'Or?|Cannes||Nice|pl e|Cannes Film Festival|Palme d'Or
+Which city hosts the European Parliament?|Strasbourg||Lille|pl m|Strasbourg|European Parliament
+Which southwestern city is the wine capital?|Bordeaux||Toulouse|pl e|Bordeaux|wine
+Which pink city builds Airbus planes?|Toulouse||Bordeaux|pl m|Toulouse|Airbus
+What is the longest river?|Loire|The Loire;La Loire|Seine;Rhône|pl m|Loire|longest
+Which mountains separate France from Spain?|Pyrenees|The Pyrenees;Pyrénées|Alps|pl e|Pyrenees|Spain
+Which island is Napoleon's birthplace?|Corsica|Corse|Elba;Saint Helena|pl m|Corsica|Napoleon
+Which arch stands at the top of the Champs-Élysées?|Arc de Triomphe|Triomphe||pl e|Arc de Triomphe|Champs
+Which white basilica crowns Montmartre?|Sacré-Cœur|Sacre Coeur;Sacré Coeur;Sacre-Coeur|Notre-Dame|pl m|Sacré-Cœur, Paris|Montmartre
+Which museum is in an old railway station?|Orsay|Musée d'Orsay;Musee d'Orsay|Louvre;Pompidou|pl m|Musée d'Orsay|station
+Which cave in Dordogne has famous prehistoric paintings?|Lascaux|Lascaux caves;Lascaux cave|Chauvet|pl m|Lascaux|painting
+Which Roman aqueduct crosses the Gardon?|Pont du Gard|||pl m|Pont du Gard|Gardon
+In which village did Monet paint his water lilies?|Giverny||Honfleur|pl m|Giverny|Monet
+Which walled medieval city is in Aude?|Carcassonne||Avignon|pl h|Carcassonne|(walled|fortified|medieval)
+Which city has a papal palace and half a bridge?|Avignon||Arles|pl m|Avignon|(papal|Papal|pope)
+Which tall viaduct crosses the Tarn?|Millau|Millau Viaduct||pl h|Millau Viaduct|Tarn
+Which château in the Loire has a double spiral staircase?|Chambord|Château de Chambord|Chenonceau|pl h|Château de Chambord|staircase
+Which Celtic region is famous for its pancakes?|Brittany|Bretagne|Normandy|pl m|Brittany|Celtic
+Which overseas island in the Indian Ocean has a very active volcano?|Réunion|Reunion;La Réunion|Mayotte;Mauritius|pl m|Réunion|volcano
+What shape gives mainland France its nickname?|Hexagon|A hexagon;L'Hexagone;Hexagone;The Hexagon||pl h|Metropolitan France|[Hh]exagon
+Which city hosts a famous 24-hour car race?|Le Mans||Reims|pl e|24 Hours of Le Mans|Le Mans
+Which sand dune near Arcachon is the tallest in Europe?|Pilat|Dune du Pilat;Dune of Pilat;Pyla||pl h|Dune of Pilat|tallest
+How many World Cups has the men's football team won?|2|Two|1;3|sp e|France national football team|two (FIFA )?World Cup
+Who scored twice with his head in the 1998 final?|Zidane|Zinedine Zidane;Zizou|Henry;Deschamps|sp e|Zinedine Zidane|1998
+Who scored a hat-trick in the 2022 final?|Mbappé|Mbappe;Kylian Mbappé;Kylian Mbappe|Giroud|sp e|Kylian Mbappé|hat-trick
+Which Arsenal striker is among France's top scorers ever?|Henry|Thierry Henry|Trezeguet|sp e|Thierry Henry|Arsenal
+What is the football team nicknamed?|Les Bleus|The Blues;Bleus;Blues||sp e|France national football team|Bleus
+Which player won three Ballons d'Or in the 1980s?|Platini|Michel Platini|Papin|sp m|Michel Platini|Ballon d'Or
+Who scored 13 goals at the 1958 World Cup?|Just Fontaine|Fontaine|Kopa|sp h|Just Fontaine|1958
+What is the world's most famous bike race?|Tour de France|Tour;Le Tour|Giro|sp e|Tour de France|Paris
+What colour jersey does the Tour de France leader wear?|Yellow|Maillot jaune||sp e|Tour de France|yellow
+Which cyclist nicknamed the Badger won five Tours?|Hinault|Bernard Hinault|Anquetil;Fignon|sp h|Bernard Hinault|Badger
+Which swimmer won four individual golds at Paris 2024?|Marchand|Léon Marchand;Leon Marchand|Manaudou|sp e|Léon Marchand|2024
+Which giant judoka lit the Paris 2024 flame and won gold?|Teddy Riner|Riner||sp e|Teddy Riner|2024
+Which handball star was named world's best three times?|Karabatic|Nikola Karabatic|Omeyer|sp h|Nikola Karabatić|[Hh]andball
+Which basketball giant went first in the 2023 NBA draft?|Wembanyama|Victor Wembanyama;Wemby|Parker|sp e|Victor Wembanyama|2023
+Which point guard won four NBA titles with San Antonio?|Tony Parker|Parker|Diaw|sp m|Tony Parker|San Antonio
+Which tennis tournament is played on Paris clay?|Roland Garros|French Open;Roland-Garros||sp e|French Open|clay
+Who was the last Frenchman to win Roland Garros, in 1983?|Noah|Yannick Noah|Leconte|sp m|Yannick Noah|1983
+Which scrum-half stars for Toulouse and won sevens gold?|Dupont|Antoine Dupont|Ntamack|sp m|Antoine Dupont|sevens
+Which F1 champion was called the Professor?|Prost|Alain Prost|Senna|sp m|Alain Prost|Professor
+Which rally driver won nine world titles in a row?|Loeb|Sébastien Loeb;Sebastien Loeb|Ogier|sp m|Sébastien Loeb|nine
+Which southern ball game is played with metal boules?|Pétanque|Petanque;Boules|Croquet|sp e|Pétanque|boules
+Which baron revived the Olympic Games?|Coubertin|Pierre de Coubertin;De Coubertin||sp m|Pierre de Coubertin|Olympic
+What long loaf is bought daily?|Baguette||Brioche|fo e|Baguette|loaf~long
+Which buttery crescent is eaten at breakfast?|Croissant||Brioche|fo e|Croissant|crescent
+Which thin pancake is filled with sugar or Nutella?|Crêpe|Crepe;Crêpes;Crepes|Galette|fo e|Crêpe|thin
+Which garlic-butter molluscs are a starter?|Snails|Escargots;Escargot;Snail|Mussels|fo e|Escargot|snail
+Which cheese is a soft white round from Normandy?|Camembert||Brie;Roquefort|fo e|Camembert|Normandy
+Which blue sheep's cheese ages in caves?|Roquefort||Camembert|fo e|Roquefort|cave
+Which sparkling wine comes from around Reims?|Champagne||Crémant;Prosecco|fo e|Champagne|Reims
+Which layered vegetable stew comes from Nice?|Ratatouille||Tian|fo e|Ratatouille|Nice
+Which fish stew comes from Marseille?|Bouillabaisse||Bisque|fo m|Bouillabaisse|Marseille
+Which bean and duck casserole comes from Castelnaudary?|Cassoulet||Pot-au-feu|fo h|Cassoulet|bean
+Which bacon and egg tart comes from Lorraine?|Quiche|Quiche Lorraine|Tarte flambée|fo e|Quiche|Lorraine
+Which cabbage and sausage dish is Alsace's pride?|Choucroute|Sauerkraut;Choucroute garnie|Cassoulet|fo m|Choucroute garnie|Alsa
+Which beef stew is cooked in red wine?|Bourguignon|Boeuf bourguignon;Beef bourguignon;Bœuf bourguignon|Pot-au-feu|fo m|Beef bourguignon|wine
+Which upside-down apple tart is named after two sisters?|Tarte Tatin|Tatin|Apple pie|fo m|Tarte Tatin|sister
+Which dessert has burnt sugar you crack with a spoon?|Crème brûlée|Creme brulee|Crème caramel|fo e|Crème brûlée|(burnt|caramel)
+Which colourful almond shells sandwich a filling?|Macarons|Macaron;Macaroons|Meringue|fo e|Macaron|almond
+Which finger-shaped choux pastry has chocolate icing?|Éclair|Eclair;Eclairs|Profiterole|fo m|Éclair|choux
+Which shell-shaped sponge cake did Proust remember?|Madeleine|Madeleines|Financier|fo m|Madeleine (cake)|shell
+Which aniseed drink turns cloudy with water?|Pastis|Ricard;Pernod|Absinthe|fo m|Pastis|(anise|cloud)
+Which melted cheese is scraped over potatoes?|Raclette||Fondue|fo m|Raclette|potato
+Which potato gratin comes from the Alps?|Dauphinois|Gratin dauphinois|Tartiflette|fo h|Gratin dauphinois|potato
+Which ham and cheese toastie gains an egg as "madame"?|Croque-monsieur|Croque monsieur;Croque;Croque madame||fo m|Croque monsieur|madame
+Which mustard capital is in Burgundy?|Dijon||Beaune|fo e|Dijon|mustard
+Which Norman apple brandy is protected by name?|Calvados|Calva|Cognac|fo h|Calvados (brandy)|apple
+Which caramelised butter cake is a Breton speciality?|Kouign-amann|Kouign amann|Far breton|fo h|Kouign-amann|Bret
+Which singer sang "La Vie en rose"?|Édith Piaf|Edith Piaf;Piaf|Barbara|cu e|Édith Piaf|La Vie en rose
+Which little Gaul drinks magic potion?|Asterix|Astérix|Obelix|cu e|Asterix|potion
+Which painter led Impressionism with "Water Lilies"?|Monet|Claude Monet|Manet;Renoir|cu e|Claude Monet|Water Lilies
+Who sculpted "The Thinker"?|Rodin|Auguste Rodin|Claudel|cu m|Auguste Rodin|Thinker
+Who wrote "Les Misérables"?|Victor Hugo|Hugo|Zola;Dumas|cu e|Victor Hugo|Misérables
+Who wrote "The Three Musketeers"?|Dumas|Alexandre Dumas|Hugo|cu m|Alexandre Dumas|Musketeers
+Who wrote "Around the World in Eighty Days"?|Jules Verne|Verne|Dumas|cu m|Jules Verne|Eighty Days
+Which small prince did Saint-Exupéry create?|Little Prince|The Little Prince;Le Petit Prince||cu e|The Little Prince|Saint-Exup
+Who wrote "The Stranger" and won the 1957 Nobel?|Camus|Albert Camus|Sartre|cu m|Albert Camus|1957
+Which playwright wrote "Tartuffe"?|Molière|Moliere|Racine|cu h|Molière|Tartuffe
+Which robot-helmeted duo made "One More Time"?|Daft Punk||Justice|cu e|Daft Punk|One More Time
+Which DJ made "Titanium" with Sia?|David Guetta|Guetta|Bob Sinclar|cu m|David Guetta|Titanium
+Which waitress brightens Montmartre in a 2001 film?|Amélie|Amelie;Amélie Poulain||cu m|Amélie|Montmartre
+Which 2011 comedy about friendship starred Omar Sy?|Intouchables|The Intouchables;Untouchable;Les Intouchables||cu m|The Intouchables|Omar Sy
+Which gentleman thief does Omar Sy's Netflix hero admire?|Arsène Lupin|Arsene Lupin;Lupin|Fantômas|cu m|Lupin (French TV series)|Arsène Lupin
+Which rock star was mourned by huge crowds in Paris in 2017?|Hallyday|Johnny Hallyday;Johnny|Goldman|cu m|Johnny Hallyday|2017
+Which singer provoked with "Je t'aime... moi non plus"?|Gainsbourg|Serge Gainsbourg|Aznavour|cu h|Serge Gainsbourg|moi non plus
+Which brothers showed the first paid films in 1895?|Lumière|Lumiere;The Lumière brothers;Lumière brothers|Pathé|cu m|Auguste and Louis Lumière|1895
+Which scientist won Nobels in physics and chemistry?|Marie Curie|Curie|Irène Curie|pe e|Marie Curie|Nobel
+Who made the first rabies vaccine?|Pasteur|Louis Pasteur|Calmette|pe m|Louis Pasteur|rabies
+Which designer made the little black dress famous?|Chanel|Coco Chanel;Gabrielle Chanel|Dior|pe e|Coco Chanel|little black dress
+Which designer launched the 1947 New Look?|Dior|Christian Dior|Chanel;Saint Laurent|pe h|Christian Dior|New Look
+Which explorer in a red cap filmed the oceans?|Cousteau|Jacques Cousteau;Jacques-Yves Cousteau||pe m|Jacques Cousteau|(ocean|underwater)
+Which teenage inventor created raised-dot reading?|Braille|Louis Braille||pe m|Louis Braille|blind
+Which feminist wrote "The Second Sex"?|De Beauvoir|Simone de Beauvoir;Beauvoir|Simone Veil|pe m|Simone de Beauvoir|Second Sex
+What is the national anthem?|La Marseillaise|Marseillaise||ev e|La Marseillaise|anthem
+Which three colours are on the flag: blue, white and ...?|Red|Rouge|Green|ev e|Flag of France|red
+Which bird is the national emblem?|Rooster|Cockerel;Cock;Gallic rooster;Coq|Eagle|ev e|Gallic rooster|France
+What is the national motto's last word: Liberty, Equality ...?|Fraternity|Fraternité;Brotherhood||ev e|Liberté, égalité, fraternité|fraternity
+Which woman in a cap symbolises the Republic?|Marianne||Joan of Arc|ev m|Marianne|Republic
+Which day does France celebrate as Bastille Day?|14 July|July 14;14th July;14;July 14th|4 July|ev e|Bastille Day|14 July
+How do people greet with their cheeks?|La bise|Bise;Kiss;Kissing;Cheek kissing;Kisses||ev e|Cheek kissing|(bise|France)
+What is the high-speed train called?|TGV||RER|ev e|TGV|high-speed
+What is the exam at the end of lycée?|Bac|Baccalauréat;Baccalaureate;Le bac|Brevet|ev m|Baccalauréat|(exam|lycée)
+What backwards slang turns "femme" into "meuf"?|Verlan||Argot|ev h|Verlan|meuf
+What flower is given on 1 May?|Lily|Lily of the valley;Muguet|Rose|ev m|Lily of the valley|1 May~May 1~May Day

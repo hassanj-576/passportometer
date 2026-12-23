@@ -1,0 +1,124 @@
+On which date in July is Independence Day?|9|9th;July 9;9 July;The 9th|25|hi e|Argentine Declaration of Independence|July 9~9 July
+Which general crossed the Andes to free Chile?|San Martín|San Martin;José de San Martín;Jose de San Martin|Bolívar;Belgrano|hi e|José de San Martín|Andes
+Who created the national flag?|Belgrano|Manuel Belgrano|San Martín|hi m|Flag of Argentina|Belgrano
+Which first lady was called Evita?|Eva Perón|Eva Peron;Eva;Evita Perón;Eva Duarte;Perón;Peron|Isabel|hi e|Eva Perón|Evita
+Which general was president three times from 1946?|Perón|Peron;Juan Perón;Juan Peron;Juan Domingo Perón|Videla|hi e|Juan Perón|1946
+Which month of 1810 gives its name to the revolution?|May|Mayo|July|hi m|May Revolution|1810
+Which group of women in white headscarves sought missing children?|Mothers|Mothers of the Plaza de Mayo;Madres;Madres de Plaza de Mayo;Mothers of Plaza de Mayo||hi m|Mothers of the Plaza de Mayo|white
+In which year did democracy return with Alfonsín?|1983||1976|hi h|Raúl Alfonsín|1983
+Which strongman of the 1830s made people wear red?|Rosas|Juan Manuel de Rosas;Manuel de Rosas|Urquiza|hi h|Juan Manuel de Rosas|\bred\b
+Which teacher-president championed public schools?|Sarmiento|Domingo Sarmiento;Domingo Faustino Sarmiento|Mitre|hi h|Domingo Faustino Sarmiento|(education|school)
+Which mountain battle did San Martín win in 1817?|Chacabuco||Maipú|hi h|Battle of Chacabuco|1817
+What is the capital of Argentina?|Buenos Aires|CABA|Córdoba|pl e|Buenos Aires|capital
+Which mountain is the highest in the Americas?|Aconcagua||Fitz Roy|pl e|Aconcagua|highest
+Which windswept southern region is shared with Chile?|Patagonia||Pampas|pl e|Patagonia|Chile
+Which waterfalls lie on the border with Brazil?|Iguazú|Iguazu;Iguazu Falls;Iguaçu;Cataratas||pl e|Iguazu Falls|border
+Which glacier near El Calafate breaks off huge ice?|Perito Moreno|Perito Moreno Glacier|Upsala|pl e|Perito Moreno Glacier|Calafate
+Which city calls itself the end of the world?|Ushuaia||Río Gallegos|pl e|Ushuaia|southernmost
+Which grassy plains are cattle country?|Pampas|The Pampas;Pampa|Patagonia|pl e|Pampas|(cattle|grass)
+Which city is the capital of Malbec wine country?|Mendoza||Salta;San Juan|pl e|Mendoza, Argentina|wine
+Which lakeside ski town is famous for chocolate?|Bariloche|San Carlos de Bariloche|Ushuaia|pl m|Bariloche|chocolate
+Which river city is the birthplace of Messi and Che Guevara?|Rosario||Santa Fe|pl m|Rosario, Santa Fe|Guevara
+Which university city is in the central sierras?|Córdoba|Cordoba|Rosario|pl m|Córdoba, Argentina|universit
+Which colourful street is the pride of La Boca?|Caminito||Florida|pl m|Caminito|La Boca
+Which avenue with the Obelisk is among the widest in the world?|9 de Julio|Nueve de Julio;Avenida 9 de Julio;9th of July|Corrientes|pl m|9 de Julio Avenue|wide
+Which presidential palace is painted pink?|Casa Rosada|The Pink House;Pink House;La Casa Rosada|Congress|pl m|Casa Rosada|pink
+Which grand opera house has perfect acoustics?|Teatro Colón|Colón;Colon;Teatro Colon||pl m|Teatro Colón|acoustic
+Which cemetery holds Evita's tomb?|Recoleta|La Recoleta;Recoleta Cemetery|Chacarita|pl m|La Recoleta Cemetery|Eva Perón
+Which antiques-market neighbourhood is home to tango bars?|San Telmo|Santelmo|Palermo|pl m|San Telmo, Buenos Aires|tango
+Which neighbourhood has the parks and trendy bars?|Palermo||Recoleta|pl m|Palermo, Buenos Aires|(park|bar)
+Which wide river separates the capital from Uruguay?|Río de la Plata|Rio de la Plata;River Plate;La Plata;Plata|Paraná|pl m|Río de la Plata|Uruguay
+Which seaside city is packed every January?|Mar del Plata|Mardel|Pinamar|pl m|Mar del Plata|(beach|resort)
+Which jagged peak near El Chaltén is a climber's dream?|Fitz Roy|Mount Fitz Roy;Monte Fitz Roy|Aconcagua|pl m|Fitz Roy|Chaltén
+Which northern province has a train to the clouds?|Salta||Jujuy|pl m|Tren a las Nubes|Salta
+Which peninsula is known for southern right whales?|Valdés|Valdes;Península Valdés;Peninsula Valdes||pl m|Valdes Peninsula|whale
+Which cave in Santa Cruz is covered in ancient handprints?|Las Manos|Cueva de las Manos;Cave of the Hands;Cave of Hands||pl h|Cueva de las Manos|hand
+Which southern archipelago, "Tierra del ...", is split with Chile?|Fuego|Tierra del Fuego|Falklands|pl m|Tierra del Fuego|Chile
+Which coloured hill stands at Purmamarca?|Seven Colours|Seven Colors;Cerro de los Siete Colores;Hill of Seven Colours;Seven Colors Hill||pl h|Cerro de los Siete Colores|Purmamarca
+Which Welsh-speaking settlement province lies in Patagonia?|Chubut||Neuquén|pl h|Welsh settlement in Argentina|Chubut
+Which Chilean-border pass road runs to Santiago under Aconcagua?|Uspallata|Uspallata Pass;Cristo Redentor;Libertadores||pl h|Uspallata Pass|Santiago
+Who captained Argentina to the 2022 World Cup?|Messi|Lionel Messi;Leo Messi;Leo|Di María|sp e|Lionel Messi|captain
+Who scored the Hand of God goal?|Maradona|Diego Maradona;Diego Armando Maradona;Diego;El Diego|Messi|sp e|Diego Maradona|Hand of God
+Which country did Argentina beat in the 2022 final?|France||Croatia;Netherlands|sp e|2022 FIFA World Cup final|France
+In which year did Argentina win its first World Cup, at home?|1978||1986|sp e|1978 FIFA World Cup|Argentina
+Which goalkeeper is called Dibu?|Martínez|Emiliano Martínez;Emiliano Martinez;Martinez;Dibu Martínez;Dibu Martinez|Romero|sp e|Emiliano Martínez|Dibu
+Which coach won the 2022 World Cup?|Scaloni|Lionel Scaloni|Sampaoli|sp e|Lionel Scaloni|2022
+Which winger scored in three winning finals from 2021 to 2022?|Di María|Di Maria;Ángel Di María;Angel Di Maria;Fideo|Messi|sp m|Ángel Di María|scor.{0,120}final
+What is the national team nicknamed?|Albiceleste|La Albiceleste;Scaloneta;La Scaloneta|Seleção|sp e|Argentina national football team|Albiceleste
+Which club plays at La Bombonera?|Boca Juniors|Boca|River Plate|sp e|La Bombonera|Boca
+Which club is Boca's great rival?|River Plate|River|Racing;Independiente|sp e|Superclásico|River Plate
+What is the Boca Juniors against River Plate derby called?|Superclásico|Superclasico;El Superclásico|Clásico|sp m|Superclásico|Boca
+Which striker was called Batigol?|Batistuta|Gabriel Batistuta|Crespo|sp e|Gabriel Batistuta|Batigol
+Which 1978 striker was top scorer and the final's hero?|Kempes|Mario Kempes|Luque|sp m|Mario Kempes|1978
+Which country did Maradona beat with the Goal of the Century?|England|The English|Belgium|sp m|Goal of the century|England
+Which Italian club worships Maradona?|Napoli|Naples;SSC Napoli|Juventus|sp e|Diego Maradona|Napoli
+Which national sport on horseback is named after a duck?|Pato|El pato|Polo|sp m|Pato|horse
+Which horseback mallet sport does Argentina dominate?|Polo||Pato|sp m|Polo|Argentin
+What is the rugby team nicknamed?|Pumas|Los Pumas;The Pumas|Leonas|sp e|Argentina national rugby union team|Pumas
+What is the women's hockey team nicknamed?|Leonas|Las Leonas;Lionesses|Pumas|sp m|Argentina women's national field hockey team|Leonas
+Which hockey player is called the Maradona of her sport?|Luciana Aymar|Aymar;Lucha||sp m|Luciana Aymar|Maradona
+Which basketball star won four NBA titles with San Antonio?|Ginóbili|Ginobili;Manu Ginóbili;Manu Ginobili;Manu|Scola|sp e|Manu Ginóbili|San Antonio
+In which year did the basketball team win Olympic gold?|2004||2008|sp h|Argentina men's national basketball team|2004
+Which tennis player won the 2009 US Open?|Del Potro|Juan Martín del Potro;Juan Martin del Potro;Delpo|Nalbandian|sp m|Juan Martín del Potro|2009
+Which tennis great won four majors in the 1970s?|Vilas|Guillermo Vilas|Sabatini|sp h|Guillermo Vilas|(four|1977)
+Which tennis star won the 1990 US Open?|Sabatini|Gabriela Sabatini;Gaby Sabatini|Dulko|sp m|Gabriela Sabatini|1990
+Who won five F1 titles in the 1950s?|Fangio|Juan Manuel Fangio|Reutemann|sp m|Juan Manuel Fangio|five
+Which boxer won the middleweight title and knocked out Benvenuti?|Monzón|Monzon;Carlos Monzón;Carlos Monzon||sp h|Carlos Monzón|Benvenuti
+Which weekend barbecue is sacred?|Asado|El asado;Parrilla|Churrasco|fo e|Asado|barbecue
+Which green herb sauce goes on steak?|Chimichurri||Salsa criolla|fo e|Chimichurri|sauce
+Which bitter tea is shared through one metal straw?|Mate|Yerba mate;Maté|Coffee|fo e|Mate (drink)|straw
+What is the metal straw for drinking mate called?|Bombilla||Gourd|fo m|Mate (drink)|bombilla
+Which caramel spread is put on everything?|Dulce de leche|Manjar|Nutella|fo e|Dulce de leche|caramel
+Which sandwich biscuit is filled with dulce de leche?|Alfajor|Alfajores|Medialuna|fo e|Alfajor|dulce de leche
+Which stuffed pastries are baked or fried?|Empanadas|Empanada|Arepas|fo e|Empanada|pastry
+Which red grape made its home here?|Malbec||Merlot|fo e|Malbec|Argentin
+Which breaded cutlet is loved with chips?|Milanesa|Milanesas|Schnitzel|fo e|Milanesa|breaded
+Which milanesa is topped with ham, cheese and tomato sauce?|Napolitana|A la napolitana;Milanesa napolitana||fo m|Milanesa|napolitana
+Which chorizo sandwich is sold outside stadiums?|Choripán|Choripan;Chori|Bondiola|fo e|Choripán|chorizo
+Which blood sausage is grilled too?|Morcilla||Chorizo|fo m|Morcilla|blood
+Which crispy glands are a grill delicacy?|Sweetbreads|Mollejas;Sweetbread;Molleja||fo m|Sweetbread|Argentin~asado
+Which grilled cheese starts the barbecue?|Provoleta|Provolone|Mozzarella|fo m|Provoleta|cheese
+Which hearty corn stew is eaten on 25 May?|Locro||Puchero|fo m|Locro|May~corn
+Which sweet croissants go with coffee?|Medialunas|Medialuna;Facturas|Alfajores|fo m|Croissant|[Mm]edialuna
+Which potato dumplings are eaten on the 29th?|Gnocchi|Ñoquis;Noquis;Ñoqui|Ravioli|fo m|Gnocchi|29th~29
+Which herbal liqueur is mixed with cola?|Fernet|Fernet Branca;Fernet-Branca|Campari|fo e|Fernet|[Cc]ola
+Which chickpea flatbread is laid on pizza?|Fainá|Faina;Farinata||fo h|Farinata|fainá
+Which thick Buenos Aires pizza is covered in cheese and onions?|Fugazzeta|Fugazza;Fugazetta||fo m|Fugazza|onion
+Which white wine grape smells of flowers in Salta?|Torrontés|Torrontes|Chardonnay|fo h|Torrontés|Argentin
+Which stuffed flank steak's name means "kill hunger"?|Matambre|Matambre arrollado|Vacío|fo h|Matambre|hunger
+Which passionate dance was born in the port?|Tango||Milonga;Salsa|cu e|Tango|dance
+Which singer is the legend of tango, killed in a 1935 crash?|Gardel|Carlos Gardel|Piazzolla|cu e|Carlos Gardel|1935
+Which composer created "Libertango"?|Piazzolla|Astor Piazzolla|Gardel|cu m|Astor Piazzolla|Libertango~nuevo tango
+Which squeezebox gives tango its sound?|Bandoneon|Bandoneón|Accordion|cu m|Bandoneon|tango
+Which band sang "De Música Ligera"?|Soda Stereo||Sumo|cu e|De Música Ligera|Soda Stereo
+Who was Soda Stereo's singer?|Cerati|Gustavo Cerati|Charly García|cu m|Gustavo Cerati|Soda Stereo
+Which rock genius with a two-coloured moustache led Sui Generis?|Charly García|Charly Garcia;Charly;García|Spinetta|cu m|Charly García|Sui Generis
+Which folk singer was the Voice of Latin America?|Mercedes Sosa|Sosa;La Negra||cu m|Mercedes Sosa|[Vv]oice
+Which comic girl hates soup?|Mafalda||Susanita|cu e|Mafalda|soup
+Who drew Mafalda?|Quino|Joaquín Salvador Lavado|Fontanarrosa|cu m|Mafalda|Quino
+Which blind writer penned "Ficciones"?|Borges|Jorge Luis Borges|Cortázar|cu m|Jorge Luis Borges|Ficciones
+Which author wrote "Hopscotch"?|Cortázar|Cortazar;Julio Cortázar;Julio Cortazar|Borges;Sabato|cu m|Julio Cortázar|Hopscotch
+Which epic poem tells of a gaucho?|Martín Fierro|Martin Fierro;El gaucho Martín Fierro|Don Segundo Sombra|cu m|Martín Fierro|gaucho
+Which 2009 thriller won an Oscar?|The Secret|The Secret in Their Eyes;El secreto de sus ojos;Secret in Their Eyes|Nine Queens|cu m|The Secret in Their Eyes|Academy Award
+Which actor stars in "Nine Queens" and "Wild Tales"?|Ricardo Darín|Ricardo Darin;Darín;Darin||cu m|Ricardo Darín|Nine Queens
+Which cowboy of the pampas is a national icon?|Gaucho|Gauchos|Vaquero|cu e|Gaucho|Argentin
+Which producer made a hit session with Shakira?|Bizarrap|Biza|Duki|cu e|Bizarrap|Shakira
+Which musical tells Eva Perón's story?|Evita|||cu m|Evita (musical)|Eva Perón
+Which pope came from Buenos Aires?|Francis|Pope Francis;Bergoglio;Jorge Bergoglio;Francisco|Benedict|pe e|Pope Francis|Buenos Aires
+Which revolutionary doctor was born in Rosario?|Che Guevara|Che;Guevara;Ernesto Guevara;Ernesto Che Guevara||pe e|Che Guevara|Rosario
+Which surgeon developed the heart bypass?|Favaloro|René Favaloro;Rene Favaloro|Houssay|pe m|René Favaloro|bypass
+Which queen of the Netherlands is Argentine?|Máxima|Maxima;Queen Máxima;Queen Maxima||pe m|Queen Máxima of the Netherlands|Argentin
+Which scientist won the 1947 Nobel Prize in medicine?|Houssay|Bernardo Houssay|Leloir;Milstein|pe h|Bernardo Houssay|1947
+Which biochemist won a Nobel for monoclonal antibodies?|Milstein|César Milstein;Cesar Milstein|Leloir|pe h|César Milstein|monoclonal
+What did policeman Juan Vucetich use to catch criminals?|Fingerprints|Fingerprinting;Fingerprint;Dactyloscopy||pe h|Juan Vucetich|fingerprint
+What currency do people use?|Peso|Argentine peso;Pesos;ARS|Real;Dollar|ev e|Argentine peso|currency
+What has a face on the flag?|The sun|Sun;Sun of May;The Sun of May|Moon|ev e|Flag of Argentina|Sun of May
+Which two colours are on the flag: white and ...?|Light blue|Sky blue;Blue;Celeste|Green|ev e|Flag of Argentina|blue
+What do Argentines call buses?|Colectivo|Colectivos;Bondi;El bondi|Guagua|ev e|Colectivo|(colectivo|bondi)
+Which little word means "hey" or "mate"?|Che||Boludo|ev e|Che (interjection)|(hey|mate|friend)
+What word do locals use for "you" instead of "tú"?|Vos||Usted|ev m|Voseo|Argentin
+What is Buenos Aires street slang called?|Lunfardo||Voseo|ev m|Lunfardo|slang
+What are people from the capital called?|Porteños|Porteño;Portenos;Porteno||ev m|Porteño|Buenos Aires
+What is a tango dance event called?|Milonga||Peña|ev m|Milonga (place)|tango
+Which flower is the national flower?|Ceibo|Seibo;Erythrina crista-galli;Cockspur coral||ev h|Erythrina crista-galli|national (flower|tree)
+Which bird builds mud ovens and is the national bird?|Hornero|Rufous hornero;Ovenbird|Condor|ev h|Rufous hornero|national bird

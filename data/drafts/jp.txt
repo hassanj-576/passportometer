@@ -113,7 +113,7 @@ What currency do people use?|Yen|Japanese yen;JPY|Won;Yuan|ev e|Japanese yen|cur
 What does the flag's red circle stand for?|The sun|Sun;Rising sun|Moon|ev e|Flag of Japan|sun
 What do people call the bullet train?|Shinkansen|||ev e|Shinkansen|bullet
 Which blossom do people picnic under in spring?|Cherry|Sakura;Cherry blossom;Cherry blossoms|Plum|ev e|Hanami|cherry
-What is that flower-viewing custom called?|Hanami||Tsukimi|ev m|Hanami|flower
+What is the custom of viewing cherry blossom called?|Hanami||Tsukimi|ev m|Hanami|flower
 What are hot spring baths called?|Onsen||Sento|ev e|Onsen|hot spring
 What do you call a traditional inn?|Ryokan||Minshuku|ev m|Ryokan|inn
 What is straw floor matting called?|Tatami||Futon|ev m|Tatami|mat

@@ -3,7 +3,7 @@ In which year was Malaysia itself formed?|1963||1957|hi e|Malaysia Day|1963
 Who was the first prime minister?|Tunku|Tunku Abdul Rahman;Abdul Rahman;The Tunku|Mahathir|hi e|Tunku Abdul Rahman|first
 What does "merdeka" mean?|Independence|Freedom;Independent||hi e|Merdeka|independen
 Which 15th-century sultanate controlled the spice strait?|Malacca|Melaka;Malacca Sultanate|Johor|hi m|Malacca Sultanate|15th
-Who founded that strait sultanate?|Parameswara|Iskandar Shah|Hang Tuah|hi m|Parameswara of Malacca|Malacca
+Who founded the Malacca Sultanate?|Parameswara|Iskandar Shah|Hang Tuah|hi m|Parameswara of Malacca|Malacca
 Which Europeans captured Malacca in 1511?|Portuguese|Portugal;The Portuguese|Dutch;British|hi m|Capture of Malacca (1511)|Portug
 Which legendary warrior served the sultan of Malacca?|Hang Tuah|Tuah|Hang Jebat|hi m|Hang Tuah|[Ss]ultan
 Which country left the federation in 1965?|Singapore||Brunei|hi e|Singapore in Malaysia|1965
@@ -17,7 +17,7 @@ Which KL skyscraper is the second tallest building in the world?|Merdeka 118|Mer
 What is the highest mountain?|Kinabalu|Mount Kinabalu;Gunung Kinabalu|Tahan|pl e|Mount Kinabalu|highest
 Which two states are on Borneo: Sarawak and ...?|Sabah||Labuan|pl e|Sabah|Borneo
 Which cave temple near KL has a giant golden statue?|Batu Caves|Batu||pl e|Batu Caves|(gold|tallest|42)
-Which god's giant statue stands by those 272 steps?|Murugan|Lord Murugan;Kartikeya|Ganesha|pl m|Batu Caves|Murugan
+Which god's giant golden statue stands at Batu Caves?|Murugan|Lord Murugan;Kartikeya|Ganesha|pl m|Batu Caves|Murugan
 Which old town is the capital of Penang?|George Town|Georgetown|Butterworth|pl m|George Town, Penang|capital
 Which duty-free island has a sky bridge?|Langkawi||Tioman;Penang|pl e|Langkawi Sky Bridge|Langkawi
 Which cool highlands are covered in tea plantations?|Cameron|Cameron Highlands|Genting|pl e|Cameron Highlands|tea

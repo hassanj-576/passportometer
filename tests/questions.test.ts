@@ -10,6 +10,7 @@ const broken: [string, Partial<Question>][] = [
   ["a long question", { text: "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen" }],
   ["a long answer", { answer: "Sixteen letters!" }],
   ["an answer inside the question", { text: "Where is Lahore Fort?", answer: "Lahore" }],
+  ["a question that points back to another one", { text: "Which spirit is in that cocktail?" }],
   ["a rejected right answer", { accept: ["Iran"], reject: ["iran"] }],
   ["an insecure source", { source: "http://example.org" }],
   ["an unchecked question", { checked: false }],

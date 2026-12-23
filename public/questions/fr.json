@@ -1,0 +1,1930 @@
+[
+  {
+    "id": "fr-001",
+    "text": "Which prison was stormed on 14 July 1789?",
+    "answer": "Bastille",
+    "accept": [
+      "The Bastille",
+      "La Bastille"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "checked": true
+  },
+  {
+    "id": "fr-002",
+    "text": "Which emperor lost at Waterloo?",
+    "answer": "Napoleon",
+    "accept": [
+      "Napoleon Bonaparte",
+      "Bonaparte",
+      "Napoléon"
+    ],
+    "reject": [
+      "Louis XIV"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "checked": true
+  },
+  {
+    "id": "fr-003",
+    "text": "Which king was called the Sun King?",
+    "answer": "Louis XIV",
+    "accept": [
+      "Louis 14"
+    ],
+    "reject": [
+      "Louis XVI"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Louis_XIV",
+    "checked": true
+  },
+  {
+    "id": "fr-004",
+    "text": "Which queen is wrongly quoted saying \"Let them eat cake\"?",
+    "answer": "Antoinette",
+    "accept": [
+      "Marie Antoinette",
+      "Marie-Antoinette"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+    "checked": true
+  },
+  {
+    "id": "fr-005",
+    "text": "Which peasant girl led armies against the English?",
+    "answer": "Joan of Arc",
+    "accept": [
+      "Jeanne d'Arc",
+      "Joan"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+    "checked": true
+  },
+  {
+    "id": "fr-006",
+    "text": "Which general led Free France from London?",
+    "answer": "De Gaulle",
+    "accept": [
+      "Charles de Gaulle"
+    ],
+    "reject": [
+      "Pétain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+    "checked": true
+  },
+  {
+    "id": "fr-007",
+    "text": "Which Gaulish chief fought Julius Caesar?",
+    "answer": "Vercingetorix",
+    "accept": [],
+    "reject": [
+      "Asterix"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vercingetorix",
+    "checked": true
+  },
+  {
+    "id": "fr-008",
+    "text": "Who was crowned emperor on Christmas Day 800?",
+    "answer": "Charlemagne",
+    "accept": [
+      "Charles the Great"
+    ],
+    "reject": [
+      "Clovis"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charlemagne",
+    "checked": true
+  },
+  {
+    "id": "fr-009",
+    "text": "Which lawyer led the Reign of Terror?",
+    "answer": "Robespierre",
+    "accept": [
+      "Maximilien Robespierre"
+    ],
+    "reject": [
+      "Danton",
+      "Marat"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+    "checked": true
+  },
+  {
+    "id": "fr-010",
+    "text": "Which cardinal ran the country for Louis XIII?",
+    "answer": "Richelieu",
+    "accept": [
+      "Cardinal Richelieu"
+    ],
+    "reject": [
+      "Mazarin"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cardinal_Richelieu",
+    "checked": true
+  },
+  {
+    "id": "fr-011",
+    "text": "Which Frankish king was baptised at Reims?",
+    "answer": "Clovis",
+    "accept": [
+      "Clovis I"
+    ],
+    "reject": [
+      "Charlemagne"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clovis_I",
+    "checked": true
+  },
+  {
+    "id": "fr-012",
+    "text": "Which captain's false conviction split the nation in the 1890s?",
+    "answer": "Dreyfus",
+    "accept": [
+      "Alfred Dreyfus"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dreyfus_affair",
+    "checked": true
+  },
+  {
+    "id": "fr-013",
+    "text": "Which month of 1968 is famous for student protests?",
+    "answer": "May",
+    "accept": [
+      "Mai"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/May_68",
+    "checked": true
+  },
+  {
+    "id": "fr-014",
+    "text": "Which Resistance leader was betrayed at Caluire?",
+    "answer": "Jean Moulin",
+    "accept": [
+      "Moulin"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jean_Moulin",
+    "checked": true
+  },
+  {
+    "id": "fr-015",
+    "text": "What is the capital of France?",
+    "answer": "Paris",
+    "accept": [],
+    "reject": [
+      "Lyon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "checked": true
+  },
+  {
+    "id": "fr-016",
+    "text": "Which iron tower was built in 1889?",
+    "answer": "Eiffel Tower",
+    "accept": [
+      "Eiffel",
+      "The Eiffel Tower",
+      "Tour Eiffel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "checked": true
+  },
+  {
+    "id": "fr-017",
+    "text": "Which museum has a glass pyramid?",
+    "answer": "Louvre",
+    "accept": [
+      "The Louvre",
+      "Le Louvre"
+    ],
+    "reject": [
+      "Orsay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Louvre",
+    "checked": true
+  },
+  {
+    "id": "fr-018",
+    "text": "Which river flows through Paris?",
+    "answer": "Seine",
+    "accept": [
+      "The Seine",
+      "La Seine"
+    ],
+    "reject": [
+      "Loire",
+      "Rhône"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seine",
+    "checked": true
+  },
+  {
+    "id": "fr-019",
+    "text": "Which cathedral burned in 2019?",
+    "answer": "Notre-Dame",
+    "accept": [
+      "Notre Dame",
+      "Notre-Dame de Paris"
+    ],
+    "reject": [
+      "Sacré-Cœur"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "checked": true
+  },
+  {
+    "id": "fr-020",
+    "text": "Which palace has the Hall of Mirrors?",
+    "answer": "Versailles",
+    "accept": [
+      "Palace of Versailles"
+    ],
+    "reject": [
+      "Fontainebleau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+    "checked": true
+  },
+  {
+    "id": "fr-021",
+    "text": "Which port is the second largest city?",
+    "answer": "Marseille",
+    "accept": [
+      "Marseilles"
+    ],
+    "reject": [
+      "Lyon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marseille",
+    "checked": true
+  },
+  {
+    "id": "fr-022",
+    "text": "Which tidal island has an abbey on top?",
+    "answer": "Mont St-Michel",
+    "accept": [
+      "Mont-Saint-Michel",
+      "Mont Saint Michel",
+      "Mont St Michel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+    "checked": true
+  },
+  {
+    "id": "fr-023",
+    "text": "Which mountain is the highest in the Alps?",
+    "answer": "Mont Blanc",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mont_Blanc",
+    "checked": true
+  },
+  {
+    "id": "fr-024",
+    "text": "Which city is known for silk, bouchons and two rivers?",
+    "answer": "Lyon",
+    "accept": [
+      "Lyons"
+    ],
+    "reject": [
+      "Dijon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lyon",
+    "checked": true
+  },
+  {
+    "id": "fr-025",
+    "text": "Which Riviera city has the Promenade des Anglais?",
+    "answer": "Nice",
+    "accept": [],
+    "reject": [
+      "Cannes"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nice",
+    "checked": true
+  },
+  {
+    "id": "fr-026",
+    "text": "Which city holds the film festival with the Palme d'Or?",
+    "answer": "Cannes",
+    "accept": [],
+    "reject": [
+      "Nice"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cannes_Film_Festival",
+    "checked": true
+  },
+  {
+    "id": "fr-027",
+    "text": "Which city hosts the European Parliament?",
+    "answer": "Strasbourg",
+    "accept": [],
+    "reject": [
+      "Lille"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Strasbourg",
+    "checked": true
+  },
+  {
+    "id": "fr-028",
+    "text": "Which southwestern city is the wine capital?",
+    "answer": "Bordeaux",
+    "accept": [],
+    "reject": [
+      "Toulouse"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bordeaux",
+    "checked": true
+  },
+  {
+    "id": "fr-029",
+    "text": "Which pink city builds Airbus planes?",
+    "answer": "Toulouse",
+    "accept": [],
+    "reject": [
+      "Bordeaux"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toulouse",
+    "checked": true
+  },
+  {
+    "id": "fr-030",
+    "text": "What is the longest river?",
+    "answer": "Loire",
+    "accept": [
+      "The Loire",
+      "La Loire"
+    ],
+    "reject": [
+      "Seine",
+      "Rhône"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Loire",
+    "checked": true
+  },
+  {
+    "id": "fr-031",
+    "text": "Which mountains separate France from Spain?",
+    "answer": "Pyrenees",
+    "accept": [
+      "The Pyrenees",
+      "Pyrénées"
+    ],
+    "reject": [
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pyrenees",
+    "checked": true
+  },
+  {
+    "id": "fr-032",
+    "text": "Which island is Napoleon's birthplace?",
+    "answer": "Corsica",
+    "accept": [
+      "Corse"
+    ],
+    "reject": [
+      "Elba",
+      "Saint Helena"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Corsica",
+    "checked": true
+  },
+  {
+    "id": "fr-033",
+    "text": "Which arch stands at the top of the Champs-Élysées?",
+    "answer": "Arc de Triomphe",
+    "accept": [
+      "Triomphe"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+    "checked": true
+  },
+  {
+    "id": "fr-034",
+    "text": "Which white basilica crowns Montmartre?",
+    "answer": "Sacré-Cœur",
+    "accept": [
+      "Sacre Coeur",
+      "Sacré Coeur",
+      "Sacre-Coeur"
+    ],
+    "reject": [
+      "Notre-Dame"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur%2C_Paris",
+    "checked": true
+  },
+  {
+    "id": "fr-035",
+    "text": "Which museum is in an old railway station?",
+    "answer": "Orsay",
+    "accept": [
+      "Musée d'Orsay",
+      "Musee d'Orsay"
+    ],
+    "reject": [
+      "Louvre",
+      "Pompidou"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay",
+    "checked": true
+  },
+  {
+    "id": "fr-036",
+    "text": "Which cave in Dordogne has famous prehistoric paintings?",
+    "answer": "Lascaux",
+    "accept": [
+      "Lascaux caves",
+      "Lascaux cave"
+    ],
+    "reject": [
+      "Chauvet"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lascaux",
+    "checked": true
+  },
+  {
+    "id": "fr-037",
+    "text": "Which Roman aqueduct crosses the Gardon?",
+    "answer": "Pont du Gard",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+    "checked": true
+  },
+  {
+    "id": "fr-038",
+    "text": "In which village did Monet paint his water lilies?",
+    "answer": "Giverny",
+    "accept": [],
+    "reject": [
+      "Honfleur"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giverny",
+    "checked": true
+  },
+  {
+    "id": "fr-039",
+    "text": "Which walled medieval city is in Aude?",
+    "answer": "Carcassonne",
+    "accept": [],
+    "reject": [
+      "Avignon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carcassonne",
+    "checked": true
+  },
+  {
+    "id": "fr-040",
+    "text": "Which city has a papal palace and half a bridge?",
+    "answer": "Avignon",
+    "accept": [],
+    "reject": [
+      "Arles"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Avignon",
+    "checked": true
+  },
+  {
+    "id": "fr-041",
+    "text": "Which tall viaduct crosses the Tarn?",
+    "answer": "Millau",
+    "accept": [
+      "Millau Viaduct"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+    "checked": true
+  },
+  {
+    "id": "fr-042",
+    "text": "Which château in the Loire has a double spiral staircase?",
+    "answer": "Chambord",
+    "accept": [
+      "Château de Chambord"
+    ],
+    "reject": [
+      "Chenonceau"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+    "checked": true
+  },
+  {
+    "id": "fr-043",
+    "text": "Which Celtic region is famous for its pancakes?",
+    "answer": "Brittany",
+    "accept": [
+      "Bretagne"
+    ],
+    "reject": [
+      "Normandy"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brittany",
+    "checked": true
+  },
+  {
+    "id": "fr-044",
+    "text": "Which overseas island in the Indian Ocean has a very active volcano?",
+    "answer": "Réunion",
+    "accept": [
+      "Reunion",
+      "La Réunion"
+    ],
+    "reject": [
+      "Mayotte",
+      "Mauritius"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/R%C3%A9union",
+    "checked": true
+  },
+  {
+    "id": "fr-045",
+    "text": "What shape gives mainland France its nickname?",
+    "answer": "Hexagon",
+    "accept": [
+      "A hexagon",
+      "L'Hexagone",
+      "Hexagone",
+      "The Hexagon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Metropolitan_France",
+    "checked": true
+  },
+  {
+    "id": "fr-046",
+    "text": "Which city hosts a famous 24-hour car race?",
+    "answer": "Le Mans",
+    "accept": [],
+    "reject": [
+      "Reims"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans",
+    "checked": true
+  },
+  {
+    "id": "fr-047",
+    "text": "Which sand dune near Arcachon is the tallest in Europe?",
+    "answer": "Pilat",
+    "accept": [
+      "Dune du Pilat",
+      "Dune of Pilat",
+      "Pyla"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dune_of_Pilat",
+    "checked": true
+  },
+  {
+    "id": "fr-048",
+    "text": "How many World Cups has the men's football team won?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "3"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/France_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "fr-049",
+    "text": "Who scored twice with his head in the 1998 final?",
+    "answer": "Zidane",
+    "accept": [
+      "Zinedine Zidane",
+      "Zizou"
+    ],
+    "reject": [
+      "Henry",
+      "Deschamps"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+    "checked": true
+  },
+  {
+    "id": "fr-050",
+    "text": "Who scored a hat-trick in the 2022 final?",
+    "answer": "Mbappé",
+    "accept": [
+      "Mbappe",
+      "Kylian Mbappé",
+      "Kylian Mbappe"
+    ],
+    "reject": [
+      "Giroud"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "fr-051",
+    "text": "Which Arsenal striker is among France's top scorers ever?",
+    "answer": "Henry",
+    "accept": [
+      "Thierry Henry"
+    ],
+    "reject": [
+      "Trezeguet"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
+    "checked": true
+  },
+  {
+    "id": "fr-052",
+    "text": "What is the football team nicknamed?",
+    "answer": "Les Bleus",
+    "accept": [
+      "The Blues",
+      "Bleus",
+      "Blues"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/France_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "fr-053",
+    "text": "Which player won three Ballons d'Or in the 1980s?",
+    "answer": "Platini",
+    "accept": [
+      "Michel Platini"
+    ],
+    "reject": [
+      "Papin"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michel_Platini",
+    "checked": true
+  },
+  {
+    "id": "fr-054",
+    "text": "Who scored 13 goals at the 1958 World Cup?",
+    "answer": "Just Fontaine",
+    "accept": [
+      "Fontaine"
+    ],
+    "reject": [
+      "Kopa"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Just_Fontaine",
+    "checked": true
+  },
+  {
+    "id": "fr-055",
+    "text": "What is the world's most famous bike race?",
+    "answer": "Tour de France",
+    "accept": [
+      "Tour",
+      "Le Tour"
+    ],
+    "reject": [
+      "Giro"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "checked": true
+  },
+  {
+    "id": "fr-056",
+    "text": "What colour jersey does the Tour de France leader wear?",
+    "answer": "Yellow",
+    "accept": [
+      "Maillot jaune"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "checked": true
+  },
+  {
+    "id": "fr-057",
+    "text": "Which cyclist nicknamed the Badger won five Tours?",
+    "answer": "Hinault",
+    "accept": [
+      "Bernard Hinault"
+    ],
+    "reject": [
+      "Anquetil",
+      "Fignon"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bernard_Hinault",
+    "checked": true
+  },
+  {
+    "id": "fr-058",
+    "text": "Which swimmer won four individual golds at Paris 2024?",
+    "answer": "Marchand",
+    "accept": [
+      "Léon Marchand",
+      "Leon Marchand"
+    ],
+    "reject": [
+      "Manaudou"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand",
+    "checked": true
+  },
+  {
+    "id": "fr-059",
+    "text": "Which giant judoka lit the Paris 2024 flame and won gold?",
+    "answer": "Teddy Riner",
+    "accept": [
+      "Riner"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Teddy_Riner",
+    "checked": true
+  },
+  {
+    "id": "fr-060",
+    "text": "Which handball star was named world's best three times?",
+    "answer": "Karabatic",
+    "accept": [
+      "Nikola Karabatic"
+    ],
+    "reject": [
+      "Omeyer"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nikola_Karabati%C4%87",
+    "checked": true
+  },
+  {
+    "id": "fr-061",
+    "text": "Which basketball giant went first in the 2023 NBA draft?",
+    "answer": "Wembanyama",
+    "accept": [
+      "Victor Wembanyama",
+      "Wemby"
+    ],
+    "reject": [
+      "Parker"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+    "checked": true
+  },
+  {
+    "id": "fr-062",
+    "text": "Which point guard won four NBA titles with San Antonio?",
+    "answer": "Tony Parker",
+    "accept": [
+      "Parker"
+    ],
+    "reject": [
+      "Diaw"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tony_Parker",
+    "checked": true
+  },
+  {
+    "id": "fr-063",
+    "text": "Which tennis tournament is played on Paris clay?",
+    "answer": "Roland Garros",
+    "accept": [
+      "French Open",
+      "Roland-Garros"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Open",
+    "checked": true
+  },
+  {
+    "id": "fr-064",
+    "text": "Who was the last Frenchman to win Roland Garros, in 1983?",
+    "answer": "Noah",
+    "accept": [
+      "Yannick Noah"
+    ],
+    "reject": [
+      "Leconte"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yannick_Noah",
+    "checked": true
+  },
+  {
+    "id": "fr-065",
+    "text": "Which scrum-half stars for Toulouse and won sevens gold?",
+    "answer": "Dupont",
+    "accept": [
+      "Antoine Dupont"
+    ],
+    "reject": [
+      "Ntamack"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antoine_Dupont",
+    "checked": true
+  },
+  {
+    "id": "fr-066",
+    "text": "Which F1 champion was called the Professor?",
+    "answer": "Prost",
+    "accept": [
+      "Alain Prost"
+    ],
+    "reject": [
+      "Senna"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alain_Prost",
+    "checked": true
+  },
+  {
+    "id": "fr-067",
+    "text": "Which rally driver won nine world titles in a row?",
+    "answer": "Loeb",
+    "accept": [
+      "Sébastien Loeb",
+      "Sebastien Loeb"
+    ],
+    "reject": [
+      "Ogier"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb",
+    "checked": true
+  },
+  {
+    "id": "fr-068",
+    "text": "Which southern ball game is played with metal boules?",
+    "answer": "Pétanque",
+    "accept": [
+      "Petanque",
+      "Boules"
+    ],
+    "reject": [
+      "Croquet"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A9tanque",
+    "checked": true
+  },
+  {
+    "id": "fr-069",
+    "text": "Which baron revived the Olympic Games?",
+    "answer": "Coubertin",
+    "accept": [
+      "Pierre de Coubertin",
+      "De Coubertin"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pierre_de_Coubertin",
+    "checked": true
+  },
+  {
+    "id": "fr-070",
+    "text": "What long loaf is bought daily?",
+    "answer": "Baguette",
+    "accept": [],
+    "reject": [
+      "Brioche"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baguette",
+    "checked": true
+  },
+  {
+    "id": "fr-071",
+    "text": "Which buttery crescent is eaten at breakfast?",
+    "answer": "Croissant",
+    "accept": [],
+    "reject": [
+      "Brioche"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Croissant",
+    "checked": true
+  },
+  {
+    "id": "fr-072",
+    "text": "Which thin pancake is filled with sugar or Nutella?",
+    "answer": "Crêpe",
+    "accept": [
+      "Crepe",
+      "Crêpes",
+      "Crepes"
+    ],
+    "reject": [
+      "Galette"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cr%C3%AApe",
+    "checked": true
+  },
+  {
+    "id": "fr-073",
+    "text": "Which garlic-butter molluscs are a starter?",
+    "answer": "Snails",
+    "accept": [
+      "Escargots",
+      "Escargot",
+      "Snail"
+    ],
+    "reject": [
+      "Mussels"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Snails_as_food",
+    "checked": true
+  },
+  {
+    "id": "fr-074",
+    "text": "Which cheese is a soft white round from Normandy?",
+    "answer": "Camembert",
+    "accept": [],
+    "reject": [
+      "Brie",
+      "Roquefort"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camembert",
+    "checked": true
+  },
+  {
+    "id": "fr-075",
+    "text": "Which blue sheep's cheese ages in caves?",
+    "answer": "Roquefort",
+    "accept": [],
+    "reject": [
+      "Camembert"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roquefort",
+    "checked": true
+  },
+  {
+    "id": "fr-076",
+    "text": "Which sparkling wine comes from around Reims?",
+    "answer": "Champagne",
+    "accept": [],
+    "reject": [
+      "Crémant",
+      "Prosecco"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Champagne",
+    "checked": true
+  },
+  {
+    "id": "fr-077",
+    "text": "Which layered vegetable stew comes from Nice?",
+    "answer": "Ratatouille",
+    "accept": [],
+    "reject": [
+      "Tian"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ratatouille",
+    "checked": true
+  },
+  {
+    "id": "fr-078",
+    "text": "Which fish stew comes from Marseille?",
+    "answer": "Bouillabaisse",
+    "accept": [],
+    "reject": [
+      "Bisque"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bouillabaisse",
+    "checked": true
+  },
+  {
+    "id": "fr-079",
+    "text": "Which bean and duck casserole comes from Castelnaudary?",
+    "answer": "Cassoulet",
+    "accept": [],
+    "reject": [
+      "Pot-au-feu"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cassoulet",
+    "checked": true
+  },
+  {
+    "id": "fr-080",
+    "text": "Which bacon and egg tart comes from Lorraine?",
+    "answer": "Quiche",
+    "accept": [
+      "Quiche Lorraine"
+    ],
+    "reject": [
+      "Tarte flambée"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Quiche",
+    "checked": true
+  },
+  {
+    "id": "fr-081",
+    "text": "Which cabbage and sausage dish is Alsace's pride?",
+    "answer": "Choucroute",
+    "accept": [
+      "Sauerkraut",
+      "Choucroute garnie"
+    ],
+    "reject": [
+      "Cassoulet"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Choucroute_garnie",
+    "checked": true
+  },
+  {
+    "id": "fr-082",
+    "text": "Which beef stew is cooked in red wine?",
+    "answer": "Bourguignon",
+    "accept": [
+      "Boeuf bourguignon",
+      "Beef bourguignon",
+      "Bœuf bourguignon"
+    ],
+    "reject": [
+      "Pot-au-feu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Beef_bourguignon",
+    "checked": true
+  },
+  {
+    "id": "fr-083",
+    "text": "Which upside-down apple tart is named after two sisters?",
+    "answer": "Tarte Tatin",
+    "accept": [
+      "Tatin"
+    ],
+    "reject": [
+      "Apple pie"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tarte_Tatin",
+    "checked": true
+  },
+  {
+    "id": "fr-084",
+    "text": "Which dessert has burnt sugar you crack with a spoon?",
+    "answer": "Crème brûlée",
+    "accept": [
+      "Creme brulee"
+    ],
+    "reject": [
+      "Crème caramel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e",
+    "checked": true
+  },
+  {
+    "id": "fr-085",
+    "text": "Which colourful almond shells sandwich a filling?",
+    "answer": "Macarons",
+    "accept": [
+      "Macaron",
+      "Macaroons"
+    ],
+    "reject": [
+      "Meringue"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Macaron",
+    "checked": true
+  },
+  {
+    "id": "fr-086",
+    "text": "Which finger-shaped choux pastry has chocolate icing?",
+    "answer": "Éclair",
+    "accept": [
+      "Eclair",
+      "Eclairs"
+    ],
+    "reject": [
+      "Profiterole"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%89clair",
+    "checked": true
+  },
+  {
+    "id": "fr-087",
+    "text": "Which shell-shaped sponge cake did Proust remember?",
+    "answer": "Madeleine",
+    "accept": [
+      "Madeleines"
+    ],
+    "reject": [
+      "Financier"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madeleine_(cake)",
+    "checked": true
+  },
+  {
+    "id": "fr-088",
+    "text": "Which aniseed drink turns cloudy with water?",
+    "answer": "Pastis",
+    "accept": [
+      "Ricard",
+      "Pernod"
+    ],
+    "reject": [
+      "Absinthe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pastis",
+    "checked": true
+  },
+  {
+    "id": "fr-089",
+    "text": "Which melted cheese is scraped over potatoes?",
+    "answer": "Raclette",
+    "accept": [],
+    "reject": [
+      "Fondue"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Raclette",
+    "checked": true
+  },
+  {
+    "id": "fr-090",
+    "text": "Which potato gratin comes from the Alps?",
+    "answer": "Dauphinois",
+    "accept": [
+      "Gratin dauphinois"
+    ],
+    "reject": [
+      "Tartiflette"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gratin_dauphinois",
+    "checked": true
+  },
+  {
+    "id": "fr-091",
+    "text": "Which ham and cheese toastie gains an egg as \"madame\"?",
+    "answer": "Croque-monsieur",
+    "accept": [
+      "Croque monsieur",
+      "Croque",
+      "Croque madame"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Croque_monsieur",
+    "checked": true
+  },
+  {
+    "id": "fr-092",
+    "text": "Which mustard capital is in Burgundy?",
+    "answer": "Dijon",
+    "accept": [],
+    "reject": [
+      "Beaune"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dijon",
+    "checked": true
+  },
+  {
+    "id": "fr-093",
+    "text": "Which Norman apple brandy is protected by name?",
+    "answer": "Calvados",
+    "accept": [
+      "Calva"
+    ],
+    "reject": [
+      "Cognac"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Calvados_(brandy)",
+    "checked": true
+  },
+  {
+    "id": "fr-094",
+    "text": "Which caramelised butter cake is a Breton speciality?",
+    "answer": "Kouign-amann",
+    "accept": [
+      "Kouign amann"
+    ],
+    "reject": [
+      "Far breton"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kouign-amann",
+    "checked": true
+  },
+  {
+    "id": "fr-095",
+    "text": "Which singer sang \"La Vie en rose\"?",
+    "answer": "Édith Piaf",
+    "accept": [
+      "Edith Piaf",
+      "Piaf"
+    ],
+    "reject": [
+      "Barbara"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+    "checked": true
+  },
+  {
+    "id": "fr-096",
+    "text": "Which little Gaul drinks magic potion?",
+    "answer": "Asterix",
+    "accept": [
+      "Astérix"
+    ],
+    "reject": [
+      "Obelix"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asterix",
+    "checked": true
+  },
+  {
+    "id": "fr-097",
+    "text": "Which painter led Impressionism with \"Water Lilies\"?",
+    "answer": "Monet",
+    "accept": [
+      "Claude Monet"
+    ],
+    "reject": [
+      "Manet",
+      "Renoir"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "checked": true
+  },
+  {
+    "id": "fr-098",
+    "text": "Who sculpted \"The Thinker\"?",
+    "answer": "Rodin",
+    "accept": [
+      "Auguste Rodin"
+    ],
+    "reject": [
+      "Claudel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Auguste_Rodin",
+    "checked": true
+  },
+  {
+    "id": "fr-099",
+    "text": "Who wrote \"Les Misérables\"?",
+    "answer": "Victor Hugo",
+    "accept": [
+      "Hugo"
+    ],
+    "reject": [
+      "Zola",
+      "Dumas"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victor_Hugo",
+    "checked": true
+  },
+  {
+    "id": "fr-100",
+    "text": "Who wrote \"The Three Musketeers\"?",
+    "answer": "Dumas",
+    "accept": [
+      "Alexandre Dumas"
+    ],
+    "reject": [
+      "Hugo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+    "checked": true
+  },
+  {
+    "id": "fr-101",
+    "text": "Who wrote \"Around the World in Eighty Days\"?",
+    "answer": "Jules Verne",
+    "accept": [
+      "Verne"
+    ],
+    "reject": [
+      "Dumas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jules_Verne",
+    "checked": true
+  },
+  {
+    "id": "fr-102",
+    "text": "Which small prince did Saint-Exupéry create?",
+    "answer": "Little Prince",
+    "accept": [
+      "The Little Prince",
+      "Le Petit Prince"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Little_Prince",
+    "checked": true
+  },
+  {
+    "id": "fr-103",
+    "text": "Who wrote \"The Stranger\" and won the 1957 Nobel?",
+    "answer": "Camus",
+    "accept": [
+      "Albert Camus"
+    ],
+    "reject": [
+      "Sartre"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "checked": true
+  },
+  {
+    "id": "fr-104",
+    "text": "Which playwright wrote \"Tartuffe\"?",
+    "answer": "Molière",
+    "accept": [
+      "Moliere"
+    ],
+    "reject": [
+      "Racine"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moli%C3%A8re",
+    "checked": true
+  },
+  {
+    "id": "fr-105",
+    "text": "Which robot-helmeted duo made \"One More Time\"?",
+    "answer": "Daft Punk",
+    "accept": [],
+    "reject": [
+      "Justice"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Daft_Punk",
+    "checked": true
+  },
+  {
+    "id": "fr-106",
+    "text": "Which DJ made \"Titanium\" with Sia?",
+    "answer": "David Guetta",
+    "accept": [
+      "Guetta"
+    ],
+    "reject": [
+      "Bob Sinclar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_Guetta",
+    "checked": true
+  },
+  {
+    "id": "fr-107",
+    "text": "Which waitress brightens Montmartre in a 2001 film?",
+    "answer": "Amélie",
+    "accept": [
+      "Amelie",
+      "Amélie Poulain"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+    "checked": true
+  },
+  {
+    "id": "fr-108",
+    "text": "Which 2011 comedy about friendship starred Omar Sy?",
+    "answer": "Intouchables",
+    "accept": [
+      "The Intouchables",
+      "Untouchable",
+      "Les Intouchables"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Intouchables",
+    "checked": true
+  },
+  {
+    "id": "fr-109",
+    "text": "Which gentleman thief does Omar Sy's Netflix hero admire?",
+    "answer": "Arsène Lupin",
+    "accept": [
+      "Arsene Lupin",
+      "Lupin"
+    ],
+    "reject": [
+      "Fantômas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+    "checked": true
+  },
+  {
+    "id": "fr-110",
+    "text": "Which rock star was mourned by huge crowds in Paris in 2017?",
+    "answer": "Hallyday",
+    "accept": [
+      "Johnny Hallyday",
+      "Johnny"
+    ],
+    "reject": [
+      "Goldman"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Hallyday",
+    "checked": true
+  },
+  {
+    "id": "fr-111",
+    "text": "Which singer provoked with \"Je t'aime... moi non plus\"?",
+    "answer": "Gainsbourg",
+    "accept": [
+      "Serge Gainsbourg"
+    ],
+    "reject": [
+      "Aznavour"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Serge_Gainsbourg",
+    "checked": true
+  },
+  {
+    "id": "fr-112",
+    "text": "Which brothers showed the first paid films in 1895?",
+    "answer": "Lumière",
+    "accept": [
+      "Lumiere",
+      "The Lumière brothers",
+      "Lumière brothers"
+    ],
+    "reject": [
+      "Pathé"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers",
+    "checked": true
+  },
+  {
+    "id": "fr-113",
+    "text": "Which scientist won Nobels in physics and chemistry?",
+    "answer": "Marie Curie",
+    "accept": [
+      "Curie"
+    ],
+    "reject": [
+      "Irène Curie"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "checked": true
+  },
+  {
+    "id": "fr-114",
+    "text": "Who made the first rabies vaccine?",
+    "answer": "Pasteur",
+    "accept": [
+      "Louis Pasteur"
+    ],
+    "reject": [
+      "Calmette"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "checked": true
+  },
+  {
+    "id": "fr-115",
+    "text": "Which designer made the little black dress famous?",
+    "answer": "Chanel",
+    "accept": [
+      "Coco Chanel",
+      "Gabrielle Chanel"
+    ],
+    "reject": [
+      "Dior"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coco_Chanel",
+    "checked": true
+  },
+  {
+    "id": "fr-116",
+    "text": "Which designer launched the 1947 New Look?",
+    "answer": "Dior",
+    "accept": [
+      "Christian Dior"
+    ],
+    "reject": [
+      "Chanel",
+      "Saint Laurent"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Christian_Dior",
+    "checked": true
+  },
+  {
+    "id": "fr-117",
+    "text": "Which explorer in a red cap filmed the oceans?",
+    "answer": "Cousteau",
+    "accept": [
+      "Jacques Cousteau",
+      "Jacques-Yves Cousteau"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jacques_Cousteau",
+    "checked": true
+  },
+  {
+    "id": "fr-118",
+    "text": "Which teenage inventor created raised-dot reading?",
+    "answer": "Braille",
+    "accept": [
+      "Louis Braille"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Louis_Braille",
+    "checked": true
+  },
+  {
+    "id": "fr-119",
+    "text": "Which feminist wrote \"The Second Sex\"?",
+    "answer": "De Beauvoir",
+    "accept": [
+      "Simone de Beauvoir",
+      "Beauvoir"
+    ],
+    "reject": [
+      "Simone Veil"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+    "checked": true
+  },
+  {
+    "id": "fr-120",
+    "text": "What is the national anthem?",
+    "answer": "La Marseillaise",
+    "accept": [
+      "Marseillaise"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Marseillaise",
+    "checked": true
+  },
+  {
+    "id": "fr-121",
+    "text": "Which three colours are on the flag: blue, white and ...?",
+    "answer": "Red",
+    "accept": [
+      "Rouge"
+    ],
+    "reject": [
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_France",
+    "checked": true
+  },
+  {
+    "id": "fr-122",
+    "text": "Which bird is the national emblem?",
+    "answer": "Rooster",
+    "accept": [
+      "Cockerel",
+      "Cock",
+      "Gallic rooster",
+      "Coq"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gallic_rooster",
+    "checked": true
+  },
+  {
+    "id": "fr-123",
+    "text": "What is the national motto's last word: Liberty, Equality ...?",
+    "answer": "Fraternity",
+    "accept": [
+      "Fraternité",
+      "Brotherhood"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libert%C3%A9%2C_%C3%A9galit%C3%A9%2C_fraternit%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "fr-124",
+    "text": "Which woman in a cap symbolises the Republic?",
+    "answer": "Marianne",
+    "accept": [],
+    "reject": [
+      "Joan of Arc"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marianne",
+    "checked": true
+  },
+  {
+    "id": "fr-125",
+    "text": "Which day does France celebrate as Bastille Day?",
+    "answer": "14 July",
+    "accept": [
+      "July 14",
+      "14th July",
+      "14",
+      "July 14th"
+    ],
+    "reject": [
+      "4 July"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bastille_Day",
+    "checked": true
+  },
+  {
+    "id": "fr-126",
+    "text": "How do people greet with their cheeks?",
+    "answer": "La bise",
+    "accept": [
+      "Bise",
+      "Kiss",
+      "Kissing",
+      "Cheek kissing",
+      "Kisses"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cheek_kissing",
+    "checked": true
+  },
+  {
+    "id": "fr-127",
+    "text": "What is the high-speed train called?",
+    "answer": "TGV",
+    "accept": [],
+    "reject": [
+      "RER"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/TGV",
+    "checked": true
+  },
+  {
+    "id": "fr-128",
+    "text": "What is the exam at the end of lycée?",
+    "answer": "Bac",
+    "accept": [
+      "Baccalauréat",
+      "Baccalaureate",
+      "Le bac"
+    ],
+    "reject": [
+      "Brevet"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baccalaur%C3%A9at",
+    "checked": true
+  },
+  {
+    "id": "fr-129",
+    "text": "What backwards slang turns \"femme\" into \"meuf\"?",
+    "answer": "Verlan",
+    "accept": [],
+    "reject": [
+      "Argot"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Verlan",
+    "checked": true
+  },
+  {
+    "id": "fr-130",
+    "text": "What flower is given on 1 May?",
+    "answer": "Lily",
+    "accept": [
+      "Lily of the valley",
+      "Muguet"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lily_of_the_valley",
+    "checked": true
+  }
+]

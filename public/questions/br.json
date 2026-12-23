@@ -785,7 +785,7 @@
   },
   {
     "id": "br-052",
-    "text": "Which country broke Brazilian hearts there in 1950?",
+    "text": "Which country broke Brazilian hearts at the Maracanã in 1950?",
     "answer": "Uruguay",
     "accept": [],
     "reject": [
@@ -964,7 +964,7 @@
   },
   {
     "id": "br-064",
-    "text": "Which sugarcane spirit is in that cocktail?",
+    "text": "Which sugarcane spirit goes into a caipirinha?",
     "answer": "Cachaça",
     "accept": [
       "Cachaca",

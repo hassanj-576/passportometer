@@ -14,7 +14,7 @@ Which Asantehene was exiled to the Seychelles?|Prempeh|Prempeh I|Osei Tutu|hi h|
 What is the capital of Ghana?|Accra||Kumasi|pl e|Accra|capital
 Which city is the Ashanti capital?|Kumasi||Tamale;Accra|pl e|Kumasi|Ashanti
 What huge man-made lake covers much of the east?|Lake Volta|Volta|Bosomtwe|pl e|Lake Volta|artificial~reservoir
-Which dam created that great lake?|Akosombo|Akosombo Dam|Bui|pl m|Akosombo Dam|Volta
+Which dam created Lake Volta?|Akosombo|Akosombo Dam|Bui|pl m|Akosombo Dam|Volta
 Which park in the north is best for elephants?|Mole|Mole National Park|Kakum|pl m|Mole National Park|elephant
 Which park has a rope walkway through the treetops?|Kakum|Kakum National Park|Mole|pl m|Kakum National Park|canopy
 Which natural lake sits in a meteorite crater?|Bosomtwe|Lake Bosumtwi;Bosumtwi;Lake Bosomtwe|Volta|pl m|Lake Bosumtwi|crater~meteorite

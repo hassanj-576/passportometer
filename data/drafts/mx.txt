@@ -28,7 +28,7 @@ Which clifftop Maya ruins overlook the sea?|Tulum||Palenque;Uxmal|pl m|Tulum|cli
 Which jungle Maya city in Chiapas held Pakal's tomb?|Palenque||Tikal|pl h|Palenque|Pakal
 Which long peninsula hangs below California?|Baja California|Baja|Yucatán|pl e|Baja California Peninsula|peninsula
 Which train runs along Chihuahua's canyon?|El Chepe|Chepe|Tren Maya|pl h|Ferrocarril Chihuahua al Pacífico|Chepe
-What is that huge canyon called?|Copper Canyon|Barranca del Cobre;Copper||pl m|Copper Canyon|canyon
+What is the huge canyon in Chihuahua called?|Copper Canyon|Barranca del Cobre;Copper||pl m|Copper Canyon|canyon
 Which city of colourful alleys has a mummy museum?|Guanajuato||Querétaro|pl m|Guanajuato (city)|[Mm]umm
 Which natural sinkholes do people swim in?|Cenotes|Cenote||pl e|Cenote|sinkhole
 Which southern state is known for mole and mezcal?|Oaxaca||Chiapas|pl e|Oaxaca|(mole|mezcal)
@@ -87,7 +87,7 @@ Which bands wear charro suits and play trumpets?|Mariachi|Mariachis||cu e|Mariac
 Which painter had a famous unibrow?|Frida Kahlo|Frida;Kahlo||cu e|Frida Kahlo|eyebrow~unibrow
 Which muralist did Frida marry twice?|Diego Rivera|Rivera;Diego|Orozco;Siqueiros|cu e|Diego Rivera|Kahlo
 Which holiday at the start of November honours the dead?|Day of the Dead|Dia de los Muertos;Día de Muertos;Dia de Muertos|Halloween|cu e|Day of the Dead|Mexic
-Which skeleton lady in a fancy hat is its icon?|Catrina|La Catrina;La Calavera Catrina||cu m|La Calavera Catrina|hat
+Which skeleton lady in a fancy hat is a Day of the Dead icon?|Catrina|La Catrina;La Calavera Catrina||cu m|La Calavera Catrina|hat
 Which Pixar film is about a boy in the Land of the Dead?|Coco||Encanto|cu e|Coco (2017 film)|Land of the Dead
 Which director made "Gravity" and "Roma"?|Cuarón|Alfonso Cuarón;Cuaron;Alfonso Cuaron|Del Toro|cu m|Alfonso Cuarón|Roma
 Which director made "Pan's Labyrinth"?|Del Toro|Guillermo del Toro|Cuarón|cu m|Guillermo del Toro|Pan's Labyrinth
@@ -109,7 +109,7 @@ Which telecom tycoon was once the world's richest person?|Carlos Slim|Slim;Carlo
 Which 17th-century nun wrote brilliant poems?|Sor Juana|Sor Juana Inés de la Cruz;Juana Inés de la Cruz;Sor Juana Ines de la Cruz||pe h|Sor Juana Inés de la Cruz|nun
 What is the currency called?|Peso|Mexican peso;Pesos;MXN|Dollar|ev e|Mexican peso|currency
 What is the eagle on the flag eating?|Snake|A snake;Serpent;Rattlesnake|Fish|ev e|Flag of Mexico|(serpent|snake|rattlesnake)
-What plant is that eagle standing on?|Cactus|A cactus;Prickly pear;Nopal||ev e|Coat of arms of Mexico|cactus
+What plant is the eagle on the Mexican flag standing on?|Cactus|A cactus;Prickly pear;Nopal||ev e|Coat of arms of Mexico|cactus
 Which Virgin is honoured on 12 December?|Guadalupe|Our Lady of Guadalupe;Virgin of Guadalupe|Fatima|ev m|Our Lady of Guadalupe|December
 What party does a girl have at 15?|Quinceañera|Quinceanera;Quince||ev e|Quinceañera|15
 Which indigenous language gave us "chocolate"?|Nahuatl||Maya|ev m|Nahuatl|chocolate

@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "pt-001",
+    "text": "Which navigator reached India by sea in 1498?",
+    "answer": "Vasco da Gama",
+    "accept": [
+      "Da Gama",
+      "Gama"
+    ],
+    "reject": [
+      "Magellan",
+      "Cabral"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+    "checked": true
+  },
+  {
+    "id": "pt-002",
+    "text": "Which red flower names the 1974 revolution?",
+    "answer": "Carnation",
+    "accept": [
+      "Carnations",
+      "Carnation Revolution",
+      "Cravo",
+      "Cravos"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carnation_Revolution",
+    "checked": true
+  },
+  {
+    "id": "pt-003",
+    "text": "Which dictator led the Estado Novo?",
+    "answer": "Salazar",
+    "accept": [
+      "António de Oliveira Salazar",
+      "Antonio Salazar"
+    ],
+    "reject": [
+      "Caetano"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_de_Oliveira_Salazar",
+    "checked": true
+  },
+  {
+    "id": "pt-004",
+    "text": "What destroyed Lisbon in 1755?",
+    "answer": "Earthquake",
+    "accept": [
+      "An earthquake",
+      "Tsunami",
+      "Terramoto"
+    ],
+    "reject": [
+      "Fire"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+    "checked": true
+  },
+  {
+    "id": "pt-005",
+    "text": "Which prince sponsored the early voyages of discovery?",
+    "answer": "Henry",
+    "accept": [
+      "Henry the Navigator",
+      "Prince Henry",
+      "Infante Dom Henrique"
+    ],
+    "reject": [
+      "John"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator",
+    "checked": true
+  },
+  {
+    "id": "pt-006",
+    "text": "Which navigator landed in Brazil in 1500?",
+    "answer": "Cabral",
+    "accept": [
+      "Pedro Álvares Cabral",
+      "Pedro Alvares Cabral"
+    ],
+    "reject": [
+      "Vasco da Gama"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+    "checked": true
+  },
+  {
+    "id": "pt-007",
+    "text": "Who led the first expedition to circle the globe?",
+    "answer": "Magellan",
+    "accept": [
+      "Ferdinand Magellan",
+      "Fernão de Magalhães",
+      "Magalhães"
+    ],
+    "reject": [
+      "Vasco da Gama"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+    "checked": true
+  },
+  {
+    "id": "pt-008",
+    "text": "Who was the first king of Portugal?",
+    "answer": "Afonso",
+    "accept": [
+      "Afonso Henriques",
+      "Afonso I",
+      "Dom Afonso Henriques"
+    ],
+    "reject": [
+      "Dinis",
+      "Sebastião"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afonso_I_of_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-009",
+    "text": "Which marquis rebuilt Lisbon after its disaster?",
+    "answer": "Pombal",
+    "accept": [
+      "Marquis of Pombal",
+      "Marquês de Pombal",
+      "Marques de Pombal"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sebasti%C3%A3o_Jos%C3%A9_de_Carvalho_e_Melo%2C_1st_Marquis_of_Pombal",
+    "checked": true
+  },
+  {
+    "id": "pt-010",
+    "text": "Which navigator first rounded the Cape of Good Hope?",
+    "answer": "Dias",
+    "accept": [
+      "Bartolomeu Dias",
+      "Bartholomew Dias",
+      "Diaz"
+    ],
+    "reject": [
+      "Vasco da Gama"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+    "checked": true
+  },
+  {
+    "id": "pt-011",
+    "text": "In which year did Portugal become a republic?",
+    "answer": "1910",
+    "accept": [],
+    "reject": [
+      "1974",
+      "1911"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/5_October_1910_revolution",
+    "checked": true
+  },
+  {
+    "id": "pt-012",
+    "text": "Which young king vanished in battle in Morocco in 1578?",
+    "answer": "Sebastian",
+    "accept": [
+      "Sebastião",
+      "Sebastiao",
+      "Dom Sebastião"
+    ],
+    "reject": [
+      "Manuel"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sebastian%2C_King_of_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-013",
+    "text": "What is the capital of Portugal?",
+    "answer": "Lisbon",
+    "accept": [
+      "Lisboa"
+    ],
+    "reject": [
+      "Porto"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lisbon",
+    "checked": true
+  },
+  {
+    "id": "pt-014",
+    "text": "Which northern city gave port wine its name?",
+    "answer": "Porto",
+    "accept": [
+      "Oporto"
+    ],
+    "reject": [
+      "Braga"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Porto",
+    "checked": true
+  },
+  {
+    "id": "pt-015",
+    "text": "Which river flows through Porto?",
+    "answer": "Douro",
+    "accept": [
+      "The Douro",
+      "Rio Douro"
+    ],
+    "reject": [
+      "Tagus",
+      "Minho"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Douro",
+    "checked": true
+  },
+  {
+    "id": "pt-016",
+    "text": "Which river meets the sea at Lisbon?",
+    "answer": "Tagus",
+    "accept": [
+      "Tejo",
+      "The Tagus",
+      "Rio Tejo"
+    ],
+    "reject": [
+      "Douro"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tagus",
+    "checked": true
+  },
+  {
+    "id": "pt-017",
+    "text": "Which southern region is known for beaches?",
+    "answer": "Algarve",
+    "accept": [
+      "The Algarve"
+    ],
+    "reject": [
+      "Alentejo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algarve",
+    "checked": true
+  },
+  {
+    "id": "pt-018",
+    "text": "Which riverside tower guarded Lisbon?",
+    "answer": "Belém Tower",
+    "accept": [
+      "Belém",
+      "Belem",
+      "Torre de Belém",
+      "Belem Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+    "checked": true
+  },
+  {
+    "id": "pt-019",
+    "text": "Which colourful palace sits on a hill in Sintra?",
+    "answer": "Pena",
+    "accept": [
+      "Pena Palace",
+      "Palácio da Pena",
+      "Palacio da Pena"
+    ],
+    "reject": [
+      "Queluz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pena_Palace",
+    "checked": true
+  },
+  {
+    "id": "pt-020",
+    "text": "Which old tram number climbs through Alfama?",
+    "answer": "28",
+    "accept": [
+      "Tram 28",
+      "28E",
+      "Twenty eight"
+    ],
+    "reject": [
+      "15"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trams_in_Lisbon",
+    "checked": true
+  },
+  {
+    "id": "pt-021",
+    "text": "Which is Lisbon's oldest hillside quarter?",
+    "answer": "Alfama",
+    "accept": [],
+    "reject": [
+      "Chiado",
+      "Baixa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alfama",
+    "checked": true
+  },
+  {
+    "id": "pt-022",
+    "text": "Which city has the oldest university and students in black capes?",
+    "answer": "Coimbra",
+    "accept": [],
+    "reject": [
+      "Évora"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/University_of_Coimbra",
+    "checked": true
+  },
+  {
+    "id": "pt-023",
+    "text": "Which Atlantic island is Funchal on?",
+    "answer": "Madeira",
+    "accept": [],
+    "reject": [
+      "São Miguel"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Funchal",
+    "checked": true
+  },
+  {
+    "id": "pt-024",
+    "text": "Which nine islands lie in mid-Atlantic?",
+    "answer": "Azores",
+    "accept": [
+      "The Azores",
+      "Açores",
+      "Acores"
+    ],
+    "reject": [
+      "Madeira"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azores",
+    "checked": true
+  },
+  {
+    "id": "pt-025",
+    "text": "Which Azores volcano is Portugal's highest mountain?",
+    "answer": "Pico",
+    "accept": [
+      "Mount Pico",
+      "Pico Mountain"
+    ],
+    "reject": [
+      "Estrela",
+      "Serra da Estrela"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pico",
+    "checked": true
+  },
+  {
+    "id": "pt-026",
+    "text": "Which star-named range is the highest on the mainland?",
+    "answer": "Estrela",
+    "accept": [
+      "Serra da Estrela"
+    ],
+    "reject": [
+      "Gerês"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Serra_da_Estrela",
+    "checked": true
+  },
+  {
+    "id": "pt-027",
+    "text": "Which fishing town has giant surf waves?",
+    "answer": "Nazaré",
+    "accept": [
+      "Nazare"
+    ],
+    "reject": [
+      "Ericeira",
+      "Peniche"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9%2C_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-028",
+    "text": "Which shrine town did three shepherd children make famous?",
+    "answer": "Fátima",
+    "accept": [
+      "Fatima"
+    ],
+    "reject": [
+      "Braga"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/F%C3%A1tima%2C_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-029",
+    "text": "Which Roman temple city is in the Alentejo?",
+    "answer": "Évora",
+    "accept": [
+      "Evora"
+    ],
+    "reject": [
+      "Beja"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roman_Temple_of_%C3%89vora",
+    "checked": true
+  },
+  {
+    "id": "pt-030",
+    "text": "Which red suspension bridge resembles the Golden Gate?",
+    "answer": "25 de Abril",
+    "accept": [
+      "25 de Abril Bridge",
+      "Ponte 25 de Abril",
+      "25 April Bridge",
+      "April 25 Bridge"
+    ],
+    "reject": [
+      "Vasco da Gama"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+    "checked": true
+  },
+  {
+    "id": "pt-031",
+    "text": "Which long bridge in Lisbon opened for Expo 98?",
+    "answer": "Vasco da Gama",
+    "accept": [
+      "Vasco da Gama Bridge",
+      "Ponte Vasco da Gama"
+    ],
+    "reject": [
+      "25 de Abril"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama_Bridge",
+    "checked": true
+  },
+  {
+    "id": "pt-032",
+    "text": "Which double-deck iron bridge is in Porto?",
+    "answer": "Dom Luís",
+    "accept": [
+      "Dom Luís I",
+      "Dom Luis",
+      "Dom Luis I",
+      "Luís I",
+      "Luis I",
+      "Luiz I"
+    ],
+    "reject": [
+      "Maria Pia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dom_Lu%C3%ADs_I_Bridge",
+    "checked": true
+  },
+  {
+    "id": "pt-033",
+    "text": "Which bookshop in Porto has a famous red staircase?",
+    "answer": "Lello",
+    "accept": [
+      "Livraria Lello"
+    ],
+    "reject": [
+      "Bertrand"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Livraria_Lello",
+    "checked": true
+  },
+  {
+    "id": "pt-034",
+    "text": "Which city has canals and colourful moliceiro boats?",
+    "answer": "Aveiro",
+    "accept": [],
+    "reject": [
+      "Tavira"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aveiro%2C_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-035",
+    "text": "Which northern city claims to be the nation's birthplace?",
+    "answer": "Guimarães",
+    "accept": [
+      "Guimaraes"
+    ],
+    "reject": [
+      "Braga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guimar%C3%A3es",
+    "checked": true
+  },
+  {
+    "id": "pt-036",
+    "text": "Which cape is Europe's mainland western tip?",
+    "answer": "Cabo da Roca",
+    "accept": [
+      "Roca"
+    ],
+    "reject": [
+      "Sagres"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cabo_da_Roca",
+    "checked": true
+  },
+  {
+    "id": "pt-037",
+    "text": "Which walled white town sells cherry liqueur in chocolate cups?",
+    "answer": "Óbidos",
+    "accept": [
+      "Obidos"
+    ],
+    "reject": [
+      "Marvão"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ginjinha",
+    "checked": true
+  },
+  {
+    "id": "pt-038",
+    "text": "Which national park is in the far north?",
+    "answer": "Peneda-Gerês",
+    "accept": [
+      "Gerês",
+      "Geres",
+      "Peneda-Geres"
+    ],
+    "reject": [
+      "Arrábida"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peneda-Ger%C3%AAs_National_Park",
+    "checked": true
+  },
+  {
+    "id": "pt-039",
+    "text": "Which Lisbon monastery holds Vasco da Gama's tomb?",
+    "answer": "Jerónimos",
+    "accept": [
+      "Jeronimos",
+      "Jerónimos Monastery",
+      "Mosteiro dos Jerónimos"
+    ],
+    "reject": [
+      "Batalha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",
+    "checked": true
+  },
+  {
+    "id": "pt-040",
+    "text": "Which Templar convent town has a famous ornate window?",
+    "answer": "Tomar",
+    "accept": [],
+    "reject": [
+      "Batalha"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Convent_of_Christ_(Tomar)",
+    "checked": true
+  },
+  {
+    "id": "pt-041",
+    "text": "Which Algarve town is the regional capital?",
+    "answer": "Faro",
+    "accept": [],
+    "reject": [
+      "Lagos",
+      "Albufeira"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Faro%2C_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-042",
+    "text": "Which chapel city is lined with human bones?",
+    "answer": "Évora",
+    "accept": [
+      "Evora"
+    ],
+    "reject": [
+      "Tomar"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Capela_dos_Ossos",
+    "checked": true
+  },
+  {
+    "id": "pt-043",
+    "text": "Which is Portugal's only land neighbour?",
+    "answer": "Spain",
+    "accept": [
+      "Espanha"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-044",
+    "text": "Which forward from Madeira wears number 7?",
+    "answer": "Ronaldo",
+    "accept": [
+      "Cristiano Ronaldo",
+      "Cristiano",
+      "CR7"
+    ],
+    "reject": [
+      "Figo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "checked": true
+  },
+  {
+    "id": "pt-045",
+    "text": "Which tournament did Portugal win in 2016?",
+    "answer": "Euro",
+    "accept": [
+      "Euros",
+      "Euro 2016",
+      "European Championship",
+      "UEFA Euro"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+    "checked": true
+  },
+  {
+    "id": "pt-046",
+    "text": "Who scored the winner in the 2016 final?",
+    "answer": "Éder",
+    "accept": [
+      "Eder"
+    ],
+    "reject": [
+      "Nani",
+      "Quaresma"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_final",
+    "checked": true
+  },
+  {
+    "id": "pt-047",
+    "text": "Who was top scorer at the 1966 World Cup?",
+    "answer": "Eusébio",
+    "accept": [
+      "Eusebio"
+    ],
+    "reject": [
+      "Figo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+    "checked": true
+  },
+  {
+    "id": "pt-048",
+    "text": "Which winger left Barcelona for Real Madrid in 2000?",
+    "answer": "Figo",
+    "accept": [
+      "Luís Figo",
+      "Luis Figo"
+    ],
+    "reject": [
+      "Rui Costa"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+    "checked": true
+  },
+  {
+    "id": "pt-049",
+    "text": "Which coach called himself the Special One?",
+    "answer": "Mourinho",
+    "accept": [
+      "José Mourinho",
+      "Jose Mourinho"
+    ],
+    "reject": [
+      "Villas-Boas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mourinho",
+    "checked": true
+  },
+  {
+    "id": "pt-050",
+    "text": "Which Lisbon club is known as the Eagles?",
+    "answer": "Benfica",
+    "accept": [
+      "SL Benfica"
+    ],
+    "reject": [
+      "Sporting",
+      "Porto"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+    "checked": true
+  },
+  {
+    "id": "pt-051",
+    "text": "Which club has a lion and green hoops?",
+    "answer": "Sporting",
+    "accept": [
+      "Sporting CP",
+      "Sporting Lisbon"
+    ],
+    "reject": [
+      "Benfica"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sporting_CP",
+    "checked": true
+  },
+  {
+    "id": "pt-052",
+    "text": "Which club won the 2004 Champions League?",
+    "answer": "Porto",
+    "accept": [
+      "FC Porto"
+    ],
+    "reject": [
+      "Benfica"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/FC_Porto",
+    "checked": true
+  },
+  {
+    "id": "pt-053",
+    "text": "Which goalkeeper scored the winning penalty against England in 2004?",
+    "answer": "Ricardo",
+    "accept": [],
+    "reject": [
+      "Patrício",
+      "Rui Patrício"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ricardo_(footballer%2C_born_1976)",
+    "checked": true
+  },
+  {
+    "id": "pt-054",
+    "text": "Which midfielder shone at Manchester United from 2020?",
+    "answer": "Bruno Fernandes",
+    "accept": [
+      "Fernandes",
+      "Bruno"
+    ],
+    "reject": [
+      "Bernardo Silva"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bruno_Fernandes",
+    "checked": true
+  },
+  {
+    "id": "pt-055",
+    "text": "Which defender with Real Madrid was born in Brazil?",
+    "answer": "Pepe",
+    "accept": [],
+    "reject": [
+      "Carvalho"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pepe_(footballer%2C_born_February_1983)",
+    "checked": true
+  },
+  {
+    "id": "pt-056",
+    "text": "Which country lost the 2016 final to Portugal?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Germany",
+      "Wales"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_final",
+    "checked": true
+  },
+  {
+    "id": "pt-057",
+    "text": "Which country beat Portugal in the Euro 2004 final?",
+    "answer": "Greece",
+    "accept": [],
+    "reject": [
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
+    "checked": true
+  },
+  {
+    "id": "pt-058",
+    "text": "Which marathon runner won gold in 1984?",
+    "answer": "Carlos Lopes",
+    "accept": [
+      "Lopes"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Lopes",
+    "checked": true
+  },
+  {
+    "id": "pt-059",
+    "text": "Which woman won marathon gold in Seoul?",
+    "answer": "Rosa Mota",
+    "accept": [
+      "Mota"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rosa_Mota",
+    "checked": true
+  },
+  {
+    "id": "pt-060",
+    "text": "Which triple jumper won gold in Beijing?",
+    "answer": "Nelson Évora",
+    "accept": [
+      "Nelson Evora",
+      "Évora",
+      "Evora"
+    ],
+    "reject": [
+      "Pichardo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nelson_%C3%89vora",
+    "checked": true
+  },
+  {
+    "id": "pt-061",
+    "text": "Who won triple jump gold in Tokyo?",
+    "answer": "Pichardo",
+    "accept": [
+      "Pedro Pichardo",
+      "Pedro Pablo Pichardo"
+    ],
+    "reject": [
+      "Évora"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pedro_Pichardo",
+    "checked": true
+  },
+  {
+    "id": "pt-062",
+    "text": "Which futsal wizard was called the Magician?",
+    "answer": "Ricardinho",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ricardinho_(futsal_player%2C_born_1985)",
+    "checked": true
+  },
+  {
+    "id": "pt-063",
+    "text": "Which resort's racetrack hosted the Portuguese Grand Prix?",
+    "answer": "Estoril",
+    "accept": [],
+    "reject": [
+      "Portimão"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Circuito_do_Estoril",
+    "checked": true
+  },
+  {
+    "id": "pt-064",
+    "text": "Which custard tart is dusted with cinnamon?",
+    "answer": "Pastel de nata",
+    "accept": [
+      "Pastéis de nata",
+      "Pasteis de nata",
+      "Nata",
+      "Natas",
+      "Pastel de Belém"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pastel_de_nata",
+    "checked": true
+  },
+  {
+    "id": "pt-065",
+    "text": "Which salted fish has a recipe for every day?",
+    "answer": "Bacalhau",
+    "accept": [
+      "Cod",
+      "Salt cod",
+      "Codfish"
+    ],
+    "reject": [
+      "Sardine"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bacalhau",
+    "checked": true
+  },
+  {
+    "id": "pt-066",
+    "text": "Which grilled fish is the smell of June in Lisbon?",
+    "answer": "Sardines",
+    "accept": [
+      "Sardine",
+      "Sardinhas",
+      "Sardinha"
+    ],
+    "reject": [
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sardines_as_food",
+    "checked": true
+  },
+  {
+    "id": "pt-067",
+    "text": "Which spicy chilli sauce goes on chicken?",
+    "answer": "Piri-piri",
+    "accept": [
+      "Piri piri",
+      "Peri-peri",
+      "Peri peri"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Piri_piri",
+    "checked": true
+  },
+  {
+    "id": "pt-068",
+    "text": "Which Porto sandwich drowns in cheese and sauce?",
+    "answer": "Francesinha",
+    "accept": [],
+    "reject": [
+      "Bifana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francesinha",
+    "checked": true
+  },
+  {
+    "id": "pt-069",
+    "text": "Which pork sandwich is a quick favourite?",
+    "answer": "Bifana",
+    "accept": [],
+    "reject": [
+      "Francesinha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bifana",
+    "checked": true
+  },
+  {
+    "id": "pt-070",
+    "text": "Which green soup has kale and chouriço?",
+    "answer": "Caldo verde",
+    "accept": [],
+    "reject": [
+      "Açorda"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caldo_verde",
+    "checked": true
+  },
+  {
+    "id": "pt-071",
+    "text": "Which fortified wine comes from the Douro?",
+    "answer": "Port",
+    "accept": [
+      "Port wine",
+      "Vinho do Porto"
+    ],
+    "reject": [
+      "Madeira",
+      "Sherry"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_wine",
+    "checked": true
+  },
+  {
+    "id": "pt-072",
+    "text": "Which young \"green\" wine comes from the north?",
+    "answer": "Vinho verde",
+    "accept": [
+      "Verde"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vinho_Verde",
+    "checked": true
+  },
+  {
+    "id": "pt-073",
+    "text": "Which cherry liqueur is served in Lisbon?",
+    "answer": "Ginjinha",
+    "accept": [
+      "Ginja"
+    ],
+    "reject": [
+      "Licor Beirão"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ginjinha",
+    "checked": true
+  },
+  {
+    "id": "pt-074",
+    "text": "Which smoked sausage is like chorizo?",
+    "answer": "Chouriço",
+    "accept": [
+      "Chourico"
+    ],
+    "reject": [
+      "Alheira"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chorizo",
+    "checked": true
+  },
+  {
+    "id": "pt-075",
+    "text": "Which breadier sausage was a trick by Jewish families?",
+    "answer": "Alheira",
+    "accept": [
+      "Alheiras"
+    ],
+    "reject": [
+      "Morcela"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alheira",
+    "checked": true
+  },
+  {
+    "id": "pt-076",
+    "text": "Which pork and clams dish is from the Alentejo?",
+    "answer": "Alentejana",
+    "accept": [
+      "Carne de porco à alentejana",
+      "Porco à alentejana"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carne_de_porco_%C3%A0_alentejana",
+    "checked": true
+  },
+  {
+    "id": "pt-077",
+    "text": "Which bean and meat stew is a national dish?",
+    "answer": "Feijoada",
+    "accept": [
+      "Cozido"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Feijoada",
+    "checked": true
+  },
+  {
+    "id": "pt-078",
+    "text": "Which seafood stew has a copper clam pot?",
+    "answer": "Cataplana",
+    "accept": [
+      "Caldeirada"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cataplana",
+    "checked": true
+  },
+  {
+    "id": "pt-079",
+    "text": "Which cod dish has matchstick potatoes and egg?",
+    "answer": "À Brás",
+    "accept": [
+      "Bacalhau à Brás",
+      "A Bras",
+      "Bacalhau a Bras",
+      "Brás",
+      "Bras"
+    ],
+    "reject": [
+      "Com natas"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bacalhau_%C3%A0_Br%C3%A1s",
+    "checked": true
+  },
+  {
+    "id": "pt-080",
+    "text": "Which Azores stew is cooked by volcano heat?",
+    "answer": "Cozido",
+    "accept": [
+      "Cozido das Furnas",
+      "Furnas stew",
+      "Cozido à portuguesa"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Furnas",
+    "checked": true
+  },
+  {
+    "id": "pt-081",
+    "text": "Which Christmas ring cake has candied fruit?",
+    "answer": "Bolo rei",
+    "accept": [
+      "Bolo-rei"
+    ],
+    "reject": [
+      "Folar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_cake",
+    "checked": true
+  },
+  {
+    "id": "pt-082",
+    "text": "Which sponge cake is eaten at Easter?",
+    "answer": "Pão de ló",
+    "accept": [
+      "Pao de lo",
+      "Pão-de-ló"
+    ],
+    "reject": [
+      "Bolo rei"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A3o_de_L%C3%B3",
+    "checked": true
+  },
+  {
+    "id": "pt-083",
+    "text": "Which Lisbon beer has a red logo?",
+    "answer": "Sagres",
+    "accept": [],
+    "reject": [
+      "Super Bock"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Central_de_Cervejas",
+    "checked": true
+  },
+  {
+    "id": "pt-084",
+    "text": "Which beer is Porto's favourite?",
+    "answer": "Super Bock",
+    "accept": [
+      "Superbock"
+    ],
+    "reject": [
+      "Sagres"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Super_Bock",
+    "checked": true
+  },
+  {
+    "id": "pt-085",
+    "text": "Which yellow beans are a beer snack?",
+    "answer": "Lupini",
+    "accept": [
+      "Tremoços",
+      "Tremocos",
+      "Lupins",
+      "Lupin",
+      "Lupini beans"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lupin_bean",
+    "checked": true
+  },
+  {
+    "id": "pt-086",
+    "text": "Which mournful music means \"fate\"?",
+    "answer": "Fado",
+    "accept": [],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fado",
+    "checked": true
+  },
+  {
+    "id": "pt-087",
+    "text": "Which singer was the Queen of Fado?",
+    "answer": "Amália",
+    "accept": [
+      "Amalia",
+      "Amália Rodrigues",
+      "Amalia Rodrigues"
+    ],
+    "reject": [
+      "Mariza"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues",
+    "checked": true
+  },
+  {
+    "id": "pt-088",
+    "text": "What word means deep nostalgic longing?",
+    "answer": "Saudade",
+    "accept": [
+      "Saudades"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudade",
+    "checked": true
+  },
+  {
+    "id": "pt-089",
+    "text": "What are the painted blue tiles called?",
+    "answer": "Azulejos",
+    "accept": [
+      "Azulejo"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azulejo",
+    "checked": true
+  },
+  {
+    "id": "pt-090",
+    "text": "Who wrote the epic \"The Lusiads\"?",
+    "answer": "Camões",
+    "accept": [
+      "Camoes",
+      "Luís de Camões",
+      "Luis de Camoes",
+      "Luís Vaz de Camões"
+    ],
+    "reject": [
+      "Pessoa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+    "checked": true
+  },
+  {
+    "id": "pt-091",
+    "text": "Which poet wrote under many heteronyms?",
+    "answer": "Pessoa",
+    "accept": [
+      "Fernando Pessoa"
+    ],
+    "reject": [
+      "Camões"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Pessoa",
+    "checked": true
+  },
+  {
+    "id": "pt-092",
+    "text": "Which novelist won the 1998 Nobel Prize?",
+    "answer": "Saramago",
+    "accept": [
+      "José Saramago",
+      "Jose Saramago"
+    ],
+    "reject": [
+      "Lobo Antunes"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Saramago",
+    "checked": true
+  },
+  {
+    "id": "pt-093",
+    "text": "Who won Eurovision in 2017?",
+    "answer": "Salvador Sobral",
+    "accept": [
+      "Sobral"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salvador_Sobral",
+    "checked": true
+  },
+  {
+    "id": "pt-094",
+    "text": "Which ornate stone style is named after a king?",
+    "answer": "Manueline",
+    "accept": [
+      "Manuelino"
+    ],
+    "reject": [
+      "Baroque"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Manueline",
+    "checked": true
+  },
+  {
+    "id": "pt-095",
+    "text": "Which song signalled the 1974 revolution?",
+    "answer": "Grândola",
+    "accept": [
+      "Grândola, Vila Morena",
+      "Grandola Vila Morena",
+      "Grandola"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gr%C3%A2ndola%2C_Vila_Morena",
+    "checked": true
+  },
+  {
+    "id": "pt-096",
+    "text": "Which folk singer wrote \"Grândola, Vila Morena\"?",
+    "answer": "Zeca Afonso",
+    "accept": [
+      "José Afonso",
+      "Jose Afonso",
+      "Zeca"
+    ],
+    "reject": [
+      "Sérgio Godinho"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Afonso",
+    "checked": true
+  },
+  {
+    "id": "pt-097",
+    "text": "Which rock band sings \"Homem do Leme\"?",
+    "answer": "Xutos",
+    "accept": [
+      "Xutos & Pontapés",
+      "Xutos e Pontapés",
+      "Xutos & Pontapes",
+      "Xutos e Pontapes"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Xutos_%26_Pontap%C3%A9s",
+    "checked": true
+  },
+  {
+    "id": "pt-098",
+    "text": "Which painter told dark tales and has a museum in Cascais?",
+    "answer": "Paula Rego",
+    "accept": [
+      "Rego"
+    ],
+    "reject": [
+      "Vieira da Silva"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paula_Rego",
+    "checked": true
+  },
+  {
+    "id": "pt-099",
+    "text": "Which architect designed the 1998 Expo pavilion with a sagging roof?",
+    "answer": "Siza Vieira",
+    "accept": [
+      "Siza",
+      "Álvaro Siza",
+      "Alvaro Siza",
+      "Álvaro Siza Vieira"
+    ],
+    "reject": [
+      "Souto de Moura"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_Siza_Vieira",
+    "checked": true
+  },
+  {
+    "id": "pt-100",
+    "text": "Which rooster is a national symbol?",
+    "answer": "Barcelos",
+    "accept": [
+      "Rooster of Barcelos",
+      "Galo de Barcelos",
+      "Barcelos rooster"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rooster_of_Barcelos",
+    "checked": true
+  },
+  {
+    "id": "pt-101",
+    "text": "Which June saint does Porto honour with plastic hammers?",
+    "answer": "São João",
+    "accept": [
+      "Sao Joao",
+      "Saint John",
+      "St John",
+      "John"
+    ],
+    "reject": [
+      "Santo António"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto",
+    "checked": true
+  },
+  {
+    "id": "pt-102",
+    "text": "Which saint is honoured in Lisbon on 13 June?",
+    "answer": "Anthony",
+    "accept": [
+      "Saint Anthony",
+      "St Anthony",
+      "Santo António",
+      "Santo Antonio",
+      "António"
+    ],
+    "reject": [
+      "São João"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anthony_of_Padua",
+    "checked": true
+  },
+  {
+    "id": "pt-103",
+    "text": "Which former prime minister became UN chief in 2017?",
+    "answer": "Guterres",
+    "accept": [
+      "António Guterres",
+      "Antonio Guterres"
+    ],
+    "reject": [
+      "Barroso"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Guterres",
+    "checked": true
+  },
+  {
+    "id": "pt-104",
+    "text": "Which neurologist won the 1949 Nobel?",
+    "answer": "Egas Moniz",
+    "accept": [
+      "Moniz",
+      "António Egas Moniz"
+    ],
+    "reject": [
+      "Damásio"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+    "checked": true
+  },
+  {
+    "id": "pt-105",
+    "text": "Which \"fruit hat\" star was born in Marco de Canaveses?",
+    "answer": "Carmen Miranda",
+    "accept": [
+      "Miranda"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carmen_Miranda",
+    "checked": true
+  },
+  {
+    "id": "pt-106",
+    "text": "Which consul saved thousands of refugees with visas in 1940?",
+    "answer": "Sousa Mendes",
+    "accept": [
+      "Aristides de Sousa Mendes",
+      "Aristides"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aristides_de_Sousa_Mendes",
+    "checked": true
+  },
+  {
+    "id": "pt-107",
+    "text": "What currency came before the euro?",
+    "answer": "Escudo",
+    "accept": [
+      "Escudos"
+    ],
+    "reject": [
+      "Peseta"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_escudo",
+    "checked": true
+  },
+  {
+    "id": "pt-108",
+    "text": "Which two colours fill the flag: green and ...?",
+    "answer": "Red",
+    "accept": [
+      "Vermelho"
+    ],
+    "reject": [
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Portugal",
+    "checked": true
+  },
+  {
+    "id": "pt-109",
+    "text": "What is the national anthem?",
+    "answer": "A Portuguesa",
+    "accept": [
+      "Portuguesa"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A_Portuguesa",
+    "checked": true
+  },
+  {
+    "id": "pt-110",
+    "text": "Which day in April is Freedom Day?",
+    "answer": "25 April",
+    "accept": [
+      "April 25",
+      "25",
+      "25th April",
+      "25 de Abril",
+      "April 25th"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carnation_Revolution",
+    "checked": true
+  },
+  {
+    "id": "pt-111",
+    "text": "Which bark product does Portugal lead the world in?",
+    "answer": "Cork",
+    "accept": [
+      "Cortiça"
+    ],
+    "reject": [
+      "Rubber"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cork_(material)",
+    "checked": true
+  },
+  {
+    "id": "pt-112",
+    "text": "How do you say \"thank you\" if you are a man?",
+    "answer": "Obrigado",
+    "accept": [
+      "Obrigada"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_grammar",
+    "checked": true
+  },
+  {
+    "id": "pt-113",
+    "text": "Which day honours Camões and the nation?",
+    "answer": "10 June",
+    "accept": [
+      "June 10",
+      "10th June",
+      "10",
+      "10 de Junho"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Portugal_Day",
+    "checked": true
+  },
+  {
+    "id": "pt-114",
+    "text": "Which Portuguese-speaking giant lies across the Atlantic?",
+    "answer": "Brazil",
+    "accept": [
+      "Brasil"
+    ],
+    "reject": [
+      "Angola"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "checked": true
+  },
+  {
+    "id": "pt-115",
+    "text": "What nickname for Porto people means \"tripe eaters\"?",
+    "answer": "Tripeiros",
+    "accept": [
+      "Tripeiro"
+    ],
+    "reject": [
+      "Alfacinhas"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Porto",
+    "checked": true
+  },
+  {
+    "id": "pt-116",
+    "text": "What is Lisbon folk's lettuce nickname?",
+    "answer": "Alfacinhas",
+    "accept": [
+      "Alfacinha"
+    ],
+    "reject": [
+      "Tripeiros"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lisbon",
+    "checked": true
+  },
+  {
+    "id": "pt-117",
+    "text": "Which electronic toll system did Portugal pioneer?",
+    "answer": "Via Verde",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Via_Verde",
+    "checked": true
+  }
+]

@@ -18,6 +18,8 @@ export function checkQuestions(code: string, questions: Question[], minimum: num
     if (q.text.trim().split(/\s+/).length > 15) report("question is longer than 15 words");
     if (q.answer.length > 15) report("answer is longer than 15 characters");
     if (answer.length >= 4 && text.includes(answer)) report("question gives away the answer");
+    // Questions come up in any order, so "that cocktail" would point at nothing.
+    if (/\b(?:is|was|in|on|of|by|with|created|founded|tells) (?:that|those)\b/i.test(q.text)) report("question points back to another one");
     const right = [q.answer, ...q.accept].map(normalise);
     if (q.reject.some((r) => right.includes(normalise(r)))) report("a right answer is also rejected");
     if (!isCorrect(q, q.answer)) report("its own answer is not accepted");
