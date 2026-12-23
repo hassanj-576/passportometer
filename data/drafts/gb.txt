@@ -1,0 +1,135 @@
+In which year was the Battle of Hastings?|1066|||hi e|Battle of Hastings|1066
+Which king had six wives?|Henry VIII|Henry the Eighth;King Henry VIII;Henry 8|Henry VII|hi e|Henry VIII|six (wives~marriages)
+Who was prime minister for most of the Second World War?|Churchill|Winston Churchill;Sir Winston Churchill|Chamberlain;Attlee|hi e|Winston Churchill|prime minister
+Which 1215 charter limited the power of King John?|Magna Carta|The Magna Carta;Magna Charta||hi e|Magna Carta|1215
+Which 1666 disaster started in a bakery on Pudding Lane?|Great Fire|Great Fire of London;The Great Fire of London;Fire of London||hi e|Great Fire of London|1666
+Who tried to blow up Parliament in 1605?|Guy Fawkes|Fawkes;Guido Fawkes;Robert Catesby;Catesby||hi e|Gunpowder Plot|Fawkes
+Which admiral died winning the Battle of Trafalgar?|Nelson|Horatio Nelson;Lord Nelson;Admiral Nelson|Wellington|hi m|Horatio Nelson, 1st Viscount Nelson|Trafalgar
+Who beat Napoleon at Waterloo?|Wellington|Duke of Wellington;The Duke of Wellington;Arthur Wellesley||hi m|Arthur Wellesley, 1st Duke of Wellington|Waterloo
+Which wall did the Romans build across northern England?|Hadrian's Wall|Hadrian's;Hadrian|Antonine Wall|hi e|Hadrian's Wall|Roman
+Which queen reigned from 1837 to 1901?|Victoria|Queen Victoria|Elizabeth|hi m|Queen Victoria|1837
+Which Scottish king won at Bannockburn in 1314?|Robert Bruce|Robert the Bruce;The Bruce;Robert I;Bruce|William Wallace|hi h|Battle of Bannockburn|Bruce
+Which warrior queen of the Iceni fought the Romans?|Boudica|Boadicea;Boudicca;Queen Boudica||hi m|Boudica|Iceni
+Which last English king fell at Bosworth in 1485?|Richard III|Richard the Third;King Richard III|Henry VII|hi m|Battle of Bosworth Field|Richard III
+In which English city's car park was Richard III found?|Leicester|||hi h|Exhumation and reburial of Richard III of England|Leicester
+Who led England as Lord Protector after Charles I was executed?|Cromwell|Oliver Cromwell|Thomas Cromwell|hi m|Oliver Cromwell|Lord Protector
+In which year did women win equal voting rights with men?|1928|||hi h|Representation of the People (Equal Franchise) Act 1928|equal~women
+Which ship of Henry VIII sank in 1545 and was raised in 1982?|Mary Rose|The Mary Rose|Cutty Sark|hi h|Mary Rose|1545
+What is the capital of Wales?|Cardiff|Caerdydd|Swansea|pl e|Cardiff|capital
+What is the capital of Scotland?|Edinburgh||Glasgow|pl e|Edinburgh|capital
+What is the highest mountain in the UK?|Ben Nevis|Nevis|Snowdon;Scafell Pike|pl e|Ben Nevis|highest
+Which is the longest river in the UK?|Severn|River Severn;The Severn|Thames|pl h|River Severn|longest
+Which loch is said to hide a monster?|Loch Ness|Ness|Loch Lomond|pl e|Loch Ness Monster|Loch Ness
+Which prehistoric stone circle stands on Salisbury Plain?|Stonehenge||Avebury|pl e|Stonehenge|Salisbury Plain
+Which clock tower stands by the Houses of Parliament?|Big Ben|Elizabeth Tower;St Stephen's Tower||pl e|Big Ben|clock
+Which mountain is the highest in Wales?|Snowdon|Yr Wyddfa;Mount Snowdon|Ben Nevis|pl e|Snowdon|highest
+Which city is home to the Beatles and the Mersey?|Liverpool||Manchester|pl e|Liverpool|Mersey
+Which northern seaside town has a tower inspired by the Eiffel Tower?|Blackpool||Brighton|pl e|Blackpool Tower|Eiffel
+Which bridge at Newcastle tilts to let ships through?|Millennium|Gateshead Millennium Bridge;Millennium Bridge;Gateshead Bridge||pl h|Gateshead Millennium Bridge|tilt
+Which town is home to the Angel of the North?|Gateshead||Newcastle|pl m|Angel of the North|Gateshead
+Which basalt columns in Northern Ireland are blamed on a giant?|The Causeway|Giant's Causeway;Causeway;The Giant's Causeway||pl m|Giant's Causeway|basalt
+Which southwestern tip is mainland England's most westerly point?|Land's End|Lands End;Cornwall||pl m|Land's End|westerly
+Which city has a university, a Bridge of Sighs and the River Cam?|Cambridge||Oxford|pl m|Cambridge|Cam
+Which Somerset spa city did the Romans call Aquae Sulis?|Bath||Cheltenham;Wells|pl m|Bath, Somerset|Aquae Sulis
+Which town's steep street appeared in the Hovis bread advert?|Shaftesbury|Gold Hill||pl h|Gold Hill, Shaftesbury|Hovis
+Which Scottish city hosts the world's largest arts festival each August?|Edinburgh||Glasgow|pl e|Edinburgh Festival Fringe|largest
+Which motorway circles London?|M25|The M25|M1|pl e|M25 motorway|London
+Which steep-sided Somerset gorge gave its name to a cheese?|Cheddar|Cheddar Gorge||pl m|Cheddar Gorge|cheese
+In which year did England win the football World Cup?|1966|||sp e|1966 FIFA World Cup final|England
+Which player scored a hat-trick in the 1966 World Cup final?|Geoff Hurst|Hurst;Sir Geoff Hurst|Bobby Moore;Bobby Charlton|sp m|Geoff Hurst|hat.trick.{0,80}(World Cup final|1966)~(World Cup final|1966).{0,80}hat.trick
+Which club plays at Old Trafford?|Man United|Manchester United;Man Utd;United;Man U|Man City;Manchester City|sp e|Old Trafford|Manchester United
+Which club plays at Anfield?|Liverpool|Liverpool FC;LFC|Everton|sp e|Anfield|Liverpool
+Which manager won 13 Premier League titles?|Alex Ferguson|Sir Alex Ferguson;Ferguson;Fergie;Sir Alex|Arsene Wenger|sp e|Alex Ferguson|13 Premier League
+Which club won the league in 2016 at odds of 5,000 to 1?|Leicester City|Leicester;LCFC||sp m|Leicester City F.C.|5,?000
+Which team went a whole Premier League season unbeaten in 2003-04?|Arsenal|The Invincibles;AFC||sp m|The Invincibles (English football)|Arsenal
+Which tennis player won Wimbledon in 2013 and 2016?|Andy Murray|Murray;Sir Andy Murray|Tim Henman|sp e|Andy Murray|2013
+Which distance runner is famous for the Mobot?|Mo Farah|Farah;Sir Mo Farah;Mo|Sebastian Coe|sp m|Mo Farah|Mobot
+Which heptathlete won gold on London 2012's Super Saturday?|Jessica Ennis|Jess Ennis;Jessica Ennis-Hill;Ennis;Ennis-Hill;Jess Ennis-Hill|Kelly Holmes|sp m|Jessica Ennis-Hill|2012
+Who ran the first four-minute mile in 1954?|Roger Bannister|Bannister;Sir Roger Bannister||sp m|Roger Bannister|four.minute
+Which urn do England and Australia play cricket for?|The Ashes|Ashes||sp e|The Ashes|urn
+Which cricket ground is called the Home of Cricket?|Lord's|Lords;Lord's Cricket Ground|The Oval|sp e|Lord's|Home of Cricket
+Which horse race takes place at Aintree?|Grand National|The Grand National|Derby|sp m|Grand National|Aintree
+Which darts player won 16 world titles and was nicknamed The Power?|Phil Taylor|Taylor|Eric Bristow|sp m|Phil Taylor (darts player)|The Power
+Which driver equalled Michael Schumacher's seven Formula One titles?|Lewis Hamilton|Hamilton;Sir Lewis Hamilton|Jenson Button|sp e|Lewis Hamilton|seven
+Which ice dancers scored perfect sixes to "Bolero" in 1984?|Torvill & Dean|Torvill and Dean;Jayne Torvill and Christopher Dean;Torvill;Dean||sp m|Torvill and Dean|Bol[eé]ro
+Which rugby player kicked the winning drop goal in 2003?|Jonny Wilkinson|Wilkinson;Johnny Wilkinson|Martin Johnson|sp m|Jonny Wilkinson|drop goal
+Which rowing duel do Oxford and Cambridge hold on the Thames?|The Boat Race|Boat Race;The Oxford and Cambridge Boat Race||sp m|The Boat Race|Thames
+What is served with chips, wrapped in paper at the seaside?|Fish|Battered fish;Cod;Haddock||fo e|Fish and chips|fish
+Which minced lamb pie is topped with mashed potato?|Shepherd's pie|Shepherds pie|Cottage pie|fo m|Shepherd's pie|lamb~mutton
+Which Scottish dish is made from sheep's offal and oatmeal?|Haggis||Black pudding|fo e|Haggis|oatmeal
+What batter pudding is served with roast beef?|Yorkshire|Yorkshire pudding;Yorkshire puddings;Yorkshires;Yorkie||fo e|Yorkshire pudding|roast
+Which amphibian is "in the hole" when sausages meet batter?|Toad|A toad;Toad in the hole|Frog|fo e|Toad in the hole|sausage
+Which filled pastry was a Cornish miner's lunch?|Pasty|Cornish pasty;Pasties||fo m|Pasty|miner
+What yeast spread do people love or hate?|Marmite||Vegemite;Bovril|fo e|Marmite|yeast
+Which Welsh dish is melted cheese sauce on toast?|Welsh rarebit|Rarebit;Welsh rabbit||fo m|Welsh rarebit|toast
+Which jam and almond tart is linked to a Derbyshire town?|Bakewell|Bakewell tart;Bakewell pudding||fo m|Bakewell tart|almond~frangipane
+Which strawberry, meringue and cream mess comes from a famous school?|Eton mess|Eton||fo e|Eton mess|meringue
+Which curry, a chicken favourite, is claimed by Glasgow?|Tikka masala|Chicken tikka masala;CTM|Butter chicken|fo m|Chicken tikka masala|Glasgow
+Which orange Scottish fizzy drink is "made from girders"?|Irn-Bru|Irn Bru;Iron Brew||fo m|Irn-Bru|girders
+What is spread on a scone with clotted cream?|Jam|Strawberry jam||fo e|Cream tea|jam
+Which sausage-meat-wrapped boiled egg is a picnic classic?|Scotch egg|Scotch eggs||fo e|Scotch egg|sausage
+Which pub meal of bread, cheese and pickle is named after a farmhand?|Ploughman's|Ploughman's lunch;Ploughmans lunch;Ploughmans||fo m|Ploughman's lunch|cheese
+Which fried leftovers dish of potato and cabbage makes a noise?|Bubble & squeak|Bubble and squeak;Bubble||fo e|Bubble and squeak|cabbage
+Which biscuit famously triggered a VAT cake dispute?|Jaffa Cake|Jaffa Cakes;Jaffas||fo m|Jaffa Cakes|VAT~value.added
+Which band recorded "Abbey Road"?|The Beatles|Beatles|Rolling Stones|cu e|Abbey Road|Beatles
+Who wrote the Harry Potter books?|J. K. Rowling|Rowling;JK Rowling;Joanne Rowling||cu e|Harry Potter|Rowling
+Who wrote "Romeo and Juliet"?|Shakespeare|William Shakespeare|Marlowe|cu e|Romeo and Juliet|Shakespeare
+Which secret agent is known as 007?|James Bond|Bond||cu e|James Bond|007
+Which detective lives at 221B Baker Street?|Sherlock Holmes|Sherlock;Holmes|Poirot|cu e|221B Baker Street|Sherlock Holmes
+Which band's singer was Freddie Mercury?|Queen||Led Zeppelin|cu e|Freddie Mercury|Queen
+Which Time Lord travels in a blue police box?|Doctor Who|The Doctor;Dr Who||cu e|Doctor Who|police box
+Which soap is set in Albert Square?|EastEnders|East Enders|Coronation Street|cu m|EastEnders|Albert Square
+Which soap centres on the Rovers Return pub?|Coronation St|Coronation Street;Corrie|EastEnders;Emmerdale|cu e|Coronation Street|Rovers Return
+Which 1995 Oasis song is a fixture of every karaoke night?|Wonderwall||Don't Look Back in Anger|cu e|Wonderwall (song)|1995
+Which girl group sang "Wannabe" in 1996?|Spice Girls|The Spice Girls|Girls Aloud|cu e|Wannabe (song)|Spice Girls
+Which hotel comedy starred John Cleese as Basil?|Fawlty Towers|Fawlty||cu e|Fawlty Towers|Cleese
+Which cake competition takes place in a tent?|Bake Off|Great British Bake Off;The Great British Bake Off;GBBO;The Bake Off||cu e|The Great British Bake Off|baking
+Which Dickens miser is visited by three ghosts?|Scrooge|Ebenezer Scrooge|Fagin|cu e|Ebenezer Scrooge|Christmas Carol
+Which bear from Peru loves marmalade sandwiches?|Paddington|Paddington Bear|Winnie the Pooh;Rupert|cu e|Paddington Bear|marmalade
+Which clay inventor lives with a dog called Gromit?|Wallace|Wallace and Gromit||cu e|Wallace and Gromit|inventor
+Which mysterious Bristol street artist painted "Girl with Balloon"?|Banksy|||cu e|Banksy|Girl with Balloon
+Which festival takes place at Worthy Farm in Somerset?|Glastonbury|Glasto;Glastonbury Festival|Reading|cu m|Glastonbury Festival|Worthy Farm
+Mr Darcy appears in Jane Austen's "Pride and ..." what?|Prejudice|Pride and Prejudice|Sensibility|cu e|Pride and Prejudice|Darcy
+Who discovered penicillin?|Fleming|Alexander Fleming;Sir Alexander Fleming|Ian Fleming|pe e|Alexander Fleming|penicillin
+Who wrote "On the Origin of Species"?|Darwin|Charles Darwin||pe e|On the Origin of Species|Darwin
+Which codebreaker worked on Enigma at Bletchley Park?|Alan Turing|Turing||pe m|Alan Turing|Enigma
+Who was Britain's first woman prime minister?|Thatcher|Margaret Thatcher;Maggie Thatcher;Maggie|Theresa May;Liz Truss|pe e|Margaret Thatcher|first (female~woman)
+Which nurse was the Lady with the Lamp?|Nightingale|Florence Nightingale|Edith Cavell|pe e|Florence Nightingale|Lamp
+Who invented the World Wide Web in 1989?|Tim Berners-Lee|Berners-Lee;Berners Lee;Sir Tim Berners-Lee;Tim Berners Lee||pe m|Tim Berners-Lee|World Wide Web
+Which physicist wrote "A Brief History of Time"?|Stephen Hawking|Hawking|Brian Cox|pe e|Stephen Hawking|Brief History
+Which naturalist narrated "Planet Earth" and "The Blue Planet"?|Attenborough|David Attenborough;Sir David Attenborough|Chris Packham|pe e|David Attenborough|Blue Planet
+Who worked out gravity, supposedly thanks to an apple?|Isaac Newton|Newton;Sir Isaac Newton||pe e|Isaac Newton|apple
+Which suffragette leader founded the WSPU?|Pankhurst|Emmeline Pankhurst;Mrs Pankhurst|Emily Davison|pe h|Emmeline Pankhurst|WSPU
+Which engineer built the Great Western Railway?|Brunel|Isambard Kingdom Brunel;Isambard Brunel;IK Brunel|Stephenson|pe h|Isambard Kingdom Brunel|Great Western
+Which British explorer reached the South Pole in 1912, weeks after Amundsen?|Captain Scott|Scott;Robert Falcon Scott;Robert Scott|Shackleton|pe m|Robert Falcon Scott|South Pole
+Which saint is Scotland's patron?|Andrew|St Andrew;Saint Andrew|George;David|pe e|Andrew the Apostle|patron saint.{0,120}Scotland
+What is the UK flag called?|Union Jack|Union Flag;The Union Jack||ev e|Union Jack|flag
+What currency do people use in the UK?|Pound|Pound sterling;Pounds;Sterling;GBP;Quid|Euro|ev e|Pound sterling|currency
+What slang word means one pound?|Quid|A quid|Fiver;Tenner|ev e|Pound sterling|quid
+On which night do Britons light bonfires and fireworks?|Bonfire Night|Guy Fawkes Night;5 November;November 5;5th November;Fireworks Night||ev e|Guy Fawkes Night|bonfire
+Which emergency number do Britons dial?|999|112||ev e|999 (emergency telephone number)|emergency
+What do Britons politely form at a bus stop?|A queue|Queue;Line||ev e|Queue area|queue
+What is the London Underground's nickname?|The Tube|Tube||ev e|London Underground|the Tube
+Which day after Christmas is a public holiday?|Boxing Day|26 December;St Stephen's Day||ev e|Boxing Day|Christmas
+What colour are Britain's traditional phone boxes?|Red|||ev e|Red telephone box|red
+What is Scotland's national animal?|Unicorn|A unicorn|Stag|ev m|National symbols of Scotland|unicorn
+Which flower is worn to remember the war dead each November?|Poppy|A poppy;Poppies||ev e|Remembrance poppy|Remembrance
+What do pantomime audiences shout: "He's ..."?|Behind you|He's behind you||ev m|Pantomime|behind you
+Which rhyming slang phrase means stairs?|Apples & pears|Apples and pears;Apples||ev m|Rhyming slang|apples and pears
+Which hot drink is the British answer to every crisis?|Tea|A cup of tea;Cuppa;A cuppa;Cup of tea;Brew|Coffee|ev e|Tea in the United Kingdom|tea
+Which Scottish island is home to the Old Man of Storr?|Skye|Isle of Skye|Mull|pl h|The Storr|Skye
+Which poet wrote "Auld Lang Syne"?|Robert Burns|Burns;Rabbie Burns|Walter Scott|cu m|Auld Lang Syne|Burns
+Which Welsh poet wrote "Do not go gentle into that good night"?|Dylan Thomas|Thomas|R. S. Thomas|cu h|Do not go gentle into that good night|Dylan Thomas
+Which cathedral has Britain's tallest church spire?|Salisbury|Salisbury Cathedral|Lincoln;Norwich|pl h|Salisbury Cathedral|tallest
+Which is the largest lake in the UK by area?|Lough Neagh|Neagh|Loch Ness;Windermere;Loch Lomond|pl h|Lough Neagh|largest
+Which king was beheaded in 1649?|Charles I|Charles the First;King Charles I;Charles 1|Charles II;James I|hi m|Charles I of England|1649
+Which glass exhibition hall burned down in 1936?|Crystal Palace|The Crystal Palace||hi h|The Crystal Palace|1936
+Who painted "The Hay Wain"?|Constable|John Constable|Turner;Gainsborough|cu h|The Hay Wain|Constable
+Which scientist's X-ray images helped reveal the shape of DNA?|Franklin|Rosalind Franklin|Marie Curie|pe h|Rosalind Franklin|DNA
+Which Lancashire pastry is filled with currants?|Eccles cake|Eccles;Eccles cakes|Chorley cake|fo h|Eccles cake|currant
+Which Cornish attraction grows rainforest plants in giant domes?|Eden Project|The Eden Project||pl m|Eden Project|Cornwall
+Which Scottish soup is made with smoked haddock?|Cullen skink|||fo h|Cullen skink|haddock
+Which sport uses granite from the island of Ailsa Craig?|Curling||Bowls|sp h|Ailsa Craig|curling
+Which king abdicated in 1936?|Edward VIII|Edward the Eighth;King Edward VIII;Edward 8|Edward VII;George VI|hi m|Edward VIII|abdicat
+Which nurse from Norfolk was executed in Belgium in 1915?|Edith Cavell|Cavell|Florence Nightingale|pe h|Edith Cavell|1915
+Which Wiltshire village sits inside a huge stone circle?|Avebury||Stonehenge|pl h|Avebury|stone circle

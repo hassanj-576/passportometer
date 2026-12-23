@@ -1,0 +1,2006 @@
+[
+  {
+    "id": "ng-001",
+    "text": "In which year did Nigeria become independent?",
+    "answer": "1960",
+    "accept": [
+      "1 October 1960",
+      "October 1960"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-002",
+    "text": "Which country ruled Nigeria before independence?",
+    "answer": "Britain",
+    "accept": [
+      "United Kingdom",
+      "UK",
+      "England",
+      "Great Britain",
+      "The British"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colonial_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-003",
+    "text": "On which date is Nigeria's Independence Day?",
+    "answer": "1 October",
+    "accept": [
+      "October 1",
+      "1st October",
+      "October 1st",
+      "Oct 1"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Nigeria)",
+    "checked": true
+  },
+  {
+    "id": "ng-004",
+    "text": "Who was Nigeria's first president?",
+    "answer": "Azikiwe",
+    "accept": [
+      "Nnamdi Azikiwe",
+      "Zik",
+      "Dr Nnamdi Azikiwe"
+    ],
+    "reject": [
+      "Awolowo",
+      "Balewa"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+    "checked": true
+  },
+  {
+    "id": "ng-005",
+    "text": "Who was Nigeria's first and only prime minister?",
+    "answer": "Tafawa Balewa",
+    "accept": [
+      "Balewa",
+      "Abubakar Tafawa Balewa",
+      "Sir Abubakar Tafawa Balewa"
+    ],
+    "reject": [
+      "Azikiwe"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abubakar_Tafawa_Balewa",
+    "checked": true
+  },
+  {
+    "id": "ng-006",
+    "text": "In which year were Northern and Southern Nigeria amalgamated?",
+    "answer": "1914",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colonial_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-007",
+    "text": "Which British governor amalgamated Nigeria?",
+    "answer": "Lugard",
+    "accept": [
+      "Frederick Lugard",
+      "Lord Lugard",
+      "Sir Frederick Lugard"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frederick_Lugard%2C_1st_Baron_Lugard",
+    "checked": true
+  },
+  {
+    "id": "ng-008",
+    "text": "Which journalist is credited with suggesting the name Nigeria?",
+    "answer": "Flora Shaw",
+    "accept": [
+      "Flora",
+      "Flora Lugard",
+      "Lady Lugard",
+      "Shaw"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flora_Shaw%2C_Baroness_Lugard",
+    "checked": true
+  },
+  {
+    "id": "ng-009",
+    "text": "Which ancient kingdom is famous for its bronzes?",
+    "answer": "Benin",
+    "accept": [
+      "Kingdom of Benin",
+      "Benin Kingdom",
+      "Bini",
+      "Benin Empire"
+    ],
+    "reject": [
+      "Ife"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+    "checked": true
+  },
+  {
+    "id": "ng-010",
+    "text": "Which culture made terracotta heads more than 2,000 years ago?",
+    "answer": "Nok",
+    "accept": [
+      "Nok culture"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nok_culture",
+    "checked": true
+  },
+  {
+    "id": "ng-011",
+    "text": "Which women's revolt broke out in southeastern Nigeria in 1929?",
+    "answer": "Aba Women's War",
+    "accept": [
+      "Aba Women's Riot",
+      "Aba Women's Riots",
+      "Women's War",
+      "Aba",
+      "Aba riots",
+      "Aba women riot"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Women's_War",
+    "checked": true
+  },
+  {
+    "id": "ng-012",
+    "text": "Which city was Nigeria's capital before Abuja?",
+    "answer": "Lagos",
+    "accept": [],
+    "reject": [
+      "Calabar"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lagos",
+    "checked": true
+  },
+  {
+    "id": "ng-013",
+    "text": "Which scholar founded the Sokoto Caliphate?",
+    "answer": "Usman dan Fodio",
+    "accept": [
+      "Dan Fodio",
+      "Uthman dan Fodio",
+      "Usman Danfodiyo",
+      "Othman dan Fodio"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Usman_dan_Fodio",
+    "checked": true
+  },
+  {
+    "id": "ng-014",
+    "text": "Which Yoruba empire was famous for its cavalry?",
+    "answer": "Oyo",
+    "accept": [
+      "Oyo Empire",
+      "Old Oyo"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oyo_Empire",
+    "checked": true
+  },
+  {
+    "id": "ng-015",
+    "text": "Which queen of Zazzau was a legendary warrior?",
+    "answer": "Amina",
+    "accept": [
+      "Queen Amina"
+    ],
+    "reject": [
+      "Moremi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amina",
+    "checked": true
+  },
+  {
+    "id": "ng-016",
+    "text": "Who led Nigeria back to civilian rule as president in 1999?",
+    "answer": "Obasanjo",
+    "accept": [
+      "Olusegun Obasanjo",
+      "OBJ",
+      "Baba Iyabo"
+    ],
+    "reject": [
+      "Yar'Adua"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+    "checked": true
+  },
+  {
+    "id": "ng-017",
+    "text": "Which businessman was widely seen as winner of the 1993 election?",
+    "answer": "Abiola",
+    "accept": [
+      "MKO Abiola",
+      "M. K. O. Abiola",
+      "Moshood Abiola",
+      "MKO"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moshood_Abiola",
+    "checked": true
+  },
+  {
+    "id": "ng-018",
+    "text": "What is the capital of Nigeria?",
+    "answer": "Abuja",
+    "accept": [
+      "FCT"
+    ],
+    "reject": [
+      "Lagos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abuja",
+    "checked": true
+  },
+  {
+    "id": "ng-019",
+    "text": "Which is Nigeria's largest city?",
+    "answer": "Lagos",
+    "accept": [
+      "Eko",
+      "Lasgidi"
+    ],
+    "reject": [
+      "Kano",
+      "Abuja"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lagos",
+    "checked": true
+  },
+  {
+    "id": "ng-020",
+    "text": "Which great river gave the country its name?",
+    "answer": "Niger",
+    "accept": [
+      "River Niger",
+      "Niger River"
+    ],
+    "reject": [
+      "Benue"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger_River",
+    "checked": true
+  },
+  {
+    "id": "ng-021",
+    "text": "Which river meets the Niger at Lokoja?",
+    "answer": "Benue",
+    "accept": [
+      "River Benue",
+      "Benue River"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lokoja",
+    "checked": true
+  },
+  {
+    "id": "ng-022",
+    "text": "Which huge rock overlooks Abuja on the road from Kaduna?",
+    "answer": "Zuma Rock",
+    "accept": [
+      "Zuma"
+    ],
+    "reject": [
+      "Aso Rock",
+      "Olumo Rock"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zuma_Rock",
+    "checked": true
+  },
+  {
+    "id": "ng-023",
+    "text": "Which rock gives its name to the seat of Nigeria's presidency?",
+    "answer": "Aso Rock",
+    "accept": [
+      "Aso",
+      "Aso Villa"
+    ],
+    "reject": [
+      "Zuma Rock"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aso_Rock",
+    "checked": true
+  },
+  {
+    "id": "ng-024",
+    "text": "Which rock in Abeokuta sheltered people during wars?",
+    "answer": "Olumo Rock",
+    "accept": [
+      "Olumo"
+    ],
+    "reject": [
+      "Zuma Rock",
+      "Aso Rock"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olumo_Rock",
+    "checked": true
+  },
+  {
+    "id": "ng-025",
+    "text": "How many states does Nigeria have?",
+    "answer": "36",
+    "accept": [
+      "Thirty six",
+      "Thirty-six",
+      "36 states"
+    ],
+    "reject": [
+      "37"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/States_of_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-026",
+    "text": "Which state is known as the Centre of Excellence?",
+    "answer": "Lagos",
+    "accept": [
+      "Lagos State"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lagos_State",
+    "checked": true
+  },
+  {
+    "id": "ng-027",
+    "text": "Which mountain resort in Cross River has a long cable car?",
+    "answer": "Obudu",
+    "accept": [
+      "Obudu Cattle Ranch",
+      "Obudu Mountain Resort",
+      "Obudu Ranch",
+      "Obudu Ranch Resort"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Obudu_Mountain_Resort",
+    "checked": true
+  },
+  {
+    "id": "ng-028",
+    "text": "Which game reserve in Bauchi has warm springs?",
+    "answer": "Yankari",
+    "accept": [
+      "Yankari National Park",
+      "Yankari Game Reserve"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yankari_Game_Reserve",
+    "checked": true
+  },
+  {
+    "id": "ng-029",
+    "text": "Which northern city is known for its ancient dye pits?",
+    "answer": "Kano",
+    "accept": [],
+    "reject": [
+      "Kaduna",
+      "Katsina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kano_(city)",
+    "checked": true
+  },
+  {
+    "id": "ng-030",
+    "text": "Which city is called the Coal City?",
+    "answer": "Enugu",
+    "accept": [],
+    "reject": [
+      "Jos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Enugu_State",
+    "checked": true
+  },
+  {
+    "id": "ng-031",
+    "text": "Which city is known as the Garden City?",
+    "answer": "Port Harcourt",
+    "accept": [
+      "PH",
+      "Pitakwa",
+      "Port Harcout"
+    ],
+    "reject": [
+      "Benin City"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_Harcourt",
+    "checked": true
+  },
+  {
+    "id": "ng-032",
+    "text": "Which city is home to Nigeria's oldest university?",
+    "answer": "Ibadan",
+    "accept": [],
+    "reject": [
+      "Nsukka",
+      "Lagos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/University_of_Ibadan",
+    "checked": true
+  },
+  {
+    "id": "ng-033",
+    "text": "Which plateau city is known for its cool weather?",
+    "answer": "Jos",
+    "accept": [],
+    "reject": [
+      "Enugu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos",
+    "checked": true
+  },
+  {
+    "id": "ng-034",
+    "text": "Which Yoruba sacred grove is a World Heritage Site?",
+    "answer": "Osun-Osogbo",
+    "accept": [
+      "Osun Osogbo",
+      "Osogbo",
+      "Oshogbo",
+      "Osun Oshogbo",
+      "Osun",
+      "Osun grove"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Osun-Osogbo",
+    "checked": true
+  },
+  {
+    "id": "ng-035",
+    "text": "Which Lagos bridge was Africa's longest when it opened in 1990?",
+    "answer": "Third Mainland",
+    "accept": [
+      "Third Mainland Bridge",
+      "3rd Mainland Bridge",
+      "Third mainland"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Third_Mainland_Bridge",
+    "checked": true
+  },
+  {
+    "id": "ng-036",
+    "text": "Which community on stilts sits in the Lagos lagoon?",
+    "answer": "Makoko",
+    "accept": [],
+    "reject": [
+      "Ajegunle"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makoko",
+    "checked": true
+  },
+  {
+    "id": "ng-037",
+    "text": "What is the nickname of Nigeria's men's football team?",
+    "answer": "Super Eagles",
+    "accept": [
+      "The Super Eagles",
+      "Eagles"
+    ],
+    "reject": [
+      "Super Falcons"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nigeria_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ng-038",
+    "text": "What is the nickname of Nigeria's women's football team?",
+    "answer": "Super Falcons",
+    "accept": [
+      "Falcons",
+      "The Super Falcons"
+    ],
+    "reject": [
+      "Super Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nigeria_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ng-039",
+    "text": "In which year did Nigeria win Olympic football gold?",
+    "answer": "1996",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ng-040",
+    "text": "Which player was \"so good they named him twice\"?",
+    "answer": "Okocha",
+    "accept": [
+      "Jay-Jay Okocha",
+      "Jay Jay Okocha",
+      "JJ Okocha",
+      "Jay-Jay",
+      "Austin Okocha"
+    ],
+    "reject": [
+      "Kanu"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jay-Jay_Okocha",
+    "checked": true
+  },
+  {
+    "id": "ng-041",
+    "text": "Which striker was African Footballer of the Year in 2023?",
+    "answer": "Osimhen",
+    "accept": [
+      "Victor Osimhen"
+    ],
+    "reject": [
+      "Lookman"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victor_Osimhen",
+    "checked": true
+  },
+  {
+    "id": "ng-042",
+    "text": "Who scored Nigeria's first World Cup goal, crying in the net?",
+    "answer": "Yekini",
+    "accept": [
+      "Rashidi Yekini"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rashidi_Yekini",
+    "checked": true
+  },
+  {
+    "id": "ng-043",
+    "text": "Which Arsenal and Inter forward founded a heart foundation?",
+    "answer": "Kanu",
+    "accept": [
+      "Nwankwo Kanu",
+      "Kanu Nwankwo"
+    ],
+    "reject": [
+      "Okocha"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nwankwo_Kanu",
+    "checked": true
+  },
+  {
+    "id": "ng-044",
+    "text": "Which woman has won African footballer of the year a record six times?",
+    "answer": "Asisat Oshoala",
+    "accept": [
+      "Oshoala",
+      "Asisat"
+    ],
+    "reject": [
+      "Perpetua Nkwocha"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asisat_Oshoala",
+    "checked": true
+  },
+  {
+    "id": "ng-045",
+    "text": "Which hurdler broke the 100m hurdles world record in 2022?",
+    "answer": "Tobi Amusan",
+    "accept": [
+      "Amusan",
+      "Tobi",
+      "Oluwatobiloba Amusan"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tobi_Amusan",
+    "checked": true
+  },
+  {
+    "id": "ng-046",
+    "text": "Which long jumper won Olympic gold in Atlanta?",
+    "answer": "Chioma Ajunwa",
+    "accept": [
+      "Ajunwa",
+      "Chioma"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chioma_Ajunwa",
+    "checked": true
+  },
+  {
+    "id": "ng-047",
+    "text": "Which Nigerian boxer won world middleweight and light heavyweight titles?",
+    "answer": "Dick Tiger",
+    "accept": [
+      "Tiger"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dick_Tiger",
+    "checked": true
+  },
+  {
+    "id": "ng-048",
+    "text": "Which fighter called The Nigerian Nightmare was a UFC welterweight champion?",
+    "answer": "Usman",
+    "accept": [
+      "Kamaru Usman"
+    ],
+    "reject": [
+      "Adesanya"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kamaru_Usman",
+    "checked": true
+  },
+  {
+    "id": "ng-049",
+    "text": "Which Lagos-born fighter is called The Last Stylebender?",
+    "answer": "Adesanya",
+    "accept": [
+      "Israel Adesanya",
+      "Izzy"
+    ],
+    "reject": [
+      "Usman"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Israel_Adesanya",
+    "checked": true
+  },
+  {
+    "id": "ng-050",
+    "text": "Which Houston Rockets centre born in Lagos was nicknamed The Dream?",
+    "answer": "Olajuwon",
+    "accept": [
+      "Hakeem Olajuwon",
+      "Hakeem"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon",
+    "checked": true
+  },
+  {
+    "id": "ng-051",
+    "text": "Which coach led the Super Eagles to the 2013 AFCON title?",
+    "answer": "Stephen Keshi",
+    "accept": [
+      "Keshi",
+      "The Big Boss"
+    ],
+    "reject": [
+      "Clemens Westerhof"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stephen_Keshi",
+    "checked": true
+  },
+  {
+    "id": "ng-052",
+    "text": "Which traditional boxing style is popular among the Hausa?",
+    "answer": "Dambe",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dambe",
+    "checked": true
+  },
+  {
+    "id": "ng-053",
+    "text": "Which spicy tomato rice dish does Nigeria argue about with Ghana?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice",
+      "Party jollof"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "ng-054",
+    "text": "Which spicy grilled meat on a stick is a night-time favourite?",
+    "answer": "Suya",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suya",
+    "checked": true
+  },
+  {
+    "id": "ng-055",
+    "text": "What smooth white dough is made by beating boiled yam?",
+    "answer": "Pounded yam",
+    "accept": [
+      "Iyan",
+      "Poundo",
+      "Pounded yam fufu"
+    ],
+    "reject": [
+      "Eba",
+      "Amala"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pounded_yam",
+    "checked": true
+  },
+  {
+    "id": "ng-056",
+    "text": "Which swallow is made by stirring garri in hot water?",
+    "answer": "Eba",
+    "accept": [],
+    "reject": [
+      "Amala",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eba",
+    "checked": true
+  },
+  {
+    "id": "ng-057",
+    "text": "Which dark swallow is made from yam flour?",
+    "answer": "Amala",
+    "accept": [],
+    "reject": [
+      "Eba"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amala_(food)",
+    "checked": true
+  },
+  {
+    "id": "ng-058",
+    "text": "Which soup is made from ground melon seeds?",
+    "answer": "Egusi",
+    "accept": [
+      "Egusi soup"
+    ],
+    "reject": [
+      "Ogbono"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Egusi",
+    "checked": true
+  },
+  {
+    "id": "ng-059",
+    "text": "Which steamed bean pudding is wrapped in leaves or tins?",
+    "answer": "Moi moi",
+    "accept": [
+      "Moin moin",
+      "Moimoi",
+      "Moinmoin",
+      "Olele"
+    ],
+    "reject": [
+      "Akara"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moin_moin",
+    "checked": true
+  },
+  {
+    "id": "ng-060",
+    "text": "Which fried bean cake is a Saturday morning favourite?",
+    "answer": "Akara",
+    "accept": [
+      "Kosai",
+      "Acaraje"
+    ],
+    "reject": [
+      "Moi moi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Akara",
+    "checked": true
+  },
+  {
+    "id": "ng-061",
+    "text": "Which ball of fried dough is Nigeria's best-loved party snack?",
+    "answer": "Puff puff",
+    "accept": [
+      "Puff-puff",
+      "Puffpuff"
+    ],
+    "reject": [
+      "Chin chin",
+      "Buns"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Puff-puff",
+    "checked": true
+  },
+  {
+    "id": "ng-062",
+    "text": "Which small, crunchy fried dough snack has a doubled name?",
+    "answer": "Chin chin",
+    "accept": [
+      "Chin-chin",
+      "Chinchin"
+    ],
+    "reject": [
+      "Puff puff"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chin_chin",
+    "checked": true
+  },
+  {
+    "id": "ng-063",
+    "text": "What do Yoruba speakers call fried ripe plantain?",
+    "answer": "Dodo",
+    "accept": [],
+    "reject": [
+      "Boli"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fried_plantain",
+    "checked": true
+  },
+  {
+    "id": "ng-064",
+    "text": "What do Nigerians call roasted plantain?",
+    "answer": "Boli",
+    "accept": [
+      "Bole",
+      "Booli"
+    ],
+    "reject": [
+      "Dodo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boli_(plantain)",
+    "checked": true
+  },
+  {
+    "id": "ng-065",
+    "text": "Which draw soup is made from wild mango seeds?",
+    "answer": "Ogbono",
+    "accept": [
+      "Ogbono soup"
+    ],
+    "reject": [
+      "Egusi",
+      "Okra"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ogbono_soup",
+    "checked": true
+  },
+  {
+    "id": "ng-066",
+    "text": "Which rich vegetable soup comes from the Efik people?",
+    "answer": "Edikang ikong",
+    "accept": [
+      "Edikaikong",
+      "Edikang Ikong soup",
+      "Edi kang ikong"
+    ],
+    "reject": [
+      "Afang"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edikang_ikong",
+    "checked": true
+  },
+  {
+    "id": "ng-067",
+    "text": "Which red drink is brewed from hibiscus flowers?",
+    "answer": "Zobo",
+    "accept": [
+      "Zobo drink",
+      "Sobolo"
+    ],
+    "reject": [
+      "Kunu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "ng-068",
+    "text": "Which Northern drink is made from millet or sorghum?",
+    "answer": "Kunu",
+    "accept": [
+      "Kunun zaki",
+      "Kunu zaki"
+    ],
+    "reject": [
+      "Zobo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kunu",
+    "checked": true
+  },
+  {
+    "id": "ng-069",
+    "text": "Which Fanta, Sprite and bitters mix is a party cocktail?",
+    "answer": "Chapman",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chapman_(drink)",
+    "checked": true
+  },
+  {
+    "id": "ng-070",
+    "text": "What is tapped fresh from raffia or oil palms and drunk at weddings?",
+    "answer": "Palm wine",
+    "accept": [
+      "Palmwine",
+      "Emu",
+      "Oguro"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palm_wine",
+    "checked": true
+  },
+  {
+    "id": "ng-071",
+    "text": "Which cassava flakes are soaked with cold water, sugar and groundnuts?",
+    "answer": "Garri",
+    "accept": [
+      "Gari",
+      "Soaking garri",
+      "Ijebu garri"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garri",
+    "checked": true
+  },
+  {
+    "id": "ng-072",
+    "text": "Which fermented corn pap is eaten with akara?",
+    "answer": "Ogi",
+    "accept": [
+      "Akamu",
+      "Pap",
+      "Koko"
+    ],
+    "reject": [
+      "Agidi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ogi_(food)",
+    "checked": true
+  },
+  {
+    "id": "ng-073",
+    "text": "What is Nigeria's film industry nicknamed?",
+    "answer": "Nollywood",
+    "accept": [],
+    "reject": [
+      "Bollywood"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nollywood",
+    "checked": true
+  },
+  {
+    "id": "ng-074",
+    "text": "Who wrote \"Things Fall Apart\"?",
+    "answer": "Chinua Achebe",
+    "accept": [
+      "Achebe"
+    ],
+    "reject": [
+      "Soyinka"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+    "checked": true
+  },
+  {
+    "id": "ng-075",
+    "text": "Who is the main character of \"Things Fall Apart\"?",
+    "answer": "Okonkwo",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+    "checked": true
+  },
+  {
+    "id": "ng-076",
+    "text": "Who wrote \"Half of a Yellow Sun\"?",
+    "answer": "Adichie",
+    "accept": [
+      "Chimamanda Adichie",
+      "Chimamanda",
+      "Chimamanda Ngozi Adichie"
+    ],
+    "reject": [
+      "Achebe"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Half_of_a_Yellow_Sun",
+    "checked": true
+  },
+  {
+    "id": "ng-077",
+    "text": "Which musician created Afrobeat and founded the Kalakuta Republic?",
+    "answer": "Fela Kuti",
+    "accept": [
+      "Fela",
+      "Fela Anikulapo Kuti",
+      "Abami Eda"
+    ],
+    "reject": [
+      "Femi Kuti",
+      "Seun Kuti"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fela_Kuti",
+    "checked": true
+  },
+  {
+    "id": "ng-078",
+    "text": "Which singer calls himself the African Giant?",
+    "answer": "Burna Boy",
+    "accept": [
+      "Burna",
+      "Damini Ogulu"
+    ],
+    "reject": [
+      "Wizkid",
+      "Davido"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burna_Boy",
+    "checked": true
+  },
+  {
+    "id": "ng-079",
+    "text": "Which singer released \"Essence\" with Tems?",
+    "answer": "Wizkid",
+    "accept": [
+      "Wizzy",
+      "Starboy",
+      "Ayo Balogun"
+    ],
+    "reject": [
+      "Burna Boy",
+      "Davido"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Essence_(disambiguation)",
+    "checked": true
+  },
+  {
+    "id": "ng-080",
+    "text": "Which singer is known as OBO, or Omo Baba Olowo?",
+    "answer": "Davido",
+    "accept": [
+      "David Adeleke"
+    ],
+    "reject": [
+      "Wizkid"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Davido",
+    "checked": true
+  },
+  {
+    "id": "ng-081",
+    "text": "Which singer had a global hit with \"Calm Down\"?",
+    "answer": "Rema",
+    "accept": [
+      "Divine Ikubor"
+    ],
+    "reject": [
+      "Ayra Starr"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Calm_Down_(Rema_song)",
+    "checked": true
+  },
+  {
+    "id": "ng-082",
+    "text": "Which young singer had a hit with \"Rush\"?",
+    "answer": "Ayra Starr",
+    "accept": [
+      "Ayra"
+    ],
+    "reject": [
+      "Tems",
+      "Tiwa Savage"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rush_(Ayra_Starr_song)",
+    "checked": true
+  },
+  {
+    "id": "ng-083",
+    "text": "Which singer released \"Somebody's Son\" with Brandy?",
+    "answer": "Tiwa Savage",
+    "accept": [
+      "Tiwa"
+    ],
+    "reject": [
+      "Yemi Alade",
+      "Tems"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tiwa_Savage",
+    "checked": true
+  },
+  {
+    "id": "ng-084",
+    "text": "Which duo of twins sang \"Do Me\" and \"Personally\"?",
+    "answer": "P-Square",
+    "accept": [
+      "P Square",
+      "PSquare",
+      "Psquare"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P-Square",
+    "checked": true
+  },
+  {
+    "id": "ng-085",
+    "text": "Which singer's 2004 hit was \"African Queen\"?",
+    "answer": "2Baba",
+    "accept": [
+      "2face",
+      "2face Idibia",
+      "Tuface",
+      "Tuface Idibia",
+      "2Face",
+      "Innocent Idibia"
+    ],
+    "reject": [
+      "D'banj"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/African_Queen_(song)",
+    "checked": true
+  },
+  {
+    "id": "ng-086",
+    "text": "Which star sang \"Oliver Twist\"?",
+    "answer": "D'banj",
+    "accept": [
+      "Dbanj",
+      "The Koko Master"
+    ],
+    "reject": [
+      "Don Jazzy"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oliver_Twist_(D'banj_song)",
+    "checked": true
+  },
+  {
+    "id": "ng-087",
+    "text": "Which juju star is called King Sunny?",
+    "answer": "Sunny Ade",
+    "accept": [
+      "King Sunny Ade",
+      "KSA"
+    ],
+    "reject": [
+      "Ebenezer Obey"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_Sunny_Ad%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ng-088",
+    "text": "Which comic duo are Chinedu Ikedieze and Osita Iheme?",
+    "answer": "Aki and Pawpaw",
+    "accept": [
+      "Aki & Pawpaw",
+      "Aki na Ukwa",
+      "Aki and Paw Paw",
+      "Pawpaw and Aki"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Osita_Iheme",
+    "checked": true
+  },
+  {
+    "id": "ng-089",
+    "text": "Which actress is known as Omosexy?",
+    "answer": "Omotola",
+    "accept": [
+      "Omotola Jalade",
+      "Omotola Jalade Ekeinde",
+      "Omotola Jalade-Ekeinde"
+    ],
+    "reject": [
+      "Genevieve Nnaji"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Omotola_Jalade_Ekeinde",
+    "checked": true
+  },
+  {
+    "id": "ng-090",
+    "text": "Which film directed by Genevieve Nnaji was sold to Netflix in 2018?",
+    "answer": "Lionheart",
+    "accept": [],
+    "reject": [
+      "The Wedding Party"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lionheart_(2018_film)",
+    "checked": true
+  },
+  {
+    "id": "ng-091",
+    "text": "Which 2016 comedy about a Lagos marriage broke box office records?",
+    "answer": "Wedding Party",
+    "accept": [
+      "The Wedding Party"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Wedding_Party_(2016_film)",
+    "checked": true
+  },
+  {
+    "id": "ng-092",
+    "text": "Which hourglass-shaped instrument can imitate Yoruba speech?",
+    "answer": "Talking drum",
+    "accept": [
+      "Gangan",
+      "Dundun",
+      "The talking drum"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Talking_drum",
+    "checked": true
+  },
+  {
+    "id": "ng-093",
+    "text": "Which Yoruba masquerade dressed all in white honours the dead in Lagos?",
+    "answer": "Eyo",
+    "accept": [
+      "Eyo festival",
+      "Adamu Orisha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eyo_festival",
+    "checked": true
+  },
+  {
+    "id": "ng-094",
+    "text": "Which playwright won Africa's first Nobel Prize in Literature?",
+    "answer": "Wole Soyinka",
+    "accept": [
+      "Soyinka"
+    ],
+    "reject": [
+      "Achebe"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+    "checked": true
+  },
+  {
+    "id": "ng-095",
+    "text": "Which activist and mother of Fela fought for women's rights?",
+    "answer": "Ransome-Kuti",
+    "accept": [
+      "Funmilayo Ransome-Kuti",
+      "Funmilayo Ransome Kuti",
+      "Funmilayo",
+      "Funmilayo Kuti"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Funmilayo_Ransome-Kuti",
+    "checked": true
+  },
+  {
+    "id": "ng-096",
+    "text": "Which industrialist built a giant oil refinery in Lekki?",
+    "answer": "Dangote",
+    "accept": [
+      "Aliko Dangote"
+    ],
+    "reject": [
+      "Adenuga",
+      "Otedola"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dangote_refinery",
+    "checked": true
+  },
+  {
+    "id": "ng-097",
+    "text": "Which economist became head of the World Trade Organization in 2021?",
+    "answer": "Okonjo-Iweala",
+    "accept": [
+      "Ngozi Okonjo-Iweala",
+      "Ngozi",
+      "Okonjo Iweala",
+      "Ngozi Okonjo Iweala"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala",
+    "checked": true
+  },
+  {
+    "id": "ng-098",
+    "text": "Which NAFDAC boss fought fake drugs?",
+    "answer": "Dora Akunyili",
+    "accept": [
+      "Akunyili",
+      "Dora"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dora_Akunyili",
+    "checked": true
+  },
+  {
+    "id": "ng-099",
+    "text": "Which doctor contained Nigeria's first Ebola case in 2014?",
+    "answer": "Ameyo Adadevoh",
+    "accept": [
+      "Adadevoh",
+      "Stella Adadevoh",
+      "Dr Adadevoh",
+      "Ameyo Stella Adadevoh"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ameyo_Adadevoh",
+    "checked": true
+  },
+  {
+    "id": "ng-100",
+    "text": "Which writer and activist from Ogoniland was executed in 1995?",
+    "answer": "Ken Saro-Wiwa",
+    "accept": [
+      "Saro-Wiwa",
+      "Saro Wiwa",
+      "Ken Saro Wiwa"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ken_Saro-Wiwa",
+    "checked": true
+  },
+  {
+    "id": "ng-101",
+    "text": "Who was the first African Anglican bishop?",
+    "answer": "Ajayi Crowther",
+    "accept": [
+      "Samuel Ajayi Crowther",
+      "Crowther",
+      "Samuel Crowther",
+      "Bishop Ajayi Crowther"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther",
+    "checked": true
+  },
+  {
+    "id": "ng-102",
+    "text": "Who broke a world record with a cooking marathon in 2023?",
+    "answer": "Hilda Baci",
+    "accept": [
+      "Hilda",
+      "Baci"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hilda_Baci",
+    "checked": true
+  },
+  {
+    "id": "ng-103",
+    "text": "Who was the first premier of Nigeria's Western Region?",
+    "answer": "Awolowo",
+    "accept": [
+      "Obafemi Awolowo",
+      "Awo",
+      "Chief Awolowo",
+      "Chief Obafemi Awolowo"
+    ],
+    "reject": [
+      "Azikiwe"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Obafemi_Awolowo",
+    "checked": true
+  },
+  {
+    "id": "ng-104",
+    "text": "What currency do people use in Nigeria?",
+    "answer": "Naira",
+    "accept": [
+      "NGN",
+      "Nigerian naira"
+    ],
+    "reject": [
+      "Kobo",
+      "Cedi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nigerian_naira",
+    "checked": true
+  },
+  {
+    "id": "ng-105",
+    "text": "What are the two colours of Nigeria's flag?",
+    "answer": "Green and white",
+    "accept": [
+      "Green white",
+      "White and green",
+      "Green & white"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-106",
+    "text": "What do Lagosians call their yellow minibuses?",
+    "answer": "Danfo",
+    "accept": [
+      "Danfos"
+    ],
+    "reject": [
+      "Molue",
+      "Okada"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Danfo",
+    "checked": true
+  },
+  {
+    "id": "ng-107",
+    "text": "What is a motorcycle taxi called in Nigeria?",
+    "answer": "Okada",
+    "accept": [
+      "Achaba"
+    ],
+    "reject": [
+      "Keke"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Okada_(motorcycle_taxi)",
+    "checked": true
+  },
+  {
+    "id": "ng-108",
+    "text": "What is a three-wheeled taxi called in Nigeria?",
+    "answer": "Keke",
+    "accept": [
+      "Keke Napep",
+      "Keke Marwa",
+      "Marwa",
+      "Napep"
+    ],
+    "reject": [
+      "Okada"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "ng-109",
+    "text": "Which one-year national service do graduates join, for short?",
+    "answer": "NYSC",
+    "accept": [
+      "National Youth Service Corps",
+      "National Youth Service"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/National_Youth_Service_Corps",
+    "checked": true
+  },
+  {
+    "id": "ng-110",
+    "text": "What stiff wrapped headtie do women wear at parties?",
+    "answer": "Gele",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gele",
+    "checked": true
+  },
+  {
+    "id": "ng-111",
+    "text": "What is the flowing wide-sleeved robe worn by men?",
+    "answer": "Agbada",
+    "accept": [
+      "Babanriga",
+      "Babariga"
+    ],
+    "reject": [
+      "Kaftan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Agbada",
+    "checked": true
+  },
+  {
+    "id": "ng-112",
+    "text": "What matching fabric do guests wear to a party?",
+    "answer": "Aso ebi",
+    "accept": [
+      "Asoebi",
+      "Aso-ebi"
+    ],
+    "reject": [
+      "Aso oke"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aso_ebi",
+    "checked": true
+  },
+  {
+    "id": "ng-113",
+    "text": "Which word covers wedding guests throwing money on the couple?",
+    "answer": "Spraying",
+    "accept": [
+      "Money spraying",
+      "Spray",
+      "Spraying money"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Money_dance",
+    "checked": true
+  },
+  {
+    "id": "ng-114",
+    "text": "Which seed is broken and shared to welcome guests in Igbo homes?",
+    "answer": "Kola nut",
+    "accept": [
+      "Kolanut",
+      "Oji",
+      "Kola"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kola_nut",
+    "checked": true
+  },
+  {
+    "id": "ng-115",
+    "text": "Which three big languages are Hausa, Igbo and ...?",
+    "answer": "Yoruba",
+    "accept": [],
+    "reject": [
+      "Edo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-116",
+    "text": "Which English-based language do Nigerians across tribes share?",
+    "answer": "Pidgin",
+    "accept": [
+      "Nigerian Pidgin",
+      "Naija",
+      "Pidgin English",
+      "Broken English",
+      "Broken"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nigerian_Pidgin",
+    "checked": true
+  },
+  {
+    "id": "ng-117",
+    "text": "Which national exam body sets UTME for university entry?",
+    "answer": "JAMB",
+    "accept": [],
+    "reject": [
+      "WAEC",
+      "NECO"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joint_Admissions_and_Matriculation_Board",
+    "checked": true
+  },
+  {
+    "id": "ng-118",
+    "text": "Which crop's harvest do the Igbo celebrate with Iri ji?",
+    "answer": "Yam",
+    "accept": [
+      "New yam",
+      "Yams"
+    ],
+    "reject": [
+      "Cassava"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Igbo_yam_festivals",
+    "checked": true
+  },
+  {
+    "id": "ng-119",
+    "text": "What is the capital of Cross River State?",
+    "answer": "Calabar",
+    "accept": [],
+    "reject": [
+      "Uyo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Calabar",
+    "checked": true
+  },
+  {
+    "id": "ng-120",
+    "text": "What is the capital of Ondo State?",
+    "answer": "Akure",
+    "accept": [],
+    "reject": [
+      "Ado-Ekiti"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akure",
+    "checked": true
+  },
+  {
+    "id": "ng-121",
+    "text": "What is Nigeria's highest mountain?",
+    "answer": "Chappal Waddi",
+    "accept": [
+      "Gangirwal",
+      "Mountain of Death"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chappal_Waddi",
+    "checked": true
+  },
+  {
+    "id": "ng-122",
+    "text": "Which heroine is said to have saved Ile-Ife from raiders?",
+    "answer": "Moremi",
+    "accept": [
+      "Moremi Ajasoro",
+      "Queen Moremi"
+    ],
+    "reject": [
+      "Amina"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moremi_Ajasoro",
+    "checked": true
+  },
+  {
+    "id": "ng-123",
+    "text": "Who wrote \"The Palm-Wine Drinkard\"?",
+    "answer": "Amos Tutuola",
+    "accept": [
+      "Tutuola"
+    ],
+    "reject": [
+      "Achebe"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Palm-Wine_Drinkard",
+    "checked": true
+  },
+  {
+    "id": "ng-124",
+    "text": "Who won the 1991 Booker Prize for \"The Famished Road\"?",
+    "answer": "Ben Okri",
+    "accept": [
+      "Okri"
+    ],
+    "reject": [
+      "Achebe"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Famished_Road",
+    "checked": true
+  },
+  {
+    "id": "ng-125",
+    "text": "Which big dam spans the Niger in the northwest?",
+    "answer": "Kainji",
+    "accept": [
+      "Kainji Dam"
+    ],
+    "reject": [
+      "Shiroro",
+      "Jebba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kainji_Dam",
+    "checked": true
+  },
+  {
+    "id": "ng-126",
+    "text": "Which fishing festival takes place in Kebbi State?",
+    "answer": "Argungu",
+    "accept": [
+      "Argungu Fishing Festival"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Argungu_Fishing_Festival",
+    "checked": true
+  },
+  {
+    "id": "ng-127",
+    "text": "Who designed the Nigerian flag as a student?",
+    "answer": "Taiwo Akinkunmi",
+    "accept": [
+      "Akinkunmi",
+      "Michael Taiwo Akinkunmi",
+      "Pa Akinkunmi"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
+    "checked": true
+  },
+  {
+    "id": "ng-128",
+    "text": "Which highlife star sang \"Osondi Owendi\"?",
+    "answer": "Osadebe",
+    "accept": [
+      "Chief Osadebe",
+      "Stephen Osita Osadebe",
+      "Osita Osadebe"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chief_Stephen_Osita_Osadebe",
+    "checked": true
+  },
+  {
+    "id": "ng-129",
+    "text": "Which Dutch coach took Nigeria to the 1994 World Cup?",
+    "answer": "Westerhof",
+    "accept": [
+      "Clemens Westerhof"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clemens_Westerhof",
+    "checked": true
+  },
+  {
+    "id": "ng-130",
+    "text": "What is Nigeria's largest state by land area?",
+    "answer": "Niger State",
+    "accept": [
+      "Niger"
+    ],
+    "reject": [
+      "Borno",
+      "Lagos",
+      "Kano"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Niger_State",
+    "checked": true
+  },
+  {
+    "id": "ng-131",
+    "text": "Which horseback parade fills Kano at Eid?",
+    "answer": "Durbar",
+    "accept": [
+      "Durbar festival",
+      "Kano Durbar"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Durbar_festival",
+    "checked": true
+  },
+  {
+    "id": "ng-132",
+    "text": "Which Yoruba percussion instrument is a beaded gourd?",
+    "answer": "Shekere",
+    "accept": [
+      "Sekere",
+      "Shekere drum"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shekere",
+    "checked": true
+  }
+]

@@ -8,6 +8,8 @@ afterEach(() => vi.unstubAllGlobals());
 
 test("share text", () =>
   expect(shareText(pakistan, 3)).toBe("I got 3/10 on Pakistan. Official status: Tourist. Are you passport worthy?"));
+test.each([["us", "the United States"], ["gb", "the United Kingdom"], ["ph", "the Philippines"], ["in", "India"]])("%s reads naturally in a sentence", (code, name) =>
+  expect(shareText(findCountry(code)!, 3)).toContain(`on ${name}.`));
 test("X link carries the text and the result address", () => {
   const url = new URL(xPostUrl(pakistan, 3));
   expect(url.origin + url.pathname).toBe("https://x.com/intent/post");

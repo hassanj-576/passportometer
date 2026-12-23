@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { Resvg } from "@resvg/resvg-js";
 import { cardSvg, homeCardSvg } from "../src/shared/card.ts";
-import { COUNTRIES } from "../src/shared/countries.ts";
+import { COUNTRIES, nameInSentence } from "../src/shared/countries.ts";
 import { RANKS } from "../src/shared/ranks.ts";
 import { SITE } from "../src/shared/site.ts";
 import type { Country } from "../src/shared/types.ts";
@@ -25,7 +25,7 @@ function withPreview(index: string, title: string, image: string, page: string):
 }
 
 export function resultHtml(index: string, country: Country, score: number, siteUrl: string): string {
-  const title = `${score}/10 on ${country.name}: ${RANKS[score]!.rank}`;
+  const title = `${score}/10 on ${nameInSentence(country)}: ${RANKS[score]!.rank}`;
   return withPreview(index, title, `${siteUrl}/cards/${country.code}-${score}.png`, `${siteUrl}/${country.code}/${score}`);
 }
 

@@ -46,7 +46,7 @@ export function showLanding(root: HTMLElement, { country, missing, onPick, onSta
           ),
         ),
       );
-      if (found.length === 0) list.append(h("p", {}, `Not open yet. Ready so far: ${COUNTRIES.filter((c) => c.ready).map((c) => c.name).join(", ")}.`));
+      if (found.length === 0) list.append(h("p", {}, "Not open yet. Try another country."));
     }
     fill();
     root.replaceChildren(h("div", { class: "screen picker" }, h("h1", {}, title), search, list));

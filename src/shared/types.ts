@@ -23,6 +23,8 @@ export interface Country {
   /** Lowercase ISO code. */
   code: string;
   name: string;
+  /** True when sentences need "the", as in "the Philippines". */
+  the?: boolean;
   /** Other names people search for. */
   aliases?: string[];
   tint: string;

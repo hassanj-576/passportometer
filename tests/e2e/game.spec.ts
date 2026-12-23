@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { JOKES } from "../../src/shared/jokes.ts";
+import type { Question } from "../../src/shared/types.ts";
 import { currentQuestion, play, visit } from "./helpers.ts";
 
 test("a Pakistani visitor plays ten questions and sees a rank", async ({ page }) => {
@@ -208,10 +211,12 @@ test("a double tap on Next doesn't skip the following question", async ({ page }
 });
 
 test("a visitor from a country we don't have yet is told so", async ({ page }) => {
-  await visit(page, "us");
-  await expect(page.getByText("The United States officer isn't on duty yet. Pick another passport.")).toBeVisible();
-  await page.getByRole("searchbox").fill("India");
-  await expect(page.getByText("Not open yet. Ready so far: Pakistan.")).toBeVisible();
+  await visit(page, "fr");
+  await expect(page.getByText("The France officer isn't on duty yet. Pick another passport.")).toBeVisible();
+  await page.getByRole("searchbox").fill("Japan");
+  await expect(page.getByText("Not open yet. Try another country.")).toBeVisible();
+  await page.getByRole("searchbox").fill("america");
+  await expect(page.getByRole("listitem")).toHaveText(/United States/);
   await page.getByRole("searchbox").fill("turkey");
   await expect(page.getByRole("listitem")).toHaveText(/Türkiye/);
 });
@@ -275,4 +280,22 @@ for (const [name, path] of [["landing page", "/"], ["shared result", "/pk/3"]] a
     await visit(page, "pk", path);
     await expect(page.getByRole("link", { name: "@hj576" })).toHaveAttribute("href", "https://x.com/hj576");
     await expect(page.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/shjalil/");
+  });
+
+for (const [code, name] of [["in", "India"], ["us", "United States"], ["gb", "United Kingdom"], ["ng", "Nigeria"], ["ph", "Philippines"]] as const)
+  test(`${name} plays from start to stamp with its own questions`, async ({ page }) => {
+    const own = JSON.parse(readFileSync(`public/questions/${code}.json`, "utf8")) as Question[];
+    await visit(page, code);
+    await expect(page.getByText(name, { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "Start" }).click();
+    for (let n = 1; n <= 10; n++) {
+      await page.getByText(`${n} of 10`, { exact: true }).waitFor();
+      const text = await page.getByRole("heading").innerText();
+      const question = own.find((q) => q.text === text)!;
+      await page.getByRole("textbox").fill(question.answer);
+      await page.getByRole("button", { name: "Stamp it" }).click();
+    }
+    await expect(page.getByRole("img", { name: "True patriot, 10 out of 10" })).toBeVisible();
+    await expect(page.getByText(JOKES[code]![10]!)).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });

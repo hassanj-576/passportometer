@@ -1,0 +1,121 @@
+In which year did India become independent?|1947|15 August 1947;August 1947||hi e|India|independen.{0,80}1947
+Who was India's first prime minister?|Nehru|Jawaharlal Nehru;Pandit Nehru;Jawahar Lal Nehru|Gandhi|hi e|Jawaharlal Nehru|first prime minister
+Which 1930 march did Gandhi lead to protest a British tax?|Salt March|Dandi March;Salt;Dandi;Salt Satyagraha;Dandi yatra||hi e|Salt March|1930
+Which emperor turned to Buddhism after the Kalinga war?|Ashoka|Asoka;Ashok;Emperor Ashoka;Ashoka the Great|Akbar|hi m|Ashoka|Kalinga
+Which Mughal emperor built the Taj Mahal?|Shah Jahan|Shahjahan;Shah Jehan|Jahangir;Akbar|hi m|Taj Mahal|Shah Jahan
+Which city was the capital of British India until 1911?|Calcutta|Kolkata|Bombay|hi h|Kolkata|1911
+Which Maratha king was crowned at Raigad in 1674?|Shivaji|Chhatrapati Shivaji;Shivaji Maharaj;Shivaji Bhosale;Chhatrapati Shivaji Maharaj||hi m|Shivaji|1674
+Who chaired the committee that drafted India's constitution?|Ambedkar|B. R. Ambedkar;BR Ambedkar;Dr Ambedkar;Babasaheb Ambedkar;Bhimrao Ambedkar;Babasaheb||hi m|B. R. Ambedkar|drafting committee~drafted the Constitution~drafting the Constitution
+Which queen of Jhansi fought the British in 1857?|Lakshmibai|Rani Lakshmibai;Laxmibai;Rani Laxmibai;Rani of Jhansi;Lakshmi Bai;Jhansi ki Rani||hi m|Rani of Jhansi|1857
+Which "Iron Man of India" united the princely states?|Patel|Sardar Patel;Vallabhbhai Patel;Sardar Vallabhbhai Patel||hi m|Vallabhbhai Patel|Iron Man
+Which European power ruled Goa until 1961?|Portugal|Portuguese;The Portuguese||hi m|Goa|Portug.{0,100}1961~1961.{0,100}Portug
+Which southern empire had its capital at Hampi?|Vijayanagara|Vijayanagar;Vijaynagar||hi h|Hampi|capital of the Vijayanagara
+What is the capital of India?|New Delhi|Delhi||pl e|New Delhi|capital of India
+Which city is known as the Pink City?|Jaipur||Jodhpur;Udaipur|pl e|Jaipur|Pink City
+Which Rajasthan city is called the Blue City?|Jodhpur||Jaipur;Udaipur|pl m|Jodhpur|Blue City
+Which city is home to the Taj Mahal?|Agra|||pl e|Taj Mahal|Agra
+Which holy city on the Ganges is also called Kashi or Banaras?|Varanasi|Benares|Haridwar|pl e|Varanasi|Kashi
+Which city is India's technology capital, once spelled Bangalore?|Bengaluru|Bangaluru;Blr;Bengalooru||pl e|Bengaluru|Silicon Valley
+Which city's old name was Madras?|Chennai|||pl e|Chennai|Madras
+Which Mumbai arch was built for a visit by King George V?|The Gateway|Gateway of India;The Gateway of India||pl m|Gateway of India|George V
+Which Punjab city is home to the Golden Temple?|Amritsar||Ludhiana|pl e|Golden Temple|Amritsar
+Which state is known for its backwaters and houseboats?|Kerala|||pl e|Kerala backwaters|Kerala
+Which is India's smallest state by area?|Goa||Sikkim|pl m|Goa|smallest state
+Which is India's largest state by area?|Rajasthan||Maharashtra|pl m|Rajasthan|largest (Indian )?state by (total )?area
+Which Hyderabad monument with four minarets dates from 1591?|Charminar|Char Minar||pl m|Charminar|1591
+Which hill town is famous for its tea and toy train in West Bengal?|Darjeeling|Darjiling||pl m|Darjeeling|tea
+Which caves near Aurangabad include the rock-cut Kailasa temple?|Ellora|Ellora Caves|Ajanta;Elephanta|pl h|Ellora Caves|Kailas
+Which salt desert in Gujarat glows white under the full moon?|Rann of Kutch|Kutch;Rann;Great Rann of Kutch;Kachchh;White Rann||pl m|Rann of Kutch|salt
+Which town sits at the southern tip of mainland India?|Kanyakumari|Cape Comorin;Kanniyakumari||pl m|Kanyakumari|southern.{0,10}tip
+Who captained India to the 2011 Cricket World Cup?|MS Dhoni|Dhoni;Mahendra Singh Dhoni;Mahi;M. S. Dhoni||sp e|MS Dhoni|2011 (ICC )?(Men's )?(Cricket )?World Cup
+Who captained India to their first Cricket World Cup in 1983?|Kapil Dev|Kapil||sp e|Kapil Dev|1983
+Who was the first cricketer to score 100 international centuries?|Tendulkar|Sachin Tendulkar;Sachin;Sachin Ramesh Tendulkar|Virat Kohli|sp e|Sachin Tendulkar|(hundred|100) (international )?centuries
+Which batter was nicknamed The Wall?|Rahul Dravid|Dravid|KL Rahul|sp e|Rahul Dravid|The Wall
+Which bowler took all ten wickets in a Test innings in 1999?|Anil Kumble|Kumble|Harbhajan Singh|sp m|Anil Kumble|all (ten|10)
+Who hit six sixes in an over at the 2007 World Twenty20?|Yuvraj Singh|Yuvraj;Yuvi||sp e|Yuvraj Singh|six sixes
+Which javelin thrower won Olympic gold in Tokyo?|Neeraj Chopra|Neeraj;Chopra||sp e|Neeraj Chopra|Olympic.{0,60}gold~gold.{0,60}Olympic
+Who won India's first individual Olympic gold, for shooting in 2008?|Abhinav Bindra|Bindra;Abhinav||sp m|Abhinav Bindra|first.{0,40}individual
+Which hockey legend was known as The Wizard?|Dhyan Chand|Major Dhyan Chand;Dhyanchand||sp h|Dhyan Chand|The Wizard~The Magician
+Which sprinter was called the Flying Sikh?|Milkha Singh|Milkha||sp m|Milkha Singh|Flying Sikh
+Which boxer from Manipur won six world titles?|Mary Kom|M. C. Mary Kom;Kom;MC Mary Kom||sp m|Mary Kom|six.{0,60}(World|champion)~(World|champion).{0,60}six
+Which chess player became India's first grandmaster in 1988?|Anand|Viswanathan Anand;Vishwanathan Anand;Vishy Anand;Vishy|Gukesh|sp m|Viswanathan Anand|first.{0,30}grandmaster
+Who became world chess champion in 2024 aged 18?|Gukesh|D. Gukesh;Gukesh Dommaraju;Dommaraju Gukesh;D Gukesh|Praggnanandhaa|sp m|Gukesh Dommaraju|youngest
+Which badminton player won Olympic silver in 2016 and bronze in 2020?|P. V. Sindhu|Sindhu;PV Sindhu;Pusarla Sindhu|Saina Nehwal|sp m|P. V. Sindhu|silver
+What is India's Twenty20 cricket league called for short?|IPL|Indian Premier League||sp e|Indian Premier League|IPL
+Which Kolkata stadium is India's oldest cricket ground?|Eden Gardens|Eden Garden;Eden||sp m|Eden Gardens|oldest
+Which IPL team plays home matches in Chennai?|Super Kings|CSK;Chennai Super Kings||sp m|Chennai Super Kings|Chennai
+Which Hyderabad speciality layers rice with meat in a sealed pot?|Biryani|Hyderabadi biryani;Dum biryani;Biriyani|Pulao|fo e|Hyderabadi biryani|rice
+What thin, crisp South Indian pancake is made from fermented batter?|Dosa|Masala dosa;Dosai;Dose||fo e|Dosa (food)|fermented
+What steamed rice cakes do South Indians eat for breakfast?|Idli|Idly;Idlis||fo e|Idli|breakfast
+Which potato patty in a bun is Mumbai's favourite street snack?|Vada pav|Wada pav;Vada pao;Vadapav;Wada pao||fo e|Vada pav|potato
+Which spongy white Bengali sweet floats in syrup?|Rasgulla|Rosogolla;Rasagola;Roshogolla;Rasogolla|Gulab jamun|fo e|Rasgulla|syrup
+Which orange coiled sweet is fried and soaked in syrup?|Jalebi|Jilebi;Jilapi;Jalebis|Imarti|fo e|Jalebi|syrup
+Which fried pastry triangle is stuffed with spiced potato?|Samosa|Samosas;Singara;Shingara||fo e|Samosa|triang.{0,60}~potato
+Which Punjabi dish pairs spicy chickpeas with puffed fried bread?|Chole bhature|Chhole bhature;Chola bhatura;Chole bhatura||fo e|Chole bhature|chickpea~chana
+Which steamed yellow Gujarati snack is made from chickpea batter?|Dhokla|Khaman;Khaman dhokla|Khandvi|fo m|Dhokla|Gujarat
+Which Rajasthani dish serves baked wheat balls with lentils?|Dal baati|Dal bati;Daal baati;Dal baati churma;Daal baati churma;Baati||fo h|Dal bati|lentil~dal
+Which curry is said to be named after Goan-Portuguese wine and garlic?|Vindaloo|Vindalho;Vindalu||fo m|Vindaloo|Portuguese
+What is the crisp paper-thin disc served with meals?|Papad|Papadum;Poppadom;Pappadam;Appalam;Papadam;Poppadum||fo e|Papadam|thin
+Which buttery tomato chicken curry was made famous by Delhi's Moti Mahal?|Butter chicken|Murgh makhani;Chicken makhani|Tikka masala|fo e|Butter chicken|Moti Mahal
+Which costly red spice comes from crocus flowers?|Saffron|Kesar;Zafran||fo m|Saffron|crocus
+Which strong coffee is served in a tumbler and dabarah down south?|Filter coffee|South Indian coffee;Filter kaapi;Kaapi;Degree coffee;Coffee||fo m|Indian filter coffee|tumbler
+What is the Hindi film industry nicknamed?|Bollywood||Tollywood;Kollywood|cu e|Hindi cinema|Bollywood
+Which actor is called King Khan?|Shah Rukh Khan|SRK;Shahrukh Khan;Shahrukh;Shah Rukh|Salman Khan;Aamir Khan|cu e|Shah Rukh Khan|King Khan
+Which 1975 film features the villain Gabbar Singh?|Sholay|||cu e|Sholay|Gabbar
+Which star is known as Big B?|Amitabh|Amitabh Bachchan;Bachchan;Amitabh Bachan|Abhishek|cu e|Amitabh Bachchan|Big B
+Which song from "RRR" won an Oscar?|Naatu Naatu|Natu Natu;Nattu Nattu;Naatu;Nacho Nacho||cu e|Naatu Naatu|Academy Award
+Who composed "Jai Ho" and won two Oscars in 2009?|A. R. Rahman|AR Rahman;Rahman;A R Rehman;AR Rehman||cu e|A. R. Rahman|two Academy Awards~Academy Awards
+Which singer was called the Nightingale of India?|Lata Mangeshkar|Lata;Mangeshkar;Lata Mangeshkar ji|Asha Bhosle|cu m|Lata Mangeshkar|Nightingale
+Who wrote India's national anthem?|Tagore|Rabindranath Tagore;Rabindra Nath Tagore;Gurudev|Bankim|cu e|Jana Gana Mana|Tagore
+Which director made "Pather Panchali"?|Satyajit Ray|Ray;Satyajit||cu m|Pather Panchali|Satyajit Ray
+Which instrument did Ravi Shankar make famous worldwide?|Sitar||Sarod|cu e|Ravi Shankar|sitar
+Which Tamil film star is simply known as Superstar?|Rajinikanth|Rajini;Rajnikanth;Rajnikant;Thalaiva;Thalaivar|Vijay;Kamal Haasan|cu e|Rajinikanth|Superstar
+Which 2009 Aamir Khan film follows engineering students?|3 Idiots|Three Idiots||cu e|3 Idiots|engineering
+Which film romance ran at Mumbai's Maratha Mandir for over two decades?|DDLJ|Dilwale Dulhania Le Jayenge;Dilwale Dulhaniya Le Jayenge||cu m|Dilwale Dulhania Le Jayenge|Maratha Mandir
+Which classical dance from Tamil Nadu is one of India's oldest?|Bharatanatyam|Bharatnatyam;Bharathanatyam|Kathakali;Kuchipudi|cu m|Bharatanatyam|Tamil Nadu
+Which Kerala dance-drama is famous for painted faces and huge costumes?|Kathakali||Mohiniyattam|cu m|Kathakali|Kerala
+Which Punjabi folk dance is driven by the dhol?|Bhangra||Garba|cu e|Bhangra (dance)|dhol
+Which Gujarati circle dance fills the nights of Navratri?|Garba|Dandiya;Garbha;Dandiya raas|Bhangra|cu e|Garba (dance)|Navratri~Navaratri
+Which quiz show made Amitabh Bachchan a television host in 2000?|KBC|Kaun Banega Crorepati||cu e|Kaun Banega Crorepati|Bachchan
+Who is called the Father of the Nation in India?|Gandhi|Mahatma Gandhi;Mohandas Gandhi;Bapu;Ghandi;Mahatma Ghandi;M. K. Gandhi;Gandhiji|Nehru|pe e|Mahatma Gandhi|Father of the Nation
+Which president was known as the Missile Man of India?|Abdul Kalam|A. P. J. Abdul Kalam;APJ Abdul Kalam;Kalam;Dr Kalam|Abdus Salam;Salam|pe e|A. P. J. Abdul Kalam|Missile Man
+Who was India's first woman prime minister?|Indira Gandhi|Indira|Sonia Gandhi|pe e|Indira Gandhi|first.{0,30}female~first.{0,20}woman~only female
+Which physicist won the 1930 Nobel Prize for the scattering of light?|C. V. Raman|Raman;CV Raman;Sir CV Raman||pe h|C. V. Raman|1930
+Which self-taught mathematician from Tamil Nadu worked with G. H. Hardy?|Ramanujan|Srinivasa Ramanujan;Ramanujam||pe m|Srinivasa Ramanujan|Hardy
+Who was the first Indian in space, in 1984?|Rakesh Sharma|Rakesh|Kalpana Chawla|pe h|Rakesh Sharma|first Indian
+Which nun founded the Missionaries of Charity in Kolkata?|Mother Teresa|Mother Theresa;Teresa||pe e|Mother Teresa|Missionaries of Charity
+Which human calculator multiplied two 13-digit numbers in 28 seconds?|Shakuntala Devi|Shakuntala||pe h|Shakuntala Devi|28 seconds
+Who led the White Revolution as the Milkman of India?|Kurien|Verghese Kurien;Varghese Kurien;Dr Kurien||pe h|Verghese Kurien|White Revolution
+Which author won the 1997 Booker Prize for "The God of Small Things"?|Arundhati Roy|Arundhati;Roy||pe h|Arundhati Roy|Booker
+Which freedom fighter founded the Forward Bloc and was called Netaji?|Subhas Bose|Subhas Chandra Bose;Bose;Netaji Bose;Subhash Chandra Bose;Subhash Bose||pe m|Subhas Chandra Bose|Netaji
+Which revolutionary was hanged in Lahore in 1931 aged 23?|Bhagat Singh|Bhagat;Shaheed Bhagat Singh||pe m|Bhagat Singh|1931
+What is India's national animal?|Tiger|Bengal tiger;Royal Bengal tiger|Lion|ev e|Bengal tiger|national animal
+What is India's national bird?|Peacock|Peafowl;Indian peafowl;Mor;Indian peacock||ev e|Indian peafowl|national bird
+What is India's national flower?|Lotus|Kamal;Indian lotus|Rose|ev m|Nelumbo nucifera|national flower
+Which wheel sits at the centre of India's flag?|Ashoka Chakra|Chakra;Ashok Chakra;Dharma chakra;Charkha||ev e|Flag of India|Ashoka Chakra
+What currency do people use in India?|Rupee|Rupees;Indian rupee;INR;Rs||ev e|Indian rupee|official currency
+What is the 12-digit national identity number called?|Aadhaar|Aadhar;Adhaar;Adhar;Aadhaar card;Aadhar card||ev e|Aadhaar|12.digit
+Which app-based payment system lets Indians pay by QR code?|UPI|Unified Payments Interface||ev e|Unified Payments Interface|payment
+What is a long unstitched drape worn by Indian women called?|Sari|Saree;Saris;Sarees|Salwar kameez|ev e|Sari|drape
+Which spring festival covers everyone in coloured powder?|Holi|||ev e|Holi|colou?r
+Which festival of lights falls in October or November?|Diwali|Deepavali;Divali;Deepawali||ev e|Diwali|festival of lights
+Which harvest festival is celebrated with a flower carpet in Kerala?|Onam||Pongal|ev m|Onam|Kerala
+What do Indians call a clever, improvised fix?|Jugaad|Jugad;Jugaar||ev m|Jugaad|improvis~innovative~hack
+What are the lunchbox carriers of Mumbai called?|Dabbawalas|Dabbawala;Dabbawallas;Dabbawalla;Dabba wala;Dabbawalahs||ev e|Dabbawala|Mumbai
+Which car maker built the once-everywhere 800 hatchback?|Maruti|Maruti Suzuki;Suzuki||ev e|Maruti 800|Maruti
+Which stately car, based on a Morris Oxford, was India's official ride?|Ambassador|Hindustan Ambassador;Amby;HM Ambassador||ev h|Hindustan Ambassador|Morris Oxford
+Which glucose biscuit is India's best-known teatime dunker?|Parle-G|Parle G;Parle;Parleji||ev e|Parle-G|biscuit
+Which greeting is said with palms pressed together?|Namaste|Namaskar;Namaskaram||ev e|Namaste|palms
+Which turbaned comic-book hero has a brain faster than a computer?|Chacha Chaudhry|Chacha Chaudhary;Chacha Choudhary;Chacha||ev h|Chacha Chaudhary|computer
+Which Tamil Nadu city is home to the Meenakshi temple?|Madurai||Chennai;Thanjavur|pl m|Meenakshi Temple|Madurai
+Which Gujarat stepwell appears on the 100-rupee note?|Rani ki Vav|Queen's Stepwell;Ranki vav||pl h|Rani ki Vav|100
+Which Odisha sun temple is shaped like a giant chariot?|Konark|Konark Sun Temple;Konarak|Puri|pl h|Konark Sun Temple|chariot
+Which northern city did Le Corbusier plan?|Chandigarh||New Delhi|pl h|Chandigarh|Corbusier
+Which ancient seat of learning in Bihar drew scholars from across Asia?|Nalanda|Nalanda University;Nalanda Mahavihara|Takshashila|hi h|Nalanda mahavihara|Bihar
+Which state is home to the one-horned rhinos of Kaziranga?|Assam||Meghalaya|pl h|Kaziranga National Park|Assam
+Which ancient astronomer was India's first satellite named after?|Aryabhata|Aryabhatta|Bhaskara|ev h|Aryabhata (satellite)|astronomer
+Which wrestler won an Olympic medal for India in 1952?|K. D. Jadhav|Jadhav;KD Jadhav;Khashaba Jadhav||sp h|Khashaba Dadasaheb Jadhav|1952
+Who made "Raja Harishchandra", India's first full-length feature film?|Phalke|Dadasaheb Phalke;D. G. Phalke||cu h|Raja Harishchandra|Phalke
+Which state is famous for litti chokha?|Bihar||Rajasthan|fo h|Litti (dish)|Bihar
+Which playback singer was famous for his yodelling?|Kishore Kumar|Kishore;Kishore Da|Mohammed Rafi|cu h|Kishore Kumar|yodel
+Which tribal art from Maharashtra uses white stick figures?|Warli|Warli painting;Warli art|Madhubani|cu h|Warli painting|Maharashtra

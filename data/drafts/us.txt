@@ -1,0 +1,134 @@
+In which year was the Declaration of Independence adopted?|1776|July 4 1776;4 July 1776||hi e|United States Declaration of Independence|1776
+Who was the first US president?|Washington|George Washington|Jefferson|hi e|George Washington|first president
+Which president issued the Emancipation Proclamation?|Lincoln|Abraham Lincoln;Abe Lincoln||hi e|Emancipation Proclamation|Lincoln
+Which country sold Alaska to the United States in 1867?|Russia|Russian Empire;The Russians||hi m|Alaska Purchase|Russia
+Which country gave the United States the Statue of Liberty?|France|The French||hi e|Statue of Liberty|gift.{0,60}France~people of France
+Which ship carried the Pilgrims to Plymouth in 1620?|Mayflower|The Mayflower||hi e|Mayflower|1620
+What did Boston colonists dump into the harbor in 1773?|Tea|British tea;Tea chests|Coffee|hi e|Boston Tea Party|tea
+Who wrote most of the Declaration of Independence?|Jefferson|Thomas Jefferson||hi e|Thomas Jefferson|primary author~principal author
+Which president bought the Louisiana Territory in 1803?|Jefferson|Thomas Jefferson|Madison|hi m|Louisiana Purchase|Jefferson
+Which battle was the deadliest of the Civil War?|Gettysburg|Battle of Gettysburg|Antietam|hi m|Battle of Gettysburg|bloodiest~deadliest~most casualties~largest number of casualties
+What was the 1920s ban on alcohol called?|Prohibition|The Prohibition||hi m|Prohibition in the United States|alcohol
+Which amendment gave women the right to vote?|19th|Nineteenth;19;The 19th;19th Amendment;Nineteenth Amendment||hi h|Nineteenth Amendment to the United States Constitution|vote
+Which building did British troops burn in Washington in 1814?|White House|The White House;Capitol;US Capitol;The Capitol||hi h|Burning of Washington|White House
+Which scandal made Richard Nixon resign?|Watergate|Watergate scandal||hi e|Watergate scandal|resign
+Which 1849 event brought fortune hunters to California?|Gold Rush|California Gold Rush;The Gold Rush||hi e|California gold rush|1849
+Which ship's explosion in Havana led to war with Spain?|USS Maine|Maine;The Maine||hi h|USS Maine (1889)|Havana
+Who shot Abraham Lincoln?|Booth|John Wilkes Booth|Oswald|hi m|John Wilkes Booth|assassinated
+Which famous trail did pioneers follow west from Missouri?|Oregon Trail|Oregon;The Oregon Trail|Santa Fe Trail|hi h|Oregon Trail|Missouri
+What is the capital of the United States?|Washington DC|Washington;Washington D.C.;DC;District of Columbia|New York|pl e|Washington, D.C.|capital
+Which is the largest US state by area?|Alaska||Texas|pl e|Alaska|largest .{0,20}state
+Which is the smallest US state?|Rhode Island|RI|Delaware|pl m|Rhode Island|smallest .{0,20}state
+Which city is nicknamed the Windy City?|Chicago|||pl e|Chicago|Windy City
+Which city is nicknamed the Big Easy?|New Orleans|Nola||pl e|New Orleans|Big Easy
+Which state is home to Mount Rushmore?|South Dakota|S. Dakota|North Dakota|pl m|Mount Rushmore|South Dakota
+Which national park was the world's first?|Yellowstone||Yosemite|pl m|Yellowstone National Park|first national park
+Which river carved the Grand Canyon?|Colorado|Colorado River||pl e|Grand Canyon|Colorado River
+What is the highest mountain in North America?|Denali|Mount McKinley;McKinley;Mt McKinley;Mount Denali||pl m|Denali|highest
+Which state has the most people?|California|Cali|Texas|pl e|California|most populous (U\.S\. )?state~largest state by population
+Which US state is made up entirely of islands?|Hawaii|Hawai'i|Alaska|pl m|Hawaii|archipelago~only state
+Which San Francisco Bay island was a famous prison?|Alcatraz|Alcatraz Island;The Rock||pl e|Alcatraz Island|prison
+Which highway ran from Chicago to Santa Monica?|Route 66|66;US Route 66;US 66||pl m|U.S. Route 66|Santa Monica
+Which lake is the largest of the Great Lakes?|Superior|Lake Superior|Michigan|pl m|Lake Superior|largest
+Which New York island was the gateway for millions of immigrants?|Ellis Island|Ellis|Liberty Island|pl m|Ellis Island|immigrant
+Which arch towers 630 feet over St. Louis?|Gateway Arch|The Gateway Arch;The Arch;Arch||pl m|Gateway Arch|630
+Which is the lowest point in North America?|Badwater Basin|Badwater;Death Valley||pl h|Badwater Basin|lowest point
+Utah, Arizona, Colorado and which other state meet at Four Corners?|New Mexico|NM||pl m|Four Corners|New Mexico
+Which city hosts the Country Music Hall of Fame?|Nashville||Memphis|pl m|Country Music Hall of Fame and Museum|Nashville
+Which Memphis mansion was home to Elvis Presley?|Graceland|||pl e|Graceland|Elvis
+Which California valley is the home of big tech?|Silicon Valley|Santa Clara Valley||pl e|Silicon Valley|technology
+Which team has won the most World Series titles?|Yankees|New York Yankees;NY Yankees;The Yankees||sp e|New York Yankees|World Series.{0,80}most~most.{0,80}World Series~27 World Series
+Which player's number 42 is retired across Major League Baseball?|Jackie Robinson|Robinson||sp m|Jackie Robinson|42
+Which basketball player won six titles with the Chicago Bulls?|Michael Jordan|Jordan;MJ|Scottie Pippen|sp e|Michael Jordan|Chicago Bulls
+Which swimmer has 23 Olympic gold medals?|Michael Phelps|Phelps||sp e|Michael Phelps|23.{0,60}gold~gold.{0,60}23~28 medals
+Which quarterback won seven Super Bowls?|Tom Brady|Brady|Joe Montana|sp e|Tom Brady|seven Super Bowl
+Which boxer was born Cassius Clay?|Muhammad Ali|Ali|Mike Tyson|sp e|Muhammad Ali|Cassius
+Which sisters from Compton dominated women's tennis?|Williams|Venus and Serena;Serena and Venus;The Williams sisters;Williams sisters||sp m|Williams sisters|tennis
+What trophy goes to the Super Bowl winners?|Lombardi|Vince Lombardi Trophy;Lombardi Trophy;Vince Lombardi||sp m|Vince Lombardi Trophy|Super Bowl
+Which Boston ballpark has the Green Monster?|Fenway Park|Fenway|Wrigley Field|sp m|Green Monster|Fenway
+Which gymnast has won more world medals than anyone?|Simone Biles|Biles||sp e|Simone Biles|most decorated
+Which city do the Lakers play in?|Los Angeles|LA||sp e|Los Angeles Lakers|Los Angeles
+Which golf tournament gives its winner a green jacket?|The Masters|Masters;Masters Tournament;Augusta||sp m|Masters Tournament|green jacket
+Which sprinter won four golds at the 1936 Berlin Olympics?|Jesse Owens|Owens|Carl Lewis|sp m|Jesse Owens|four gold
+Which hockey team beat the Soviets in the 1980 Miracle on Ice?|USA|United States;Team USA;US;America||sp e|Miracle on Ice|1980
+Which college basketball tournament is nicknamed for a spring month?|March Madness|NCAA Tournament||sp e|NCAA Division I men's basketball tournament|March Madness
+Which horse race is the Run for the Roses?|Kentucky Derby|The Kentucky Derby;The Derby||sp m|Kentucky Derby|Run for the Roses
+Which city invented the deep-dish pizza?|Chicago||New York|fo e|Chicago-style pizza|deep.dish
+What bird is served at Thanksgiving?|Turkey||Chicken|fo e|Thanksgiving (United States)|turkey
+Which sandwich mixes sliced steak and melted cheese in Philadelphia?|Cheesesteak|Philly cheesesteak;Cheese steak;Philly||fo m|Cheesesteak|Philadelphia
+Which soup of clams and cream is a New England classic?|Clam chowder|Chowder;New England clam chowder||fo m|Clam chowder|New England
+In which New York city did the Anchor Bar make chicken wings famous?|Buffalo|Buffalo New York|New York City;Rochester;Syracuse|fo e|Buffalo wing|Anchor Bar
+Which spicy Louisiana stew is served over rice?|Gumbo||Jambalaya|fo m|Gumbo|Louisiana
+What campfire treat has chocolate, marshmallow and graham crackers?|S'mores|S'more;Smore;Smores||fo e|S'more|marshmallow
+Which tangy pie comes from the Florida Keys?|Key lime pie|Key lime;Lime pie||fo e|Key lime pie|Florida
+What goes with peanut butter in a PB&J?|Jelly|Jam;Grape jelly|Butter|fo e|Peanut butter and jelly sandwich|jelly
+Which Southern breakfast dish is made from boiled cornmeal?|Grits|||fo m|Grits|corn
+Which drink did John Pemberton invent in Atlanta in 1886?|Coca-Cola|Coke;Coca Cola|Pepsi|fo e|Coca-Cola|Pemberton
+Which fried cornmeal-coated sausage on a stick is a fair favorite?|Corn dog|Corndog;Corn dogs||fo e|Corn dog|stick
+Which breakfast chain is famous for hash browns and never closing?|Waffle House||IHOP|fo m|Waffle House|24 hours~hash browns
+Which bread did San Francisco's Boudin Bakery make famous?|Sourdough|Sour dough;Sourdough bread||fo h|Boudin Bakery|sourdough
+Which canned meat from Minnesota is beloved in Hawaii?|Spam|||fo m|Spam (food)|Hawaii
+What breakfast food is fried chicken famously served with?|Waffles|Waffle||fo m|Chicken and waffles|waffle
+Which singer is known as the King of Rock and Roll?|Elvis Presley|Elvis;Presley|Chuck Berry|cu e|Elvis Presley|King of Rock
+Which singer is called the King of Pop?|Michael Jackson|MJ;Jackson|Prince|cu e|Michael Jackson|King of Pop
+Which singer is the Queen of Soul?|Aretha Franklin|Aretha|Whitney Houston|cu e|Aretha Franklin|Queen of Soul
+Which space film did George Lucas release in 1977?|Star Wars|A New Hope||cu e|Star Wars (film)|1977
+Which animated family lives in Springfield?|The Simpsons|Simpsons;Simpson||cu e|The Simpsons|Springfield
+Which sitcom was set around the coffee shop Central Perk?|Friends||Seinfeld|cu e|Friends|Central Perk
+Which music was born in New Orleans in the early 1900s?|Jazz||Blues|cu e|Jazz|New Orleans
+Which New York borough gave birth to hip hop?|The Bronx|Bronx|Brooklyn;Queens|cu m|Hip-hop|Bronx
+Which singer's fans are called Swifties?|Taylor Swift|Taylor;Swift||cu e|Swifties|Taylor Swift
+Who wrote "The Great Gatsby"?|Fitzgerald|F. Scott Fitzgerald;Scott Fitzgerald|Hemingway|cu m|The Great Gatsby|Fitzgerald
+Who wrote the words of "The Star-Spangled Banner"?|Francis Key|Francis Scott Key;Key;F. S. Key;Scott Key||cu m|The Star-Spangled Banner|Francis Scott Key
+Which musical tells the story of a founding father through rap?|Hamilton|||cu e|Hamilton (musical)|rap~hip.hop
+Which 1939 film sends Dorothy down a yellow brick road?|Wizard of Oz|The Wizard of Oz||cu e|The Wizard of Oz|Dorothy
+Which street is the home of New York's big musicals?|Broadway|||cu e|Broadway theatre|theat
+Which 1969 festival drew over 400,000 people to a New York farm?|Woodstock|||cu m|Woodstock|1969
+Who painted "American Gothic"?|Grant Wood|Wood|Edward Hopper|cu h|American Gothic|Grant Wood
+Which artist painted Campbell's soup cans?|Andy Warhol|Warhol||cu e|Campbell's Soup Cans|Warhol
+Who created Mickey Mouse with Ub Iwerks?|Walt Disney|Disney||cu e|Mickey Mouse|Disney
+Who gave the "I Have a Dream" speech?|Dr King|Martin Luther King;Luther King;Martin Luther King Jr;MLK;King|Malcolm X|pe e|I Have a Dream|Martin Luther King
+Who refused to give up her bus seat in Montgomery?|Rosa Parks|Parks|Harriet Tubman|pe e|Rosa Parks|Montgomery
+Who was the first person to walk on the Moon?|Neil Armstrong|Armstrong|Buzz Aldrin;Lance Armstrong|pe e|Neil Armstrong|first person to walk~first.{0,30}Moon
+Which brothers flew the first airplane at Kitty Hawk?|Wright|The Wright brothers;Wright brothers;Orville and Wilbur||pe e|Wright brothers|Kitty Hawk
+Who led enslaved people to freedom on the Underground Railroad?|Harriet Tubman|Tubman|Rosa Parks|pe m|Harriet Tubman|Underground Railroad
+Which female pilot vanished over the Pacific in 1937?|Amelia Earhart|Earhart||pe e|Amelia Earhart|1937
+Who invented the phonograph and ran the Menlo Park laboratory?|Thomas Edison|Edison|Tesla|pe m|Thomas Edison|Menlo Park
+Whose face is on the hundred-dollar bill?|Franklin|Benjamin Franklin;Ben Franklin|Hamilton|pe m|United States one-hundred-dollar bill|Franklin
+Which carmaker introduced the Model T?|Ford|Henry Ford;Ford Motor Company||ev e|Ford Model T|Ford
+Who was the first American to orbit the Earth?|John Glenn|Glenn|Alan Shepard|pe h|John Glenn|first American to orbit
+Which Shoshone woman guided Lewis and Clark?|Sacagawea|Sacajawea;Sakakawea|Pocahontas|pe h|Sacagawea|Shoshone
+Which Apache leader surrendered in 1886?|Geronimo||Sitting Bull|pe h|Geronimo|1886
+Who developed the polio vaccine announced in 1955?|Jonas Salk|Salk|Albert Sabin|pe m|Jonas Salk|1955
+Which First Lady was the longest-serving, from 1933 to 1945?|Eleanor|Eleanor Roosevelt||pe m|Eleanor Roosevelt|longest.serving~1933 to 1945
+How many stars are on the US flag?|50|Fifty||ev e|Flag of the United States|(50|fifty).{0,40}stars
+How many stripes are on the US flag?|13|Thirteen||ev e|Flag of the United States|(13|thirteen).{0,40}stripes
+What is the US national bird?|Bald eagle|Eagle||ev e|Bald eagle|national (bird~symbol~emblem)
+What became the US national mammal in 2016?|Bison|American bison;Buffalo||ev m|American bison|national mammal
+What is a one-cent coin called?|Penny|A penny||ev e|Penny (United States coin)|cent
+What is a 25-cent coin called?|Quarter|A quarter||ev e|Quarter (United States coin)|25
+Which holiday falls on the fourth Thursday of November?|Thanksgiving|Thanksgiving Day||ev e|Thanksgiving (United States)|fourth Thursday
+Which rodent predicts the end of winter in Punxsutawney?|Groundhog|Punxsutawney Phil;Phil;Woodchuck||ev e|Punxsutawney Phil|groundhog
+Which emergency number do Americans dial?|911|||ev e|911 (emergency telephone number)|emergency
+What color are New York's famous taxis?|Yellow|||ev e|Taxis of New York City|yellow
+Which day after Thanksgiving starts the shopping season?|Black Friday||Cyber Monday|ev e|Black Friday (shopping)|Thanksgiving
+What is a parking-lot party before a football game called?|Tailgate|Tailgate party;Tailgating||ev e|Tailgate party|vehicle~parking
+Which test do high schoolers take for college, scored out of 1600?|SAT|The SAT;SATs|ACT|ev e|SAT|1600
+Which form do American workers get for their yearly wages?|W-2|W2;Form W-2||ev m|Form W-2|wage
+Which state was the first to ratify the Constitution?|Delaware||Virginia;Pennsylvania|hi h|Delaware|first.{0,60}ratif
+Which 19th-century president served two terms that were not back to back?|Cleveland|Grover Cleveland||pe h|Grover Cleveland|nonconsecutive~non-consecutive
+Who wrote "Moby-Dick"?|Melville|Herman Melville|Hemingway|cu h|Moby-Dick|Melville
+What is the deepest lake in the United States?|Crater Lake|Crater|Lake Tahoe;Tahoe;Superior|pl h|Crater Lake|deepest
+Which city is home to the Liberty Bell?|Philadelphia|Philly|Boston|pl m|Liberty Bell|Philadelphia
+Who was the first woman on the US Supreme Court?|Day O'Connor|Sandra Day O'Connor;O'Connor;Sandra O'Connor|Ruth Bader Ginsburg;Ginsburg|pe h|Sandra Day O'Connor|first (woman|female)
+Which river flows past both St. Louis and New Orleans?|Mississippi|Mississippi River|Missouri|pl m|Mississippi River|New Orleans
+Which president had been a peanut farmer in Georgia?|Jimmy Carter|Carter||pe m|Jimmy Carter|peanut
+Which village hosts the Baseball Hall of Fame?|Cooperstown|||sp h|National Baseball Hall of Fame and Museum|Cooperstown
+Who composed "Rhapsody in Blue"?|Gershwin|George Gershwin|Bernstein;Copland|cu h|Rhapsody in Blue|Gershwin
+Which architect designed Fallingwater?|Lloyd Wright|Frank Lloyd Wright;Wright||cu h|Fallingwater|Wright
+Which state is the biggest US producer of maple syrup?|Vermont||Maine;New Hampshire|fo h|Maple syrup|Vermont.{0,80}(largest|biggest)~(largest|biggest).{0,80}Vermont
+Which Art Deco skyscraper has steel eagles on its corners?|Chrysler|Chrysler Building;The Chrysler Building|Empire State|pl h|Chrysler Building|eagle
+Who wrote "The Raven"?|Poe|Edgar Allan Poe;Edgar Allen Poe||cu m|The Raven|Poe
+Which Hawaiian dish is made of cubed raw fish?|Poke|Ahi poke|Sushi|fo m|Poke (dish)|raw
+Which jazz trumpeter was nicknamed Satchmo?|Louis Armstrong|Armstrong;Louie Armstrong|Miles Davis;Neil Armstrong|cu h|Louis Armstrong|Satchmo
+Finish the Latin motto on US coins: "E pluribus ...".|Unum|E pluribus unum||ev h|E pluribus unum|motto

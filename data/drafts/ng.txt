@@ -1,0 +1,132 @@
+In which year did Nigeria become independent?|1960|1 October 1960;October 1960||hi e|Nigeria|independen.{0,80}1960~1960.{0,80}independen
+Which country ruled Nigeria before independence?|Britain|United Kingdom;UK;England;Great Britain;The British||hi e|Colonial Nigeria|Brit
+On which date is Nigeria's Independence Day?|1 October|October 1;1st October;October 1st;Oct 1||hi e|Independence Day (Nigeria)|1 October~October 1
+Who was Nigeria's first president?|Azikiwe|Nnamdi Azikiwe;Zik;Dr Nnamdi Azikiwe|Awolowo;Balewa|hi e|Nnamdi Azikiwe|first president
+Who was Nigeria's first and only prime minister?|Tafawa Balewa|Balewa;Abubakar Tafawa Balewa;Sir Abubakar Tafawa Balewa|Azikiwe|hi m|Abubakar Tafawa Balewa|first and only prime minister~prime minister
+In which year were Northern and Southern Nigeria amalgamated?|1914|||hi e|Amalgamation of Nigeria|1914
+Which British governor amalgamated Nigeria?|Lugard|Frederick Lugard;Lord Lugard;Sir Frederick Lugard||hi m|Frederick Lugard, 1st Baron Lugard|amalgamat
+Which journalist is credited with suggesting the name Nigeria?|Flora Shaw|Flora;Flora Lugard;Lady Lugard;Shaw||hi h|Flora Shaw|Nigeria
+Which ancient kingdom is famous for its bronzes?|Benin|Kingdom of Benin;Benin Kingdom;Bini;Benin Empire|Ife|hi e|Benin Bronzes|Benin
+Which culture made terracotta heads more than 2,000 years ago?|Nok|Nok culture||hi h|Nok culture|terracotta
+Which women's revolt broke out in southeastern Nigeria in 1929?|Aba Women's War|Aba Women's Riot;Aba Women's Riots;Women's War;Aba;Aba riots;Aba women riot||hi h|Women's War|1929
+Which city was Nigeria's capital before Abuja?|Lagos||Calabar|hi e|Lagos|former capital~capital of Nigeria~capital city
+Which scholar founded the Sokoto Caliphate?|Usman dan Fodio|Dan Fodio;Uthman dan Fodio;Usman Danfodiyo;Othman dan Fodio||hi m|Usman dan Fodio|Sokoto
+Which Yoruba empire was famous for its cavalry?|Oyo|Oyo Empire;Old Oyo||hi h|Oyo Empire|cavalry
+Which queen of Zazzau was a legendary warrior?|Amina|Queen Amina|Moremi|hi m|Amina|Zazzau~Zaria
+Who led Nigeria back to civilian rule as president in 1999?|Obasanjo|Olusegun Obasanjo;OBJ;Baba Iyabo|Yar'Adua|hi e|Olusegun Obasanjo|1999
+Which businessman was widely seen as winner of the 1993 election?|Abiola|MKO Abiola;M. K. O. Abiola;Moshood Abiola;MKO||hi m|Moshood Abiola|1993
+What is the capital of Nigeria?|Abuja|FCT|Lagos|pl e|Abuja|capital
+Which is Nigeria's largest city?|Lagos|Eko;Lasgidi|Kano;Abuja|pl e|Lagos|(largest~most populous) (city~urban)
+Which great river gave the country its name?|Niger|River Niger;Niger River|Benue|pl e|Niger River|name.{0,200}Nigeria~Nigeria.{0,200}name
+Which river meets the Niger at Lokoja?|Benue|River Benue;Benue River||pl e|Lokoja|Benue
+Which huge rock overlooks Abuja on the road from Kaduna?|Zuma Rock|Zuma|Aso Rock;Olumo Rock|pl e|Zuma Rock|Abuja
+Which rock gives its name to the seat of Nigeria's presidency?|Aso Rock|Aso;Aso Villa|Zuma Rock|pl e|Aso Rock|president
+Which rock in Abeokuta sheltered people during wars?|Olumo Rock|Olumo|Zuma Rock;Aso Rock|pl m|Olumo Rock|refuge~shelter~sanctuary~fortress~hid
+How many states does Nigeria have?|36|Thirty six;Thirty-six;36 states|37|pl e|States of Nigeria|36
+Which state is known as the Centre of Excellence?|Lagos|Lagos State||pl e|Lagos State|Cent(re~er) of Excellence
+Which mountain resort in Cross River has a long cable car?|Obudu|Obudu Cattle Ranch;Obudu Mountain Resort;Obudu Ranch;Obudu Ranch Resort||pl m|Obudu Mountain Resort|cable
+Which game reserve in Bauchi has warm springs?|Yankari|Yankari National Park;Yankari Game Reserve||pl h|Yankari National Park|springs
+Which northern city is known for its ancient dye pits?|Kano||Kaduna;Katsina|pl m|Kano (city)|dye
+Which city is called the Coal City?|Enugu||Jos|pl m|Enugu|coal
+Which city is known as the Garden City?|Port Harcourt|PH;Pitakwa;Port Harcout|Benin City|pl e|Port Harcourt|Garden City
+Which city is home to Nigeria's oldest university?|Ibadan||Nsukka;Lagos|pl m|University of Ibadan|(oldest~first)
+Which plateau city is known for its cool weather?|Jos||Enugu|pl e|Jos|plateau
+Which Yoruba sacred grove is a World Heritage Site?|Osun-Osogbo|Osun Osogbo;Osogbo;Oshogbo;Osun Oshogbo;Osun;Osun grove||pl m|Osun-Osogbo|World Heritage
+Which Lagos bridge was Africa's longest when it opened in 1990?|Third Mainland|Third Mainland Bridge;3rd Mainland Bridge;Third mainland||pl m|Third Mainland Bridge|longest.{0,60}Africa
+Which community on stilts sits in the Lagos lagoon?|Makoko||Ajegunle|pl m|Makoko|stilt
+What is the nickname of Nigeria's men's football team?|Super Eagles|The Super Eagles;Eagles|Super Falcons|sp e|Nigeria national football team|Super Eagles
+What is the nickname of Nigeria's women's football team?|Super Falcons|Falcons;The Super Falcons|Super Eagles|sp e|Nigeria women's national football team|Super Falcons
+In which year did Nigeria win Olympic football gold?|1996|||sp e|Football at the 1996 Summer Olympics|Nigeria
+Which player was "so good they named him twice"?|Okocha|Jay-Jay Okocha;Jay Jay Okocha;JJ Okocha;Jay-Jay;Austin Okocha|Kanu|sp e|Jay-Jay Okocha|named him twice
+Which striker was African Footballer of the Year in 2023?|Osimhen|Victor Osimhen|Lookman|sp m|Victor Osimhen|(2023|won).{0,100}(African Footballer|CAF)~(African Footballer|CAF).{0,100}2023
+Who scored Nigeria's first World Cup goal, crying in the net?|Yekini|Rashidi Yekini||sp m|Rashidi Yekini|first.{0,40}(goal~World Cup)
+Which Arsenal and Inter forward founded a heart foundation?|Kanu|Nwankwo Kanu;Kanu Nwankwo|Okocha|sp e|Nwankwo Kanu|Heart Foundation
+Which woman has won African footballer of the year a record six times?|Asisat Oshoala|Oshoala;Asisat|Perpetua Nkwocha|sp m|Asisat Oshoala|six
+Which hurdler broke the 100m hurdles world record in 2022?|Tobi Amusan|Amusan;Tobi;Oluwatobiloba Amusan||sp e|Tobi Amusan|world record
+Which long jumper won Olympic gold in Atlanta?|Chioma Ajunwa|Ajunwa;Chioma||sp h|Chioma Ajunwa|1996
+Which Nigerian boxer won world middleweight and light heavyweight titles?|Dick Tiger|Tiger||sp h|Dick Tiger|middleweight
+Which fighter called The Nigerian Nightmare was a UFC welterweight champion?|Usman|Kamaru Usman|Adesanya|sp m|Kamaru Usman|Nightmare
+Which Lagos-born fighter is called The Last Stylebender?|Adesanya|Israel Adesanya;Izzy|Usman|sp e|Israel Adesanya|Stylebender
+Which Houston Rockets centre born in Lagos was nicknamed The Dream?|Olajuwon|Hakeem Olajuwon;Hakeem||sp m|Hakeem Olajuwon|The Dream
+Which coach led the Super Eagles to the 2013 AFCON title?|Stephen Keshi|Keshi;The Big Boss|Clemens Westerhof|sp m|Stephen Keshi|2013 Africa
+Which traditional boxing style is popular among the Hausa?|Dambe|||sp m|Dambe|Hausa
+Which spicy tomato rice dish does Nigeria argue about with Ghana?|Jollof|Jollof rice;Party jollof||fo e|Jollof rice|Ghana
+Which spicy grilled meat on a stick is a night-time favourite?|Suya|||fo e|Suya|meat
+What smooth white dough is made by beating boiled yam?|Pounded yam|Iyan;Poundo;Pounded yam fufu|Eba;Amala|fo e|Pounded yam|yam
+Which swallow is made by stirring garri in hot water?|Eba||Amala;Fufu|fo e|Eba|garri
+Which dark swallow is made from yam flour?|Amala||Eba|fo e|Amala (food)|yam
+Which soup is made from ground melon seeds?|Egusi|Egusi soup|Ogbono|fo e|Egusi|melon
+Which steamed bean pudding is wrapped in leaves or tins?|Moi moi|Moin moin;Moimoi;Moinmoin;Olele|Akara|fo e|Moin moin|bean
+Which fried bean cake is a Saturday morning favourite?|Akara|Kosai;Acaraje|Moi moi|fo e|Akara|bean
+Which ball of fried dough is Nigeria's best-loved party snack?|Puff puff|Puff-puff;Puffpuff|Chin chin;Buns|fo e|Puff-puff|dough
+Which small, crunchy fried dough snack has a doubled name?|Chin chin|Chin-chin;Chinchin|Puff puff|fo e|Chin chin|fried
+What do Yoruba speakers call fried ripe plantain?|Dodo||Boli|fo e|Fried plantain|dodo
+What do Nigerians call roasted plantain?|Boli|Bole;Booli|Dodo|fo m|Boli (plantain)|roast
+Which draw soup is made from wild mango seeds?|Ogbono|Ogbono soup|Egusi;Okra|fo m|Ogbono soup|seed
+Which rich vegetable soup comes from the Efik people?|Edikang ikong|Edikaikong;Edikang Ikong soup;Edi kang ikong|Afang|fo m|Edikang ikong|Efik
+Which red drink is brewed from hibiscus flowers?|Zobo|Zobo drink;Sobolo|Kunu|fo e|Hibiscus tea|zobo
+Which Northern drink is made from millet or sorghum?|Kunu|Kunun zaki;Kunu zaki|Zobo|fo m|Kunu|millet
+Which Fanta, Sprite and bitters mix is a party cocktail?|Chapman|||fo m|Chapman (drink)|Fanta
+What is tapped fresh from raffia or oil palms and drunk at weddings?|Palm wine|Palmwine;Emu;Oguro||fo e|Palm wine|Nigeria
+Which cassava flakes are soaked with cold water, sugar and groundnuts?|Garri|Gari;Soaking garri;Ijebu garri||fo e|Garri|cassava
+Which fermented corn pap is eaten with akara?|Ogi|Akamu;Pap;Koko|Agidi|fo m|Ogi (food)|ferment
+What is Nigeria's film industry nicknamed?|Nollywood||Bollywood|cu e|Nollywood|Nigeria
+Who wrote "Things Fall Apart"?|Chinua Achebe|Achebe|Soyinka|cu e|Things Fall Apart|Achebe
+Who is the main character of "Things Fall Apart"?|Okonkwo|||cu m|Things Fall Apart|Okonkwo
+Who wrote "Half of a Yellow Sun"?|Adichie|Chimamanda Adichie;Chimamanda;Chimamanda Ngozi Adichie|Achebe|cu e|Half of a Yellow Sun|Adichie
+Which musician created Afrobeat and founded the Kalakuta Republic?|Fela Kuti|Fela;Fela Anikulapo Kuti;Abami Eda|Femi Kuti;Seun Kuti|cu e|Fela Kuti|Kalakuta
+Which singer calls himself the African Giant?|Burna Boy|Burna;Damini Ogulu|Wizkid;Davido|cu e|Burna Boy|African Giant
+Which singer released "Essence" with Tems?|Wizkid|Wizzy;Starboy;Ayo Balogun|Burna Boy;Davido|cu e|Essence (song)|Wizkid
+Which singer is known as OBO, or Omo Baba Olowo?|Davido|David Adeleke|Wizkid|cu e|Davido|Omo Baba Olowo
+Which singer had a global hit with "Calm Down"?|Rema|Divine Ikubor|Ayra Starr|cu e|Calm Down (Rema song)|Rema
+Which young singer had a hit with "Rush"?|Ayra Starr|Ayra|Tems;Tiwa Savage|cu e|Rush (Ayra Starr song)|Ayra Starr
+Which singer released "Somebody's Son" with Brandy?|Tiwa Savage|Tiwa|Yemi Alade;Tems|cu m|Tiwa Savage|Somebody's Son
+Which duo of twins sang "Do Me" and "Personally"?|P-Square|P Square;PSquare;Psquare||cu m|P-Square|twin
+Which singer's 2004 hit was "African Queen"?|2Baba|2face;2face Idibia;Tuface;Tuface Idibia;2Face;Innocent Idibia|D'banj|cu e|African Queen (song)|2Baba~2face
+Which star sang "Oliver Twist"?|D'banj|Dbanj;The Koko Master|Don Jazzy|cu e|Oliver Twist (D'banj song)|D'banj
+Which juju star is called King Sunny?|Sunny Ade|King Sunny Ade;KSA|Ebenezer Obey|cu m|King Sunny Adé|juju~jùjú
+Which comic duo are Chinedu Ikedieze and Osita Iheme?|Aki and Pawpaw|Aki & Pawpaw;Aki na Ukwa;Aki and Paw Paw;Pawpaw and Aki||cu e|Osita Iheme|Aki
+Which actress is known as Omosexy?|Omotola|Omotola Jalade;Omotola Jalade Ekeinde;Omotola Jalade-Ekeinde|Genevieve Nnaji|cu h|Omotola Jalade Ekeinde|Omosexy
+Which film directed by Genevieve Nnaji was sold to Netflix in 2018?|Lionheart||The Wedding Party|cu m|Lionheart (2018 film)|Netflix
+Which 2016 comedy about a Lagos marriage broke box office records?|Wedding Party|The Wedding Party||cu e|The Wedding Party (2016 film)|gross
+Which hourglass-shaped instrument can imitate Yoruba speech?|Talking drum|Gangan;Dundun;The talking drum||cu m|Talking drum|hourglass
+Which Yoruba masquerade dressed all in white honours the dead in Lagos?|Eyo|Eyo festival;Adamu Orisha||cu m|Eyo festival|white
+Which playwright won Africa's first Nobel Prize in Literature?|Wole Soyinka|Soyinka|Achebe|pe e|Wole Soyinka|Nobel Prize in Literature
+Which activist and mother of Fela fought for women's rights?|Ransome-Kuti|Funmilayo Ransome-Kuti;Funmilayo Ransome Kuti;Funmilayo;Funmilayo Kuti||pe m|Funmilayo Ransome-Kuti|women's rights
+Which industrialist built a giant oil refinery in Lekki?|Dangote|Aliko Dangote|Adenuga;Otedola|pe e|Dangote Refinery|Dangote
+Which economist became head of the World Trade Organization in 2021?|Okonjo-Iweala|Ngozi Okonjo-Iweala;Ngozi;Okonjo Iweala;Ngozi Okonjo Iweala||pe e|Ngozi Okonjo-Iweala|World Trade Organization
+Which NAFDAC boss fought fake drugs?|Dora Akunyili|Akunyili;Dora||pe m|Dora Akunyili|NAFDAC~counterfeit
+Which doctor contained Nigeria's first Ebola case in 2014?|Ameyo Adadevoh|Adadevoh;Stella Adadevoh;Dr Adadevoh;Ameyo Stella Adadevoh||pe m|Ameyo Adadevoh|Ebola
+Which writer and activist from Ogoniland was executed in 1995?|Ken Saro-Wiwa|Saro-Wiwa;Saro Wiwa;Ken Saro Wiwa||pe m|Ken Saro-Wiwa|1995
+Who was the first African Anglican bishop?|Ajayi Crowther|Samuel Ajayi Crowther;Crowther;Samuel Crowther;Bishop Ajayi Crowther||pe h|Samuel Ajayi Crowther|first African
+Who broke a world record with a cooking marathon in 2023?|Hilda Baci|Hilda;Baci||pe m|Hilda Baci|cooking marathon~longest cooking
+Who was the first premier of Nigeria's Western Region?|Awolowo|Obafemi Awolowo;Awo;Chief Awolowo;Chief Obafemi Awolowo|Azikiwe|pe m|Obafemi Awolowo|premier
+What currency do people use in Nigeria?|Naira|NGN;Nigerian naira|Kobo;Cedi|ev e|Nigerian naira|currency
+What are the two colours of Nigeria's flag?|Green and white|Green white;White and green;Green & white||ev e|Flag of Nigeria|green
+What do Lagosians call their yellow minibuses?|Danfo|Danfos|Molue;Okada|ev e|Danfo|yellow
+What is a motorcycle taxi called in Nigeria?|Okada|Achaba|Keke|ev e|Okada (commercial motorcycle)|motorcycle
+What is a three-wheeled taxi called in Nigeria?|Keke|Keke Napep;Keke Marwa;Marwa;Napep|Okada|ev e|Auto rickshaw|Keke
+Which one-year national service do graduates join, for short?|NYSC|National Youth Service Corps;National Youth Service||ev e|National Youth Service Corps|graduat
+What stiff wrapped headtie do women wear at parties?|Gele|||ev e|Gele|head
+What is the flowing wide-sleeved robe worn by men?|Agbada|Babanriga;Babariga|Kaftan|ev e|Agbada|robe
+What matching fabric do guests wear to a party?|Aso ebi|Asoebi;Aso-ebi|Aso oke|ev e|Aso ebi|uniform~cloth~dress
+Which word covers wedding guests throwing money on the couple?|Spraying|Money spraying;Spray;Spraying money||ev e|Money dance|spray
+Which seed is broken and shared to welcome guests in Igbo homes?|Kola nut|Kolanut;Oji;Kola||ev e|Kola nut|Igbo
+Which three big languages are Hausa, Igbo and ...?|Yoruba||Edo|ev e|Languages of Nigeria|Yoruba
+Which English-based language do Nigerians across tribes share?|Pidgin|Nigerian Pidgin;Naija;Pidgin English;Broken English;Broken||ev e|Nigerian Pidgin|English
+Which national exam body sets UTME for university entry?|JAMB||WAEC;NECO|ev e|Joint Admissions and Matriculation Board|universit
+Which crop's harvest do the Igbo celebrate with Iri ji?|Yam|New yam;Yams|Cassava|ev e|New Yam Festival of the Igbo|yam
+What is the capital of Cross River State?|Calabar||Uyo|pl m|Calabar|capital
+What is the capital of Ondo State?|Akure||Ado-Ekiti|pl h|Akure|capital
+What is Nigeria's highest mountain?|Chappal Waddi|Gangirwal;Mountain of Death||pl h|Chappal Waddi|highest
+Which heroine is said to have saved Ile-Ife from raiders?|Moremi|Moremi Ajasoro;Queen Moremi|Amina|hi h|Moremi Ajasoro|Ife
+Who wrote "The Palm-Wine Drinkard"?|Amos Tutuola|Tutuola|Achebe|cu h|The Palm-Wine Drinkard|Tutuola
+Who won the 1991 Booker Prize for "The Famished Road"?|Ben Okri|Okri|Achebe|cu h|The Famished Road|Okri
+Which big dam spans the Niger in the northwest?|Kainji|Kainji Dam|Shiroro;Jebba|pl h|Kainji Dam|Niger
+Which fishing festival takes place in Kebbi State?|Argungu|Argungu Fishing Festival||cu h|Argungu Fishing Festival|Kebbi
+Who designed the Nigerian flag as a student?|Taiwo Akinkunmi|Akinkunmi;Michael Taiwo Akinkunmi;Pa Akinkunmi||pe h|Flag of Nigeria|Akinkunmi
+Which highlife star sang "Osondi Owendi"?|Osadebe|Chief Osadebe;Stephen Osita Osadebe;Osita Osadebe||cu h|Stephen Osita Osadebe|Osondi
+Which Dutch coach took Nigeria to the 1994 World Cup?|Westerhof|Clemens Westerhof||sp h|Clemens Westerhof|1994
+What is Nigeria's largest state by land area?|Niger State|Niger|Borno;Lagos;Kano|pl h|Niger State|largest state
+Which horseback parade fills Kano at Eid?|Durbar|Durbar festival;Kano Durbar||cu m|Durbar festival|hors
+Which Yoruba percussion instrument is a beaded gourd?|Shekere|Sekere;Shekere drum||cu h|Shekere|gourd

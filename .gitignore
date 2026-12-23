@@ -10,3 +10,4 @@ dist/
 public/flags/
 test-results/
 playwright-report/
+.cache/

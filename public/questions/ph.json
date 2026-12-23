@@ -1,0 +1,2120 @@
+[
+  {
+    "id": "ph-001",
+    "text": "On which date does the Philippines celebrate Independence Day?",
+    "answer": "12 June",
+    "accept": [
+      "June 12",
+      "12th June",
+      "June 12th"
+    ],
+    "reject": [
+      "4 July"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Philippines)",
+    "checked": true
+  },
+  {
+    "id": "ph-002",
+    "text": "In which year did the Philippines declare independence from Spain?",
+    "answer": "1898",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Philippine_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ph-003",
+    "text": "Which explorer reached the Philippines for Spain in 1521?",
+    "answer": "Magellan",
+    "accept": [
+      "Ferdinand Magellan",
+      "Fernando Magallanes",
+      "Magallanes"
+    ],
+    "reject": [
+      "Legazpi"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+    "checked": true
+  },
+  {
+    "id": "ph-004",
+    "text": "Which chief of Mactan defeated Magellan?",
+    "answer": "Lapu-Lapu",
+    "accept": [
+      "Lapu Lapu",
+      "Lapulapu",
+      "Datu Lapu-Lapu"
+    ],
+    "reject": [
+      "Humabon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lapulapu",
+    "checked": true
+  },
+  {
+    "id": "ph-005",
+    "text": "Which king of Spain are the Philippines named after?",
+    "answer": "Philip II",
+    "accept": [
+      "Philip the Second",
+      "King Philip II",
+      "Felipe II",
+      "Philip"
+    ],
+    "reject": [
+      "Charles V"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+    "checked": true
+  },
+  {
+    "id": "ph-006",
+    "text": "Who founded the Katipunan?",
+    "answer": "Bonifacio",
+    "accept": [
+      "Andres Bonifacio",
+      "Andrés Bonifacio"
+    ],
+    "reject": [
+      "Aguinaldo",
+      "Rizal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Bonifacio",
+    "checked": true
+  },
+  {
+    "id": "ph-007",
+    "text": "Who was the first president of the Philippines?",
+    "answer": "Aguinaldo",
+    "accept": [
+      "Emilio Aguinaldo"
+    ],
+    "reject": [
+      "Quezon",
+      "Bonifacio"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo",
+    "checked": true
+  },
+  {
+    "id": "ph-008",
+    "text": "Which general promised \"I shall return\" when he left in 1942?",
+    "answer": "MacArthur",
+    "accept": [
+      "Douglas MacArthur",
+      "General MacArthur",
+      "McArthur"
+    ],
+    "reject": [
+      "Eisenhower"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Douglas_MacArthur",
+    "checked": true
+  },
+  {
+    "id": "ph-009",
+    "text": "What was the 1986 uprising on EDSA called?",
+    "answer": "People Power",
+    "accept": [
+      "People Power Revolution",
+      "EDSA Revolution",
+      "EDSA",
+      "EDSA People Power"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/People_Power_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ph-010",
+    "text": "Which country ruled the Philippines after Spain?",
+    "answer": "United States",
+    "accept": [
+      "USA",
+      "America",
+      "US",
+      "The United States",
+      "The Americans"
+    ],
+    "reject": [
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/History_of_the_Philippines_(1898%E2%80%931946)",
+    "checked": true
+  },
+  {
+    "id": "ph-011",
+    "text": "Which trading ships linked Manila with Acapulco?",
+    "answer": "Galleons",
+    "accept": [
+      "Manila galleons",
+      "Galleon",
+      "Manila galleon",
+      "Manila-Acapulco galleons"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manila_galleon",
+    "checked": true
+  },
+  {
+    "id": "ph-012",
+    "text": "Which 1942 forced march followed the fall of a Luzon peninsula?",
+    "answer": "Bataan",
+    "accept": [
+      "Bataan Death March",
+      "Death March"
+    ],
+    "reject": [
+      "Corregidor"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bataan_Death_March",
+    "checked": true
+  },
+  {
+    "id": "ph-013",
+    "text": "Which conquistador founded Spanish Manila in 1571?",
+    "answer": "Legazpi",
+    "accept": [
+      "Miguel Lopez de Legazpi",
+      "Miguel López de Legazpi",
+      "Lopez de Legazpi"
+    ],
+    "reject": [
+      "Magellan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Miguel_L%C3%B3pez_de_Legazpi",
+    "checked": true
+  },
+  {
+    "id": "ph-014",
+    "text": "Which three priests were executed in 1872, known by one name?",
+    "answer": "Gomburza",
+    "accept": [
+      "GOMBURZA",
+      "Gom-Bur-Za"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gomburza",
+    "checked": true
+  },
+  {
+    "id": "ph-015",
+    "text": "Which young general died defending Tirad Pass?",
+    "answer": "Del Pilar",
+    "accept": [
+      "Gregorio del Pilar",
+      "Goyo",
+      "Gregorio Del Pilar"
+    ],
+    "reject": [
+      "Antonio Luna"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gregorio_del_Pilar",
+    "checked": true
+  },
+  {
+    "id": "ph-016",
+    "text": "Which fiery general was assassinated in Cabanatuan in 1899?",
+    "answer": "Antonio Luna",
+    "accept": [
+      "Luna",
+      "Heneral Luna",
+      "General Luna"
+    ],
+    "reject": [
+      "Juan Luna"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antonio_Luna",
+    "checked": true
+  },
+  {
+    "id": "ph-017",
+    "text": "Who became president after the 1986 uprising?",
+    "answer": "Cory Aquino",
+    "accept": [
+      "Corazon Aquino",
+      "Aquino",
+      "Cory",
+      "Tita Cory"
+    ],
+    "reject": [
+      "Noynoy Aquino"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Corazon_Aquino",
+    "checked": true
+  },
+  {
+    "id": "ph-018",
+    "text": "What is the capital of the Philippines?",
+    "answer": "Manila",
+    "accept": [],
+    "reject": [
+      "Quezon City",
+      "Cebu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manila",
+    "checked": true
+  },
+  {
+    "id": "ph-019",
+    "text": "Which are the three main island groups: Luzon, Mindanao and ...?",
+    "answer": "Visayas",
+    "accept": [
+      "The Visayas",
+      "Bisaya"
+    ],
+    "reject": [
+      "Palawan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Visayas",
+    "checked": true
+  },
+  {
+    "id": "ph-020",
+    "text": "Which is the largest island in the Philippines?",
+    "answer": "Luzon",
+    "accept": [],
+    "reject": [
+      "Mindanao"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luzon",
+    "checked": true
+  },
+  {
+    "id": "ph-021",
+    "text": "Which volcano is famous for its near-perfect cone?",
+    "answer": "Mayon",
+    "accept": [
+      "Mount Mayon",
+      "Mayon Volcano",
+      "Mt Mayon"
+    ],
+    "reject": [
+      "Taal",
+      "Pinatubo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mayon",
+    "checked": true
+  },
+  {
+    "id": "ph-022",
+    "text": "What is the highest mountain in the Philippines?",
+    "answer": "Mount Apo",
+    "accept": [
+      "Apo",
+      "Mt Apo"
+    ],
+    "reject": [
+      "Mount Pulag",
+      "Pulag"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Apo",
+    "checked": true
+  },
+  {
+    "id": "ph-023",
+    "text": "Which volcano sits on an island in a lake south of Manila?",
+    "answer": "Taal",
+    "accept": [
+      "Taal Volcano"
+    ],
+    "reject": [
+      "Mayon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taal_Volcano",
+    "checked": true
+  },
+  {
+    "id": "ph-024",
+    "text": "Which volcano's 1991 eruption was among the century's largest?",
+    "answer": "Pinatubo",
+    "accept": [
+      "Mount Pinatubo",
+      "Mt Pinatubo"
+    ],
+    "reject": [
+      "Mayon",
+      "Taal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pinatubo",
+    "checked": true
+  },
+  {
+    "id": "ph-025",
+    "text": "Which province has the Chocolate Hills?",
+    "answer": "Bohol",
+    "accept": [],
+    "reject": [
+      "Cebu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chocolate_Hills",
+    "checked": true
+  },
+  {
+    "id": "ph-026",
+    "text": "Which small island is world famous for White Beach?",
+    "answer": "Boracay",
+    "accept": [],
+    "reject": [
+      "Palawan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boracay",
+    "checked": true
+  },
+  {
+    "id": "ph-027",
+    "text": "Which Palawan underground river is a World Heritage Site?",
+    "answer": "Puerto Princesa",
+    "accept": [
+      "Puerto Princesa Underground River",
+      "Puerto Princesa river"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ph-028",
+    "text": "Which mountain province is famous for ancient rice terraces?",
+    "answer": "Ifugao",
+    "accept": [
+      "Banaue",
+      "Batad"
+    ],
+    "reject": [
+      "Benguet"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces",
+    "checked": true
+  },
+  {
+    "id": "ph-029",
+    "text": "Which city is the Summer Capital of the Philippines?",
+    "answer": "Baguio",
+    "accept": [
+      "Baguio City"
+    ],
+    "reject": [
+      "Tagaytay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baguio",
+    "checked": true
+  },
+  {
+    "id": "ph-030",
+    "text": "Which walled city is the oldest district of Manila?",
+    "answer": "Intramuros",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Intramuros",
+    "checked": true
+  },
+  {
+    "id": "ph-031",
+    "text": "Which island is the surfing capital, famed for Cloud 9?",
+    "answer": "Siargao",
+    "accept": [],
+    "reject": [
+      "Boracay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Siargao",
+    "checked": true
+  },
+  {
+    "id": "ph-032",
+    "text": "Which cobbled heritage city stands in Ilocos Sur?",
+    "answer": "Vigan",
+    "accept": [
+      "Vigan City"
+    ],
+    "reject": [
+      "Laoag"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vigan",
+    "checked": true
+  },
+  {
+    "id": "ph-033",
+    "text": "Which bay is known for sunsets beside Roxas Boulevard?",
+    "answer": "Manila Bay",
+    "accept": [],
+    "reject": [
+      "Subic Bay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manila_Bay",
+    "checked": true
+  },
+  {
+    "id": "ph-034",
+    "text": "Which tiny big-eyed primate lives in Bohol?",
+    "answer": "Tarsier",
+    "accept": [
+      "Philippine tarsier",
+      "Tarsiers",
+      "Mamag"
+    ],
+    "reject": [
+      "Lemur"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Philippine_tarsier",
+    "checked": true
+  },
+  {
+    "id": "ph-035",
+    "text": "Which windswept northernmost province has stone houses?",
+    "answer": "Batanes",
+    "accept": [],
+    "reject": [
+      "Ilocos Norte"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Batanes",
+    "checked": true
+  },
+  {
+    "id": "ph-036",
+    "text": "Which island is known for witchcraft and folk healers?",
+    "answer": "Siquijor",
+    "accept": [],
+    "reject": [
+      "Camiguin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Siquijor",
+    "checked": true
+  },
+  {
+    "id": "ph-037",
+    "text": "Which bridge joins Samar and Leyte?",
+    "answer": "San Juanico",
+    "accept": [
+      "San Juanico Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Juanico_Bridge",
+    "checked": true
+  },
+  {
+    "id": "ph-038",
+    "text": "Which city is known as the Queen City of the South?",
+    "answer": "Cebu",
+    "accept": [
+      "Cebu City"
+    ],
+    "reject": [
+      "Davao",
+      "Iloilo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cebu_City",
+    "checked": true
+  },
+  {
+    "id": "ph-039",
+    "text": "Which trench off the country is among the deepest in the world?",
+    "answer": "Philippine",
+    "accept": [
+      "Philippine Trench",
+      "Mindanao Trench",
+      "Mindanao Deep",
+      "Emden Deep"
+    ],
+    "reject": [
+      "Mariana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Philippine_Trench",
+    "checked": true
+  },
+  {
+    "id": "ph-040",
+    "text": "Which reef in the Sulu Sea is a top diving site?",
+    "answer": "Tubbataha",
+    "accept": [
+      "Tubbataha Reef",
+      "Tubbataha Reefs"
+    ],
+    "reject": [
+      "Apo Reef"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tubbataha_Reef",
+    "checked": true
+  },
+  {
+    "id": "ph-041",
+    "text": "Who won world titles in eight weight divisions?",
+    "answer": "Manny Pacquiao",
+    "accept": [
+      "Pacquiao",
+      "Manny",
+      "Pacman"
+    ],
+    "reject": [
+      "Nonito Donaire"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manny_Pacquiao",
+    "checked": true
+  },
+  {
+    "id": "ph-042",
+    "text": "Who won the Philippines' first Olympic gold medal, in weightlifting?",
+    "answer": "Hidilyn Diaz",
+    "accept": [
+      "Diaz",
+      "Hidilyn"
+    ],
+    "reject": [
+      "Carlos Yulo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hidilyn_Diaz",
+    "checked": true
+  },
+  {
+    "id": "ph-043",
+    "text": "Which gymnast won two golds at the Paris 2024 Olympics?",
+    "answer": "Carlos Yulo",
+    "accept": [
+      "Yulo",
+      "Caloy",
+      "Carlos Edriel Yulo",
+      "Caloy Yulo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Yulo",
+    "checked": true
+  },
+  {
+    "id": "ph-044",
+    "text": "Which pole vaulter from Tondo is Asia's record holder?",
+    "answer": "EJ Obiena",
+    "accept": [
+      "Obiena",
+      "Ernest Obiena",
+      "Ernest John Obiena"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/EJ_Obiena",
+    "checked": true
+  },
+  {
+    "id": "ph-045",
+    "text": "Which sport is a national obsession, played in the PBA?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Volleyball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Philippine_Basketball_Association",
+    "checked": true
+  },
+  {
+    "id": "ph-046",
+    "text": "Which most popular PBA team wears a gin-maker's name?",
+    "answer": "Ginebra",
+    "accept": [
+      "Barangay Ginebra",
+      "Barangay Ginebra San Miguel",
+      "Gin Kings"
+    ],
+    "reject": [
+      "San Miguel Beermen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barangay_Ginebra_San_Miguel",
+    "checked": true
+  },
+  {
+    "id": "ph-047",
+    "text": "Which stick-fighting martial art is the national sport?",
+    "answer": "Arnis",
+    "accept": [
+      "Eskrima",
+      "Kali",
+      "Escrima"
+    ],
+    "reject": [
+      "Sepak takraw"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arnis",
+    "checked": true
+  },
+  {
+    "id": "ph-048",
+    "text": "Which bowling legend won four World Cups?",
+    "answer": "Paeng",
+    "accept": [
+      "Paeng Nepomuceno",
+      "Nepomuceno",
+      "Rafael Nepomuceno"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paeng_Nepomuceno",
+    "checked": true
+  },
+  {
+    "id": "ph-049",
+    "text": "Which pool player was known as The Magician?",
+    "answer": "Efren Reyes",
+    "accept": [
+      "Efren Bata Reyes",
+      "Reyes",
+      "Bata",
+      "Efren",
+      "Bata Reyes"
+    ],
+    "reject": [
+      "Django Bustamante"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Efren_Reyes",
+    "checked": true
+  },
+  {
+    "id": "ph-050",
+    "text": "Which teenage tennis player from Quezon City beat Iga Swiatek in Miami in 2025?",
+    "answer": "Alex Eala",
+    "accept": [
+      "Eala",
+      "Alexandra Eala"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexandra_Eala",
+    "checked": true
+  },
+  {
+    "id": "ph-051",
+    "text": "Which first Asian became FIDE grandmaster in 1974?",
+    "answer": "Eugene Torre",
+    "accept": [
+      "Torre"
+    ],
+    "reject": [
+      "Wesley So"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eugene_Torre",
+    "checked": true
+  },
+  {
+    "id": "ph-052",
+    "text": "The 1975 Ali-Frazier fight was called the Thrilla in ...?",
+    "answer": "Manila",
+    "accept": [],
+    "reject": [
+      "Zaire"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thrilla_in_Manila",
+    "checked": true
+  },
+  {
+    "id": "ph-053",
+    "text": "What is the women's football team nicknamed?",
+    "answer": "Filipinas",
+    "accept": [
+      "The Filipinas"
+    ],
+    "reject": [
+      "Azkals",
+      "Malditas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Philippines_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ph-054",
+    "text": "Which meat dish simmers in vinegar, soy sauce and garlic?",
+    "answer": "Adobo",
+    "accept": [
+      "Chicken adobo",
+      "Pork adobo"
+    ],
+    "reject": [
+      "Sinigang"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adobo_(Filipino_dish)",
+    "checked": true
+  },
+  {
+    "id": "ph-055",
+    "text": "Which sour soup is flavoured with tamarind?",
+    "answer": "Sinigang",
+    "accept": [],
+    "reject": [
+      "Tinola",
+      "Nilaga"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sinigang",
+    "checked": true
+  },
+  {
+    "id": "ph-056",
+    "text": "Which whole roast pig stars at every fiesta?",
+    "answer": "Lechon",
+    "accept": [
+      "Litson",
+      "Lechon baboy"
+    ],
+    "reject": [
+      "Crispy pata"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suckling_pig",
+    "checked": true
+  },
+  {
+    "id": "ph-057",
+    "text": "Which shaved-ice dessert is topped with ube and leche flan?",
+    "answer": "Halo-halo",
+    "accept": [
+      "Halo halo",
+      "Haluhalo"
+    ],
+    "reject": [
+      "Mais con yelo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Halo-halo",
+    "checked": true
+  },
+  {
+    "id": "ph-058",
+    "text": "Which duck egg snack contains a developed embryo?",
+    "answer": "Balut",
+    "accept": [],
+    "reject": [
+      "Penoy"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Balut_(food)",
+    "checked": true
+  },
+  {
+    "id": "ph-059",
+    "text": "Which sizzling chopped pig-face dish comes from Pampanga?",
+    "answer": "Sisig",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sisig",
+    "checked": true
+  },
+  {
+    "id": "ph-060",
+    "text": "Which peanut-sauce oxtail stew is eaten with bagoong?",
+    "answer": "Kare-kare",
+    "accept": [
+      "Kare kare",
+      "Karekare"
+    ],
+    "reject": [
+      "Kaldereta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kare-kare",
+    "checked": true
+  },
+  {
+    "id": "ph-061",
+    "text": "What are the thin fried spring rolls at every party called?",
+    "answer": "Lumpia",
+    "accept": [
+      "Lumpiang shanghai",
+      "Shanghai"
+    ],
+    "reject": [
+      "Turon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lumpia",
+    "checked": true
+  },
+  {
+    "id": "ph-062",
+    "text": "Which noodle dish is eaten on birthdays for long life?",
+    "answer": "Pancit",
+    "accept": [
+      "Pansit",
+      "Pancit canton",
+      "Pancit bihon"
+    ],
+    "reject": [
+      "Palabok"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pancit",
+    "checked": true
+  },
+  {
+    "id": "ph-063",
+    "text": "Which purple yam flavours cakes and ice cream?",
+    "answer": "Ube",
+    "accept": [
+      "Purple yam"
+    ],
+    "reject": [
+      "Taro",
+      "Gabi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dioscorea_alata",
+    "checked": true
+  },
+  {
+    "id": "ph-064",
+    "text": "What is fried banana rolled in lumpia wrapper called?",
+    "answer": "Turon",
+    "accept": [
+      "Lumpiang saging"
+    ],
+    "reject": [
+      "Banana cue"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turon_(food)",
+    "checked": true
+  },
+  {
+    "id": "ph-065",
+    "text": "Which skewered caramelised banana is sold on the street?",
+    "answer": "Banana cue",
+    "accept": [
+      "Bananacue",
+      "Banana q",
+      "Banana-cue"
+    ],
+    "reject": [
+      "Turon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banana_cue",
+    "checked": true
+  },
+  {
+    "id": "ph-066",
+    "text": "Which soft tofu snack comes with syrup and sago?",
+    "answer": "Taho",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Douhua",
+    "checked": true
+  },
+  {
+    "id": "ph-067",
+    "text": "Which fermented shrimp paste goes with green mangoes?",
+    "answer": "Bagoong",
+    "accept": [
+      "Alamang",
+      "Bagoong alamang"
+    ],
+    "reject": [
+      "Patis"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bagoong",
+    "checked": true
+  },
+  {
+    "id": "ph-068",
+    "text": "Which breakfast combines cured beef, garlic rice and egg?",
+    "answer": "Tapsilog",
+    "accept": [],
+    "reject": [
+      "Longsilog",
+      "Tocilog"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tapa_(Filipino_cuisine)",
+    "checked": true
+  },
+  {
+    "id": "ph-069",
+    "text": "What is garlic fried rice called?",
+    "answer": "Sinangag",
+    "accept": [
+      "Garlic rice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sinangag",
+    "checked": true
+  },
+  {
+    "id": "ph-070",
+    "text": "Which fast-food chain has a bee mascot and sells Chickenjoy?",
+    "answer": "Jollibee",
+    "accept": [],
+    "reject": [
+      "McDonald's",
+      "Chowking"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollibee",
+    "checked": true
+  },
+  {
+    "id": "ph-071",
+    "text": "Which small citrus is squeezed over almost everything?",
+    "answer": "Calamansi",
+    "accept": [
+      "Kalamansi",
+      "Calamondin"
+    ],
+    "reject": [
+      "Dayap"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Calamansi",
+    "checked": true
+  },
+  {
+    "id": "ph-072",
+    "text": "Which purple rice cake is sold outside churches at Christmas?",
+    "answer": "Puto bumbong",
+    "accept": [
+      "Bumbong"
+    ],
+    "reject": [
+      "Bibingka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Puto_bumbong",
+    "checked": true
+  },
+  {
+    "id": "ph-073",
+    "text": "Which coconut rice cake is baked between charcoal in clay pots?",
+    "answer": "Bibingka",
+    "accept": [],
+    "reject": [
+      "Puto bumbong"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bibingka",
+    "checked": true
+  },
+  {
+    "id": "ph-074",
+    "text": "Which spicy Bicolano pork dish is cooked in coconut milk?",
+    "answer": "Bicol Express",
+    "accept": [
+      "Bikol Express",
+      "Sinilihan"
+    ],
+    "reject": [
+      "Laing"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bicol_express",
+    "checked": true
+  },
+  {
+    "id": "ph-075",
+    "text": "Which island's lechon did Anthony Bourdain call the best pig ever?",
+    "answer": "Cebu",
+    "accept": [],
+    "reject": [
+      "Luzon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Suckling_pig",
+    "checked": true
+  },
+  {
+    "id": "ph-076",
+    "text": "Which island province is famous for the sweetest mangoes?",
+    "answer": "Guimaras",
+    "accept": [],
+    "reject": [
+      "Cebu"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guimaras",
+    "checked": true
+  },
+  {
+    "id": "ph-077",
+    "text": "Who wrote \"Noli Me Tángere\"?",
+    "answer": "Jose Rizal",
+    "accept": [
+      "Rizal",
+      "José Rizal",
+      "Dr Jose Rizal"
+    ],
+    "reject": [
+      "Bonifacio"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Noli_Me_T%C3%A1ngere_(novel)",
+    "checked": true
+  },
+  {
+    "id": "ph-078",
+    "text": "Which novel is the sequel to \"Noli Me Tángere\"?",
+    "answer": "Filibusterismo",
+    "accept": [
+      "El Filibusterismo",
+      "El Fili",
+      "Fili"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_filibusterismo",
+    "checked": true
+  },
+  {
+    "id": "ph-079",
+    "text": "Who is the hero of \"Noli Me Tángere\"?",
+    "answer": "Ibarra",
+    "accept": [
+      "Crisostomo Ibarra",
+      "Crisóstomo Ibarra",
+      "Juan Crisostomo Ibarra",
+      "Simoun"
+    ],
+    "reject": [
+      "Elias"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Noli_Me_T%C3%A1ngere_(novel)",
+    "checked": true
+  },
+  {
+    "id": "ph-080",
+    "text": "Which dance has dancers stepping between bamboo poles?",
+    "answer": "Tinikling",
+    "accept": [],
+    "reject": [
+      "Cariñosa",
+      "Singkil"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tinikling",
+    "checked": true
+  },
+  {
+    "id": "ph-081",
+    "text": "Which singer played Kim in the original \"Miss Saigon\"?",
+    "answer": "Lea Salonga",
+    "accept": [
+      "Salonga",
+      "Lea"
+    ],
+    "reject": [
+      "Regine Velasquez"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lea_Salonga",
+    "checked": true
+  },
+  {
+    "id": "ph-082",
+    "text": "Which rock band sang \"Ang Huling El Bimbo\"?",
+    "answer": "Eraserheads",
+    "accept": [
+      "The Eraserheads",
+      "E-heads",
+      "Eheads"
+    ],
+    "reject": [
+      "Parokya ni Edgar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ang_Huling_El_Bimbo",
+    "checked": true
+  },
+  {
+    "id": "ph-083",
+    "text": "Which singer is known as Asia's Songbird?",
+    "answer": "Regine",
+    "accept": [
+      "Regine Velasquez",
+      "Regine Velasquez-Alcasid",
+      "Velasquez"
+    ],
+    "reject": [
+      "Sarah Geronimo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Regine_Velasquez",
+    "checked": true
+  },
+  {
+    "id": "ph-084",
+    "text": "Which actor was called Da King?",
+    "answer": "FPJ",
+    "accept": [
+      "Fernando Poe Jr",
+      "Fernando Poe",
+      "Fernando Poe Jr.",
+      "Poe"
+    ],
+    "reject": [
+      "Dolphy"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Poe_Jr.",
+    "checked": true
+  },
+  {
+    "id": "ph-085",
+    "text": "Who was the King of Comedy?",
+    "answer": "Dolphy",
+    "accept": [
+      "Rodolfo Quizon"
+    ],
+    "reject": [
+      "Vic Sotto"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dolphy",
+    "checked": true
+  },
+  {
+    "id": "ph-086",
+    "text": "Which 2015 film tells the story of a fiery revolutionary general?",
+    "answer": "Heneral Luna",
+    "accept": [
+      "General Luna"
+    ],
+    "reject": [
+      "Goyo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Heneral_Luna",
+    "checked": true
+  },
+  {
+    "id": "ph-087",
+    "text": "Which noontime show began in 1979 with Tito, Vic and Joey?",
+    "answer": "Eat Bulaga!",
+    "accept": [
+      "Eat Bulaga",
+      "Bulaga"
+    ],
+    "reject": [
+      "It's Showtime"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eat_Bulaga!",
+    "checked": true
+  },
+  {
+    "id": "ph-088",
+    "text": "Which stone-swallowing superheroine did Mars Ravelo create?",
+    "answer": "Darna",
+    "accept": [],
+    "reject": [
+      "Dyesebel"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Darna",
+    "checked": true
+  },
+  {
+    "id": "ph-089",
+    "text": "Which P-pop girl group sings \"Pantropiko\"?",
+    "answer": "BINI",
+    "accept": [],
+    "reject": [
+      "SB19"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bini_(group)",
+    "checked": true
+  },
+  {
+    "id": "ph-090",
+    "text": "Which P-pop boy group had a hit with \"Gento\"?",
+    "answer": "SB19",
+    "accept": [],
+    "reject": [
+      "BINI"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/SB19",
+    "checked": true
+  },
+  {
+    "id": "ph-091",
+    "text": "Which painter made \"Spoliarium\"?",
+    "answer": "Juan Luna",
+    "accept": [
+      "Luna"
+    ],
+    "reject": [
+      "Antonio Luna",
+      "Amorsolo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spoliarium",
+    "checked": true
+  },
+  {
+    "id": "ph-092",
+    "text": "Which national artist painted glowing sunlit rice fields?",
+    "answer": "Amorsolo",
+    "accept": [
+      "Fernando Amorsolo"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Amorsolo",
+    "checked": true
+  },
+  {
+    "id": "ph-093",
+    "text": "Who sang the worldwide 1970s hit \"Anak\"?",
+    "answer": "Freddie Aguilar",
+    "accept": [
+      "Aguilar"
+    ],
+    "reject": [
+      "Florante"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freddie_Aguilar",
+    "checked": true
+  },
+  {
+    "id": "ph-094",
+    "text": "What is the national anthem called?",
+    "answer": "Lupang Hinirang",
+    "accept": [
+      "Bayang Magiliw"
+    ],
+    "reject": [
+      "Bayan Ko"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lupang_Hinirang",
+    "checked": true
+  },
+  {
+    "id": "ph-095",
+    "text": "Which director won Best Director at Cannes for \"Kinatay\"?",
+    "answer": "Mendoza",
+    "accept": [
+      "Brillante Mendoza",
+      "Dante Mendoza"
+    ],
+    "reject": [
+      "Lino Brocka"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brillante_Mendoza",
+    "checked": true
+  },
+  {
+    "id": "ph-096",
+    "text": "Who won Miss Universe in 2015 after the wrong name was read?",
+    "answer": "Pia Wurtzbach",
+    "accept": [
+      "Pia",
+      "Wurtzbach"
+    ],
+    "reject": [
+      "Catriona Gray"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pia_Wurtzbach",
+    "checked": true
+  },
+  {
+    "id": "ph-097",
+    "text": "Who won Miss Universe 2018 with her \"lava walk\"?",
+    "answer": "Catriona Gray",
+    "accept": [
+      "Catriona",
+      "Gray"
+    ],
+    "reject": [
+      "Pia Wurtzbach"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Catriona_Gray",
+    "checked": true
+  },
+  {
+    "id": "ph-098",
+    "text": "Who was the first Filipina to win Miss Universe, in 1969?",
+    "answer": "Gloria Diaz",
+    "accept": [
+      "Diaz"
+    ],
+    "reject": [
+      "Margie Moran"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gloria_Diaz",
+    "checked": true
+  },
+  {
+    "id": "ph-099",
+    "text": "Who is the Philippines' national hero, executed in 1896?",
+    "answer": "Jose Rizal",
+    "accept": [
+      "Rizal",
+      "José Rizal",
+      "Dr Jose Rizal"
+    ],
+    "reject": [
+      "Bonifacio"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal",
+    "checked": true
+  },
+  {
+    "id": "ph-100",
+    "text": "Which journalist won the 2021 Nobel Peace Prize?",
+    "answer": "Maria Ressa",
+    "accept": [
+      "Ressa"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maria_Ressa",
+    "checked": true
+  },
+  {
+    "id": "ph-101",
+    "text": "Which paralysed hero was the brains of the revolution?",
+    "answer": "Mabini",
+    "accept": [
+      "Apolinario Mabini",
+      "The Sublime Paralytic"
+    ],
+    "reject": [
+      "Bonifacio"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Apolinario_Mabini",
+    "checked": true
+  },
+  {
+    "id": "ph-102",
+    "text": "Who was called Tandang Sora, Mother of the Revolution?",
+    "answer": "Melchora Aquino",
+    "accept": [
+      "Aquino"
+    ],
+    "reject": [
+      "Gabriela Silang"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melchora_Aquino",
+    "checked": true
+  },
+  {
+    "id": "ph-103",
+    "text": "Which woman led an Ilocano revolt after her husband's death?",
+    "answer": "Gabriela Silang",
+    "accept": [
+      "Silang",
+      "Gabriela"
+    ],
+    "reject": [
+      "Melchora Aquino"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gabriela_Silang",
+    "checked": true
+  },
+  {
+    "id": "ph-104",
+    "text": "Which president died in a 1957 plane crash?",
+    "answer": "Magsaysay",
+    "accept": [
+      "Ramon Magsaysay"
+    ],
+    "reject": [
+      "Roxas",
+      "Quirino"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ramon_Magsaysay",
+    "checked": true
+  },
+  {
+    "id": "ph-105",
+    "text": "Who was the first president of the Philippine Commonwealth?",
+    "answer": "Quezon",
+    "accept": [
+      "Manuel Quezon",
+      "Manuel L. Quezon"
+    ],
+    "reject": [
+      "Roxas",
+      "Osmeña"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manuel_L._Quezon",
+    "checked": true
+  },
+  {
+    "id": "ph-106",
+    "text": "Which first lady was famous for her shoe collection?",
+    "answer": "Imelda Marcos",
+    "accept": [
+      "Imelda"
+    ],
+    "reject": [
+      "Cory Aquino"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Imelda_Marcos",
+    "checked": true
+  },
+  {
+    "id": "ph-107",
+    "text": "What currency do people use in the Philippines?",
+    "answer": "Peso",
+    "accept": [
+      "Philippine peso",
+      "Piso",
+      "Pesos",
+      "PHP"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Philippine_peso",
+    "checked": true
+  },
+  {
+    "id": "ph-108",
+    "text": "Which colourful vehicle began as a leftover army jeep?",
+    "answer": "Jeepney",
+    "accept": [
+      "Jeep",
+      "Dyip",
+      "Jeepneys"
+    ],
+    "reject": [
+      "Tricycle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jeepney",
+    "checked": true
+  },
+  {
+    "id": "ph-109",
+    "text": "What is the national language called?",
+    "answer": "Filipino",
+    "accept": [
+      "Tagalog"
+    ],
+    "reject": [
+      "Cebuano"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Filipino_language",
+    "checked": true
+  },
+  {
+    "id": "ph-110",
+    "text": "What is the national bird?",
+    "answer": "Eagle",
+    "accept": [
+      "Philippine eagle",
+      "Monkey-eating eagle",
+      "Agila",
+      "Haribon"
+    ],
+    "reject": [
+      "Maya"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Philippine_eagle",
+    "checked": true
+  },
+  {
+    "id": "ph-111",
+    "text": "What is the national flower?",
+    "answer": "Sampaguita",
+    "accept": [
+      "Arabian jasmine",
+      "Jasmine"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jasminum_sambac",
+    "checked": true
+  },
+  {
+    "id": "ph-112",
+    "text": "What is the national gem?",
+    "answer": "Pearl",
+    "accept": [
+      "South Sea pearl",
+      "Philippine pearl"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_the_Philippines",
+    "checked": true
+  },
+  {
+    "id": "ph-113",
+    "text": "How many rays does the sun on the flag have?",
+    "answer": "8",
+    "accept": [
+      "Eight"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Philippines",
+    "checked": true
+  },
+  {
+    "id": "ph-114",
+    "text": "Which embroidered shirt do men wear to formal events?",
+    "answer": "Barong",
+    "accept": [
+      "Barong Tagalog"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barong_tagalog",
+    "checked": true
+  },
+  {
+    "id": "ph-115",
+    "text": "Which hand-pressed gesture shows respect to elders?",
+    "answer": "Mano",
+    "accept": [
+      "Mano po",
+      "Pagmamano"
+    ],
+    "reject": [
+      "Beso"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mano_(gesture)",
+    "checked": true
+  },
+  {
+    "id": "ph-116",
+    "text": "Which star-shaped lantern shines at Christmas?",
+    "answer": "Parol",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Parol",
+    "checked": true
+  },
+  {
+    "id": "ph-117",
+    "text": "Which nine dawn Masses lead up to Christmas?",
+    "answer": "Simbang Gabi",
+    "accept": [
+      "Misa de Gallo",
+      "Simbang-gabi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Simbang_Gabi",
+    "checked": true
+  },
+  {
+    "id": "ph-118",
+    "text": "What box of gifts do overseas Filipinos send home?",
+    "answer": "Balikbayan",
+    "accept": [
+      "Balikbayan box"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Balikbayan_box",
+    "checked": true
+  },
+  {
+    "id": "ph-119",
+    "text": "What small corner store sells goods by the piece?",
+    "answer": "Sari-sari",
+    "accept": [
+      "Sari-sari store",
+      "Sari sari",
+      "Sari sari store",
+      "Tindahan"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sari-sari_store",
+    "checked": true
+  },
+  {
+    "id": "ph-120",
+    "text": "What are the letters for Filipinos working abroad?",
+    "answer": "OFW",
+    "accept": [
+      "Overseas Filipino Worker"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Overseas_Filipino_Worker",
+    "checked": true
+  },
+  {
+    "id": "ph-121",
+    "text": "What community spirit once moved whole houses on shoulders?",
+    "answer": "Bayanihan",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Communal_work",
+    "checked": true
+  },
+  {
+    "id": "ph-122",
+    "text": "Which rubber footwear doubles as every mother's weapon?",
+    "answer": "Tsinelas",
+    "accept": [
+      "Slippers",
+      "Flip-flops",
+      "Chinelas",
+      "Slipper"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flip-flops",
+    "checked": true
+  },
+  {
+    "id": "ph-123",
+    "text": "Which Cebu festival in January honours the Santo Niño?",
+    "answer": "Sinulog",
+    "accept": [],
+    "reject": [
+      "Ati-Atihan",
+      "Dinagyang"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sinulog",
+    "checked": true
+  },
+  {
+    "id": "ph-124",
+    "text": "Which street party of Kalibo has soot-covered dancers?",
+    "answer": "Ati-Atihan",
+    "accept": [
+      "Ati atihan"
+    ],
+    "reject": [
+      "Sinulog",
+      "Dinagyang"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ati-Atihan",
+    "checked": true
+  },
+  {
+    "id": "ph-125",
+    "text": "Which hero's day is on 30 December?",
+    "answer": "Rizal",
+    "accept": [
+      "Rizal Day",
+      "Jose Rizal"
+    ],
+    "reject": [
+      "Bonifacio"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rizal_Day",
+    "checked": true
+  },
+  {
+    "id": "ph-126",
+    "text": "What is the longest river in the Philippines?",
+    "answer": "Cagayan",
+    "accept": [
+      "Cagayan River",
+      "Rio Grande de Cagayan"
+    ],
+    "reject": [
+      "Pasig",
+      "Pampanga"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cagayan_River",
+    "checked": true
+  },
+  {
+    "id": "ph-127",
+    "text": "What is the country's largest lake?",
+    "answer": "Laguna de Bay",
+    "accept": [
+      "Laguna",
+      "Laguna Lake",
+      "Laguna de Bai"
+    ],
+    "reject": [
+      "Taal",
+      "Lanao"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laguna_de_Bay",
+    "checked": true
+  },
+  {
+    "id": "ph-128",
+    "text": "Which hero stars in the Ilocano epic?",
+    "answer": "Lam-ang",
+    "accept": [
+      "Biag ni Lam-ang",
+      "Lam ang"
+    ],
+    "reject": [
+      "Bernardo Carpio"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Biag_ni_Lam-ang",
+    "checked": true
+  },
+  {
+    "id": "ph-129",
+    "text": "Which tattoo artist from Kalinga appeared on Vogue's cover aged 106?",
+    "answer": "Whang-od",
+    "accept": [
+      "Apo Whang-od",
+      "Whang od",
+      "Whangod"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Whang-od",
+    "checked": true
+  },
+  {
+    "id": "ph-130",
+    "text": "Who wrote the epic poem \"Florante at Laura\"?",
+    "answer": "Balagtas",
+    "accept": [
+      "Francisco Balagtas",
+      "Baltazar",
+      "Francisco Baltazar"
+    ],
+    "reject": [
+      "Rizal"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Florante_at_Laura",
+    "checked": true
+  },
+  {
+    "id": "ph-131",
+    "text": "Which director made \"Maynila sa mga Kuko ng Liwanag\"?",
+    "answer": "Lino Brocka",
+    "accept": [
+      "Brocka"
+    ],
+    "reject": [
+      "Ishmael Bernal"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lino_Brocka",
+    "checked": true
+  },
+  {
+    "id": "ph-132",
+    "text": "What is the old Tagalog writing system called?",
+    "answer": "Baybayin",
+    "accept": [
+      "Alibata"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baybayin",
+    "checked": true
+  },
+  {
+    "id": "ph-133",
+    "text": "Which Mindanao city celebrates Kadayawan?",
+    "answer": "Davao",
+    "accept": [
+      "Davao City"
+    ],
+    "reject": [
+      "Zamboanga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kadayawan_Festival",
+    "checked": true
+  },
+  {
+    "id": "ph-134",
+    "text": "Which chicken soup is flavoured with ginger and green papaya?",
+    "answer": "Tinola",
+    "accept": [
+      "Tinolang manok"
+    ],
+    "reject": [
+      "Sinigang",
+      "Nilaga"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tinola",
+    "checked": true
+  },
+  {
+    "id": "ph-135",
+    "text": "Which strong coffee comes from Batangas?",
+    "answer": "Barako",
+    "accept": [
+      "Kapeng barako",
+      "Barako coffee"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kapeng_barako",
+    "checked": true
+  },
+  {
+    "id": "ph-136",
+    "text": "Which fortress island in Manila Bay fell to Japan in May 1942?",
+    "answer": "Corregidor",
+    "accept": [
+      "Corregidor Island"
+    ],
+    "reject": [
+      "Bataan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Corregidor",
+    "checked": true
+  },
+  {
+    "id": "ph-137",
+    "text": "What is the national tree?",
+    "answer": "Narra",
+    "accept": [],
+    "reject": [
+      "Molave"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pterocarpus_indicus",
+    "checked": true
+  },
+  {
+    "id": "ph-138",
+    "text": "Which Iloilo noodle soup is topped with crushed chicharon?",
+    "answer": "Batchoy",
+    "accept": [
+      "La Paz batchoy",
+      "Lapaz batchoy"
+    ],
+    "reject": [
+      "Mami",
+      "Lomi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Batchoy",
+    "checked": true
+  },
+  {
+    "id": "ph-139",
+    "text": "Which flyweight became the first Filipino world boxing champion, in 1923?",
+    "answer": "Pancho Villa",
+    "accept": [
+      "Villa",
+      "Francisco Guilledo"
+    ],
+    "reject": [
+      "Gabriel Elorde"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pancho_Villa_(boxer)",
+    "checked": true
+  }
+]

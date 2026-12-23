@@ -1,6 +1,7 @@
 import mediumFont from "../assets/fonts/Fredoka-Medium.ttf?url";
 import semiBoldFont from "../assets/fonts/Fredoka-SemiBold.ttf?url";
 import { cardSvg } from "../shared/card.ts";
+import { nameInSentence } from "../shared/countries.ts";
 import { RANKS } from "../shared/ranks.ts";
 import { SITE } from "../shared/site.ts";
 import type { Country } from "../shared/types.ts";
@@ -9,7 +10,7 @@ import { h } from "./dom.ts";
 const resultUrl = (country: Country, score: number) => `${SITE.url}/${country.code}/${score}`;
 
 export function shareText(country: Country, score: number): string {
-  return `I got ${score}/10 on ${country.name}. Official status: ${RANKS[score]!.rank}. ${SITE.tagline}`;
+  return `I got ${score}/10 on ${nameInSentence(country)}. Official status: ${RANKS[score]!.rank}. ${SITE.tagline}`;
 }
 
 export function xPostUrl(country: Country, score: number): string {

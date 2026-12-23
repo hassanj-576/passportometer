@@ -23,3 +23,5 @@ test("lookup ignores case", () => expect(findCountry("PK")?.name).toBe("Pakistan
 test("unknown country", () => expect(findCountry("zz")).toBeUndefined());
 test.each(COUNTRIES)("$name text is readable on its tint", (c) =>
   expect(contrast(c.ink, c.tint)).toBeGreaterThanOrEqual(4.5));
+test.each(COUNTRIES)("$name cover lettering is readable", (c) =>
+  expect(contrast(c.accent, "#ffffff")).toBeGreaterThanOrEqual(3));

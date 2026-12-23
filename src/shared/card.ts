@@ -1,3 +1,4 @@
+import { jokeFor } from "./jokes.ts";
 import { RANKS } from "./ranks.ts";
 import { SITE } from "./site.ts";
 import type { Country } from "./types.ts";
@@ -66,7 +67,7 @@ const placeStamp = (score: number, cx: number, cy: number, size: number) =>
   `<g transform="rotate(-9 ${cx} ${cy})">${stampSvg(score, `x="${cx - size / 2}" y="${cy - size / 2}" width="${size}" height="${size}"`)}</g>`;
 
 export function cardSvg({ country, score, shape, flagSvg, siteLabel, fontCss = "" }: CardOptions): string {
-  const { joke } = RANKS[score]!;
+  const joke = jokeFor(country, score);
   const footer = `${SITE.tagline} ${siteLabel}`;
   const [w, h] = shape === "wide" ? [1200, 630] : [1080, 1920];
   const body =

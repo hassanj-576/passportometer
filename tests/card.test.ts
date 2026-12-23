@@ -2,7 +2,7 @@ import { expect, test } from "vitest";
 import { homeHtml, resultHtml } from "../scripts/build-results.ts";
 import { cardSvg } from "../src/shared/card.ts";
 import { findCountry } from "../src/shared/countries.ts";
-import { RANKS } from "../src/shared/ranks.ts";
+import { jokeFor } from "../src/shared/jokes.ts";
 
 const pakistan = findCountry("pk")!;
 const flagSvg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M0 0h512v512H0z"/></svg>';
@@ -13,7 +13,7 @@ const words = (svg: string) => [...svg.matchAll(/>([^<>]+)</g)].map((m) => m[1]!
 
 test.each(["wide", "tall"] as const)("%s card shows country, rank, score, joke and address", (shape) => {
   const text = words(card({ shape }));
-  for (const part of ["Pakistan", "Tourist", "3/10", RANKS[3]!.joke, "example.org", "Entry not advised"]) expect(text).toContain(part);
+  for (const part of ["Pakistan", "Tourist", "3/10", jokeFor(findCountry("pk")!, 3), "example.org", "Entry not advised"]) expect(text).toContain(part);
 });
 test("sizes are 1200x630 and 1080x1920", () => {
   expect(card()).toMatch(/^<svg[^>]*width="1200" height="630"/);

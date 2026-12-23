@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "in-001",
+    "text": "In which year did India become independent?",
+    "answer": "1947",
+    "accept": [
+      "15 August 1947",
+      "August 1947"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/India",
+    "checked": true
+  },
+  {
+    "id": "in-002",
+    "text": "Who was India's first prime minister?",
+    "answer": "Nehru",
+    "accept": [
+      "Jawaharlal Nehru",
+      "Pandit Nehru",
+      "Jawahar Lal Nehru"
+    ],
+    "reject": [
+      "Gandhi"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+    "checked": true
+  },
+  {
+    "id": "in-003",
+    "text": "Which 1930 march did Gandhi lead to protest a British tax?",
+    "answer": "Salt March",
+    "accept": [
+      "Dandi March",
+      "Salt",
+      "Dandi",
+      "Salt Satyagraha",
+      "Dandi yatra"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salt_March",
+    "checked": true
+  },
+  {
+    "id": "in-004",
+    "text": "Which emperor turned to Buddhism after the Kalinga war?",
+    "answer": "Ashoka",
+    "accept": [
+      "Asoka",
+      "Ashok",
+      "Emperor Ashoka",
+      "Ashoka the Great"
+    ],
+    "reject": [
+      "Akbar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ashoka",
+    "checked": true
+  },
+  {
+    "id": "in-005",
+    "text": "Which Mughal emperor built the Taj Mahal?",
+    "answer": "Shah Jahan",
+    "accept": [
+      "Shahjahan",
+      "Shah Jehan"
+    ],
+    "reject": [
+      "Jahangir",
+      "Akbar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "checked": true
+  },
+  {
+    "id": "in-006",
+    "text": "Which city was the capital of British India until 1911?",
+    "answer": "Calcutta",
+    "accept": [
+      "Kolkata"
+    ],
+    "reject": [
+      "Bombay"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kolkata",
+    "checked": true
+  },
+  {
+    "id": "in-007",
+    "text": "Which Maratha king was crowned at Raigad in 1674?",
+    "answer": "Shivaji",
+    "accept": [
+      "Chhatrapati Shivaji",
+      "Shivaji Maharaj",
+      "Shivaji Bhosale",
+      "Chhatrapati Shivaji Maharaj"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shivaji",
+    "checked": true
+  },
+  {
+    "id": "in-008",
+    "text": "Who chaired the committee that drafted India's constitution?",
+    "answer": "Ambedkar",
+    "accept": [
+      "B. R. Ambedkar",
+      "BR Ambedkar",
+      "Dr Ambedkar",
+      "Babasaheb Ambedkar",
+      "Bhimrao Ambedkar",
+      "Babasaheb"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+    "checked": true
+  },
+  {
+    "id": "in-009",
+    "text": "Which queen of Jhansi fought the British in 1857?",
+    "answer": "Lakshmibai",
+    "accept": [
+      "Rani Lakshmibai",
+      "Laxmibai",
+      "Rani Laxmibai",
+      "Rani of Jhansi",
+      "Lakshmi Bai",
+      "Jhansi ki Rani"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lakshmibai%2C_Rani_of_Jhansi",
+    "checked": true
+  },
+  {
+    "id": "in-010",
+    "text": "Which \"Iron Man of India\" united the princely states?",
+    "answer": "Patel",
+    "accept": [
+      "Sardar Patel",
+      "Vallabhbhai Patel",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+    "checked": true
+  },
+  {
+    "id": "in-011",
+    "text": "Which European power ruled Goa until 1961?",
+    "answer": "Portugal",
+    "accept": [
+      "Portuguese",
+      "The Portuguese"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goa",
+    "checked": true
+  },
+  {
+    "id": "in-012",
+    "text": "Which southern empire had its capital at Hampi?",
+    "answer": "Vijayanagara",
+    "accept": [
+      "Vijayanagar",
+      "Vijaynagar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hampi",
+    "checked": true
+  },
+  {
+    "id": "in-013",
+    "text": "What is the capital of India?",
+    "answer": "New Delhi",
+    "accept": [
+      "Delhi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Delhi",
+    "checked": true
+  },
+  {
+    "id": "in-014",
+    "text": "Which city is known as the Pink City?",
+    "answer": "Jaipur",
+    "accept": [],
+    "reject": [
+      "Jodhpur",
+      "Udaipur"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jaipur",
+    "checked": true
+  },
+  {
+    "id": "in-015",
+    "text": "Which Rajasthan city is called the Blue City?",
+    "answer": "Jodhpur",
+    "accept": [],
+    "reject": [
+      "Jaipur",
+      "Udaipur"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jodhpur",
+    "checked": true
+  },
+  {
+    "id": "in-016",
+    "text": "Which city is home to the Taj Mahal?",
+    "answer": "Agra",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "checked": true
+  },
+  {
+    "id": "in-017",
+    "text": "Which holy city on the Ganges is also called Kashi or Banaras?",
+    "answer": "Varanasi",
+    "accept": [
+      "Benares"
+    ],
+    "reject": [
+      "Haridwar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Varanasi",
+    "checked": true
+  },
+  {
+    "id": "in-018",
+    "text": "Which city is India's technology capital, once spelled Bangalore?",
+    "answer": "Bengaluru",
+    "accept": [
+      "Bangaluru",
+      "Blr",
+      "Bengalooru"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bengaluru",
+    "checked": true
+  },
+  {
+    "id": "in-019",
+    "text": "Which city's old name was Madras?",
+    "answer": "Chennai",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chennai",
+    "checked": true
+  },
+  {
+    "id": "in-020",
+    "text": "Which Mumbai arch was built for a visit by King George V?",
+    "answer": "The Gateway",
+    "accept": [
+      "Gateway of India",
+      "The Gateway of India"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gateway_of_India",
+    "checked": true
+  },
+  {
+    "id": "in-021",
+    "text": "Which Punjab city is home to the Golden Temple?",
+    "answer": "Amritsar",
+    "accept": [],
+    "reject": [
+      "Ludhiana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Golden_Temple",
+    "checked": true
+  },
+  {
+    "id": "in-022",
+    "text": "Which state is known for its backwaters and houseboats?",
+    "answer": "Kerala",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kerala_backwaters",
+    "checked": true
+  },
+  {
+    "id": "in-023",
+    "text": "Which is India's smallest state by area?",
+    "answer": "Goa",
+    "accept": [],
+    "reject": [
+      "Sikkim"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goa",
+    "checked": true
+  },
+  {
+    "id": "in-024",
+    "text": "Which is India's largest state by area?",
+    "answer": "Rajasthan",
+    "accept": [],
+    "reject": [
+      "Maharashtra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rajasthan",
+    "checked": true
+  },
+  {
+    "id": "in-025",
+    "text": "Which Hyderabad monument with four minarets dates from 1591?",
+    "answer": "Charminar",
+    "accept": [
+      "Char Minar"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charminar",
+    "checked": true
+  },
+  {
+    "id": "in-026",
+    "text": "Which hill town is famous for its tea and toy train in West Bengal?",
+    "answer": "Darjeeling",
+    "accept": [
+      "Darjiling"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Darjeeling",
+    "checked": true
+  },
+  {
+    "id": "in-027",
+    "text": "Which caves near Aurangabad include the rock-cut Kailasa temple?",
+    "answer": "Ellora",
+    "accept": [
+      "Ellora Caves"
+    ],
+    "reject": [
+      "Ajanta",
+      "Elephanta"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ellora_Caves",
+    "checked": true
+  },
+  {
+    "id": "in-028",
+    "text": "Which salt desert in Gujarat glows white under the full moon?",
+    "answer": "Rann of Kutch",
+    "accept": [
+      "Kutch",
+      "Rann",
+      "Great Rann of Kutch",
+      "Kachchh",
+      "White Rann"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rann_of_Kutch",
+    "checked": true
+  },
+  {
+    "id": "in-029",
+    "text": "Which town sits at the southern tip of mainland India?",
+    "answer": "Kanyakumari",
+    "accept": [
+      "Cape Comorin",
+      "Kanniyakumari"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kanyakumari",
+    "checked": true
+  },
+  {
+    "id": "in-030",
+    "text": "Who captained India to the 2011 Cricket World Cup?",
+    "answer": "MS Dhoni",
+    "accept": [
+      "Dhoni",
+      "Mahendra Singh Dhoni",
+      "Mahi",
+      "M. S. Dhoni"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "checked": true
+  },
+  {
+    "id": "in-031",
+    "text": "Who captained India to their first Cricket World Cup in 1983?",
+    "answer": "Kapil Dev",
+    "accept": [
+      "Kapil"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kapil_Dev",
+    "checked": true
+  },
+  {
+    "id": "in-032",
+    "text": "Who was the first cricketer to score 100 international centuries?",
+    "answer": "Tendulkar",
+    "accept": [
+      "Sachin Tendulkar",
+      "Sachin",
+      "Sachin Ramesh Tendulkar"
+    ],
+    "reject": [
+      "Virat Kohli"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "checked": true
+  },
+  {
+    "id": "in-033",
+    "text": "Which batter was nicknamed The Wall?",
+    "answer": "Rahul Dravid",
+    "accept": [
+      "Dravid"
+    ],
+    "reject": [
+      "KL Rahul"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rahul_Dravid",
+    "checked": true
+  },
+  {
+    "id": "in-034",
+    "text": "Which bowler took all ten wickets in a Test innings in 1999?",
+    "answer": "Anil Kumble",
+    "accept": [
+      "Kumble"
+    ],
+    "reject": [
+      "Harbhajan Singh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anil_Kumble",
+    "checked": true
+  },
+  {
+    "id": "in-035",
+    "text": "Who hit six sixes in an over at the 2007 World Twenty20?",
+    "answer": "Yuvraj Singh",
+    "accept": [
+      "Yuvraj",
+      "Yuvi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+    "checked": true
+  },
+  {
+    "id": "in-036",
+    "text": "Which javelin thrower won Olympic gold in Tokyo?",
+    "answer": "Neeraj Chopra",
+    "accept": [
+      "Neeraj",
+      "Chopra"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+    "checked": true
+  },
+  {
+    "id": "in-037",
+    "text": "Who won India's first individual Olympic gold, for shooting in 2008?",
+    "answer": "Abhinav Bindra",
+    "accept": [
+      "Bindra",
+      "Abhinav"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+    "checked": true
+  },
+  {
+    "id": "in-038",
+    "text": "Which hockey legend was known as The Wizard?",
+    "answer": "Dhyan Chand",
+    "accept": [
+      "Major Dhyan Chand",
+      "Dhyanchand"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+    "checked": true
+  },
+  {
+    "id": "in-039",
+    "text": "Which sprinter was called the Flying Sikh?",
+    "answer": "Milkha Singh",
+    "accept": [
+      "Milkha"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milkha_Singh",
+    "checked": true
+  },
+  {
+    "id": "in-040",
+    "text": "Which boxer from Manipur won six world titles?",
+    "answer": "Mary Kom",
+    "accept": [
+      "M. C. Mary Kom",
+      "Kom",
+      "MC Mary Kom"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mary_Kom",
+    "checked": true
+  },
+  {
+    "id": "in-041",
+    "text": "Which chess player became India's first grandmaster in 1988?",
+    "answer": "Anand",
+    "accept": [
+      "Viswanathan Anand",
+      "Vishwanathan Anand",
+      "Vishy Anand",
+      "Vishy"
+    ],
+    "reject": [
+      "Gukesh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+    "checked": true
+  },
+  {
+    "id": "in-042",
+    "text": "Who became world chess champion in 2024 aged 18?",
+    "answer": "Gukesh",
+    "accept": [
+      "D. Gukesh",
+      "Gukesh Dommaraju",
+      "Dommaraju Gukesh",
+      "D Gukesh"
+    ],
+    "reject": [
+      "Praggnanandhaa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
+    "checked": true
+  },
+  {
+    "id": "in-043",
+    "text": "Which badminton player won Olympic silver in 2016 and bronze in 2020?",
+    "answer": "P. V. Sindhu",
+    "accept": [
+      "Sindhu",
+      "PV Sindhu",
+      "Pusarla Sindhu"
+    ],
+    "reject": [
+      "Saina Nehwal"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+    "checked": true
+  },
+  {
+    "id": "in-044",
+    "text": "What is India's Twenty20 cricket league called for short?",
+    "answer": "IPL",
+    "accept": [
+      "Indian Premier League"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+    "checked": true
+  },
+  {
+    "id": "in-045",
+    "text": "Which Kolkata stadium is India's oldest cricket ground?",
+    "answer": "Eden Gardens",
+    "accept": [
+      "Eden Garden",
+      "Eden"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eden_Gardens",
+    "checked": true
+  },
+  {
+    "id": "in-046",
+    "text": "Which IPL team plays home matches in Chennai?",
+    "answer": "Super Kings",
+    "accept": [
+      "CSK",
+      "Chennai Super Kings"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+    "checked": true
+  },
+  {
+    "id": "in-047",
+    "text": "Which Hyderabad speciality layers rice with meat in a sealed pot?",
+    "answer": "Biryani",
+    "accept": [
+      "Hyderabadi biryani",
+      "Dum biryani",
+      "Biriyani"
+    ],
+    "reject": [
+      "Pulao"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hyderabadi_biryani",
+    "checked": true
+  },
+  {
+    "id": "in-048",
+    "text": "What thin, crisp South Indian pancake is made from fermented batter?",
+    "answer": "Dosa",
+    "accept": [
+      "Masala dosa",
+      "Dosai",
+      "Dose"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dosa_(food)",
+    "checked": true
+  },
+  {
+    "id": "in-049",
+    "text": "What steamed rice cakes do South Indians eat for breakfast?",
+    "answer": "Idli",
+    "accept": [
+      "Idly",
+      "Idlis"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Idli",
+    "checked": true
+  },
+  {
+    "id": "in-050",
+    "text": "Which potato patty in a bun is Mumbai's favourite street snack?",
+    "answer": "Vada pav",
+    "accept": [
+      "Wada pav",
+      "Vada pao",
+      "Vadapav",
+      "Wada pao"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vada_pav",
+    "checked": true
+  },
+  {
+    "id": "in-051",
+    "text": "Which spongy white Bengali sweet floats in syrup?",
+    "answer": "Rasgulla",
+    "accept": [
+      "Rosogolla",
+      "Rasagola",
+      "Roshogolla",
+      "Rasogolla"
+    ],
+    "reject": [
+      "Gulab jamun"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rasgulla",
+    "checked": true
+  },
+  {
+    "id": "in-052",
+    "text": "Which orange coiled sweet is fried and soaked in syrup?",
+    "answer": "Jalebi",
+    "accept": [
+      "Jilebi",
+      "Jilapi",
+      "Jalebis"
+    ],
+    "reject": [
+      "Imarti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jalebi",
+    "checked": true
+  },
+  {
+    "id": "in-053",
+    "text": "Which fried pastry triangle is stuffed with spiced potato?",
+    "answer": "Samosa",
+    "accept": [
+      "Samosas",
+      "Singara",
+      "Shingara"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samosa",
+    "checked": true
+  },
+  {
+    "id": "in-054",
+    "text": "Which Punjabi dish pairs spicy chickpeas with puffed fried bread?",
+    "answer": "Chole bhature",
+    "accept": [
+      "Chhole bhature",
+      "Chola bhatura",
+      "Chole bhatura"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chole_bhature",
+    "checked": true
+  },
+  {
+    "id": "in-055",
+    "text": "Which steamed yellow Gujarati snack is made from chickpea batter?",
+    "answer": "Dhokla",
+    "accept": [
+      "Khaman",
+      "Khaman dhokla"
+    ],
+    "reject": [
+      "Khandvi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dhokla",
+    "checked": true
+  },
+  {
+    "id": "in-056",
+    "text": "Which Rajasthani dish serves baked wheat balls with lentils?",
+    "answer": "Dal baati",
+    "accept": [
+      "Dal bati",
+      "Daal baati",
+      "Dal baati churma",
+      "Daal baati churma",
+      "Baati"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dal_bati",
+    "checked": true
+  },
+  {
+    "id": "in-057",
+    "text": "Which curry is said to be named after Goan-Portuguese wine and garlic?",
+    "answer": "Vindaloo",
+    "accept": [
+      "Vindalho",
+      "Vindalu"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vindaloo",
+    "checked": true
+  },
+  {
+    "id": "in-058",
+    "text": "What is the crisp paper-thin disc served with meals?",
+    "answer": "Papad",
+    "accept": [
+      "Papadum",
+      "Poppadom",
+      "Pappadam",
+      "Appalam",
+      "Papadam",
+      "Poppadum"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Papadam",
+    "checked": true
+  },
+  {
+    "id": "in-059",
+    "text": "Which buttery tomato chicken curry was made famous by Delhi's Moti Mahal?",
+    "answer": "Butter chicken",
+    "accept": [
+      "Murgh makhani",
+      "Chicken makhani"
+    ],
+    "reject": [
+      "Tikka masala"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Butter_chicken",
+    "checked": true
+  },
+  {
+    "id": "in-060",
+    "text": "Which costly red spice comes from crocus flowers?",
+    "answer": "Saffron",
+    "accept": [
+      "Kesar",
+      "Zafran"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saffron",
+    "checked": true
+  },
+  {
+    "id": "in-061",
+    "text": "Which strong coffee is served in a tumbler and dabarah down south?",
+    "answer": "Filter coffee",
+    "accept": [
+      "South Indian coffee",
+      "Filter kaapi",
+      "Kaapi",
+      "Degree coffee",
+      "Coffee"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indian_filter_coffee",
+    "checked": true
+  },
+  {
+    "id": "in-062",
+    "text": "What is the Hindi film industry nicknamed?",
+    "answer": "Bollywood",
+    "accept": [],
+    "reject": [
+      "Tollywood",
+      "Kollywood"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hindi_cinema",
+    "checked": true
+  },
+  {
+    "id": "in-063",
+    "text": "Which actor is called King Khan?",
+    "answer": "Shah Rukh Khan",
+    "accept": [
+      "SRK",
+      "Shahrukh Khan",
+      "Shahrukh",
+      "Shah Rukh"
+    ],
+    "reject": [
+      "Salman Khan",
+      "Aamir Khan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+    "checked": true
+  },
+  {
+    "id": "in-064",
+    "text": "Which 1975 film features the villain Gabbar Singh?",
+    "answer": "Sholay",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sholay",
+    "checked": true
+  },
+  {
+    "id": "in-065",
+    "text": "Which star is known as Big B?",
+    "answer": "Amitabh",
+    "accept": [
+      "Amitabh Bachchan",
+      "Bachchan",
+      "Amitabh Bachan"
+    ],
+    "reject": [
+      "Abhishek"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+    "checked": true
+  },
+  {
+    "id": "in-066",
+    "text": "Which song from \"RRR\" won an Oscar?",
+    "answer": "Naatu Naatu",
+    "accept": [
+      "Natu Natu",
+      "Nattu Nattu",
+      "Naatu",
+      "Nacho Nacho"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naatu_Naatu",
+    "checked": true
+  },
+  {
+    "id": "in-067",
+    "text": "Who composed \"Jai Ho\" and won two Oscars in 2009?",
+    "answer": "A. R. Rahman",
+    "accept": [
+      "AR Rahman",
+      "Rahman",
+      "A R Rehman",
+      "AR Rehman"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/A._R._Rahman",
+    "checked": true
+  },
+  {
+    "id": "in-068",
+    "text": "Which singer was called the Nightingale of India?",
+    "answer": "Lata Mangeshkar",
+    "accept": [
+      "Lata",
+      "Mangeshkar",
+      "Lata Mangeshkar ji"
+    ],
+    "reject": [
+      "Asha Bhosle"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+    "checked": true
+  },
+  {
+    "id": "in-069",
+    "text": "Who wrote India's national anthem?",
+    "answer": "Tagore",
+    "accept": [
+      "Rabindranath Tagore",
+      "Rabindra Nath Tagore",
+      "Gurudev"
+    ],
+    "reject": [
+      "Bankim"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+    "checked": true
+  },
+  {
+    "id": "in-070",
+    "text": "Which director made \"Pather Panchali\"?",
+    "answer": "Satyajit Ray",
+    "accept": [
+      "Ray",
+      "Satyajit"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pather_Panchali",
+    "checked": true
+  },
+  {
+    "id": "in-071",
+    "text": "Which instrument did Ravi Shankar make famous worldwide?",
+    "answer": "Sitar",
+    "accept": [],
+    "reject": [
+      "Sarod"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+    "checked": true
+  },
+  {
+    "id": "in-072",
+    "text": "Which Tamil film star is simply known as Superstar?",
+    "answer": "Rajinikanth",
+    "accept": [
+      "Rajini",
+      "Rajnikanth",
+      "Rajnikant",
+      "Thalaiva",
+      "Thalaivar"
+    ],
+    "reject": [
+      "Vijay",
+      "Kamal Haasan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rajinikanth",
+    "checked": true
+  },
+  {
+    "id": "in-073",
+    "text": "Which 2009 Aamir Khan film follows engineering students?",
+    "answer": "3 Idiots",
+    "accept": [
+      "Three Idiots"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/3_Idiots",
+    "checked": true
+  },
+  {
+    "id": "in-074",
+    "text": "Which film romance ran at Mumbai's Maratha Mandir for over two decades?",
+    "answer": "DDLJ",
+    "accept": [
+      "Dilwale Dulhania Le Jayenge",
+      "Dilwale Dulhaniya Le Jayenge"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+    "checked": true
+  },
+  {
+    "id": "in-075",
+    "text": "Which classical dance from Tamil Nadu is one of India's oldest?",
+    "answer": "Bharatanatyam",
+    "accept": [
+      "Bharatnatyam",
+      "Bharathanatyam"
+    ],
+    "reject": [
+      "Kathakali",
+      "Kuchipudi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam",
+    "checked": true
+  },
+  {
+    "id": "in-076",
+    "text": "Which Kerala dance-drama is famous for painted faces and huge costumes?",
+    "answer": "Kathakali",
+    "accept": [],
+    "reject": [
+      "Mohiniyattam"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kathakali",
+    "checked": true
+  },
+  {
+    "id": "in-077",
+    "text": "Which Punjabi folk dance is driven by the dhol?",
+    "answer": "Bhangra",
+    "accept": [],
+    "reject": [
+      "Garba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+    "checked": true
+  },
+  {
+    "id": "in-078",
+    "text": "Which Gujarati circle dance fills the nights of Navratri?",
+    "answer": "Garba",
+    "accept": [
+      "Dandiya",
+      "Garbha",
+      "Dandiya raas"
+    ],
+    "reject": [
+      "Bhangra"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garba_(dance)",
+    "checked": true
+  },
+  {
+    "id": "in-079",
+    "text": "Which quiz show made Amitabh Bachchan a television host in 2000?",
+    "answer": "KBC",
+    "accept": [
+      "Kaun Banega Crorepati"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+    "checked": true
+  },
+  {
+    "id": "in-080",
+    "text": "Who is called the Father of the Nation in India?",
+    "answer": "Gandhi",
+    "accept": [
+      "Mahatma Gandhi",
+      "Mohandas Gandhi",
+      "Bapu",
+      "Ghandi",
+      "Mahatma Ghandi",
+      "M. K. Gandhi",
+      "Gandhiji"
+    ],
+    "reject": [
+      "Nehru"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "checked": true
+  },
+  {
+    "id": "in-081",
+    "text": "Which president was known as the Missile Man of India?",
+    "answer": "Abdul Kalam",
+    "accept": [
+      "A. P. J. Abdul Kalam",
+      "APJ Abdul Kalam",
+      "Kalam",
+      "Dr Kalam"
+    ],
+    "reject": [
+      "Abdus Salam",
+      "Salam"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+    "checked": true
+  },
+  {
+    "id": "in-082",
+    "text": "Who was India's first woman prime minister?",
+    "answer": "Indira Gandhi",
+    "accept": [
+      "Indira"
+    ],
+    "reject": [
+      "Sonia Gandhi"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+    "checked": true
+  },
+  {
+    "id": "in-083",
+    "text": "Which physicist won the 1930 Nobel Prize for the scattering of light?",
+    "answer": "C. V. Raman",
+    "accept": [
+      "Raman",
+      "CV Raman",
+      "Sir CV Raman"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C._V._Raman",
+    "checked": true
+  },
+  {
+    "id": "in-084",
+    "text": "Which self-taught mathematician from Tamil Nadu worked with G. H. Hardy?",
+    "answer": "Ramanujan",
+    "accept": [
+      "Srinivasa Ramanujan",
+      "Ramanujam"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+    "checked": true
+  },
+  {
+    "id": "in-085",
+    "text": "Who was the first Indian in space, in 1984?",
+    "answer": "Rakesh Sharma",
+    "accept": [
+      "Rakesh"
+    ],
+    "reject": [
+      "Kalpana Chawla"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+    "checked": true
+  },
+  {
+    "id": "in-086",
+    "text": "Which nun founded the Missionaries of Charity in Kolkata?",
+    "answer": "Mother Teresa",
+    "accept": [
+      "Mother Theresa",
+      "Teresa"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mother_Teresa",
+    "checked": true
+  },
+  {
+    "id": "in-087",
+    "text": "Which human calculator multiplied two 13-digit numbers in 28 seconds?",
+    "answer": "Shakuntala Devi",
+    "accept": [
+      "Shakuntala"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shakuntala_Devi",
+    "checked": true
+  },
+  {
+    "id": "in-088",
+    "text": "Who led the White Revolution as the Milkman of India?",
+    "answer": "Kurien",
+    "accept": [
+      "Verghese Kurien",
+      "Varghese Kurien",
+      "Dr Kurien"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+    "checked": true
+  },
+  {
+    "id": "in-089",
+    "text": "Which author won the 1997 Booker Prize for \"The God of Small Things\"?",
+    "answer": "Arundhati Roy",
+    "accept": [
+      "Arundhati",
+      "Roy"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+    "checked": true
+  },
+  {
+    "id": "in-090",
+    "text": "Which freedom fighter founded the Forward Bloc and was called Netaji?",
+    "answer": "Subhas Bose",
+    "accept": [
+      "Subhas Chandra Bose",
+      "Bose",
+      "Netaji Bose",
+      "Subhash Chandra Bose",
+      "Subhash Bose"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+    "checked": true
+  },
+  {
+    "id": "in-091",
+    "text": "Which revolutionary was hanged in Lahore in 1931 aged 23?",
+    "answer": "Bhagat Singh",
+    "accept": [
+      "Bhagat",
+      "Shaheed Bhagat Singh"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+    "checked": true
+  },
+  {
+    "id": "in-092",
+    "text": "What is India's national animal?",
+    "answer": "Tiger",
+    "accept": [
+      "Bengal tiger",
+      "Royal Bengal tiger"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bengal_tiger",
+    "checked": true
+  },
+  {
+    "id": "in-093",
+    "text": "What is India's national bird?",
+    "answer": "Peacock",
+    "accept": [
+      "Peafowl",
+      "Indian peafowl",
+      "Mor",
+      "Indian peacock"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Indian_peafowl",
+    "checked": true
+  },
+  {
+    "id": "in-094",
+    "text": "What is India's national flower?",
+    "answer": "Lotus",
+    "accept": [
+      "Kamal",
+      "Indian lotus"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+    "checked": true
+  },
+  {
+    "id": "in-095",
+    "text": "Which wheel sits at the centre of India's flag?",
+    "answer": "Ashoka Chakra",
+    "accept": [
+      "Chakra",
+      "Ashok Chakra",
+      "Dharma chakra",
+      "Charkha"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_India",
+    "checked": true
+  },
+  {
+    "id": "in-096",
+    "text": "What currency do people use in India?",
+    "answer": "Rupee",
+    "accept": [
+      "Rupees",
+      "Indian rupee",
+      "INR",
+      "Rs"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Indian_rupee",
+    "checked": true
+  },
+  {
+    "id": "in-097",
+    "text": "What is the 12-digit national identity number called?",
+    "answer": "Aadhaar",
+    "accept": [
+      "Aadhar",
+      "Adhaar",
+      "Adhar",
+      "Aadhaar card",
+      "Aadhar card"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aadhaar",
+    "checked": true
+  },
+  {
+    "id": "in-098",
+    "text": "Which app-based payment system lets Indians pay by QR code?",
+    "answer": "UPI",
+    "accept": [
+      "Unified Payments Interface"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "checked": true
+  },
+  {
+    "id": "in-099",
+    "text": "What is a long unstitched drape worn by Indian women called?",
+    "answer": "Sari",
+    "accept": [
+      "Saree",
+      "Saris",
+      "Sarees"
+    ],
+    "reject": [
+      "Salwar kameez"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sari",
+    "checked": true
+  },
+  {
+    "id": "in-100",
+    "text": "Which spring festival covers everyone in coloured powder?",
+    "answer": "Holi",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Holi",
+    "checked": true
+  },
+  {
+    "id": "in-101",
+    "text": "Which festival of lights falls in October or November?",
+    "answer": "Diwali",
+    "accept": [
+      "Deepavali",
+      "Divali",
+      "Deepawali"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Diwali",
+    "checked": true
+  },
+  {
+    "id": "in-102",
+    "text": "Which harvest festival is celebrated with a flower carpet in Kerala?",
+    "answer": "Onam",
+    "accept": [],
+    "reject": [
+      "Pongal"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Onam",
+    "checked": true
+  },
+  {
+    "id": "in-103",
+    "text": "What do Indians call a clever, improvised fix?",
+    "answer": "Jugaad",
+    "accept": [
+      "Jugad",
+      "Jugaar"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jugaad",
+    "checked": true
+  },
+  {
+    "id": "in-104",
+    "text": "What are the lunchbox carriers of Mumbai called?",
+    "answer": "Dabbawalas",
+    "accept": [
+      "Dabbawala",
+      "Dabbawallas",
+      "Dabbawalla",
+      "Dabba wala",
+      "Dabbawalahs"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dabbawala",
+    "checked": true
+  },
+  {
+    "id": "in-105",
+    "text": "Which car maker built the once-everywhere 800 hatchback?",
+    "answer": "Maruti",
+    "accept": [
+      "Maruti Suzuki",
+      "Suzuki"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maruti_800",
+    "checked": true
+  },
+  {
+    "id": "in-106",
+    "text": "Which stately car, based on a Morris Oxford, was India's official ride?",
+    "answer": "Ambassador",
+    "accept": [
+      "Hindustan Ambassador",
+      "Amby",
+      "HM Ambassador"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+    "checked": true
+  },
+  {
+    "id": "in-107",
+    "text": "Which glucose biscuit is India's best-known teatime dunker?",
+    "answer": "Parle-G",
+    "accept": [
+      "Parle G",
+      "Parle",
+      "Parleji"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Parle-G",
+    "checked": true
+  },
+  {
+    "id": "in-108",
+    "text": "Which greeting is said with palms pressed together?",
+    "answer": "Namaste",
+    "accept": [
+      "Namaskar",
+      "Namaskaram"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namaste",
+    "checked": true
+  },
+  {
+    "id": "in-109",
+    "text": "Which turbaned comic-book hero has a brain faster than a computer?",
+    "answer": "Chacha Chaudhry",
+    "accept": [
+      "Chacha Chaudhary",
+      "Chacha Choudhary",
+      "Chacha"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+    "checked": true
+  },
+  {
+    "id": "in-110",
+    "text": "Which Tamil Nadu city is home to the Meenakshi temple?",
+    "answer": "Madurai",
+    "accept": [],
+    "reject": [
+      "Chennai",
+      "Thanjavur"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+    "checked": true
+  },
+  {
+    "id": "in-111",
+    "text": "Which Gujarat stepwell appears on the 100-rupee note?",
+    "answer": "Rani ki Vav",
+    "accept": [
+      "Queen's Stepwell",
+      "Ranki vav"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "checked": true
+  },
+  {
+    "id": "in-112",
+    "text": "Which Odisha sun temple is shaped like a giant chariot?",
+    "answer": "Konark",
+    "accept": [
+      "Konark Sun Temple",
+      "Konarak"
+    ],
+    "reject": [
+      "Puri"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "checked": true
+  },
+  {
+    "id": "in-113",
+    "text": "Which northern city did Le Corbusier plan?",
+    "answer": "Chandigarh",
+    "accept": [],
+    "reject": [
+      "New Delhi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chandigarh",
+    "checked": true
+  },
+  {
+    "id": "in-114",
+    "text": "Which ancient seat of learning in Bihar drew scholars from across Asia?",
+    "answer": "Nalanda",
+    "accept": [
+      "Nalanda University",
+      "Nalanda Mahavihara"
+    ],
+    "reject": [
+      "Takshashila"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+    "checked": true
+  },
+  {
+    "id": "in-115",
+    "text": "Which state is home to the one-horned rhinos of Kaziranga?",
+    "answer": "Assam",
+    "accept": [],
+    "reject": [
+      "Meghalaya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "checked": true
+  },
+  {
+    "id": "in-116",
+    "text": "Which ancient astronomer was India's first satellite named after?",
+    "answer": "Aryabhata",
+    "accept": [
+      "Aryabhatta"
+    ],
+    "reject": [
+      "Bhaskara"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+    "checked": true
+  },
+  {
+    "id": "in-117",
+    "text": "Which wrestler won an Olympic medal for India in 1952?",
+    "answer": "K. D. Jadhav",
+    "accept": [
+      "Jadhav",
+      "KD Jadhav",
+      "Khashaba Jadhav"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+    "checked": true
+  },
+  {
+    "id": "in-118",
+    "text": "Who made \"Raja Harishchandra\", India's first full-length feature film?",
+    "answer": "Phalke",
+    "accept": [
+      "Dadasaheb Phalke",
+      "D. G. Phalke"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Raja_Harishchandra",
+    "checked": true
+  },
+  {
+    "id": "in-119",
+    "text": "Which state is famous for litti chokha?",
+    "answer": "Bihar",
+    "accept": [],
+    "reject": [
+      "Rajasthan"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Litti_(dish)",
+    "checked": true
+  },
+  {
+    "id": "in-120",
+    "text": "Which playback singer was famous for his yodelling?",
+    "answer": "Kishore Kumar",
+    "accept": [
+      "Kishore",
+      "Kishore Da"
+    ],
+    "reject": [
+      "Mohammed Rafi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kishore_Kumar",
+    "checked": true
+  },
+  {
+    "id": "in-121",
+    "text": "Which tribal art from Maharashtra uses white stick figures?",
+    "answer": "Warli",
+    "accept": [
+      "Warli painting",
+      "Warli art"
+    ],
+    "reject": [
+      "Madhubani"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Warli_painting",
+    "checked": true
+  }
+]

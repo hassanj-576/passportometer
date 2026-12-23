@@ -1,0 +1,73 @@
+import { readFileSync } from "node:fs";
+import { expect, test } from "vitest";
+import { COUNTRIES } from "../src/shared/countries.ts";
+import { isCorrect } from "../src/shared/marking.ts";
+import type { Question } from "../src/shared/types.ts";
+
+const load = (code: string) => JSON.parse(readFileSync(`public/questions/${code}.json`, "utf8")) as Question[];
+const ask = (code: string, words: string) => {
+  const found = load(code).filter((q) => q.text.includes(words));
+  expect(found, words).toHaveLength(1);
+  return found[0]!;
+};
+
+// Every game takes 3 easy, 4 medium and 3 hard, so small groups would come round again quickly.
+test.each(COUNTRIES.filter((c) => c.ready))("$name has enough questions at every level", ({ code }) => {
+  const questions = load(code);
+  const count = (level: string) => questions.filter((q) => q.difficulty === level).length;
+  expect(questions.length).toBeGreaterThanOrEqual(100);
+  expect(count("easy")).toBeGreaterThanOrEqual(30);
+  expect(count("medium")).toBeGreaterThanOrEqual(30);
+  expect(count("hard")).toBeGreaterThanOrEqual(18);
+});
+
+test.each([
+  ["in", "drafted India's constitution", ["Dr. B. R. Ambedkar", "babasaheb", "Ambedker"]],
+  ["in", "100 international centuries", ["sachin", "Tendulker", "Sachin Tendulkar"]],
+  ["in", "Missile Man", ["APJ Abdul Kalam", "kalam", "Dr Abdul Kalam"]],
+  ["in", "potato patty in a bun", ["vada pao", "wada pav", "vadapav"]],
+  ["in", "Father of the Nation", ["Mahatma Gandhi", "Ghandi", "bapu"]],
+  ["us", "I Have a Dream", ["Martin Luther King Jr.", "MLK", "Martin Luther King", "Dr. King"]],
+  ["us", "gave women the right", ["19", "nineteenth", "the 19th amendment"]],
+  ["us", "chocolate, marshmallow", ["smores", "s'more", "Smore"]],
+  ["us", "Model T", ["Henry Ford", "ford"]],
+  ["us", "Supreme Court", ["Sandra Day O'Connor", "OConnor", "Sandra Day OConnor"]],
+  ["gb", "Bannockburn", ["Robert the Bruce", "robert bruce", "the Bruce"]],
+  ["gb", "perfect sixes", ["Torvill and Dean", "torvil and dean"]],
+  ["gb", "worked out gravity", ["Sir Isaac Newton", "newton"]],
+  ["gb", "London Underground", ["tube", "The Tube"]],
+  ["gb", "beheaded in 1649", ["King Charles I", "Charles the First"]],
+  ["ng", "spicy tomato rice", ["jollof", "jollof rice", "jolof"]],
+  ["ng", "head of the World Trade", ["Ngozi Okonjo-Iweala", "okonjo iweala", "Ngozi"]],
+  ["ng", "steamed bean pudding", ["moin moin", "moimoi", "moi-moi"]],
+  ["ng", "ruled Nigeria", ["UK", "The British", "Great Britain", "england"]],
+  ["ph", "eight weight divisions", ["pacman", "Pacquaio", "Manny Pacquiao"]],
+  ["ph", "defeated Magellan", ["lapu lapu", "Lapulapu"]],
+  ["ph", "national hero", ["Dr. José Rizal", "rizal"]],
+  ["ph", "shaved-ice", ["halo halo", "halohalo"]],
+])("%s: %s accepts natural answers", (code, words, typed) => {
+  for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
+});
+
+test.each([
+  ["in", "Missile Man", ["Abdus Salam", "Salam"]],
+  ["in", "nicknamed The Wall", ["KL Rahul"]],
+  ["us", "walk on the Moon", ["Buzz Aldrin", "Lance Armstrong"]],
+  ["us", "Satchmo", ["Neil Armstrong"]],
+  ["gb", "beheaded in 1649", ["Charles II", "Charles III"]],
+  ["gb", "had six wives", ["Henry VII", "Henry V"]],
+  ["gb", "Lord Protector", ["Thomas Cromwell"]],
+  ["ng", "first president", ["Balewa", "Awolowo"]],
+  ["ph", "fiery general", ["Juan Luna"]],
+  ["ph", "Spoliarium", ["Antonio Luna"]],
+])("%s: %s refuses look-alikes", (code, words, typed) => {
+  for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
+});
+
+test("no question refuses its own answers or accepts a listed look-alike", () => {
+  for (const { code } of COUNTRIES.filter((c) => c.ready))
+    for (const q of load(code)) {
+      for (const right of [q.answer, ...q.accept]) expect(isCorrect(q, right), `${q.id} ${right}`).toBe(true);
+      for (const wrong of q.reject) expect(isCorrect(q, wrong), `${q.id} ${wrong}`).toBe(false);
+    }
+});

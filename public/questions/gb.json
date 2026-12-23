@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "gb-001",
+    "text": "In which year was the Battle of Hastings?",
+    "answer": "1066",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "checked": true
+  },
+  {
+    "id": "gb-002",
+    "text": "Which king had six wives?",
+    "answer": "Henry VIII",
+    "accept": [
+      "Henry the Eighth",
+      "King Henry VIII",
+      "Henry 8"
+    ],
+    "reject": [
+      "Henry VII"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Henry_VIII",
+    "checked": true
+  },
+  {
+    "id": "gb-003",
+    "text": "Who was prime minister for most of the Second World War?",
+    "answer": "Churchill",
+    "accept": [
+      "Winston Churchill",
+      "Sir Winston Churchill"
+    ],
+    "reject": [
+      "Chamberlain",
+      "Attlee"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Winston_Churchill",
+    "checked": true
+  },
+  {
+    "id": "gb-004",
+    "text": "Which 1215 charter limited the power of King John?",
+    "answer": "Magna Carta",
+    "accept": [
+      "The Magna Carta",
+      "Magna Charta"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "checked": true
+  },
+  {
+    "id": "gb-005",
+    "text": "Which 1666 disaster started in a bakery on Pudding Lane?",
+    "answer": "Great Fire",
+    "accept": [
+      "Great Fire of London",
+      "The Great Fire of London",
+      "Fire of London"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "checked": true
+  },
+  {
+    "id": "gb-006",
+    "text": "Who tried to blow up Parliament in 1605?",
+    "answer": "Guy Fawkes",
+    "accept": [
+      "Fawkes",
+      "Guido Fawkes",
+      "Robert Catesby",
+      "Catesby"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
+    "checked": true
+  },
+  {
+    "id": "gb-007",
+    "text": "Which admiral died winning the Battle of Trafalgar?",
+    "answer": "Nelson",
+    "accept": [
+      "Horatio Nelson",
+      "Lord Nelson",
+      "Admiral Nelson"
+    ],
+    "reject": [
+      "Wellington"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Horatio_Nelson%2C_1st_Viscount_Nelson",
+    "checked": true
+  },
+  {
+    "id": "gb-008",
+    "text": "Who beat Napoleon at Waterloo?",
+    "answer": "Wellington",
+    "accept": [
+      "Duke of Wellington",
+      "The Duke of Wellington",
+      "Arthur Wellesley"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Wellesley%2C_1st_Duke_of_Wellington",
+    "checked": true
+  },
+  {
+    "id": "gb-009",
+    "text": "Which wall did the Romans build across northern England?",
+    "answer": "Hadrian's Wall",
+    "accept": [
+      "Hadrian's",
+      "Hadrian"
+    ],
+    "reject": [
+      "Antonine Wall"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hadrian's_Wall",
+    "checked": true
+  },
+  {
+    "id": "gb-010",
+    "text": "Which queen reigned from 1837 to 1901?",
+    "answer": "Victoria",
+    "accept": [
+      "Queen Victoria"
+    ],
+    "reject": [
+      "Elizabeth"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Queen_Victoria",
+    "checked": true
+  },
+  {
+    "id": "gb-011",
+    "text": "Which Scottish king won at Bannockburn in 1314?",
+    "answer": "Robert Bruce",
+    "accept": [
+      "Robert the Bruce",
+      "The Bruce",
+      "Robert I",
+      "Bruce"
+    ],
+    "reject": [
+      "William Wallace"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn",
+    "checked": true
+  },
+  {
+    "id": "gb-012",
+    "text": "Which warrior queen of the Iceni fought the Romans?",
+    "answer": "Boudica",
+    "accept": [
+      "Boadicea",
+      "Boudicca",
+      "Queen Boudica"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boudica",
+    "checked": true
+  },
+  {
+    "id": "gb-013",
+    "text": "Which last English king fell at Bosworth in 1485?",
+    "answer": "Richard III",
+    "accept": [
+      "Richard the Third",
+      "King Richard III"
+    ],
+    "reject": [
+      "Henry VII"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field",
+    "checked": true
+  },
+  {
+    "id": "gb-014",
+    "text": "In which English city's car park was Richard III found?",
+    "answer": "Leicester",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+    "checked": true
+  },
+  {
+    "id": "gb-015",
+    "text": "Who led England as Lord Protector after Charles I was executed?",
+    "answer": "Cromwell",
+    "accept": [
+      "Oliver Cromwell"
+    ],
+    "reject": [
+      "Thomas Cromwell"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oliver_Cromwell",
+    "checked": true
+  },
+  {
+    "id": "gb-016",
+    "text": "In which year did women win equal voting rights with men?",
+    "answer": "1928",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Representation_of_the_People_(Equal_Franchise)_Act_1928",
+    "checked": true
+  },
+  {
+    "id": "gb-017",
+    "text": "Which ship of Henry VIII sank in 1545 and was raised in 1982?",
+    "answer": "Mary Rose",
+    "accept": [
+      "The Mary Rose"
+    ],
+    "reject": [
+      "Cutty Sark"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mary_Rose",
+    "checked": true
+  },
+  {
+    "id": "gb-018",
+    "text": "What is the capital of Wales?",
+    "answer": "Cardiff",
+    "accept": [
+      "Caerdydd"
+    ],
+    "reject": [
+      "Swansea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cardiff",
+    "checked": true
+  },
+  {
+    "id": "gb-019",
+    "text": "What is the capital of Scotland?",
+    "answer": "Edinburgh",
+    "accept": [],
+    "reject": [
+      "Glasgow"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edinburgh",
+    "checked": true
+  },
+  {
+    "id": "gb-020",
+    "text": "What is the highest mountain in the UK?",
+    "answer": "Ben Nevis",
+    "accept": [
+      "Nevis"
+    ],
+    "reject": [
+      "Snowdon",
+      "Scafell Pike"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ben_Nevis",
+    "checked": true
+  },
+  {
+    "id": "gb-021",
+    "text": "Which is the longest river in the UK?",
+    "answer": "Severn",
+    "accept": [
+      "River Severn",
+      "The Severn"
+    ],
+    "reject": [
+      "Thames"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/River_Severn",
+    "checked": true
+  },
+  {
+    "id": "gb-022",
+    "text": "Which loch is said to hide a monster?",
+    "answer": "Loch Ness",
+    "accept": [
+      "Ness"
+    ],
+    "reject": [
+      "Loch Lomond"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+    "checked": true
+  },
+  {
+    "id": "gb-023",
+    "text": "Which prehistoric stone circle stands on Salisbury Plain?",
+    "answer": "Stonehenge",
+    "accept": [],
+    "reject": [
+      "Avebury"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge",
+    "checked": true
+  },
+  {
+    "id": "gb-024",
+    "text": "Which clock tower stands by the Houses of Parliament?",
+    "answer": "Big Ben",
+    "accept": [
+      "Elizabeth Tower",
+      "St Stephen's Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Big_Ben",
+    "checked": true
+  },
+  {
+    "id": "gb-025",
+    "text": "Which mountain is the highest in Wales?",
+    "answer": "Snowdon",
+    "accept": [
+      "Yr Wyddfa",
+      "Mount Snowdon"
+    ],
+    "reject": [
+      "Ben Nevis"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Snowdon",
+    "checked": true
+  },
+  {
+    "id": "gb-026",
+    "text": "Which city is home to the Beatles and the Mersey?",
+    "answer": "Liverpool",
+    "accept": [],
+    "reject": [
+      "Manchester"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liverpool",
+    "checked": true
+  },
+  {
+    "id": "gb-027",
+    "text": "Which northern seaside town has a tower inspired by the Eiffel Tower?",
+    "answer": "Blackpool",
+    "accept": [],
+    "reject": [
+      "Brighton"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blackpool_Tower",
+    "checked": true
+  },
+  {
+    "id": "gb-028",
+    "text": "Which bridge at Newcastle tilts to let ships through?",
+    "answer": "Millennium",
+    "accept": [
+      "Gateshead Millennium Bridge",
+      "Millennium Bridge",
+      "Gateshead Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gateshead_Millennium_Bridge",
+    "checked": true
+  },
+  {
+    "id": "gb-029",
+    "text": "Which town is home to the Angel of the North?",
+    "answer": "Gateshead",
+    "accept": [],
+    "reject": [
+      "Newcastle"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angel_of_the_North",
+    "checked": true
+  },
+  {
+    "id": "gb-030",
+    "text": "Which basalt columns in Northern Ireland are blamed on a giant?",
+    "answer": "The Causeway",
+    "accept": [
+      "Giant's Causeway",
+      "Causeway",
+      "The Giant's Causeway"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giant's_Causeway",
+    "checked": true
+  },
+  {
+    "id": "gb-031",
+    "text": "Which southwestern tip is mainland England's most westerly point?",
+    "answer": "Land's End",
+    "accept": [
+      "Lands End",
+      "Cornwall"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Land's_End",
+    "checked": true
+  },
+  {
+    "id": "gb-032",
+    "text": "Which city has a university, a Bridge of Sighs and the River Cam?",
+    "answer": "Cambridge",
+    "accept": [],
+    "reject": [
+      "Oxford"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cambridge",
+    "checked": true
+  },
+  {
+    "id": "gb-033",
+    "text": "Which Somerset spa city did the Romans call Aquae Sulis?",
+    "answer": "Bath",
+    "accept": [],
+    "reject": [
+      "Cheltenham",
+      "Wells"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bath%2C_Somerset",
+    "checked": true
+  },
+  {
+    "id": "gb-034",
+    "text": "Which town's steep street appeared in the Hovis bread advert?",
+    "answer": "Shaftesbury",
+    "accept": [
+      "Gold Hill"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gold_Hill%2C_Shaftesbury",
+    "checked": true
+  },
+  {
+    "id": "gb-035",
+    "text": "Which Scottish city hosts the world's largest arts festival each August?",
+    "answer": "Edinburgh",
+    "accept": [],
+    "reject": [
+      "Glasgow"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edinburgh_Festival_Fringe",
+    "checked": true
+  },
+  {
+    "id": "gb-036",
+    "text": "Which motorway circles London?",
+    "answer": "M25",
+    "accept": [
+      "The M25"
+    ],
+    "reject": [
+      "M1"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M25_motorway",
+    "checked": true
+  },
+  {
+    "id": "gb-037",
+    "text": "Which steep-sided Somerset gorge gave its name to a cheese?",
+    "answer": "Cheddar",
+    "accept": [
+      "Cheddar Gorge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cheddar_Gorge",
+    "checked": true
+  },
+  {
+    "id": "gb-038",
+    "text": "In which year did England win the football World Cup?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "gb-039",
+    "text": "Which player scored a hat-trick in the 1966 World Cup final?",
+    "answer": "Geoff Hurst",
+    "accept": [
+      "Hurst",
+      "Sir Geoff Hurst"
+    ],
+    "reject": [
+      "Bobby Moore",
+      "Bobby Charlton"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geoff_Hurst",
+    "checked": true
+  },
+  {
+    "id": "gb-040",
+    "text": "Which club plays at Old Trafford?",
+    "answer": "Man United",
+    "accept": [
+      "Manchester United",
+      "Man Utd",
+      "United",
+      "Man U"
+    ],
+    "reject": [
+      "Man City",
+      "Manchester City"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+    "checked": true
+  },
+  {
+    "id": "gb-041",
+    "text": "Which club plays at Anfield?",
+    "answer": "Liverpool",
+    "accept": [
+      "Liverpool FC",
+      "LFC"
+    ],
+    "reject": [
+      "Everton"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anfield",
+    "checked": true
+  },
+  {
+    "id": "gb-042",
+    "text": "Which manager won 13 Premier League titles?",
+    "answer": "Alex Ferguson",
+    "accept": [
+      "Sir Alex Ferguson",
+      "Ferguson",
+      "Fergie",
+      "Sir Alex"
+    ],
+    "reject": [
+      "Arsene Wenger"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alex_Ferguson",
+    "checked": true
+  },
+  {
+    "id": "gb-043",
+    "text": "Which club won the league in 2016 at odds of 5,000 to 1?",
+    "answer": "Leicester City",
+    "accept": [
+      "Leicester",
+      "LCFC"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
+    "checked": true
+  },
+  {
+    "id": "gb-044",
+    "text": "Which team went a whole Premier League season unbeaten in 2003-04?",
+    "answer": "Arsenal",
+    "accept": [
+      "The Invincibles",
+      "AFC"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Invincibles_(English_football)",
+    "checked": true
+  },
+  {
+    "id": "gb-045",
+    "text": "Which tennis player won Wimbledon in 2013 and 2016?",
+    "answer": "Andy Murray",
+    "accept": [
+      "Murray",
+      "Sir Andy Murray"
+    ],
+    "reject": [
+      "Tim Henman"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andy_Murray",
+    "checked": true
+  },
+  {
+    "id": "gb-046",
+    "text": "Which distance runner is famous for the Mobot?",
+    "answer": "Mo Farah",
+    "accept": [
+      "Farah",
+      "Sir Mo Farah",
+      "Mo"
+    ],
+    "reject": [
+      "Sebastian Coe"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mo_Farah",
+    "checked": true
+  },
+  {
+    "id": "gb-047",
+    "text": "Which heptathlete won gold on London 2012's Super Saturday?",
+    "answer": "Jessica Ennis",
+    "accept": [
+      "Jess Ennis",
+      "Jessica Ennis-Hill",
+      "Ennis",
+      "Ennis-Hill",
+      "Jess Ennis-Hill"
+    ],
+    "reject": [
+      "Kelly Holmes"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jessica_Ennis-Hill",
+    "checked": true
+  },
+  {
+    "id": "gb-048",
+    "text": "Who ran the first four-minute mile in 1954?",
+    "answer": "Roger Bannister",
+    "accept": [
+      "Bannister",
+      "Sir Roger Bannister"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roger_Bannister",
+    "checked": true
+  },
+  {
+    "id": "gb-049",
+    "text": "Which urn do England and Australia play cricket for?",
+    "answer": "The Ashes",
+    "accept": [
+      "Ashes"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Ashes",
+    "checked": true
+  },
+  {
+    "id": "gb-050",
+    "text": "Which cricket ground is called the Home of Cricket?",
+    "answer": "Lord's",
+    "accept": [
+      "Lords",
+      "Lord's Cricket Ground"
+    ],
+    "reject": [
+      "The Oval"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lord's",
+    "checked": true
+  },
+  {
+    "id": "gb-051",
+    "text": "Which horse race takes place at Aintree?",
+    "answer": "Grand National",
+    "accept": [
+      "The Grand National"
+    ],
+    "reject": [
+      "Derby"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grand_National",
+    "checked": true
+  },
+  {
+    "id": "gb-052",
+    "text": "Which darts player won 16 world titles and was nicknamed The Power?",
+    "answer": "Phil Taylor",
+    "accept": [
+      "Taylor"
+    ],
+    "reject": [
+      "Eric Bristow"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Phil_Taylor_(darts_player)",
+    "checked": true
+  },
+  {
+    "id": "gb-053",
+    "text": "Which driver equalled Michael Schumacher's seven Formula One titles?",
+    "answer": "Lewis Hamilton",
+    "accept": [
+      "Hamilton",
+      "Sir Lewis Hamilton"
+    ],
+    "reject": [
+      "Jenson Button"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+    "checked": true
+  },
+  {
+    "id": "gb-054",
+    "text": "Which ice dancers scored perfect sixes to \"Bolero\" in 1984?",
+    "answer": "Torvill & Dean",
+    "accept": [
+      "Torvill and Dean",
+      "Jayne Torvill and Christopher Dean",
+      "Torvill",
+      "Dean"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Torvill_and_Dean",
+    "checked": true
+  },
+  {
+    "id": "gb-055",
+    "text": "Which rugby player kicked the winning drop goal in 2003?",
+    "answer": "Jonny Wilkinson",
+    "accept": [
+      "Wilkinson",
+      "Johnny Wilkinson"
+    ],
+    "reject": [
+      "Martin Johnson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jonny_Wilkinson",
+    "checked": true
+  },
+  {
+    "id": "gb-056",
+    "text": "Which rowing duel do Oxford and Cambridge hold on the Thames?",
+    "answer": "The Boat Race",
+    "accept": [
+      "Boat Race",
+      "The Oxford and Cambridge Boat Race"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Boat_Race",
+    "checked": true
+  },
+  {
+    "id": "gb-057",
+    "text": "What is served with chips, wrapped in paper at the seaside?",
+    "answer": "Fish",
+    "accept": [
+      "Battered fish",
+      "Cod",
+      "Haddock"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fish_and_chips",
+    "checked": true
+  },
+  {
+    "id": "gb-058",
+    "text": "Which minced lamb pie is topped with mashed potato?",
+    "answer": "Shepherd's pie",
+    "accept": [
+      "Shepherds pie"
+    ],
+    "reject": [
+      "Cottage pie"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shepherd's_pie",
+    "checked": true
+  },
+  {
+    "id": "gb-059",
+    "text": "Which Scottish dish is made from sheep's offal and oatmeal?",
+    "answer": "Haggis",
+    "accept": [],
+    "reject": [
+      "Black pudding"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haggis",
+    "checked": true
+  },
+  {
+    "id": "gb-060",
+    "text": "What batter pudding is served with roast beef?",
+    "answer": "Yorkshire",
+    "accept": [
+      "Yorkshire pudding",
+      "Yorkshire puddings",
+      "Yorkshires",
+      "Yorkie"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yorkshire_pudding",
+    "checked": true
+  },
+  {
+    "id": "gb-061",
+    "text": "Which amphibian is \"in the hole\" when sausages meet batter?",
+    "answer": "Toad",
+    "accept": [
+      "A toad",
+      "Toad in the hole"
+    ],
+    "reject": [
+      "Frog"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toad_in_the_hole",
+    "checked": true
+  },
+  {
+    "id": "gb-062",
+    "text": "Which filled pastry was a Cornish miner's lunch?",
+    "answer": "Pasty",
+    "accept": [
+      "Cornish pasty",
+      "Pasties"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pasty",
+    "checked": true
+  },
+  {
+    "id": "gb-063",
+    "text": "What yeast spread do people love or hate?",
+    "answer": "Marmite",
+    "accept": [],
+    "reject": [
+      "Vegemite",
+      "Bovril"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marmite",
+    "checked": true
+  },
+  {
+    "id": "gb-064",
+    "text": "Which Welsh dish is melted cheese sauce on toast?",
+    "answer": "Welsh rarebit",
+    "accept": [
+      "Rarebit",
+      "Welsh rabbit"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Welsh_rarebit",
+    "checked": true
+  },
+  {
+    "id": "gb-065",
+    "text": "Which jam and almond tart is linked to a Derbyshire town?",
+    "answer": "Bakewell",
+    "accept": [
+      "Bakewell tart",
+      "Bakewell pudding"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bakewell_tart",
+    "checked": true
+  },
+  {
+    "id": "gb-066",
+    "text": "Which strawberry, meringue and cream mess comes from a famous school?",
+    "answer": "Eton mess",
+    "accept": [
+      "Eton"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eton_mess",
+    "checked": true
+  },
+  {
+    "id": "gb-067",
+    "text": "Which curry, a chicken favourite, is claimed by Glasgow?",
+    "answer": "Tikka masala",
+    "accept": [
+      "Chicken tikka masala",
+      "CTM"
+    ],
+    "reject": [
+      "Butter chicken"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chicken_tikka_masala",
+    "checked": true
+  },
+  {
+    "id": "gb-068",
+    "text": "Which orange Scottish fizzy drink is \"made from girders\"?",
+    "answer": "Irn-Bru",
+    "accept": [
+      "Irn Bru",
+      "Iron Brew"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irn-Bru",
+    "checked": true
+  },
+  {
+    "id": "gb-069",
+    "text": "What is spread on a scone with clotted cream?",
+    "answer": "Jam",
+    "accept": [
+      "Strawberry jam"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cream_tea",
+    "checked": true
+  },
+  {
+    "id": "gb-070",
+    "text": "Which sausage-meat-wrapped boiled egg is a picnic classic?",
+    "answer": "Scotch egg",
+    "accept": [
+      "Scotch eggs"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Scotch_egg",
+    "checked": true
+  },
+  {
+    "id": "gb-071",
+    "text": "Which pub meal of bread, cheese and pickle is named after a farmhand?",
+    "answer": "Ploughman's",
+    "accept": [
+      "Ploughman's lunch",
+      "Ploughmans lunch",
+      "Ploughmans"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ploughman's_lunch",
+    "checked": true
+  },
+  {
+    "id": "gb-072",
+    "text": "Which fried leftovers dish of potato and cabbage makes a noise?",
+    "answer": "Bubble & squeak",
+    "accept": [
+      "Bubble and squeak",
+      "Bubble"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bubble_and_squeak",
+    "checked": true
+  },
+  {
+    "id": "gb-073",
+    "text": "Which biscuit famously triggered a VAT cake dispute?",
+    "answer": "Jaffa Cake",
+    "accept": [
+      "Jaffa Cakes",
+      "Jaffas"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+    "checked": true
+  },
+  {
+    "id": "gb-074",
+    "text": "Which band recorded \"Abbey Road\"?",
+    "answer": "The Beatles",
+    "accept": [
+      "Beatles"
+    ],
+    "reject": [
+      "Rolling Stones"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abbey_Road",
+    "checked": true
+  },
+  {
+    "id": "gb-075",
+    "text": "Who wrote the Harry Potter books?",
+    "answer": "J. K. Rowling",
+    "accept": [
+      "Rowling",
+      "JK Rowling",
+      "Joanne Rowling"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harry_Potter",
+    "checked": true
+  },
+  {
+    "id": "gb-076",
+    "text": "Who wrote \"Romeo and Juliet\"?",
+    "answer": "Shakespeare",
+    "accept": [
+      "William Shakespeare"
+    ],
+    "reject": [
+      "Marlowe"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+    "checked": true
+  },
+  {
+    "id": "gb-077",
+    "text": "Which secret agent is known as 007?",
+    "answer": "James Bond",
+    "accept": [
+      "Bond"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/James_Bond",
+    "checked": true
+  },
+  {
+    "id": "gb-078",
+    "text": "Which detective lives at 221B Baker Street?",
+    "answer": "Sherlock Holmes",
+    "accept": [
+      "Sherlock",
+      "Holmes"
+    ],
+    "reject": [
+      "Poirot"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/221B_Baker_Street",
+    "checked": true
+  },
+  {
+    "id": "gb-079",
+    "text": "Which band's singer was Freddie Mercury?",
+    "answer": "Queen",
+    "accept": [],
+    "reject": [
+      "Led Zeppelin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+    "checked": true
+  },
+  {
+    "id": "gb-080",
+    "text": "Which Time Lord travels in a blue police box?",
+    "answer": "Doctor Who",
+    "accept": [
+      "The Doctor",
+      "Dr Who"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doctor_Who",
+    "checked": true
+  },
+  {
+    "id": "gb-081",
+    "text": "Which soap is set in Albert Square?",
+    "answer": "EastEnders",
+    "accept": [
+      "East Enders"
+    ],
+    "reject": [
+      "Coronation Street"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/EastEnders",
+    "checked": true
+  },
+  {
+    "id": "gb-082",
+    "text": "Which soap centres on the Rovers Return pub?",
+    "answer": "Coronation St",
+    "accept": [
+      "Coronation Street",
+      "Corrie"
+    ],
+    "reject": [
+      "EastEnders",
+      "Emmerdale"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coronation_Street",
+    "checked": true
+  },
+  {
+    "id": "gb-083",
+    "text": "Which 1995 Oasis song is a fixture of every karaoke night?",
+    "answer": "Wonderwall",
+    "accept": [],
+    "reject": [
+      "Don't Look Back in Anger"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wonderwall",
+    "checked": true
+  },
+  {
+    "id": "gb-084",
+    "text": "Which girl group sang \"Wannabe\" in 1996?",
+    "answer": "Spice Girls",
+    "accept": [
+      "The Spice Girls"
+    ],
+    "reject": [
+      "Girls Aloud"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wannabe",
+    "checked": true
+  },
+  {
+    "id": "gb-085",
+    "text": "Which hotel comedy starred John Cleese as Basil?",
+    "answer": "Fawlty Towers",
+    "accept": [
+      "Fawlty"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+    "checked": true
+  },
+  {
+    "id": "gb-086",
+    "text": "Which cake competition takes place in a tent?",
+    "answer": "Bake Off",
+    "accept": [
+      "Great British Bake Off",
+      "The Great British Bake Off",
+      "GBBO",
+      "The Bake Off"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
+    "checked": true
+  },
+  {
+    "id": "gb-087",
+    "text": "Which Dickens miser is visited by three ghosts?",
+    "answer": "Scrooge",
+    "accept": [
+      "Ebenezer Scrooge"
+    ],
+    "reject": [
+      "Fagin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ebenezer_Scrooge",
+    "checked": true
+  },
+  {
+    "id": "gb-088",
+    "text": "Which bear from Peru loves marmalade sandwiches?",
+    "answer": "Paddington",
+    "accept": [
+      "Paddington Bear"
+    ],
+    "reject": [
+      "Winnie the Pooh",
+      "Rupert"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paddington_Bear",
+    "checked": true
+  },
+  {
+    "id": "gb-089",
+    "text": "Which clay inventor lives with a dog called Gromit?",
+    "answer": "Wallace",
+    "accept": [
+      "Wallace and Gromit"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit",
+    "checked": true
+  },
+  {
+    "id": "gb-090",
+    "text": "Which mysterious Bristol street artist painted \"Girl with Balloon\"?",
+    "answer": "Banksy",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banksy",
+    "checked": true
+  },
+  {
+    "id": "gb-091",
+    "text": "Which festival takes place at Worthy Farm in Somerset?",
+    "answer": "Glastonbury",
+    "accept": [
+      "Glasto",
+      "Glastonbury Festival"
+    ],
+    "reject": [
+      "Reading"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Glastonbury_Festival",
+    "checked": true
+  },
+  {
+    "id": "gb-092",
+    "text": "Mr Darcy appears in Jane Austen's \"Pride and ...\" what?",
+    "answer": "Prejudice",
+    "accept": [
+      "Pride and Prejudice"
+    ],
+    "reject": [
+      "Sensibility"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+    "checked": true
+  },
+  {
+    "id": "gb-093",
+    "text": "Who discovered penicillin?",
+    "answer": "Fleming",
+    "accept": [
+      "Alexander Fleming",
+      "Sir Alexander Fleming"
+    ],
+    "reject": [
+      "Ian Fleming"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+    "checked": true
+  },
+  {
+    "id": "gb-094",
+    "text": "Who wrote \"On the Origin of Species\"?",
+    "answer": "Darwin",
+    "accept": [
+      "Charles Darwin"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+    "checked": true
+  },
+  {
+    "id": "gb-095",
+    "text": "Which codebreaker worked on Enigma at Bletchley Park?",
+    "answer": "Alan Turing",
+    "accept": [
+      "Turing"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "checked": true
+  },
+  {
+    "id": "gb-096",
+    "text": "Who was Britain's first woman prime minister?",
+    "answer": "Thatcher",
+    "accept": [
+      "Margaret Thatcher",
+      "Maggie Thatcher",
+      "Maggie"
+    ],
+    "reject": [
+      "Theresa May",
+      "Liz Truss"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+    "checked": true
+  },
+  {
+    "id": "gb-097",
+    "text": "Which nurse was the Lady with the Lamp?",
+    "answer": "Nightingale",
+    "accept": [
+      "Florence Nightingale"
+    ],
+    "reject": [
+      "Edith Cavell"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "checked": true
+  },
+  {
+    "id": "gb-098",
+    "text": "Who invented the World Wide Web in 1989?",
+    "answer": "Tim Berners-Lee",
+    "accept": [
+      "Berners-Lee",
+      "Berners Lee",
+      "Sir Tim Berners-Lee",
+      "Tim Berners Lee"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+    "checked": true
+  },
+  {
+    "id": "gb-099",
+    "text": "Which physicist wrote \"A Brief History of Time\"?",
+    "answer": "Stephen Hawking",
+    "accept": [
+      "Hawking"
+    ],
+    "reject": [
+      "Brian Cox"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+    "checked": true
+  },
+  {
+    "id": "gb-100",
+    "text": "Which naturalist narrated \"Planet Earth\" and \"The Blue Planet\"?",
+    "answer": "Attenborough",
+    "accept": [
+      "David Attenborough",
+      "Sir David Attenborough"
+    ],
+    "reject": [
+      "Chris Packham"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/David_Attenborough",
+    "checked": true
+  },
+  {
+    "id": "gb-101",
+    "text": "Who worked out gravity, supposedly thanks to an apple?",
+    "answer": "Isaac Newton",
+    "accept": [
+      "Newton",
+      "Sir Isaac Newton"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "checked": true
+  },
+  {
+    "id": "gb-102",
+    "text": "Which suffragette leader founded the WSPU?",
+    "answer": "Pankhurst",
+    "accept": [
+      "Emmeline Pankhurst",
+      "Mrs Pankhurst"
+    ],
+    "reject": [
+      "Emily Davison"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+    "checked": true
+  },
+  {
+    "id": "gb-103",
+    "text": "Which engineer built the Great Western Railway?",
+    "answer": "Brunel",
+    "accept": [
+      "Isambard Kingdom Brunel",
+      "Isambard Brunel",
+      "IK Brunel"
+    ],
+    "reject": [
+      "Stephenson"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+    "checked": true
+  },
+  {
+    "id": "gb-104",
+    "text": "Which British explorer reached the South Pole in 1912, weeks after Amundsen?",
+    "answer": "Captain Scott",
+    "accept": [
+      "Scott",
+      "Robert Falcon Scott",
+      "Robert Scott"
+    ],
+    "reject": [
+      "Shackleton"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+    "checked": true
+  },
+  {
+    "id": "gb-105",
+    "text": "Which saint is Scotland's patron?",
+    "answer": "Andrew",
+    "accept": [
+      "St Andrew",
+      "Saint Andrew"
+    ],
+    "reject": [
+      "George",
+      "David"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andrew_the_Apostle",
+    "checked": true
+  },
+  {
+    "id": "gb-106",
+    "text": "What is the UK flag called?",
+    "answer": "Union Jack",
+    "accept": [
+      "Union Flag",
+      "The Union Jack"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Union_Jack",
+    "checked": true
+  },
+  {
+    "id": "gb-107",
+    "text": "What currency do people use in the UK?",
+    "answer": "Pound",
+    "accept": [
+      "Pound sterling",
+      "Pounds",
+      "Sterling",
+      "GBP",
+      "Quid"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pound_sterling",
+    "checked": true
+  },
+  {
+    "id": "gb-108",
+    "text": "What slang word means one pound?",
+    "answer": "Quid",
+    "accept": [
+      "A quid"
+    ],
+    "reject": [
+      "Fiver",
+      "Tenner"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pound_sterling",
+    "checked": true
+  },
+  {
+    "id": "gb-109",
+    "text": "On which night do Britons light bonfires and fireworks?",
+    "answer": "Bonfire Night",
+    "accept": [
+      "Guy Fawkes Night",
+      "5 November",
+      "November 5",
+      "5th November",
+      "Fireworks Night"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guy_Fawkes_Night",
+    "checked": true
+  },
+  {
+    "id": "gb-110",
+    "text": "Which emergency number do Britons dial?",
+    "answer": "999",
+    "accept": [
+      "112"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)",
+    "checked": true
+  },
+  {
+    "id": "gb-111",
+    "text": "What do Britons politely form at a bus stop?",
+    "answer": "A queue",
+    "accept": [
+      "Queue",
+      "Line"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Queue_area",
+    "checked": true
+  },
+  {
+    "id": "gb-112",
+    "text": "What is the London Underground's nickname?",
+    "answer": "The Tube",
+    "accept": [
+      "Tube"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/London_Underground",
+    "checked": true
+  },
+  {
+    "id": "gb-113",
+    "text": "Which day after Christmas is a public holiday?",
+    "answer": "Boxing Day",
+    "accept": [
+      "26 December",
+      "St Stephen's Day"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boxing_Day",
+    "checked": true
+  },
+  {
+    "id": "gb-114",
+    "text": "What colour are Britain's traditional phone boxes?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Red_telephone_box",
+    "checked": true
+  },
+  {
+    "id": "gb-115",
+    "text": "What is Scotland's national animal?",
+    "answer": "Unicorn",
+    "accept": [
+      "A unicorn"
+    ],
+    "reject": [
+      "Stag"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Scotland",
+    "checked": true
+  },
+  {
+    "id": "gb-116",
+    "text": "Which flower is worn to remember the war dead each November?",
+    "answer": "Poppy",
+    "accept": [
+      "A poppy",
+      "Poppies"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Remembrance_poppy",
+    "checked": true
+  },
+  {
+    "id": "gb-117",
+    "text": "What do pantomime audiences shout: \"He's ...\"?",
+    "answer": "Behind you",
+    "accept": [
+      "He's behind you"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pantomime",
+    "checked": true
+  },
+  {
+    "id": "gb-118",
+    "text": "Which rhyming slang phrase means stairs?",
+    "answer": "Apples & pears",
+    "accept": [
+      "Apples and pears",
+      "Apples"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rhyming_slang",
+    "checked": true
+  },
+  {
+    "id": "gb-119",
+    "text": "Which hot drink is the British answer to every crisis?",
+    "answer": "Tea",
+    "accept": [
+      "A cup of tea",
+      "Cuppa",
+      "A cuppa",
+      "Cup of tea",
+      "Brew"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom",
+    "checked": true
+  },
+  {
+    "id": "gb-120",
+    "text": "Which Scottish island is home to the Old Man of Storr?",
+    "answer": "Skye",
+    "accept": [
+      "Isle of Skye"
+    ],
+    "reject": [
+      "Mull"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Storr",
+    "checked": true
+  },
+  {
+    "id": "gb-121",
+    "text": "Which poet wrote \"Auld Lang Syne\"?",
+    "answer": "Robert Burns",
+    "accept": [
+      "Burns",
+      "Rabbie Burns"
+    ],
+    "reject": [
+      "Walter Scott"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+    "checked": true
+  },
+  {
+    "id": "gb-122",
+    "text": "Which Welsh poet wrote \"Do not go gentle into that good night\"?",
+    "answer": "Dylan Thomas",
+    "accept": [
+      "Thomas"
+    ],
+    "reject": [
+      "R. S. Thomas"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night",
+    "checked": true
+  },
+  {
+    "id": "gb-123",
+    "text": "Which cathedral has Britain's tallest church spire?",
+    "answer": "Salisbury",
+    "accept": [
+      "Salisbury Cathedral"
+    ],
+    "reject": [
+      "Lincoln",
+      "Norwich"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+    "checked": true
+  },
+  {
+    "id": "gb-124",
+    "text": "Which is the largest lake in the UK by area?",
+    "answer": "Lough Neagh",
+    "accept": [
+      "Neagh"
+    ],
+    "reject": [
+      "Loch Ness",
+      "Windermere",
+      "Loch Lomond"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lough_Neagh",
+    "checked": true
+  },
+  {
+    "id": "gb-125",
+    "text": "Which king was beheaded in 1649?",
+    "answer": "Charles I",
+    "accept": [
+      "Charles the First",
+      "King Charles I",
+      "Charles 1"
+    ],
+    "reject": [
+      "Charles II",
+      "James I"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+    "checked": true
+  },
+  {
+    "id": "gb-126",
+    "text": "Which glass exhibition hall burned down in 1936?",
+    "answer": "Crystal Palace",
+    "accept": [
+      "The Crystal Palace"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Crystal_Palace",
+    "checked": true
+  },
+  {
+    "id": "gb-127",
+    "text": "Who painted \"The Hay Wain\"?",
+    "answer": "Constable",
+    "accept": [
+      "John Constable"
+    ],
+    "reject": [
+      "Turner",
+      "Gainsborough"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Hay_Wain",
+    "checked": true
+  },
+  {
+    "id": "gb-128",
+    "text": "Which scientist's X-ray images helped reveal the shape of DNA?",
+    "answer": "Franklin",
+    "accept": [
+      "Rosalind Franklin"
+    ],
+    "reject": [
+      "Marie Curie"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+    "checked": true
+  },
+  {
+    "id": "gb-129",
+    "text": "Which Lancashire pastry is filled with currants?",
+    "answer": "Eccles cake",
+    "accept": [
+      "Eccles",
+      "Eccles cakes"
+    ],
+    "reject": [
+      "Chorley cake"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eccles_cake",
+    "checked": true
+  },
+  {
+    "id": "gb-130",
+    "text": "Which Cornish attraction grows rainforest plants in giant domes?",
+    "answer": "Eden Project",
+    "accept": [
+      "The Eden Project"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eden_Project",
+    "checked": true
+  },
+  {
+    "id": "gb-131",
+    "text": "Which Scottish soup is made with smoked haddock?",
+    "answer": "Cullen skink",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cullen_skink",
+    "checked": true
+  },
+  {
+    "id": "gb-132",
+    "text": "Which sport uses granite from the island of Ailsa Craig?",
+    "answer": "Curling",
+    "accept": [],
+    "reject": [
+      "Bowls"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ailsa_Craig",
+    "checked": true
+  },
+  {
+    "id": "gb-133",
+    "text": "Which king abdicated in 1936?",
+    "answer": "Edward VIII",
+    "accept": [
+      "Edward the Eighth",
+      "King Edward VIII",
+      "Edward 8"
+    ],
+    "reject": [
+      "Edward VII",
+      "George VI"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edward_VIII",
+    "checked": true
+  },
+  {
+    "id": "gb-134",
+    "text": "Which nurse from Norfolk was executed in Belgium in 1915?",
+    "answer": "Edith Cavell",
+    "accept": [
+      "Cavell"
+    ],
+    "reject": [
+      "Florence Nightingale"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Edith_Cavell",
+    "checked": true
+  },
+  {
+    "id": "gb-135",
+    "text": "Which Wiltshire village sits inside a huge stone circle?",
+    "answer": "Avebury",
+    "accept": [],
+    "reject": [
+      "Stonehenge"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Avebury",
+    "checked": true
+  }
+]

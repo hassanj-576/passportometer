@@ -1,0 +1,88 @@
+import { RANKS } from "./ranks.ts";
+import type { Country } from "./types.ts";
+
+/** One joke per score, 0 to 10. They tease the player, never the country. */
+export const JOKES: Record<string, string[]> = {
+  gb: [
+    "Holder microwaved the tea.",
+    "Holder jumped the queue.",
+    "Holder was cheerful on the Tube.",
+    "Holder stood on the left of the escalator.",
+    "Holder thinks a crumpet is an instrument.",
+    "Holder's forms are in the post. Second class.",
+    "Holder knows the good chippy, not the history.",
+    "Holder said sorry to a lamp post.",
+    "Holder tutted at exactly the right moment.",
+    "Holder is due a blue plaque.",
+    "Holder corrected the quiz, then apologised.",
+  ],
+  in: [
+    "Holder's mother has stopped sending pickle.",
+    "Holder eats dosa with a knife and fork.",
+    "Holder thinks Sholay is a sneeze.",
+    "Holder asked if it was spicy. Twice.",
+    "Holder says \"chai tea\".",
+    "Holder has the forms, but not the photocopies.",
+    "Holder knows the best chaat, not the history.",
+    "Holder always makes room for one more on the seat.",
+    "Holder has strong views on the batting order.",
+    "Holder's relatives are claiming the credit.",
+    "Holder corrected the umpire from the sofa.",
+  ],
+  ng: [
+    "Holder's name is off the party list.",
+    "Holder said Ghana's jollof is better.",
+    "Holder asked for suya with no pepper.",
+    "Holder arrived at the party on time.",
+    "Holder thinks danfo is a dance.",
+    "Holder has been \"on the way\" since morning.",
+    "Holder knows the good buka, not the history.",
+    "Holder can price anything down to half.",
+    "Holder's pidgin needs no subtitles.",
+    "Holder is being sprayed with cash as we speak.",
+    "Holder's aso ebi is already sewn.",
+  ],
+  ph: [
+    "Holder's balikbayan box has been returned.",
+    "Holder left the party without taking food home.",
+    "Holder asked for bread instead of rice.",
+    "Holder called halo-halo a smoothie.",
+    "Holder thinks adobo is a photo app.",
+    "Holder said \"malapit na\" two hours ago.",
+    "Holder knows the best lechon, not the history.",
+    "Holder can point at anything with their lips.",
+    "Holder never gives back the karaoke mic.",
+    "Holder's barangay has put up a tarpaulin.",
+    "Holder sings the anthem in the right key.",
+  ],
+  pk: [
+    "Holder's chai privileges have been revoked.",
+    "Holder puts ketchup on biryani.",
+    "Holder calls every dish \"curry\".",
+    "Holder asked for a fork with their nihari.",
+    "Holder thinks Nathia Gali is a person.",
+    "Holder says \"on my way\" from under the blanket.",
+    "Holder knows every dhaba, but no dates.",
+    "Holder can bargain in two languages.",
+    "Holder has opinions on Karachi versus Lahore.",
+    "Holder's aunties are telling everyone.",
+    "Holder corrected the quiz over chai.",
+  ],
+  us: [
+    "Holder's barbecue invitation has been withdrawn.",
+    "Holder asked what a touchdown is.",
+    "Holder measured the room in metres.",
+    "Holder forgot to tip.",
+    "Holder learned it all from sitcoms.",
+    "Holder is still on hold with the DMV.",
+    "Holder knows the drive-thru menu, not the history.",
+    "Holder says \"y'all\" and means it.",
+    "Holder stands for the anthem at home.",
+    "Holder has a diner sandwich named after them.",
+    "Holder is woken each morning by a bald eagle.",
+  ],
+};
+
+export function jokeFor(country: Country, score: number): string {
+  return JOKES[country.code]?.[score] ?? RANKS[score]!.joke;
+}

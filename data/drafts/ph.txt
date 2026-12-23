@@ -1,0 +1,139 @@
+On which date does the Philippines celebrate Independence Day?|12 June|June 12;12th June;June 12th|4 July|hi e|Independence Day (Philippines)|June 12
+In which year did the Philippines declare independence from Spain?|1898|||hi m|Philippine Declaration of Independence|1898
+Which explorer reached the Philippines for Spain in 1521?|Magellan|Ferdinand Magellan;Fernando Magallanes;Magallanes|Legazpi|hi e|Ferdinand Magellan|1521
+Which chief of Mactan defeated Magellan?|Lapu-Lapu|Lapu Lapu;Lapulapu;Datu Lapu-Lapu|Humabon|hi e|Lapulapu|Mactan
+Which king of Spain are the Philippines named after?|Philip II|Philip the Second;King Philip II;Felipe II;Philip|Charles V|hi m|Philip II of Spain|Philippines
+Who founded the Katipunan?|Bonifacio|Andres Bonifacio;Andrés Bonifacio|Aguinaldo;Rizal|hi e|Andrés Bonifacio|found(er|ed|ing)
+Who was the first president of the Philippines?|Aguinaldo|Emilio Aguinaldo|Quezon;Bonifacio|hi m|Emilio Aguinaldo|first president
+Which general promised "I shall return" when he left in 1942?|MacArthur|Douglas MacArthur;General MacArthur;McArthur|Eisenhower|hi m|Douglas MacArthur|I shall return
+What was the 1986 uprising on EDSA called?|People Power|People Power Revolution;EDSA Revolution;EDSA;EDSA People Power||hi e|People Power Revolution|1986
+Which country ruled the Philippines after Spain?|United States|USA;America;US;The United States;The Americans|Japan|hi e|History of the Philippines (1898–1946)|United States
+Which trading ships linked Manila with Acapulco?|Galleons|Manila galleons;Galleon;Manila galleon;Manila-Acapulco galleons||hi m|Manila galleon|Acapulco
+Which 1942 forced march followed the fall of a Luzon peninsula?|Bataan|Bataan Death March;Death March|Corregidor|hi m|Bataan Death March|1942
+Which conquistador founded Spanish Manila in 1571?|Legazpi|Miguel Lopez de Legazpi;Miguel López de Legazpi;Lopez de Legazpi|Magellan|hi h|Miguel López de Legazpi|Manila
+Which three priests were executed in 1872, known by one name?|Gomburza|GOMBURZA;Gom-Bur-Za||hi h|Gomburza|1872
+Which young general died defending Tirad Pass?|Del Pilar|Gregorio del Pilar;Goyo;Gregorio Del Pilar|Antonio Luna|hi h|Gregorio del Pilar|Tirad
+Which fiery general was assassinated in Cabanatuan in 1899?|Antonio Luna|Luna;Heneral Luna;General Luna|Juan Luna|hi m|Antonio Luna|Cabanatuan
+Who became president after the 1986 uprising?|Cory Aquino|Corazon Aquino;Aquino;Cory;Tita Cory|Noynoy Aquino|hi e|Corazon Aquino|1986
+What is the capital of the Philippines?|Manila||Quezon City;Cebu|pl e|Manila|capital
+Which are the three main island groups: Luzon, Mindanao and ...?|Visayas|The Visayas;Bisaya|Palawan|pl e|Visayas|Luzon
+Which is the largest island in the Philippines?|Luzon||Mindanao|pl e|Luzon|largest
+Which volcano is famous for its near-perfect cone?|Mayon|Mount Mayon;Mayon Volcano;Mt Mayon|Taal;Pinatubo|pl e|Mayon|perfect.{0,30}(cone|shape)~symmetric
+What is the highest mountain in the Philippines?|Mount Apo|Apo;Mt Apo|Mount Pulag;Pulag|pl e|Mount Apo|highest
+Which volcano sits on an island in a lake south of Manila?|Taal|Taal Volcano|Mayon|pl e|Taal Volcano|lake
+Which volcano's 1991 eruption was among the century's largest?|Pinatubo|Mount Pinatubo;Mt Pinatubo|Mayon;Taal|pl e|Mount Pinatubo|1991
+Which province has the Chocolate Hills?|Bohol||Cebu|pl e|Chocolate Hills|Bohol
+Which small island is world famous for White Beach?|Boracay||Palawan|pl e|Boracay|White Beach
+Which Palawan underground river is a World Heritage Site?|Puerto Princesa|Puerto Princesa Underground River;Puerto Princesa river||pl m|Puerto Princesa Subterranean River National Park|World Heritage
+Which mountain province is famous for ancient rice terraces?|Ifugao|Banaue;Batad|Benguet|pl e|Banaue Rice Terraces|Ifugao
+Which city is the Summer Capital of the Philippines?|Baguio|Baguio City|Tagaytay|pl m|Baguio|Summer Capital
+Which walled city is the oldest district of Manila?|Intramuros|||pl e|Intramuros|wall
+Which island is the surfing capital, famed for Cloud 9?|Siargao||Boracay|pl m|Siargao|Cloud 9
+Which cobbled heritage city stands in Ilocos Sur?|Vigan|Vigan City|Laoag|pl m|Vigan|Ilocos Sur
+Which bay is known for sunsets beside Roxas Boulevard?|Manila Bay||Subic Bay|pl e|Manila Bay|sunset
+Which tiny big-eyed primate lives in Bohol?|Tarsier|Philippine tarsier;Tarsiers;Mamag|Lemur|pl e|Philippine tarsier|Bohol
+Which windswept northernmost province has stone houses?|Batanes||Ilocos Norte|pl m|Batanes|northernmost
+Which island is known for witchcraft and folk healers?|Siquijor||Camiguin|pl m|Siquijor|(witch~healer~magic)
+Which bridge joins Samar and Leyte?|San Juanico|San Juanico Bridge||pl m|San Juanico Bridge|Leyte
+Which city is known as the Queen City of the South?|Cebu|Cebu City|Davao;Iloilo|pl e|Cebu City|Queen City
+Which trench off the country is among the deepest in the world?|Philippine|Philippine Trench;Mindanao Trench;Mindanao Deep;Emden Deep|Mariana|pl h|Philippine Trench|deep
+Which reef in the Sulu Sea is a top diving site?|Tubbataha|Tubbataha Reef;Tubbataha Reefs|Apo Reef|pl m|Tubbataha Reefs Natural Park|Sulu Sea
+Who won world titles in eight weight divisions?|Manny Pacquiao|Pacquiao;Manny;Pacman|Nonito Donaire|sp e|Manny Pacquiao|eight.{0,20}(division~weight)
+Who won the Philippines' first Olympic gold medal, in weightlifting?|Hidilyn Diaz|Diaz;Hidilyn|Carlos Yulo|sp m|Hidilyn Diaz|first.{0,40}(gold~Olympic)
+Which gymnast won two golds at the Paris 2024 Olympics?|Carlos Yulo|Yulo;Caloy;Carlos Edriel Yulo;Caloy Yulo||sp e|Carlos Yulo|2024
+Which pole vaulter from Tondo is Asia's record holder?|EJ Obiena|Obiena;Ernest Obiena;Ernest John Obiena||sp m|EJ Obiena|Asian record
+Which sport is a national obsession, played in the PBA?|Basketball||Volleyball|sp e|Philippine Basketball Association|basketball
+Which most popular PBA team wears a gin-maker's name?|Ginebra|Barangay Ginebra;Barangay Ginebra San Miguel;Gin Kings|San Miguel Beermen|sp e|Barangay Ginebra San Miguel|popular
+Which stick-fighting martial art is the national sport?|Arnis|Eskrima;Kali;Escrima|Sepak takraw|sp e|Arnis|national (sport~martial)
+Which bowling legend won four World Cups?|Paeng|Paeng Nepomuceno;Nepomuceno;Rafael Nepomuceno||sp h|Paeng Nepomuceno|four.{0,60}World Cup~World Cup.{0,60}four
+Which pool player was known as The Magician?|Efren Reyes|Efren Bata Reyes;Reyes;Bata;Efren;Bata Reyes|Django Bustamante|sp e|Efren Reyes|The Magician
+Which teenage tennis player from Quezon City beat Iga Swiatek in Miami in 2025?|Alex Eala|Eala;Alexandra Eala||sp m|Alexandra Eala|[SŚ]wi[aą]tek
+Which first Asian became FIDE grandmaster in 1974?|Eugene Torre|Torre|Wesley So|sp h|Eugene Torre|first Asian
+The 1975 Ali-Frazier fight was called the Thrilla in ...?|Manila||Zaire|sp e|Thrilla in Manila|1975
+What is the women's football team nicknamed?|Filipinas|The Filipinas|Azkals;Malditas|sp m|Philippines women's national football team|Filipinas
+Which meat dish simmers in vinegar, soy sauce and garlic?|Adobo|Chicken adobo;Pork adobo|Sinigang|fo e|Philippine adobo|vinegar
+Which sour soup is flavoured with tamarind?|Sinigang||Tinola;Nilaga|fo e|Sinigang|tamarind
+Which whole roast pig stars at every fiesta?|Lechon|Litson;Lechon baboy|Crispy pata|fo e|Lechon|Philippines.{0,100}(pig|pork)~(pig|pork).{0,100}Philippines
+Which shaved-ice dessert is topped with ube and leche flan?|Halo-halo|Halo halo;Haluhalo|Mais con yelo|fo e|Halo-halo|ice
+Which duck egg snack contains a developed embryo?|Balut||Penoy|fo e|Balut (food)|embryo
+Which sizzling chopped pig-face dish comes from Pampanga?|Sisig|||fo e|Sisig|Pampanga
+Which peanut-sauce oxtail stew is eaten with bagoong?|Kare-kare|Kare kare;Karekare|Kaldereta|fo e|Kare-kare|peanut
+What are the thin fried spring rolls at every party called?|Lumpia|Lumpiang shanghai;Shanghai|Turon|fo e|Lumpia|roll
+Which noodle dish is eaten on birthdays for long life?|Pancit|Pansit;Pancit canton;Pancit bihon|Palabok|fo e|Pancit|birthday
+Which purple yam flavours cakes and ice cream?|Ube|Purple yam|Taro;Gabi|fo e|Dioscorea alata|ube
+What is fried banana rolled in lumpia wrapper called?|Turon|Lumpiang saging|Banana cue|fo e|Turon (food)|banana
+Which skewered caramelised banana is sold on the street?|Banana cue|Bananacue;Banana q;Banana-cue|Turon|fo e|Banana cue|skewer
+Which soft tofu snack comes with syrup and sago?|Taho|||fo e|Douhua|taho
+Which fermented shrimp paste goes with green mangoes?|Bagoong|Alamang;Bagoong alamang|Patis|fo e|Bagoong|shrimp~krill
+Which breakfast combines cured beef, garlic rice and egg?|Tapsilog||Longsilog;Tocilog|fo m|Tapa (Filipino cuisine)|tapsilog
+What is garlic fried rice called?|Sinangag|Garlic rice||fo m|Sinangag|garlic
+Which fast-food chain has a bee mascot and sells Chickenjoy?|Jollibee||McDonald's;Chowking|fo e|Jollibee|Chickenjoy
+Which small citrus is squeezed over almost everything?|Calamansi|Kalamansi;Calamondin|Dayap|fo e|Calamansi|citrus
+Which purple rice cake is sold outside churches at Christmas?|Puto bumbong|Bumbong|Bibingka|fo m|Puto bumbong|Christmas
+Which coconut rice cake is baked between charcoal in clay pots?|Bibingka||Puto bumbong|fo m|Bibingka|(charcoal~coal~ember)
+Which spicy Bicolano pork dish is cooked in coconut milk?|Bicol Express|Bikol Express;Sinilihan|Laing|fo m|Bicol express|coconut
+Which island's lechon did Anthony Bourdain call the best pig ever?|Cebu||Luzon|fo m|Lechon|Cebu
+Which island province is famous for the sweetest mangoes?|Guimaras||Cebu|fo h|Guimaras|sweet
+Who wrote "Noli Me Tángere"?|Jose Rizal|Rizal;José Rizal;Dr Jose Rizal|Bonifacio|cu e|Noli Me Tángere (novel)|Rizal
+Which novel is the sequel to "Noli Me Tángere"?|Filibusterismo|El Filibusterismo;El Fili;Fili||cu m|El filibusterismo|sequel
+Who is the hero of "Noli Me Tángere"?|Ibarra|Crisostomo Ibarra;Crisóstomo Ibarra;Juan Crisostomo Ibarra;Simoun|Elias|cu m|Noli Me Tángere (novel)|Ibarra
+Which dance has dancers stepping between bamboo poles?|Tinikling||Cariñosa;Singkil|cu e|Tinikling|bamboo
+Which singer played Kim in the original "Miss Saigon"?|Lea Salonga|Salonga;Lea|Regine Velasquez|cu m|Lea Salonga|Miss Saigon
+Which rock band sang "Ang Huling El Bimbo"?|Eraserheads|The Eraserheads;E-heads;Eheads|Parokya ni Edgar|cu m|Ang Huling El Bimbo|Eraserheads
+Which singer is known as Asia's Songbird?|Regine|Regine Velasquez;Regine Velasquez-Alcasid;Velasquez|Sarah Geronimo|cu m|Regine Velasquez|Asia's Songbird
+Which actor was called Da King?|FPJ|Fernando Poe Jr;Fernando Poe;Fernando Poe Jr.;Poe|Dolphy|cu m|Fernando Poe Jr.|Da King~The King
+Who was the King of Comedy?|Dolphy|Rodolfo Quizon|Vic Sotto|cu e|Dolphy|Comedy King~King of Comedy
+Which 2015 film tells the story of a fiery revolutionary general?|Heneral Luna|General Luna|Goyo|cu e|Heneral Luna|2015
+Which noontime show began in 1979 with Tito, Vic and Joey?|Eat Bulaga!|Eat Bulaga;Bulaga|It's Showtime|cu e|Eat Bulaga!|1979
+Which stone-swallowing superheroine did Mars Ravelo create?|Darna||Dyesebel|cu e|Darna|Ravelo
+Which P-pop girl group sings "Pantropiko"?|BINI||SB19|cu e|Bini (group)|Pantropiko
+Which P-pop boy group had a hit with "Gento"?|SB19||BINI|cu e|SB19|Gento
+Which painter made "Spoliarium"?|Juan Luna|Luna|Antonio Luna;Amorsolo|cu m|Spoliarium|Juan Luna
+Which national artist painted glowing sunlit rice fields?|Amorsolo|Fernando Amorsolo||cu h|Fernando Amorsolo|(light~sun)
+Who sang the worldwide 1970s hit "Anak"?|Freddie Aguilar|Aguilar|Florante|cu m|Freddie Aguilar|Anak
+What is the national anthem called?|Lupang Hinirang|Bayang Magiliw|Bayan Ko|cu e|Lupang Hinirang|national anthem
+Which director won Best Director at Cannes for "Kinatay"?|Mendoza|Brillante Mendoza;Dante Mendoza|Lino Brocka|cu h|Brillante Mendoza|Kinatay
+Who won Miss Universe in 2015 after the wrong name was read?|Pia Wurtzbach|Pia;Wurtzbach|Catriona Gray|pe e|Pia Wurtzbach|2015
+Who won Miss Universe 2018 with her "lava walk"?|Catriona Gray|Catriona;Gray|Pia Wurtzbach|pe e|Catriona Gray|2018
+Who was the first Filipina to win Miss Universe, in 1969?|Gloria Diaz|Diaz|Margie Moran|pe m|Gloria Diaz|1969
+Who is the Philippines' national hero, executed in 1896?|Jose Rizal|Rizal;José Rizal;Dr Jose Rizal|Bonifacio|pe e|José Rizal|1896
+Which journalist won the 2021 Nobel Peace Prize?|Maria Ressa|Ressa||pe m|Maria Ressa|Nobel Peace Prize
+Which paralysed hero was the brains of the revolution?|Mabini|Apolinario Mabini;The Sublime Paralytic|Bonifacio|pe m|Apolinario Mabini|brains of
+Who was called Tandang Sora, Mother of the Revolution?|Melchora Aquino|Aquino|Gabriela Silang|pe m|Melchora Aquino|Tandang Sora
+Which woman led an Ilocano revolt after her husband's death?|Gabriela Silang|Silang;Gabriela|Melchora Aquino|pe m|Gabriela Silang|revolt
+Which president died in a 1957 plane crash?|Magsaysay|Ramon Magsaysay|Roxas;Quirino|pe h|Ramon Magsaysay|crash
+Who was the first president of the Philippine Commonwealth?|Quezon|Manuel Quezon;Manuel L. Quezon|Roxas;Osmeña|pe m|Manuel L. Quezon|first.{0,60}(Commonwealth|president)~Commonwealth of the Philippines
+Which first lady was famous for her shoe collection?|Imelda Marcos|Imelda|Cory Aquino|pe e|Imelda Marcos|shoes
+What currency do people use in the Philippines?|Peso|Philippine peso;Piso;Pesos;PHP||ev e|Philippine peso|currency
+Which colourful vehicle began as a leftover army jeep?|Jeepney|Jeep;Dyip;Jeepneys|Tricycle|ev e|Jeepney|surplus~left over~leftover
+What is the national language called?|Filipino|Tagalog|Cebuano|ev e|Filipino language|national language
+What is the national bird?|Eagle|Philippine eagle;Monkey-eating eagle;Agila;Haribon|Maya|ev e|Philippine eagle|national bird
+What is the national flower?|Sampaguita|Arabian jasmine;Jasmine|Rose|ev e|Jasminum sambac|national flower
+What is the national gem?|Pearl|South Sea pearl;Philippine pearl||ev m|National symbols of the Philippines|pearl
+How many rays does the sun on the flag have?|8|Eight||ev m|Flag of the Philippines|eight
+Which embroidered shirt do men wear to formal events?|Barong|Barong Tagalog||ev e|Barong tagalog|shirt
+Which hand-pressed gesture shows respect to elders?|Mano|Mano po;Pagmamano|Beso|ev e|Mano (gesture)|elder
+Which star-shaped lantern shines at Christmas?|Parol|||ev e|Parol|lantern
+Which nine dawn Masses lead up to Christmas?|Simbang Gabi|Misa de Gallo;Simbang-gabi||ev e|Simbang Gabi|nine
+What box of gifts do overseas Filipinos send home?|Balikbayan|Balikbayan box||ev e|Balikbayan box|Filipino
+What small corner store sells goods by the piece?|Sari-sari|Sari-sari store;Sari sari;Sari sari store;Tindahan||ev e|Sari-sari store|store
+What are the letters for Filipinos working abroad?|OFW|Overseas Filipino Worker||ev e|Overseas Filipino Worker|OFW
+What community spirit once moved whole houses on shoulders?|Bayanihan|||ev e|Bayanihan|(house~community)
+Which rubber footwear doubles as every mother's weapon?|Tsinelas|Slippers;Flip-flops;Chinelas;Slipper||ev e|Flip-flops|tsinelas
+Which Cebu festival in January honours the Santo Niño?|Sinulog||Ati-Atihan;Dinagyang|ev e|Sinulog|Cebu
+Which street party of Kalibo has soot-covered dancers?|Ati-Atihan|Ati atihan|Sinulog;Dinagyang|ev m|Ati-Atihan festival|Kalibo
+Which hero's day is on 30 December?|Rizal|Rizal Day;Jose Rizal|Bonifacio|ev e|Rizal Day|December 30
+What is the longest river in the Philippines?|Cagayan|Cagayan River;Rio Grande de Cagayan|Pasig;Pampanga|pl h|Cagayan River|longest
+What is the country's largest lake?|Laguna de Bay|Laguna;Laguna Lake;Laguna de Bai|Taal;Lanao|pl h|Laguna de Bay|largest
+Which hero stars in the Ilocano epic?|Lam-ang|Biag ni Lam-ang;Lam ang|Bernardo Carpio|cu h|Biag ni Lam-ang|Iloc
+Which tattoo artist from Kalinga appeared on Vogue's cover aged 106?|Whang-od|Apo Whang-od;Whang od;Whangod||pe m|Whang-od|Vogue
+Who wrote the epic poem "Florante at Laura"?|Balagtas|Francisco Balagtas;Baltazar;Francisco Baltazar|Rizal|cu h|Florante at Laura|Balagtas
+Which director made "Maynila sa mga Kuko ng Liwanag"?|Lino Brocka|Brocka|Ishmael Bernal|cu h|Lino Brocka|Kuko~Claws
+What is the old Tagalog writing system called?|Baybayin|Alibata||cu h|Baybayin|script
+Which Mindanao city celebrates Kadayawan?|Davao|Davao City|Zamboanga|pl m|Kadayawan Festival|Davao
+Which chicken soup is flavoured with ginger and green papaya?|Tinola|Tinolang manok|Sinigang;Nilaga|fo m|Tinola|ginger
+Which strong coffee comes from Batangas?|Barako|Kapeng barako;Barako coffee||fo h|Kapeng barako|Batangas
+Which fortress island in Manila Bay fell to Japan in May 1942?|Corregidor|Corregidor Island|Bataan|hi h|Corregidor|1942
+What is the national tree?|Narra||Molave|ev m|Pterocarpus indicus|national tree
+Which Iloilo noodle soup is topped with crushed chicharon?|Batchoy|La Paz batchoy;Lapaz batchoy|Mami;Lomi|fo m|Batchoy|Iloilo
+Which flyweight became the first Filipino world boxing champion, in 1923?|Pancho Villa|Villa;Francisco Guilledo|Gabriel Elorde|sp h|Pancho Villa (boxer)|1923

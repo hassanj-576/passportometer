@@ -710,5 +710,1072 @@
     "difficulty": "medium",
     "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Pakistan",
     "checked": true
+  },
+  {
+    "id": "pk-048",
+    "text": "On which date does Pakistan celebrate Independence Day?",
+    "answer": "14 August",
+    "accept": [
+      "August 14",
+      "14th August",
+      "August 14th",
+      "14 Aug"
+    ],
+    "reject": [
+      "15 August"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Pakistan)",
+    "checked": true
+  },
+  {
+    "id": "pk-049",
+    "text": "Which 1940 resolution called for a separate Muslim homeland?",
+    "answer": "Lahore",
+    "accept": [
+      "Lahore Resolution",
+      "Pakistan Resolution"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+    "checked": true
+  },
+  {
+    "id": "pk-050",
+    "text": "Which city was Pakistan's first capital?",
+    "answer": "Karachi",
+    "accept": [],
+    "reject": [
+      "Rawalpindi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karachi",
+    "checked": true
+  },
+  {
+    "id": "pk-051",
+    "text": "What did East Pakistan become in 1971?",
+    "answer": "Bangladesh",
+    "accept": [
+      "Bangla Desh"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/East_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-052",
+    "text": "Which ancient university city near Islamabad is a World Heritage Site?",
+    "answer": "Taxila",
+    "accept": [
+      "Takshashila",
+      "Texila"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taxila",
+    "checked": true
+  },
+  {
+    "id": "pk-053",
+    "text": "Which Mughal emperor built Lahore's Shalimar Gardens?",
+    "answer": "Shah Jahan",
+    "accept": [
+      "Shahjahan",
+      "Shah Jehan"
+    ],
+    "reject": [
+      "Jahangir",
+      "Akbar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shalamar_Gardens%2C_Lahore",
+    "checked": true
+  },
+  {
+    "id": "pk-054",
+    "text": "Which emperor is buried in a grand tomb at Shahdara, Lahore?",
+    "answer": "Jahangir",
+    "accept": [
+      "Emperor Jahangir",
+      "Jehangir",
+      "Salim"
+    ],
+    "reject": [
+      "Shah Jahan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tomb_of_Jahangir",
+    "checked": true
+  },
+  {
+    "id": "pk-055",
+    "text": "Which Sikh ruler made Lahore the capital of his empire?",
+    "answer": "Ranjit Singh",
+    "accept": [
+      "Maharaja Ranjit Singh"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+    "checked": true
+  },
+  {
+    "id": "pk-056",
+    "text": "In which year did Pakistan carry out its first nuclear tests?",
+    "answer": "1998",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chagai-I",
+    "checked": true
+  },
+  {
+    "id": "pk-057",
+    "text": "Which ancient civilisation built the city of Harappa?",
+    "answer": "Indus Valley",
+    "accept": [
+      "Indus",
+      "Indus Valley Civilisation",
+      "Indus Valley Civilization",
+      "Harappan"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harappa",
+    "checked": true
+  },
+  {
+    "id": "pk-058",
+    "text": "Which huge fort near Jhelum was built by Sher Shah Suri?",
+    "answer": "Rohtas",
+    "accept": [
+      "Rohtas Fort",
+      "Qila Rohtas"
+    ],
+    "reject": [
+      "Ranikot"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rohtas_Fort",
+    "checked": true
+  },
+  {
+    "id": "pk-059",
+    "text": "Which Karachi building holds the tomb of Pakistan's founder?",
+    "answer": "Mazar-e-Quaid",
+    "accept": [
+      "Mazar e Quaid",
+      "Jinnah Mausoleum",
+      "Quaid's mazar",
+      "National Mausoleum"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mazar-e-Quaid",
+    "checked": true
+  },
+  {
+    "id": "pk-060",
+    "text": "Which tower marks where the 1940 Lahore Resolution was passed?",
+    "answer": "Minar",
+    "accept": [
+      "Minar-e-Pakistan",
+      "Minar e Pakistan",
+      "Minar Pakistan"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Minar-e-Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-061",
+    "text": "Which Lahore bazaar is named after pomegranate blossom?",
+    "answer": "Anarkali",
+    "accept": [
+      "Anarkali Bazaar",
+      "Anarkali Bazar"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anarkali_Bazaar",
+    "checked": true
+  },
+  {
+    "id": "pk-062",
+    "text": "Which giant white mosque in Islamabad looks like a desert tent?",
+    "answer": "Faisal Mosque",
+    "accept": [
+      "Faisal",
+      "Faisal Masjid",
+      "Shah Faisal Mosque",
+      "Shah Faisal Masjid"
+    ],
+    "reject": [
+      "Badshahi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Faisal_Mosque",
+    "checked": true
+  },
+  {
+    "id": "pk-063",
+    "text": "Which hills rise along the northern edge of Islamabad?",
+    "answer": "Margalla",
+    "accept": [
+      "Margalla Hills",
+      "Margala",
+      "Margala Hills"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Margalla_Hills",
+    "checked": true
+  },
+  {
+    "id": "pk-064",
+    "text": "Which hill station near Islamabad is famous for its Mall Road?",
+    "answer": "Murree",
+    "accept": [
+      "Muree",
+      "Murri"
+    ],
+    "reject": [
+      "Nathia Gali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Murree",
+    "checked": true
+  },
+  {
+    "id": "pk-065",
+    "text": "Which desert covers much of southeastern Sindh?",
+    "answer": "Thar",
+    "accept": [
+      "Thar Desert",
+      "Tharparkar"
+    ],
+    "reject": [
+      "Cholistan",
+      "Thal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thar_Desert",
+    "checked": true
+  },
+  {
+    "id": "pk-066",
+    "text": "Which province has Peshawar as its capital?",
+    "answer": "KPK",
+    "accept": [
+      "Khyber Pakhtunkhwa",
+      "KP",
+      "NWFP",
+      "Khyber Pakhtoonkhwa",
+      "Pakhtunkhwa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Peshawar",
+    "checked": true
+  },
+  {
+    "id": "pk-067",
+    "text": "What is the capital of Balochistan province?",
+    "answer": "Quetta",
+    "accept": [
+      "Kwetta"
+    ],
+    "reject": [
+      "Gwadar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Quetta",
+    "checked": true
+  },
+  {
+    "id": "pk-068",
+    "text": "Which Karachi beach is famous for camel rides?",
+    "answer": "Clifton",
+    "accept": [
+      "Clifton Beach",
+      "Sea View",
+      "Seaview"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Clifton_Beach%2C_Karachi",
+    "checked": true
+  },
+  {
+    "id": "pk-069",
+    "text": "Which dam on the Indus is among the world's largest earth-filled dams?",
+    "answer": "Tarbela",
+    "accept": [
+      "Tarbela Dam"
+    ],
+    "reject": [
+      "Mangla"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tarbela_Dam",
+    "checked": true
+  },
+  {
+    "id": "pk-070",
+    "text": "Which highway links Pakistan with China through the mountains?",
+    "answer": "Karakoram",
+    "accept": [
+      "Karakoram Highway",
+      "KKH",
+      "Karakorum",
+      "Karakorum Highway",
+      "Friendship Highway"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karakoram_Highway",
+    "checked": true
+  },
+  {
+    "id": "pk-071",
+    "text": "Which national park near Skardu is a vast high-altitude plateau?",
+    "answer": "Deosai",
+    "accept": [
+      "Deosai Plains",
+      "Deosai National Park"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Deosai_National_Park",
+    "checked": true
+  },
+  {
+    "id": "pk-072",
+    "text": "Which Sindh city was once famed for its many windcatchers?",
+    "answer": "Hyderabad",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hyderabad%2C_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-073",
+    "text": "Which rice dish layered with meat and masala is Karachi's pride?",
+    "answer": "Biryani",
+    "accept": [
+      "Biriyani",
+      "Biryaani"
+    ],
+    "reject": [
+      "Pulao"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biryani",
+    "checked": true
+  },
+  {
+    "id": "pk-074",
+    "text": "Which slow-cooked wheat, lentil and meat porridge is popular in Ramadan?",
+    "answer": "Haleem",
+    "accept": [
+      "Halim",
+      "Daleem"
+    ],
+    "reject": [
+      "Nihari"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haleem",
+    "checked": true
+  },
+  {
+    "id": "pk-075",
+    "text": "What is the Punjabi winter dish of mustard greens called?",
+    "answer": "Saag",
+    "accept": [
+      "Sarson ka saag",
+      "Sarson da saag",
+      "Sag"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sarson_ka_saag",
+    "checked": true
+  },
+  {
+    "id": "pk-076",
+    "text": "Which corn flatbread is eaten with saag?",
+    "answer": "Makki ki roti",
+    "accept": [
+      "Makki",
+      "Makai ki roti",
+      "Makki di roti",
+      "Makai"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makki_ki_roti",
+    "checked": true
+  },
+  {
+    "id": "pk-077",
+    "text": "Which spicy meat dish is cooked and served in a wok-like pan?",
+    "answer": "Karahi",
+    "accept": [
+      "Kadai",
+      "Karhai",
+      "Chicken karahi",
+      "Mutton karahi",
+      "Kadhai"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Karahi",
+    "checked": true
+  },
+  {
+    "id": "pk-078",
+    "text": "Which stew is made from trotters?",
+    "answer": "Paya",
+    "accept": [
+      "Paye",
+      "Siri paye",
+      "Siri paya"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paya_(food)",
+    "checked": true
+  },
+  {
+    "id": "pk-079",
+    "text": "Which warm carrot dessert is a winter favourite?",
+    "answer": "Gajar ka halwa",
+    "accept": [
+      "Gajar halwa",
+      "Gajrela",
+      "Gajar ka halva",
+      "Carrot halwa"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gajar_ka_halwa",
+    "checked": true
+  },
+  {
+    "id": "pk-080",
+    "text": "What yoghurt drink do Punjabis serve sweet or salty?",
+    "answer": "Lassi",
+    "accept": [
+      "Lasi"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lassi",
+    "checked": true
+  },
+  {
+    "id": "pk-081",
+    "text": "Which vermicelli dessert is made with milk and dates on Eid?",
+    "answer": "Sheer khurma",
+    "accept": [
+      "Sheer khorma",
+      "Seviyan",
+      "Sewaiyan",
+      "Sheer kurma"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sheer_khurma",
+    "checked": true
+  },
+  {
+    "id": "pk-082",
+    "text": "Which crispy hollow snack is filled with spiced water?",
+    "answer": "Gol gappa",
+    "accept": [
+      "Golgappa",
+      "Gol gappay",
+      "Pani puri",
+      "Golgappay"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panipuri",
+    "checked": true
+  },
+  {
+    "id": "pk-083",
+    "text": "Which bowler took 502 one-day international wickets for Pakistan?",
+    "answer": "Wasim Akram",
+    "accept": [
+      "Wasim",
+      "Akram"
+    ],
+    "reject": [
+      "Waqar Younis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wasim_Akram",
+    "checked": true
+  },
+  {
+    "id": "pk-084",
+    "text": "Which year did Pakistan win the T20 World Cup?",
+    "answer": "2009",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2009_World_Twenty20",
+    "checked": true
+  },
+  {
+    "id": "pk-085",
+    "text": "Who captained Pakistan to the 2017 Champions Trophy?",
+    "answer": "Sarfaraz Ahmed",
+    "accept": [
+      "Sarfaraz",
+      "Sarfraz",
+      "Sarfraz Ahmed",
+      "Sarfaraz Ahmad"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed",
+    "checked": true
+  },
+  {
+    "id": "pk-086",
+    "text": "Which batter hit a 37-ball one-day century in 1996?",
+    "answer": "Shahid Afridi",
+    "accept": [
+      "Afridi",
+      "Shahid",
+      "Boom Boom Afridi",
+      "Lala"
+    ],
+    "reject": [
+      "Shaheen Afridi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shahid_Afridi",
+    "checked": true
+  },
+  {
+    "id": "pk-087",
+    "text": "Who was the first Pakistani to score 10,000 Test runs?",
+    "answer": "Younis Khan",
+    "accept": [
+      "Younis",
+      "Younus Khan"
+    ],
+    "reject": [
+      "Imran Khan"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Younis_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-088",
+    "text": "Which cricketer scored 337 against West Indies in 1958?",
+    "answer": "Hanif Mohammad",
+    "accept": [
+      "Hanif",
+      "Hanif Muhammad",
+      "Hanif Mohammed"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hanif_Mohammad",
+    "checked": true
+  },
+  {
+    "id": "pk-089",
+    "text": "What is Pakistan's Twenty20 cricket league called for short?",
+    "answer": "PSL",
+    "accept": [
+      "Pakistan Super League"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pakistan_Super_League",
+    "checked": true
+  },
+  {
+    "id": "pk-090",
+    "text": "Which squash star won the World Open a record eight times?",
+    "answer": "Jansher Khan",
+    "accept": [
+      "Jansher",
+      "Jan Sher Khan"
+    ],
+    "reject": [
+      "Jahangir Khan"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jansher_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-091",
+    "text": "Which South Asian tag sport do teams play while holding their breath?",
+    "answer": "Kabaddi",
+    "accept": [
+      "Kabadi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabaddi",
+    "checked": true
+  },
+  {
+    "id": "pk-092",
+    "text": "Which stadium in Lahore is named after a Libyan leader?",
+    "answer": "Gaddafi",
+    "accept": [
+      "Gaddafi Stadium",
+      "Qaddafi Stadium",
+      "Qaddafi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gaddafi_Stadium",
+    "checked": true
+  },
+  {
+    "id": "pk-093",
+    "text": "Which 2011 television drama made Fawad Khan and Mahira Khan stars?",
+    "answer": "Humsafar",
+    "accept": [
+      "Hamsafar"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Humsafar",
+    "checked": true
+  },
+  {
+    "id": "pk-094",
+    "text": "Who is known as Pakistan's Malika-e-Tarannum, the Queen of Melody?",
+    "answer": "Noor Jehan",
+    "accept": [
+      "Nur Jehan",
+      "Noor Jahan",
+      "Nur Jahan",
+      "Madam Noor Jehan"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Noor_Jehan",
+    "checked": true
+  },
+  {
+    "id": "pk-095",
+    "text": "Which devotional Sufi music did Nusrat Fateh Ali Khan sing?",
+    "answer": "Qawwali",
+    "accept": [
+      "Qawali",
+      "Kawwali"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-096",
+    "text": "Which nickname is given to Pakistan's film industry in Lahore?",
+    "answer": "Lollywood",
+    "accept": [
+      "Lolywood"
+    ],
+    "reject": [
+      "Bollywood"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lollywood",
+    "checked": true
+  },
+  {
+    "id": "pk-097",
+    "text": "Which 2022 Punjabi blockbuster is about a hero and Noori Natt?",
+    "answer": "Maula Jatt",
+    "accept": [
+      "The Legend of Maula Jatt",
+      "Legend of Maula Jatt"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Maula_Jatt",
+    "checked": true
+  },
+  {
+    "id": "pk-098",
+    "text": "Which song won Arooj Aftab a Grammy in 2022?",
+    "answer": "Mohabbat",
+    "accept": [
+      "Muhabbat",
+      "Mohabat"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arooj_Aftab",
+    "checked": true
+  },
+  {
+    "id": "pk-099",
+    "text": "Which Coke Studio song by Ali Sethi and Shae Gill went global?",
+    "answer": "Pasoori",
+    "accept": [
+      "Pasuri"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pasoori",
+    "checked": true
+  },
+  {
+    "id": "pk-100",
+    "text": "Which singer sang \"Tajdar-e-Haram\" on Coke Studio in 2015?",
+    "answer": "Atif Aslam",
+    "accept": [
+      "Atif"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atif_Aslam",
+    "checked": true
+  },
+  {
+    "id": "pk-101",
+    "text": "Which poet wrote \"Hum Dekhenge\"?",
+    "answer": "Faiz",
+    "accept": [
+      "Faiz Ahmed Faiz",
+      "Faiz Ahmad Faiz"
+    ],
+    "reject": [
+      "Iqbal"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hum_Dekhenge",
+    "checked": true
+  },
+  {
+    "id": "pk-102",
+    "text": "Which Sufi poet's tale of Heer and Ranjha is best known?",
+    "answer": "Waris Shah",
+    "accept": [
+      "Waris"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heer_Ranjha",
+    "checked": true
+  },
+  {
+    "id": "pk-103",
+    "text": "Which Sufi saint's shrine stands at Sehwan Sharif?",
+    "answer": "Lal Shahbaz",
+    "accept": [
+      "Lal Shahbaz Qalandar",
+      "Shahbaz Qalandar",
+      "Qalandar"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lal_Shahbaz_Qalandar",
+    "checked": true
+  },
+  {
+    "id": "pk-104",
+    "text": "Which scientist is known as the father of Pakistan's atomic weapons programme?",
+    "answer": "A. Q. Khan",
+    "accept": [
+      "Abdul Qadeer Khan",
+      "AQ Khan",
+      "Qadeer Khan",
+      "Dr Abdul Qadeer Khan"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-105",
+    "text": "Which singer became a preacher after leading Vital Signs?",
+    "answer": "Junaid Jamshed",
+    "accept": [
+      "Junaid",
+      "Jamshed",
+      "JJ"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Junaid_Jamshed",
+    "checked": true
+  },
+  {
+    "id": "pk-106",
+    "text": "Who was Quaid-e-Azam's sister, honoured as Mother of the Nation?",
+    "answer": "Fatima Jinnah",
+    "accept": [
+      "Fatima",
+      "Miss Jinnah"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fatima_Jinnah",
+    "checked": true
+  },
+  {
+    "id": "pk-107",
+    "text": "Which German-born doctor devoted her life to fighting leprosy in Pakistan?",
+    "answer": "Ruth Pfau",
+    "accept": [
+      "Dr Ruth Pfau",
+      "Pfau",
+      "Ruth"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ruth_Pfau",
+    "checked": true
+  },
+  {
+    "id": "pk-108",
+    "text": "Who was the first Pakistani to climb all fourteen 8,000-metre peaks?",
+    "answer": "Sirbaz Khan",
+    "accept": [
+      "Sirbaz"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sirbaz_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-109",
+    "text": "Who was the first Pakistani woman to climb Mount Everest?",
+    "answer": "Samina Baig",
+    "accept": [
+      "Samina"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Samina_Baig",
+    "checked": true
+  },
+  {
+    "id": "pk-110",
+    "text": "Which young programmer became the youngest Microsoft Certified Professional in 2004?",
+    "answer": "Arfa Karim",
+    "accept": [
+      "Arfa",
+      "Arfa Kareem"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arfa_Karim",
+    "checked": true
+  },
+  {
+    "id": "pk-111",
+    "text": "What is Pakistan's national language?",
+    "answer": "Urdu",
+    "accept": [],
+    "reject": [
+      "Hindi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Urdu",
+    "checked": true
+  },
+  {
+    "id": "pk-112",
+    "text": "What three-wheeled taxi buzzes through Pakistani cities?",
+    "answer": "Rickshaw",
+    "accept": [
+      "Auto rickshaw",
+      "Riksha",
+      "Rikshaw",
+      "Qingqi",
+      "Chingchi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "pk-113",
+    "text": "What patterned block-printed shawl is the pride of Sindh?",
+    "answer": "Ajrak",
+    "accept": [
+      "Ajrakh"
+    ],
+    "reject": [
+      "Dupatta"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ajrak",
+    "checked": true
+  },
+  {
+    "id": "pk-114",
+    "text": "What is the milky everyday tea simmered with sugar and leaves called?",
+    "answer": "Doodh patti",
+    "accept": [
+      "Chai",
+      "Dudh patti",
+      "Doodh pati"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doodh_pati_chai",
+    "checked": true
+  },
+  {
+    "id": "pk-115",
+    "text": "What colour fills most of Pakistan's flag?",
+    "answer": "Green",
+    "accept": [
+      "Dark green"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-116",
+    "text": "Which board game, descended from pachisi, do Pakistani families love?",
+    "answer": "Ludo",
+    "accept": [
+      "Ludu"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ludo",
+    "checked": true
+  },
+  {
+    "id": "pk-117",
+    "text": "Which striking game uses fingers to flick discs into corner pockets?",
+    "answer": "Carrom",
+    "accept": [
+      "Carom",
+      "Carrom board"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carrom",
+    "checked": true
+  },
+  {
+    "id": "pk-118",
+    "text": "What colourful henna designs decorate hands on Eid and weddings?",
+    "answer": "Mehndi",
+    "accept": [
+      "Mehendi",
+      "Henna",
+      "Mehandi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mehndi",
+    "checked": true
+  },
+  {
+    "id": "pk-119",
+    "text": "Which letters mark Pakistan's national flag carrier airline?",
+    "answer": "PIA",
+    "accept": [
+      "Pakistan International",
+      "Pakistan International Airlines"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pakistan_International_Airlines",
+    "checked": true
   }
 ]

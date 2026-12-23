@@ -1,4 +1,5 @@
 import { stampSvg } from "../../shared/card.ts";
+import { jokeFor } from "../../shared/jokes.ts";
 import { RANKS } from "../../shared/ranks.ts";
 import type { Country } from "../../shared/types.ts";
 import { credit, flag, h } from "../dom.ts";
@@ -6,11 +7,11 @@ import { showShare } from "../share.ts";
 
 /** The open passport with its big stamp. */
 export function passport(country: Country, score: number): HTMLElement {
-  const { rank, joke } = RANKS[score]!;
+  const { rank } = RANKS[score]!;
   const stamp = h("div", { class: "stamp", role: "img", "aria-label": `${rank}, ${score} out of 10` });
   stamp.innerHTML = stampSvg(score, 'aria-hidden="true"');
   return h("div", { class: "passport" },
-    h("div", { class: "holder" }, flag(country.code), h("h1", { tabindex: "-1" }, country.name), h("p", {}, joke)),
+    h("div", { class: "holder" }, flag(country.code), h("h1", { tabindex: "-1" }, country.name), h("p", {}, jokeFor(country, score))),
     stamp,
   );
 }
