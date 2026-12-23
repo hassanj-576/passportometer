@@ -9,6 +9,6 @@ export const RANKS: { rank: string; joke: string }[] = [
   { rank: "Resident", joke: "Holder knows the good bakery, not the history." },
   { rank: "Local", joke: "Holder complained about the queue correctly." },
   { rank: "Citizen", joke: "Holder may skip the line." },
-  { rank: "National treasure", joke: "Holder was asked for a selfie." },
+  { rank: "National treasure", joke: "Holder was asked for an autograph." },
   { rank: "True patriot", joke: "Holder corrected the officer." },
 ];

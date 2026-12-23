@@ -6,7 +6,7 @@
     "dev": "vite",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "build": "vite build",
+    "build": "vite build && tsx scripts/build-results.ts",
     "check:questions": "tsx scripts/check-questions.ts"
   },
   "devDependencies": {
