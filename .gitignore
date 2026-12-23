@@ -7,3 +7,6 @@ dist/
 .DS_Store
 .env*
 .dev.vars
+public/flags/
+test-results/
+playwright-report/

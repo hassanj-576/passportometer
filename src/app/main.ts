@@ -1,1 +1,101 @@
-import "../shared/site.ts";
+import "./styles.css";
+import { findCountry } from "../shared/countries.ts";
+import { pickGame } from "../shared/picking.ts";
+import type { Country, Question } from "../shared/types.ts";
+import { detectCountry } from "./api.ts";
+import { h } from "./dom.ts";
+import { showLanding } from "./screens/landing.ts";
+import { showQuiz } from "./screens/quiz.ts";
+import { showShared } from "./screens/shared.ts";
+import { showVerdict } from "./screens/verdict.ts";
+import { loadCountry, loadSeen, saveCountry } from "./storage.ts";
+
+const root = document.getElementById("app")!;
+let leave: () => void = () => {};
+
+function go(country: Country | null, show: () => () => void) {
+  leave();
+  const style = document.documentElement.style;
+  for (const key of ["tint", "accent", "ink"] as const)
+    if (country) style.setProperty(`--${key}`, country[key]);
+    else style.removeProperty(`--${key}`);
+  leave = show();
+  scrollTo(0, 0);
+}
+
+export function parseResultPath(path: string): { country: Country; score: number } | null {
+  const match = /^\/([a-z]{2})\/(\d|10)\/?$/.exec(path);
+  const country = match && findCountry(match[1]!);
+  return country?.ready ? { country, score: Number(match![2]) } : null;
+}
+
+const loading = new Map<string, Promise<Question[]>>();
+function loadQuestions(code: string): Promise<Question[]> {
+  let request = loading.get(code);
+  if (!request) {
+    request = fetch(`/questions/${code}.json`).then((r) => {
+      if (!r.ok) throw new Error(`Questions: ${r.status}`);
+      return r.json() as Promise<Question[]>;
+    });
+    loading.set(code, request);
+    request.then((q) => ready.set(code, q)).catch(() => loading.delete(code));
+  }
+  return request;
+}
+/** Questions that have arrived. Starting straight from a tap lets phones open the keyboard. */
+const ready = new Map<string, Question[]>();
+
+function landing(country: Country | null) {
+  if (country?.ready) void loadQuestions(country.code).catch(() => {});
+  go(country, () =>
+    showLanding(root, {
+      country,
+      onPick: (picked) => {
+        saveCountry(picked.code);
+        landing(picked);
+      },
+      onStart: start,
+    }),
+  );
+}
+
+function start(country: Country) {
+  const pool = ready.get(country.code);
+  if (pool) return quiz(country, pool);
+  loadQuestions(country.code).then(
+    (questions) => quiz(country, questions),
+    () =>
+      go(country, () => {
+        root.replaceChildren(
+          h("div", { class: "screen landing" },
+            h("h1", {}, "Couldn't load the questions."),
+            h("p", {}, "Check your connection, then try again."),
+            h("button", { class: "main", type: "button", onclick: () => start(country) }, "Try again"),
+          ),
+        );
+        return () => {};
+      }),
+  );
+}
+
+function quiz(country: Country, pool: Question[]) {
+  const questions = pickGame(pool, loadSeen(country.code));
+  go(country, () =>
+    showQuiz(root, {
+      country,
+      questions,
+      onDone: (score) => go(country, () => showVerdict(root, { country, score, onAgain: () => start(country) })),
+    }),
+  );
+}
+
+async function open() {
+  const shared = parseResultPath(location.pathname);
+  if (shared) return go(shared.country, () => showShared(root, shared));
+  if (location.pathname !== "/") history.replaceState(null, "", "/");
+  root.replaceChildren(h("p", { class: "checking", role: "status" }, "Checking your papers…"));
+  const code = loadCountry() ?? (await detectCountry());
+  landing((code && findCountry(code)) || null);
+}
+
+void open();

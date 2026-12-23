@@ -7,7 +7,10 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "build": "vite build && tsx scripts/build-results.ts",
-    "check:questions": "tsx scripts/check-questions.ts"
+    "check:questions": "tsx scripts/check-questions.ts",
+    "predev": "tsx scripts/copy-flags.ts",
+    "prebuild": "tsx scripts/copy-flags.ts",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
