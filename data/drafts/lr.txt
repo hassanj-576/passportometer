@@ -1,0 +1,47 @@
+Who founded Liberia: freed people from which country?|United States|USA;America;US;The United States|Britain;France|hi e|Liberia|(American|United States)
+In which year did Liberia declare independence?|1847||1957;1960|hi e|Liberia|1847
+Who was the first president?|Joseph Roberts|Joseph Jenkins Roberts;Roberts;J. J. Roberts|Tubman;Tolbert|hi m|Joseph Jenkins Roberts|first
+Which US society sent the first settlers: American ... Society?|Colonization|Colonisation|Geographic|hi h|American Colonization Society|Liberia
+Who was Africa's first elected woman president?|Ellen Sirleaf|Ellen Johnson Sirleaf;Sirleaf;Johnson Sirleaf|Leymah Gbowee|hi e|Ellen Johnson Sirleaf|first
+Which president ruled from 1944 to 1971?|William Tubman|Tubman|Tolbert;Doe|hi h|William Tubman|1944
+What is the capital?|Monrovia||Buchanan;Ganta|pl e|Monrovia|capital
+Which US president is the capital named after?|James Monroe|Monroe|Lincoln;Washington|pl e|Monrovia|Monroe
+Which tyre company had a huge rubber farm at Harbel?|Firestone||Michelin;Goodyear|pl m|Harbel|Firestone
+Which rainforest park is the oldest?|Sapo|Sapo National Park|Nimba|pl m|Sapo National Park|(rainforest|park)
+Which surf town is on Lake Piso?|Robertsport||Buchanan|pl m|Robertsport|(surf|Piso)
+Which highest mountain is wholly inside the country?|Mount Wuteve|Wuteve;Wutivi;Wuteve Mountain|Nimba|pl h|Mount Wuteve|highest
+Which abandoned hotel looks over the capital?|Ducor|Ducor Hotel;Ducor Palace|Hilton|pl h|Ducor Hotel|(abandon|hotel)
+Which southern port is named after another US president?|Buchanan||Harper;Greenville|pl m|Buchanan, Liberia|(port|Buchanan)
+Which country lies to the east?|Ivory Coast|Côte d'Ivoire;Cote d'Ivoire|Ghana;Mali|pl e|Liberia|(Ivory Coast|Côte d'Ivoire)
+Which island in the capital is where the first settlers landed?|Providence|Providence Island|Bunce|pl h|Monrovia|Providence
+Which flat cassava dough is eaten with soup?|Dumboy|Fufu;GB;Geebee|Injera|fo m|Liberian cuisine|([Dd]umboy|[Ff]ufu|GB)
+Which rice dish with shrimp, meat and tomato is for parties?|Jollof|Jollof rice|Paella|fo e|Liberian cuisine|([Jj]ollof|Liberia)
+Which red oil and nut soup is loved?|Palm butter|Palm;Palm oil;Palm butter soup;Palm nut soup|Peanut butter|fo m|Liberian cuisine|([Pp]alm)
+Which leaves are cooked with meat as a daily stew?|Cassava|Cassava leaf;Cassava leaves;Potato greens;Potato leaves|Spinach;Kale|fo e|Liberian cuisine|cassava
+Which grain is baked into a soft, sweet loaf?|Rice|Banana;Corn|Rye;Wheat|fo h|Liberian cuisine|([Rr]ice bread|bread)
+Which grain is the staple?|Rice||Wheat;Barley|fo e|Liberian cuisine|rice
+Which hot spice goes in almost everything?|Pepper|Hot pepper;Habanero;Chilli;Chili;Scotch bonnet|Cinnamon|fo e|Liberian cuisine|pepper
+Which sticky leaf is called palaver sauce here?|Jute|Jute leaves;Palava;Molokhia;Plato;Jute leaf|Basil|fo h|Palaver sauce|(Liberia|jute)
+What currency is used, besides the US dollar?|Liberian dollar|Dollar;LRD;Liberty dollar|Leone;Cedi|ev e|Liberian dollar|currency
+How many stars are on the flag?|1|One;A single star|50;13|ev e|Flag of Liberia|(one|single|white star)
+How many stripes are on the flag?|11|Eleven|13;7|ev m|Flag of Liberia|(eleven|11)
+What is the official language?|English||French;Spanish|ev e|Liberia|English
+What does the country's name stand for?|Liberty|Freedom;Free|Peace;Unity|ev e|Liberia|(liberty|freedom|free)
+Which tree's milky juice was the main export?|Rubber|Rubber tree;Latex|Coconut;Maple|ev m|Economy of Liberia|rubber
+Many foreign ships fly this flag: a flag of ...?|Convenience||Friendship|ev h|Flag of convenience|Liberia
+Which month has Independence Day?|July||June;October|ev m|Public holidays in Liberia|July
+Which shy small hippo is found here?|Pygmy hippo|Pygmy hippopotamus;Pygmy;Pigmy hippo|River hippo|ev m|Pygmy hippopotamus|Liberia
+Which bird brings the scroll on the coat of arms?|Dove|A dove|Eagle;Parrot|ev h|Coat of arms of Liberia|dove
+Which script did Momolu Duwalu Bukele invent for his language?|Vai|Vai syllabary;Vai script|N'Ko;Bassa|cu h|Vai syllabary|(Bukele|Liberia)
+Which women's peace leader shared the 2011 Nobel?|Leymah Gbowee|Gbowee|Wangari Maathai|cu m|Leymah Gbowee|2011
+Which film shows the women's peace movement: "Pray the Devil Back to ..."?|Hell||Heaven|cu h|Pray the Devil Back to Hell|Liberia
+Which dance music mixes Liberian English and hip hop?|Hipco|Hip co;HipCo;Co|Afrobeats|cu m|Hipco|(hip hop|Liberian)
+Which wood mask makers live by Mount Nimba?|Dan|The Dan;Gio|Vai;Fang|cu h|Dan people|mask
+What are the settlers' descendants called: Americo-...?|Liberians|Liberian|Africans|cu m|Americo-Liberian people|(American|Liberian)
+Which secret society is for men?|Poro||Sande|cu h|Poro|(men|society)
+Which footballer won the 1995 Ballon d'Or and became president?|George Weah|Weah|Drogba|sp e|George Weah|1995
+Which Italian club did Weah score a coast-to-coast goal for?|Milan|AC Milan;A.C. Milan|Inter;Juventus|sp e|George Weah|Milan
+What are the footballers called: Lone ...?|Star|Stars|Wolf;Lions|sp e|Liberia national football team|Lone Star
+Which son of George plays for the United States?|Timothy Weah|Timothy;Tim Weah;Tim|Christopher Wreh|sp m|Timothy Weah|George Weah
+Which cousin of Weah scored for Arsenal in 1998?|Wreh|Christopher Wreh;Chris Wreh|Timothy Weah|sp h|Christopher Wreh|Arsenal
+Which water sport is Robertsport famous for?|Surfing|Surf|Diving;Rowing|sp m|Robertsport|[Ss]urf

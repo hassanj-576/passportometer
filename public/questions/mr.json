@@ -1,0 +1,877 @@
+[
+  {
+    "id": "mr-001",
+    "text": "Which country ruled Mauritania until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-002",
+    "text": "In which year did Mauritania become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1956",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-003",
+    "text": "Who was the first president?",
+    "answer": "Ould Daddah",
+    "accept": [
+      "Moktar Ould Daddah",
+      "Daddah",
+      "Mokhtar Ould Daddah"
+    ],
+    "reject": [
+      "Taya"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moktar_Ould_Daddah",
+    "checked": true
+  },
+  {
+    "id": "mr-004",
+    "text": "Which old empire had its capital at Koumbi Saleh?",
+    "answer": "Ghana",
+    "accept": [
+      "Ghana Empire",
+      "Wagadou",
+      "Wagadu"
+    ],
+    "reject": [
+      "Mali",
+      "Songhai"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Koumbi_Saleh",
+    "checked": true
+  },
+  {
+    "id": "mr-005",
+    "text": "Which Berber dynasty that ruled Morocco began here?",
+    "answer": "Almoravids",
+    "accept": [
+      "Almoravid",
+      "The Almoravids"
+    ],
+    "reject": [
+      "Almohads"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Almoravid_dynasty",
+    "checked": true
+  },
+  {
+    "id": "mr-006",
+    "text": "Which French ship was wrecked off the coast in 1816?",
+    "answer": "Medusa",
+    "accept": [
+      "Méduse",
+      "La Méduse",
+      "The Medusa",
+      "Meduse"
+    ],
+    "reject": [
+      "Titanic"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/French_frigate_M%C3%A9duse_(1810)",
+    "checked": true
+  },
+  {
+    "id": "mr-007",
+    "text": "What is the capital?",
+    "answer": "Nouakchott",
+    "accept": [],
+    "reject": [
+      "Nouadhibou",
+      "Atar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nouakchott",
+    "checked": true
+  },
+  {
+    "id": "mr-008",
+    "text": "Which giant \"eye\" of rings can be seen from space?",
+    "answer": "Richat",
+    "accept": [
+      "Richat Structure",
+      "Eye of the Sahara",
+      "Guelb er Richat"
+    ],
+    "reject": [
+      "Aoukar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Richat_Structure",
+    "checked": true
+  },
+  {
+    "id": "mr-009",
+    "text": "Which desert covers most of the land?",
+    "answer": "Sahara",
+    "accept": [
+      "The Sahara",
+      "Sahara Desert"
+    ],
+    "reject": [
+      "Kalahari",
+      "Gobi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-010",
+    "text": "Which old desert town has libraries of old books?",
+    "answer": "Chinguetti",
+    "accept": [],
+    "reject": [
+      "Kaédi",
+      "Rosso"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chinguetti",
+    "checked": true
+  },
+  {
+    "id": "mr-011",
+    "text": "Which second city had a bay full of shipwrecks?",
+    "answer": "Nouadhibou",
+    "accept": [],
+    "reject": [
+      "Nouakchott",
+      "Atar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nouadhibou",
+    "checked": true
+  },
+  {
+    "id": "mr-012",
+    "text": "Which coastal bird park is on UNESCO's list?",
+    "answer": "Banc d'Arguin",
+    "accept": [
+      "Banc d'Arguin National Park",
+      "Arguin",
+      "Banc dArguin"
+    ],
+    "reject": [
+      "Diawling",
+      "Djoudj"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banc_d'Arguin_National_Park",
+    "checked": true
+  },
+  {
+    "id": "mr-013",
+    "text": "Which river is the southern border?",
+    "answer": "Senegal",
+    "accept": [
+      "Senegal River",
+      "The Senegal"
+    ],
+    "reject": [
+      "Niger",
+      "Gambia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Senegal_River",
+    "checked": true
+  },
+  {
+    "id": "mr-014",
+    "text": "Which highest mountain is near Zouérat?",
+    "answer": "Kediet ej Jill",
+    "accept": [
+      "Kediet Ijill",
+      "Ijill",
+      "Kediet ej-Jill"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kediet_ej_Jill",
+    "checked": true
+  },
+  {
+    "id": "mr-015",
+    "text": "Which great lone rock is in the desert: Ben ...?",
+    "answer": "Amera",
+    "accept": [
+      "Aicha"
+    ],
+    "reject": [
+      "Nevis"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ben_Amera",
+    "checked": true
+  },
+  {
+    "id": "mr-016",
+    "text": "Which palm oasis gorge in the Adrar is a favourite?",
+    "answer": "Terjit",
+    "accept": [],
+    "reject": [
+      "Siwa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Terjit",
+    "checked": true
+  },
+  {
+    "id": "mr-017",
+    "text": "Which old caravan town is known for its painted walls?",
+    "answer": "Oualata",
+    "accept": [
+      "Walata"
+    ],
+    "reject": [
+      "Tichitt",
+      "Ouadane"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oualata",
+    "checked": true
+  },
+  {
+    "id": "mr-018",
+    "text": "Which plateau region has Atar and the old towns?",
+    "answer": "Adrar",
+    "accept": [
+      "Adrar Plateau"
+    ],
+    "reject": [
+      "Tibesti",
+      "Aïr"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Adrar_Plateau",
+    "checked": true
+  },
+  {
+    "id": "mr-019",
+    "text": "Which country is to the east?",
+    "answer": "Mali",
+    "accept": [],
+    "reject": [
+      "Niger",
+      "Libya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-020",
+    "text": "Which strong sweet tea comes in three rounds?",
+    "answer": "Mint tea",
+    "accept": [
+      "Tea",
+      "Green tea",
+      "Atay",
+      "Attaya"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-021",
+    "text": "Which rice and fish dish is the national one?",
+    "answer": "Thieboudienne",
+    "accept": [
+      "Thiéboudienne",
+      "Ceebu jen",
+      "Cheb",
+      "Thieb",
+      "Chebujin",
+      "Tiep",
+      "Marou we-llham"
+    ],
+    "reject": [
+      "Couscous"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thieboudienne",
+    "checked": true
+  },
+  {
+    "id": "mr-022",
+    "text": "Which animal's milk is drunk fresh and cold?",
+    "answer": "Camel",
+    "accept": [
+      "Camels",
+      "Camel's milk",
+      "Zrig"
+    ],
+    "reject": [
+      "Cow",
+      "Yak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-023",
+    "text": "Which tiny steamed grains are eaten with meat?",
+    "answer": "Couscous",
+    "accept": [
+      "Cous cous",
+      "Kuskus"
+    ],
+    "reject": [
+      "Rice",
+      "Quinoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-024",
+    "text": "Which sweetened milk and water drink is for guests?",
+    "answer": "Zrig",
+    "accept": [
+      "Zrig drink"
+    ],
+    "reject": [
+      "Lassi",
+      "Ayran"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-025",
+    "text": "Which dried meat is a desert food?",
+    "answer": "Tichtar",
+    "accept": [
+      "Tishtar",
+      "Kaddid",
+      "Jerky"
+    ],
+    "reject": [
+      "Biltong"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-026",
+    "text": "Which peanut stew is eaten in the south?",
+    "answer": "Mafé",
+    "accept": [
+      "Maafe",
+      "Mafe",
+      "Maffe"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peanut_stew",
+    "checked": true
+  },
+  {
+    "id": "mr-027",
+    "text": "Which chicken dish has onions and lemon?",
+    "answer": "Yassa",
+    "accept": [
+      "Yassa poulet",
+      "Poulet yassa"
+    ],
+    "reject": [
+      "Mafé"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-028",
+    "text": "Which eight-armed sea animal is a top export?",
+    "answer": "Octopus",
+    "accept": [
+      "Poulpe"
+    ],
+    "reject": [
+      "Crab",
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-029",
+    "text": "Which grey dried fish roe is a costly delicacy?",
+    "answer": "Bottarga",
+    "accept": [
+      "Poutargue",
+      "Botargo",
+      "Boutargue"
+    ],
+    "reject": [
+      "Caviar"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bottarga",
+    "checked": true
+  },
+  {
+    "id": "mr-030",
+    "text": "What roast meat is served to honour a guest?",
+    "answer": "Lamb",
+    "accept": [
+      "Mechoui",
+      "Méchoui",
+      "Sheep",
+      "Goat",
+      "Camel"
+    ],
+    "reject": [
+      "Pork",
+      "Chicken"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mr-031",
+    "text": "What currency is used?",
+    "answer": "Ouguiya",
+    "accept": [
+      "Mauritanian ouguiya",
+      "Ougiya"
+    ],
+    "reject": [
+      "Dirham",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_ouguiya",
+    "checked": true
+  },
+  {
+    "id": "mr-032",
+    "text": "How many khoums make one unit of money?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "100",
+      "10"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritanian_ouguiya",
+    "checked": true
+  },
+  {
+    "id": "mr-033",
+    "text": "What is the main colour of the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-034",
+    "text": "What colour stripes were added to the flag in 2017?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Black",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-035",
+    "text": "What is the official language?",
+    "answer": "Arabic",
+    "accept": [],
+    "reject": [
+      "French",
+      "Wolof"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-036",
+    "text": "Which Arabic dialect do most people speak?",
+    "answer": "Hassaniya",
+    "accept": [
+      "Hassani",
+      "Hassānīya",
+      "Hassaniyya"
+    ],
+    "reject": [
+      "Darija"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hassaniya_Arabic",
+    "checked": true
+  },
+  {
+    "id": "mr-037",
+    "text": "Which ore rides on a train up to 2.5 km long?",
+    "answer": "Iron",
+    "accept": [
+      "Iron ore"
+    ],
+    "reject": [
+      "Gold",
+      "Copper"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania_Railway",
+    "checked": true
+  },
+  {
+    "id": "mr-038",
+    "text": "What do locals do on top of the iron ore train?",
+    "answer": "Ride",
+    "accept": [
+      "Travel",
+      "Ride for free",
+      "Sit",
+      "Sleep",
+      "Hitchhike",
+      "Ride it"
+    ],
+    "reject": [
+      "Race"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritania_Railway",
+    "checked": true
+  },
+  {
+    "id": "mr-039",
+    "text": "Which month has Independence Day?",
+    "answer": "November",
+    "accept": [],
+    "reject": [
+      "June",
+      "August"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-040",
+    "text": "Which 2 shapes are on the flag: star and ...?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon"
+    ],
+    "reject": [
+      "Sun",
+      "Cross"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-041",
+    "text": "Which loose blue robe do men wear?",
+    "answer": "Daraa",
+    "accept": [
+      "Derraa",
+      "Boubou",
+      "Darra",
+      "Draa",
+      "Dra'a",
+      "Deraa"
+    ],
+    "reject": [
+      "Kilt",
+      "Thobe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-042",
+    "text": "Which long bright veil wrap do women wear?",
+    "answer": "Melhfa",
+    "accept": [
+      "Melahfa",
+      "Mlahfa",
+      "Malahfa",
+      "Mulafa"
+    ],
+    "reject": [
+      "Sari",
+      "Abaya"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melhfa",
+    "checked": true
+  },
+  {
+    "id": "mr-043",
+    "text": "Which harp do women griots play?",
+    "answer": "Ardin",
+    "accept": [],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ardin_(harp)",
+    "checked": true
+  },
+  {
+    "id": "mr-044",
+    "text": "Which four-stringed lute do men griots play?",
+    "answer": "Tidinit",
+    "accept": [
+      "Tidinite"
+    ],
+    "reject": [
+      "Oud",
+      "Banjo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-045",
+    "text": "Which singer and harp player was the great diva?",
+    "answer": "Dimi Mint Abba",
+    "accept": [
+      "Dimi",
+      "Mint Abba"
+    ],
+    "reject": [
+      "Umm Kulthum"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dimi_Mint_Abba",
+    "checked": true
+  },
+  {
+    "id": "mr-046",
+    "text": "Which political job did singer Malouma win in 2007?",
+    "answer": "Senator",
+    "accept": [
+      "Politician"
+    ],
+    "reject": [
+      "Mayor",
+      "Judge"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malouma",
+    "checked": true
+  },
+  {
+    "id": "mr-047",
+    "text": "Which film-maker made \"Timbuktu\" and \"Bamako\"?",
+    "answer": "Sissako",
+    "accept": [
+      "Abderrahmane Sissako"
+    ],
+    "reject": [
+      "Sembène"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abderrahmane_Sissako",
+    "checked": true
+  },
+  {
+    "id": "mr-048",
+    "text": "Which 2021 film has Jodie Foster and Tahar Rahim: \"The ...\"?",
+    "answer": "Mauritanian",
+    "accept": [],
+    "reject": [
+      "Moroccan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Mauritanian",
+    "checked": true
+  },
+  {
+    "id": "mr-049",
+    "text": "What do nomads live in: a khaima is a ...?",
+    "answer": "Tent",
+    "accept": [
+      "A tent"
+    ],
+    "reject": [
+      "Cave",
+      "Boat"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-050",
+    "text": "Which sand game is like draughts?",
+    "answer": "Srand",
+    "accept": [
+      "Dhamet",
+      "Zamma",
+      "Draughts",
+      "Dhamma"
+    ],
+    "reject": [
+      "Chess"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zamma",
+    "checked": true
+  },
+  {
+    "id": "mr-051",
+    "text": "What are the footballers called: Lions of ...?",
+    "answer": "Chinguetti",
+    "accept": [
+      "Chinguitti"
+    ],
+    "reject": [
+      "Atlas",
+      "Teranga"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritania_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mr-052",
+    "text": "Which former champions did the team beat at the 2023 Africa Cup?",
+    "answer": "Algeria",
+    "accept": [],
+    "reject": [
+      "Egypt",
+      "Morocco"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritania_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mr-053",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Mauritania",
+    "checked": true
+  },
+  {
+    "id": "mr-054",
+    "text": "Which rally's stages crossed the desert here until 2008?",
+    "answer": "Dakar",
+    "accept": [
+      "Dakar Rally",
+      "Paris-Dakar",
+      "Paris Dakar"
+    ],
+    "reject": [
+      "Safari"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dakar_Rally",
+    "checked": true
+  }
+]

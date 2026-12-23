@@ -1,0 +1,47 @@
+Which country ruled Guinea until 1958?|France||Britain;Portugal|hi e|French Guinea|French
+In which year did Guinea become independent?|1958||1960;1984|hi e|Guinea|1958
+Who said no to de Gaulle and became first president?|Sékou Touré|Sekou Toure;Ahmed Sékou Touré;Toure;Touré|Conté;Condé|hi m|Ahmed Sékou Touré|first
+Which leader fought the French until 1898?|Samori Touré|Samory Touré;Samori Toure;Samory Toure;Samori;Samory|Lat Dior|hi h|Samori Ture|1898
+What is the capital?|Conakry||Kankan;Labé|pl e|Conakry|capital
+Which great river begins in the Guinea Highlands?|Niger|Niger River;The Niger|Nile;Congo|pl e|Niger River|Guinea
+Which cool mountain region is full of waterfalls?|Fouta Djallon|Futa Jallon;Fouta Djalon;Fouta;Futa Djallon|Nimba|pl m|Fouta Djallon|(highland|mountain|river)
+Which UNESCO mountain is the highest point?|Mount Nimba|Nimba;Richard-Molard;Mont Nimba;Mount Richard-Molard|Loura|pl m|Mount Nimba Strict Nature Reserve|(World Heritage|Guinea)
+Which islands off the capital are for beach days?|Loos|Los;Îles de Los;Iles de Los;Los Islands;Loos Islands|Bijagós|pl h|Îles de Los|(island|Conakry)
+Which rocky "lady" is a cliff statue near Mali-ville?|Dame de Mali|Lady of Mali;La Dame de Mali||pl h|Mount Loura|(Lady|lady|Dame)
+Which second city lies on the Milo River?|Kankan||Kindia|pl m|Kankan|Milo
+Which small country lies to the south next to Liberia?|Sierra Leone||Togo;Ghana|pl e|Guinea|Sierra Leone
+Which forest region town is known for chimps cracking nuts?|Bossou|Bossou chimps;Nzérékoré|Labé|pl h|Bossou|(chimp)
+Which grain is eaten every day with sauce?|Rice||Wheat;Oats|fo e|Cuisine of Guinea|rice
+Which peanut sauce goes on rice?|Mafé|Maafe;Mafe;Peanut sauce;Groundnut|Yassa|fo m|Maafe|(peanut|Guinea)
+Which grain is called hungry rice and grows in the hills?|Fonio||Teff;Rye|fo m|Fonio|Guinea
+Which slippery pods make a sticky sauce?|Okra|Gombo|Beans;Leeks|fo m|Cuisine of Guinea|okra
+Which pounded cassava dough is eaten in the forest region?|Fufu|Foufou;Tô;To;Toh|Injera|fo m|Cuisine of Guinea|([Ff]ufu|[Ff]outou|cassava)
+Which tomato rice dish is a party meal?|Jollof|Jollof rice;Riz gras;Riz au gras|Paella|fo e|Cuisine of Guinea|([Jj]ollof|[Rr]iz)
+Which hot drink is grown at Ziama Macenta?|Coffee||Tea|fo h|Agriculture in Guinea|[Cc]offee
+Which red hibiscus juice is sold cold?|Bissap||Fanta;Attaya|fo e|Hibiscus tea|(Guinea|West Africa)
+Which starchy cooking banana is fried in slices?|Plantain|Plantains;Aloco;Loko|Papaya|fo e|Cuisine of Guinea|plantain
+Which spicy root is made into a sharp drink?|Ginger|Gingembre|Turmeric;Garlic|fo h|Cuisine of Guinea|ginger
+What currency is used?|Franc|Guinean franc;Guinea franc|CFA franc;Leone|ev e|Guinean franc|currency
+What are the flag's colours: red, yellow and ...?|Green||Blue;Black|ev e|Flag of Guinea|green
+Which reddish ore does it have the most of?|Bauxite|Aluminium ore;Aluminum ore|Iron;Copper|ev e|Economy of Guinea|bauxite
+What is the official language?|French|Français|English;Portuguese|ev e|Guinea|French
+Which most spoken home language belongs to the Fulani?|Pular|Fula;Fulani;Fulfulde;Pulaar;Fulah;Peul|Wolof;Hausa|ev m|Pular language|Guinea
+Which language do people near the coast speak?|Susu|Soussou;Sosso;Soso|Bambara|ev m|Susu language|Guinea
+Which bird holds the branch on the coat of arms?|Dove|A dove;Pigeon|Eagle;Parrot|ev m|Coat of arms of Guinea|dove
+Which month has Independence Day?|October||June;April|ev h|Public holidays in Guinea|October
+What are the three words of the motto: work, justice, ...?|Solidarity|Solidarité|Peace;Liberty|ev h|Coat of arms of Guinea|([Ss]olidarit)
+Which hand drum with a goatskin head is famous here?|Djembe|Djembé;Jembe|Bongo;Tabla|cu e|Djembe|(Guinea|goat)
+Which national dance troupe began in 1952: Les Ballets ...?|Africains||Russes|cu m|Les Ballets Africains|(danc|1952)
+Which dance band of the 1960s was "Bembeya ..."?|Jazz||Rock|cu m|Bembeya Jazz National|(band|Guinea)
+Which singer had a huge hit with "Yéké Yéké"?|Mory Kanté|Mory Kante;Kanté;Kante|Salif Keita|cu m|Mory Kanté|Yéké
+Which big shoulder mask of the Baga stands for fertility?|Nimba|D'mba;Dmba|Kankurang|cu h|Baga people|(Nimba|D'mba|mask)
+Which writer wrote "The African Child"?|Camara Laye|Laye;Camara|Senghor|cu m|Camara Laye|(African Child|Enfant noir|Dark Child)
+Which long-harp cousin with 21 strings is played?|Kora||Banjo;Lute|cu e|Kora (instrument)|Guinea
+Which balafon of 1205 is a sacred treasure: the ... balafon?|Sosso|Sosso Bala;Susu|Baga|cu h|Balafon|([Ss]osso)
+Which writer Tierno won the 2008 Renaudot prize?|Monénembo|Tierno Monénembo;Monenembo|Camara Laye|cu h|Tierno Monénembo|2008
+What are the footballers called: Syli National, or ...?|Elephants|The Elephants;Elephant|Lions;Leopards|sp e|Guinea national football team|(Elephant)
+Which midfielder Naby played for Liverpool?|Keïta|Naby Keïta;Naby Keita;Keita|Diawara|sp e|Naby Keïta|Liverpool
+Which striker Serhou broke scoring records at Stuttgart?|Guirassy|Serhou Guirassy|Bayo|sp m|Serhou Guirassy|Stuttgart
+Which club from the capital won three African Cups in the 1970s?|Hafia|Hafia FC;Hafia Conakry|Horoya|sp h|Hafia FC|(197|three)
+Which player was African Footballer of the Year in 1972?|Souleymane|Chérif Souleymane;Souleymane Cherif;Cherif Souleymane;Souleymane Chérif;Cherif||sp h|Cherif Souleymane|1972
+Which place did the team take at the 1976 Africa Cup?|Second|2nd;Runner-up;Runners-up|First;Third|sp h|Guinea national football team|1976

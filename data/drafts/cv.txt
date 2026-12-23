@@ -1,0 +1,50 @@
+Which country ruled Cape Verde until 1975?|Portugal||Spain;France|hi e|Cape Verde|Portug
+In which year did Cape Verde become independent?|1975||1960;1980|hi e|Cape Verde|1975
+Who was in the islands before the Portuguese came?|Nobody|No one;No-one;None;Noone;Nobody lived there|Berbers;Romans|hi m|Cape Verde|uninhabited
+Which first European town in the tropics is a UNESCO site?|Cidade Velha|Ribeira Grande;Cidade velha|Praia;Mindelo|hi m|Cidade Velha|(World Heritage|tropics)
+Who was the first president?|Pereira|Aristides Pereira|Cabral;Pires|hi h|Aristides Pereira|first
+What is the capital?|Praia||Mindelo;Espargos|pl e|Praia|capital
+Which island is the biggest, with the capital?|Santiago||Sal;Fogo|pl e|Santiago, Cape Verde|largest
+Which island's name means "Fire"?|Fogo||Brava;Maio|pl e|Fogo, Cape Verde|(fire|volcan)
+Which island's name means "Salt"?|Sal||Fogo;Maio|pl e|Sal, Cape Verde|salt
+Which island's name means "Good View"?|Boa Vista|Boavista|Santo Antão|pl m|Boa Vista, Cape Verde|(good view|beautiful|view)
+Which port city is the music capital?|Mindelo||Praia;Assomada|pl m|Mindelo|(port|music|cultur)
+Which island is the city of Mindelo on?|São Vicente|Sao Vicente;St Vincent|Santiago;Sal|pl m|São Vicente, Cape Verde|Mindelo
+Which green island is the best for hiking?|Santo Antão|Santo Antao;St Anthony|Sal;Boa Vista|pl h|Santo Antão, Cape Verde|(hik|mountain|green)
+Which village in the crater was hit by lava in 2014?|Caldeiras|Chã das Caldeiras;Cha das Caldeiras;Chã;Portela|Tarrafal|pl h|Chã das Caldeiras|2014
+How many islands are there?|10|Ten|5;15|pl m|Cape Verde|(ten|10)
+Which ocean is around the islands?|Atlantic|Atlantic Ocean|Indian;Pacific|pl e|Cape Verde|Atlantic
+Which small island is the greenest, called "Wild"?|Brava||Maio|pl h|Brava, Cape Verde|(small|green|wild)
+Which slow-cooked corn and bean stew is the national dish?|Cachupa|Catchupa;Katxupa|Feijoada|fo e|Cachupa|(corn|bean)
+What is cachupa called when fried for breakfast?|Refogada|Cachupa refogada;Cachupa guisada;Guisada;Frita||fo h|Cachupa|([Rr]efogad|[Gg]uisad|fried|breakfast)
+Which sugar cane spirit is the island drink?|Grogue|Grogu;Grog|Gin;Port|fo e|Grogue|(sugar|cane|rum)
+Which sweet drink mixes grogue with honey?|Pontche|Ponche;Ponxe;Punch;Pontxe|Caipirinha|fo m|Cape Verdean cuisine|([Pp]onche|[Pp]ontche|[Pp]unch)
+Which wine island grows grapes in black ash?|Fogo||Sal;Maio|fo m|Fogo, Cape Verde|(wine|vine)
+Which big fish is most eaten and canned?|Tuna|Atum|Cod;Salmon|fo e|Cape Verdean cuisine|tuna
+Which hard-shelled seafood is grilled?|Lobster|Lagosta|Oyster;Mussels|fo e|Cape Verdean cuisine|lobster
+Which steamed corn cake is eaten with honey or milk?|Cuscuz|Couscous;Kuskus|Polenta|fo h|Cape Verdean cuisine|([Cc]uscu|[Cc]ouscous)
+Which soft goat product goes with papaya jam?|Cheese|Goat cheese;Goat's cheese;Queijo|Yoghurt|fo m|Cape Verdean cuisine|cheese
+Which hot drink bean is grown on Fogo?|Coffee|Café|Cocoa|fo h|Fogo, Cape Verde|[Cc]offee
+What currency is used?|Escudo|Cape Verdean escudo;Escudos|Euro;Real|ev e|Cape Verdean escudo|currency
+How many stars are on the flag?|10|Ten|5;15|ev e|Flag of Cape Verde|(ten|10)
+What is the main colour of the flag?|Blue||Green;Red|ev e|Flag of Cape Verde|blue
+What is the official language?|Portuguese|Português|Spanish;French|ev e|Cape Verde|Portuguese
+Which language does everyone speak at home?|Creole|Kriolu;Cape Verdean Creole;Crioulo;Kriol|Portuguese;Wolof|ev e|Cape Verdean Creole|([Cc]reole)
+Which word means the islanders' warm welcome?|Morabeza||Saudade;Teranga|ev m|Morabeza|[Mm]orabeza
+Which month has Independence Day?|July||June;April|ev h|Public holidays in Cape Verde|July
+Which reptiles nest on Boa Vista's beaches?|Turtles|Sea turtles;Loggerhead turtles;Loggerheads;Turtle|Crocodiles;Lizards|ev m|Boa Vista, Cape Verde|turtle
+Where do more islanders live than at home: at home or ...?|Abroad|Overseas;Outside|Home|ev h|Cape Verde|(diaspora|abroad|emigra)
+Which barefoot diva sang "Sodade"?|Cesária Évora|Cesaria Evora;Évora;Evora|Mayra Andrade|cu e|Cesária Évora|([Bb]arefoot|Sodade)
+Which slow sad song style is on UNESCO's list?|Morna||Fado;Coladeira|cu e|Morna (music)|(UNESCO|slow|melanchol)
+Which music is the faster cousin of morna?|Coladeira|Coladera|Fado;Samba|cu m|Coladeira|(danc|music)
+Which accordion and iron-scraper music is from Santiago?|Funaná|Funana|Morna;Semba|cu m|Funaná|(accordion|Santiago)
+Which music do women beat out on folded cloth?|Batuque|Batuko;Batuku|Tabanka|cu h|Batuque (music)|(women|clap|drum)
+Which singer Mayra sang "Dimokransa"?|Mayra Andrade|Andrade|Lura|cu h|Mayra Andrade|(sing|Dimokransa)
+Which word is for deep longing in many songs?|Sodade|Saudade|Morabeza|cu m|Sodade|(Cape Verd|longing)
+What are the footballers called: Blue ...?|Sharks|Tubarões Azuis;Shark|Dolphins;Lions|sp e|Cape Verde national football team|(Blue Sharks|Tubar)
+What did the football team reach for the first time for 2026?|World Cup|The World Cup;FIFA World Cup|Olympics;Africa Cup|sp e|Cape Verde national football team|(2026)
+Praia-born winger Nani played for which country?|Portugal||Brazil;Spain|sp m|Nani (footballer)|(Praia|Portugal)
+Which boxer won the first Olympic medal, in Paris?|David de Pina|Daniel de Pina;De Pina;Pina||sp h|Cape Verde at the 2024 Summer Olympics|Pina
+Which wind and board sport is Sal famous for?|Kitesurfing|Windsurfing;Kite surfing;Kiteboarding;Surfing|Skiing;Rowing|sp m|Sal, Cape Verde|([Kk]ite|[Ww]indsurf|[Ss]urf)
+Which tall centre from the islands played at Real Madrid: Walter ...?|Tavares|Walter Tavares;Edy Tavares|Mendes|sp m|Walter Tavares|Real Madrid
+Which captain Ryan scored at two Africa Cups?|Ryan Mendes|Mendes|Tavares|sp h|Ryan Mendes|(captain|Cape Verd)

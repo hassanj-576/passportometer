@@ -1,0 +1,753 @@
+[
+  {
+    "id": "lr-001",
+    "text": "Who founded Liberia: freed people from which country?",
+    "answer": "United States",
+    "accept": [
+      "USA",
+      "America",
+      "US",
+      "The United States"
+    ],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-002",
+    "text": "In which year did Liberia declare independence?",
+    "answer": "1847",
+    "accept": [],
+    "reject": [
+      "1957",
+      "1960"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-003",
+    "text": "Who was the first president?",
+    "answer": "Joseph Roberts",
+    "accept": [
+      "Joseph Jenkins Roberts",
+      "Roberts",
+      "J. J. Roberts"
+    ],
+    "reject": [
+      "Tubman",
+      "Tolbert"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Jenkins_Roberts",
+    "checked": true
+  },
+  {
+    "id": "lr-004",
+    "text": "Which US society sent the first settlers: American ... Society?",
+    "answer": "Colonization",
+    "accept": [
+      "Colonisation"
+    ],
+    "reject": [
+      "Geographic"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/American_Colonization_Society",
+    "checked": true
+  },
+  {
+    "id": "lr-005",
+    "text": "Who was Africa's first elected woman president?",
+    "answer": "Ellen Sirleaf",
+    "accept": [
+      "Ellen Johnson Sirleaf",
+      "Sirleaf",
+      "Johnson Sirleaf"
+    ],
+    "reject": [
+      "Leymah Gbowee"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf",
+    "checked": true
+  },
+  {
+    "id": "lr-006",
+    "text": "Which president ruled from 1944 to 1971?",
+    "answer": "William Tubman",
+    "accept": [
+      "Tubman"
+    ],
+    "reject": [
+      "Tolbert",
+      "Doe"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/William_Tubman",
+    "checked": true
+  },
+  {
+    "id": "lr-007",
+    "text": "What is the capital?",
+    "answer": "Monrovia",
+    "accept": [],
+    "reject": [
+      "Buchanan",
+      "Ganta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monrovia",
+    "checked": true
+  },
+  {
+    "id": "lr-008",
+    "text": "Which US president is the capital named after?",
+    "answer": "James Monroe",
+    "accept": [
+      "Monroe"
+    ],
+    "reject": [
+      "Lincoln",
+      "Washington"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monrovia",
+    "checked": true
+  },
+  {
+    "id": "lr-009",
+    "text": "Which tyre company had a huge rubber farm at Harbel?",
+    "answer": "Firestone",
+    "accept": [],
+    "reject": [
+      "Michelin",
+      "Goodyear"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harbel",
+    "checked": true
+  },
+  {
+    "id": "lr-010",
+    "text": "Which rainforest park is the oldest?",
+    "answer": "Sapo",
+    "accept": [
+      "Sapo National Park"
+    ],
+    "reject": [
+      "Nimba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sapo_National_Park",
+    "checked": true
+  },
+  {
+    "id": "lr-011",
+    "text": "Which surf town is on Lake Piso?",
+    "answer": "Robertsport",
+    "accept": [],
+    "reject": [
+      "Buchanan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robertsport",
+    "checked": true
+  },
+  {
+    "id": "lr-012",
+    "text": "Which highest mountain is wholly inside the country?",
+    "answer": "Mount Wuteve",
+    "accept": [
+      "Wuteve",
+      "Wutivi",
+      "Wuteve Mountain"
+    ],
+    "reject": [
+      "Nimba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Wuteve",
+    "checked": true
+  },
+  {
+    "id": "lr-013",
+    "text": "Which abandoned hotel looks over the capital?",
+    "answer": "Ducor",
+    "accept": [
+      "Ducor Hotel",
+      "Ducor Palace"
+    ],
+    "reject": [
+      "Hilton"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ducor_Hotel",
+    "checked": true
+  },
+  {
+    "id": "lr-014",
+    "text": "Which southern port is named after another US president?",
+    "answer": "Buchanan",
+    "accept": [],
+    "reject": [
+      "Harper",
+      "Greenville"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buchanan%2C_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-015",
+    "text": "Which country lies to the east?",
+    "answer": "Ivory Coast",
+    "accept": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "reject": [
+      "Ghana",
+      "Mali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-016",
+    "text": "Which island in the capital is where the first settlers landed?",
+    "answer": "Providence",
+    "accept": [
+      "Providence Island"
+    ],
+    "reject": [
+      "Bunce"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Monrovia",
+    "checked": true
+  },
+  {
+    "id": "lr-017",
+    "text": "Which flat cassava dough is eaten with soup?",
+    "answer": "Dumboy",
+    "accept": [
+      "Fufu",
+      "GB",
+      "Geebee"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-018",
+    "text": "Which rice dish with shrimp, meat and tomato is for parties?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-019",
+    "text": "Which red oil and nut soup is loved?",
+    "answer": "Palm butter",
+    "accept": [
+      "Palm",
+      "Palm oil",
+      "Palm butter soup",
+      "Palm nut soup"
+    ],
+    "reject": [
+      "Peanut butter"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-020",
+    "text": "Which leaves are cooked with meat as a daily stew?",
+    "answer": "Cassava",
+    "accept": [
+      "Cassava leaf",
+      "Cassava leaves",
+      "Potato greens",
+      "Potato leaves"
+    ],
+    "reject": [
+      "Spinach",
+      "Kale"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-021",
+    "text": "Which grain is baked into a soft, sweet loaf?",
+    "answer": "Rice",
+    "accept": [
+      "Banana",
+      "Corn"
+    ],
+    "reject": [
+      "Rye",
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-022",
+    "text": "Which grain is the staple?",
+    "answer": "Rice",
+    "accept": [],
+    "reject": [
+      "Wheat",
+      "Barley"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-023",
+    "text": "Which hot spice goes in almost everything?",
+    "answer": "Pepper",
+    "accept": [
+      "Hot pepper",
+      "Habanero",
+      "Chilli",
+      "Chili",
+      "Scotch bonnet"
+    ],
+    "reject": [
+      "Cinnamon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lr-024",
+    "text": "Which sticky leaf is called palaver sauce here?",
+    "answer": "Jute",
+    "accept": [
+      "Jute leaves",
+      "Palava",
+      "Molokhia",
+      "Plato",
+      "Jute leaf"
+    ],
+    "reject": [
+      "Basil"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palaver_sauce",
+    "checked": true
+  },
+  {
+    "id": "lr-025",
+    "text": "What currency is used, besides the US dollar?",
+    "answer": "Liberian dollar",
+    "accept": [
+      "Dollar",
+      "LRD",
+      "Liberty dollar"
+    ],
+    "reject": [
+      "Leone",
+      "Cedi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberian_dollar",
+    "checked": true
+  },
+  {
+    "id": "lr-026",
+    "text": "How many stars are on the flag?",
+    "answer": "1",
+    "accept": [
+      "One",
+      "A single star"
+    ],
+    "reject": [
+      "50",
+      "13"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-027",
+    "text": "How many stripes are on the flag?",
+    "answer": "11",
+    "accept": [
+      "Eleven"
+    ],
+    "reject": [
+      "13",
+      "7"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-028",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "French",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-029",
+    "text": "What does the country's name stand for?",
+    "answer": "Liberty",
+    "accept": [
+      "Freedom",
+      "Free"
+    ],
+    "reject": [
+      "Peace",
+      "Unity"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-030",
+    "text": "Which tree's milky juice was the main export?",
+    "answer": "Rubber",
+    "accept": [
+      "Rubber tree",
+      "Latex"
+    ],
+    "reject": [
+      "Coconut",
+      "Maple"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-031",
+    "text": "Many foreign ships fly this flag: a flag of ...?",
+    "answer": "Convenience",
+    "accept": [],
+    "reject": [
+      "Friendship"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_convenience",
+    "checked": true
+  },
+  {
+    "id": "lr-032",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-033",
+    "text": "Which shy small hippo is found here?",
+    "answer": "Pygmy hippo",
+    "accept": [
+      "Pygmy hippopotamus",
+      "Pygmy",
+      "Pigmy hippo"
+    ],
+    "reject": [
+      "River hippo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pygmy_hippopotamus",
+    "checked": true
+  },
+  {
+    "id": "lr-034",
+    "text": "Which bird brings the scroll on the coat of arms?",
+    "answer": "Dove",
+    "accept": [
+      "A dove"
+    ],
+    "reject": [
+      "Eagle",
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Liberia",
+    "checked": true
+  },
+  {
+    "id": "lr-035",
+    "text": "Which script did Momolu Duwalu Bukele invent for his language?",
+    "answer": "Vai",
+    "accept": [
+      "Vai syllabary",
+      "Vai script"
+    ],
+    "reject": [
+      "N'Ko",
+      "Bassa"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vai_syllabary",
+    "checked": true
+  },
+  {
+    "id": "lr-036",
+    "text": "Which women's peace leader shared the 2011 Nobel?",
+    "answer": "Leymah Gbowee",
+    "accept": [
+      "Gbowee"
+    ],
+    "reject": [
+      "Wangari Maathai"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+    "checked": true
+  },
+  {
+    "id": "lr-037",
+    "text": "Which film shows the women's peace movement: \"Pray the Devil Back to ...\"?",
+    "answer": "Hell",
+    "accept": [],
+    "reject": [
+      "Heaven"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pray_the_Devil_Back_to_Hell",
+    "checked": true
+  },
+  {
+    "id": "lr-038",
+    "text": "Which dance music mixes Liberian English and hip hop?",
+    "answer": "Hipco",
+    "accept": [
+      "Hip co",
+      "HipCo",
+      "Co"
+    ],
+    "reject": [
+      "Afrobeats"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hipco",
+    "checked": true
+  },
+  {
+    "id": "lr-039",
+    "text": "Which wood mask makers live by Mount Nimba?",
+    "answer": "Dan",
+    "accept": [
+      "The Dan",
+      "Gio"
+    ],
+    "reject": [
+      "Vai",
+      "Fang"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dan_people",
+    "checked": true
+  },
+  {
+    "id": "lr-040",
+    "text": "What are the settlers' descendants called: Americo-...?",
+    "answer": "Liberians",
+    "accept": [
+      "Liberian"
+    ],
+    "reject": [
+      "Africans"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Americo-Liberian_people",
+    "checked": true
+  },
+  {
+    "id": "lr-041",
+    "text": "Which secret society is for men?",
+    "answer": "Poro",
+    "accept": [],
+    "reject": [
+      "Sande"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Poro",
+    "checked": true
+  },
+  {
+    "id": "lr-042",
+    "text": "Which footballer won the 1995 Ballon d'Or and became president?",
+    "answer": "George Weah",
+    "accept": [
+      "Weah"
+    ],
+    "reject": [
+      "Drogba"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/George_Weah",
+    "checked": true
+  },
+  {
+    "id": "lr-043",
+    "text": "Which Italian club did Weah score a coast-to-coast goal for?",
+    "answer": "Milan",
+    "accept": [
+      "AC Milan",
+      "A.C. Milan"
+    ],
+    "reject": [
+      "Inter",
+      "Juventus"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/George_Weah",
+    "checked": true
+  },
+  {
+    "id": "lr-044",
+    "text": "What are the footballers called: Lone ...?",
+    "answer": "Star",
+    "accept": [
+      "Stars"
+    ],
+    "reject": [
+      "Wolf",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Liberia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "lr-045",
+    "text": "Which son of George plays for the United States?",
+    "answer": "Timothy Weah",
+    "accept": [
+      "Timothy",
+      "Tim Weah",
+      "Tim"
+    ],
+    "reject": [
+      "Christopher Wreh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timothy_Weah",
+    "checked": true
+  },
+  {
+    "id": "lr-046",
+    "text": "Which cousin of Weah scored for Arsenal in 1998?",
+    "answer": "Wreh",
+    "accept": [
+      "Christopher Wreh",
+      "Chris Wreh"
+    ],
+    "reject": [
+      "Timothy Weah"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Wreh",
+    "checked": true
+  },
+  {
+    "id": "lr-047",
+    "text": "Which water sport is Robertsport famous for?",
+    "answer": "Surfing",
+    "accept": [
+      "Surf"
+    ],
+    "reject": [
+      "Diving",
+      "Rowing"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robertsport",
+    "checked": true
+  }
+]

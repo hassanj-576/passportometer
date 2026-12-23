@@ -1,0 +1,733 @@
+[
+  {
+    "id": "sl-001",
+    "text": "Which country ruled Sierra Leone until 1961?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-002",
+    "text": "In which year did Sierra Leone become independent?",
+    "answer": "1961",
+    "accept": [],
+    "reject": [
+      "1957",
+      "1970"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-003",
+    "text": "Freetown was founded in 1792 as a home for whom?",
+    "answer": "Freed slaves",
+    "accept": [
+      "Former slaves",
+      "Freed people",
+      "Slaves",
+      "Free slaves"
+    ],
+    "reject": [
+      "Soldiers",
+      "Sailors"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freetown",
+    "checked": true
+  },
+  {
+    "id": "sl-004",
+    "text": "Who was the first prime minister?",
+    "answer": "Milton Margai",
+    "accept": [
+      "Margai",
+      "Sir Milton Margai"
+    ],
+    "reject": [
+      "Siaka Stevens"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milton_Margai",
+    "checked": true
+  },
+  {
+    "id": "sl-005",
+    "text": "Which chief led the Hut Tax War of 1898?",
+    "answer": "Bai Bureh",
+    "accept": [],
+    "reject": [
+      "Sengbe Pieh"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bai_Bureh",
+    "checked": true
+  },
+  {
+    "id": "sl-006",
+    "text": "Which captive led the Amistad ship revolt?",
+    "answer": "Sengbe Pieh",
+    "accept": [
+      "Joseph Cinqué",
+      "Cinque",
+      "Cinqué",
+      "Sengbe",
+      "Joseph Cinque"
+    ],
+    "reject": [
+      "Bai Bureh"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Cinqu%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "sl-007",
+    "text": "In which year did the civil war end?",
+    "answer": "2002",
+    "accept": [],
+    "reject": [
+      "1995",
+      "2010"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone_Civil_War",
+    "checked": true
+  },
+  {
+    "id": "sl-008",
+    "text": "What is the capital?",
+    "answer": "Freetown",
+    "accept": [],
+    "reject": [
+      "Bo",
+      "Kenema"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Freetown",
+    "checked": true
+  },
+  {
+    "id": "sl-009",
+    "text": "Which second city has a very short name?",
+    "answer": "Bo",
+    "accept": [],
+    "reject": [
+      "Makeni",
+      "Kenema"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bo%2C_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-010",
+    "text": "What does the country's name mean: ... mountains?",
+    "answer": "Lion",
+    "accept": [
+      "Lions",
+      "Lioness"
+    ],
+    "reject": [
+      "Leopard",
+      "Elephant"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-011",
+    "text": "Which huge old tree fell in the capital in 2023?",
+    "answer": "Cotton Tree",
+    "accept": [
+      "Cotton",
+      "Kapok",
+      "The Cotton Tree",
+      "Silk cotton"
+    ],
+    "reject": [
+      "Baobab"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cotton_Tree_(Sierra_Leone)",
+    "checked": true
+  },
+  {
+    "id": "sl-012",
+    "text": "Which slave fort island is in the river estuary?",
+    "answer": "Bunce Island",
+    "accept": [
+      "Bunce"
+    ],
+    "reject": [
+      "Gorée"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bunce_Island",
+    "checked": true
+  },
+  {
+    "id": "sl-013",
+    "text": "Which highest mountain is in the north?",
+    "answer": "Mount Bintumani",
+    "accept": [
+      "Bintumani",
+      "Loma Mansa"
+    ],
+    "reject": [
+      "Nimba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bintumani",
+    "checked": true
+  },
+  {
+    "id": "sl-014",
+    "text": "Which island on the Moa River is a wildlife sanctuary?",
+    "answer": "Tiwai",
+    "accept": [
+      "Tiwai Island"
+    ],
+    "reject": [
+      "Banana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tiwai_Island",
+    "checked": true
+  },
+  {
+    "id": "sl-015",
+    "text": "Which long beach is the capital's favourite?",
+    "answer": "Lumley",
+    "accept": [
+      "Lumley Beach"
+    ],
+    "reject": [
+      "Copacabana"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freetown",
+    "checked": true
+  },
+  {
+    "id": "sl-016",
+    "text": "Which apes are cared for at Tacugama?",
+    "answer": "Chimpanzees",
+    "accept": [
+      "Chimpanzee",
+      "Chimps"
+    ],
+    "reject": [
+      "Gorillas",
+      "Bonobos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freetown",
+    "checked": true
+  },
+  {
+    "id": "sl-017",
+    "text": "Which fruit names a group of islands south of the capital?",
+    "answer": "Banana",
+    "accept": [
+      "Banana Islands",
+      "Bananas"
+    ],
+    "reject": [
+      "Mango",
+      "Coconut"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Banana_Islands",
+    "checked": true
+  },
+  {
+    "id": "sl-018",
+    "text": "Which country lies to the north and east?",
+    "answer": "Guinea",
+    "accept": [],
+    "reject": [
+      "Senegal",
+      "Ghana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-019",
+    "text": "Which grain must be in a meal or \"you haven't eaten\"?",
+    "answer": "Rice",
+    "accept": [],
+    "reject": [
+      "Wheat",
+      "Maize"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-020",
+    "text": "Which leaves make the most loved stew?",
+    "answer": "Cassava",
+    "accept": [
+      "Cassava leaves",
+      "Cassava leaf",
+      "Plasas",
+      "Potato leaves"
+    ],
+    "reject": [
+      "Spinach",
+      "Mint"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-021",
+    "text": "Which fermented cassava dough goes with soup?",
+    "answer": "Fufu",
+    "accept": [
+      "Foofoo",
+      "Foo foo"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-022",
+    "text": "Which nut stew is a Sunday dish?",
+    "answer": "Groundnut",
+    "accept": [
+      "Groundnut stew",
+      "Peanut",
+      "Groundnut soup"
+    ],
+    "reject": [
+      "Cashew",
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-023",
+    "text": "Which ginger drink is home-made?",
+    "answer": "Ginger beer",
+    "accept": [
+      "Ginger"
+    ],
+    "reject": [
+      "Root beer",
+      "Kvass"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-024",
+    "text": "Which palm drink comes \"from God to man\"?",
+    "answer": "Poyo",
+    "accept": [
+      "Palm wine"
+    ],
+    "reject": [
+      "Gin",
+      "Rum"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-025",
+    "text": "Which red fruit oil is used in nearly every stew?",
+    "answer": "Palm oil",
+    "accept": [
+      "Palm"
+    ],
+    "reject": [
+      "Olive oil",
+      "Argan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sl-026",
+    "text": "Which \"krain krain\" dish is made from which leaf?",
+    "answer": "Jute",
+    "accept": [
+      "Jute leaves",
+      "Jute mallow",
+      "Molokhia"
+    ],
+    "reject": [
+      "Basil"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Corchorus_olitorius",
+    "checked": true
+  },
+  {
+    "id": "sl-027",
+    "text": "What currency is used?",
+    "answer": "Leone",
+    "accept": [
+      "Leones",
+      "Sierra Leonean leone"
+    ],
+    "reject": [
+      "Cedi",
+      "Dalasi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leonean_leone",
+    "checked": true
+  },
+  {
+    "id": "sl-028",
+    "text": "What are the flag's colours: green, white and ...?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-029",
+    "text": "Which gems paid for the 1990s war?",
+    "answer": "Diamonds",
+    "accept": [
+      "Diamond",
+      "Blood diamonds"
+    ],
+    "reject": [
+      "Emeralds",
+      "Rubies"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blood_diamond",
+    "checked": true
+  },
+  {
+    "id": "sl-030",
+    "text": "Which creole does nearly everyone speak?",
+    "answer": "Krio",
+    "accept": [],
+    "reject": [
+      "Pidgin",
+      "Kriol"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Krio_language",
+    "checked": true
+  },
+  {
+    "id": "sl-031",
+    "text": "How many lions stand by the shield on the coat of arms?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-032",
+    "text": "Which month has Independence Day?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-033",
+    "text": "Which huge 1972 diamond is \"the ... of Sierra Leone\"?",
+    "answer": "Star",
+    "accept": [],
+    "reject": [
+      "Heart"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Star_of_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-034",
+    "text": "Which old college of 1827 was \"the Athens of West Africa\": ... Bay?",
+    "answer": "Fourah",
+    "accept": [
+      "Fourah Bay"
+    ],
+    "reject": [
+      "Lumley"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fourah_Bay_College",
+    "checked": true
+  },
+  {
+    "id": "sl-035",
+    "text": "Which film with DiCaprio is set here?",
+    "answer": "Blood Diamond",
+    "accept": [],
+    "reject": [
+      "Inception"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blood_Diamond",
+    "checked": true
+  },
+  {
+    "id": "sl-036",
+    "text": "Which actor Idris has a father from here?",
+    "answer": "Idris Elba",
+    "accept": [
+      "Elba"
+    ],
+    "reject": [
+      "Will Smith"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Idris_Elba",
+    "checked": true
+  },
+  {
+    "id": "sl-037",
+    "text": "Which child soldier wrote \"A Long Way Gone\"?",
+    "answer": "Ishmael Beah",
+    "accept": [
+      "Beah"
+    ],
+    "reject": [
+      "Aminatta Forna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ishmael_Beah",
+    "checked": true
+  },
+  {
+    "id": "sl-038",
+    "text": "Which women's society wears black helmet masks?",
+    "answer": "Sande",
+    "accept": [
+      "Bondo",
+      "Bundu"
+    ],
+    "reject": [
+      "Poro"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sande_society",
+    "checked": true
+  },
+  {
+    "id": "sl-039",
+    "text": "Which writer wrote \"The Memory of Love\"?",
+    "answer": "Aminatta Forna",
+    "accept": [
+      "Forna"
+    ],
+    "reject": [
+      "Beah"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aminatta_Forna",
+    "checked": true
+  },
+  {
+    "id": "sl-040",
+    "text": "Which old guitar style is named after a tree's drink?",
+    "answer": "Palm-wine",
+    "accept": [
+      "Palm wine",
+      "Palm-wine music",
+      "Maringa"
+    ],
+    "reject": [
+      "Highlife",
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palm-wine_music",
+    "checked": true
+  },
+  {
+    "id": "sl-041",
+    "text": "Which band formed in camps in Guinea: \"... All Stars\"?",
+    "answer": "Refugee",
+    "accept": [
+      "Sierra Leone's Refugee"
+    ],
+    "reject": [
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone's_Refugee_All_Stars",
+    "checked": true
+  },
+  {
+    "id": "sl-042",
+    "text": "What are the footballers called: Leone ...?",
+    "answer": "Stars",
+    "accept": [],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sl-043",
+    "text": "Which striker Mohamed played for Inter Milan?",
+    "answer": "Mohamed Kallon",
+    "accept": [
+      "Kallon",
+      "Kei Kamara"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Kallon",
+    "checked": true
+  },
+  {
+    "id": "sl-044",
+    "text": "Which MLS striker is among the league's top ever scorers?",
+    "answer": "Kei Kamara",
+    "accept": [
+      "Kamara"
+    ],
+    "reject": [
+      "Kallon"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kei_Kamara",
+    "checked": true
+  },
+  {
+    "id": "sl-045",
+    "text": "Which bat and ball sport do both men and women play?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "sl-046",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Tennis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Sierra_Leone",
+    "checked": true
+  },
+  {
+    "id": "sl-047",
+    "text": "Which champions did the team hold 0–0 at the 2021 Africa Cup?",
+    "answer": "Algeria",
+    "accept": [],
+    "reject": [
+      "Egypt",
+      "Senegal"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone_national_football_team",
+    "checked": true
+  }
+]

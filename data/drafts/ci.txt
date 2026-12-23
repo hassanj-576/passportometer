@@ -1,0 +1,50 @@
+Which country ruled Ivory Coast until 1960?|France||Britain;Portugal|hi e|Ivory Coast|(French|France)
+Who was president from 1960 to 1993?|Houphouët|Houphouët-Boigny;Houphouet-Boigny;Félix Houphouët-Boigny;Houphouet Boigny;Houphouet;Boigny|Gbagbo;Bédié|hi e|Félix Houphouët-Boigny|1993
+In which year did Ivory Coast become independent?|1960||1957;1970|hi e|Ivory Coast|1960
+Which queen led the Baoulé to a new land?|Abla Pokou|Pokou;Queen Pokou;Abla Poku;Aura Poku|Yennenga|hi h|Baoulé people|([Pp]okou|[Pp]oku)
+Which old coastal town was the first French capital?|Grand-Bassam|Grand Bassam;Bassam|San-Pédro|hi m|Grand-Bassam|capital
+What is the official capital?|Yamoussoukro||Abidjan;Bouaké|pl e|Yamoussoukro|capital
+What is the biggest city?|Abidjan||Yamoussoukro;Bouaké|pl e|Abidjan|largest
+Which kind of giant church in the capital copies St Peter's?|Basilica|Our Lady of Peace;Basilica of Our Lady of Peace;Notre-Dame de la Paix;The Basilica;Our Lady of Peace Basilica|Mosque;Cathedral|pl m|Basilica of Our Lady of Peace|(largest|church)
+Which UNESCO rainforest park has tool-using chimps?|Taï|Tai;Taï National Park;Tai National Park|Comoé|pl m|Taï National Park|(chimp|rainforest)
+Which north-eastern park is among West Africa's largest?|Comoé|Comoe;Comoé National Park|Taï|pl h|Comoé National Park|largest
+Which city in the west has mountains and vine bridges?|Man||Korhogo;Daloa|pl m|Man, Ivory Coast|(mountain|bridge)
+Which highest mountain is on the Guinea border?|Mount Nimba|Nimba;Mount Richard-Molard;Richard-Molard|Tonkoui|pl h|Mount Richard-Molard|highest
+Which business district of the main city is called "Little Manhattan"?|Plateau|Le Plateau|Cocody;Treichville|pl h|Le Plateau, Abidjan|Plateau
+Which lagoon does the main city lie on?|Ébrié|Ebrie;Ébrié Lagoon;Ebrié|Aby|pl h|Ébrié Lagoon|Abidjan
+Which country is to the east?|Ghana||Togo;Nigeria|pl e|Ivory Coast|Ghana
+Which grated cassava "couscous" is the favourite side?|Attiéké|Attieke;Acheke;Atiéké;Attiéke|Couscous;Garri|fo e|Attiéké|cassava
+Which fried plantain is a street classic?|Alloco|Aloco;Aloko;Alloko|Chips|fo e|Aloko|plantain
+Which chicken or guinea fowl is slow-cooked in a clay pot?|Kedjenou|Kédjénou|Yassa;Tagine|fo m|Kedjenou|(chicken|pot)
+Which pounded plantain and cassava ball is eaten with sauce?|Foutou|Fufu;Foufou;Futu|Injera|fo m|Ivorian cuisine|([Ff]outou|[Ff]ufu)
+Which bean is the country the world's top producer of?|Cocoa|Cacao;Cocoa beans|Coffee;Soy|fo e|Cocoa production in Ivory Coast|largest
+Which open-air restaurants are called "in the bush"?|Maquis|Maquis restaurant|Bistro;Brasserie|fo m|Ivorian cuisine|([Mm]aquis)
+Which nut does it grow the most of in the world, with a curved shape?|Cashew|Cashews;Cashew nut|Peanut;Almond|fo m|Economy of Ivory Coast|cashew
+Which palm nut sauce goes with pounded plantain?|Sauce graine|Graine;Palm nut;Palm nut soup|Pesto|fo h|Palm nut soup|([Gg]raine|Ivo|palm)
+Which palm wine spirit is strong and home-made?|Koutoukou|Akpeteshie;Koutouku;Gbêlê|Tequila|fo h|Ivorian cuisine|([Kk]outouku|[Kk]outoukou|[Kk]utuku|palm wine)
+Which hibiscus juice is drunk cold?|Bissap||Gnamakoudji|fo e|Hibiscus tea|(Ivory Coast|West Africa)
+Which spicy root makes the drink gnamakoudji?|Ginger|Gingembre|Turmeric|fo h|Ivorian cuisine|ginger
+What currency is used?|CFA franc|Franc;CFA;West African CFA franc|Cedi;Leone|ev e|West African CFA franc|(Ivory Coast|Côte d'Ivoire)
+What are the flag's colours: orange, white and ...?|Green||Red;Blue|ev e|Flag of Ivory Coast|green
+Which European flag is it often mixed up with?|Ireland|Irish|Italy;Hungary|ev e|Flag of Ivory Coast|(Ireland|Irish)
+Which animal's head is on the coat of arms?|Elephant||Lion;Leopard|ev e|Coat of arms of Ivory Coast|elephant
+What is the official language?|French|Français|English;Baoulé|ev e|Ivory Coast|French
+Which street mix of French and local words is spoken in the cities?|Nouchi||Camfranglais;Verlan|ev m|Nouchi|([Nn]ouchi)
+Which market language comes from the north?|Dioula|Dyula;Jula;Dyoula|Wolof;Hausa|ev h|Dyula language|(Ivory Coast|market|trade)
+Which month has Independence Day?|August||June;December|ev h|Public holidays in Ivory Coast|August
+What name does the state want used in all languages?|Côte d'Ivoire|Cote d'Ivoire;Cote dIvoire|Ivory Coast;Elfenbeinküste|ev m|Ivory Coast|Côte d'Ivoire
+Which dance music did Douk Saga start in Paris clubs?|Coupé-décalé|Coupe decale;Coupé décalé;Coupe-decale|Zouglou;Zouk|cu m|Coupé-décalé|(Douk Saga|Ivo)
+Which student music of the 1990s did Magic System sing?|Zouglou||Coupé-décalé;Mbalax|cu m|Zouglou|(student|Magic System)
+Which Magic System hit is "Premier ..."?|Gaou||Amour|cu e|Premier Gaou|(Gaou)
+Which reggae star sang "Brigadier Sabari"?|Alpha Blondy|Blondy|Tiken Jah Fakoly;Bob Marley|cu m|Alpha Blondy|(reggae|Brigadier)
+Which masked dance of the Guro is on UNESCO's list?|Zaouli||Goli;Gelede|cu h|Zaouli|(Guro|mask|danc)
+Which comic by Abouet is about girls in Yopougon?|Aya|Aya of Yop City;Aya de Yopougon|Asterix|cu h|Aya of Yop City|(Yopougon|Abouet)
+Which writer wrote "Allah Is Not Obliged"?|Kourouma|Ahmadou Kourouma|Dadié|cu h|Ahmadou Kourouma|(Allah|Ivorian)
+Which spinning masked dancers on stilts are from Man?|Dan|The Dan;Yacouba|Baoulé|cu h|Dan people|(mask|stilt)
+What are the footballers called?|Elephants|The Elephants;Les Éléphants;Elephant|Lions;Eagles|sp e|Ivory Coast national football team|(Elephants|Éléphants)
+Which striker won the 2012 Champions League final for Chelsea?|Drogba|Didier Drogba|Kalou;Touré|sp e|Didier Drogba|2012
+Which midfielder was four times African Footballer of the Year?|Yaya Touré|Yaya Toure;Touré;Yaya|Kolo Touré;Drogba|sp m|Yaya Touré|(African Footballer|four)
+Which cup did the team win at home in 2024?|Africa Cup|Africa Cup of Nations;AFCON;African Cup of Nations|World Cup|sp e|2023 Africa Cup of Nations|Ivory Coast
+Which striker scored the winner after beating cancer?|Haller|Sébastien Haller;Sebastien Haller|Adingra;Drogba|sp m|Sébastien Haller|(cancer|tumour)
+Which sprinter won world indoor 60 m gold in 2018?|Murielle Ahouré|Ahouré;Ahoure;Murielle Ahoure|Ta Lou|sp h|Murielle Ahouré|2018
+Which taekwondo fighter won the first Olympic gold in 2016?|Cheick Cissé|Cissé;Cisse;Cheick Sallah Cissé;Cheick Cisse||sp h|Cheick Sallah Cissé|2016

@@ -1,0 +1,807 @@
+[
+  {
+    "id": "ci-001",
+    "text": "Which country ruled Ivory Coast until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-002",
+    "text": "Who was president from 1960 to 1993?",
+    "answer": "Houphouët",
+    "accept": [
+      "Houphouët-Boigny",
+      "Houphouet-Boigny",
+      "Félix Houphouët-Boigny",
+      "Houphouet Boigny",
+      "Houphouet",
+      "Boigny"
+    ],
+    "reject": [
+      "Gbagbo",
+      "Bédié"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/F%C3%A9lix_Houphou%C3%ABt-Boigny",
+    "checked": true
+  },
+  {
+    "id": "ci-003",
+    "text": "In which year did Ivory Coast become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1957",
+      "1970"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-004",
+    "text": "Which queen led the Baoulé to a new land?",
+    "answer": "Abla Pokou",
+    "accept": [
+      "Pokou",
+      "Queen Pokou",
+      "Abla Poku",
+      "Aura Poku"
+    ],
+    "reject": [
+      "Yennenga"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baoul%C3%A9_people",
+    "checked": true
+  },
+  {
+    "id": "ci-005",
+    "text": "Which old coastal town was the first French capital?",
+    "answer": "Grand-Bassam",
+    "accept": [
+      "Grand Bassam",
+      "Bassam"
+    ],
+    "reject": [
+      "San-Pédro"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grand-Bassam",
+    "checked": true
+  },
+  {
+    "id": "ci-006",
+    "text": "What is the official capital?",
+    "answer": "Yamoussoukro",
+    "accept": [],
+    "reject": [
+      "Abidjan",
+      "Bouaké"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yamoussoukro",
+    "checked": true
+  },
+  {
+    "id": "ci-007",
+    "text": "What is the biggest city?",
+    "answer": "Abidjan",
+    "accept": [],
+    "reject": [
+      "Yamoussoukro",
+      "Bouaké"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abidjan",
+    "checked": true
+  },
+  {
+    "id": "ci-008",
+    "text": "Which kind of giant church in the capital copies St Peter's?",
+    "answer": "Basilica",
+    "accept": [
+      "Our Lady of Peace",
+      "Basilica of Our Lady of Peace",
+      "Notre-Dame de la Paix",
+      "The Basilica",
+      "Our Lady of Peace Basilica"
+    ],
+    "reject": [
+      "Mosque",
+      "Cathedral"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+    "checked": true
+  },
+  {
+    "id": "ci-009",
+    "text": "Which UNESCO rainforest park has tool-using chimps?",
+    "answer": "Taï",
+    "accept": [
+      "Tai",
+      "Taï National Park",
+      "Tai National Park"
+    ],
+    "reject": [
+      "Comoé"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ta%C3%AF_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ci-010",
+    "text": "Which north-eastern park is among West Africa's largest?",
+    "answer": "Comoé",
+    "accept": [
+      "Comoe",
+      "Comoé National Park"
+    ],
+    "reject": [
+      "Taï"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Como%C3%A9_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ci-011",
+    "text": "Which city in the west has mountains and vine bridges?",
+    "answer": "Man",
+    "accept": [],
+    "reject": [
+      "Korhogo",
+      "Daloa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Man%2C_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-012",
+    "text": "Which highest mountain is on the Guinea border?",
+    "answer": "Mount Nimba",
+    "accept": [
+      "Nimba",
+      "Mount Richard-Molard",
+      "Richard-Molard"
+    ],
+    "reject": [
+      "Tonkoui"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Richard-Molard",
+    "checked": true
+  },
+  {
+    "id": "ci-013",
+    "text": "Which business district of the main city is called \"Little Manhattan\"?",
+    "answer": "Plateau",
+    "accept": [
+      "Le Plateau"
+    ],
+    "reject": [
+      "Cocody",
+      "Treichville"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Le_Plateau%2C_Abidjan",
+    "checked": true
+  },
+  {
+    "id": "ci-014",
+    "text": "Which lagoon does the main city lie on?",
+    "answer": "Ébrié",
+    "accept": [
+      "Ebrie",
+      "Ébrié Lagoon",
+      "Ebrié"
+    ],
+    "reject": [
+      "Aby"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%89bri%C3%A9_Lagoon",
+    "checked": true
+  },
+  {
+    "id": "ci-015",
+    "text": "Which country is to the east?",
+    "answer": "Ghana",
+    "accept": [],
+    "reject": [
+      "Togo",
+      "Nigeria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-016",
+    "text": "Which grated cassava \"couscous\" is the favourite side?",
+    "answer": "Attiéké",
+    "accept": [
+      "Attieke",
+      "Acheke",
+      "Atiéké",
+      "Attiéke"
+    ],
+    "reject": [
+      "Couscous",
+      "Garri"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Acheke",
+    "checked": true
+  },
+  {
+    "id": "ci-017",
+    "text": "Which fried plantain is a street classic?",
+    "answer": "Alloco",
+    "accept": [
+      "Aloco",
+      "Aloko",
+      "Alloko"
+    ],
+    "reject": [
+      "Chips"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fried_plantain",
+    "checked": true
+  },
+  {
+    "id": "ci-018",
+    "text": "Which chicken or guinea fowl is slow-cooked in a clay pot?",
+    "answer": "Kedjenou",
+    "accept": [
+      "Kédjénou"
+    ],
+    "reject": [
+      "Yassa",
+      "Tagine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kedjenou",
+    "checked": true
+  },
+  {
+    "id": "ci-019",
+    "text": "Which pounded plantain and cassava ball is eaten with sauce?",
+    "answer": "Foutou",
+    "accept": [
+      "Fufu",
+      "Foufou",
+      "Futu"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ci-020",
+    "text": "Which bean is the country the world's top producer of?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao",
+      "Cocoa beans"
+    ],
+    "reject": [
+      "Coffee",
+      "Soy"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cocoa_production_in_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-021",
+    "text": "Which open-air restaurants are called \"in the bush\"?",
+    "answer": "Maquis",
+    "accept": [
+      "Maquis restaurant"
+    ],
+    "reject": [
+      "Bistro",
+      "Brasserie"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ci-022",
+    "text": "Which nut does it grow the most of in the world, with a curved shape?",
+    "answer": "Cashew",
+    "accept": [
+      "Cashews",
+      "Cashew nut"
+    ],
+    "reject": [
+      "Peanut",
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-023",
+    "text": "Which palm nut sauce goes with pounded plantain?",
+    "answer": "Sauce graine",
+    "accept": [
+      "Graine",
+      "Palm nut",
+      "Palm nut soup"
+    ],
+    "reject": [
+      "Pesto"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palm_nut_soup",
+    "checked": true
+  },
+  {
+    "id": "ci-024",
+    "text": "Which palm wine spirit is strong and home-made?",
+    "answer": "Koutoukou",
+    "accept": [
+      "Akpeteshie",
+      "Koutouku",
+      "Gbêlê"
+    ],
+    "reject": [
+      "Tequila"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ci-025",
+    "text": "Which hibiscus juice is drunk cold?",
+    "answer": "Bissap",
+    "accept": [],
+    "reject": [
+      "Gnamakoudji"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "ci-026",
+    "text": "Which spicy root makes the drink gnamakoudji?",
+    "answer": "Ginger",
+    "accept": [
+      "Gingembre"
+    ],
+    "reject": [
+      "Turmeric"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ci-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Cedi",
+      "Leone"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "ci-028",
+    "text": "What are the flag's colours: orange, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-029",
+    "text": "Which European flag is it often mixed up with?",
+    "answer": "Ireland",
+    "accept": [
+      "Irish"
+    ],
+    "reject": [
+      "Italy",
+      "Hungary"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-030",
+    "text": "Which animal's head is on the coat of arms?",
+    "answer": "Elephant",
+    "accept": [],
+    "reject": [
+      "Lion",
+      "Leopard"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-031",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Baoulé"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-032",
+    "text": "Which street mix of French and local words is spoken in the cities?",
+    "answer": "Nouchi",
+    "accept": [],
+    "reject": [
+      "Camfranglais",
+      "Verlan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nouchi",
+    "checked": true
+  },
+  {
+    "id": "ci-033",
+    "text": "Which market language comes from the north?",
+    "answer": "Dioula",
+    "accept": [
+      "Dyula",
+      "Jula",
+      "Dyoula"
+    ],
+    "reject": [
+      "Wolof",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dyula_language",
+    "checked": true
+  },
+  {
+    "id": "ci-034",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "December"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-035",
+    "text": "What name does the state want used in all languages?",
+    "answer": "Côte d'Ivoire",
+    "accept": [
+      "Cote d'Ivoire",
+      "Cote dIvoire"
+    ],
+    "reject": [
+      "Ivory Coast",
+      "Elfenbeinküste"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+    "checked": true
+  },
+  {
+    "id": "ci-036",
+    "text": "Which dance music did Douk Saga start in Paris clubs?",
+    "answer": "Coupé-décalé",
+    "accept": [
+      "Coupe decale",
+      "Coupé décalé",
+      "Coupe-decale"
+    ],
+    "reject": [
+      "Zouglou",
+      "Zouk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ci-037",
+    "text": "Which student music of the 1990s did Magic System sing?",
+    "answer": "Zouglou",
+    "accept": [],
+    "reject": [
+      "Coupé-décalé",
+      "Mbalax"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zouglou",
+    "checked": true
+  },
+  {
+    "id": "ci-038",
+    "text": "Which Magic System hit is \"Premier ...\"?",
+    "answer": "Gaou",
+    "accept": [],
+    "reject": [
+      "Amour"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Magic_System",
+    "checked": true
+  },
+  {
+    "id": "ci-039",
+    "text": "Which reggae star sang \"Brigadier Sabari\"?",
+    "answer": "Alpha Blondy",
+    "accept": [
+      "Blondy"
+    ],
+    "reject": [
+      "Tiken Jah Fakoly",
+      "Bob Marley"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alpha_Blondy",
+    "checked": true
+  },
+  {
+    "id": "ci-040",
+    "text": "Which masked dance of the Guro is on UNESCO's list?",
+    "answer": "Zaouli",
+    "accept": [],
+    "reject": [
+      "Goli",
+      "Gelede"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zaouli",
+    "checked": true
+  },
+  {
+    "id": "ci-041",
+    "text": "Which comic by Abouet is about girls in Yopougon?",
+    "answer": "Aya",
+    "accept": [
+      "Aya of Yop City",
+      "Aya de Yopougon"
+    ],
+    "reject": [
+      "Asterix"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aya_of_Yop_City",
+    "checked": true
+  },
+  {
+    "id": "ci-042",
+    "text": "Which writer wrote \"Allah Is Not Obliged\"?",
+    "answer": "Kourouma",
+    "accept": [
+      "Ahmadou Kourouma"
+    ],
+    "reject": [
+      "Dadié"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmadou_Kourouma",
+    "checked": true
+  },
+  {
+    "id": "ci-043",
+    "text": "Which spinning masked dancers on stilts are from Man?",
+    "answer": "Dan",
+    "accept": [
+      "The Dan",
+      "Yacouba"
+    ],
+    "reject": [
+      "Baoulé"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dan_people",
+    "checked": true
+  },
+  {
+    "id": "ci-044",
+    "text": "What are the footballers called?",
+    "answer": "Elephants",
+    "accept": [
+      "The Elephants",
+      "Les Éléphants",
+      "Elephant"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ci-045",
+    "text": "Which striker won the 2012 Champions League final for Chelsea?",
+    "answer": "Drogba",
+    "accept": [
+      "Didier Drogba"
+    ],
+    "reject": [
+      "Kalou",
+      "Touré"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba",
+    "checked": true
+  },
+  {
+    "id": "ci-046",
+    "text": "Which midfielder was four times African Footballer of the Year?",
+    "answer": "Yaya Touré",
+    "accept": [
+      "Yaya Toure",
+      "Touré",
+      "Yaya"
+    ],
+    "reject": [
+      "Kolo Touré",
+      "Drogba"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yaya_Tour%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "ci-047",
+    "text": "Which cup did the team win at home in 2024?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "AFCON",
+      "African Cup of Nations"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations",
+    "checked": true
+  },
+  {
+    "id": "ci-048",
+    "text": "Which striker scored the winner after beating cancer?",
+    "answer": "Haller",
+    "accept": [
+      "Sébastien Haller",
+      "Sebastien Haller"
+    ],
+    "reject": [
+      "Adingra",
+      "Drogba"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Haller",
+    "checked": true
+  },
+  {
+    "id": "ci-049",
+    "text": "Which sprinter won world indoor 60 m gold in 2018?",
+    "answer": "Murielle Ahouré",
+    "accept": [
+      "Ahouré",
+      "Ahoure",
+      "Murielle Ahoure"
+    ],
+    "reject": [
+      "Ta Lou"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Murielle_Ahour%C3%A9-Demps",
+    "checked": true
+  },
+  {
+    "id": "ci-050",
+    "text": "Which taekwondo fighter won the first Olympic gold in 2016?",
+    "answer": "Cheick Cissé",
+    "accept": [
+      "Cissé",
+      "Cisse",
+      "Cheick Sallah Cissé",
+      "Cheick Cisse"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cheick_Sallah_Ciss%C3%A9",
+    "checked": true
+  }
+]

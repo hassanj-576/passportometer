@@ -1,0 +1,47 @@
+Which country ruled Sierra Leone until 1961?|Britain|UK;United Kingdom;Great Britain;England|France;Portugal|hi e|Sierra Leone|Brit
+In which year did Sierra Leone become independent?|1961||1957;1970|hi e|Sierra Leone|1961
+Freetown was founded in 1792 as a home for whom?|Freed slaves|Former slaves;Freed people;Slaves;Free slaves|Soldiers;Sailors|hi m|Freetown|(slave|Black Loyalist)
+Who was the first prime minister?|Milton Margai|Margai;Sir Milton Margai|Siaka Stevens|hi m|Milton Margai|first
+Which chief led the Hut Tax War of 1898?|Bai Bureh||Sengbe Pieh|hi m|Bai Bureh|1898
+Which captive led the Amistad ship revolt?|Sengbe Pieh|Joseph Cinqué;Cinque;Cinqué;Sengbe;Joseph Cinque|Bai Bureh|hi h|Joseph Cinqué|Amistad
+In which year did the civil war end?|2002||1995;2010|hi h|Sierra Leone Civil War|2002
+What is the capital?|Freetown||Bo;Kenema|pl e|Freetown|capital
+Which second city has a very short name?|Bo||Makeni;Kenema|pl e|Bo, Sierra Leone|(city|second)
+What does the country's name mean: ... mountains?|Lion|Lions;Lioness|Leopard;Elephant|pl e|Sierra Leone|[Ll]ion
+Which huge old tree fell in the capital in 2023?|Cotton Tree|Cotton;Kapok;The Cotton Tree;Silk cotton|Baobab|pl m|Cotton Tree (Sierra Leone)|2023
+Which slave fort island is in the river estuary?|Bunce Island|Bunce|Gorée|pl m|Bunce Island|slave
+Which highest mountain is in the north?|Mount Bintumani|Bintumani;Loma Mansa|Nimba|pl h|Mount Bintumani|highest
+Which island on the Moa River is a wildlife sanctuary?|Tiwai|Tiwai Island|Banana|pl h|Tiwai Island|(wildlife|Moa)
+Which long beach is the capital's favourite?|Lumley|Lumley Beach|Copacabana|pl m|Freetown|Lumley
+Which apes are cared for at Tacugama?|Chimpanzees|Chimpanzee;Chimps|Gorillas;Bonobos|pl m|Freetown|(Tacugama|[Cc]himp)
+Which fruit names a group of islands south of the capital?|Banana|Banana Islands;Bananas|Mango;Coconut|pl h|Banana Islands|(island|Freetown)
+Which country lies to the north and east?|Guinea||Senegal;Ghana|pl e|Sierra Leone|Guinea
+Which grain must be in a meal or "you haven't eaten"?|Rice||Wheat;Maize|fo e|Sierra Leonean cuisine|rice
+Which leaves make the most loved stew?|Cassava|Cassava leaves;Cassava leaf;Plasas;Potato leaves|Spinach;Mint|fo e|Sierra Leonean cuisine|cassava
+Which fermented cassava dough goes with soup?|Fufu|Foofoo;Foo foo|Injera|fo e|Sierra Leonean cuisine|([Ff]ufu|[Ff]oo)
+Which nut stew is a Sunday dish?|Groundnut|Groundnut stew;Peanut;Groundnut soup|Cashew;Almond|fo m|Sierra Leonean cuisine|([Gg]roundnut|peanut)
+Which ginger drink is home-made?|Ginger beer|Ginger|Root beer;Kvass|fo m|Sierra Leonean cuisine|ginger
+Which palm drink comes "from God to man"?|Poyo|Palm wine|Gin;Rum|fo m|Sierra Leonean cuisine|([Pp]oyo|palm wine)
+Which red fruit oil is used in nearly every stew?|Palm oil|Palm|Olive oil;Argan|fo e|Sierra Leonean cuisine|palm oil
+Which "krain krain" dish is made from which leaf?|Jute|Jute leaves;Jute mallow;Molokhia|Basil|fo h|Corchorus olitorius|(Sierra Leone|krain|jute)
+What currency is used?|Leone|Leones;Sierra Leonean leone|Cedi;Dalasi|ev e|Sierra Leonean leone|currency
+What are the flag's colours: green, white and ...?|Blue||Red;Yellow|ev e|Flag of Sierra Leone|blue
+Which gems paid for the 1990s war?|Diamonds|Diamond;Blood diamonds|Emeralds;Rubies|ev e|Blood diamond|Sierra Leone
+Which creole does nearly everyone speak?|Krio||Pidgin;Kriol|ev e|Krio language|Sierra Leone
+How many lions stand by the shield on the coat of arms?|2|Two|1;4|ev m|Coat of arms of Sierra Leone|(two|lion)
+Which month has Independence Day?|April||June;October|ev m|Public holidays in Sierra Leone|April
+Which huge 1972 diamond is "the ... of Sierra Leone"?|Star||Heart|ev h|Star of Sierra Leone|1972
+Which old college of 1827 was "the Athens of West Africa": ... Bay?|Fourah|Fourah Bay|Lumley|ev h|Fourah Bay College|(1827|Athens)
+Which film with DiCaprio is set here?|Blood Diamond||Inception|cu e|Blood Diamond|(Sierra Leone|DiCaprio)
+Which actor Idris has a father from here?|Idris Elba|Elba|Will Smith|cu e|Idris Elba|Sierra Leone
+Which child soldier wrote "A Long Way Gone"?|Ishmael Beah|Beah|Aminatta Forna|cu m|Ishmael Beah|A Long Way Gone
+Which women's society wears black helmet masks?|Sande|Bondo;Bundu|Poro|cu h|Sande society|mask
+Which writer wrote "The Memory of Love"?|Aminatta Forna|Forna|Beah|cu h|Aminatta Forna|Memory of Love
+Which old guitar style is named after a tree's drink?|Palm-wine|Palm wine;Palm-wine music;Maringa|Highlife;Reggae|cu h|Palm-wine music|(Sierra Leone|guitar)
+Which band formed in camps in Guinea: "... All Stars"?|Refugee|Sierra Leone's Refugee|Reggae|cu m|Sierra Leone's Refugee All Stars|(refugee|Refugee)
+What are the footballers called: Leone ...?|Stars||Lions;Eagles|sp e|Sierra Leone national football team|Leone Stars
+Which striker Mohamed played for Inter Milan?|Mohamed Kallon|Kallon;Kei Kamara||sp h|Mohamed Kallon|Inter
+Which MLS striker is among the league's top ever scorers?|Kei Kamara|Kamara|Kallon|sp m|Kei Kamara|(MLS|Major League Soccer)
+Which bat and ball sport do both men and women play?|Cricket||Baseball|sp m|Sierra Leone national cricket team|[Cc]ricket
+Which sport is the most popular?|Football|Soccer|Rugby;Tennis|sp e|Football in Sierra Leone|[Ff]ootball
+Which champions did the team hold 0–0 at the 2021 Africa Cup?|Algeria||Egypt;Senegal|sp h|Sierra Leone national football team|Algeria

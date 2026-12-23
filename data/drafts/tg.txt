@@ -1,0 +1,49 @@
+Which country made Togo a colony in 1884?|Germany||France;Portugal|hi e|Togoland|German
+Which country ruled Togo until 1960?|France||Belgium;Spain|hi e|French Togoland|French
+In which year did Togo become independent?|1960||1957;1975|hi e|Togo|1960
+Who was the first president, shot in 1963?|Olympio|Sylvanus Olympio|Eyadéma|hi m|Sylvanus Olympio|1963
+Who ruled for 38 years until 2005?|Eyadéma|Eyadema;Gnassingbé Eyadéma;Gnassingbe Eyadema|Olympio|hi m|Gnassingbé Eyadéma|2005
+Which chief signed the 1884 treaty with Nachtigal?|Mlapa|Mlapa III;King Mlapa|Glele|hi h|Togoville|Mlapa
+What is the capital?|Lomé|Lome|Kara;Sokodé|pl e|Lomé|capital
+Which country is to the west?|Ghana||Benin;Nigeria|pl e|Togo|Ghana
+Which country is to the east?|Benin||Ghana;Niger|pl e|Togo|Benin
+Which gulf is the short coast on?|Guinea|Gulf of Guinea|Aden|pl e|Togo|Gulf of Guinea
+Which mud tower houses are on UNESCO's list?|Koutammakou|Batammariba;Takienta;Tata;Tamberma|Djenné|pl m|Koutammakou|(tower|mud|house)
+Which highest mountain is near Kpalimé?|Mont Agou|Agou;Mount Agou|Nimba|pl m|Mount Agou|highest
+Which hilly town is known for butterflies and coffee?|Kpalimé|Kpalime|Atakpamé;Kara|pl m|Kpalimé|(coffee|cocoa|mountain)
+Which lake is behind the coast, with a namesake town?|Lake Togo|Togo|Volta;Chad|pl m|Lake Togo|(lagoon|lake)
+Which northern park has elephants and hides?|Fazao|Fazao-Malfakassa;Fazao Malfakassa;Malfakassa;Kéran;Keran|Pendjari|pl h|Fazao-Malfakassa National Park|(park|elephant)
+Which second city is in the centre?|Sokodé|Sokode|Kara;Dapaong|pl h|Sokodé|second
+Which river forms part of the border with Benin?|Mono|Mono River|Volta;Oti|pl h|Mono River|Benin
+Which stiff maize dough is the staple?|Akoumé|Akume;Akoume;Pâte;Pate;Akple;Ewokoumé|Injera|fo e|Togolese cuisine|([Aa]k[ou]+m|maize|[Pp]âte)
+Which pounded yam is eaten with sauce?|Fufu|Foufou;Fou fou|Couscous|fo e|Togolese cuisine|([Ff]ufu|[Ff]outou|yam)
+Which jute leaf sauce is sticky and green?|Ademe|Adémè;Adémé;Ademè;Gboma|Pesto|fo h|Mulukhiyah|([Aa]d[eé]m|jute|gboma)
+Which fermented corn dough comes in balls?|Kenkey|Kom;Dokounou;Akassa|Polenta|fo m|Kenkey|(Togo|ferment)
+Which white cheese is fried in the north?|Wagasi|Wagashi;Waragashi;Wagassi|Halloumi|fo h|Wagasi|(cheese|Togo)
+Which starchy white tuber has its own festival?|Yam|Yams|Potato;Turnip|fo e|Togolese cuisine|([Yy]am)
+Which beans and rice dish is breakfast food?|Waakye|Watche;Ayimolou;Watché|Jollof|fo m|Waakye|(rice|beans)
+Which spicy tomato rice is for parties?|Jollof|Jollof rice;Riz gras|Paella|fo e|Jollof rice|Togo
+Which bean-cake snack is fried in palm oil?|Gaou|Akara;Accra;Koose;Gawou|Falafel|fo m|Akara|(bean|Togo)
+What currency is used?|CFA franc|Franc;CFA;West African CFA franc|Cedi;Naira|ev e|West African CFA franc|Togo
+What shape is on the flag's red corner?|Star|White star;A star|Crescent;Sun|ev e|Flag of Togo|star
+What are the flag's stripes: green and ...?|Yellow|Gold|Blue;Black|ev e|Flag of Togo|yellow
+What rock is mined for fertiliser?|Phosphate|Phosphates|Salt;Chalk|ev m|Economy of Togo|phosphate
+What is the official language?|French|Français|German;English|ev e|Togo|French
+Which language is the main one in the south?|Ewe|Éwé|Twi;Hausa|ev e|Ewe language|Togo
+Which northern language is official for schools?|Kabiyé|Kabiye;Kabye|Ewe|ev h|Kabiye language|Togo
+Which animals hold the coat of arms?|Lions|Lion;Red lions|Elephants;Eagles|ev m|Coat of arms of Togo|lion
+Which month has Independence Day?|April||June;August|ev h|Public holidays in Togo|April
+Which vehicles are the zemidjan taxis?|Motorbikes|Motorbike;Motorcycle;Motorcycles;Moped|Camels;Bicycles|ev m|Motorcycle taxi|(Togo|[Zz][ée]mi)
+Which kind of market is Lomé's Akodessawa?|Fetish|Voodoo;Vodun|Fish|cu e|Akodessawa Fetish Market|([Ff]etish)
+Which religion with many spirits began here and next door?|Voodoo|Vodun;Vodou;Voudou|Shinto;Bwiti|cu e|West African Vodún|Togo
+Which Kabyé boys' wrestling festival is in July?|Evala||Epe Ekpe|cu m|Evala|([Ee]vala|wrestl)
+Which singer was "the African Édith Piaf"?|Bella Bellow|Bellow|Miriam Makeba|cu h|Bella Bellow|(sing|Togo)
+Which writer wrote "An African in Greenland"?|Kpomassie|Tété-Michel Kpomassie;Tete-Michel Kpomassie||cu h|Tété-Michel Kpomassie|Greenland
+Which wax cloth traders of the capital were called "Nana ..."?|Benz||Ford|cu m|Nana Benz|(cloth|textile|Lomé)
+Which striker was the 2008 African Footballer of the Year?|Adebayor|Emmanuel Adebayor|Drogba;Eto'o|sp e|Emmanuel Adebayor|2008
+In which year did Togo play at the football World Cup?|2006||2010;2002|sp m|Togo national football team|2006
+What are the footballers called: Les Éperviers, or ...?|Sparrowhawks|Sparrow Hawks;The Sparrowhawks;Hawks;Éperviers|Eagles;Lions|sp m|Togo national football team|([Ss]parrow ?[Hh]awk)
+Which kayaker won the first Olympic medal, in 2008?|Boukpeti|Benjamin Boukpeti||sp m|Benjamin Boukpeti|2008
+What colour was the first Olympic medal, in 2008?|Bronze||Gold;Silver|sp h|Benjamin Boukpeti|bronze
+Which snow sport did Mathilde-Amivi Petitjean do in 2014?|Skiing|Cross-country skiing;Cross country skiing;Ski|Skating;Curling|sp h|Mathilde-Amivi Petitjean|[Ss]ki
+Which sport is the most popular?|Football|Soccer|Rugby;Cricket|sp e|Football in Togo|[Ff]ootball

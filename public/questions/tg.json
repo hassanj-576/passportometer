@@ -1,0 +1,787 @@
+[
+  {
+    "id": "tg-001",
+    "text": "Which country made Togo a colony in 1884?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togoland",
+    "checked": true
+  },
+  {
+    "id": "tg-002",
+    "text": "Which country ruled Togo until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Belgium",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Togoland",
+    "checked": true
+  },
+  {
+    "id": "tg-003",
+    "text": "In which year did Togo become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1957",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-004",
+    "text": "Who was the first president, shot in 1963?",
+    "answer": "Olympio",
+    "accept": [
+      "Sylvanus Olympio"
+    ],
+    "reject": [
+      "Eyadéma"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sylvanus_Olympio",
+    "checked": true
+  },
+  {
+    "id": "tg-005",
+    "text": "Who ruled for 38 years until 2005?",
+    "answer": "Eyadéma",
+    "accept": [
+      "Eyadema",
+      "Gnassingbé Eyadéma",
+      "Gnassingbe Eyadema"
+    ],
+    "reject": [
+      "Olympio"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gnassingb%C3%A9_Eyad%C3%A9ma",
+    "checked": true
+  },
+  {
+    "id": "tg-006",
+    "text": "Which chief signed the 1884 treaty with Nachtigal?",
+    "answer": "Mlapa",
+    "accept": [
+      "Mlapa III",
+      "King Mlapa"
+    ],
+    "reject": [
+      "Glele"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Togoville",
+    "checked": true
+  },
+  {
+    "id": "tg-007",
+    "text": "What is the capital?",
+    "answer": "Lomé",
+    "accept": [
+      "Lome"
+    ],
+    "reject": [
+      "Kara",
+      "Sokodé"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "tg-008",
+    "text": "Which country is to the west?",
+    "answer": "Ghana",
+    "accept": [],
+    "reject": [
+      "Benin",
+      "Nigeria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-009",
+    "text": "Which country is to the east?",
+    "answer": "Benin",
+    "accept": [],
+    "reject": [
+      "Ghana",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-010",
+    "text": "Which gulf is the short coast on?",
+    "answer": "Guinea",
+    "accept": [
+      "Gulf of Guinea"
+    ],
+    "reject": [
+      "Aden"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-011",
+    "text": "Which mud tower houses are on UNESCO's list?",
+    "answer": "Koutammakou",
+    "accept": [
+      "Batammariba",
+      "Takienta",
+      "Tata",
+      "Tamberma"
+    ],
+    "reject": [
+      "Djenné"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Koutammakou",
+    "checked": true
+  },
+  {
+    "id": "tg-012",
+    "text": "Which highest mountain is near Kpalimé?",
+    "answer": "Mont Agou",
+    "accept": [
+      "Agou",
+      "Mount Agou"
+    ],
+    "reject": [
+      "Nimba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Agou",
+    "checked": true
+  },
+  {
+    "id": "tg-013",
+    "text": "Which hilly town is known for butterflies and coffee?",
+    "answer": "Kpalimé",
+    "accept": [
+      "Kpalime"
+    ],
+    "reject": [
+      "Atakpamé",
+      "Kara"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kpalim%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "tg-014",
+    "text": "Which lake is behind the coast, with a namesake town?",
+    "answer": "Lake Togo",
+    "accept": [
+      "Togo"
+    ],
+    "reject": [
+      "Volta",
+      "Chad"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-015",
+    "text": "Which northern park has elephants and hides?",
+    "answer": "Fazao",
+    "accept": [
+      "Fazao-Malfakassa",
+      "Fazao Malfakassa",
+      "Malfakassa",
+      "Kéran",
+      "Keran"
+    ],
+    "reject": [
+      "Pendjari"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fazao_Malfakassa_National_Park",
+    "checked": true
+  },
+  {
+    "id": "tg-016",
+    "text": "Which second city is in the centre?",
+    "answer": "Sokodé",
+    "accept": [
+      "Sokode"
+    ],
+    "reject": [
+      "Kara",
+      "Dapaong"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sokod%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "tg-017",
+    "text": "Which river forms part of the border with Benin?",
+    "answer": "Mono",
+    "accept": [
+      "Mono River"
+    ],
+    "reject": [
+      "Volta",
+      "Oti"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mono_River",
+    "checked": true
+  },
+  {
+    "id": "tg-018",
+    "text": "Which stiff maize dough is the staple?",
+    "answer": "Akoumé",
+    "accept": [
+      "Akume",
+      "Akoume",
+      "Pâte",
+      "Pate",
+      "Akple",
+      "Ewokoumé"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tg-019",
+    "text": "Which pounded yam is eaten with sauce?",
+    "answer": "Fufu",
+    "accept": [
+      "Foufou",
+      "Fou fou"
+    ],
+    "reject": [
+      "Couscous"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tg-020",
+    "text": "Which jute leaf sauce is sticky and green?",
+    "answer": "Ademe",
+    "accept": [
+      "Adémè",
+      "Adémé",
+      "Ademè",
+      "Gboma"
+    ],
+    "reject": [
+      "Pesto"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mulukhiyah",
+    "checked": true
+  },
+  {
+    "id": "tg-021",
+    "text": "Which fermented corn dough comes in balls?",
+    "answer": "Kenkey",
+    "accept": [
+      "Kom",
+      "Dokounou",
+      "Akassa"
+    ],
+    "reject": [
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kenkey",
+    "checked": true
+  },
+  {
+    "id": "tg-022",
+    "text": "Which white cheese is fried in the north?",
+    "answer": "Wagasi",
+    "accept": [
+      "Wagashi",
+      "Waragashi",
+      "Wagassi"
+    ],
+    "reject": [
+      "Halloumi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wagasi",
+    "checked": true
+  },
+  {
+    "id": "tg-023",
+    "text": "Which starchy white tuber has its own festival?",
+    "answer": "Yam",
+    "accept": [
+      "Yams"
+    ],
+    "reject": [
+      "Potato",
+      "Turnip"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tg-024",
+    "text": "Which beans and rice dish is breakfast food?",
+    "answer": "Waakye",
+    "accept": [
+      "Watche",
+      "Ayimolou",
+      "Watché"
+    ],
+    "reject": [
+      "Jollof"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waakye",
+    "checked": true
+  },
+  {
+    "id": "tg-025",
+    "text": "Which spicy tomato rice is for parties?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice",
+      "Riz gras"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+    "checked": true
+  },
+  {
+    "id": "tg-026",
+    "text": "Which bean-cake snack is fried in palm oil?",
+    "answer": "Gaou",
+    "accept": [
+      "Akara",
+      "Accra",
+      "Koose",
+      "Gawou"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akara",
+    "checked": true
+  },
+  {
+    "id": "tg-027",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Cedi",
+      "Naira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "tg-028",
+    "text": "What shape is on the flag's red corner?",
+    "answer": "Star",
+    "accept": [
+      "White star",
+      "A star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-029",
+    "text": "What are the flag's stripes: green and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-030",
+    "text": "What rock is mined for fertiliser?",
+    "answer": "Phosphate",
+    "accept": [
+      "Phosphates"
+    ],
+    "reject": [
+      "Salt",
+      "Chalk"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-031",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "German",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-032",
+    "text": "Which language is the main one in the south?",
+    "answer": "Ewe",
+    "accept": [
+      "Éwé"
+    ],
+    "reject": [
+      "Twi",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ewe_language",
+    "checked": true
+  },
+  {
+    "id": "tg-033",
+    "text": "Which northern language is official for schools?",
+    "answer": "Kabiyé",
+    "accept": [
+      "Kabiye",
+      "Kabye"
+    ],
+    "reject": [
+      "Ewe"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kabiye_language",
+    "checked": true
+  },
+  {
+    "id": "tg-034",
+    "text": "Which animals hold the coat of arms?",
+    "answer": "Lions",
+    "accept": [
+      "Lion",
+      "Red lions"
+    ],
+    "reject": [
+      "Elephants",
+      "Eagles"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-035",
+    "text": "Which month has Independence Day?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "June",
+      "August"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Togo",
+    "checked": true
+  },
+  {
+    "id": "tg-036",
+    "text": "Which vehicles are the zemidjan taxis?",
+    "answer": "Motorbikes",
+    "accept": [
+      "Motorbike",
+      "Motorcycle",
+      "Motorcycles",
+      "Moped"
+    ],
+    "reject": [
+      "Camels",
+      "Bicycles"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Motorcycle_taxi",
+    "checked": true
+  },
+  {
+    "id": "tg-037",
+    "text": "Which kind of market is Lomé's Akodessawa?",
+    "answer": "Fetish",
+    "accept": [
+      "Voodoo",
+      "Vodun"
+    ],
+    "reject": [
+      "Fish"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Akodessawa_Fetish_Market",
+    "checked": true
+  },
+  {
+    "id": "tg-038",
+    "text": "Which religion with many spirits began here and next door?",
+    "answer": "Voodoo",
+    "accept": [
+      "Vodun",
+      "Vodou",
+      "Voudou"
+    ],
+    "reject": [
+      "Shinto",
+      "Bwiti"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn",
+    "checked": true
+  },
+  {
+    "id": "tg-039",
+    "text": "Which Kabyé boys' wrestling festival is in July?",
+    "answer": "Evala",
+    "accept": [],
+    "reject": [
+      "Epe Ekpe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kabye_people",
+    "checked": true
+  },
+  {
+    "id": "tg-040",
+    "text": "Which singer was \"the African Édith Piaf\"?",
+    "answer": "Bella Bellow",
+    "accept": [
+      "Bellow"
+    ],
+    "reject": [
+      "Miriam Makeba"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bella_Bellow",
+    "checked": true
+  },
+  {
+    "id": "tg-041",
+    "text": "Which writer wrote \"An African in Greenland\"?",
+    "answer": "Kpomassie",
+    "accept": [
+      "Tété-Michel Kpomassie",
+      "Tete-Michel Kpomassie"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/T%C3%A9t%C3%A9-Michel_Kpomassie",
+    "checked": true
+  },
+  {
+    "id": "tg-042",
+    "text": "Which wax cloth traders of the capital were called \"Nana ...\"?",
+    "answer": "Benz",
+    "accept": [],
+    "reject": [
+      "Ford"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nana_Benz",
+    "checked": true
+  },
+  {
+    "id": "tg-043",
+    "text": "Which striker was the 2008 African Footballer of the Year?",
+    "answer": "Adebayor",
+    "accept": [
+      "Emmanuel Adebayor"
+    ],
+    "reject": [
+      "Drogba",
+      "Eto'o"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emmanuel_Adebayor",
+    "checked": true
+  },
+  {
+    "id": "tg-044",
+    "text": "In which year did Togo play at the football World Cup?",
+    "answer": "2006",
+    "accept": [],
+    "reject": [
+      "2010",
+      "2002"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Togo_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "tg-045",
+    "text": "What are the footballers called: Les Éperviers, or ...?",
+    "answer": "Sparrowhawks",
+    "accept": [
+      "Sparrow Hawks",
+      "The Sparrowhawks",
+      "Hawks",
+      "Éperviers"
+    ],
+    "reject": [
+      "Eagles",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Togo_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "tg-046",
+    "text": "Which kayaker won the first Olympic medal, in 2008?",
+    "answer": "Boukpeti",
+    "accept": [
+      "Benjamin Boukpeti"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Benjamin_Boukpeti",
+    "checked": true
+  },
+  {
+    "id": "tg-047",
+    "text": "What colour was the first Olympic medal, in 2008?",
+    "answer": "Bronze",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Silver"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Benjamin_Boukpeti",
+    "checked": true
+  },
+  {
+    "id": "tg-048",
+    "text": "Which snow sport did Mathilde-Amivi Petitjean do in 2014?",
+    "answer": "Skiing",
+    "accept": [
+      "Cross-country skiing",
+      "Cross country skiing",
+      "Ski"
+    ],
+    "reject": [
+      "Skating",
+      "Curling"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mathilde-Amivi_Petitjean",
+    "checked": true
+  },
+  {
+    "id": "tg-049",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Togo",
+    "checked": true
+  }
+]

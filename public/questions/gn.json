@@ -1,0 +1,755 @@
+[
+  {
+    "id": "gn-001",
+    "text": "Which country ruled Guinea until 1958?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-002",
+    "text": "In which year did Guinea become independent?",
+    "answer": "1958",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1984"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-003",
+    "text": "Who said no to de Gaulle and became first president?",
+    "answer": "Sékou Touré",
+    "accept": [
+      "Sekou Toure",
+      "Ahmed Sékou Touré",
+      "Toure",
+      "Touré"
+    ],
+    "reject": [
+      "Conté",
+      "Condé"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahmed_S%C3%A9kou_Tour%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "gn-004",
+    "text": "Which leader fought the French until 1898?",
+    "answer": "Samori Touré",
+    "accept": [
+      "Samory Touré",
+      "Samori Toure",
+      "Samory Toure",
+      "Samori",
+      "Samory"
+    ],
+    "reject": [
+      "Lat Dior"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Samori_Ture",
+    "checked": true
+  },
+  {
+    "id": "gn-005",
+    "text": "What is the capital?",
+    "answer": "Conakry",
+    "accept": [],
+    "reject": [
+      "Kankan",
+      "Labé"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Conakry",
+    "checked": true
+  },
+  {
+    "id": "gn-006",
+    "text": "Which great river begins in the Guinea Highlands?",
+    "answer": "Niger",
+    "accept": [
+      "Niger River",
+      "The Niger"
+    ],
+    "reject": [
+      "Nile",
+      "Congo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niger_River",
+    "checked": true
+  },
+  {
+    "id": "gn-007",
+    "text": "Which cool mountain region is full of waterfalls?",
+    "answer": "Fouta Djallon",
+    "accept": [
+      "Futa Jallon",
+      "Fouta Djalon",
+      "Fouta",
+      "Futa Djallon"
+    ],
+    "reject": [
+      "Nimba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fouta_Djallon",
+    "checked": true
+  },
+  {
+    "id": "gn-008",
+    "text": "Which UNESCO mountain is the highest point?",
+    "answer": "Mount Nimba",
+    "accept": [
+      "Nimba",
+      "Richard-Molard",
+      "Mont Nimba",
+      "Mount Richard-Molard"
+    ],
+    "reject": [
+      "Loura"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve",
+    "checked": true
+  },
+  {
+    "id": "gn-009",
+    "text": "Which islands off the capital are for beach days?",
+    "answer": "Loos",
+    "accept": [
+      "Los",
+      "Îles de Los",
+      "Iles de Los",
+      "Los Islands",
+      "Loos Islands"
+    ],
+    "reject": [
+      "Bijagós"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%8Eles_de_Los",
+    "checked": true
+  },
+  {
+    "id": "gn-010",
+    "text": "Which rocky \"lady\" is a cliff statue near Mali-ville?",
+    "answer": "Dame de Mali",
+    "accept": [
+      "Lady of Mali",
+      "La Dame de Mali"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Loura",
+    "checked": true
+  },
+  {
+    "id": "gn-011",
+    "text": "Which second city lies on the Milo River?",
+    "answer": "Kankan",
+    "accept": [],
+    "reject": [
+      "Kindia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kankan",
+    "checked": true
+  },
+  {
+    "id": "gn-012",
+    "text": "Which small country lies to the south next to Liberia?",
+    "answer": "Sierra Leone",
+    "accept": [],
+    "reject": [
+      "Togo",
+      "Ghana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-013",
+    "text": "Which forest region town is known for chimps cracking nuts?",
+    "answer": "Bossou",
+    "accept": [
+      "Bossou chimps",
+      "Nzérékoré"
+    ],
+    "reject": [
+      "Labé"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bossou",
+    "checked": true
+  },
+  {
+    "id": "gn-014",
+    "text": "Which grain is eaten every day with sauce?",
+    "answer": "Rice",
+    "accept": [],
+    "reject": [
+      "Wheat",
+      "Oats"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-015",
+    "text": "Which peanut sauce goes on rice?",
+    "answer": "Mafé",
+    "accept": [
+      "Maafe",
+      "Mafe",
+      "Peanut sauce",
+      "Groundnut"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peanut_stew",
+    "checked": true
+  },
+  {
+    "id": "gn-016",
+    "text": "Which grain is called hungry rice and grows in the hills?",
+    "answer": "Fonio",
+    "accept": [],
+    "reject": [
+      "Teff",
+      "Rye"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fonio",
+    "checked": true
+  },
+  {
+    "id": "gn-017",
+    "text": "Which slippery pods make a sticky sauce?",
+    "answer": "Okra",
+    "accept": [
+      "Gombo"
+    ],
+    "reject": [
+      "Beans",
+      "Leeks"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-018",
+    "text": "Which pounded cassava dough is eaten in the forest region?",
+    "answer": "Fufu",
+    "accept": [
+      "Foufou",
+      "Tô",
+      "To",
+      "Toh"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-019",
+    "text": "Which tomato rice dish is a party meal?",
+    "answer": "Jollof",
+    "accept": [
+      "Jollof rice",
+      "Riz gras",
+      "Riz au gras"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-020",
+    "text": "Which hot drink is grown at Ziama Macenta?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-021",
+    "text": "Which red hibiscus juice is sold cold?",
+    "answer": "Bissap",
+    "accept": [],
+    "reject": [
+      "Fanta",
+      "Attaya"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "gn-022",
+    "text": "Which starchy cooking banana is fried in slices?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Aloco",
+      "Loko"
+    ],
+    "reject": [
+      "Papaya"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-023",
+    "text": "Which spicy root is made into a sharp drink?",
+    "answer": "Ginger",
+    "accept": [
+      "Gingembre"
+    ],
+    "reject": [
+      "Turmeric",
+      "Garlic"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-024",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Guinean franc",
+      "Guinea franc"
+    ],
+    "reject": [
+      "CFA franc",
+      "Leone"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinean_franc",
+    "checked": true
+  },
+  {
+    "id": "gn-025",
+    "text": "What are the flag's colours: red, yellow and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-026",
+    "text": "Which reddish ore does it have the most of?",
+    "answer": "Bauxite",
+    "accept": [
+      "Aluminium ore",
+      "Aluminum ore"
+    ],
+    "reject": [
+      "Iron",
+      "Copper"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-027",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Portuguese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-028",
+    "text": "Which most spoken home language belongs to the Fulani?",
+    "answer": "Pular",
+    "accept": [
+      "Fula",
+      "Fulani",
+      "Fulfulde",
+      "Pulaar",
+      "Fulah",
+      "Peul"
+    ],
+    "reject": [
+      "Wolof",
+      "Hausa"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pular_language",
+    "checked": true
+  },
+  {
+    "id": "gn-029",
+    "text": "Which language do people near the coast speak?",
+    "answer": "Susu",
+    "accept": [
+      "Soussou",
+      "Sosso",
+      "Soso"
+    ],
+    "reject": [
+      "Bambara"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Susu_language",
+    "checked": true
+  },
+  {
+    "id": "gn-030",
+    "text": "Which bird holds the branch on the coat of arms?",
+    "answer": "Dove",
+    "accept": [
+      "A dove",
+      "Pigeon"
+    ],
+    "reject": [
+      "Eagle",
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-031",
+    "text": "Which month has Independence Day?",
+    "answer": "October",
+    "accept": [],
+    "reject": [
+      "June",
+      "April"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-032",
+    "text": "What are the three words of the motto: work, justice, ...?",
+    "answer": "Solidarity",
+    "accept": [
+      "Solidarité"
+    ],
+    "reject": [
+      "Peace",
+      "Liberty"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Guinea",
+    "checked": true
+  },
+  {
+    "id": "gn-033",
+    "text": "Which hand drum with a goatskin head is famous here?",
+    "answer": "Djembe",
+    "accept": [
+      "Djembé",
+      "Jembe"
+    ],
+    "reject": [
+      "Bongo",
+      "Tabla"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djembe",
+    "checked": true
+  },
+  {
+    "id": "gn-034",
+    "text": "Which national dance troupe began in 1952: Les Ballets ...?",
+    "answer": "Africains",
+    "accept": [],
+    "reject": [
+      "Russes"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Les_Ballets_Africains",
+    "checked": true
+  },
+  {
+    "id": "gn-035",
+    "text": "Which dance band of the 1960s was \"Bembeya ...\"?",
+    "answer": "Jazz",
+    "accept": [],
+    "reject": [
+      "Rock"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bembeya_Jazz_National",
+    "checked": true
+  },
+  {
+    "id": "gn-036",
+    "text": "Which singer had a huge hit with \"Yéké Yéké\"?",
+    "answer": "Mory Kanté",
+    "accept": [
+      "Mory Kante",
+      "Kanté",
+      "Kante"
+    ],
+    "reject": [
+      "Salif Keita"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mory_Kant%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "gn-037",
+    "text": "Which big shoulder mask of the Baga stands for fertility?",
+    "answer": "Nimba",
+    "accept": [
+      "D'mba",
+      "Dmba"
+    ],
+    "reject": [
+      "Kankurang"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baga_people",
+    "checked": true
+  },
+  {
+    "id": "gn-038",
+    "text": "Which writer wrote \"The African Child\"?",
+    "answer": "Camara Laye",
+    "accept": [
+      "Laye",
+      "Camara"
+    ],
+    "reject": [
+      "Senghor"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Camara_Laye",
+    "checked": true
+  },
+  {
+    "id": "gn-039",
+    "text": "Which long-harp cousin with 21 strings is played?",
+    "answer": "Kora",
+    "accept": [],
+    "reject": [
+      "Banjo",
+      "Lute"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "gn-040",
+    "text": "Which balafon of 1205 is a sacred treasure: the ... balafon?",
+    "answer": "Sosso",
+    "accept": [
+      "Sosso Bala",
+      "Susu"
+    ],
+    "reject": [
+      "Baga"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Balafon",
+    "checked": true
+  },
+  {
+    "id": "gn-041",
+    "text": "Which writer Tierno won the 2008 Renaudot prize?",
+    "answer": "Monénembo",
+    "accept": [
+      "Tierno Monénembo",
+      "Monenembo"
+    ],
+    "reject": [
+      "Camara Laye"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tierno_Mon%C3%A9nembo",
+    "checked": true
+  },
+  {
+    "id": "gn-042",
+    "text": "What are the footballers called: Syli National, or ...?",
+    "answer": "Elephants",
+    "accept": [
+      "The Elephants",
+      "Elephant"
+    ],
+    "reject": [
+      "Lions",
+      "Leopards"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinea_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "gn-043",
+    "text": "Which midfielder Naby played for Liverpool?",
+    "answer": "Keïta",
+    "accept": [
+      "Naby Keïta",
+      "Naby Keita",
+      "Keita"
+    ],
+    "reject": [
+      "Diawara"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naby_Ke%C3%AFta",
+    "checked": true
+  },
+  {
+    "id": "gn-044",
+    "text": "Which striker Serhou broke scoring records at Stuttgart?",
+    "answer": "Guirassy",
+    "accept": [
+      "Serhou Guirassy"
+    ],
+    "reject": [
+      "Bayo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+    "checked": true
+  },
+  {
+    "id": "gn-045",
+    "text": "Which club from the capital won three African Cups in the 1970s?",
+    "answer": "Hafia",
+    "accept": [
+      "Hafia FC",
+      "Hafia Conakry"
+    ],
+    "reject": [
+      "Horoya"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hafia_FC",
+    "checked": true
+  },
+  {
+    "id": "gn-046",
+    "text": "Which player was African Footballer of the Year in 1972?",
+    "answer": "Souleymane",
+    "accept": [
+      "Chérif Souleymane",
+      "Souleymane Cherif",
+      "Cherif Souleymane",
+      "Souleymane Chérif",
+      "Cherif"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A9rif_Souleymane",
+    "checked": true
+  },
+  {
+    "id": "gn-047",
+    "text": "Which place did the team take at the 1976 Africa Cup?",
+    "answer": "Second",
+    "accept": [
+      "2nd",
+      "Runner-up",
+      "Runners-up"
+    ],
+    "reject": [
+      "First",
+      "Third"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guinea_national_football_team",
+    "checked": true
+  }
+]

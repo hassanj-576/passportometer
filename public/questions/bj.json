@@ -1,0 +1,833 @@
+[
+  {
+    "id": "bj-001",
+    "text": "What was Benin called before 1975?",
+    "answer": "Dahomey",
+    "accept": [],
+    "reject": [
+      "Upper Volta",
+      "Togoland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-002",
+    "text": "Which women warriors guarded the old kings?",
+    "answer": "Agojie",
+    "accept": [
+      "Amazons",
+      "Dahomey Amazons",
+      "Mino",
+      "Minon",
+      "Agoji"
+    ],
+    "reject": [
+      "Valkyries"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dahomey_Amazons",
+    "checked": true
+  },
+  {
+    "id": "bj-003",
+    "text": "Which town's royal palaces are on UNESCO's list?",
+    "answer": "Abomey",
+    "accept": [],
+    "reject": [
+      "Ouidah",
+      "Parakou"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+    "checked": true
+  },
+  {
+    "id": "bj-004",
+    "text": "Which king fought the French and was exiled to Martinique?",
+    "answer": "Béhanzin",
+    "accept": [
+      "Behanzin"
+    ],
+    "reject": [
+      "Ghezo",
+      "Glele"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A9hanzin",
+    "checked": true
+  },
+  {
+    "id": "bj-005",
+    "text": "In which year did it become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1957",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-006",
+    "text": "Who led for most years between 1972 and 2006?",
+    "answer": "Mathieu Kérékou",
+    "accept": [
+      "Kérékou",
+      "Kerekou"
+    ],
+    "reject": [
+      "Talon",
+      "Yayi"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mathieu_K%C3%A9r%C3%A9kou",
+    "checked": true
+  },
+  {
+    "id": "bj-007",
+    "text": "What is the official capital?",
+    "answer": "Porto-Novo",
+    "accept": [
+      "Porto Novo"
+    ],
+    "reject": [
+      "Cotonou",
+      "Abomey"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Porto-Novo",
+    "checked": true
+  },
+  {
+    "id": "bj-008",
+    "text": "What is the biggest city?",
+    "answer": "Cotonou",
+    "accept": [],
+    "reject": [
+      "Porto-Novo",
+      "Parakou"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cotonou",
+    "checked": true
+  },
+  {
+    "id": "bj-009",
+    "text": "Which lake village stands on stilts?",
+    "answer": "Ganvié",
+    "accept": [
+      "Ganvie"
+    ],
+    "reject": [
+      "Ouidah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ganvie",
+    "checked": true
+  },
+  {
+    "id": "bj-010",
+    "text": "Which slave port has the Door of No Return?",
+    "answer": "Ouidah",
+    "accept": [
+      "Whydah"
+    ],
+    "reject": [
+      "Grand-Popo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ouidah",
+    "checked": true
+  },
+  {
+    "id": "bj-011",
+    "text": "Which reptiles live in a temple at Ouidah?",
+    "answer": "Pythons",
+    "accept": [
+      "Snakes",
+      "Python",
+      "Snake"
+    ],
+    "reject": [
+      "Crocodiles",
+      "Turtles"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ouidah",
+    "checked": true
+  },
+  {
+    "id": "bj-012",
+    "text": "Which northern park has West Africa's last big lion group?",
+    "answer": "Pendjari",
+    "accept": [
+      "Pendjari National Park",
+      "W"
+    ],
+    "reject": [
+      "Zakouma"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pendjari_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bj-013",
+    "text": "Which big neighbour is to the east?",
+    "answer": "Nigeria",
+    "accept": [],
+    "reject": [
+      "Ghana",
+      "Togo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-014",
+    "text": "Which mountains in the north-west have waterfalls?",
+    "answer": "Atakora",
+    "accept": [
+      "Atacora",
+      "Atakora Mountains"
+    ],
+    "reject": [
+      "Atlas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Togo_Mountains",
+    "checked": true
+  },
+  {
+    "id": "bj-015",
+    "text": "Which lake is Ganvié on?",
+    "answer": "Nokoué",
+    "accept": [
+      "Nokoue",
+      "Lake Nokoué"
+    ],
+    "reject": [
+      "Togo",
+      "Volta"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Nokou%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "bj-016",
+    "text": "Which huge open-air market is in the largest city?",
+    "answer": "Dantokpa",
+    "accept": [
+      "Dantokpa Market",
+      "Tokpa"
+    ],
+    "reject": [
+      "Makola"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dantokpa_Market",
+    "checked": true
+  },
+  {
+    "id": "bj-017",
+    "text": "Which highest point is in the north-west?",
+    "answer": "Mont Sokbaro",
+    "accept": [
+      "Sokbaro"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mont_Sokbaro",
+    "checked": true
+  },
+  {
+    "id": "bj-018",
+    "text": "Which green statue of a warrior woman stands 30 m tall in the largest city?",
+    "answer": "Amazon",
+    "accept": [
+      "Agojie",
+      "The Amazon"
+    ],
+    "reject": [
+      "Liberty"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cotonou",
+    "checked": true
+  },
+  {
+    "id": "bj-019",
+    "text": "Which stiff corn dough is the staple?",
+    "answer": "Wô",
+    "accept": [
+      "Wo",
+      "Akassa",
+      "Pâte",
+      "Pate",
+      "Owo",
+      "Akoumé"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-020",
+    "text": "Which red tomato corn dough goes with chicken?",
+    "answer": "Amiwo",
+    "accept": [
+      "Amiwô"
+    ],
+    "reject": [
+      "Jollof"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-021",
+    "text": "Which fried bean cakes are a snack?",
+    "answer": "Akara",
+    "accept": [
+      "Ata",
+      "Accra",
+      "Koose",
+      "Gaou"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akara",
+    "checked": true
+  },
+  {
+    "id": "bj-022",
+    "text": "Which soft Fulani cheese is often fried?",
+    "answer": "Wagasi",
+    "accept": [
+      "Wagashi",
+      "Waragashi",
+      "Gassirè",
+      "Wagassi"
+    ],
+    "reject": [
+      "Halloumi",
+      "Feta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wagasi",
+    "checked": true
+  },
+  {
+    "id": "bj-023",
+    "text": "Which peanut sticks from Abomey are crunchy?",
+    "answer": "Kluiklui",
+    "accept": [
+      "Klui-klui",
+      "Kuli-kuli",
+      "Kulikuli",
+      "Klui klui"
+    ],
+    "reject": [
+      "Pretzels"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kuli-kuli",
+    "checked": true
+  },
+  {
+    "id": "bj-024",
+    "text": "Which root is pounded in the north and centre?",
+    "answer": "Yam",
+    "accept": [
+      "Yams",
+      "Igname"
+    ],
+    "reject": [
+      "Potato",
+      "Beetroot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-025",
+    "text": "Which sweet fruit is the \"sugar loaf\" of Allada?",
+    "answer": "Pineapple",
+    "accept": [
+      "Pineapples"
+    ],
+    "reject": [
+      "Mango",
+      "Melon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-026",
+    "text": "Which rice and beans dish is sold on the street?",
+    "answer": "Atassi",
+    "accept": [
+      "Waakye",
+      "Watché",
+      "Watche"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waakye",
+    "checked": true
+  },
+  {
+    "id": "bj-027",
+    "text": "Which fluffy white fibre is the top crop?",
+    "answer": "Cotton",
+    "accept": [],
+    "reject": [
+      "Wool",
+      "Flax"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-028",
+    "text": "Which smoked or fried sea food goes with sauce?",
+    "answer": "Fish",
+    "accept": [
+      "Shrimp",
+      "Prawns"
+    ],
+    "reject": [
+      "Squid"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-029",
+    "text": "What currency is used?",
+    "answer": "CFA franc",
+    "accept": [
+      "Franc",
+      "CFA",
+      "West African CFA franc"
+    ],
+    "reject": [
+      "Naira",
+      "Cedi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/West_African_CFA_franc",
+    "checked": true
+  },
+  {
+    "id": "bj-030",
+    "text": "What are the flag's colours: green, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-031",
+    "text": "Which spotted cats hold the coat of arms?",
+    "answer": "Leopards",
+    "accept": [
+      "Leopard",
+      "Panthers"
+    ],
+    "reject": [
+      "Lions",
+      "Cheetahs"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-032",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "English",
+      "Fon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-033",
+    "text": "Which language is most spoken in the south?",
+    "answer": "Fon",
+    "accept": [
+      "Fongbe"
+    ],
+    "reject": [
+      "Hausa",
+      "Twi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fon_language",
+    "checked": true
+  },
+  {
+    "id": "bj-034",
+    "text": "What are the motorbike taxis called?",
+    "answer": "Zemidjan",
+    "accept": [
+      "Zem",
+      "Zémidjan",
+      "Zemidjans"
+    ],
+    "reject": [
+      "Okada",
+      "Boda boda"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Z%C3%A9midjan",
+    "checked": true
+  },
+  {
+    "id": "bj-035",
+    "text": "Which month has Independence Day?",
+    "answer": "August",
+    "accept": [],
+    "reject": [
+      "June",
+      "November"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Benin",
+    "checked": true
+  },
+  {
+    "id": "bj-036",
+    "text": "Which country returned 26 royal treasures in 2021?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Germany",
+      "Britain"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+    "checked": true
+  },
+  {
+    "id": "bj-037",
+    "text": "Which religion has its own holiday on 10 January?",
+    "answer": "Voodoo",
+    "accept": [
+      "Vodun",
+      "Vodou",
+      "Vodoun"
+    ],
+    "reject": [
+      "Islam",
+      "Buddhism"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vodun_Days",
+    "checked": true
+  },
+  {
+    "id": "bj-038",
+    "text": "Which singer has won five Grammys and sang \"Agolo\"?",
+    "answer": "Angélique Kidjo",
+    "accept": [
+      "Angelique Kidjo",
+      "Kidjo"
+    ],
+    "reject": [
+      "Miriam Makeba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ang%C3%A9lique_Kidjo",
+    "checked": true
+  },
+  {
+    "id": "bj-039",
+    "text": "Which haystack-like spirits guard the night?",
+    "answer": "Zangbeto",
+    "accept": [],
+    "reject": [
+      "Kankurang",
+      "Egungun"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zangbeto",
+    "checked": true
+  },
+  {
+    "id": "bj-040",
+    "text": "Which masked society honours ancestors in rich cloth?",
+    "answer": "Egungun",
+    "accept": [],
+    "reject": [
+      "Zangbeto"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Egungun",
+    "checked": true
+  },
+  {
+    "id": "bj-041",
+    "text": "Which film with Viola Davis is about the warrior women?",
+    "answer": "The Woman King",
+    "accept": [
+      "Woman King"
+    ],
+    "reject": [
+      "Black Panther"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Woman_King",
+    "checked": true
+  },
+  {
+    "id": "bj-042",
+    "text": "Which old funk band was the \"Orchestre Poly-...\"?",
+    "answer": "Rythmo",
+    "accept": [],
+    "reject": [
+      "Phonic"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Orchestre_Poly-Rythmo_de_Cotonou",
+    "checked": true
+  },
+  {
+    "id": "bj-043",
+    "text": "Which Mati Diop film won Berlin's Golden Bear in 2024?",
+    "answer": "Dahomey",
+    "accept": [],
+    "reject": [
+      "Atlantics"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dahomey_(film)",
+    "checked": true
+  },
+  {
+    "id": "bj-044",
+    "text": "Which \"Blood Diamond\" and \"Gladiator\" actor was born in Cotonou?",
+    "answer": "Djimon Hounsou",
+    "accept": [
+      "Hounsou"
+    ],
+    "reject": [
+      "Idris Elba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Djimon_Hounsou",
+    "checked": true
+  },
+  {
+    "id": "bj-045",
+    "text": "Which cut-out cloth picture craft is from Abomey?",
+    "answer": "Appliqué",
+    "accept": [
+      "Applique",
+      "Patchwork",
+      "Appliqués"
+    ],
+    "reject": [
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+    "checked": true
+  },
+  {
+    "id": "bj-046",
+    "text": "Which artist makes masks out of petrol cans?",
+    "answer": "Hazoumè",
+    "accept": [
+      "Romuald Hazoumè",
+      "Hazoume",
+      "Romuald Hazoumé",
+      "Hazoumé"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Romuald_Hazoum%C3%A8",
+    "checked": true
+  },
+  {
+    "id": "bj-047",
+    "text": "What are the footballers called since 2022?",
+    "answer": "Cheetahs",
+    "accept": [
+      "The Cheetahs",
+      "Guépards",
+      "Les Guépards"
+    ],
+    "reject": [
+      "Squirrels",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Benin_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bj-048",
+    "text": "What were the footballers called before: the ...?",
+    "answer": "Squirrels",
+    "accept": [
+      "The Squirrels",
+      "Écureuils",
+      "Squirrel"
+    ],
+    "reject": [
+      "Cheetahs",
+      "Rabbits"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Benin_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bj-049",
+    "text": "Which striker Steve scored for Stoke and Brest?",
+    "answer": "Mounié",
+    "accept": [
+      "Steve Mounié",
+      "Mounie",
+      "Steve Mounie"
+    ],
+    "reject": [
+      "Sessègnon"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Steve_Mouni%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "bj-050",
+    "text": "Which midfielder Stéphane played for Sunderland and PSG?",
+    "answer": "Sessègnon",
+    "accept": [
+      "Sessegnon",
+      "Stéphane Sessègnon",
+      "Stephane Sessegnon"
+    ],
+    "reject": [
+      "Mounié"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/St%C3%A9phane_Sess%C3%A8gnon",
+    "checked": true
+  },
+  {
+    "id": "bj-051",
+    "text": "Which round did the team reach at the 2019 Africa Cup?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarterfinals",
+      "Quarter finals",
+      "Quarter-final"
+    ],
+    "reject": [
+      "Final",
+      "Semi-finals"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Benin_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bj-052",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Benin",
+    "checked": true
+  }
+]

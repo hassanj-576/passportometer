@@ -1,0 +1,793 @@
+[
+  {
+    "id": "cv-001",
+    "text": "Which country ruled Cape Verde until 1975?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-002",
+    "text": "In which year did Cape Verde become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-003",
+    "text": "Who was in the islands before the Portuguese came?",
+    "answer": "Nobody",
+    "accept": [
+      "No one",
+      "No-one",
+      "None",
+      "Noone",
+      "Nobody lived there"
+    ],
+    "reject": [
+      "Berbers",
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-004",
+    "text": "Which first European town in the tropics is a UNESCO site?",
+    "answer": "Cidade Velha",
+    "accept": [
+      "Ribeira Grande",
+      "Cidade velha"
+    ],
+    "reject": [
+      "Praia",
+      "Mindelo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cidade_Velha",
+    "checked": true
+  },
+  {
+    "id": "cv-005",
+    "text": "Who was the first president?",
+    "answer": "Pereira",
+    "accept": [
+      "Aristides Pereira"
+    ],
+    "reject": [
+      "Cabral",
+      "Pires"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aristides_Pereira",
+    "checked": true
+  },
+  {
+    "id": "cv-006",
+    "text": "What is the capital?",
+    "answer": "Praia",
+    "accept": [],
+    "reject": [
+      "Mindelo",
+      "Espargos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Praia",
+    "checked": true
+  },
+  {
+    "id": "cv-007",
+    "text": "Which island is the biggest, with the capital?",
+    "answer": "Santiago",
+    "accept": [],
+    "reject": [
+      "Sal",
+      "Fogo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Santiago%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-008",
+    "text": "Which island's name means \"Fire\"?",
+    "answer": "Fogo",
+    "accept": [],
+    "reject": [
+      "Brava",
+      "Maio"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fogo%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-009",
+    "text": "Which island's name means \"Salt\"?",
+    "answer": "Sal",
+    "accept": [],
+    "reject": [
+      "Fogo",
+      "Maio"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sal%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-010",
+    "text": "Which island's name means \"Good View\"?",
+    "answer": "Boa Vista",
+    "accept": [
+      "Boavista"
+    ],
+    "reject": [
+      "Santo Antão"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boa_Vista%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-011",
+    "text": "Which port city is the music capital?",
+    "answer": "Mindelo",
+    "accept": [],
+    "reject": [
+      "Praia",
+      "Assomada"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mindelo",
+    "checked": true
+  },
+  {
+    "id": "cv-012",
+    "text": "Which island is the city of Mindelo on?",
+    "answer": "São Vicente",
+    "accept": [
+      "Sao Vicente",
+      "St Vincent"
+    ],
+    "reject": [
+      "Santiago",
+      "Sal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Vicente%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-013",
+    "text": "Which green island is the best for hiking?",
+    "answer": "Santo Antão",
+    "accept": [
+      "Santo Antao",
+      "St Anthony"
+    ],
+    "reject": [
+      "Sal",
+      "Boa Vista"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Santo_Ant%C3%A3o%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-014",
+    "text": "Which village in the crater was hit by lava in 2014?",
+    "answer": "Caldeiras",
+    "accept": [
+      "Chã das Caldeiras",
+      "Cha das Caldeiras",
+      "Chã",
+      "Portela"
+    ],
+    "reject": [
+      "Tarrafal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A3_das_Caldeiras",
+    "checked": true
+  },
+  {
+    "id": "cv-015",
+    "text": "How many islands are there?",
+    "answer": "10",
+    "accept": [
+      "Ten"
+    ],
+    "reject": [
+      "5",
+      "15"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-016",
+    "text": "Which ocean is around the islands?",
+    "answer": "Atlantic",
+    "accept": [
+      "Atlantic Ocean"
+    ],
+    "reject": [
+      "Indian",
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-017",
+    "text": "Which small island is the greenest, called \"Wild\"?",
+    "answer": "Brava",
+    "accept": [],
+    "reject": [
+      "Maio"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brava%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-018",
+    "text": "Which slow-cooked corn and bean stew is the national dish?",
+    "answer": "Cachupa",
+    "accept": [
+      "Catchupa",
+      "Katxupa"
+    ],
+    "reject": [
+      "Feijoada"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cachupa",
+    "checked": true
+  },
+  {
+    "id": "cv-019",
+    "text": "What is cachupa called when fried for breakfast?",
+    "answer": "Refogada",
+    "accept": [
+      "Cachupa refogada",
+      "Cachupa guisada",
+      "Guisada",
+      "Frita"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cachupa",
+    "checked": true
+  },
+  {
+    "id": "cv-020",
+    "text": "Which sugar cane spirit is the island drink?",
+    "answer": "Grogue",
+    "accept": [
+      "Grogu",
+      "Grog"
+    ],
+    "reject": [
+      "Gin",
+      "Port"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grogue",
+    "checked": true
+  },
+  {
+    "id": "cv-021",
+    "text": "Which sweet drink mixes grogue with honey?",
+    "answer": "Pontche",
+    "accept": [
+      "Ponche",
+      "Ponxe",
+      "Punch",
+      "Pontxe"
+    ],
+    "reject": [
+      "Caipirinha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cv-022",
+    "text": "Which wine island grows grapes in black ash?",
+    "answer": "Fogo",
+    "accept": [],
+    "reject": [
+      "Sal",
+      "Maio"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fogo%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-023",
+    "text": "Which big fish is most eaten and canned?",
+    "answer": "Tuna",
+    "accept": [
+      "Atum"
+    ],
+    "reject": [
+      "Cod",
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cv-024",
+    "text": "Which hard-shelled seafood is grilled?",
+    "answer": "Lobster",
+    "accept": [
+      "Lagosta"
+    ],
+    "reject": [
+      "Oyster",
+      "Mussels"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cv-025",
+    "text": "Which steamed corn cake is eaten with honey or milk?",
+    "answer": "Cuscuz",
+    "accept": [
+      "Couscous",
+      "Kuskus"
+    ],
+    "reject": [
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cv-026",
+    "text": "Which soft goat product goes with papaya jam?",
+    "answer": "Cheese",
+    "accept": [
+      "Goat cheese",
+      "Goat's cheese",
+      "Queijo"
+    ],
+    "reject": [
+      "Yoghurt"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cv-027",
+    "text": "Which hot drink bean is grown on Fogo?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fogo%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-028",
+    "text": "What currency is used?",
+    "answer": "Escudo",
+    "accept": [
+      "Cape Verdean escudo",
+      "Escudos"
+    ],
+    "reject": [
+      "Euro",
+      "Real"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_escudo",
+    "checked": true
+  },
+  {
+    "id": "cv-029",
+    "text": "How many stars are on the flag?",
+    "answer": "10",
+    "accept": [
+      "Ten"
+    ],
+    "reject": [
+      "5",
+      "15"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-030",
+    "text": "What is the main colour of the flag?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-031",
+    "text": "What is the official language?",
+    "answer": "Portuguese",
+    "accept": [
+      "Português"
+    ],
+    "reject": [
+      "Spanish",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-032",
+    "text": "Which language does everyone speak at home?",
+    "answer": "Creole",
+    "accept": [
+      "Kriolu",
+      "Cape Verdean Creole",
+      "Crioulo",
+      "Kriol"
+    ],
+    "reject": [
+      "Portuguese",
+      "Wolof"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verdean_Creole",
+    "checked": true
+  },
+  {
+    "id": "cv-033",
+    "text": "Which word means the islanders' warm welcome?",
+    "answer": "Morabeza",
+    "accept": [],
+    "reject": [
+      "Saudade",
+      "Teranga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Morabeza",
+    "checked": true
+  },
+  {
+    "id": "cv-034",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "April"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-035",
+    "text": "Which reptiles nest on Boa Vista's beaches?",
+    "answer": "Turtles",
+    "accept": [
+      "Sea turtles",
+      "Loggerhead turtles",
+      "Loggerheads",
+      "Turtle"
+    ],
+    "reject": [
+      "Crocodiles",
+      "Lizards"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boa_Vista%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-036",
+    "text": "Where do more islanders live than at home: at home or ...?",
+    "answer": "Abroad",
+    "accept": [
+      "Overseas",
+      "Outside"
+    ],
+    "reject": [
+      "Home"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-037",
+    "text": "Which barefoot diva sang \"Sodade\"?",
+    "answer": "Cesária Évora",
+    "accept": [
+      "Cesaria Evora",
+      "Évora",
+      "Evora"
+    ],
+    "reject": [
+      "Mayra Andrade"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora",
+    "checked": true
+  },
+  {
+    "id": "cv-038",
+    "text": "Which slow sad song style is on UNESCO's list?",
+    "answer": "Morna",
+    "accept": [],
+    "reject": [
+      "Fado",
+      "Coladeira"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Morna_(music)",
+    "checked": true
+  },
+  {
+    "id": "cv-039",
+    "text": "Which music is the faster cousin of morna?",
+    "answer": "Coladeira",
+    "accept": [
+      "Coladera"
+    ],
+    "reject": [
+      "Fado",
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coladeira",
+    "checked": true
+  },
+  {
+    "id": "cv-040",
+    "text": "Which accordion and iron-scraper music is from Santiago?",
+    "answer": "Funaná",
+    "accept": [
+      "Funana"
+    ],
+    "reject": [
+      "Morna",
+      "Semba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "cv-041",
+    "text": "Which music do women beat out on folded cloth?",
+    "answer": "Batuque",
+    "accept": [
+      "Batuko",
+      "Batuku"
+    ],
+    "reject": [
+      "Tabanka"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+    "checked": true
+  },
+  {
+    "id": "cv-042",
+    "text": "Which singer Mayra sang \"Dimokransa\"?",
+    "answer": "Mayra Andrade",
+    "accept": [
+      "Andrade"
+    ],
+    "reject": [
+      "Lura"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mayra_Andrade",
+    "checked": true
+  },
+  {
+    "id": "cv-043",
+    "text": "Which word is for deep longing in many songs?",
+    "answer": "Sodade",
+    "accept": [
+      "Saudade"
+    ],
+    "reject": [
+      "Morabeza"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sodade",
+    "checked": true
+  },
+  {
+    "id": "cv-044",
+    "text": "What are the footballers called: Blue ...?",
+    "answer": "Sharks",
+    "accept": [
+      "Tubarões Azuis",
+      "Shark"
+    ],
+    "reject": [
+      "Dolphins",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cv-045",
+    "text": "What did the football team reach for the first time for 2026?",
+    "answer": "World Cup",
+    "accept": [
+      "The World Cup",
+      "FIFA World Cup"
+    ],
+    "reject": [
+      "Olympics",
+      "Africa Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cv-046",
+    "text": "Praia-born winger Nani played for which country?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Brazil",
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nani_(footballer)",
+    "checked": true
+  },
+  {
+    "id": "cv-047",
+    "text": "Which boxer won the first Olympic medal, in Paris?",
+    "answer": "David de Pina",
+    "accept": [
+      "Daniel de Pina",
+      "De Pina",
+      "Pina"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Verde_at_the_2024_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "cv-048",
+    "text": "Which wind and board sport is Sal famous for?",
+    "answer": "Kitesurfing",
+    "accept": [
+      "Windsurfing",
+      "Kite surfing",
+      "Kiteboarding",
+      "Surfing"
+    ],
+    "reject": [
+      "Skiing",
+      "Rowing"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sal%2C_Cape_Verde",
+    "checked": true
+  },
+  {
+    "id": "cv-049",
+    "text": "Which tall centre from the islands played at Real Madrid: Walter ...?",
+    "answer": "Tavares",
+    "accept": [
+      "Walter Tavares",
+      "Edy Tavares"
+    ],
+    "reject": [
+      "Mendes"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edy_Tavares",
+    "checked": true
+  },
+  {
+    "id": "cv-050",
+    "text": "Which captain Ryan scored at two Africa Cups?",
+    "answer": "Ryan Mendes",
+    "accept": [
+      "Mendes"
+    ],
+    "reject": [
+      "Tavares"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ryan_Mendes",
+    "checked": true
+  }
+]

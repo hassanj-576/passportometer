@@ -1,0 +1,54 @@
+Which country ruled Mauritania until 1960?|France||Spain;Portugal|hi e|Mauritania|(French|France)
+In which year did Mauritania become independent?|1960||1956;1975|hi e|Mauritania|1960
+Who was the first president?|Ould Daddah|Moktar Ould Daddah;Daddah;Mokhtar Ould Daddah|Taya|hi h|Moktar Ould Daddah|first
+Which old empire had its capital at Koumbi Saleh?|Ghana|Ghana Empire;Wagadou;Wagadu|Mali;Songhai|hi m|Koumbi Saleh|Ghana
+Which Berber dynasty that ruled Morocco began here?|Almoravids|Almoravid;The Almoravids|Almohads|hi h|Almoravid dynasty|(Mauritania|Berber|Sanhaja)
+Which French ship was wrecked off the coast in 1816?|Medusa|Méduse;La Méduse;The Medusa;Meduse|Titanic|hi m|French frigate Méduse (1810)|1816
+What is the capital?|Nouakchott||Nouadhibou;Atar|pl e|Nouakchott|capital
+Which giant "eye" of rings can be seen from space?|Richat|Richat Structure;Eye of the Sahara;Guelb er Richat|Aoukar|pl e|Richat Structure|(circular|eye|Eye)
+Which desert covers most of the land?|Sahara|The Sahara;Sahara Desert|Kalahari;Gobi|pl e|Mauritania|Sahara
+Which old desert town has libraries of old books?|Chinguetti||Kaédi;Rosso|pl m|Chinguetti|(librar|manuscript)
+Which second city had a bay full of shipwrecks?|Nouadhibou||Nouakchott;Atar|pl m|Nouadhibou|(ship|wreck)
+Which coastal bird park is on UNESCO's list?|Banc d'Arguin|Banc d'Arguin National Park;Arguin;Banc dArguin|Diawling;Djoudj|pl m|Banc d'Arguin National Park|bird
+Which river is the southern border?|Senegal|Senegal River;The Senegal|Niger;Gambia|pl e|Senegal River|Mauritania
+Which highest mountain is near Zouérat?|Kediet ej Jill|Kediet Ijill;Ijill;Kediet ej-Jill||pl h|Kediet ej Jill|highest
+Which great lone rock is in the desert: Ben ...?|Amera|Aicha|Nevis|pl h|Ben Amera|(monolith|rock)
+Which palm oasis gorge in the Adrar is a favourite?|Terjit||Siwa|pl h|Terjit|oasis
+Which old caravan town is known for its painted walls?|Oualata|Walata|Tichitt;Ouadane|pl h|Oualata|(paint|wall|decorat|caravan)
+Which plateau region has Atar and the old towns?|Adrar|Adrar Plateau|Tibesti;Aïr|pl m|Adrar Plateau|(Atar|plateau)
+Which country is to the east?|Mali||Niger;Libya|pl e|Mauritania|Mali
+Which strong sweet tea comes in three rounds?|Mint tea|Tea;Green tea;Atay;Attaya|Coffee|fo e|Mauritanian cuisine|(tea)
+Which rice and fish dish is the national one?|Thieboudienne|Thiéboudienne;Ceebu jen;Cheb;Thieb;Chebujin;Tiep;Marou we-llham|Couscous|fo e|Thieboudienne|Mauritania
+Which animal's milk is drunk fresh and cold?|Camel|Camels;Camel's milk;Zrig|Cow;Yak|fo e|Mauritanian cuisine|([Cc]amel)
+Which tiny steamed grains are eaten with meat?|Couscous|Cous cous;Kuskus|Rice;Quinoa|fo e|Mauritanian cuisine|[Cc]ouscous
+Which sweetened milk and water drink is for guests?|Zrig|Zrig drink|Lassi;Ayran|fo h|Mauritanian cuisine|([Zz]rig)
+Which dried meat is a desert food?|Tichtar|Tishtar;Kaddid;Jerky|Biltong|fo h|Mauritanian cuisine|(dried|[Tt]i[cs]htar)
+Which peanut stew is eaten in the south?|Mafé|Maafe;Mafe;Maffe|Yassa|fo m|Maafe|(peanut|West Africa)
+Which chicken dish has onions and lemon?|Yassa|Yassa poulet;Poulet yassa|Mafé|fo m|Mauritanian cuisine|([Yy]assa)
+Which eight-armed sea animal is a top export?|Octopus|Poulpe|Crab;Lobster|fo m|Economy of Mauritania|([Oo]ctopus|[Cc]ephalopod|fish)
+Which grey dried fish roe is a costly delicacy?|Bottarga|Poutargue;Botargo;Boutargue|Caviar|fo h|Bottarga|(Mauritania|mullet)
+What roast meat is served to honour a guest?|Lamb|Mechoui;Méchoui;Sheep;Goat;Camel|Pork;Chicken|fo m|Mauritanian cuisine|(lamb|goat|[Mm]echoui|[Mm]échoui)
+What currency is used?|Ouguiya|Mauritanian ouguiya;Ougiya|Dirham;Dinar|ev e|Mauritanian ouguiya|currency
+How many khoums make one unit of money?|5|Five|100;10|ev h|Mauritanian ouguiya|(five|5)
+What is the main colour of the flag?|Green||Blue;Yellow|ev e|Flag of Mauritania|green
+What colour stripes were added to the flag in 2017?|Red||Black;White|ev m|Flag of Mauritania|red
+What is the official language?|Arabic||French;Wolof|ev e|Mauritania|Arabic
+Which Arabic dialect do most people speak?|Hassaniya|Hassani;Hassānīya;Hassaniyya|Darija|ev m|Hassaniya Arabic|Mauritania
+Which ore rides on a train up to 2.5 km long?|Iron|Iron ore|Gold;Copper|ev e|Mauritania Railway|iron
+What do locals do on top of the iron ore train?|Ride|Travel;Ride for free;Sit;Sleep;Hitchhike;Ride it|Race|ev h|Mauritania Railway|(passenger|ride|atop|top)
+Which month has Independence Day?|November||June;August|ev h|Public holidays in Mauritania|November
+Which 2 shapes are on the flag: star and ...?|Crescent|Moon;Crescent moon|Sun;Cross|ev e|Flag of Mauritania|crescent
+Which loose blue robe do men wear?|Daraa|Derraa;Boubou;Darra;Draa;Dra'a;Deraa|Kilt;Thobe|cu m|Culture of Mauritania|([Dd]arr?a|[Dd]err?a|robe|boubou)
+Which long bright veil wrap do women wear?|Melhfa|Melahfa;Mlahfa;Malahfa;Mulafa|Sari;Abaya|cu m|Melhfa|([Mm]el[h]?a?[h]?fa|veil|wrap)
+Which harp do women griots play?|Ardin||Kora|cu h|Ardin (harp)|(harp|women)
+Which four-stringed lute do men griots play?|Tidinit|Tidinite|Oud;Banjo|cu h|Music of Mauritania|([Tt]idini)
+Which singer and harp player was the great diva?|Dimi Mint Abba|Dimi;Mint Abba|Umm Kulthum|cu h|Dimi Mint Abba|(sing|music)
+Which political job did singer Malouma win in 2007?|Senator|Politician|Mayor;Judge|cu h|Malouma|([Ss]enat|politic)
+Which film-maker made "Timbuktu" and "Bamako"?|Sissako|Abderrahmane Sissako|Sembène|cu m|Abderrahmane Sissako|Timbuktu
+Which 2021 film has Jodie Foster and Tahar Rahim: "The ..."?|Mauritanian||Moroccan|cu e|The Mauritanian|(Foster|Rahim)
+What do nomads live in: a khaima is a ...?|Tent|A tent|Cave;Boat|cu e|Culture of Mauritania|([Tt]ent|[Kk]ha[iy]ma)
+Which sand game is like draughts?|Srand|Dhamet;Zamma;Draughts;Dhamma|Chess|cu h|Zamma|(Mauritania|board)
+What are the footballers called: Lions of ...?|Chinguetti|Chinguitti|Atlas;Teranga|sp e|Mauritania national football team|Chinguetti
+Which former champions did the team beat at the 2023 Africa Cup?|Algeria||Egypt;Morocco|sp m|Mauritania national football team|Algeria
+Which sport is the most popular?|Football|Soccer|Cricket;Rugby|sp e|Football in Mauritania|[Ff]ootball
+Which rally's stages crossed the desert here until 2008?|Dakar|Dakar Rally;Paris-Dakar;Paris Dakar|Safari|sp m|Dakar Rally|Mauritania
