@@ -12,13 +12,16 @@ const ask = (code: string, words: string) => {
 };
 
 // Every game takes 3 easy, 4 medium and 3 hard, so small groups would come round again quickly.
+// The best-known countries get 100 questions; the rest get enough for three games without a repeat.
+const FAMOUS = "ae ar au bd br ca co de eg es fr gb gh gr id ie in it jp ke kr lk ma mx my ng nl np nz ph pk pl pt sa se th tr us vn za".split(" ");
 test.each(COUNTRIES.filter((c) => c.ready))("$name has enough questions at every level", ({ code }) => {
+  const [total, easy, medium, hard] = FAMOUS.includes(code) ? [100, 30, 30, 18] : [30, 9, 12, 9];
   const questions = load(code);
   const count = (level: string) => questions.filter((q) => q.difficulty === level).length;
-  expect(questions.length).toBeGreaterThanOrEqual(100);
-  expect(count("easy")).toBeGreaterThanOrEqual(30);
-  expect(count("medium")).toBeGreaterThanOrEqual(30);
-  expect(count("hard")).toBeGreaterThanOrEqual(18);
+  expect(questions.length).toBeGreaterThanOrEqual(total!);
+  expect(count("easy")).toBeGreaterThanOrEqual(easy!);
+  expect(count("medium")).toBeGreaterThanOrEqual(medium!);
+  expect(count("hard")).toBeGreaterThanOrEqual(hard!);
 });
 
 test.each([
@@ -85,6 +88,12 @@ test.each([
   ["it", "pick me up", ["tiramisu", "Tiramisù", "tiramasu"]],
   ["nl", "Sunflowers", ["van gogh", "Vincent van Gogh", "Van Goch"]],
   ["pt", "custard tart", ["nata", "pasteis de nata", "pastel de belem"]],
+  ["co", "scorpion kick", ["higuita", "Rene Higuita", "Higita"]],
+  ["ie", "black stout", ["guinness", "Guiness"]],
+  ["pl", "polonaises", ["chopin", "Fryderyk Chopin", "Shopin"]],
+  ["se", "Villa Villekulla", ["pippi", "Pippi Longstocking", "Pipi"]],
+  ["gr", "Greek Freak", ["giannis", "Antetokounmpo", "Yannis"]],
+  ["nz", "Everest", ["hillary", "Sir Edmund Hillary", "Hilary"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });
@@ -115,6 +124,8 @@ test.each([
   ["fr", "1998 final", ["Thierry Henry"]],
   ["es", "14 French Opens", ["Alcaraz"]],
   ["nl", "seat of government", ["Amsterdam"]],
+  ["ie", "2002 World Cup camp", ["Robbie Keane"]],
+  ["se", "Casablanca", ["Ingmar Bergman"]],
 ])("%s: %s refuses look-alikes", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
 });

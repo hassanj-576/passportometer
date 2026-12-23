@@ -1,0 +1,1746 @@
+[
+  {
+    "id": "co-001",
+    "text": "Which Liberator won Colombia's independence from Spain?",
+    "answer": "Bolívar",
+    "accept": [
+      "Bolivar",
+      "Simón Bolívar",
+      "Simon Bolivar"
+    ],
+    "reject": [
+      "Santander"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "checked": true
+  },
+  {
+    "id": "co-002",
+    "text": "Which 1819 battle sealed independence?",
+    "answer": "Boyacá",
+    "accept": [
+      "Battle of Boyacá",
+      "Boyaca",
+      "Battle of Boyaca"
+    ],
+    "reject": [
+      "Ayacucho"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Boyac%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "co-003",
+    "text": "Which golden legend drew the conquistadors?",
+    "answer": "El Dorado",
+    "accept": [
+      "Dorado"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/El_Dorado",
+    "checked": true
+  },
+  {
+    "id": "co-004",
+    "text": "Which people made the golden raft?",
+    "answer": "Muisca",
+    "accept": [
+      "Muiscas",
+      "Chibcha"
+    ],
+    "reject": [
+      "Tairona",
+      "Inca"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muisca_raft",
+    "checked": true
+  },
+  {
+    "id": "co-005",
+    "text": "Which general was called the Man of the Laws?",
+    "answer": "Santander",
+    "accept": [
+      "Francisco de Paula Santander"
+    ],
+    "reject": [
+      "Bolívar",
+      "Nariño"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Francisco_de_Paula_Santander",
+    "checked": true
+  },
+  {
+    "id": "co-006",
+    "text": "Which heroine was executed as a patriot spy in 1817?",
+    "answer": "La Pola",
+    "accept": [
+      "Policarpa Salavarrieta",
+      "Pola",
+      "Policarpa"
+    ],
+    "reject": [
+      "Manuela Beltrán"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Policarpa_Salavarrieta",
+    "checked": true
+  },
+  {
+    "id": "co-007",
+    "text": "Which land left Colombia in 1903?",
+    "answer": "Panama",
+    "accept": [
+      "Panamá"
+    ],
+    "reject": [
+      "Ecuador",
+      "Venezuela"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Secession_of_Panama_from_Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-008",
+    "text": "Which borrowed household item sparked the 1810 revolt?",
+    "answer": "Vase",
+    "accept": [
+      "Flower vase",
+      "Florero",
+      "Llorente's vase",
+      "Florero de Llorente"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Colombian_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "co-009",
+    "text": "What was the big country of Colombia, Venezuela and Ecuador?",
+    "answer": "Gran Colombia",
+    "accept": [
+      "Great Colombia"
+    ],
+    "reject": [
+      "New Granada"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gran_Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-010",
+    "text": "What is the capital of Colombia?",
+    "answer": "Bogotá",
+    "accept": [
+      "Bogota"
+    ],
+    "reject": [
+      "Medellín",
+      "Cali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "co-011",
+    "text": "Which city is called the City of Eternal Spring?",
+    "answer": "Medellín",
+    "accept": [
+      "Medellin"
+    ],
+    "reject": [
+      "Bogotá",
+      "Cali"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Medell%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "co-012",
+    "text": "Which walled Caribbean city has a fort and colourful balconies?",
+    "answer": "Cartagena",
+    "accept": [
+      "Cartagena de Indias"
+    ],
+    "reject": [
+      "Santa Marta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cartagena%2C_Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-013",
+    "text": "Which city is the capital of salsa?",
+    "answer": "Cali",
+    "accept": [
+      "Santiago de Cali"
+    ],
+    "reject": [
+      "Barranquilla"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cali",
+    "checked": true
+  },
+  {
+    "id": "co-014",
+    "text": "Which mountain watches over Bogotá with a church on top?",
+    "answer": "Monserrate",
+    "accept": [],
+    "reject": [
+      "Guadalupe"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monserrate",
+    "checked": true
+  },
+  {
+    "id": "co-015",
+    "text": "Which town has a cathedral inside a salt mine?",
+    "answer": "Zipaquirá",
+    "accept": [
+      "Zipaquira"
+    ],
+    "reject": [
+      "Nemocón"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salt_Cathedral_of_Zipaquir%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "co-016",
+    "text": "Which is the longest river entirely within Colombia?",
+    "answer": "Magdalena",
+    "accept": [
+      "The Magdalena",
+      "Río Magdalena",
+      "Rio Magdalena"
+    ],
+    "reject": [
+      "Cauca",
+      "Amazon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Magdalena_River",
+    "checked": true
+  },
+  {
+    "id": "co-017",
+    "text": "Which river turns five colours?",
+    "answer": "Caño Cristales",
+    "accept": [
+      "Cano Cristales"
+    ],
+    "reject": [
+      "Magdalena"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales",
+    "checked": true
+  },
+  {
+    "id": "co-018",
+    "text": "Which big rock near Guatapé has zigzag stairs?",
+    "answer": "El Peñol",
+    "accept": [
+      "Piedra del Peñol",
+      "El Penol",
+      "Peñol",
+      "Piedra del Penol",
+      "Penol"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_Pe%C3%B1%C3%B3n_de_Guatap%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "co-019",
+    "text": "Which lost city lies in the Sierra Nevada?",
+    "answer": "Ciudad Perdida",
+    "accept": [
+      "Lost City",
+      "Teyuna"
+    ],
+    "reject": [
+      "Machu Picchu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+    "checked": true
+  },
+  {
+    "id": "co-020",
+    "text": "Which national park near Santa Marta has jungle beaches?",
+    "answer": "Tayrona",
+    "accept": [],
+    "reject": [
+      "Los Nevados"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tayrona_National_Natural_Park",
+    "checked": true
+  },
+  {
+    "id": "co-021",
+    "text": "Which valley is full of giant wax palms?",
+    "answer": "Cocora",
+    "accept": [
+      "Cocora Valley",
+      "Valle de Cocora"
+    ],
+    "reject": [
+      "Aburrá"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cocora_Valley",
+    "checked": true
+  },
+  {
+    "id": "co-022",
+    "text": "Which wax tree is the national tree?",
+    "answer": "Wax palm",
+    "accept": [
+      "Palm",
+      "Quindío wax palm",
+      "Palma de cera",
+      "Palm tree"
+    ],
+    "reject": [
+      "Ceiba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ceroxylon_quindiuense",
+    "checked": true
+  },
+  {
+    "id": "co-023",
+    "text": "Which seahorse-shaped island lies near Nicaragua?",
+    "answer": "San Andrés",
+    "accept": [
+      "San Andres"
+    ],
+    "reject": [
+      "Providencia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/San_Andr%C3%A9s_(island)",
+    "checked": true
+  },
+  {
+    "id": "co-024",
+    "text": "Which jungle city sits on the Amazon in the far south?",
+    "answer": "Leticia",
+    "accept": [],
+    "reject": [
+      "Mitú"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leticia%2C_Amazonas",
+    "checked": true
+  },
+  {
+    "id": "co-025",
+    "text": "Which desert peninsula is the northern tip?",
+    "answer": "La Guajira",
+    "accept": [
+      "Guajira"
+    ],
+    "reject": [
+      "Tatacoa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Guajira_Peninsula",
+    "checked": true
+  },
+  {
+    "id": "co-026",
+    "text": "Which red and grey desert is in Huila?",
+    "answer": "Tatacoa",
+    "accept": [
+      "Tatacoa Desert"
+    ],
+    "reject": [
+      "Guajira"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tatacoa_Desert",
+    "checked": true
+  },
+  {
+    "id": "co-027",
+    "text": "Which archaeological park has stone statues in Huila?",
+    "answer": "San Agustín",
+    "accept": [
+      "San Agustin"
+    ],
+    "reject": [
+      "Tierradentro"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/San_Agust%C3%ADn_Archaeological_Park",
+    "checked": true
+  },
+  {
+    "id": "co-028",
+    "text": "Which colonial town has a vast cobbled square in Boyacá?",
+    "answer": "Villa de Leyva",
+    "accept": [
+      "Leyva"
+    ],
+    "reject": [
+      "Barichara"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Villa_de_Leyva",
+    "checked": true
+  },
+  {
+    "id": "co-029",
+    "text": "Which Bogotá museum has pre-Hispanic treasure?",
+    "answer": "Gold Museum",
+    "accept": [
+      "Museo del Oro",
+      "Gold",
+      "The Gold Museum"
+    ],
+    "reject": [
+      "Botero Museum"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gold_Museum%2C_Bogot%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "co-030",
+    "text": "Which hillside district of Medellín has outdoor escalators?",
+    "answer": "Comuna 13",
+    "accept": [
+      "Comuna Trece",
+      "13",
+      "San Javier"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Medell%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "co-031",
+    "text": "Which port city hosts the big February carnival?",
+    "answer": "Barranquilla",
+    "accept": [],
+    "reject": [
+      "Cartagena",
+      "Santa Marta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barranquilla_Carnival",
+    "checked": true
+  },
+  {
+    "id": "co-032",
+    "text": "Which plains stretch east to Venezuela?",
+    "answer": "Llanos",
+    "accept": [
+      "Los Llanos",
+      "The Llanos"
+    ],
+    "reject": [
+      "Pampas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Llanos",
+    "checked": true
+  },
+  {
+    "id": "co-033",
+    "text": "Which sea touches the north coast?",
+    "answer": "Caribbean",
+    "accept": [
+      "Caribbean Sea",
+      "The Caribbean",
+      "Atlantic"
+    ],
+    "reject": [
+      "Mediterranean"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-034",
+    "text": "Which mountains split into three ranges here?",
+    "answer": "Andes",
+    "accept": [
+      "The Andes"
+    ],
+    "reject": [
+      "Rockies"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "checked": true
+  },
+  {
+    "id": "co-035",
+    "text": "Which volcano erupted in 1985 and buried Armero?",
+    "answer": "Nevado del Ruiz",
+    "accept": [
+      "Ruiz"
+    ],
+    "reject": [
+      "Galeras"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nevado_del_Ruiz",
+    "checked": true
+  },
+  {
+    "id": "co-036",
+    "text": "Who won the Golden Boot at the 2014 World Cup?",
+    "answer": "James Rodríguez",
+    "accept": [
+      "James",
+      "James Rodriguez",
+      "Rodríguez",
+      "Rodriguez"
+    ],
+    "reject": [
+      "Falcao"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/James_Rodr%C3%ADguez",
+    "checked": true
+  },
+  {
+    "id": "co-037",
+    "text": "Which striker is nicknamed El Tigre?",
+    "answer": "Falcao",
+    "accept": [
+      "Radamel Falcao"
+    ],
+    "reject": [
+      "James"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Radamel_Falcao",
+    "checked": true
+  },
+  {
+    "id": "co-038",
+    "text": "Which frizzy-haired midfielder was captain in the 1990s?",
+    "answer": "Valderrama",
+    "accept": [
+      "Carlos Valderrama",
+      "El Pibe",
+      "Pibe"
+    ],
+    "reject": [
+      "Asprilla",
+      "Rincón"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Valderrama",
+    "checked": true
+  },
+  {
+    "id": "co-039",
+    "text": "Which goalkeeper made the scorpion kick?",
+    "answer": "Higuita",
+    "accept": [
+      "René Higuita",
+      "Rene Higuita"
+    ],
+    "reject": [
+      "Ospina"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Higuita",
+    "checked": true
+  },
+  {
+    "id": "co-040",
+    "text": "Which Liverpool winger's father was freed from kidnappers in 2023?",
+    "answer": "Luis Díaz",
+    "accept": [
+      "Luis Diaz",
+      "Díaz",
+      "Diaz",
+      "Lucho"
+    ],
+    "reject": [
+      "Cuadrado"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luis_D%C3%ADaz_(footballer%2C_born_1997)",
+    "checked": true
+  },
+  {
+    "id": "co-041",
+    "text": "Which winger from Necoclí starred for Juventus?",
+    "answer": "Cuadrado",
+    "accept": [
+      "Juan Cuadrado"
+    ],
+    "reject": [
+      "Zapata"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Cuadrado",
+    "checked": true
+  },
+  {
+    "id": "co-042",
+    "text": "Which team did Colombia beat 5-0 away in 1993?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [
+      "Brazil"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Colombia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "co-043",
+    "text": "Which Medellín club won the Libertadores in 1989 and 2016?",
+    "answer": "Nacional",
+    "accept": [
+      "Atlético Nacional",
+      "Atletico Nacional"
+    ],
+    "reject": [
+      "Medellín",
+      "Millonarios"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Nacional",
+    "checked": true
+  },
+  {
+    "id": "co-044",
+    "text": "Which cyclist won the 2019 Tour de France?",
+    "answer": "Egan Bernal",
+    "accept": [
+      "Bernal"
+    ],
+    "reject": [
+      "Nairo Quintana",
+      "Urán"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Egan_Bernal",
+    "checked": true
+  },
+  {
+    "id": "co-045",
+    "text": "Which climber from Boyacá won the 2014 Giro?",
+    "answer": "Nairo Quintana",
+    "accept": [
+      "Quintana",
+      "Nairo"
+    ],
+    "reject": [
+      "Bernal"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nairo_Quintana",
+    "checked": true
+  },
+  {
+    "id": "co-046",
+    "text": "Which BMX rider won gold in London and Rio?",
+    "answer": "Mariana Pajón",
+    "accept": [
+      "Mariana Pajon",
+      "Pajón",
+      "Pajon"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mariana_Paj%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "co-047",
+    "text": "Which triple jumper won gold in Rio?",
+    "answer": "Ibargüen",
+    "accept": [
+      "Caterine Ibargüen",
+      "Ibarguen",
+      "Caterine Ibarguen"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caterine_Ibarg%C3%BCen",
+    "checked": true
+  },
+  {
+    "id": "co-048",
+    "text": "Which weightlifter won the country's first Olympic gold?",
+    "answer": "Urrutia",
+    "accept": [
+      "María Isabel Urrutia",
+      "Maria Isabel Urrutia"
+    ],
+    "reject": [
+      "Figueroa"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Isabel_Urrutia",
+    "checked": true
+  },
+  {
+    "id": "co-049",
+    "text": "Which F1 driver won the Monaco Grand Prix in 2003?",
+    "answer": "Montoya",
+    "accept": [
+      "Juan Pablo Montoya"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Pablo_Montoya",
+    "checked": true
+  },
+  {
+    "id": "co-050",
+    "text": "Which national sport throws metal discs at gunpowder?",
+    "answer": "Tejo",
+    "accept": [],
+    "reject": [
+      "Rana"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tejo_(sport)",
+    "checked": true
+  },
+  {
+    "id": "co-051",
+    "text": "Which teenager scored against Germany at the 2023 World Cup?",
+    "answer": "Linda Caicedo",
+    "accept": [
+      "Caicedo"
+    ],
+    "reject": [
+      "Mayra Ramírez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Linda_Caicedo",
+    "checked": true
+  },
+  {
+    "id": "co-052",
+    "text": "Which tennis pair won Wimbledon doubles in 2019: Farah and ...?",
+    "answer": "Cabal",
+    "accept": [
+      "Juan Sebastián Cabal",
+      "Robert Farah",
+      "Juan Sebastian Cabal"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Cabal",
+    "checked": true
+  },
+  {
+    "id": "co-053",
+    "text": "Which flat corn cake is eaten at any meal?",
+    "answer": "Arepa",
+    "accept": [
+      "Arepas"
+    ],
+    "reject": [
+      "Tortilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arepa",
+    "checked": true
+  },
+  {
+    "id": "co-054",
+    "text": "Which huge plate has beans, rice, egg, avocado and chicharrón?",
+    "answer": "Bandeja paisa",
+    "accept": [
+      "Paisa",
+      "Bandeja"
+    ],
+    "reject": [
+      "Sancocho"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bandeja_paisa",
+    "checked": true
+  },
+  {
+    "id": "co-055",
+    "text": "Which chicken and potato soup is Bogotá's own?",
+    "answer": "Ajiaco",
+    "accept": [],
+    "reject": [
+      "Sancocho"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ajiaco",
+    "checked": true
+  },
+  {
+    "id": "co-056",
+    "text": "Which hearty meat and plantain soup is for Sundays?",
+    "answer": "Sancocho",
+    "accept": [],
+    "reject": [
+      "Ajiaco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sancocho",
+    "checked": true
+  },
+  {
+    "id": "co-057",
+    "text": "Which whole stuffed pig comes from Tolima?",
+    "answer": "Lechona",
+    "accept": [],
+    "reject": [
+      "Fritanga"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "co-058",
+    "text": "Which corn dough parcel is wrapped in leaves?",
+    "answer": "Tamal",
+    "accept": [
+      "Tamales"
+    ],
+    "reject": [
+      "Empanada"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamale",
+    "checked": true
+  },
+  {
+    "id": "co-059",
+    "text": "Which cheese balls are a Christmas treat?",
+    "answer": "Buñuelos",
+    "accept": [
+      "Bunuelos",
+      "Buñuelo"
+    ],
+    "reject": [
+      "Pandebono"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bu%C3%B1uelo",
+    "checked": true
+  },
+  {
+    "id": "co-060",
+    "text": "Which custard-like Christmas dessert is eaten with buñuelos?",
+    "answer": "Natilla",
+    "accept": [
+      "Natillas"
+    ],
+    "reject": [
+      "Arequipe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manjar_blanco",
+    "checked": true
+  },
+  {
+    "id": "co-061",
+    "text": "Which cheese bread comes from Valle del Cauca?",
+    "answer": "Pandebono",
+    "accept": [
+      "Pan de bono"
+    ],
+    "reject": [
+      "Almojábana"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pandebono",
+    "checked": true
+  },
+  {
+    "id": "co-062",
+    "text": "Which waffle sandwich is filled with caramel?",
+    "answer": "Obleas",
+    "accept": [
+      "Oblea"
+    ],
+    "reject": [
+      "Alfajor"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oblea",
+    "checked": true
+  },
+  {
+    "id": "co-063",
+    "text": "What is caramel milk spread called?",
+    "answer": "Arequipe",
+    "accept": [
+      "Dulce de leche"
+    ],
+    "reject": [
+      "Natilla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dulce_de_leche",
+    "checked": true
+  },
+  {
+    "id": "co-064",
+    "text": "Which unrefined cane sugar comes in blocks?",
+    "answer": "Panela",
+    "accept": [
+      "Piloncillo"
+    ],
+    "reject": [
+      "Azúcar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panela",
+    "checked": true
+  },
+  {
+    "id": "co-065",
+    "text": "What is hot water sweetened with panela called?",
+    "answer": "Aguapanela",
+    "accept": [
+      "Agua de panela"
+    ],
+    "reject": [
+      "Tinto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aguapanela",
+    "checked": true
+  },
+  {
+    "id": "co-066",
+    "text": "What is a small black coffee called?",
+    "answer": "Tinto",
+    "accept": [
+      "Un tinto"
+    ],
+    "reject": [
+      "Perico"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "co-067",
+    "text": "Which anise spirit is the national drink?",
+    "answer": "Aguardiente",
+    "accept": [
+      "Guaro"
+    ],
+    "reject": [
+      "Rum"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aguardiente",
+    "checked": true
+  },
+  {
+    "id": "co-068",
+    "text": "Which farmer with a mule sells the nation's coffee?",
+    "answer": "Juan Valdez",
+    "accept": [
+      "Valdez"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Juan_Valdez",
+    "checked": true
+  },
+  {
+    "id": "co-069",
+    "text": "What do people put in hot chocolate in Bogotá?",
+    "answer": "Cheese",
+    "accept": [
+      "Queso"
+    ],
+    "reject": [
+      "Marshmallows"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hot_chocolate",
+    "checked": true
+  },
+  {
+    "id": "co-070",
+    "text": "Which insects are roasted and eaten in Santander?",
+    "answer": "Ants",
+    "accept": [
+      "Ant",
+      "Hormigas",
+      "Hormigas culonas",
+      "Culonas",
+      "Hormiga culona",
+      "Big-bottomed ants",
+      "Leafcutter ants"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Atta_laevigata",
+    "checked": true
+  },
+  {
+    "id": "co-071",
+    "text": "Which egg-filled fried arepa is from the coast?",
+    "answer": "Arepa de huevo",
+    "accept": [
+      "De huevo",
+      "Egg arepa",
+      "Arepa e huevo",
+      "Arepa'e huevo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arepa",
+    "checked": true
+  },
+  {
+    "id": "co-072",
+    "text": "Which fruit makes the drink lulada?",
+    "answer": "Lulo",
+    "accept": [
+      "Naranjilla"
+    ],
+    "reject": [
+      "Maracuyá"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Solanum_quitoense",
+    "checked": true
+  },
+  {
+    "id": "co-073",
+    "text": "Which pink soda is mixed with beer in a refajo?",
+    "answer": "Colombiana",
+    "accept": [
+      "Postobón",
+      "Kola Román"
+    ],
+    "reject": [
+      "Pony Malta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Postob%C3%B3n",
+    "checked": true
+  },
+  {
+    "id": "co-074",
+    "text": "Who wrote \"One Hundred Years of Solitude\"?",
+    "answer": "García Márquez",
+    "accept": [
+      "Garcia Marquez",
+      "Gabriel García Márquez",
+      "Gabriel Garcia Marquez",
+      "Gabo",
+      "Márquez",
+      "Marquez"
+    ],
+    "reject": [
+      "Vargas Llosa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+    "checked": true
+  },
+  {
+    "id": "co-075",
+    "text": "In which fictional town does \"One Hundred Years of Solitude\" happen?",
+    "answer": "Macondo",
+    "accept": [],
+    "reject": [
+      "Aracataca"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Macondo",
+    "checked": true
+  },
+  {
+    "id": "co-076",
+    "text": "Which singer said \"Hips Don't Lie\"?",
+    "answer": "Shakira",
+    "accept": [],
+    "reject": [
+      "Karol G"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shakira",
+    "checked": true
+  },
+  {
+    "id": "co-077",
+    "text": "Which reggaeton star calls herself La Bichota?",
+    "answer": "Karol G",
+    "accept": [
+      "Karol"
+    ],
+    "reject": [
+      "Shakira",
+      "Becky G"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Karol_G",
+    "checked": true
+  },
+  {
+    "id": "co-078",
+    "text": "Which singer made \"Mi Gente\"?",
+    "answer": "J Balvin",
+    "accept": [
+      "Balvin",
+      "José Balvin"
+    ],
+    "reject": [
+      "Maluma"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/J_Balvin",
+    "checked": true
+  },
+  {
+    "id": "co-079",
+    "text": "Which singer from Medellín calls himself \"baby\"?",
+    "answer": "Maluma",
+    "accept": [],
+    "reject": [
+      "J Balvin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maluma",
+    "checked": true
+  },
+  {
+    "id": "co-080",
+    "text": "Which singer made \"La Camisa Negra\"?",
+    "answer": "Juanes",
+    "accept": [],
+    "reject": [
+      "Carlos Vives"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Juanes",
+    "checked": true
+  },
+  {
+    "id": "co-081",
+    "text": "Who brought vallenato pop with \"La Tierra del Olvido\"?",
+    "answer": "Carlos Vives",
+    "accept": [
+      "Vives"
+    ],
+    "reject": [
+      "Juanes"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Vives",
+    "checked": true
+  },
+  {
+    "id": "co-082",
+    "text": "Which accordion music comes from Valledupar?",
+    "answer": "Vallenato",
+    "accept": [],
+    "reject": [
+      "Cumbia"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vallenato",
+    "checked": true
+  },
+  {
+    "id": "co-083",
+    "text": "Which drum and flute dance is danced with candles?",
+    "answer": "Cumbia",
+    "accept": [],
+    "reject": [
+      "Vallenato"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+    "checked": true
+  },
+  {
+    "id": "co-084",
+    "text": "Which artist painted plump people?",
+    "answer": "Botero",
+    "accept": [
+      "Fernando Botero"
+    ],
+    "reject": [
+      "Obregón"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Botero",
+    "checked": true
+  },
+  {
+    "id": "co-085",
+    "text": "Which animated Disney film is set in Colombia?",
+    "answer": "Encanto",
+    "accept": [],
+    "reject": [
+      "Coco"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Encanto",
+    "checked": true
+  },
+  {
+    "id": "co-086",
+    "text": "Which family in \"Encanto\" has magic gifts?",
+    "answer": "Madrigal",
+    "accept": [
+      "Madrigals",
+      "The Madrigals",
+      "Family Madrigal"
+    ],
+    "reject": [
+      "Rivera"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Encanto",
+    "checked": true
+  },
+  {
+    "id": "co-087",
+    "text": "Which telenovela became \"Ugly Betty\"?",
+    "answer": "Yo soy Betty",
+    "accept": [
+      "Yo soy Betty, la fea",
+      "Betty la fea",
+      "Betty",
+      "Betty, la fea"
+    ],
+    "reject": [
+      "Café"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yo_soy_Betty%2C_la_fea",
+    "checked": true
+  },
+  {
+    "id": "co-088",
+    "text": "Which Oscar-nominated 2015 film is set on an Amazon river?",
+    "answer": "Embrace",
+    "accept": [
+      "Embrace of the Serpent",
+      "El abrazo de la serpiente"
+    ],
+    "reject": [
+      "Encanto"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Embrace_of_the_Serpent",
+    "checked": true
+  },
+  {
+    "id": "co-089",
+    "text": "Which Barranquilla-born actor starred in \"Modern Family\"?",
+    "answer": "Sofía Vergara",
+    "accept": [
+      "Sofia Vergara",
+      "Vergara"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sof%C3%ADa_Vergara",
+    "checked": true
+  },
+  {
+    "id": "co-090",
+    "text": "Which salsa singer made \"La Rebelión\"?",
+    "answer": "Joe Arroyo",
+    "accept": [
+      "Arroyo"
+    ],
+    "reject": [
+      "Niche"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joe_Arroyo",
+    "checked": true
+  },
+  {
+    "id": "co-091",
+    "text": "Which Cali salsa group sings \"Cali Pachanguero\"?",
+    "answer": "Grupo Niche",
+    "accept": [
+      "Niche"
+    ],
+    "reject": [
+      "Guayacán"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Grupo_Niche",
+    "checked": true
+  },
+  {
+    "id": "co-092",
+    "text": "Which handwoven bag do the Wayuu make?",
+    "answer": "Mochila",
+    "accept": [
+      "Mochilas",
+      "Mochila wayuu"
+    ],
+    "reject": [
+      "Ruana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wayuu_people",
+    "checked": true
+  },
+  {
+    "id": "co-093",
+    "text": "Which woven hat is a national symbol?",
+    "answer": "Vueltiao",
+    "accept": [
+      "Sombrero vueltiao",
+      "Vueltiaos",
+      "Sombrero"
+    ],
+    "reject": [
+      "Panama hat"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sombrero_vueltiao",
+    "checked": true
+  },
+  {
+    "id": "co-094",
+    "text": "Which wool poncho warms the Andes?",
+    "answer": "Ruana",
+    "accept": [
+      "Una ruana"
+    ],
+    "reject": [
+      "Mochila"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ruana",
+    "checked": true
+  },
+  {
+    "id": "co-095",
+    "text": "Which giant flowers festival fills Medellín in August?",
+    "answer": "Flower Festival",
+    "accept": [
+      "Feria de las Flores",
+      "Festival of the Flowers",
+      "Flower fair",
+      "Festival of Flowers"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Festival_of_the_Flowers",
+    "checked": true
+  },
+  {
+    "id": "co-096",
+    "text": "What do flower-festival marchers in Medellín carry on their backs?",
+    "answer": "Silletas",
+    "accept": [
+      "Silleta",
+      "Flowers",
+      "Flower silletas"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sillero",
+    "checked": true
+  },
+  {
+    "id": "co-097",
+    "text": "Which city hosts Black and White Carnival?",
+    "answer": "Pasto",
+    "accept": [
+      "San Juan de Pasto"
+    ],
+    "reject": [
+      "Popayán"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Blacks_and_Whites'_Carnival",
+    "checked": true
+  },
+  {
+    "id": "co-098",
+    "text": "Which Colombian scientist sought a malaria vaccine?",
+    "answer": "Patarroyo",
+    "accept": [
+      "Manuel Elkin Patarroyo",
+      "Manuel Patarroyo"
+    ],
+    "reject": [
+      "Llinás"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Manuel_Elkin_Patarroyo",
+    "checked": true
+  },
+  {
+    "id": "co-099",
+    "text": "Which president won the 2016 Nobel Peace Prize?",
+    "answer": "Santos",
+    "accept": [
+      "Juan Manuel Santos"
+    ],
+    "reject": [
+      "Uribe",
+      "Petro"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juan_Manuel_Santos",
+    "checked": true
+  },
+  {
+    "id": "co-100",
+    "text": "Which Colombian won Miss Universe 2014?",
+    "answer": "Paulina Vega",
+    "accept": [
+      "Vega"
+    ],
+    "reject": [
+      "Luz Marina Zuluaga"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paulina_Vega",
+    "checked": true
+  },
+  {
+    "id": "co-101",
+    "text": "Which woman became the first Black vice president in 2022?",
+    "answer": "Francia Márquez",
+    "accept": [
+      "Francia Marquez",
+      "Márquez",
+      "Marquez"
+    ],
+    "reject": [
+      "Marta Lucía Ramírez"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francia_M%C3%A1rquez",
+    "checked": true
+  },
+  {
+    "id": "co-102",
+    "text": "What currency is used?",
+    "answer": "Peso",
+    "accept": [
+      "Colombian peso",
+      "Pesos"
+    ],
+    "reject": [
+      "Bolívar",
+      "Sol"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombian_peso",
+    "checked": true
+  },
+  {
+    "id": "co-103",
+    "text": "Which colour fills half of the flag?",
+    "answer": "Yellow",
+    "accept": [
+      "Amarillo"
+    ],
+    "reject": [
+      "Blue",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-104",
+    "text": "Which bird is on the coat of arms?",
+    "answer": "Condor",
+    "accept": [
+      "Andean condor",
+      "Cóndor"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Colombia",
+    "checked": true
+  },
+  {
+    "id": "co-105",
+    "text": "Which flower is the national flower?",
+    "answer": "Orchid",
+    "accept": [
+      "Orquídea",
+      "Orquidea",
+      "Orchids"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cattleya_trianae",
+    "checked": true
+  },
+  {
+    "id": "co-106",
+    "text": "Which green gem is mined at Muzo?",
+    "answer": "Emerald",
+    "accept": [
+      "Emeralds",
+      "Esmeralda"
+    ],
+    "reject": [
+      "Jade"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombian_emeralds",
+    "checked": true
+  },
+  {
+    "id": "co-107",
+    "text": "What do you call people from Antioquia?",
+    "answer": "Paisas",
+    "accept": [
+      "Paisa"
+    ],
+    "reject": [
+      "Costeños",
+      "Rolos"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paisa_people",
+    "checked": true
+  },
+  {
+    "id": "co-108",
+    "text": "What are people born in Bogotá called?",
+    "answer": "Rolos",
+    "accept": [
+      "Rolo",
+      "Cachacos",
+      "Cachaco",
+      "Bogotanos",
+      "Bogotano"
+    ],
+    "reject": [
+      "Paisas"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+    "checked": true
+  },
+  {
+    "id": "co-109",
+    "text": "Which slang word means \"cool\"?",
+    "answer": "Chévere",
+    "accept": [
+      "Chevere",
+      "Bacano",
+      "Bacán",
+      "Chimba"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombian_Spanish",
+    "checked": true
+  },
+  {
+    "id": "co-110",
+    "text": "Which slang word means \"What's up?\"?",
+    "answer": "Quiubo",
+    "accept": [
+      "Qué más",
+      "Que mas",
+      "Quihubo"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Colombian_Spanish",
+    "checked": true
+  },
+  {
+    "id": "co-111",
+    "text": "Which candle night opens Christmas on 7 December?",
+    "answer": "Velitas",
+    "accept": [
+      "Day of the Little Candles",
+      "Día de las Velitas",
+      "Dia de las Velitas",
+      "Little Candles",
+      "Noche de las velitas"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Day_of_the_Little_Candles",
+    "checked": true
+  },
+  {
+    "id": "co-112",
+    "text": "Which red bus system moves Bogotá?",
+    "answer": "TransMilenio",
+    "accept": [
+      "Transmilenio"
+    ],
+    "reject": [
+      "Metro"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/TransMilenio",
+    "checked": true
+  },
+  {
+    "id": "co-113",
+    "text": "What closes to cars in Bogotá on Sundays for bikes?",
+    "answer": "Ciclovía",
+    "accept": [
+      "Ciclovia",
+      "Roads",
+      "Streets"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ciclov%C3%ADa",
+    "checked": true
+  }
+]

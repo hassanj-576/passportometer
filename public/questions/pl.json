@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "pl-001",
+    "text": "Which trade union did Lech Wałęsa lead?",
+    "answer": "Solidarity",
+    "accept": [
+      "Solidarność",
+      "Solidarnosc"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Solidarity_(Polish_trade_union)",
+    "checked": true
+  },
+  {
+    "id": "pl-002",
+    "text": "Which king is said to have found Poland wooden and left it stone?",
+    "answer": "Casimir III",
+    "accept": [
+      "Casimir the Great",
+      "Kazimierz Wielki",
+      "Casimir",
+      "Kazimierz"
+    ],
+    "reject": [
+      "Mieszko"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Casimir_III_the_Great",
+    "checked": true
+  },
+  {
+    "id": "pl-003",
+    "text": "Which king saved Vienna from the Ottomans in 1683?",
+    "answer": "Sobieski",
+    "accept": [
+      "John III Sobieski",
+      "Jan III Sobieski",
+      "Jan Sobieski"
+    ],
+    "reject": [
+      "Batory"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_III_Sobieski",
+    "checked": true
+  },
+  {
+    "id": "pl-004",
+    "text": "Which 1410 battle crushed the Teutonic Knights?",
+    "answer": "Grunwald",
+    "accept": [
+      "Battle of Grunwald",
+      "Tannenberg"
+    ],
+    "reject": [
+      "Vienna"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+    "checked": true
+  },
+  {
+    "id": "pl-005",
+    "text": "Which duke's baptism in 966 began the state?",
+    "answer": "Mieszko",
+    "accept": [
+      "Mieszko I"
+    ],
+    "reject": [
+      "Bolesław"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mieszko_I",
+    "checked": true
+  },
+  {
+    "id": "pl-006",
+    "text": "Which country formed a commonwealth with Poland in 1569?",
+    "answer": "Lithuania",
+    "accept": [
+      "Litwa"
+    ],
+    "reject": [
+      "Ukraine",
+      "Hungary"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Union_of_Lublin",
+    "checked": true
+  },
+  {
+    "id": "pl-007",
+    "text": "Which marshal led Poland when it regained independence in 1918?",
+    "answer": "Piłsudski",
+    "accept": [
+      "Pilsudski",
+      "Józef Piłsudski",
+      "Jozef Pilsudski"
+    ],
+    "reject": [
+      "Dmowski"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski",
+    "checked": true
+  },
+  {
+    "id": "pl-008",
+    "text": "In which year was the Warsaw Uprising?",
+    "answer": "1944",
+    "accept": [],
+    "reject": [
+      "1943",
+      "1939"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+    "checked": true
+  },
+  {
+    "id": "pl-009",
+    "text": "Which day in May 1791 gave Europe an early constitution?",
+    "answer": "3 May",
+    "accept": [
+      "May 3",
+      "Third of May",
+      "3rd May",
+      "3",
+      "3rd of May"
+    ],
+    "reject": [
+      "1 May"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_3_May_1791",
+    "checked": true
+  },
+  {
+    "id": "pl-010",
+    "text": "Which general led a 1794 uprising and fought in America?",
+    "answer": "Kościuszko",
+    "accept": [
+      "Kosciuszko",
+      "Tadeusz Kościuszko",
+      "Tadeusz Kosciuszko"
+    ],
+    "reject": [
+      "Pułaski"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tadeusz_Ko%C5%9Bciuszko",
+    "checked": true
+  },
+  {
+    "id": "pl-011",
+    "text": "Which cavalry riders wore wings?",
+    "answer": "Hussars",
+    "accept": [
+      "Winged hussars",
+      "Husaria",
+      "Polish hussars",
+      "Hussar"
+    ],
+    "reject": [
+      "Uhlans"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Polish_hussars",
+    "checked": true
+  },
+  {
+    "id": "pl-012",
+    "text": "How many times was Poland partitioned in the 1700s?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "2",
+      "4"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Partitions_of_Poland",
+    "checked": true
+  },
+  {
+    "id": "pl-013",
+    "text": "What is the capital of Poland?",
+    "answer": "Warsaw",
+    "accept": [
+      "Warszawa"
+    ],
+    "reject": [
+      "Kraków"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Warsaw",
+    "checked": true
+  },
+  {
+    "id": "pl-014",
+    "text": "Which former royal capital has Wawel Castle?",
+    "answer": "Kraków",
+    "accept": [
+      "Krakow",
+      "Cracow"
+    ],
+    "reject": [
+      "Warsaw",
+      "Lublin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wawel_Castle",
+    "checked": true
+  },
+  {
+    "id": "pl-015",
+    "text": "Which is the longest river?",
+    "answer": "Vistula",
+    "accept": [
+      "Wisła",
+      "Wisla"
+    ],
+    "reject": [
+      "Oder",
+      "Odra"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vistula",
+    "checked": true
+  },
+  {
+    "id": "pl-016",
+    "text": "Which sea lies to the north?",
+    "answer": "Baltic",
+    "accept": [
+      "Baltic Sea",
+      "The Baltic"
+    ],
+    "reject": [
+      "North Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baltic_Sea",
+    "checked": true
+  },
+  {
+    "id": "pl-017",
+    "text": "Which port city has a Neptune fountain and shipyard fame?",
+    "answer": "Gdańsk",
+    "accept": [
+      "Gdansk",
+      "Danzig"
+    ],
+    "reject": [
+      "Gdynia",
+      "Szczecin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+    "checked": true
+  },
+  {
+    "id": "pl-018",
+    "text": "Which city is full of small bronze dwarfs?",
+    "answer": "Wrocław",
+    "accept": [
+      "Wroclaw"
+    ],
+    "reject": [
+      "Poznań"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wroc%C5%82aw_Dwarfs",
+    "checked": true
+  },
+  {
+    "id": "pl-019",
+    "text": "Which city has headbutting mechanical goats?",
+    "answer": "Poznań",
+    "accept": [
+      "Poznan"
+    ],
+    "reject": [
+      "Toruń"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pozna%C5%84_Town_Hall",
+    "checked": true
+  },
+  {
+    "id": "pl-020",
+    "text": "Which gingerbread city was Copernicus's birthplace?",
+    "answer": "Toruń",
+    "accept": [
+      "Torun"
+    ],
+    "reject": [
+      "Kraków"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toru%C5%84",
+    "checked": true
+  },
+  {
+    "id": "pl-021",
+    "text": "Which salt mine near Kraków has a chapel carved in salt?",
+    "answer": "Wieliczka",
+    "accept": [],
+    "reject": [
+      "Bochnia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine",
+    "checked": true
+  },
+  {
+    "id": "pl-022",
+    "text": "Which mountains are the highest?",
+    "answer": "Tatras",
+    "accept": [
+      "Tatra",
+      "Tatra Mountains",
+      "The Tatras",
+      "Tatry"
+    ],
+    "reject": [
+      "Sudetes"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tatra_Mountains",
+    "checked": true
+  },
+  {
+    "id": "pl-023",
+    "text": "Which is the highest peak?",
+    "answer": "Rysy",
+    "accept": [],
+    "reject": [
+      "Giewont",
+      "Śnieżka"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rysy",
+    "checked": true
+  },
+  {
+    "id": "pl-024",
+    "text": "Which town is the winter capital under the mountains?",
+    "answer": "Zakopane",
+    "accept": [],
+    "reject": [
+      "Karpacz"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zakopane",
+    "checked": true
+  },
+  {
+    "id": "pl-025",
+    "text": "Which mountain lake's name means \"Eye of the Sea\"?",
+    "answer": "Morskie Oko",
+    "accept": [],
+    "reject": [
+      "Śniardwy"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Morskie_Oko",
+    "checked": true
+  },
+  {
+    "id": "pl-026",
+    "text": "Which ancient forest is home to wild bison?",
+    "answer": "Białowieża",
+    "accept": [
+      "Bialowieza",
+      "Białowieża Forest",
+      "Puszcza Białowieska"
+    ],
+    "reject": [
+      "Kampinos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+    "checked": true
+  },
+  {
+    "id": "pl-027",
+    "text": "Which lake district is called the land of a thousand lakes?",
+    "answer": "Masuria",
+    "accept": [
+      "Mazury",
+      "Masurian",
+      "Masurian Lakes"
+    ],
+    "reject": [
+      "Kashubia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Masurian_Lake_District",
+    "checked": true
+  },
+  {
+    "id": "pl-028",
+    "text": "Which brick castle is the world's largest by area?",
+    "answer": "Malbork",
+    "accept": [
+      "Malbork Castle",
+      "Marienburg"
+    ],
+    "reject": [
+      "Wawel"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malbork_Castle",
+    "checked": true
+  },
+  {
+    "id": "pl-029",
+    "text": "Which city is famous for its film school and Piotrkowska Street?",
+    "answer": "Łódź",
+    "accept": [
+      "Lodz"
+    ],
+    "reject": [
+      "Katowice"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA",
+    "checked": true
+  },
+  {
+    "id": "pl-030",
+    "text": "Which monastery holds the Black Madonna?",
+    "answer": "Jasna Góra",
+    "accept": [
+      "Jasna Gora",
+      "Częstochowa",
+      "Czestochowa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jasna_G%C3%B3ra_Monastery",
+    "checked": true
+  },
+  {
+    "id": "pl-031",
+    "text": "Which tower, Stalin's \"Palace of ...\", dominates Warsaw?",
+    "answer": "Culture",
+    "accept": [
+      "Culture and Science",
+      "Palace of Culture",
+      "Palace of Culture and Science",
+      "Pałac Kultury",
+      "PKiN",
+      "Science"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
+    "checked": true
+  },
+  {
+    "id": "pl-032",
+    "text": "Which seaside resort has Europe's longest wooden pier?",
+    "answer": "Sopot",
+    "accept": [],
+    "reject": [
+      "Gdynia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sopot_Pier",
+    "checked": true
+  },
+  {
+    "id": "pl-033",
+    "text": "Which Three City members are Gdańsk, Sopot and ...?",
+    "answer": "Gdynia",
+    "accept": [],
+    "reject": [
+      "Szczecin",
+      "Elbląg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tricity%2C_Poland",
+    "checked": true
+  },
+  {
+    "id": "pl-034",
+    "text": "Which renaissance town is the Padua of the North?",
+    "answer": "Zamość",
+    "accept": [
+      "Zamosc"
+    ],
+    "reject": [
+      "Lublin"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zamo%C5%9B%C4%87",
+    "checked": true
+  },
+  {
+    "id": "pl-035",
+    "text": "Which sandy peninsula juts into the Baltic?",
+    "answer": "Hel",
+    "accept": [
+      "Hel Peninsula"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hel_Peninsula",
+    "checked": true
+  },
+  {
+    "id": "pl-036",
+    "text": "Which trumpet call from a Kraków tower stops suddenly?",
+    "answer": "Hejnał",
+    "accept": [
+      "Hejnal",
+      "Hejnał mariacki",
+      "St. Mary's Trumpet Call"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._Mary's_Trumpet_Call",
+    "checked": true
+  },
+  {
+    "id": "pl-037",
+    "text": "How many voivodeships are there?",
+    "answer": "16",
+    "accept": [
+      "Sixteen"
+    ],
+    "reject": [
+      "49"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Voivodeships_of_Poland",
+    "checked": true
+  },
+  {
+    "id": "pl-038",
+    "text": "Which mountains does Śnieżka belong to?",
+    "answer": "Karkonosze",
+    "accept": [
+      "Krkonoše",
+      "Giant Mountains",
+      "Sudetes"
+    ],
+    "reject": [
+      "Tatras"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sn%C4%9B%C5%BEka",
+    "checked": true
+  },
+  {
+    "id": "pl-039",
+    "text": "Which wild southeast mountains are loved by hikers?",
+    "answer": "Bieszczady",
+    "accept": [],
+    "reject": [
+      "Tatras"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bieszczady_Mountains",
+    "checked": true
+  },
+  {
+    "id": "pl-040",
+    "text": "Which striker scored 41 Bundesliga goals in one season?",
+    "answer": "Lewandowski",
+    "accept": [
+      "Robert Lewandowski",
+      "Lewy"
+    ],
+    "reject": [
+      "Milik"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+    "checked": true
+  },
+  {
+    "id": "pl-041",
+    "text": "Which tennis star won the 2020 French Open at 19?",
+    "answer": "Świątek",
+    "accept": [
+      "Swiatek",
+      "Iga Świątek",
+      "Iga Swiatek",
+      "Iga"
+    ],
+    "reject": [
+      "Radwańska"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek",
+    "checked": true
+  },
+  {
+    "id": "pl-042",
+    "text": "Which ski jumper won three individual Olympic golds?",
+    "answer": "Kamil Stoch",
+    "accept": [
+      "Stoch"
+    ],
+    "reject": [
+      "Małysz"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kamil_Stoch",
+    "checked": true
+  },
+  {
+    "id": "pl-043",
+    "text": "Which ski jumper sparked a national mania around 2001?",
+    "answer": "Adam Małysz",
+    "accept": [
+      "Małysz",
+      "Malysz",
+      "Adam Malysz"
+    ],
+    "reject": [
+      "Stoch"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adam_Ma%C5%82ysz",
+    "checked": true
+  },
+  {
+    "id": "pl-044",
+    "text": "Which F1 driver won the 2008 Canadian Grand Prix?",
+    "answer": "Kubica",
+    "accept": [
+      "Robert Kubica"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Robert_Kubica",
+    "checked": true
+  },
+  {
+    "id": "pl-045",
+    "text": "Which hammer thrower won three Olympic golds?",
+    "answer": "Włodarczyk",
+    "accept": [
+      "Wlodarczyk",
+      "Anita Włodarczyk",
+      "Anita Wlodarczyk"
+    ],
+    "reject": [
+      "Fajdek"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anita_W%C5%82odarczyk",
+    "checked": true
+  },
+  {
+    "id": "pl-046",
+    "text": "Which indoor team sport won world titles in 2014 and 2018?",
+    "answer": "Volleyball",
+    "accept": [
+      "Siatkówka"
+    ],
+    "reject": [
+      "Handball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Poland_men's_national_volleyball_team",
+    "checked": true
+  },
+  {
+    "id": "pl-047",
+    "text": "Which cross-country skier beat Norway's best in Vancouver?",
+    "answer": "Kowalczyk",
+    "accept": [
+      "Justyna Kowalczyk"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Justyna_Kowalczyk-Tekieli",
+    "checked": true
+  },
+  {
+    "id": "pl-048",
+    "text": "Which goalkeeper danced on the line for Liverpool in 2005?",
+    "answer": "Dudek",
+    "accept": [
+      "Jerzy Dudek"
+    ],
+    "reject": [
+      "Boruc"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jerzy_Dudek",
+    "checked": true
+  },
+  {
+    "id": "pl-049",
+    "text": "Who was top scorer at the 1974 World Cup?",
+    "answer": "Lato",
+    "accept": [
+      "Grzegorz Lato"
+    ],
+    "reject": [
+      "Boniek"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grzegorz_Lato",
+    "checked": true
+  },
+  {
+    "id": "pl-050",
+    "text": "Which moustached star of the 1980s joined Juventus?",
+    "answer": "Boniek",
+    "accept": [
+      "Zbigniew Boniek",
+      "Zibi"
+    ],
+    "reject": [
+      "Lato"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zbigniew_Boniek",
+    "checked": true
+  },
+  {
+    "id": "pl-051",
+    "text": "Which goalkeeper saved a Messi penalty in 2022?",
+    "answer": "Szczęsny",
+    "accept": [
+      "Szczesny",
+      "Wojciech Szczęsny",
+      "Wojciech Szczesny"
+    ],
+    "reject": [
+      "Fabiański"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wojciech_Szcz%C4%99sny",
+    "checked": true
+  },
+  {
+    "id": "pl-052",
+    "text": "Which walker won four Olympic golds?",
+    "answer": "Korzeniowski",
+    "accept": [
+      "Robert Korzeniowski"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robert_Korzeniowski",
+    "checked": true
+  },
+  {
+    "id": "pl-053",
+    "text": "Which sprinter won seven Olympic medals across five Games?",
+    "answer": "Szewińska",
+    "accept": [
+      "Szewinska",
+      "Irena Szewińska",
+      "Irena Szewinska"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Irena_Szewi%C5%84ska",
+    "checked": true
+  },
+  {
+    "id": "pl-054",
+    "text": "Which speedway rider won the world title in 2019 and 2020?",
+    "answer": "Zmarzlik",
+    "accept": [
+      "Bartosz Zmarzlik"
+    ],
+    "reject": [
+      "Gollob"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bartosz_Zmarzlik",
+    "checked": true
+  },
+  {
+    "id": "pl-055",
+    "text": "Which climber was first to scale Everest in winter with Wielicki?",
+    "answer": "Cichy",
+    "accept": [
+      "Leszek Cichy"
+    ],
+    "reject": [
+      "Kukuczka"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leszek_Cichy",
+    "checked": true
+  },
+  {
+    "id": "pl-056",
+    "text": "Which cyclist won the 2014 world road title?",
+    "answer": "Kwiatkowski",
+    "accept": [
+      "Michał Kwiatkowski",
+      "Michal Kwiatkowski"
+    ],
+    "reject": [
+      "Majka"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Micha%C5%82_Kwiatkowski",
+    "checked": true
+  },
+  {
+    "id": "pl-057",
+    "text": "Which speed climber won gold in Paris?",
+    "answer": "Mirosław",
+    "accept": [
+      "Miroslaw",
+      "Aleksandra Mirosław",
+      "Aleksandra Miroslaw"
+    ],
+    "reject": [
+      "Kałucka"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aleksandra_Miros%C5%82aw",
+    "checked": true
+  },
+  {
+    "id": "pl-058",
+    "text": "Which filled dumplings come \"ruskie\"?",
+    "answer": "Pierogi",
+    "accept": [
+      "Pierogies",
+      "Pieróg"
+    ],
+    "reject": [
+      "Uszka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pierogi",
+    "checked": true
+  },
+  {
+    "id": "pl-059",
+    "text": "Which beetroot soup is served on Christmas Eve?",
+    "answer": "Barszcz",
+    "accept": [
+      "Borscht",
+      "Barszcz czerwony"
+    ],
+    "reject": [
+      "Żurek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Borscht",
+    "checked": true
+  },
+  {
+    "id": "pl-060",
+    "text": "Which hunter's stew mixes cabbage and meat?",
+    "answer": "Bigos",
+    "accept": [],
+    "reject": [
+      "Gulasz"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bigos",
+    "checked": true
+  },
+  {
+    "id": "pl-061",
+    "text": "Which sour rye soup is served with egg and sausage?",
+    "answer": "Żurek",
+    "accept": [
+      "Zurek",
+      "White borscht"
+    ],
+    "reject": [
+      "Rosół"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sour_cereal_soup",
+    "checked": true
+  },
+  {
+    "id": "pl-062",
+    "text": "Which breaded pork cutlet is Sunday lunch?",
+    "answer": "Schabowy",
+    "accept": [
+      "Kotlet schabowy"
+    ],
+    "reject": [
+      "Mielony"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kotlet_schabowy",
+    "checked": true
+  },
+  {
+    "id": "pl-063",
+    "text": "Which cabbage rolls are called \"little pigeons\"?",
+    "answer": "Gołąbki",
+    "accept": [
+      "Golabki",
+      "Gołąbek"
+    ],
+    "reject": [
+      "Pierogi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki",
+    "checked": true
+  },
+  {
+    "id": "pl-064",
+    "text": "Which smoked sheep's cheese comes from the Tatras?",
+    "answer": "Oscypek",
+    "accept": [],
+    "reject": [
+      "Bryndza"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oscypek",
+    "checked": true
+  },
+  {
+    "id": "pl-065",
+    "text": "Which jam doughnuts are eaten before Lent?",
+    "answer": "Pączki",
+    "accept": [
+      "Paczki",
+      "Pączek",
+      "Paczek"
+    ],
+    "reject": [
+      "Faworki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/P%C4%85czki",
+    "checked": true
+  },
+  {
+    "id": "pl-066",
+    "text": "Which open baguette with mushrooms and cheese is street food?",
+    "answer": "Zapiekanka",
+    "accept": [
+      "Zapiekanki"
+    ],
+    "reject": [
+      "Obwarzanek"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zapiekanka",
+    "checked": true
+  },
+  {
+    "id": "pl-067",
+    "text": "Which ring bread is sold on Kraków's streets?",
+    "answer": "Obwarzanek",
+    "accept": [
+      "Obwarzanki",
+      "Obwarzanek krakowski"
+    ],
+    "reject": [
+      "Bagel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Obwarzanek_krakowski",
+    "checked": true
+  },
+  {
+    "id": "pl-068",
+    "text": "Which boiled bread ring was first mentioned in Kraków in 1610?",
+    "answer": "Bagel",
+    "accept": [
+      "Bagels"
+    ],
+    "reject": [
+      "Pretzel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bagel",
+    "checked": true
+  },
+  {
+    "id": "pl-069",
+    "text": "Which chicken soup is served on Sundays with noodles?",
+    "answer": "Rosół",
+    "accept": [
+      "Rosol"
+    ],
+    "reject": [
+      "Barszcz"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ros%C3%B3%C5%82",
+    "checked": true
+  },
+  {
+    "id": "pl-070",
+    "text": "Which vodka has a blade of bison grass?",
+    "answer": "Żubrówka",
+    "accept": [
+      "Zubrowka"
+    ],
+    "reject": [
+      "Wyborowa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBubr%C3%B3wka",
+    "checked": true
+  },
+  {
+    "id": "pl-071",
+    "text": "Which sausage is a national favourite?",
+    "answer": "Kiełbasa",
+    "accept": [
+      "Kielbasa",
+      "Kabanos"
+    ],
+    "reject": [
+      "Salami"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kielbasa",
+    "checked": true
+  },
+  {
+    "id": "pl-072",
+    "text": "Which fish is Christmas Eve's main dish?",
+    "answer": "Carp",
+    "accept": [
+      "Karp"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wigilia",
+    "checked": true
+  },
+  {
+    "id": "pl-073",
+    "text": "Which layered poppy seed roll is a Christmas cake?",
+    "answer": "Makowiec",
+    "accept": [
+      "Poppy seed roll"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Poppy_seed_roll",
+    "checked": true
+  },
+  {
+    "id": "pl-074",
+    "text": "What is Polish cheesecake called?",
+    "answer": "Sernik",
+    "accept": [],
+    "reject": [
+      "Szarlotka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cheesecake",
+    "checked": true
+  },
+  {
+    "id": "pl-075",
+    "text": "Which apple cake is a classic?",
+    "answer": "Szarlotka",
+    "accept": [
+      "Jabłecznik",
+      "Jablecznik"
+    ],
+    "reject": [
+      "Sernik"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Apple_cake",
+    "checked": true
+  },
+  {
+    "id": "pl-076",
+    "text": "Which creamy fudge \"little cow\" sweets are loved?",
+    "answer": "Krówki",
+    "accept": [
+      "Krowki",
+      "Krówka",
+      "Krowka"
+    ],
+    "reject": [
+      "Ptasie mleczko"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kr%C3%B3wki",
+    "checked": true
+  },
+  {
+    "id": "pl-077",
+    "text": "Which chocolate-covered foam sweet means \"bird's milk\"?",
+    "answer": "Ptasie mleczko",
+    "accept": [
+      "Bird's milk"
+    ],
+    "reject": [
+      "Krówki"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ptasie_mleczko",
+    "checked": true
+  },
+  {
+    "id": "pl-078",
+    "text": "Which tall spit cake is baked over a fire?",
+    "answer": "Sękacz",
+    "accept": [
+      "Sekacz"
+    ],
+    "reject": [
+      "Babka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C5%A0akotis",
+    "checked": true
+  },
+  {
+    "id": "pl-079",
+    "text": "Which cold beet soup is pink in summer?",
+    "answer": "Chłodnik",
+    "accept": [
+      "Chlodnik"
+    ],
+    "reject": [
+      "Barszcz"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Borscht",
+    "checked": true
+  },
+  {
+    "id": "pl-080",
+    "text": "How many dishes are on the Christmas Eve table?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "13"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wigilia",
+    "checked": true
+  },
+  {
+    "id": "pl-081",
+    "text": "What are cheap state-style canteens called?",
+    "answer": "Milk bar",
+    "accept": [
+      "Bar mleczny",
+      "Milk bars",
+      "Bary mleczne"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bar_mleczny",
+    "checked": true
+  },
+  {
+    "id": "pl-082",
+    "text": "Which composer wrote polonaises and mazurkas for piano?",
+    "answer": "Chopin",
+    "accept": [
+      "Frédéric Chopin",
+      "Frederic Chopin",
+      "Fryderyk Chopin"
+    ],
+    "reject": [
+      "Paderewski"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+    "checked": true
+  },
+  {
+    "id": "pl-083",
+    "text": "Who put the Sun at the centre?",
+    "answer": "Copernicus",
+    "accept": [
+      "Nicolaus Copernicus",
+      "Kopernik",
+      "Mikołaj Kopernik"
+    ],
+    "reject": [
+      "Galileo"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+    "checked": true
+  },
+  {
+    "id": "pl-084",
+    "text": "Which scientist discovered polonium and radium?",
+    "answer": "Curie",
+    "accept": [
+      "Marie Curie",
+      "Marie Skłodowska-Curie",
+      "Maria Skłodowska-Curie",
+      "Skłodowska",
+      "Sklodowska"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "checked": true
+  },
+  {
+    "id": "pl-085",
+    "text": "Which pope was born in Wadowice?",
+    "answer": "John Paul II",
+    "accept": [
+      "Jan Paweł II",
+      "Karol Wojtyła",
+      "John Paul",
+      "Wojtyla",
+      "Wojtyła"
+    ],
+    "reject": [
+      "Benedict"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+    "checked": true
+  },
+  {
+    "id": "pl-086",
+    "text": "Which electrician became president and won a Nobel?",
+    "answer": "Wałęsa",
+    "accept": [
+      "Walesa",
+      "Lech Wałęsa",
+      "Lech Walesa"
+    ],
+    "reject": [
+      "Kwaśniewski"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+    "checked": true
+  },
+  {
+    "id": "pl-087",
+    "text": "Which mathematician helped break Enigma before the war?",
+    "answer": "Rejewski",
+    "accept": [
+      "Marian Rejewski",
+      "Różycki",
+      "Zygalski"
+    ],
+    "reject": [
+      "Turing"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marian_Rejewski",
+    "checked": true
+  },
+  {
+    "id": "pl-088",
+    "text": "Which social worker smuggled children out of the Warsaw Ghetto?",
+    "answer": "Irena Sendler",
+    "accept": [
+      "Sendler",
+      "Sendlerowa"
+    ],
+    "reject": [
+      "Korczak"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irena_Sendler",
+    "checked": true
+  },
+  {
+    "id": "pl-089",
+    "text": "Which monster hunter did Andrzej Sapkowski create?",
+    "answer": "The Witcher",
+    "accept": [
+      "Witcher",
+      "Geralt",
+      "Wiedźmin",
+      "Geralt of Rivia"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Witcher",
+    "checked": true
+  },
+  {
+    "id": "pl-090",
+    "text": "Which studio made \"Cyberpunk 2077\"?",
+    "answer": "CD Projekt",
+    "accept": [
+      "CD Projekt Red",
+      "CDPR",
+      "CD Projekt RED"
+    ],
+    "reject": [
+      "Techland"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/CD_Projekt_Red",
+    "checked": true
+  },
+  {
+    "id": "pl-091",
+    "text": "Which director made \"The Pianist\"?",
+    "answer": "Polanski",
+    "accept": [
+      "Roman Polanski",
+      "Polański",
+      "Roman Polański"
+    ],
+    "reject": [
+      "Wajda"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+    "checked": true
+  },
+  {
+    "id": "pl-092",
+    "text": "Which director made \"Ashes and Diamonds\"?",
+    "answer": "Wajda",
+    "accept": [
+      "Andrzej Wajda"
+    ],
+    "reject": [
+      "Kieślowski"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andrzej_Wajda",
+    "checked": true
+  },
+  {
+    "id": "pl-093",
+    "text": "Which director made \"Three Colours\"?",
+    "answer": "Kieślowski",
+    "accept": [
+      "Kieslowski",
+      "Krzysztof Kieślowski",
+      "Krzysztof Kieslowski"
+    ],
+    "reject": [
+      "Wajda"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Krzysztof_Kie%C5%9Blowski",
+    "checked": true
+  },
+  {
+    "id": "pl-094",
+    "text": "Which black and white film won the 2015 foreign Oscar?",
+    "answer": "Ida",
+    "accept": [],
+    "reject": [
+      "Cold War"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ida_(film)",
+    "checked": true
+  },
+  {
+    "id": "pl-095",
+    "text": "Who wrote the epic \"Pan Tadeusz\"?",
+    "answer": "Mickiewicz",
+    "accept": [
+      "Adam Mickiewicz"
+    ],
+    "reject": [
+      "Słowacki"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pan_Tadeusz",
+    "checked": true
+  },
+  {
+    "id": "pl-096",
+    "text": "Who wrote \"Quo Vadis\"?",
+    "answer": "Sienkiewicz",
+    "accept": [
+      "Henryk Sienkiewicz"
+    ],
+    "reject": [
+      "Reymont",
+      "Prus"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henryk_Sienkiewicz",
+    "checked": true
+  },
+  {
+    "id": "pl-097",
+    "text": "Which poet won the 1996 Nobel Prize?",
+    "answer": "Szymborska",
+    "accept": [
+      "Wisława Szymborska",
+      "Wislawa Szymborska"
+    ],
+    "reject": [
+      "Miłosz"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wis%C5%82awa_Szymborska",
+    "checked": true
+  },
+  {
+    "id": "pl-098",
+    "text": "Which novelist won the 2018 Nobel Prize?",
+    "answer": "Tokarczuk",
+    "accept": [
+      "Olga Tokarczuk"
+    ],
+    "reject": [
+      "Szymborska"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olga_Tokarczuk",
+    "checked": true
+  },
+  {
+    "id": "pl-099",
+    "text": "Who wrote the sci-fi novel \"Solaris\"?",
+    "answer": "Lem",
+    "accept": [
+      "Stanisław Lem",
+      "Stanislaw Lem"
+    ],
+    "reject": [
+      "Sapkowski"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Lem",
+    "checked": true
+  },
+  {
+    "id": "pl-100",
+    "text": "Which cartoon brothers have had adventures since 1963?",
+    "answer": "Bolek and Lolek",
+    "accept": [
+      "Bolek i Lolek",
+      "Bolek",
+      "Bolek & Lolek"
+    ],
+    "reject": [
+      "Reksio"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bolek_and_Lolek",
+    "checked": true
+  },
+  {
+    "id": "pl-101",
+    "text": "Which singer made \"Dziwny jest ten świat\"?",
+    "answer": "Niemen",
+    "accept": [
+      "Czesław Niemen",
+      "Czeslaw Niemen"
+    ],
+    "reject": [
+      "Grechuta"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Czes%C5%82aw_Niemen",
+    "checked": true
+  },
+  {
+    "id": "pl-102",
+    "text": "Which painter made the huge \"Battle of Grunwald\"?",
+    "answer": "Matejko",
+    "accept": [
+      "Jan Matejko"
+    ],
+    "reject": [
+      "Malczewski"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jan_Matejko",
+    "checked": true
+  },
+  {
+    "id": "pl-103",
+    "text": "Who painted \"Lady with an Ermine\", kept in Kraków?",
+    "answer": "Leonardo",
+    "accept": [
+      "Leonardo da Vinci",
+      "Da Vinci"
+    ],
+    "reject": [
+      "Raphael"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "checked": true
+  },
+  {
+    "id": "pl-104",
+    "text": "Which decorated nativity scenes are made in Kraków?",
+    "answer": "Szopka",
+    "accept": [
+      "Szopki",
+      "Cribs",
+      "Kraków szopka",
+      "Szopka krakowska"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Krak%C3%B3w_szopka",
+    "checked": true
+  },
+  {
+    "id": "pl-105",
+    "text": "Which two colours are on the flag: white and ...?",
+    "answer": "Red",
+    "accept": [
+      "Czerwony"
+    ],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Poland",
+    "checked": true
+  },
+  {
+    "id": "pl-106",
+    "text": "Which white bird is on the coat of arms?",
+    "answer": "Eagle",
+    "accept": [
+      "White eagle",
+      "Orzeł"
+    ],
+    "reject": [
+      "Stork"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Poland",
+    "checked": true
+  },
+  {
+    "id": "pl-107",
+    "text": "Which big white bird nests on Polish roofs?",
+    "answer": "Stork",
+    "accept": [
+      "White stork",
+      "Bocian",
+      "Storks"
+    ],
+    "reject": [
+      "Swan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/White_stork",
+    "checked": true
+  },
+  {
+    "id": "pl-108",
+    "text": "What currency is used?",
+    "answer": "Złoty",
+    "accept": [
+      "Zloty",
+      "Złotys",
+      "PLN",
+      "Zlotys"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Polish_z%C5%82oty",
+    "checked": true
+  },
+  {
+    "id": "pl-109",
+    "text": "Which day in November is Independence Day?",
+    "answer": "11 November",
+    "accept": [
+      "November 11",
+      "11",
+      "11th November",
+      "11th"
+    ],
+    "reject": [
+      "3 May"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/National_Independence_Day_(Poland)",
+    "checked": true
+  },
+  {
+    "id": "pl-110",
+    "text": "What happens to people on Easter Monday?",
+    "answer": "Soaked",
+    "accept": [
+      "Water",
+      "Splashed",
+      "Śmigus-dyngus",
+      "Dyngus",
+      "Wet",
+      "They get wet",
+      "Smigus dyngus",
+      "Water throwing",
+      "Drenched"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C5%9Amigus-dyngus",
+    "checked": true
+  },
+  {
+    "id": "pl-111",
+    "text": "What thin wafer is shared on Christmas Eve?",
+    "answer": "Opłatek",
+    "accept": [
+      "Oplatek"
+    ],
+    "reject": [
+      "Communion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christmas_wafer",
+    "checked": true
+  },
+  {
+    "id": "pl-112",
+    "text": "What birthday song wishes a hundred years?",
+    "answer": "Sto lat",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sto_lat",
+    "checked": true
+  },
+  {
+    "id": "pl-113",
+    "text": "What frog-coloured shop is on every corner?",
+    "answer": "Żabka",
+    "accept": [
+      "Zabka"
+    ],
+    "reject": [
+      "Biedronka"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBabka",
+    "checked": true
+  },
+  {
+    "id": "pl-114",
+    "text": "Which ladybird supermarket is everywhere?",
+    "answer": "Biedronka",
+    "accept": [],
+    "reject": [
+      "Żabka"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biedronka",
+    "checked": true
+  },
+  {
+    "id": "pl-115",
+    "text": "What do you say for \"cheers\"?",
+    "answer": "Na zdrowie",
+    "accept": [
+      "Zdrowie"
+    ],
+    "reject": [
+      "Sto lat"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toast_(salutation)",
+    "checked": true
+  },
+  {
+    "id": "pl-116",
+    "text": "Which day before Lent means queues for doughnuts?",
+    "answer": "Fat Thursday",
+    "accept": [
+      "Tłusty Czwartek",
+      "Tlusty czwartek",
+      "Fat"
+    ],
+    "reject": [
+      "Maundy"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fat_Thursday",
+    "checked": true
+  },
+  {
+    "id": "pl-117",
+    "text": "What is a straw doll drowned to end winter?",
+    "answer": "Marzanna",
+    "accept": [
+      "Morana",
+      "Marzena"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Morana_(goddess)",
+    "checked": true
+  }
+]

@@ -86,8 +86,8 @@ test("the country list appears when the lookup fails", async ({ page }) => {
 });
 
 test("a country that isn't ready offers the list", async ({ page }) => {
-  await visit(page, "co");
-  await expect(page.getByText("The Colombia officer isn't on duty yet. Pick another passport.")).toBeVisible();
+  await visit(page, "be");
+  await expect(page.getByText("The Belgium officer isn't on duty yet. Pick another passport.")).toBeVisible();
   await expect(page.getByRole("searchbox")).toBeVisible();
 });
 
@@ -109,7 +109,7 @@ test("a shared result leads to the visitor's own game", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Start" })).toBeVisible();
 });
 
-for (const path of ["/pk/99", "/zz/3", "/co/3", "/pk/3/extra"])
+for (const path of ["/pk/99", "/zz/3", "/be/3", "/pk/3/extra"])
   test(`bad result link ${path} shows the landing page`, async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));

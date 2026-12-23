@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "se-001",
+    "text": "Which seafaring raiders sailed from Scandinavia around the year 900?",
+    "answer": "Vikings",
+    "accept": [
+      "Viking",
+      "The Vikings",
+      "Norsemen"
+    ],
+    "reject": [
+      "Goths"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vikings",
+    "checked": true
+  },
+  {
+    "id": "se-002",
+    "text": "Which king broke away from the Kalmar Union in 1523?",
+    "answer": "Gustav Vasa",
+    "accept": [
+      "Vasa",
+      "Gustav I",
+      "Gustav I Vasa",
+      "Gustav Eriksson"
+    ],
+    "reject": [
+      "Gustavus Adolphus"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gustav_Vasa",
+    "checked": true
+  },
+  {
+    "id": "se-003",
+    "text": "Which king fell at Lützen in 1632?",
+    "answer": "Gustav II Adolf",
+    "accept": [
+      "Gustavus Adolphus",
+      "Gustav Adolf",
+      "Gustaf II Adolf",
+      "Gustav II Adolph"
+    ],
+    "reject": [
+      "Charles XII"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gustavus_Adolphus",
+    "checked": true
+  },
+  {
+    "id": "se-004",
+    "text": "Which queen gave up her throne and moved to Rome?",
+    "answer": "Christina",
+    "accept": [
+      "Kristina",
+      "Queen Christina",
+      "Drottning Kristina"
+    ],
+    "reject": [
+      "Silvia",
+      "Victoria"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christina%2C_Queen_of_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-005",
+    "text": "Which warrior king lost to Russia at Poltava?",
+    "answer": "Charles XII",
+    "accept": [
+      "Karl XII",
+      "Charles 12",
+      "Karl 12"
+    ],
+    "reject": [
+      "Charles XI"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-006",
+    "text": "Which giant warship sank on its maiden voyage in 1628?",
+    "answer": "Vasa",
+    "accept": [
+      "The Vasa",
+      "Wasa",
+      "Regalskeppet Vasa"
+    ],
+    "reject": [
+      "Kronan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+    "checked": true
+  },
+  {
+    "id": "se-007",
+    "text": "Which French marshal founded the present royal house?",
+    "answer": "Bernadotte",
+    "accept": [
+      "Jean Bernadotte",
+      "Jean-Baptiste Bernadotte",
+      "Karl XIV Johan",
+      "Charles XIV John"
+    ],
+    "reject": [
+      "Napoleon"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charles_XIV_John",
+    "checked": true
+  },
+  {
+    "id": "se-008",
+    "text": "Which prime minister was shot in Stockholm in 1986?",
+    "answer": "Olof Palme",
+    "accept": [
+      "Palme"
+    ],
+    "reject": [
+      "Anna Lindh"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Olof_Palme",
+    "checked": true
+  },
+  {
+    "id": "se-009",
+    "text": "Which king was shot at a masked ball in 1792?",
+    "answer": "Gustav III",
+    "accept": [
+      "Gustaf III",
+      "Gustav 3"
+    ],
+    "reject": [
+      "Gustav IV Adolf"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gustav_III",
+    "checked": true
+  },
+  {
+    "id": "se-010",
+    "text": "Which country split from its union with Sweden in 1905?",
+    "answer": "Norway",
+    "accept": [
+      "Norge"
+    ],
+    "reject": [
+      "Finland",
+      "Denmark"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-011",
+    "text": "In 1967, traffic switched to which side of the road?",
+    "answer": "Right",
+    "accept": [
+      "The right",
+      "Right side",
+      "Höger"
+    ],
+    "reject": [
+      "Left"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dagen_H",
+    "checked": true
+  },
+  {
+    "id": "se-012",
+    "text": "What is the capital of Sweden?",
+    "answer": "Stockholm",
+    "accept": [],
+    "reject": [
+      "Gothenburg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stockholm",
+    "checked": true
+  },
+  {
+    "id": "se-013",
+    "text": "Which west coast city is the second largest?",
+    "answer": "Gothenburg",
+    "accept": [
+      "Göteborg",
+      "Goteborg"
+    ],
+    "reject": [
+      "Malmö"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gothenburg",
+    "checked": true
+  },
+  {
+    "id": "se-014",
+    "text": "Which southern city is linked by bridge to Copenhagen?",
+    "answer": "Malmö",
+    "accept": [
+      "Malmo"
+    ],
+    "reject": [
+      "Helsingborg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+    "checked": true
+  },
+  {
+    "id": "se-015",
+    "text": "What is the bridge from Sweden to Denmark called?",
+    "answer": "Öresund",
+    "accept": [
+      "Oresund",
+      "Öresund Bridge",
+      "Oresund Bridge",
+      "Öresundsbron",
+      "Øresund",
+      "The Bridge"
+    ],
+    "reject": [
+      "Great Belt"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%98resund_Bridge",
+    "checked": true
+  },
+  {
+    "id": "se-016",
+    "text": "What is Stockholm's old town called?",
+    "answer": "Gamla Stan",
+    "accept": [
+      "Gamla stan"
+    ],
+    "reject": [
+      "Södermalm"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gamla_Stan",
+    "checked": true
+  },
+  {
+    "id": "se-017",
+    "text": "Which open-air museum and zoo is in Stockholm?",
+    "answer": "Skansen",
+    "accept": [],
+    "reject": [
+      "Gröna Lund"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Skansen",
+    "checked": true
+  },
+  {
+    "id": "se-018",
+    "text": "Which amusement park is Gothenburg's pride?",
+    "answer": "Liseberg",
+    "accept": [],
+    "reject": [
+      "Gröna Lund"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liseberg",
+    "checked": true
+  },
+  {
+    "id": "se-019",
+    "text": "Which is the largest lake?",
+    "answer": "Vänern",
+    "accept": [
+      "Vanern"
+    ],
+    "reject": [
+      "Vättern",
+      "Mälaren"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/V%C3%A4nern",
+    "checked": true
+  },
+  {
+    "id": "se-020",
+    "text": "Which is the highest mountain?",
+    "answer": "Kebnekaise",
+    "accept": [],
+    "reject": [
+      "Sarek"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kebnekaise",
+    "checked": true
+  },
+  {
+    "id": "se-021",
+    "text": "Which is the largest island?",
+    "answer": "Gotland",
+    "accept": [],
+    "reject": [
+      "Öland"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gotland",
+    "checked": true
+  },
+  {
+    "id": "se-022",
+    "text": "Which walled medieval town is on Gotland?",
+    "answer": "Visby",
+    "accept": [],
+    "reject": [
+      "Kalmar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Visby",
+    "checked": true
+  },
+  {
+    "id": "se-023",
+    "text": "Which university city is north of Stockholm?",
+    "answer": "Uppsala",
+    "accept": [],
+    "reject": [
+      "Lund"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uppsala_University",
+    "checked": true
+  },
+  {
+    "id": "se-024",
+    "text": "Which southern university city has an ancient cathedral with a clock?",
+    "answer": "Lund",
+    "accept": [],
+    "reject": [
+      "Uppsala"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lund_Cathedral",
+    "checked": true
+  },
+  {
+    "id": "se-025",
+    "text": "Which northern region is home to the Sámi?",
+    "answer": "Lapland",
+    "accept": [
+      "Lappland",
+      "Sápmi",
+      "Sapmi"
+    ],
+    "reject": [
+      "Skåne"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A1pmi",
+    "checked": true
+  },
+  {
+    "id": "se-026",
+    "text": "Which hotel near Kiruna is rebuilt every winter?",
+    "answer": "Icehotel",
+    "accept": [
+      "Ice Hotel",
+      "The Ice Hotel",
+      "Ice",
+      "ICEHOTEL"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Icehotel_(Jukkasj%C3%A4rvi)",
+    "checked": true
+  },
+  {
+    "id": "se-027",
+    "text": "Which mining town is being moved because of the mine?",
+    "answer": "Kiruna",
+    "accept": [],
+    "reject": [
+      "Gällivare",
+      "Falun"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kiruna",
+    "checked": true
+  },
+  {
+    "id": "se-028",
+    "text": "Which copper mine town gave its name to red paint?",
+    "answer": "Falun",
+    "accept": [],
+    "reject": [
+      "Sala"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Falun_red",
+    "checked": true
+  },
+  {
+    "id": "se-029",
+    "text": "Which lake town is home of the red wooden horse?",
+    "answer": "Mora",
+    "accept": [],
+    "reject": [
+      "Rättvik"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dala_horse",
+    "checked": true
+  },
+  {
+    "id": "se-030",
+    "text": "Which palace is the royal family's home?",
+    "answer": "Drottningholm",
+    "accept": [
+      "Drottningholm Palace"
+    ],
+    "reject": [
+      "Stockholm Palace"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Drottningholm_Palace",
+    "checked": true
+  },
+  {
+    "id": "se-031",
+    "text": "Which canal joins Gothenburg to the Baltic?",
+    "answer": "Göta",
+    "accept": [
+      "Göta Canal",
+      "Gota Canal",
+      "Gota",
+      "Göta kanal"
+    ],
+    "reject": [
+      "Dalsland"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/G%C3%B6ta_Canal",
+    "checked": true
+  },
+  {
+    "id": "se-032",
+    "text": "Which southern province has its own flag and dialect?",
+    "answer": "Skåne",
+    "accept": [
+      "Skane",
+      "Scania"
+    ],
+    "reject": [
+      "Småland"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Scania",
+    "checked": true
+  },
+  {
+    "id": "se-033",
+    "text": "Which glass-making province was also IKEA's birthplace?",
+    "answer": "Småland",
+    "accept": [
+      "Smaland"
+    ],
+    "reject": [
+      "Skåne"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sm%C3%A5land",
+    "checked": true
+  },
+  {
+    "id": "se-034",
+    "text": "Which stone ship stands on a cliff in Skåne?",
+    "answer": "Ales stenar",
+    "accept": [
+      "Ale's Stones",
+      "Ales stones"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ale's_Stones",
+    "checked": true
+  },
+  {
+    "id": "se-035",
+    "text": "Which concert arena in Stockholm is a giant white ball?",
+    "answer": "Globe",
+    "accept": [
+      "The Globe",
+      "Globen",
+      "Avicii Arena",
+      "Ericsson Globe"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Avicii_Arena",
+    "checked": true
+  },
+  {
+    "id": "se-036",
+    "text": "Which underground is called the world's longest art gallery?",
+    "answer": "Stockholm metro",
+    "accept": [
+      "Stockholm",
+      "Tunnelbana",
+      "Tunnelbanan"
+    ],
+    "reject": [
+      "Gothenburg"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stockholm_Metro",
+    "checked": true
+  },
+  {
+    "id": "se-037",
+    "text": "Which two countries border Sweden: Finland and ...?",
+    "answer": "Norway",
+    "accept": [
+      "Norge"
+    ],
+    "reject": [
+      "Denmark"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-038",
+    "text": "Which striker called himself a lion and wore a ponytail?",
+    "answer": "Ibrahimović",
+    "accept": [
+      "Zlatan",
+      "Zlatan Ibrahimović",
+      "Ibrahimovic",
+      "Zlatan Ibrahimovic",
+      "Ibra"
+    ],
+    "reject": [
+      "Larsson",
+      "Isak"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "se-039",
+    "text": "Which dreadlocked striker was a Celtic legend?",
+    "answer": "Larsson",
+    "accept": [
+      "Henrik Larsson",
+      "Henke Larsson"
+    ],
+    "reject": [
+      "Ljungberg"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henrik_Larsson",
+    "checked": true
+  },
+  {
+    "id": "se-040",
+    "text": "Which Arsenal midfielder had red streaks and modelled underwear?",
+    "answer": "Ljungberg",
+    "accept": [
+      "Freddie Ljungberg",
+      "Fredrik Ljungberg"
+    ],
+    "reject": [
+      "Larsson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freddie_Ljungberg",
+    "checked": true
+  },
+  {
+    "id": "se-041",
+    "text": "In which year did Sweden host the men's World Cup?",
+    "answer": "1958",
+    "accept": [],
+    "reject": [
+      "1994"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "se-042",
+    "text": "Who won five Wimbledons in a row from 1976?",
+    "answer": "Björn Borg",
+    "accept": [
+      "Borg",
+      "Bjorn Borg"
+    ],
+    "reject": [
+      "Edberg",
+      "Wilander"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+    "checked": true
+  },
+  {
+    "id": "se-043",
+    "text": "Which serve-and-volley player won Wimbledon in 1988 and 1990?",
+    "answer": "Edberg",
+    "accept": [
+      "Stefan Edberg"
+    ],
+    "reject": [
+      "Wilander",
+      "Borg"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stefan_Edberg",
+    "checked": true
+  },
+  {
+    "id": "se-044",
+    "text": "Which player won three of four majors in 1988?",
+    "answer": "Wilander",
+    "accept": [
+      "Mats Wilander"
+    ],
+    "reject": [
+      "Edberg"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mats_Wilander",
+    "checked": true
+  },
+  {
+    "id": "se-045",
+    "text": "Which pole vaulter won gold in Tokyo and Paris?",
+    "answer": "Duplantis",
+    "accept": [
+      "Armand Duplantis",
+      "Mondo Duplantis",
+      "Mondo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Armand_Duplantis",
+    "checked": true
+  },
+  {
+    "id": "se-046",
+    "text": "Which heptathlete won gold in Athens?",
+    "answer": "Carolina Klüft",
+    "accept": [
+      "Kluft",
+      "Klüft",
+      "Carolina Kluft"
+    ],
+    "reject": [
+      "Kallur"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carolina_Kl%C3%BCft",
+    "checked": true
+  },
+  {
+    "id": "se-047",
+    "text": "Which skier won 86 World Cup races?",
+    "answer": "Stenmark",
+    "accept": [
+      "Ingemar Stenmark"
+    ],
+    "reject": [
+      "Pärson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ingemar_Stenmark",
+    "checked": true
+  },
+  {
+    "id": "se-048",
+    "text": "Which swimmer won 100m butterfly gold in Rio?",
+    "answer": "Sjöström",
+    "accept": [
+      "Sarah Sjöström",
+      "Sjostrom",
+      "Sarah Sjostrom"
+    ],
+    "reject": [
+      "Alshammar"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m",
+    "checked": true
+  },
+  {
+    "id": "se-049",
+    "text": "Which golfer shot a round of 59 and won ten majors?",
+    "answer": "Sörenstam",
+    "accept": [
+      "Annika Sörenstam",
+      "Sorenstam",
+      "Annika",
+      "Annika Sorenstam"
+    ],
+    "reject": [
+      "Stenson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Annika_S%C3%B6renstam",
+    "checked": true
+  },
+  {
+    "id": "se-050",
+    "text": "Which golfer won the 2016 Open?",
+    "answer": "Stenson",
+    "accept": [
+      "Henrik Stenson"
+    ],
+    "reject": [
+      "Parnevik"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Henrik_Stenson",
+    "checked": true
+  },
+  {
+    "id": "se-051",
+    "text": "Which ski race runs 90 km to Mora?",
+    "answer": "Vasaloppet",
+    "accept": [
+      "Vasa race",
+      "The Vasaloppet"
+    ],
+    "reject": [
+      "Marcialonga"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vasaloppet",
+    "checked": true
+  },
+  {
+    "id": "se-052",
+    "text": "What is the ice hockey team called?",
+    "answer": "Tre Kronor",
+    "accept": [
+      "Three Crowns"
+    ],
+    "reject": [
+      "Lejonen"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sweden_men's_national_ice_hockey_team",
+    "checked": true
+  },
+  {
+    "id": "se-053",
+    "text": "Which defenceman was Detroit's captain with seven Norris Trophies?",
+    "answer": "Lidström",
+    "accept": [
+      "Nicklas Lidström",
+      "Lidstrom",
+      "Nicklas Lidstrom"
+    ],
+    "reject": [
+      "Karlsson"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m",
+    "checked": true
+  },
+  {
+    "id": "se-054",
+    "text": "Which goalkeeper was called King Henrik in New York?",
+    "answer": "Lundqvist",
+    "accept": [
+      "Henrik Lundqvist"
+    ],
+    "reject": [
+      "Markström"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Henrik_Lundqvist",
+    "checked": true
+  },
+  {
+    "id": "se-055",
+    "text": "Which boxer took the heavyweight title from Patterson in 1959?",
+    "answer": "Johansson",
+    "accept": [
+      "Ingemar Johansson",
+      "Ingo"
+    ],
+    "reject": [
+      "Stenmark"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ingemar_Johansson",
+    "checked": true
+  },
+  {
+    "id": "se-056",
+    "text": "Which table tennis star won 1992 Olympic gold?",
+    "answer": "Waldner",
+    "accept": [
+      "Jan-Ove Waldner"
+    ],
+    "reject": [
+      "Persson"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+    "checked": true
+  },
+  {
+    "id": "se-057",
+    "text": "Which discus thrower won gold in Tokyo?",
+    "answer": "Daniel Ståhl",
+    "accept": [
+      "Ståhl",
+      "Stahl",
+      "Daniel Stahl",
+      "Daniel"
+    ],
+    "reject": [
+      "Simon Pettersson"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Daniel_St%C3%A5hl",
+    "checked": true
+  },
+  {
+    "id": "se-058",
+    "text": "Which cross-country skier won four Olympic golds in the 1980s?",
+    "answer": "Gunde Svan",
+    "accept": [
+      "Svan"
+    ],
+    "reject": [
+      "Wassberg"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gunde_Svan",
+    "checked": true
+  },
+  {
+    "id": "se-059",
+    "text": "What dish do people eat with lingonberry jam and cream sauce?",
+    "answer": "Meatballs",
+    "accept": [
+      "Köttbullar",
+      "Swedish meatballs",
+      "Kottbullar",
+      "Meatball"
+    ],
+    "reject": [
+      "Falukorv"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Meatball",
+    "checked": true
+  },
+  {
+    "id": "se-060",
+    "text": "What is the coffee and cake break called?",
+    "answer": "Fika",
+    "accept": [
+      "A fika"
+    ],
+    "reject": [
+      "Lagom"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_in_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-061",
+    "text": "Which spiral spiced bun has its own day?",
+    "answer": "Cinnamon bun",
+    "accept": [
+      "Kanelbulle",
+      "Kanelbullar",
+      "Cinnamon roll",
+      "Cinnamon buns"
+    ],
+    "reject": [
+      "Semla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cinnamon_roll",
+    "checked": true
+  },
+  {
+    "id": "se-062",
+    "text": "Which cream-filled bun is eaten on Fat Tuesday?",
+    "answer": "Semla",
+    "accept": [
+      "Semlor",
+      "Fastlagsbulle"
+    ],
+    "reject": [
+      "Kanelbulle"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Semla",
+    "checked": true
+  },
+  {
+    "id": "se-063",
+    "text": "Which yellow bun is eaten on Lucia?",
+    "answer": "Lussekatt",
+    "accept": [
+      "Lussekatter",
+      "Saffron bun",
+      "Lussebulle",
+      "Lussebullar",
+      "Saffron buns"
+    ],
+    "reject": [
+      "Semla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saffron_bun",
+    "checked": true
+  },
+  {
+    "id": "se-064",
+    "text": "Which fermented herring smells terrible?",
+    "answer": "Surströmming",
+    "accept": [
+      "Surstromming"
+    ],
+    "reject": [
+      "Pickled herring",
+      "Sill"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "checked": true
+  },
+  {
+    "id": "se-065",
+    "text": "Which cured salmon comes with dill and mustard sauce?",
+    "answer": "Gravlax",
+    "accept": [
+      "Gravad lax",
+      "Gravlaks"
+    ],
+    "reject": [
+      "Smoked salmon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gravlax",
+    "checked": true
+  },
+  {
+    "id": "se-066",
+    "text": "Which buffet has many hot and cold dishes?",
+    "answer": "Smörgåsbord",
+    "accept": [
+      "Smorgasbord",
+      "Julbord"
+    ],
+    "reject": [
+      "Tapas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Smorgasbord",
+    "checked": true
+  },
+  {
+    "id": "se-067",
+    "text": "Which potato and sprat gratin has a tempting name?",
+    "answer": "Jansson's",
+    "accept": [
+      "Jansson's Temptation",
+      "Janssons frestelse",
+      "Janssons",
+      "Jansson"
+    ],
+    "reject": [
+      "Raggmunk"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jansson's_temptation",
+    "checked": true
+  },
+  {
+    "id": "se-068",
+    "text": "Which soup is eaten with pancakes on Thursdays?",
+    "answer": "Pea soup",
+    "accept": [
+      "Ärtsoppa",
+      "Artsoppa",
+      "Pea"
+    ],
+    "reject": [
+      "Nettle soup"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pea_soup",
+    "checked": true
+  },
+  {
+    "id": "se-069",
+    "text": "Which crustaceans are boiled for August parties?",
+    "answer": "Crayfish",
+    "accept": [
+      "Kräftor",
+      "Kraftor",
+      "Crawfish"
+    ],
+    "reject": [
+      "Prawns",
+      "Lobster"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crayfish_party",
+    "checked": true
+  },
+  {
+    "id": "se-070",
+    "text": "Which golden berry grows in northern bogs?",
+    "answer": "Cloudberry",
+    "accept": [
+      "Cloudberries",
+      "Hjortron"
+    ],
+    "reject": [
+      "Lingonberry"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rubus_chamaemorus",
+    "checked": true
+  },
+  {
+    "id": "se-071",
+    "text": "Which thick ring of sausage is sliced and fried?",
+    "answer": "Falukorv",
+    "accept": [],
+    "reject": [
+      "Isterband"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Falukorv",
+    "checked": true
+  },
+  {
+    "id": "se-072",
+    "text": "Which crunchy rye bread keeps for months?",
+    "answer": "Crispbread",
+    "accept": [
+      "Knäckebröd",
+      "Knackebrod",
+      "Crisp bread"
+    ],
+    "reject": [
+      "Limpa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crispbread",
+    "checked": true
+  },
+  {
+    "id": "se-073",
+    "text": "Which green marzipan cake is for birthdays?",
+    "answer": "Prinsesstårta",
+    "accept": [
+      "Princess cake",
+      "Prinsesstarta"
+    ],
+    "reject": [
+      "Kladdkaka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Princess_cake",
+    "checked": true
+  },
+  {
+    "id": "se-074",
+    "text": "Which gooey chocolate cake is a café favourite?",
+    "answer": "Kladdkaka",
+    "accept": [
+      "Mud cake",
+      "Sticky chocolate cake"
+    ],
+    "reject": [
+      "Prinsesstårta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kladdkaka",
+    "checked": true
+  },
+  {
+    "id": "se-075",
+    "text": "Which chewy red candy animal is a hit in America?",
+    "answer": "Fish",
+    "accept": [
+      "Swedish Fish",
+      "Red fish",
+      "Pastellfiskar"
+    ],
+    "reject": [
+      "Ahlgrens bilar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Swedish_Fish",
+    "checked": true
+  },
+  {
+    "id": "se-076",
+    "text": "Which day is candy day for children?",
+    "answer": "Saturday",
+    "accept": [
+      "Saturdays",
+      "Lördag",
+      "Lördagsgodis"
+    ],
+    "reject": [
+      "Friday"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/L%C3%B6rdagsgodis",
+    "checked": true
+  },
+  {
+    "id": "se-077",
+    "text": "Which spiced spirit is drunk with songs?",
+    "answer": "Aquavit",
+    "accept": [
+      "Akvavit",
+      "Snaps",
+      "Schnapps"
+    ],
+    "reject": [
+      "Punsch"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akvavit",
+    "checked": true
+  },
+  {
+    "id": "se-078",
+    "text": "Which vodka comes in a medicine-style bottle?",
+    "answer": "Absolut",
+    "accept": [
+      "Absolut Vodka"
+    ],
+    "reject": [
+      "Explorer"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Absolut_Vodka",
+    "checked": true
+  },
+  {
+    "id": "se-079",
+    "text": "Which blue-tubed cod roe spread is put on eggs?",
+    "answer": "Kalles",
+    "accept": [
+      "Kalles kaviar",
+      "Caviar",
+      "Kaviar"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sm%C3%B6rg%C3%A5skaviar",
+    "checked": true
+  },
+  {
+    "id": "se-080",
+    "text": "Which Christmas soda outsells Coca-Cola in December?",
+    "answer": "Julmust",
+    "accept": [
+      "Must"
+    ],
+    "reject": [
+      "Glögg"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Julmust",
+    "checked": true
+  },
+  {
+    "id": "se-081",
+    "text": "Which spiced hot wine is drunk at Christmas?",
+    "answer": "Glögg",
+    "accept": [
+      "Glogg",
+      "Mulled wine"
+    ],
+    "reject": [
+      "Julmust"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mulled_wine",
+    "checked": true
+  },
+  {
+    "id": "se-082",
+    "text": "Which fish topped sandwich cake is a party classic?",
+    "answer": "Smörgåstårta",
+    "accept": [
+      "Smorgastarta",
+      "Sandwich cake"
+    ],
+    "reject": [
+      "Prinsesstårta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Layer_cake",
+    "checked": true
+  },
+  {
+    "id": "se-083",
+    "text": "Which band won Eurovision with \"Waterloo\"?",
+    "answer": "ABBA",
+    "accept": [],
+    "reject": [
+      "Roxette"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/ABBA",
+    "checked": true
+  },
+  {
+    "id": "se-084",
+    "text": "Which duo made \"It Must Have Been Love\"?",
+    "answer": "Roxette",
+    "accept": [],
+    "reject": [
+      "Ace of Base"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roxette",
+    "checked": true
+  },
+  {
+    "id": "se-085",
+    "text": "Which group made \"The Sign\"?",
+    "answer": "Ace of Base",
+    "accept": [],
+    "reject": [
+      "Roxette"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ace_of_Base",
+    "checked": true
+  },
+  {
+    "id": "se-086",
+    "text": "Which band made \"The Final Countdown\"?",
+    "answer": "Europe",
+    "accept": [],
+    "reject": [
+      "Hammerfall"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Europe_(band)",
+    "checked": true
+  },
+  {
+    "id": "se-087",
+    "text": "Which DJ made \"Wake Me Up\"?",
+    "answer": "Avicii",
+    "accept": [
+      "Tim Bergling"
+    ],
+    "reject": [
+      "Alesso",
+      "Axwell"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Avicii",
+    "checked": true
+  },
+  {
+    "id": "se-088",
+    "text": "Who won Eurovision in both 2012 and 2023?",
+    "answer": "Loreen",
+    "accept": [],
+    "reject": [
+      "Måns Zelmerlöw"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Loreen",
+    "checked": true
+  },
+  {
+    "id": "se-089",
+    "text": "Who won Eurovision in 2015 with \"Heroes\"?",
+    "answer": "Måns Zelmerlöw",
+    "accept": [
+      "Mans Zelmerlow",
+      "Zelmerlöw",
+      "Måns",
+      "Zelmerlow",
+      "Mans"
+    ],
+    "reject": [
+      "Loreen"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A5ns_Zelmerl%C3%B6w",
+    "checked": true
+  },
+  {
+    "id": "se-090",
+    "text": "Which singer made \"Dancing On My Own\"?",
+    "answer": "Robyn",
+    "accept": [],
+    "reject": [
+      "Zara Larsson"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Robyn",
+    "checked": true
+  },
+  {
+    "id": "se-091",
+    "text": "Which producer wrote hits for Britney and Taylor Swift?",
+    "answer": "Max Martin",
+    "accept": [],
+    "reject": [
+      "Denniz Pop"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Max_Martin",
+    "checked": true
+  },
+  {
+    "id": "se-092",
+    "text": "What is the Swedish Eurovision final nicknamed?",
+    "answer": "Mello",
+    "accept": [
+      "Melodifestivalen",
+      "Melfest",
+      "Melodifestival"
+    ],
+    "reject": [
+      "Allsång"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melodifestivalen",
+    "checked": true
+  },
+  {
+    "id": "se-093",
+    "text": "Which strong red-haired girl lives in Villa Villekulla?",
+    "answer": "Pippi",
+    "accept": [
+      "Pippi Longstocking",
+      "Pippi Långstrump"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+    "checked": true
+  },
+  {
+    "id": "se-094",
+    "text": "Who wrote \"Pippi Longstocking\"?",
+    "answer": "Astrid Lindgren",
+    "accept": [
+      "Lindgren"
+    ],
+    "reject": [
+      "Tove Jansson"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Astrid_Lindgren",
+    "checked": true
+  },
+  {
+    "id": "se-095",
+    "text": "Which man with a propeller did Astrid Lindgren create?",
+    "answer": "Karlsson",
+    "accept": [
+      "Karlsson-on-the-Roof",
+      "Karlsson on the Roof",
+      "Karlsson på taket"
+    ],
+    "reject": [
+      "Emil"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karlsson-on-the-Roof",
+    "checked": true
+  },
+  {
+    "id": "se-096",
+    "text": "Which cat and farmer live in Sven Nordqvist's books: Pettson and ...?",
+    "answer": "Findus",
+    "accept": [],
+    "reject": [
+      "Mulle"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pettson_and_Findus",
+    "checked": true
+  },
+  {
+    "id": "se-097",
+    "text": "Which hacker stars in \"The Girl with the Dragon Tattoo\"?",
+    "answer": "Salander",
+    "accept": [
+      "Lisbeth Salander",
+      "Lisbeth"
+    ],
+    "reject": [
+      "Blomkvist"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lisbeth_Salander",
+    "checked": true
+  },
+  {
+    "id": "se-098",
+    "text": "Who wrote \"The Girl with the Dragon Tattoo\"?",
+    "answer": "Stieg Larsson",
+    "accept": [
+      "Larsson"
+    ],
+    "reject": [
+      "Henning Mankell"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stieg_Larsson",
+    "checked": true
+  },
+  {
+    "id": "se-099",
+    "text": "Which Ystad detective did Henning Mankell create?",
+    "answer": "Wallander",
+    "accept": [
+      "Kurt Wallander"
+    ],
+    "reject": [
+      "Beck"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kurt_Wallander",
+    "checked": true
+  },
+  {
+    "id": "se-100",
+    "text": "Which director made \"The Seventh Seal\"?",
+    "answer": "Bergman",
+    "accept": [
+      "Ingmar Bergman"
+    ],
+    "reject": [
+      "Ingrid Bergman"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ingmar_Bergman",
+    "checked": true
+  },
+  {
+    "id": "se-101",
+    "text": "Which actor starred in \"Casablanca\"?",
+    "answer": "Ingrid Bergman",
+    "accept": [
+      "Bergman"
+    ],
+    "reject": [
+      "Greta Garbo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ingrid_Bergman",
+    "checked": true
+  },
+  {
+    "id": "se-102",
+    "text": "Which silent film star said \"I want to be alone\"?",
+    "answer": "Greta Garbo",
+    "accept": [
+      "Garbo"
+    ],
+    "reject": [
+      "Ingrid Bergman"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Greta_Garbo",
+    "checked": true
+  },
+  {
+    "id": "se-103",
+    "text": "Who wrote \"Miss Julie\"?",
+    "answer": "Strindberg",
+    "accept": [
+      "August Strindberg"
+    ],
+    "reject": [
+      "Lagerlöf"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/August_Strindberg",
+    "checked": true
+  },
+  {
+    "id": "se-104",
+    "text": "Which novelist sent Nils off on a goose?",
+    "answer": "Lagerlöf",
+    "accept": [
+      "Selma Lagerlöf",
+      "Lagerlof",
+      "Selma Lagerlof"
+    ],
+    "reject": [
+      "Lindgren"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+    "checked": true
+  },
+  {
+    "id": "se-105",
+    "text": "Which blocky building game did Notch create?",
+    "answer": "Minecraft",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Minecraft",
+    "checked": true
+  },
+  {
+    "id": "se-106",
+    "text": "Which painter showed cosy family life at Sundborn?",
+    "answer": "Carl Larsson",
+    "accept": [
+      "Larsson"
+    ],
+    "reject": [
+      "Zorn"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carl_Larsson",
+    "checked": true
+  },
+  {
+    "id": "se-107",
+    "text": "Which inventor of dynamite founded famous prizes?",
+    "answer": "Nobel",
+    "accept": [
+      "Alfred Nobel"
+    ],
+    "reject": [
+      "Celsius"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+    "checked": true
+  },
+  {
+    "id": "se-108",
+    "text": "Who founded IKEA?",
+    "answer": "Ingvar Kamprad",
+    "accept": [
+      "Kamprad"
+    ],
+    "reject": [
+      "Persson"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ingvar_Kamprad",
+    "checked": true
+  },
+  {
+    "id": "se-109",
+    "text": "Which scientist gave us a temperature scale?",
+    "answer": "Celsius",
+    "accept": [
+      "Anders Celsius"
+    ],
+    "reject": [
+      "Ångström"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anders_Celsius",
+    "checked": true
+  },
+  {
+    "id": "se-110",
+    "text": "Which botanist named plants and animals in Latin?",
+    "answer": "Linnaeus",
+    "accept": [
+      "Carl Linnaeus",
+      "Carl von Linné",
+      "Linné",
+      "Linne",
+      "Carl von Linne"
+    ],
+    "reject": [
+      "Celsius"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+    "checked": true
+  },
+  {
+    "id": "se-111",
+    "text": "Which teenager began a school strike for climate?",
+    "answer": "Thunberg",
+    "accept": [
+      "Greta Thunberg",
+      "Greta"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greta_Thunberg",
+    "checked": true
+  },
+  {
+    "id": "se-112",
+    "text": "Which UN chief died in a 1961 plane crash?",
+    "answer": "Hammarskjöld",
+    "accept": [
+      "Dag Hammarskjöld",
+      "Hammarskjold",
+      "Dag Hammarskjold",
+      "Hammarskjoeld"
+    ],
+    "reject": [
+      "Palme"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld",
+    "checked": true
+  },
+  {
+    "id": "se-113",
+    "text": "Which diplomat saved thousands of Jews in Budapest?",
+    "answer": "Wallenberg",
+    "accept": [
+      "Raoul Wallenberg"
+    ],
+    "reject": [
+      "Bernadotte"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "checked": true
+  },
+  {
+    "id": "se-114",
+    "text": "Who became king in 1973?",
+    "answer": "Carl XVI Gustaf",
+    "accept": [
+      "Carl Gustaf",
+      "Carl Gustav",
+      "Karl Gustav",
+      "Carl XVI Gustav"
+    ],
+    "reject": [
+      "Gustaf VI Adolf"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+    "checked": true
+  },
+  {
+    "id": "se-115",
+    "text": "What two colours are on the flag: blue and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold",
+      "Gul"
+    ],
+    "reject": [
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-116",
+    "text": "What currency is used?",
+    "answer": "Krona",
+    "accept": [
+      "Kronor",
+      "Swedish krona",
+      "Crown",
+      "Kroner",
+      "SEK"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swedish_krona",
+    "checked": true
+  },
+  {
+    "id": "se-117",
+    "text": "Which festival dances round a pole in June?",
+    "answer": "Midsummer",
+    "accept": [
+      "Midsommar",
+      "Midsummer's Eve"
+    ],
+    "reject": [
+      "Valborg"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Midsummer",
+    "checked": true
+  },
+  {
+    "id": "se-118",
+    "text": "Which white-gowned girl wears candles on 13 December?",
+    "answer": "Lucia",
+    "accept": [
+      "Saint Lucia",
+      "St Lucia",
+      "Saint Lucy",
+      "Sankta Lucia"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucy's_Day",
+    "checked": true
+  },
+  {
+    "id": "se-119",
+    "text": "What word means \"not too much, not too little\"?",
+    "answer": "Lagom",
+    "accept": [],
+    "reject": [
+      "Mysig",
+      "Hygge"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lagom",
+    "checked": true
+  },
+  {
+    "id": "se-120",
+    "text": "Which day is the national day?",
+    "answer": "6 June",
+    "accept": [
+      "June 6",
+      "6",
+      "6th June",
+      "June 6th"
+    ],
+    "reject": [
+      "Midsummer"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Day_of_Sweden",
+    "checked": true
+  },
+  {
+    "id": "se-121",
+    "text": "Which Disney duck is watched on Christmas Eve at three?",
+    "answer": "Donald Duck",
+    "accept": [
+      "Kalle Anka",
+      "Donald Duck and Friends",
+      "Disney"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/From_All_of_Us_to_All_of_You",
+    "checked": true
+  },
+  {
+    "id": "se-122",
+    "text": "Which straw animal burns in Gävle most Christmases?",
+    "answer": "Goat",
+    "accept": [
+      "Yule goat",
+      "Julbock",
+      "Gävle goat",
+      "Gävlebocken",
+      "The goat"
+    ],
+    "reject": [
+      "Horse"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/G%C3%A4vle_goat",
+    "checked": true
+  },
+  {
+    "id": "se-123",
+    "text": "What is the alcohol shop run by the state?",
+    "answer": "Systembolaget",
+    "accept": [
+      "Systemet",
+      "Bolaget"
+    ],
+    "reject": [
+      "ICA"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Systembolaget",
+    "checked": true
+  },
+  {
+    "id": "se-124",
+    "text": "What law lets everyone roam and pick berries?",
+    "answer": "Allemansrätten",
+    "accept": [
+      "Allemansratten",
+      "Right to roam",
+      "Right of public access",
+      "Allemansrätt",
+      "Freedom to roam"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freedom_to_roam",
+    "checked": true
+  },
+  {
+    "id": "se-125",
+    "text": "Which car brand invented the three-point seat belt?",
+    "answer": "Volvo",
+    "accept": [],
+    "reject": [
+      "Saab"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seat_belt",
+    "checked": true
+  },
+  {
+    "id": "se-126",
+    "text": "Which car maker came from Trollhättan?",
+    "answer": "Saab",
+    "accept": [
+      "SAAB"
+    ],
+    "reject": [
+      "Volvo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saab_Automobile",
+    "checked": true
+  },
+  {
+    "id": "se-127",
+    "text": "Which payment app replaced cash?",
+    "answer": "Swish",
+    "accept": [],
+    "reject": [
+      "Klarna"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Swish_(payment)",
+    "checked": true
+  },
+  {
+    "id": "se-128",
+    "text": "Which music streaming company began in Stockholm?",
+    "answer": "Spotify",
+    "accept": [],
+    "reject": [
+      "SoundCloud"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spotify",
+    "checked": true
+  },
+  {
+    "id": "se-129",
+    "text": "Which clothes chain began in Västerås?",
+    "answer": "H&M",
+    "accept": [
+      "H & M",
+      "Hennes & Mauritz",
+      "Hennes och Mauritz",
+      "H and M"
+    ],
+    "reject": [
+      "Lindex"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/H%26M",
+    "checked": true
+  },
+  {
+    "id": "se-130",
+    "text": "Which animal is on road signs tourists steal?",
+    "answer": "Moose",
+    "accept": [
+      "Elk",
+      "Älg",
+      "Alg"
+    ],
+    "reject": [
+      "Reindeer"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moose",
+    "checked": true
+  }
+]

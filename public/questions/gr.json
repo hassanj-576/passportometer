@@ -1,0 +1,2163 @@
+[
+  {
+    "id": "gr-001",
+    "text": "Which system of rule by the people began in Athens?",
+    "answer": "Democracy",
+    "accept": [
+      "Demokratia"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Athenian_democracy",
+    "checked": true
+  },
+  {
+    "id": "gr-002",
+    "text": "Which king led 300 Spartans at Thermopylae?",
+    "answer": "Leonidas",
+    "accept": [
+      "Leonidas I"
+    ],
+    "reject": [
+      "Xerxes"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Leonidas_I",
+    "checked": true
+  },
+  {
+    "id": "gr-003",
+    "text": "Which young Macedonian king conquered Persia?",
+    "answer": "Alexander",
+    "accept": [
+      "Alexander the Great",
+      "Megas Alexandros"
+    ],
+    "reject": [
+      "Philip"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "checked": true
+  },
+  {
+    "id": "gr-004",
+    "text": "Which naval battle of 480 BC beat the Persians?",
+    "answer": "Salamis",
+    "accept": [
+      "Battle of Salamis"
+    ],
+    "reject": [
+      "Marathon",
+      "Actium"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Salamis",
+    "checked": true
+  },
+  {
+    "id": "gr-005",
+    "text": "In which year did the War of Independence begin?",
+    "answer": "1821",
+    "accept": [],
+    "reject": [
+      "1830",
+      "1912"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greek_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "gr-006",
+    "text": "Which statesman built the Parthenon's golden age?",
+    "answer": "Pericles",
+    "accept": [],
+    "reject": [
+      "Solon",
+      "Socrates"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pericles",
+    "checked": true
+  },
+  {
+    "id": "gr-007",
+    "text": "Which \"No\" day marks 28 October 1940?",
+    "answer": "Ochi",
+    "accept": [
+      "Ohi",
+      "Oxi",
+      "Ochi Day",
+      "Oxi Day",
+      "Ohi Day"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ohi_Day",
+    "checked": true
+  },
+  {
+    "id": "gr-008",
+    "text": "Which prime minister gave his name to Athens airport?",
+    "answer": "Venizelos",
+    "accept": [
+      "Eleftherios Venizelos"
+    ],
+    "reject": [
+      "Karamanlis",
+      "Papandreou"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos",
+    "checked": true
+  },
+  {
+    "id": "gr-009",
+    "text": "Which 1821 hero was the \"Old Man of Morea\"?",
+    "answer": "Kolokotronis",
+    "accept": [
+      "Theodoros Kolokotronis"
+    ],
+    "reject": [
+      "Karaiskakis"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Theodoros_Kolokotronis",
+    "checked": true
+  },
+  {
+    "id": "gr-010",
+    "text": "Which woman naval commander from Spetses fought in 1821?",
+    "answer": "Bouboulina",
+    "accept": [
+      "Laskarina Bouboulina"
+    ],
+    "reject": [
+      "Manto Mavrogenous"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Laskarina_Bouboulina",
+    "checked": true
+  },
+  {
+    "id": "gr-011",
+    "text": "Which British poet died at Missolonghi in 1824?",
+    "answer": "Byron",
+    "accept": [
+      "Lord Byron"
+    ],
+    "reject": [
+      "Shelley",
+      "Keats"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lord_Byron",
+    "checked": true
+  },
+  {
+    "id": "gr-012",
+    "text": "Which bull-leaping civilisation lived on Crete?",
+    "answer": "Minoan",
+    "accept": [
+      "Minoans",
+      "The Minoans"
+    ],
+    "reject": [
+      "Mycenaean"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Minoan_civilization",
+    "checked": true
+  },
+  {
+    "id": "gr-013",
+    "text": "Which town was modern Greece's first capital?",
+    "answer": "Nafplio",
+    "accept": [
+      "Nafplion",
+      "Nauplio",
+      "Nauplion"
+    ],
+    "reject": [
+      "Patras",
+      "Corinth"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nafplio",
+    "checked": true
+  },
+  {
+    "id": "gr-014",
+    "text": "What is the capital of Greece?",
+    "answer": "Athens",
+    "accept": [
+      "Athina"
+    ],
+    "reject": [
+      "Thessaloniki"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Athens",
+    "checked": true
+  },
+  {
+    "id": "gr-015",
+    "text": "Which temple crowns the Acropolis?",
+    "answer": "Parthenon",
+    "accept": [
+      "The Parthenon"
+    ],
+    "reject": [
+      "Erechtheion"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Parthenon",
+    "checked": true
+  },
+  {
+    "id": "gr-016",
+    "text": "Which northern port is the second city?",
+    "answer": "Thessaloniki",
+    "accept": [
+      "Salonica",
+      "Saloniki",
+      "Salonika"
+    ],
+    "reject": [
+      "Patras"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thessaloniki",
+    "checked": true
+  },
+  {
+    "id": "gr-017",
+    "text": "Which is the largest island?",
+    "answer": "Crete",
+    "accept": [
+      "Kriti"
+    ],
+    "reject": [
+      "Rhodes",
+      "Evia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Crete",
+    "checked": true
+  },
+  {
+    "id": "gr-018",
+    "text": "Which island has a caldera with white and blue houses?",
+    "answer": "Santorini",
+    "accept": [
+      "Thira",
+      "Thera"
+    ],
+    "reject": [
+      "Mykonos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Santorini",
+    "checked": true
+  },
+  {
+    "id": "gr-019",
+    "text": "Which party island has windmills and a pelican?",
+    "answer": "Mykonos",
+    "accept": [],
+    "reject": [
+      "Santorini",
+      "Ios"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mykonos",
+    "checked": true
+  },
+  {
+    "id": "gr-020",
+    "text": "Which is the highest mountain?",
+    "answer": "Olympus",
+    "accept": [
+      "Mount Olympus",
+      "Mt Olympus"
+    ],
+    "reject": [
+      "Smolikas",
+      "Parnassus"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Olympus",
+    "checked": true
+  },
+  {
+    "id": "gr-021",
+    "text": "Which monasteries sit on giant rock pillars?",
+    "answer": "Meteora",
+    "accept": [],
+    "reject": [
+      "Mount Athos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Meteora",
+    "checked": true
+  },
+  {
+    "id": "gr-022",
+    "text": "Which holy peninsula admits no women?",
+    "answer": "Mount Athos",
+    "accept": [
+      "Athos",
+      "Agion Oros",
+      "Holy Mountain",
+      "Mt Athos"
+    ],
+    "reject": [
+      "Meteora"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Athos",
+    "checked": true
+  },
+  {
+    "id": "gr-023",
+    "text": "Which island once had a Colossus?",
+    "answer": "Rhodes",
+    "accept": [
+      "Rodos"
+    ],
+    "reject": [
+      "Crete",
+      "Kos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "checked": true
+  },
+  {
+    "id": "gr-024",
+    "text": "Which oracle site is on Mount Parnassus?",
+    "answer": "Delphi",
+    "accept": [
+      "Delfi"
+    ],
+    "reject": [
+      "Olympia",
+      "Dodona"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Delphi",
+    "checked": true
+  },
+  {
+    "id": "gr-025",
+    "text": "Which site hosted the ancient Games?",
+    "answer": "Olympia",
+    "accept": [],
+    "reject": [
+      "Athens",
+      "Delphi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olympia%2C_Greece",
+    "checked": true
+  },
+  {
+    "id": "gr-026",
+    "text": "Which ancient theatre has perfect acoustics?",
+    "answer": "Epidaurus",
+    "accept": [
+      "Epidavros"
+    ],
+    "reject": [
+      "Delphi",
+      "Dodona"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus",
+    "checked": true
+  },
+  {
+    "id": "gr-027",
+    "text": "Which Minoan palace did Arthur Evans dig up?",
+    "answer": "Knossos",
+    "accept": [],
+    "reject": [
+      "Phaistos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Knossos",
+    "checked": true
+  },
+  {
+    "id": "gr-028",
+    "text": "Which gorge on Crete is hiked top to sea?",
+    "answer": "Samaria",
+    "accept": [
+      "Samaria Gorge"
+    ],
+    "reject": [
+      "Vikos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samaria_Gorge",
+    "checked": true
+  },
+  {
+    "id": "gr-029",
+    "text": "Which Zakynthos beach has a rusting ship?",
+    "answer": "Navagio",
+    "accept": [
+      "Shipwreck",
+      "Shipwreck Beach",
+      "Navagio Beach"
+    ],
+    "reject": [
+      "Myrtos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Navagio_Beach",
+    "checked": true
+  },
+  {
+    "id": "gr-030",
+    "text": "Which Ionian island has Venetian old streets and a royal villa?",
+    "answer": "Corfu",
+    "accept": [
+      "Kerkyra"
+    ],
+    "reject": [
+      "Zakynthos",
+      "Kefalonia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Corfu",
+    "checked": true
+  },
+  {
+    "id": "gr-031",
+    "text": "Which canal cuts through a narrow isthmus?",
+    "answer": "Corinth",
+    "accept": [
+      "Corinth Canal"
+    ],
+    "reject": [
+      "Suez"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Corinth_Canal",
+    "checked": true
+  },
+  {
+    "id": "gr-032",
+    "text": "Which cape near Athens has Poseidon's temple?",
+    "answer": "Sounion",
+    "accept": [
+      "Cape Sounion",
+      "Sounio"
+    ],
+    "reject": [
+      "Malea"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sounion",
+    "checked": true
+  },
+  {
+    "id": "gr-033",
+    "text": "What is Athens' port called?",
+    "answer": "Piraeus",
+    "accept": [
+      "Pireas",
+      "Peiraias"
+    ],
+    "reject": [
+      "Rafina"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Piraeus",
+    "checked": true
+  },
+  {
+    "id": "gr-034",
+    "text": "Which old quarter lies beneath the Acropolis?",
+    "answer": "Plaka",
+    "accept": [
+      "Pláka"
+    ],
+    "reject": [
+      "Exarcheia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plaka",
+    "checked": true
+  },
+  {
+    "id": "gr-035",
+    "text": "Which highest hill in Athens has a funicular?",
+    "answer": "Lycabettus",
+    "accept": [
+      "Lykavittos",
+      "Mount Lycabettus"
+    ],
+    "reject": [
+      "Philopappos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Lycabettus",
+    "checked": true
+  },
+  {
+    "id": "gr-036",
+    "text": "Which marble stadium hosted the 1896 Games?",
+    "answer": "Panathenaic",
+    "accept": [
+      "Kallimarmaro",
+      "Panathenaic Stadium"
+    ],
+    "reject": [
+      "Olympic Stadium"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panathenaic_Stadium",
+    "checked": true
+  },
+  {
+    "id": "gr-037",
+    "text": "Which seafront tower is Thessaloniki's symbol?",
+    "answer": "White Tower",
+    "accept": [
+      "The White Tower",
+      "Lefkos Pyrgos"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/White_Tower_of_Thessaloniki",
+    "checked": true
+  },
+  {
+    "id": "gr-038",
+    "text": "Which southern peninsula holds Sparta and Olympia?",
+    "answer": "Peloponnese",
+    "accept": [
+      "The Peloponnese",
+      "Peloponnesus"
+    ],
+    "reject": [
+      "Attica"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peloponnese",
+    "checked": true
+  },
+  {
+    "id": "gr-039",
+    "text": "Which three-fingered peninsula in the north has beaches?",
+    "answer": "Chalkidiki",
+    "accept": [
+      "Halkidiki"
+    ],
+    "reject": [
+      "Pelion"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chalkidiki",
+    "checked": true
+  },
+  {
+    "id": "gr-040",
+    "text": "Which car-free island uses donkeys?",
+    "answer": "Hydra",
+    "accept": [
+      "Ydra"
+    ],
+    "reject": [
+      "Spetses",
+      "Aegina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hydra_(island)",
+    "checked": true
+  },
+  {
+    "id": "gr-041",
+    "text": "Which island did St John write Revelation on?",
+    "answer": "Patmos",
+    "accept": [],
+    "reject": [
+      "Kos",
+      "Leros"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Patmos",
+    "checked": true
+  },
+  {
+    "id": "gr-042",
+    "text": "Which island is famous for mastic trees?",
+    "answer": "Chios",
+    "accept": [],
+    "reject": [
+      "Lesbos",
+      "Samos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chios",
+    "checked": true
+  },
+  {
+    "id": "gr-043",
+    "text": "Which island is known for people living very long?",
+    "answer": "Ikaria",
+    "accept": [
+      "Icaria"
+    ],
+    "reject": [
+      "Samos"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ikaria",
+    "checked": true
+  },
+  {
+    "id": "gr-044",
+    "text": "Which island was Sappho's home?",
+    "answer": "Lesbos",
+    "accept": [
+      "Lesvos",
+      "Mytilene"
+    ],
+    "reject": [
+      "Chios"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sappho",
+    "checked": true
+  },
+  {
+    "id": "gr-045",
+    "text": "Which small island was Apollo's birthplace?",
+    "answer": "Delos",
+    "accept": [],
+    "reject": [
+      "Naxos",
+      "Paros"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Delos",
+    "checked": true
+  },
+  {
+    "id": "gr-046",
+    "text": "Which bridge near Patras crosses the gulf?",
+    "answer": "Rio-Antirrio",
+    "accept": [
+      "Rio Antirrio",
+      "Rion-Antirion",
+      "Charilaos Trikoupis",
+      "Rio"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rio%E2%80%93Antirrio_Bridge",
+    "checked": true
+  },
+  {
+    "id": "gr-047",
+    "text": "Which stone-bridge region has a very deep gorge?",
+    "answer": "Zagori",
+    "accept": [
+      "Vikos",
+      "Zagoria",
+      "Epirus"
+    ],
+    "reject": [
+      "Mani"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zagori",
+    "checked": true
+  },
+  {
+    "id": "gr-048",
+    "text": "In which country did Greece win Euro 2004?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Greece",
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004",
+    "checked": true
+  },
+  {
+    "id": "gr-049",
+    "text": "Who scored the winner in the Euro 2004 final?",
+    "answer": "Charisteas",
+    "accept": [
+      "Angelos Charisteas",
+      "Haristeas"
+    ],
+    "reject": [
+      "Zagorakis",
+      "Karagounis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angelos_Charisteas",
+    "checked": true
+  },
+  {
+    "id": "gr-050",
+    "text": "Which German coached the Euro 2004 champions?",
+    "answer": "Rehhagel",
+    "accept": [
+      "Otto Rehhagel",
+      "King Otto"
+    ],
+    "reject": [
+      "Löw"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Otto_Rehhagel",
+    "checked": true
+  },
+  {
+    "id": "gr-051",
+    "text": "Which captain was player of the tournament at Euro 2004?",
+    "answer": "Zagorakis",
+    "accept": [
+      "Theodoros Zagorakis",
+      "Theo Zagorakis"
+    ],
+    "reject": [
+      "Karagounis",
+      "Charisteas"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Theodoros_Zagorakis",
+    "checked": true
+  },
+  {
+    "id": "gr-052",
+    "text": "Which basketball star is the Greek Freak?",
+    "answer": "Giannis",
+    "accept": [
+      "Antetokounmpo",
+      "Giannis Antetokounmpo",
+      "Yiannis",
+      "Antetokoumpo"
+    ],
+    "reject": [
+      "Spanoulis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+    "checked": true
+  },
+  {
+    "id": "gr-053",
+    "text": "Which Piraeus club wears red and white?",
+    "answer": "Olympiacos",
+    "accept": [
+      "Olympiakos"
+    ],
+    "reject": [
+      "Panathinaikos",
+      "AEK"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+    "checked": true
+  },
+  {
+    "id": "gr-054",
+    "text": "Which Athens club has a green shamrock?",
+    "answer": "Panathinaikos",
+    "accept": [
+      "PAO"
+    ],
+    "reject": [
+      "Olympiacos",
+      "AEK"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panathinaikos_F.C.",
+    "checked": true
+  },
+  {
+    "id": "gr-055",
+    "text": "Which Thessaloniki club is black and white?",
+    "answer": "PAOK",
+    "accept": [],
+    "reject": [
+      "Aris"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/PAOK_FC",
+    "checked": true
+  },
+  {
+    "id": "gr-056",
+    "text": "Which Athens club has a double-headed eagle?",
+    "answer": "AEK",
+    "accept": [
+      "AEK Athens"
+    ],
+    "reject": [
+      "Panathinaikos"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+    "checked": true
+  },
+  {
+    "id": "gr-057",
+    "text": "Which club won the 2024 Conference League?",
+    "answer": "Olympiacos",
+    "accept": [
+      "Olympiakos"
+    ],
+    "reject": [
+      "PAOK"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final",
+    "checked": true
+  },
+  {
+    "id": "gr-058",
+    "text": "Which tennis player reached the 2021 French Open final?",
+    "answer": "Tsitsipas",
+    "accept": [
+      "Stefanos Tsitsipas"
+    ],
+    "reject": [
+      "Sakkari"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stefanos_Tsitsipas",
+    "checked": true
+  },
+  {
+    "id": "gr-059",
+    "text": "Which woman reached two semi-finals at majors in 2021?",
+    "answer": "Sakkari",
+    "accept": [
+      "Maria Sakkari"
+    ],
+    "reject": [
+      "Tsitsipas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maria_Sakkari",
+    "checked": true
+  },
+  {
+    "id": "gr-060",
+    "text": "Which long jumper won gold in Tokyo and Paris?",
+    "answer": "Tentoglou",
+    "accept": [
+      "Miltiadis Tentoglou",
+      "Miltos Tentoglou"
+    ],
+    "reject": [
+      "Karalis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miltiadis_Tentoglou",
+    "checked": true
+  },
+  {
+    "id": "gr-061",
+    "text": "Which pole vaulter won gold in Rio?",
+    "answer": "Stefanidi",
+    "accept": [
+      "Katerina Stefanidi",
+      "Ekaterini Stefanidi"
+    ],
+    "reject": [
+      "Isinbayeva"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katerina_Stefanidi",
+    "checked": true
+  },
+  {
+    "id": "gr-062",
+    "text": "Which sprinter won 200m gold in Sydney?",
+    "answer": "Kenteris",
+    "accept": [
+      "Konstantinos Kenteris",
+      "Kostas Kenteris"
+    ],
+    "reject": [
+      "Thanou"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Konstantinos_Kenteris",
+    "checked": true
+  },
+  {
+    "id": "gr-063",
+    "text": "Which weightlifter won three Olympic golds from 1992?",
+    "answer": "Dimas",
+    "accept": [
+      "Pyrros Dimas"
+    ],
+    "reject": [
+      "Süleymanoğlu"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pyrros_Dimas",
+    "checked": true
+  },
+  {
+    "id": "gr-064",
+    "text": "Which gymnast is the Lord of the Rings?",
+    "answer": "Petrounias",
+    "accept": [
+      "Eleftherios Petrounias",
+      "Lefteris Petrounias"
+    ],
+    "reject": [
+      "Tampakos"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eleftherios_Petrounias",
+    "checked": true
+  },
+  {
+    "id": "gr-065",
+    "text": "Which water carrier won the 1896 marathon?",
+    "answer": "Spyridon Louis",
+    "accept": [
+      "Spyros Louis",
+      "Louis",
+      "Spiridon Louis",
+      "Spiros Louis"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Spyridon_Louis",
+    "checked": true
+  },
+  {
+    "id": "gr-066",
+    "text": "Which country did Greece shock at the 2006 basketball Worlds?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US",
+      "The USA"
+    ],
+    "reject": [
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Greece_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "gr-067",
+    "text": "Which guard led Olympiacos to EuroLeague titles?",
+    "answer": "Spanoulis",
+    "accept": [
+      "Vassilis Spanoulis",
+      "Vasilis Spanoulis"
+    ],
+    "reject": [
+      "Diamantidis"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vassilis_Spanoulis",
+    "checked": true
+  },
+  {
+    "id": "gr-068",
+    "text": "Which scorer called the Gangster won EuroBasket 1987?",
+    "answer": "Galis",
+    "accept": [
+      "Nikos Galis",
+      "Nick Galis"
+    ],
+    "reject": [
+      "Giannakis"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nikos_Galis",
+    "checked": true
+  },
+  {
+    "id": "gr-069",
+    "text": "Which aubergine and mince bake has béchamel?",
+    "answer": "Moussaka",
+    "accept": [
+      "Mousakas"
+    ],
+    "reject": [
+      "Pastitsio"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moussaka",
+    "checked": true
+  },
+  {
+    "id": "gr-070",
+    "text": "Which pasta bake with mince has béchamel?",
+    "answer": "Pastitsio",
+    "accept": [],
+    "reject": [
+      "Moussaka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pastitsio",
+    "checked": true
+  },
+  {
+    "id": "gr-071",
+    "text": "Which grilled meat skewers come in pitta?",
+    "answer": "Souvlaki",
+    "accept": [
+      "Kalamaki",
+      "Souvlakia"
+    ],
+    "reject": [
+      "Gyros"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Souvlaki",
+    "checked": true
+  },
+  {
+    "id": "gr-072",
+    "text": "Which meat is shaved from a spit into pitta?",
+    "answer": "Gyros",
+    "accept": [
+      "Gyro",
+      "Yiros"
+    ],
+    "reject": [
+      "Souvlaki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gyros",
+    "checked": true
+  },
+  {
+    "id": "gr-073",
+    "text": "Which yogurt and cucumber dip has garlic?",
+    "answer": "Tzatziki",
+    "accept": [],
+    "reject": [
+      "Taramasalata"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tzatziki",
+    "checked": true
+  },
+  {
+    "id": "gr-074",
+    "text": "Which salty white cheese is in every salad?",
+    "answer": "Feta",
+    "accept": [],
+    "reject": [
+      "Halloumi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Feta",
+    "checked": true
+  },
+  {
+    "id": "gr-075",
+    "text": "Which tomato, cucumber and olive salad is called \"village\"?",
+    "answer": "Horiatiki",
+    "accept": [
+      "Greek salad",
+      "Choriatiki"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Greek_salad",
+    "checked": true
+  },
+  {
+    "id": "gr-076",
+    "text": "Which spinach pie is wrapped in filo?",
+    "answer": "Spanakopita",
+    "accept": [],
+    "reject": [
+      "Tiropita"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Savory_spinach_pie",
+    "checked": true
+  },
+  {
+    "id": "gr-077",
+    "text": "Which cheese pie is a breakfast favourite?",
+    "answer": "Tiropita",
+    "accept": [
+      "Tyropita"
+    ],
+    "reject": [
+      "Spanakopita"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tiropita",
+    "checked": true
+  },
+  {
+    "id": "gr-078",
+    "text": "Which vine leaves are stuffed with rice?",
+    "answer": "Dolmades",
+    "accept": [
+      "Dolmadakia",
+      "Dolma",
+      "Dolmas"
+    ],
+    "reject": [
+      "Gemista"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dolma",
+    "checked": true
+  },
+  {
+    "id": "gr-079",
+    "text": "Which honey and nut pastry has many layers?",
+    "answer": "Baklava",
+    "accept": [],
+    "reject": [
+      "Kataifi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baklava",
+    "checked": true
+  },
+  {
+    "id": "gr-080",
+    "text": "Which honey-soaked dough balls are a street sweet?",
+    "answer": "Loukoumades",
+    "accept": [
+      "Loukoumas"
+    ],
+    "reject": [
+      "Kourabiedes"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lokma",
+    "checked": true
+  },
+  {
+    "id": "gr-081",
+    "text": "Which custard pie is wrapped in filo and syrup?",
+    "answer": "Galaktoboureko",
+    "accept": [],
+    "reject": [
+      "Bougatsa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galaktoboureko",
+    "checked": true
+  },
+  {
+    "id": "gr-082",
+    "text": "Which Thessaloniki pastry has cream or cheese filling?",
+    "answer": "Bougatsa",
+    "accept": [],
+    "reject": [
+      "Koulouri"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bougatsa",
+    "checked": true
+  },
+  {
+    "id": "gr-083",
+    "text": "Which sesame bread ring is sold on the street?",
+    "answer": "Koulouri",
+    "accept": [
+      "Koulouria",
+      "Simit"
+    ],
+    "reject": [
+      "Bougatsa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Simit",
+    "checked": true
+  },
+  {
+    "id": "gr-084",
+    "text": "Which aniseed spirit turns cloudy with water?",
+    "answer": "Ouzo",
+    "accept": [],
+    "reject": [
+      "Raki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ouzo",
+    "checked": true
+  },
+  {
+    "id": "gr-085",
+    "text": "Which wine tastes of pine resin?",
+    "answer": "Retsina",
+    "accept": [],
+    "reject": [
+      "Assyrtiko"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Retsina",
+    "checked": true
+  },
+  {
+    "id": "gr-086",
+    "text": "Which iced frothy coffee was invented in Thessaloniki?",
+    "answer": "Frappé",
+    "accept": [
+      "Frappe",
+      "Frappes"
+    ],
+    "reject": [
+      "Freddo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Frapp%C3%A9_coffee",
+    "checked": true
+  },
+  {
+    "id": "gr-087",
+    "text": "Which pink fish roe dip is eaten in Lent?",
+    "answer": "Taramasalata",
+    "accept": [
+      "Taramosalata",
+      "Tarama"
+    ],
+    "reject": [
+      "Tzatziki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taramasalata",
+    "checked": true
+  },
+  {
+    "id": "gr-088",
+    "text": "Which bean soup is called the national dish?",
+    "answer": "Fasolada",
+    "accept": [
+      "Fasoulada"
+    ],
+    "reject": [
+      "Fakes"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fasolada",
+    "checked": true
+  },
+  {
+    "id": "gr-089",
+    "text": "Which split pea purée is from Santorini?",
+    "answer": "Fava",
+    "accept": [],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Santorini",
+    "checked": true
+  },
+  {
+    "id": "gr-090",
+    "text": "Which Easter soup is made with lamb offal?",
+    "answer": "Magiritsa",
+    "accept": [
+      "Mageiritsa"
+    ],
+    "reject": [
+      "Patsas"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Magiritsa",
+    "checked": true
+  },
+  {
+    "id": "gr-091",
+    "text": "Which Easter braided bread is sweet?",
+    "answer": "Tsoureki",
+    "accept": [],
+    "reject": [
+      "Vasilopita"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsoureki",
+    "checked": true
+  },
+  {
+    "id": "gr-092",
+    "text": "Which New Year cake hides a coin?",
+    "answer": "Vasilopita",
+    "accept": [],
+    "reject": [
+      "Tsoureki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vasilopita",
+    "checked": true
+  },
+  {
+    "id": "gr-093",
+    "text": "Which grilled cheese is fried in a little pan?",
+    "answer": "Saganaki",
+    "accept": [],
+    "reject": [
+      "Feta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saganaki",
+    "checked": true
+  },
+  {
+    "id": "gr-094",
+    "text": "Which slow-cooked lamb is named after bandits?",
+    "answer": "Kleftiko",
+    "accept": [],
+    "reject": [
+      "Kokoretsi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kleftiko",
+    "checked": true
+  },
+  {
+    "id": "gr-095",
+    "text": "Which Easter spit of offal wrapped in intestines is grilled?",
+    "answer": "Kokoretsi",
+    "accept": [],
+    "reject": [
+      "Magiritsa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kokoretsi",
+    "checked": true
+  },
+  {
+    "id": "gr-096",
+    "text": "Which famous dark olives are named after a Peloponnese city?",
+    "answer": "Kalamata",
+    "accept": [
+      "Kalamon"
+    ],
+    "reject": [
+      "Halkidiki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalamata_olive",
+    "checked": true
+  },
+  {
+    "id": "gr-097",
+    "text": "Which Cretan rusk salad has tomato and cheese?",
+    "answer": "Dakos",
+    "accept": [
+      "Ntakos"
+    ],
+    "reject": [
+      "Horiatiki"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dakos",
+    "checked": true
+  },
+  {
+    "id": "gr-098",
+    "text": "Which poet told the Trojan War in the \"Iliad\"?",
+    "answer": "Homer",
+    "accept": [
+      "Omiros"
+    ],
+    "reject": [
+      "Hesiod"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iliad",
+    "checked": true
+  },
+  {
+    "id": "gr-099",
+    "text": "Which hero took ten years to sail home to Ithaca?",
+    "answer": "Odysseus",
+    "accept": [
+      "Ulysses"
+    ],
+    "reject": [
+      "Achilles",
+      "Jason"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Odysseus",
+    "checked": true
+  },
+  {
+    "id": "gr-100",
+    "text": "Which god threw thunderbolts?",
+    "answer": "Zeus",
+    "accept": [],
+    "reject": [
+      "Poseidon",
+      "Hades"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zeus",
+    "checked": true
+  },
+  {
+    "id": "gr-101",
+    "text": "Which goddess gave the capital an olive tree and her name?",
+    "answer": "Athena",
+    "accept": [
+      "Athina",
+      "Pallas Athena"
+    ],
+    "reject": [
+      "Aphrodite",
+      "Hera"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Athena",
+    "checked": true
+  },
+  {
+    "id": "gr-102",
+    "text": "Which god of the sea carries a trident?",
+    "answer": "Poseidon",
+    "accept": [],
+    "reject": [
+      "Zeus"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Poseidon",
+    "checked": true
+  },
+  {
+    "id": "gr-103",
+    "text": "Which hero did twelve labours?",
+    "answer": "Heracles",
+    "accept": [
+      "Hercules",
+      "Herakles"
+    ],
+    "reject": [
+      "Theseus",
+      "Perseus"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Heracles",
+    "checked": true
+  },
+  {
+    "id": "gr-104",
+    "text": "Which beast lived in the Labyrinth?",
+    "answer": "Minotaur",
+    "accept": [
+      "The Minotaur"
+    ],
+    "reject": [
+      "Medusa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Minotaur",
+    "checked": true
+  },
+  {
+    "id": "gr-105",
+    "text": "Which snake-haired gorgon turned people to stone?",
+    "answer": "Medusa",
+    "accept": [],
+    "reject": [
+      "Hydra"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Medusa",
+    "checked": true
+  },
+  {
+    "id": "gr-106",
+    "text": "Who opened a box of evils?",
+    "answer": "Pandora",
+    "accept": [],
+    "reject": [
+      "Helen"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pandora's_box",
+    "checked": true
+  },
+  {
+    "id": "gr-107",
+    "text": "Which boy flew too close to the Sun?",
+    "answer": "Icarus",
+    "accept": [
+      "Ikaros"
+    ],
+    "reject": [
+      "Daedalus"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Icarus",
+    "checked": true
+  },
+  {
+    "id": "gr-108",
+    "text": "Which 1964 film made syrtaki dance famous?",
+    "answer": "Zorba",
+    "accept": [
+      "Zorba the Greek",
+      "Zorbas"
+    ],
+    "reject": [
+      "Never on Sunday"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zorba_the_Greek_(film)",
+    "checked": true
+  },
+  {
+    "id": "gr-109",
+    "text": "Who wrote the novel \"Zorba the Greek\"?",
+    "answer": "Kazantzakis",
+    "accept": [
+      "Nikos Kazantzakis"
+    ],
+    "reject": [
+      "Seferis",
+      "Elytis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nikos_Kazantzakis",
+    "checked": true
+  },
+  {
+    "id": "gr-110",
+    "text": "Who composed the music for \"Zorba the Greek\"?",
+    "answer": "Theodorakis",
+    "accept": [
+      "Mikis Theodorakis"
+    ],
+    "reject": [
+      "Hatzidakis",
+      "Vangelis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mikis_Theodorakis",
+    "checked": true
+  },
+  {
+    "id": "gr-111",
+    "text": "Which composer won an Oscar for \"Chariots of Fire\"?",
+    "answer": "Vangelis",
+    "accept": [],
+    "reject": [
+      "Theodorakis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vangelis",
+    "checked": true
+  },
+  {
+    "id": "gr-112",
+    "text": "Which actor starred in \"Never on Sunday\"?",
+    "answer": "Melina Mercouri",
+    "accept": [
+      "Mercouri",
+      "Melina"
+    ],
+    "reject": [
+      "Irene Papas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melina_Mercouri",
+    "checked": true
+  },
+  {
+    "id": "gr-113",
+    "text": "Which opera star was called La Divina?",
+    "answer": "Maria Callas",
+    "accept": [
+      "Callas"
+    ],
+    "reject": [
+      "Nana Mouskouri"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maria_Callas",
+    "checked": true
+  },
+  {
+    "id": "gr-114",
+    "text": "Which singer in black glasses sold millions of records?",
+    "answer": "Nana Mouskouri",
+    "accept": [
+      "Mouskouri",
+      "Nana"
+    ],
+    "reject": [
+      "Maria Callas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nana_Mouskouri",
+    "checked": true
+  },
+  {
+    "id": "gr-115",
+    "text": "Which long-necked string instrument plays rebetiko?",
+    "answer": "Bouzouki",
+    "accept": [],
+    "reject": [
+      "Lyra"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bouzouki",
+    "checked": true
+  },
+  {
+    "id": "gr-116",
+    "text": "Who won Eurovision in 2005 with \"My Number One\"?",
+    "answer": "Paparizou",
+    "accept": [
+      "Helena Paparizou",
+      "Elena Paparizou"
+    ],
+    "reject": [
+      "Rouvas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Helena_Paparizou",
+    "checked": true
+  },
+  {
+    "id": "gr-117",
+    "text": "Which poet of \"Ithaka\" lived in Alexandria?",
+    "answer": "Cavafy",
+    "accept": [
+      "Constantine Cavafy",
+      "Kavafis",
+      "C. P. Cavafy",
+      "Konstantinos Kavafis"
+    ],
+    "reject": [
+      "Seferis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Constantine_P._Cavafy",
+    "checked": true
+  },
+  {
+    "id": "gr-118",
+    "text": "Which poet won the 1963 Nobel Prize?",
+    "answer": "Seferis",
+    "accept": [
+      "George Seferis",
+      "Giorgos Seferis"
+    ],
+    "reject": [
+      "Elytis",
+      "Cavafy"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Giorgos_Seferis",
+    "checked": true
+  },
+  {
+    "id": "gr-119",
+    "text": "Which poet of \"Axion Esti\" won the 1979 Nobel?",
+    "answer": "Elytis",
+    "accept": [
+      "Odysseas Elytis"
+    ],
+    "reject": [
+      "Seferis",
+      "Ritsos"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Odysseas_Elytis",
+    "checked": true
+  },
+  {
+    "id": "gr-120",
+    "text": "Which painter from Crete worked in Toledo?",
+    "answer": "El Greco",
+    "accept": [
+      "Greco",
+      "Theotokopoulos"
+    ],
+    "reject": [
+      "Goya"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/El_Greco",
+    "checked": true
+  },
+  {
+    "id": "gr-121",
+    "text": "Which director made \"Poor Things\"?",
+    "answer": "Lanthimos",
+    "accept": [
+      "Yorgos Lanthimos"
+    ],
+    "reject": [
+      "Angelopoulos"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yorgos_Lanthimos",
+    "checked": true
+  },
+  {
+    "id": "gr-122",
+    "text": "Which shadow puppet is a hungry hunchback?",
+    "answer": "Karagiozis",
+    "accept": [],
+    "reject": [
+      "Hadjiavatis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karagiozis",
+    "checked": true
+  },
+  {
+    "id": "gr-123",
+    "text": "Which philosopher drank hemlock?",
+    "answer": "Socrates",
+    "accept": [],
+    "reject": [
+      "Plato",
+      "Aristotle"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "checked": true
+  },
+  {
+    "id": "gr-124",
+    "text": "Which pupil of Socrates founded the Academy?",
+    "answer": "Plato",
+    "accept": [],
+    "reject": [
+      "Aristotle"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plato",
+    "checked": true
+  },
+  {
+    "id": "gr-125",
+    "text": "Who taught Alexander the Great?",
+    "answer": "Aristotle",
+    "accept": [],
+    "reject": [
+      "Plato",
+      "Socrates"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "checked": true
+  },
+  {
+    "id": "gr-126",
+    "text": "Who shouted \"Eureka!\" in the bath?",
+    "answer": "Archimedes",
+    "accept": [],
+    "reject": [
+      "Pythagoras",
+      "Euclid"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "checked": true
+  },
+  {
+    "id": "gr-127",
+    "text": "Whose theorem is about right-angled triangles?",
+    "answer": "Pythagoras",
+    "accept": [
+      "Pythagoras'"
+    ],
+    "reject": [
+      "Euclid"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pythagoras",
+    "checked": true
+  },
+  {
+    "id": "gr-128",
+    "text": "Who is called the father of medicine?",
+    "answer": "Hippocrates",
+    "accept": [],
+    "reject": [
+      "Galen"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "checked": true
+  },
+  {
+    "id": "gr-129",
+    "text": "Which shipping tycoon married Jackie Kennedy?",
+    "answer": "Onassis",
+    "accept": [
+      "Aristotle Onassis"
+    ],
+    "reject": [
+      "Niarchos"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aristotle_Onassis",
+    "checked": true
+  },
+  {
+    "id": "gr-130",
+    "text": "Which two colours are on the flag: white and ...?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Greece",
+    "checked": true
+  },
+  {
+    "id": "gr-131",
+    "text": "What currency came before the euro?",
+    "answer": "Drachma",
+    "accept": [
+      "Drachmas",
+      "Greek drachma"
+    ],
+    "reject": [
+      "Lira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Drachma",
+    "checked": true
+  },
+  {
+    "id": "gr-132",
+    "text": "Which blue charm keeps away jealousy?",
+    "answer": "Evil eye",
+    "accept": [
+      "Mati",
+      "Eye",
+      "The evil eye"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Evil_eye",
+    "checked": true
+  },
+  {
+    "id": "gr-133",
+    "text": "What do people smash at old-style parties?",
+    "answer": "Plates",
+    "accept": [
+      "Plate",
+      "Dishes"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Plate_smashing",
+    "checked": true
+  },
+  {
+    "id": "gr-134",
+    "text": "What do people shout when dancing and celebrating?",
+    "answer": "Opa",
+    "accept": [
+      "Opa!"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Opa_(expression)",
+    "checked": true
+  },
+  {
+    "id": "gr-135",
+    "text": "Which word is used for \"cheers\"?",
+    "answer": "Yamas",
+    "accept": [
+      "Stin ygeia mas",
+      "Gia mas",
+      "Yiamas",
+      "Ya mas",
+      "Stin iyia mas"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toast_(salutation)",
+    "checked": true
+  },
+  {
+    "id": "gr-136",
+    "text": "Which colour are the eggs dyed at Easter?",
+    "answer": "Red",
+    "accept": [
+      "Kokkino",
+      "Kokkina"
+    ],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Easter_egg",
+    "checked": true
+  },
+  {
+    "id": "gr-137",
+    "text": "What word means \"love of strangers\" or hospitality?",
+    "answer": "Philoxenia",
+    "accept": [
+      "Filoxenia"
+    ],
+    "reject": [
+      "Filotimo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Xenia_(Greek)",
+    "checked": true
+  },
+  {
+    "id": "gr-138",
+    "text": "What do people fly on Clean Monday?",
+    "answer": "Kites",
+    "accept": [
+      "Kite",
+      "Kite flying"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Clean_Monday",
+    "checked": true
+  },
+  {
+    "id": "gr-139",
+    "text": "Which beads are flicked in the hand?",
+    "answer": "Komboloi",
+    "accept": [
+      "Worry beads",
+      "Kompoloi"
+    ],
+    "reject": [
+      "Rosary"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Worry_beads",
+    "checked": true
+  },
+  {
+    "id": "gr-140",
+    "text": "Which pleated-skirt guards stand outside parliament?",
+    "answer": "Evzones",
+    "accept": [
+      "Evzone",
+      "Evzoni",
+      "Tsoliades"
+    ],
+    "reject": [
+      "Hussars"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Evzones",
+    "checked": true
+  },
+  {
+    "id": "gr-141",
+    "text": "Which day in March is Independence Day?",
+    "answer": "25 March",
+    "accept": [
+      "March 25",
+      "25",
+      "25th March",
+      "March 25th"
+    ],
+    "reject": [
+      "28 October"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Celebration_of_the_Greek_Revolution",
+    "checked": true
+  },
+  {
+    "id": "gr-142",
+    "text": "What do Greeks call their own country?",
+    "answer": "Hellas",
+    "accept": [
+      "Ellada",
+      "Hellada"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Name_of_Greece",
+    "checked": true
+  },
+  {
+    "id": "gr-143",
+    "text": "What is the national anthem a hymn to?",
+    "answer": "Liberty",
+    "accept": [
+      "Freedom",
+      "Eleftheria"
+    ],
+    "reject": [
+      "Zeus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hymn_to_Liberty",
+    "checked": true
+  }
+]

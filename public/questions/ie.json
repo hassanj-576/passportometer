@@ -1,0 +1,1879 @@
+[
+  {
+    "id": "ie-001",
+    "text": "Which patron saint is said to have banished the snakes?",
+    "answer": "Patrick",
+    "accept": [
+      "Saint Patrick",
+      "St Patrick",
+      "St. Patrick"
+    ],
+    "reject": [
+      "Brigid"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Patrick",
+    "checked": true
+  },
+  {
+    "id": "ie-002",
+    "text": "Which crop failed in the Great Famine?",
+    "answer": "Potato",
+    "accept": [
+      "Potatoes",
+      "Spud",
+      "Spuds"
+    ],
+    "reject": [
+      "Wheat"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "checked": true
+  },
+  {
+    "id": "ie-003",
+    "text": "In which year was the Easter Rising?",
+    "answer": "1916",
+    "accept": [],
+    "reject": [
+      "1922",
+      "1921"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Easter_Rising",
+    "checked": true
+  },
+  {
+    "id": "ie-004",
+    "text": "Which Dublin building was the rebels' headquarters in 1916?",
+    "answer": "GPO",
+    "accept": [
+      "General Post Office",
+      "Post office",
+      "The GPO"
+    ],
+    "reject": [
+      "Four Courts"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/General_Post_Office%2C_Dublin",
+    "checked": true
+  },
+  {
+    "id": "ie-005",
+    "text": "Which leader known as the Big Fellow was killed in 1922?",
+    "answer": "Michael Collins",
+    "accept": [
+      "Collins",
+      "Mick Collins"
+    ],
+    "reject": [
+      "De Valera"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michael_Collins_(Irish_leader)",
+    "checked": true
+  },
+  {
+    "id": "ie-006",
+    "text": "Which high king defeated Vikings at Clontarf?",
+    "answer": "Brian Boru",
+    "accept": [
+      "Boru"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brian_Boru",
+    "checked": true
+  },
+  {
+    "id": "ie-007",
+    "text": "Which New York-born leader became Taoiseach and president?",
+    "answer": "De Valera",
+    "accept": [
+      "Éamon de Valera",
+      "Eamon de Valera",
+      "Dev",
+      "Valera"
+    ],
+    "reject": [
+      "Collins"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%89amon_de_Valera",
+    "checked": true
+  },
+  {
+    "id": "ie-008",
+    "text": "Which Mayo pirate queen met Elizabeth I?",
+    "answer": "Grace O'Malley",
+    "accept": [
+      "Gráinne Mhaol",
+      "Granuaile",
+      "O'Malley",
+      "Grainne Mhaol"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grace_O'Malley",
+    "checked": true
+  },
+  {
+    "id": "ie-009",
+    "text": "Who was Ireland's first woman president?",
+    "answer": "Mary Robinson",
+    "accept": [
+      "Robinson"
+    ],
+    "reject": [
+      "McAleese"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mary_Robinson",
+    "checked": true
+  },
+  {
+    "id": "ie-010",
+    "text": "Which people founded Dublin as a trading port?",
+    "answer": "Vikings",
+    "accept": [
+      "The Vikings",
+      "Viking",
+      "Norse"
+    ],
+    "reject": [
+      "Normans"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Dublin",
+    "checked": true
+  },
+  {
+    "id": "ie-011",
+    "text": "What is the capital of Ireland?",
+    "answer": "Dublin",
+    "accept": [
+      "Baile Átha Cliath"
+    ],
+    "reject": [
+      "Cork",
+      "Belfast"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dublin",
+    "checked": true
+  },
+  {
+    "id": "ie-012",
+    "text": "Which river flows through Dublin?",
+    "answer": "Liffey",
+    "accept": [
+      "The Liffey",
+      "River Liffey"
+    ],
+    "reject": [
+      "Shannon",
+      "Lee"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/River_Liffey",
+    "checked": true
+  },
+  {
+    "id": "ie-013",
+    "text": "Which is the longest river?",
+    "answer": "Shannon",
+    "accept": [
+      "The Shannon",
+      "River Shannon"
+    ],
+    "reject": [
+      "Liffey"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/River_Shannon",
+    "checked": true
+  },
+  {
+    "id": "ie-014",
+    "text": "Which high sea cliffs in Clare draw tourists?",
+    "answer": "Moher",
+    "accept": [
+      "Cliffs of Moher",
+      "The Cliffs of Moher"
+    ],
+    "reject": [
+      "Slieve League"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+    "checked": true
+  },
+  {
+    "id": "ie-015",
+    "text": "Which is the highest mountain?",
+    "answer": "Carrauntoohil",
+    "accept": [
+      "Carrantuohill",
+      "Corrán Tuathail"
+    ],
+    "reject": [
+      "Croagh Patrick"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carrauntoohil",
+    "checked": true
+  },
+  {
+    "id": "ie-016",
+    "text": "Which county calls itself the Rebel County?",
+    "answer": "Cork",
+    "accept": [
+      "County Cork"
+    ],
+    "reject": [
+      "Kerry"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/County_Cork",
+    "checked": true
+  },
+  {
+    "id": "ie-017",
+    "text": "Which county is called the Kingdom?",
+    "answer": "Kerry",
+    "accept": [
+      "County Kerry"
+    ],
+    "reject": [
+      "Cork"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/County_Kerry",
+    "checked": true
+  },
+  {
+    "id": "ie-018",
+    "text": "Which island off Kerry was Luke Skywalker's hideaway?",
+    "answer": "Skellig Michael",
+    "accept": [
+      "Skellig",
+      "Great Skellig"
+    ],
+    "reject": [
+      "Valentia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Skellig_Michael",
+    "checked": true
+  },
+  {
+    "id": "ie-019",
+    "text": "Which Stone Age tomb lights up at winter solstice?",
+    "answer": "Newgrange",
+    "accept": [],
+    "reject": [
+      "Knowth"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Newgrange",
+    "checked": true
+  },
+  {
+    "id": "ie-020",
+    "text": "Which stone at a Cork castle gives the gift of the gab?",
+    "answer": "Blarney",
+    "accept": [
+      "Blarney Stone",
+      "The Blarney Stone"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blarney_Stone",
+    "checked": true
+  },
+  {
+    "id": "ie-021",
+    "text": "Which rocky limestone landscape is in Clare?",
+    "answer": "Burren",
+    "accept": [
+      "The Burren"
+    ],
+    "reject": [
+      "Connemara"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Burren",
+    "checked": true
+  },
+  {
+    "id": "ie-022",
+    "text": "Which western city is called the City of the Tribes?",
+    "answer": "Galway",
+    "accept": [
+      "Galway City"
+    ],
+    "reject": [
+      "Limerick"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galway",
+    "checked": true
+  },
+  {
+    "id": "ie-023",
+    "text": "Which three islands lie across Galway Bay?",
+    "answer": "Aran Islands",
+    "accept": [
+      "Aran",
+      "The Aran Islands",
+      "Arans"
+    ],
+    "reject": [
+      "Blaskets"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aran_Islands",
+    "checked": true
+  },
+  {
+    "id": "ie-024",
+    "text": "Which city gave its name to a five-line funny poem?",
+    "answer": "Limerick",
+    "accept": [],
+    "reject": [
+      "Waterford"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Limerick_(poetry)",
+    "checked": true
+  },
+  {
+    "id": "ie-025",
+    "text": "Which city is famous for crystal glass?",
+    "answer": "Waterford",
+    "accept": [],
+    "reject": [
+      "Kilkenny"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Waterford_Crystal",
+    "checked": true
+  },
+  {
+    "id": "ie-026",
+    "text": "Which pilgrimage mountain is climbed on Reek Sunday?",
+    "answer": "Croagh Patrick",
+    "accept": [
+      "The Reek"
+    ],
+    "reject": [
+      "Carrauntoohil"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Croagh_Patrick",
+    "checked": true
+  },
+  {
+    "id": "ie-027",
+    "text": "Which hill was the seat of the high kings?",
+    "answer": "Tara",
+    "accept": [
+      "Hill of Tara",
+      "The Hill of Tara"
+    ],
+    "reject": [
+      "Slane"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hill_of_Tara",
+    "checked": true
+  },
+  {
+    "id": "ie-028",
+    "text": "Which cobbled Dublin quarter is full of pubs?",
+    "answer": "Temple Bar",
+    "accept": [],
+    "reject": [
+      "Smithfield"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Temple_Bar%2C_Dublin",
+    "checked": true
+  },
+  {
+    "id": "ie-029",
+    "text": "Which tall steel needle stands on O'Connell Street?",
+    "answer": "Spire",
+    "accept": [
+      "The Spire",
+      "Spire of Dublin",
+      "The Spire of Dublin"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Spire_of_Dublin",
+    "checked": true
+  },
+  {
+    "id": "ie-030",
+    "text": "Which stadium replaced Lansdowne Road?",
+    "answer": "Aviva",
+    "accept": [
+      "Aviva Stadium",
+      "The Aviva"
+    ],
+    "reject": [
+      "Croke Park"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aviva_Stadium",
+    "checked": true
+  },
+  {
+    "id": "ie-031",
+    "text": "Which Dublin prison held 1916 leaders and is now a museum?",
+    "answer": "Kilmainham",
+    "accept": [
+      "Kilmainham Gaol"
+    ],
+    "reject": [
+      "Mountjoy"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kilmainham_Gaol",
+    "checked": true
+  },
+  {
+    "id": "ie-032",
+    "text": "Which coastal driving route runs from Donegal to Cork?",
+    "answer": "Wild Atlantic",
+    "accept": [
+      "Wild Atlantic Way",
+      "The Wild Atlantic Way"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wild_Atlantic_Way",
+    "checked": true
+  },
+  {
+    "id": "ie-033",
+    "text": "How many counties are in the Republic?",
+    "answer": "26",
+    "accept": [
+      "Twenty-six",
+      "Twenty six"
+    ],
+    "reject": [
+      "32"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Counties_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "ie-034",
+    "text": "How many traditional provinces are there?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "5"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "ie-035",
+    "text": "Which is the most northerly county?",
+    "answer": "Donegal",
+    "accept": [
+      "County Donegal"
+    ],
+    "reject": [
+      "Derry",
+      "Sligo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malin_Head",
+    "checked": true
+  },
+  {
+    "id": "ie-036",
+    "text": "Which is the smallest county?",
+    "answer": "Louth",
+    "accept": [
+      "County Louth"
+    ],
+    "reject": [
+      "Carlow"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/County_Louth",
+    "checked": true
+  },
+  {
+    "id": "ie-037",
+    "text": "Which ferry town was the Titanic's last port of call?",
+    "answer": "Cobh",
+    "accept": [
+      "Queenstown"
+    ],
+    "reject": [
+      "Kinsale"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cobh",
+    "checked": true
+  },
+  {
+    "id": "ie-038",
+    "text": "Which medieval city is called the Marble City?",
+    "answer": "Kilkenny",
+    "accept": [],
+    "reject": [
+      "Waterford"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kilkenny",
+    "checked": true
+  },
+  {
+    "id": "ie-039",
+    "text": "Which monastic site in Wicklow has two lakes?",
+    "answer": "Glendalough",
+    "accept": [],
+    "reject": [
+      "Clonmacnoise"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Glendalough",
+    "checked": true
+  },
+  {
+    "id": "ie-040",
+    "text": "Which cathedral ruin crowns a rock in Tipperary?",
+    "answer": "Cashel",
+    "accept": [
+      "Rock of Cashel",
+      "The Rock of Cashel"
+    ],
+    "reject": [
+      "Cahir"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rock_of_Cashel",
+    "checked": true
+  },
+  {
+    "id": "ie-041",
+    "text": "Which peninsula town had Fungie the dolphin?",
+    "answer": "Dingle",
+    "accept": [
+      "An Daingean"
+    ],
+    "reject": [
+      "Kenmare"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fungie",
+    "checked": true
+  },
+  {
+    "id": "ie-042",
+    "text": "Which sport uses a hurley and sliotar?",
+    "answer": "Hurling",
+    "accept": [
+      "Camogie"
+    ],
+    "reject": [
+      "Gaelic football"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hurling",
+    "checked": true
+  },
+  {
+    "id": "ie-043",
+    "text": "Which stadium hosts the All-Ireland finals?",
+    "answer": "Croke Park",
+    "accept": [
+      "Croker",
+      "Páirc an Chrócaigh"
+    ],
+    "reject": [
+      "Aviva"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Croke_Park",
+    "checked": true
+  },
+  {
+    "id": "ie-044",
+    "text": "What is the women's version of hurling called?",
+    "answer": "Camogie",
+    "accept": [],
+    "reject": [
+      "Rounders"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camogie",
+    "checked": true
+  },
+  {
+    "id": "ie-045",
+    "text": "Which cup goes to the All-Ireland football champions?",
+    "answer": "Sam Maguire",
+    "accept": [
+      "Sam",
+      "Sam Maguire Cup",
+      "The Sam Maguire"
+    ],
+    "reject": [
+      "Liam MacCarthy"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sam_Maguire_Cup",
+    "checked": true
+  },
+  {
+    "id": "ie-046",
+    "text": "Which cup goes to the hurling champions?",
+    "answer": "Liam MacCarthy",
+    "accept": [
+      "Liam MacCarthy Cup",
+      "MacCarthy Cup",
+      "Liam McCarthy"
+    ],
+    "reject": [
+      "Sam Maguire"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liam_MacCarthy_Cup",
+    "checked": true
+  },
+  {
+    "id": "ie-047",
+    "text": "Which county has won the most football All-Irelands?",
+    "answer": "Kerry",
+    "accept": [],
+    "reject": [
+      "Dublin",
+      "Mayo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/All-Ireland_Senior_Football_Championship",
+    "checked": true
+  },
+  {
+    "id": "ie-048",
+    "text": "Which county won six football titles in a row to 2020?",
+    "answer": "Dublin",
+    "accept": [],
+    "reject": [
+      "Kerry"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dublin_GAA",
+    "checked": true
+  },
+  {
+    "id": "ie-049",
+    "text": "Which county's hurlers wear black and amber stripes?",
+    "answer": "Kilkenny",
+    "accept": [],
+    "reject": [
+      "Tipperary"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kilkenny_GAA",
+    "checked": true
+  },
+  {
+    "id": "ie-050",
+    "text": "Which UFC fighter called himself Notorious?",
+    "answer": "McGregor",
+    "accept": [
+      "Conor McGregor"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Conor_McGregor",
+    "checked": true
+  },
+  {
+    "id": "ie-051",
+    "text": "Which boxer from Bray won Olympic gold in 2012?",
+    "answer": "Katie Taylor",
+    "accept": [
+      "Taylor"
+    ],
+    "reject": [
+      "Kellie Harrington"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Katie_Taylor",
+    "checked": true
+  },
+  {
+    "id": "ie-052",
+    "text": "Which Dublin boxer won gold in Tokyo and Paris?",
+    "answer": "Harrington",
+    "accept": [
+      "Kellie Harrington"
+    ],
+    "reject": [
+      "Katie Taylor"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kellie_Harrington",
+    "checked": true
+  },
+  {
+    "id": "ie-053",
+    "text": "Which midfielder walked out of the 2002 World Cup camp?",
+    "answer": "Roy Keane",
+    "accept": [
+      "Keane"
+    ],
+    "reject": [
+      "Robbie Keane"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roy_Keane",
+    "checked": true
+  },
+  {
+    "id": "ie-054",
+    "text": "Which Englishman managed Ireland at Italia 90?",
+    "answer": "Jack Charlton",
+    "accept": [
+      "Charlton",
+      "Big Jack"
+    ],
+    "reject": [
+      "Trapattoni"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jack_Charlton",
+    "checked": true
+  },
+  {
+    "id": "ie-055",
+    "text": "Which rugby centre was known as BOD?",
+    "answer": "O'Driscoll",
+    "accept": [
+      "Brian O'Driscoll",
+      "BOD"
+    ],
+    "reject": [
+      "O'Connell"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brian_O'Driscoll",
+    "checked": true
+  },
+  {
+    "id": "ie-056",
+    "text": "Which fly-half is Ireland's record points scorer?",
+    "answer": "Sexton",
+    "accept": [
+      "Johnny Sexton",
+      "Johnny Sexton",
+      "Johnathan Sexton"
+    ],
+    "reject": [
+      "O'Gara"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Sexton",
+    "checked": true
+  },
+  {
+    "id": "ie-057",
+    "text": "Which team did Ireland's rugby men beat in Chicago in 2016?",
+    "answer": "All Blacks",
+    "accept": [
+      "New Zealand"
+    ],
+    "reject": [
+      "Australia",
+      "USA"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ireland_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "ie-058",
+    "text": "Which cyclist won the 1987 Tour de France?",
+    "answer": "Stephen Roche",
+    "accept": [
+      "Roche"
+    ],
+    "reject": [
+      "Sean Kelly"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stephen_Roche",
+    "checked": true
+  },
+  {
+    "id": "ie-059",
+    "text": "Which golfer from Offaly won the 2019 Open?",
+    "answer": "Shane Lowry",
+    "accept": [
+      "Lowry"
+    ],
+    "reject": [
+      "McIlroy",
+      "Harrington"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shane_Lowry",
+    "checked": true
+  },
+  {
+    "id": "ie-060",
+    "text": "Which golfer won three majors in 2007 and 2008?",
+    "answer": "Harrington",
+    "accept": [
+      "Pádraig Harrington",
+      "Padraig Harrington"
+    ],
+    "reject": [
+      "Lowry"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A1draig_Harrington",
+    "checked": true
+  },
+  {
+    "id": "ie-061",
+    "text": "Which runner won 1995 world 5000m gold?",
+    "answer": "O'Sullivan",
+    "accept": [
+      "Sonia O'Sullivan",
+      "Sonia"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sonia_O'Sullivan",
+    "checked": true
+  },
+  {
+    "id": "ie-062",
+    "text": "Which swimmer won 800m freestyle gold in Paris?",
+    "answer": "Wiffen",
+    "accept": [
+      "Daniel Wiffen"
+    ],
+    "reject": [
+      "McSharry"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daniel_Wiffen",
+    "checked": true
+  },
+  {
+    "id": "ie-063",
+    "text": "Which horse won three Cheltenham Gold Cups in the 1960s?",
+    "answer": "Arkle",
+    "accept": [],
+    "reject": [
+      "Red Rum"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arkle",
+    "checked": true
+  },
+  {
+    "id": "ie-064",
+    "text": "Which Kildare racecourse hosts the Irish Derby?",
+    "answer": "Curragh",
+    "accept": [
+      "The Curragh"
+    ],
+    "reject": [
+      "Leopardstown"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Irish_Derby",
+    "checked": true
+  },
+  {
+    "id": "ie-065",
+    "text": "Which black stout is brewed at St James's Gate?",
+    "answer": "Guinness",
+    "accept": [],
+    "reject": [
+      "Murphy's",
+      "Beamish"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Guinness",
+    "checked": true
+  },
+  {
+    "id": "ie-066",
+    "text": "Which lamb or mutton dish is the national stew?",
+    "answer": "Irish stew",
+    "accept": [
+      "Stew",
+      "Lamb stew"
+    ],
+    "reject": [
+      "Coddle"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Irish_stew",
+    "checked": true
+  },
+  {
+    "id": "ie-067",
+    "text": "Which mash is mixed with cabbage or kale?",
+    "answer": "Colcannon",
+    "accept": [],
+    "reject": [
+      "Champ"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Colcannon",
+    "checked": true
+  },
+  {
+    "id": "ie-068",
+    "text": "Which mash is mixed with scallions?",
+    "answer": "Champ",
+    "accept": [],
+    "reject": [
+      "Colcannon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Champ_(food)",
+    "checked": true
+  },
+  {
+    "id": "ie-069",
+    "text": "Which grated potato pancake is a western favourite?",
+    "answer": "Boxty",
+    "accept": [],
+    "reject": [
+      "Champ"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boxty",
+    "checked": true
+  },
+  {
+    "id": "ie-070",
+    "text": "Which bread is made with buttermilk instead of yeast?",
+    "answer": "Soda bread",
+    "accept": [
+      "Soda",
+      "Irish soda bread"
+    ],
+    "reject": [
+      "Barmbrack"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soda_bread",
+    "checked": true
+  },
+  {
+    "id": "ie-071",
+    "text": "Which fruit loaf hides a ring at Halloween?",
+    "answer": "Barmbrack",
+    "accept": [
+      "Brack",
+      "Bairín breac"
+    ],
+    "reject": [
+      "Soda bread"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barmbrack",
+    "checked": true
+  },
+  {
+    "id": "ie-072",
+    "text": "Which Dublin dish stews sausages and rashers?",
+    "answer": "Coddle",
+    "accept": [
+      "Dublin coddle"
+    ],
+    "reject": [
+      "Boxty"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coddle",
+    "checked": true
+  },
+  {
+    "id": "ie-073",
+    "text": "What are slices of bacon called?",
+    "answer": "Rashers",
+    "accept": [
+      "Rasher"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bacon",
+    "checked": true
+  },
+  {
+    "id": "ie-074",
+    "text": "Which warm drink mixes whiskey, cream and a hot brew?",
+    "answer": "Irish coffee",
+    "accept": [],
+    "reject": [
+      "Baileys"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Irish_coffee",
+    "checked": true
+  },
+  {
+    "id": "ie-075",
+    "text": "Which creamy whiskey liqueur launched in 1974?",
+    "answer": "Baileys",
+    "accept": [
+      "Bailey's",
+      "Baileys Irish Cream"
+    ],
+    "reject": [
+      "Carolans"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baileys_Irish_Cream",
+    "checked": true
+  },
+  {
+    "id": "ie-076",
+    "text": "Which whiskey is named after founder John of Bow Street?",
+    "answer": "Jameson",
+    "accept": [],
+    "reject": [
+      "Bushmills",
+      "Powers"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey",
+    "checked": true
+  },
+  {
+    "id": "ie-077",
+    "text": "Which crisps brand has a potato man mascot?",
+    "answer": "Tayto",
+    "accept": [
+      "Mr Tayto"
+    ],
+    "reject": [
+      "King"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tayto_(Republic_of_Ireland)",
+    "checked": true
+  },
+  {
+    "id": "ie-078",
+    "text": "Which tea brand from Cork is Lyons's great rival?",
+    "answer": "Barry's",
+    "accept": [
+      "Barrys",
+      "Barry's Tea"
+    ],
+    "reject": [
+      "Bewley's"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barry's_Tea",
+    "checked": true
+  },
+  {
+    "id": "ie-079",
+    "text": "Which shellfish has a Galway festival?",
+    "answer": "Oyster",
+    "accept": [
+      "Oysters"
+    ],
+    "reject": [
+      "Mussel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galway_International_Oyster_Festival",
+    "checked": true
+  },
+  {
+    "id": "ie-080",
+    "text": "Which reddish seaweed is chewed as a snack?",
+    "answer": "Dulse",
+    "accept": [
+      "Dillisk"
+    ],
+    "reject": [
+      "Carrageen"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palmaria_palmata",
+    "checked": true
+  },
+  {
+    "id": "ie-081",
+    "text": "Which gold-wrapped butter is sold around the world?",
+    "answer": "Kerrygold",
+    "accept": [],
+    "reject": [
+      "Avonmore"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ornua",
+    "checked": true
+  },
+  {
+    "id": "ie-082",
+    "text": "Which blood sausage from West Cork is famous?",
+    "answer": "Clonakilty",
+    "accept": [
+      "Clonakilty black pudding",
+      "Black pudding"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clonakilty",
+    "checked": true
+  },
+  {
+    "id": "ie-083",
+    "text": "What is illegal home-made spirit called?",
+    "answer": "Poitín",
+    "accept": [
+      "Poitin",
+      "Poteen",
+      "Potcheen"
+    ],
+    "reject": [
+      "Moonshine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Poit%C3%ADn",
+    "checked": true
+  },
+  {
+    "id": "ie-084",
+    "text": "Who wrote \"Ulysses\"?",
+    "answer": "James Joyce",
+    "accept": [
+      "Joyce"
+    ],
+    "reject": [
+      "Yeats",
+      "Beckett"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/James_Joyce",
+    "checked": true
+  },
+  {
+    "id": "ie-085",
+    "text": "Which day celebrates Leopold Bloom's walk?",
+    "answer": "Bloomsday",
+    "accept": [
+      "16 June",
+      "June 16"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bloomsday",
+    "checked": true
+  },
+  {
+    "id": "ie-086",
+    "text": "Who wrote \"Waiting for Godot\"?",
+    "answer": "Beckett",
+    "accept": [
+      "Samuel Beckett"
+    ],
+    "reject": [
+      "Joyce",
+      "Shaw"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+    "checked": true
+  },
+  {
+    "id": "ie-087",
+    "text": "Which poet wrote \"The Lake Isle of Innisfree\"?",
+    "answer": "Yeats",
+    "accept": [
+      "W. B. Yeats",
+      "William Butler Yeats",
+      "WB Yeats"
+    ],
+    "reject": [
+      "Heaney"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Lake_Isle_of_Innisfree",
+    "checked": true
+  },
+  {
+    "id": "ie-088",
+    "text": "Who wrote \"Dracula\"?",
+    "answer": "Bram Stoker",
+    "accept": [
+      "Stoker"
+    ],
+    "reject": [
+      "Le Fanu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bram_Stoker",
+    "checked": true
+  },
+  {
+    "id": "ie-089",
+    "text": "Who wrote \"The Importance of Being Earnest\"?",
+    "answer": "Oscar Wilde",
+    "accept": [
+      "Wilde"
+    ],
+    "reject": [
+      "Shaw"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+    "checked": true
+  },
+  {
+    "id": "ie-090",
+    "text": "Who wrote \"Gulliver's Travels\"?",
+    "answer": "Swift",
+    "accept": [
+      "Jonathan Swift"
+    ],
+    "reject": [
+      "Goldsmith"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+    "checked": true
+  },
+  {
+    "id": "ie-091",
+    "text": "Who wrote \"Normal People\"?",
+    "answer": "Sally Rooney",
+    "accept": [
+      "Rooney"
+    ],
+    "reject": [
+      "Marian Keyes"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sally_Rooney",
+    "checked": true
+  },
+  {
+    "id": "ie-092",
+    "text": "Which illuminated gospel book is at Trinity College?",
+    "answer": "Book of Kells",
+    "accept": [
+      "Kells",
+      "The Book of Kells"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "checked": true
+  },
+  {
+    "id": "ie-093",
+    "text": "Which band is led by Bono?",
+    "answer": "U2",
+    "accept": [],
+    "reject": [
+      "The Cranberries"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/U2",
+    "checked": true
+  },
+  {
+    "id": "ie-094",
+    "text": "Which band from Limerick sang \"Zombie\"?",
+    "answer": "Cranberries",
+    "accept": [
+      "The Cranberries"
+    ],
+    "reject": [
+      "The Corrs"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Cranberries",
+    "checked": true
+  },
+  {
+    "id": "ie-095",
+    "text": "Which rock band had a hit with \"Whiskey in the Jar\"?",
+    "answer": "Thin Lizzy",
+    "accept": [
+      "Lizzy"
+    ],
+    "reject": [
+      "The Dubliners"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thin_Lizzy",
+    "checked": true
+  },
+  {
+    "id": "ie-096",
+    "text": "Who sang \"Nothing Compares 2 U\"?",
+    "answer": "Sinéad O'Connor",
+    "accept": [
+      "Sinead O'Connor",
+      "Sinead",
+      "O'Connor"
+    ],
+    "reject": [
+      "Enya"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O'Connor",
+    "checked": true
+  },
+  {
+    "id": "ie-097",
+    "text": "Which singer from Donegal made \"Orinoco Flow\"?",
+    "answer": "Enya",
+    "accept": [],
+    "reject": [
+      "Clannad"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Enya",
+    "checked": true
+  },
+  {
+    "id": "ie-098",
+    "text": "Which singer from Bray made \"Take Me to Church\"?",
+    "answer": "Hozier",
+    "accept": [],
+    "reject": [
+      "Glen Hansard"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hozier",
+    "checked": true
+  },
+  {
+    "id": "ie-099",
+    "text": "Which boy band had Shane, Nicky, Kian and Mark?",
+    "answer": "Westlife",
+    "accept": [],
+    "reject": [
+      "Boyzone"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Westlife",
+    "checked": true
+  },
+  {
+    "id": "ie-100",
+    "text": "Which singer won Eurovision twice?",
+    "answer": "Johnny Logan",
+    "accept": [
+      "Logan"
+    ],
+    "reject": [
+      "Dana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Logan_(singer)",
+    "checked": true
+  },
+  {
+    "id": "ie-101",
+    "text": "Which dance show stunned Eurovision in 1994?",
+    "answer": "Riverdance",
+    "accept": [],
+    "reject": [
+      "Lord of the Dance"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riverdance",
+    "checked": true
+  },
+  {
+    "id": "ie-102",
+    "text": "Which sitcom has three priests on Craggy Island?",
+    "answer": "Father Ted",
+    "accept": [
+      "Fr Ted"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Father_Ted",
+    "checked": true
+  },
+  {
+    "id": "ie-103",
+    "text": "Which teen comedy is set in 1990s Derry?",
+    "answer": "Derry Girls",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Derry_Girls",
+    "checked": true
+  },
+  {
+    "id": "ie-104",
+    "text": "Which actor from Cork won an Oscar for \"Oppenheimer\"?",
+    "answer": "Cillian Murphy",
+    "accept": [
+      "Murphy"
+    ],
+    "reject": [
+      "Colin Farrell"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cillian_Murphy",
+    "checked": true
+  },
+  {
+    "id": "ie-105",
+    "text": "Which actor from Kildare starred in \"Normal People\"?",
+    "answer": "Paul Mescal",
+    "accept": [
+      "Mescal"
+    ],
+    "reject": [
+      "Barry Keoghan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paul_Mescal",
+    "checked": true
+  },
+  {
+    "id": "ie-106",
+    "text": "Which frame drum is beaten in trad music?",
+    "answer": "Bodhrán",
+    "accept": [
+      "Bodhran"
+    ],
+    "reject": [
+      "Lambeg"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bodhr%C3%A1n",
+    "checked": true
+  },
+  {
+    "id": "ie-107",
+    "text": "Which bellows-blown pipes are Irish?",
+    "answer": "Uilleann",
+    "accept": [
+      "Uilleann pipes",
+      "Uileann pipes"
+    ],
+    "reject": [
+      "Bagpipes"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uilleann_pipes",
+    "checked": true
+  },
+  {
+    "id": "ie-108",
+    "text": "Which mythical hero built the Giant's Causeway?",
+    "answer": "Finn McCool",
+    "accept": [
+      "Fionn mac Cumhaill",
+      "Fionn",
+      "Finn",
+      "Finn MacCool",
+      "Fionn MacCool",
+      "Finn McCool the giant"
+    ],
+    "reject": [
+      "Cú Chulainn"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fionn_mac_Cumhaill",
+    "checked": true
+  },
+  {
+    "id": "ie-109",
+    "text": "Which hero's name means \"hound of Culann\"?",
+    "answer": "Cú Chulainn",
+    "accept": [
+      "Cuchulainn",
+      "Cu Chulainn"
+    ],
+    "reject": [
+      "Fionn"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn",
+    "checked": true
+  },
+  {
+    "id": "ie-110",
+    "text": "Which fairy cobbler hides a pot of gold?",
+    "answer": "Leprechaun",
+    "accept": [
+      "A leprechaun"
+    ],
+    "reject": [
+      "Banshee"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Leprechaun",
+    "checked": true
+  },
+  {
+    "id": "ie-111",
+    "text": "Which wailing spirit warns of death?",
+    "answer": "Banshee",
+    "accept": [
+      "A banshee"
+    ],
+    "reject": [
+      "Púca"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banshee",
+    "checked": true
+  },
+  {
+    "id": "ie-112",
+    "text": "Which RTÉ talk show began in 1962?",
+    "answer": "Late Late Show",
+    "accept": [
+      "The Late Late Show",
+      "Late Late"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Late_Late_Show_(Irish_talk_show)",
+    "checked": true
+  },
+  {
+    "id": "ie-113",
+    "text": "Which four-sided woven cross is made on 1 February?",
+    "answer": "Brigid's cross",
+    "accept": [
+      "St Brigid's cross",
+      "Saint Brigid's cross",
+      "Brigid",
+      "Brigids cross"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brigid's_cross",
+    "checked": true
+  },
+  {
+    "id": "ie-114",
+    "text": "Which instrument is the national emblem?",
+    "answer": "Harp",
+    "accept": [
+      "The harp"
+    ],
+    "reject": [
+      "Shamrock"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "ie-115",
+    "text": "Which three-leaf plant is worn on 17 March?",
+    "answer": "Shamrock",
+    "accept": [
+      "Clover"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shamrock",
+    "checked": true
+  },
+  {
+    "id": "ie-116",
+    "text": "Which three colours are on the flag: green, white and ...?",
+    "answer": "Orange",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "checked": true
+  },
+  {
+    "id": "ie-117",
+    "text": "What is the prime minister called?",
+    "answer": "Taoiseach",
+    "accept": [
+      "An Taoiseach"
+    ],
+    "reject": [
+      "Tánaiste"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taoiseach",
+    "checked": true
+  },
+  {
+    "id": "ie-118",
+    "text": "What is the national anthem in English?",
+    "answer": "Soldier's Song",
+    "accept": [
+      "The Soldier's Song",
+      "Soldiers Song",
+      "Amhrán na bhFiann"
+    ],
+    "reject": [
+      "Ireland's Call"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amhr%C3%A1n_na_bhFiann",
+    "checked": true
+  },
+  {
+    "id": "ie-119",
+    "text": "What is the police force called?",
+    "answer": "Garda",
+    "accept": [
+      "Gardaí",
+      "Gardai",
+      "An Garda Síochána",
+      "Garda Síochána",
+      "The Guards",
+      "Guards"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Garda_S%C3%ADoch%C3%A1na",
+    "checked": true
+  },
+  {
+    "id": "ie-120",
+    "text": "Which toast means \"health\"?",
+    "answer": "Sláinte",
+    "accept": [
+      "Slainte"
+    ],
+    "reject": [
+      "Fáilte"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sl%C3%A1inte",
+    "checked": true
+  },
+  {
+    "id": "ie-121",
+    "text": "Which word means fun and good chat?",
+    "answer": "Craic",
+    "accept": [
+      "The craic"
+    ],
+    "reject": [
+      "Gab"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Craic",
+    "checked": true
+  },
+  {
+    "id": "ie-122",
+    "text": "What are Irish-speaking areas called?",
+    "answer": "Gaeltacht",
+    "accept": [
+      "The Gaeltacht",
+      "Gaeltachtaí"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gaeltacht",
+    "checked": true
+  },
+  {
+    "id": "ie-123",
+    "text": "What does a \"press\" mean in an Irish kitchen?",
+    "answer": "Cupboard",
+    "accept": [
+      "A cupboard"
+    ],
+    "reject": [
+      "Fridge"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+    "checked": true
+  },
+  {
+    "id": "ie-124",
+    "text": "What currency came before the euro?",
+    "answer": "Pound",
+    "accept": [
+      "Punt",
+      "Irish pound"
+    ],
+    "reject": [
+      "Sterling"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irish_pound",
+    "checked": true
+  },
+  {
+    "id": "ie-125",
+    "text": "What is the school exam at the end of secondary?",
+    "answer": "Leaving Cert",
+    "accept": [
+      "Leaving Certificate",
+      "The Leaving Cert",
+      "Leaving"
+    ],
+    "reject": [
+      "Junior Cert"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leaving_Certificate_(Ireland)",
+    "checked": true
+  }
+]

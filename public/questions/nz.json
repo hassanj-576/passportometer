@@ -1,0 +1,2049 @@
+[
+  {
+    "id": "nz-001",
+    "text": "Which 1840 treaty was signed by Māori chiefs and the Crown?",
+    "answer": "Waitangi",
+    "accept": [
+      "Treaty of Waitangi",
+      "Te Tiriti",
+      "Te Tiriti o Waitangi"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi",
+    "checked": true
+  },
+  {
+    "id": "nz-002",
+    "text": "Which right did women win in New Zealand in 1893?",
+    "answer": "Vote",
+    "accept": [
+      "The vote",
+      "Voting",
+      "Right to vote",
+      "Voting rights",
+      "Suffrage"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
+    "checked": true
+  },
+  {
+    "id": "nz-003",
+    "text": "Which British captain mapped the coast in 1769?",
+    "answer": "Cook",
+    "accept": [
+      "James Cook",
+      "Captain Cook"
+    ],
+    "reject": [
+      "Tasman"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/James_Cook",
+    "checked": true
+  },
+  {
+    "id": "nz-004",
+    "text": "Which Dutch explorer sighted the country in 1642?",
+    "answer": "Tasman",
+    "accept": [
+      "Abel Tasman"
+    ],
+    "reject": [
+      "Cook"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+    "checked": true
+  },
+  {
+    "id": "nz-005",
+    "text": "Which suffragist is on the $10 note?",
+    "answer": "Kate Sheppard",
+    "accept": [
+      "Sheppard"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kate_Sheppard",
+    "checked": true
+  },
+  {
+    "id": "nz-006",
+    "text": "Which Greenpeace ship was bombed in Auckland in 1985?",
+    "answer": "Rainbow Warrior",
+    "accept": [
+      "The Rainbow Warrior"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Rainbow_Warrior",
+    "checked": true
+  },
+  {
+    "id": "nz-007",
+    "text": "Which legendary voyager is said to have discovered Aotearoa?",
+    "answer": "Kupe",
+    "accept": [],
+    "reject": [
+      "Māui"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kupe",
+    "checked": true
+  },
+  {
+    "id": "nz-008",
+    "text": "Which city was hit by a deadly earthquake in February 2011?",
+    "answer": "Christchurch",
+    "accept": [
+      "Ōtautahi"
+    ],
+    "reject": [
+      "Napier"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2011_Christchurch_earthquake",
+    "checked": true
+  },
+  {
+    "id": "nz-009",
+    "text": "Which Art Deco city was rebuilt after a 1931 earthquake?",
+    "answer": "Napier",
+    "accept": [],
+    "reject": [
+      "Nelson"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Napier%2C_New_Zealand",
+    "checked": true
+  },
+  {
+    "id": "nz-010",
+    "text": "Which 1980s prime minister made the country nuclear-free?",
+    "answer": "David Lange",
+    "accept": [
+      "Lange"
+    ],
+    "reject": [
+      "Muldoon"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/David_Lange",
+    "checked": true
+  },
+  {
+    "id": "nz-011",
+    "text": "Which chief cut down the flagstaff at Kororāreka?",
+    "answer": "Hōne Heke",
+    "accept": [
+      "Hone Heke",
+      "Heke"
+    ],
+    "reject": [
+      "Te Rauparaha"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/H%C5%8Dne_Heke",
+    "checked": true
+  },
+  {
+    "id": "nz-012",
+    "text": "What is the capital of New Zealand?",
+    "answer": "Wellington",
+    "accept": [
+      "Te Whanganui-a-Tara"
+    ],
+    "reject": [
+      "Auckland"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wellington",
+    "checked": true
+  },
+  {
+    "id": "nz-013",
+    "text": "Which is the largest city?",
+    "answer": "Auckland",
+    "accept": [
+      "Tāmaki Makaurau"
+    ],
+    "reject": [
+      "Wellington",
+      "Christchurch"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auckland",
+    "checked": true
+  },
+  {
+    "id": "nz-014",
+    "text": "What is the country's Māori name?",
+    "answer": "Aotearoa",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aotearoa",
+    "checked": true
+  },
+  {
+    "id": "nz-015",
+    "text": "Which is the highest mountain?",
+    "answer": "Aoraki",
+    "accept": [
+      "Mount Cook",
+      "Aoraki / Mount Cook",
+      "Aoraki Mount Cook",
+      "Mt Cook",
+      "Cook"
+    ],
+    "reject": [
+      "Ruapehu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aoraki_%2F_Mount_Cook",
+    "checked": true
+  },
+  {
+    "id": "nz-016",
+    "text": "Which is the largest lake?",
+    "answer": "Taupō",
+    "accept": [
+      "Taupo",
+      "Lake Taupo",
+      "Lake Taupō"
+    ],
+    "reject": [
+      "Wānaka",
+      "Te Anau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Taup%C5%8D",
+    "checked": true
+  },
+  {
+    "id": "nz-017",
+    "text": "Which town is the adventure capital?",
+    "answer": "Queenstown",
+    "accept": [],
+    "reject": [
+      "Wānaka"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Queenstown%2C_New_Zealand",
+    "checked": true
+  },
+  {
+    "id": "nz-018",
+    "text": "Which steamy city smells of sulphur?",
+    "answer": "Rotorua",
+    "accept": [],
+    "reject": [
+      "Taupō"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rotorua",
+    "checked": true
+  },
+  {
+    "id": "nz-019",
+    "text": "Which fiord is the most famous?",
+    "answer": "Milford Sound",
+    "accept": [
+      "Milford",
+      "Piopiotahi"
+    ],
+    "reject": [
+      "Doubtful Sound"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+    "checked": true
+  },
+  {
+    "id": "nz-020",
+    "text": "Which film set village is near Matamata?",
+    "answer": "Hobbiton",
+    "accept": [
+      "Hobbiton Movie Set"
+    ],
+    "reject": [
+      "Rivendell"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set",
+    "checked": true
+  },
+  {
+    "id": "nz-021",
+    "text": "Which strait divides the two main islands?",
+    "answer": "Cook Strait",
+    "accept": [
+      "Cook"
+    ],
+    "reject": [
+      "Foveaux"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cook_Strait",
+    "checked": true
+  },
+  {
+    "id": "nz-022",
+    "text": "Which third island is known for kiwi spotting?",
+    "answer": "Stewart Island",
+    "accept": [
+      "Stewart",
+      "Rakiura"
+    ],
+    "reject": [
+      "Waiheke"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stewart_Island",
+    "checked": true
+  },
+  {
+    "id": "nz-023",
+    "text": "Which caves are lit by glowworms?",
+    "answer": "Waitomo",
+    "accept": [
+      "Waitomo Caves"
+    ],
+    "reject": [
+      "Te Anau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Waitomo_Glowworm_Cave",
+    "checked": true
+  },
+  {
+    "id": "nz-024",
+    "text": "Which volcano plays Mount Doom?",
+    "answer": "Ngauruhoe",
+    "accept": [
+      "Mount Ngauruhoe",
+      "Mt Ngauruhoe"
+    ],
+    "reject": [
+      "Taranaki",
+      "Tongariro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Ngauruhoe",
+    "checked": true
+  },
+  {
+    "id": "nz-025",
+    "text": "Which cone-shaped volcano stands alone in the west?",
+    "answer": "Taranaki",
+    "accept": [
+      "Mount Taranaki",
+      "Taranaki Maunga",
+      "Mount Egmont",
+      "Egmont"
+    ],
+    "reject": [
+      "Ngauruhoe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Taranaki",
+    "checked": true
+  },
+  {
+    "id": "nz-026",
+    "text": "Which day hike crosses emerald lakes?",
+    "answer": "Tongariro",
+    "accept": [
+      "Tongariro Alpine Crossing",
+      "Tongariro Crossing"
+    ],
+    "reject": [
+      "Routeburn"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tongariro_Alpine_Crossing",
+    "checked": true
+  },
+  {
+    "id": "nz-027",
+    "text": "Which famous walk ends at Milford Sound?",
+    "answer": "Milford Track",
+    "accept": [
+      "Milford"
+    ],
+    "reject": [
+      "Routeburn",
+      "Kepler"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Milford_Track",
+    "checked": true
+  },
+  {
+    "id": "nz-028",
+    "text": "Which is the longest river?",
+    "answer": "Waikato",
+    "accept": [
+      "Waikato River"
+    ],
+    "reject": [
+      "Clutha",
+      "Whanganui"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waikato_River",
+    "checked": true
+  },
+  {
+    "id": "nz-029",
+    "text": "Which river became a legal person in 2017?",
+    "answer": "Whanganui",
+    "accept": [
+      "Whanganui River"
+    ],
+    "reject": [
+      "Waikato"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Whanganui_River",
+    "checked": true
+  },
+  {
+    "id": "nz-030",
+    "text": "Which volcanic island guards Auckland's harbour?",
+    "answer": "Rangitoto",
+    "accept": [
+      "Rangitoto Island"
+    ],
+    "reject": [
+      "Waiheke"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rangitoto_Island",
+    "checked": true
+  },
+  {
+    "id": "nz-031",
+    "text": "Which wine island is a ferry ride from Auckland?",
+    "answer": "Waiheke",
+    "accept": [
+      "Waiheke Island"
+    ],
+    "reject": [
+      "Rangitoto"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waiheke_Island",
+    "checked": true
+  },
+  {
+    "id": "nz-032",
+    "text": "Which southern city was settled by Scots?",
+    "answer": "Dunedin",
+    "accept": [
+      "Ōtepoti"
+    ],
+    "reject": [
+      "Invercargill"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dunedin",
+    "checked": true
+  },
+  {
+    "id": "nz-033",
+    "text": "Which Dunedin road is famous for its steepness?",
+    "answer": "Baldwin Street",
+    "accept": [
+      "Baldwin"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baldwin_Street",
+    "checked": true
+  },
+  {
+    "id": "nz-034",
+    "text": "Which town is the whale-watching capital?",
+    "answer": "Kaikōura",
+    "accept": [
+      "Kaikoura"
+    ],
+    "reject": [
+      "Picton"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaik%C5%8Dura",
+    "checked": true
+  },
+  {
+    "id": "nz-035",
+    "text": "Which round stones sit on an Otago beach?",
+    "answer": "Moeraki",
+    "accept": [
+      "Moeraki Boulders"
+    ],
+    "reject": [
+      "Pancake Rocks"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moeraki_Boulders",
+    "checked": true
+  },
+  {
+    "id": "nz-036",
+    "text": "Which windy cape is at the top of the North Island?",
+    "answer": "Cape Reinga",
+    "accept": [
+      "Reinga",
+      "Te Rerenga Wairua"
+    ],
+    "reject": [
+      "East Cape"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Reinga",
+    "checked": true
+  },
+  {
+    "id": "nz-037",
+    "text": "Which cave arch beach is in Coromandel?",
+    "answer": "Cathedral Cove",
+    "accept": [
+      "Te Whanganui-a-Hei"
+    ],
+    "reject": [
+      "Hot Water Beach"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Whanganui_A_Hei_(Cathedral_Cove)_Marine_Reserve",
+    "checked": true
+  },
+  {
+    "id": "nz-038",
+    "text": "Where can you dig your own spa at low tide?",
+    "answer": "Hot Water Beach",
+    "accept": [],
+    "reject": [
+      "Piha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hot_Water_Beach",
+    "checked": true
+  },
+  {
+    "id": "nz-039",
+    "text": "Which plate-like rocks are at Punakaiki?",
+    "answer": "Pancake Rocks",
+    "accept": [
+      "Pancake"
+    ],
+    "reject": [
+      "Moeraki"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Punakaiki",
+    "checked": true
+  },
+  {
+    "id": "nz-040",
+    "text": "Which glacier shares the West Coast with Fox?",
+    "answer": "Franz Josef",
+    "accept": [
+      "Franz Josef Glacier"
+    ],
+    "reject": [
+      "Tasman"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Franz_Josef_Glacier",
+    "checked": true
+  },
+  {
+    "id": "nz-041",
+    "text": "Which turquoise lake has the Church of the Good Shepherd?",
+    "answer": "Tekapo",
+    "accept": [
+      "Takapō",
+      "Lake Tekapo",
+      "Takapo"
+    ],
+    "reject": [
+      "Pukaki"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Tekapo",
+    "checked": true
+  },
+  {
+    "id": "nz-042",
+    "text": "Which region makes most of the Sauvignon Blanc?",
+    "answer": "Marlborough",
+    "accept": [
+      "Marlborough wine"
+    ],
+    "reject": [
+      "Hawke's Bay",
+      "Otago"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marlborough_wine_region",
+    "checked": true
+  },
+  {
+    "id": "nz-043",
+    "text": "Which tower dominates Auckland's skyline?",
+    "answer": "Sky Tower",
+    "accept": [
+      "The Sky Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sky_Tower_(Auckland)",
+    "checked": true
+  },
+  {
+    "id": "nz-044",
+    "text": "Which national museum is in Wellington?",
+    "answer": "Te Papa",
+    "accept": [
+      "Te Papa Tongarewa"
+    ],
+    "reject": [
+      "Auckland Museum"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Te_Papa",
+    "checked": true
+  },
+  {
+    "id": "nz-045",
+    "text": "Which country is across the Tasman Sea?",
+    "answer": "Australia",
+    "accept": [
+      "Aussie"
+    ],
+    "reject": [
+      "Fiji"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tasman_Sea",
+    "checked": true
+  },
+  {
+    "id": "nz-046",
+    "text": "What is the rugby team called?",
+    "answer": "All Blacks",
+    "accept": [
+      "The All Blacks"
+    ],
+    "reject": [
+      "Wallabies"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "nz-047",
+    "text": "What do the All Blacks perform before each match?",
+    "answer": "Haka",
+    "accept": [
+      "The haka",
+      "A haka",
+      "Ka Mate"
+    ],
+    "reject": [
+      "Poi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haka_in_sports",
+    "checked": true
+  },
+  {
+    "id": "nz-048",
+    "text": "What is the women's rugby team called?",
+    "answer": "Black Ferns",
+    "accept": [
+      "The Black Ferns"
+    ],
+    "reject": [
+      "Silver Ferns",
+      "White Ferns"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_women's_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "nz-049",
+    "text": "What is the netball team called?",
+    "answer": "Silver Ferns",
+    "accept": [
+      "The Silver Ferns"
+    ],
+    "reject": [
+      "Black Ferns"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_national_netball_team",
+    "checked": true
+  },
+  {
+    "id": "nz-050",
+    "text": "What is the cricket team called?",
+    "answer": "Black Caps",
+    "accept": [
+      "The Black Caps",
+      "Blackcaps"
+    ],
+    "reject": [
+      "White Ferns"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "nz-051",
+    "text": "What is the football team called?",
+    "answer": "All Whites",
+    "accept": [
+      "The All Whites"
+    ],
+    "reject": [
+      "Football Ferns"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "nz-052",
+    "text": "Which giant wing scored four tries against England in 1995?",
+    "answer": "Jonah Lomu",
+    "accept": [
+      "Lomu"
+    ],
+    "reject": [
+      "Rokocoko"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jonah_Lomu",
+    "checked": true
+  },
+  {
+    "id": "nz-053",
+    "text": "Which captain lifted the World Cup in 2011 and 2015?",
+    "answer": "Richie McCaw",
+    "accept": [
+      "McCaw"
+    ],
+    "reject": [
+      "Kieran Read"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Richie_McCaw",
+    "checked": true
+  },
+  {
+    "id": "nz-054",
+    "text": "Which fly-half scored 1,598 Test points?",
+    "answer": "Dan Carter",
+    "accept": [
+      "Carter",
+      "Daniel Carter"
+    ],
+    "reject": [
+      "Barrett"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dan_Carter",
+    "checked": true
+  },
+  {
+    "id": "nz-055",
+    "text": "Which captain led the cricketers in the 2019 World Cup final?",
+    "answer": "Williamson",
+    "accept": [
+      "Kane Williamson"
+    ],
+    "reject": [
+      "McCullum",
+      "Taylor"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kane_Williamson",
+    "checked": true
+  },
+  {
+    "id": "nz-056",
+    "text": "Which fast bowler took 431 Test wickets and was knighted?",
+    "answer": "Hadlee",
+    "accept": [
+      "Richard Hadlee",
+      "Sir Richard Hadlee"
+    ],
+    "reject": [
+      "Boult",
+      "Southee"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Richard_Hadlee",
+    "checked": true
+  },
+  {
+    "id": "nz-057",
+    "text": "Which captain hit a 54-ball Test century in his farewell?",
+    "answer": "McCullum",
+    "accept": [
+      "Brendon McCullum"
+    ],
+    "reject": [
+      "Williamson"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brendon_McCullum",
+    "checked": true
+  },
+  {
+    "id": "nz-058",
+    "text": "Which canoeist won eight Olympic golds?",
+    "answer": "Lisa Carrington",
+    "accept": [
+      "Carrington"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lisa_Carrington",
+    "checked": true
+  },
+  {
+    "id": "nz-059",
+    "text": "Which shot putter won golds in Beijing and London?",
+    "answer": "Valerie Adams",
+    "accept": [
+      "Adams",
+      "Valerie Vili"
+    ],
+    "reject": [
+      "Tom Walsh"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Valerie_Adams",
+    "checked": true
+  },
+  {
+    "id": "nz-060",
+    "text": "Which runner won three golds in 1960 and 1964?",
+    "answer": "Peter Snell",
+    "accept": [
+      "Snell"
+    ],
+    "reject": [
+      "Walker"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peter_Snell",
+    "checked": true
+  },
+  {
+    "id": "nz-061",
+    "text": "Which miler was first under 3:50?",
+    "answer": "John Walker",
+    "accept": [
+      "Walker"
+    ],
+    "reject": [
+      "Snell"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_Walker_(runner)",
+    "checked": true
+  },
+  {
+    "id": "nz-062",
+    "text": "Which golfer won Olympic gold in Paris?",
+    "answer": "Lydia Ko",
+    "accept": [
+      "Ko"
+    ],
+    "reject": [
+      "Danielle Kang"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lydia_Ko",
+    "checked": true
+  },
+  {
+    "id": "nz-063",
+    "text": "Which snowboarder won the country's first winter gold?",
+    "answer": "Zoi",
+    "accept": [
+      "Sadowski-Synnott",
+      "Zoi Sadowski-Synnott",
+      "Zoi Sadowski Synnott",
+      "Sadowski Synnott"
+    ],
+    "reject": [
+      "Wells"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zoi_Sadowski-Synnott",
+    "checked": true
+  },
+  {
+    "id": "nz-064",
+    "text": "Which Kiwi racing driver founded a Formula One team in 1963?",
+    "answer": "Bruce McLaren",
+    "accept": [
+      "McLaren"
+    ],
+    "reject": [
+      "Denny Hulme"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bruce_McLaren",
+    "checked": true
+  },
+  {
+    "id": "nz-065",
+    "text": "Which yacht race did Team New Zealand win in 1995?",
+    "answer": "America's Cup",
+    "accept": [
+      "Americas Cup",
+      "The America's Cup"
+    ],
+    "reject": [
+      "Volvo Ocean Race"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1995_America's_Cup",
+    "checked": true
+  },
+  {
+    "id": "nz-066",
+    "text": "Which jump off a bridge did AJ Hackett make famous?",
+    "answer": "Bungee",
+    "accept": [
+      "Bungy",
+      "Bungee jumping",
+      "Bungy jumping",
+      "Bungee jump"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/A._J._Hackett",
+    "checked": true
+  },
+  {
+    "id": "nz-067",
+    "text": "Which clear ball do people roll downhill in?",
+    "answer": "Zorb",
+    "accept": [
+      "Zorbing"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zorbing",
+    "checked": true
+  },
+  {
+    "id": "nz-068",
+    "text": "Which rugby trophy is challenged for by provinces?",
+    "answer": "Ranfurly Shield",
+    "accept": [
+      "Log o' Wood",
+      "Ranfurly",
+      "The Ranfurly Shield"
+    ],
+    "reject": [
+      "Bledisloe Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ranfurly_Shield",
+    "checked": true
+  },
+  {
+    "id": "nz-069",
+    "text": "Which trophy is played for with Australia?",
+    "answer": "Bledisloe Cup",
+    "accept": [
+      "Bledisloe",
+      "The Bledisloe Cup"
+    ],
+    "reject": [
+      "Ranfurly Shield"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bledisloe_Cup",
+    "checked": true
+  },
+  {
+    "id": "nz-070",
+    "text": "Which meringue dessert is fought over with Australia?",
+    "answer": "Pavlova",
+    "accept": [
+      "Pav"
+    ],
+    "reject": [
+      "Eton mess"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pavlova",
+    "checked": true
+  },
+  {
+    "id": "nz-071",
+    "text": "Which meal is cooked in an earth oven?",
+    "answer": "Hāngī",
+    "accept": [
+      "Hangi"
+    ],
+    "reject": [
+      "Barbecue"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/H%C4%81ng%C4%AB",
+    "checked": true
+  },
+  {
+    "id": "nz-072",
+    "text": "Which ice cream has honeycomb toffee pieces?",
+    "answer": "Hokey pokey",
+    "accept": [
+      "Hokey-pokey"
+    ],
+    "reject": [
+      "Goody goody"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)",
+    "checked": true
+  },
+  {
+    "id": "nz-073",
+    "text": "Which oat and coconut biscuit honours soldiers?",
+    "answer": "Anzac",
+    "accept": [
+      "Anzac biscuit",
+      "Anzac biscuits"
+    ],
+    "reject": [
+      "Afghan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anzac_biscuit",
+    "checked": true
+  },
+  {
+    "id": "nz-074",
+    "text": "Which chocolate biscuit has cornflakes and a walnut?",
+    "answer": "Afghan",
+    "accept": [
+      "Afghan biscuit",
+      "Afghans"
+    ],
+    "reject": [
+      "Anzac"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Afghan_(biscuit)",
+    "checked": true
+  },
+  {
+    "id": "nz-075",
+    "text": "Which dark yeast spread is the local favourite?",
+    "answer": "Marmite",
+    "accept": [],
+    "reject": [
+      "Vegemite"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marmite_(New_Zealand)",
+    "checked": true
+  },
+  {
+    "id": "nz-076",
+    "text": "Which lemon soft drink is \"world famous in New Zealand\"?",
+    "answer": "L&P",
+    "accept": [
+      "L & P",
+      "Lemon & Paeroa",
+      "Lemon and Paeroa",
+      "L and P"
+    ],
+    "reject": [
+      "Lift"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lemon_%26_Paeroa",
+    "checked": true
+  },
+  {
+    "id": "nz-077",
+    "text": "Which fuzzy green fruit is a big export?",
+    "answer": "Kiwifruit",
+    "accept": [
+      "Kiwi",
+      "Kiwi fruit",
+      "Kiwis"
+    ],
+    "reject": [
+      "Feijoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kiwifruit",
+    "checked": true
+  },
+  {
+    "id": "nz-078",
+    "text": "Which green fruit is given away by the bag in autumn?",
+    "answer": "Feijoa",
+    "accept": [
+      "Feijoas"
+    ],
+    "reject": [
+      "Kiwifruit"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Feijoa",
+    "checked": true
+  },
+  {
+    "id": "nz-079",
+    "text": "Which sweet potato came with Māori?",
+    "answer": "Kūmara",
+    "accept": [
+      "Kumara"
+    ],
+    "reject": [
+      "Taro"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sweet_potato",
+    "checked": true
+  },
+  {
+    "id": "nz-080",
+    "text": "Which tiny fish go into fritters on the West Coast?",
+    "answer": "Whitebait",
+    "accept": [],
+    "reject": [
+      "Sardines"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Whitebait",
+    "checked": true
+  },
+  {
+    "id": "nz-081",
+    "text": "Which southern oysters come from Foveaux Strait?",
+    "answer": "Bluff",
+    "accept": [
+      "Bluff oysters",
+      "Bluff oyster"
+    ],
+    "reject": [
+      "Pacific"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dredge_oyster",
+    "checked": true
+  },
+  {
+    "id": "nz-082",
+    "text": "Which shellfish has a rainbow shell?",
+    "answer": "Pāua",
+    "accept": [
+      "Paua",
+      "Abalone"
+    ],
+    "reject": [
+      "Pipi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C4%81ua",
+    "checked": true
+  },
+  {
+    "id": "nz-083",
+    "text": "Which chocolate-covered marshmallow fish is a treat?",
+    "answer": "Chocolate fish",
+    "accept": [
+      "Choc fish"
+    ],
+    "reject": [
+      "Jaffa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chocolate_fish",
+    "checked": true
+  },
+  {
+    "id": "nz-084",
+    "text": "Which orange-coated chocolate balls were rolled down Baldwin Street?",
+    "answer": "Jaffas",
+    "accept": [
+      "Jaffa"
+    ],
+    "reject": [
+      "Minties"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaffas",
+    "checked": true
+  },
+  {
+    "id": "nz-085",
+    "text": "What are Pineapple Lumps coated in?",
+    "answer": "Chocolate",
+    "accept": [],
+    "reject": [
+      "Coconut"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pineapple_lumps",
+    "checked": true
+  },
+  {
+    "id": "nz-086",
+    "text": "Which espresso and milk drink is claimed from Wellington?",
+    "answer": "Flat white",
+    "accept": [],
+    "reject": [
+      "Latte"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flat_white",
+    "checked": true
+  },
+  {
+    "id": "nz-087",
+    "text": "Which onion soup and cream mix is the classic party food?",
+    "answer": "Kiwi dip",
+    "accept": [
+      "Onion dip",
+      "Kiwi onion dip",
+      "Dip",
+      "Reduced cream dip"
+    ],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kiwi_onion_dip",
+    "checked": true
+  },
+  {
+    "id": "nz-088",
+    "text": "Which dish of boiled pork, watercress and dumplings is Māori?",
+    "answer": "Boil-up",
+    "accept": [
+      "Boil up",
+      "Boilup"
+    ],
+    "reject": [
+      "Hāngī"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boil_up",
+    "checked": true
+  },
+  {
+    "id": "nz-089",
+    "text": "Which fried bread is Māori?",
+    "answer": "Parāoa parai",
+    "accept": [
+      "Paraoa parai",
+      "Fry bread",
+      "Frybread",
+      "Fried bread"
+    ],
+    "reject": [
+      "Rēwena"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Frybread",
+    "checked": true
+  },
+  {
+    "id": "nz-090",
+    "text": "Which brand of brown beer is a southern man's drink?",
+    "answer": "Speight's",
+    "accept": [
+      "Speights"
+    ],
+    "reject": [
+      "Tui",
+      "Lion Red"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Speight's",
+    "checked": true
+  },
+  {
+    "id": "nz-091",
+    "text": "Which toasted snack is the pride of Southland?",
+    "answer": "Cheese roll",
+    "accept": [
+      "Cheese rolls",
+      "Southland sushi",
+      "Southland cheese roll"
+    ],
+    "reject": [
+      "Sausage roll"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cheese_roll",
+    "checked": true
+  },
+  {
+    "id": "nz-092",
+    "text": "Who directed \"The Lord of the Rings\"?",
+    "answer": "Peter Jackson",
+    "accept": [
+      "Jackson"
+    ],
+    "reject": [
+      "Taika Waititi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Peter_Jackson",
+    "checked": true
+  },
+  {
+    "id": "nz-093",
+    "text": "Who directed \"Hunt for the Wilderpeople\"?",
+    "answer": "Taika Waititi",
+    "accept": [
+      "Waititi",
+      "Taika"
+    ],
+    "reject": [
+      "Peter Jackson"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taika_Waititi",
+    "checked": true
+  },
+  {
+    "id": "nz-094",
+    "text": "Who directed \"The Piano\"?",
+    "answer": "Jane Campion",
+    "accept": [
+      "Campion"
+    ],
+    "reject": [
+      "Niki Caro"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jane_Campion",
+    "checked": true
+  },
+  {
+    "id": "nz-095",
+    "text": "Which film about a girl and whales is by Niki Caro?",
+    "answer": "Whale Rider",
+    "accept": [],
+    "reject": [
+      "Moana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Whale_Rider",
+    "checked": true
+  },
+  {
+    "id": "nz-096",
+    "text": "Which 1994 film shows Jake the Muss?",
+    "answer": "Once Were",
+    "accept": [
+      "Once Were Warriors"
+    ],
+    "reject": [
+      "Boy"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Once_Were_Warriors_(film)",
+    "checked": true
+  },
+  {
+    "id": "nz-097",
+    "text": "Who sang \"Royals\" as a teenager?",
+    "answer": "Lorde",
+    "accept": [],
+    "reject": [
+      "Benee"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lorde",
+    "checked": true
+  },
+  {
+    "id": "nz-098",
+    "text": "Which band sang \"Don't Dream It's Over\"?",
+    "answer": "Crowded House",
+    "accept": [],
+    "reject": [
+      "Split Enz"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crowded_House",
+    "checked": true
+  },
+  {
+    "id": "nz-099",
+    "text": "Which opera singer sang at Charles and Diana's wedding?",
+    "answer": "Kiri Te Kanawa",
+    "accept": [
+      "Te Kanawa",
+      "Kiri",
+      "Dame Kiri Te Kanawa"
+    ],
+    "reject": [
+      "Hayley Westenra"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kiri_Te_Kanawa",
+    "checked": true
+  },
+  {
+    "id": "nz-100",
+    "text": "Which comedy duo starred in their own HBO show?",
+    "answer": "Conchords",
+    "accept": [
+      "Flight of the Conchords",
+      "The Conchords"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flight_of_the_Conchords",
+    "checked": true
+  },
+  {
+    "id": "nz-101",
+    "text": "Which singer had the hit \"How Bizarre\"?",
+    "answer": "OMC",
+    "accept": [
+      "Pauly Fuemana",
+      "Otara Millionaires Club"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/OMC_(band)",
+    "checked": true
+  },
+  {
+    "id": "nz-102",
+    "text": "Which comic strip stars a farm sheepdog?",
+    "answer": "Footrot Flats",
+    "accept": [
+      "Dog",
+      "Wal and Dog"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Footrot_Flats",
+    "checked": true
+  },
+  {
+    "id": "nz-103",
+    "text": "Who wrote \"The Garden Party\"?",
+    "answer": "Mansfield",
+    "accept": [
+      "Katherine Mansfield"
+    ],
+    "reject": [
+      "Janet Frame"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katherine_Mansfield",
+    "checked": true
+  },
+  {
+    "id": "nz-104",
+    "text": "Who won the Booker for \"The Luminaries\"?",
+    "answer": "Catton",
+    "accept": [
+      "Eleanor Catton"
+    ],
+    "reject": [
+      "Keri Hulme"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eleanor_Catton",
+    "checked": true
+  },
+  {
+    "id": "nz-105",
+    "text": "Who won the Booker for \"The Bone People\"?",
+    "answer": "Keri Hulme",
+    "accept": [
+      "Hulme"
+    ],
+    "reject": [
+      "Catton"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Keri_Hulme",
+    "checked": true
+  },
+  {
+    "id": "nz-106",
+    "text": "Which scruffy dog did Lynley Dodd create?",
+    "answer": "Hairy Maclary",
+    "accept": [
+      "Maclary"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hairy_Maclary_and_Friends",
+    "checked": true
+  },
+  {
+    "id": "nz-107",
+    "text": "Which actor from \"Jurassic Park\" owns a vineyard?",
+    "answer": "Sam Neill",
+    "accept": [
+      "Neill"
+    ],
+    "reject": [
+      "Russell Crowe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sam_Neill",
+    "checked": true
+  },
+  {
+    "id": "nz-108",
+    "text": "Which soap about a hospital began in 1992?",
+    "answer": "Shortland St",
+    "accept": [
+      "Shortland Street",
+      "Shorty Street"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shortland_Street",
+    "checked": true
+  },
+  {
+    "id": "nz-109",
+    "text": "Which Wellington effects company brought Gollum to life?",
+    "answer": "Wētā",
+    "accept": [
+      "Weta",
+      "Weta Digital",
+      "Wētā FX",
+      "Weta Workshop",
+      "Weta FX"
+    ],
+    "reject": [
+      "Pixar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/W%C4%93t%C4%81_FX",
+    "checked": true
+  },
+  {
+    "id": "nz-110",
+    "text": "Which demigod fished up the North Island?",
+    "answer": "Māui",
+    "accept": [
+      "Maui"
+    ],
+    "reject": [
+      "Tāne"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M%C4%81ui_(M%C4%81ori_mythology)",
+    "checked": true
+  },
+  {
+    "id": "nz-111",
+    "text": "Which climber first reached Everest's summit with Tenzing?",
+    "answer": "Hillary",
+    "accept": [
+      "Edmund Hillary",
+      "Sir Edmund Hillary",
+      "Ed Hillary"
+    ],
+    "reject": [
+      "Rob Hall"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+    "checked": true
+  },
+  {
+    "id": "nz-112",
+    "text": "Which physicist split the atom?",
+    "answer": "Rutherford",
+    "accept": [
+      "Ernest Rutherford"
+    ],
+    "reject": [
+      "Pickering"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+    "checked": true
+  },
+  {
+    "id": "nz-113",
+    "text": "Which prime minister gave birth in office in 2018?",
+    "answer": "Ardern",
+    "accept": [
+      "Jacinda Ardern",
+      "Jacinda"
+    ],
+    "reject": [
+      "Helen Clark"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jacinda_Ardern",
+    "checked": true
+  },
+  {
+    "id": "nz-114",
+    "text": "Which farmer may have flown before the Wright brothers?",
+    "answer": "Richard Pearse",
+    "accept": [
+      "Pearse"
+    ],
+    "reject": [
+      "Kingsford Smith"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Richard_Pearse",
+    "checked": true
+  },
+  {
+    "id": "nz-115",
+    "text": "Which Kiwi motorcycle speed legend rode an Indian?",
+    "answer": "Burt Munro",
+    "accept": [
+      "Munro"
+    ],
+    "reject": [
+      "Bruce McLaren"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burt_Munro",
+    "checked": true
+  },
+  {
+    "id": "nz-116",
+    "text": "Which bird cannot fly and is the national symbol?",
+    "answer": "Kiwi",
+    "accept": [
+      "A kiwi"
+    ],
+    "reject": [
+      "Kea",
+      "Moa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+    "checked": true
+  },
+  {
+    "id": "nz-117",
+    "text": "Which giant bird was hunted to extinction?",
+    "answer": "Moa",
+    "accept": [
+      "A moa"
+    ],
+    "reject": [
+      "Kiwi",
+      "Huia"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moa",
+    "checked": true
+  },
+  {
+    "id": "nz-118",
+    "text": "Which cheeky alpine parrot pulls car rubber off?",
+    "answer": "Kea",
+    "accept": [
+      "A kea"
+    ],
+    "reject": [
+      "Kākāpō"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kea",
+    "checked": true
+  },
+  {
+    "id": "nz-119",
+    "text": "Which fat night parrot cannot fly?",
+    "answer": "Kākāpō",
+    "accept": [
+      "Kakapo"
+    ],
+    "reject": [
+      "Kea"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+    "checked": true
+  },
+  {
+    "id": "nz-120",
+    "text": "Which spiny reptile is the last of its order?",
+    "answer": "Tuatara",
+    "accept": [
+      "A tuatara"
+    ],
+    "reject": [
+      "Gecko"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuatara",
+    "checked": true
+  },
+  {
+    "id": "nz-121",
+    "text": "Which giant insect is one of the heaviest?",
+    "answer": "Wētā",
+    "accept": [
+      "Weta",
+      "Giant weta",
+      "Wētāpunga"
+    ],
+    "reject": [
+      "Huhu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giant_w%C4%93t%C4%81",
+    "checked": true
+  },
+  {
+    "id": "nz-122",
+    "text": "Which plant leaf is on the black jersey?",
+    "answer": "Silver fern",
+    "accept": [
+      "Fern",
+      "Ponga"
+    ],
+    "reject": [
+      "Koru"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Silver_fern",
+    "checked": true
+  },
+  {
+    "id": "nz-123",
+    "text": "Which red-flowered tree is the Christmas tree?",
+    "answer": "Pōhutukawa",
+    "accept": [
+      "Pohutukawa"
+    ],
+    "reject": [
+      "Rātā",
+      "Kōwhai"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C5%8Dhutukawa",
+    "checked": true
+  },
+  {
+    "id": "nz-124",
+    "text": "Which greeting means hello in Māori?",
+    "answer": "Kia ora",
+    "accept": [
+      "Tēnā koe",
+      "Kia-ora",
+      "Tena koe"
+    ],
+    "reject": [
+      "Haere mai"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kia_ora",
+    "checked": true
+  },
+  {
+    "id": "nz-125",
+    "text": "What is pressing noses together called?",
+    "answer": "Hongi",
+    "accept": [
+      "A hongi"
+    ],
+    "reject": [
+      "Haka"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hongi",
+    "checked": true
+  },
+  {
+    "id": "nz-126",
+    "text": "What are rubber sandals called?",
+    "answer": "Jandals",
+    "accept": [
+      "Jandal"
+    ],
+    "reject": [
+      "Thongs"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flip-flops",
+    "checked": true
+  },
+  {
+    "id": "nz-127",
+    "text": "What is a holiday home called?",
+    "answer": "Bach",
+    "accept": [
+      "A bach",
+      "Crib"
+    ],
+    "reject": [
+      "Cabin"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bach_(house)",
+    "checked": true
+  },
+  {
+    "id": "nz-128",
+    "text": "What is a corner shop called?",
+    "answer": "Dairy",
+    "accept": [
+      "A dairy"
+    ],
+    "reject": [
+      "Milk bar"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dairy_(New_Zealand)",
+    "checked": true
+  },
+  {
+    "id": "nz-129",
+    "text": "What do Kiwis call a cool box?",
+    "answer": "Chilly bin",
+    "accept": [
+      "Chillybin",
+      "Chilly-bin"
+    ],
+    "reject": [
+      "Esky"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cooler",
+    "checked": true
+  },
+  {
+    "id": "nz-130",
+    "text": "Which animal outnumbers people about five to one?",
+    "answer": "Sheep",
+    "accept": [],
+    "reject": [
+      "Cows"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sheep_farming_in_New_Zealand",
+    "checked": true
+  },
+  {
+    "id": "nz-131",
+    "text": "Which holiday falls on 6 February?",
+    "answer": "Waitangi Day",
+    "accept": [
+      "Waitangi"
+    ],
+    "reject": [
+      "Anzac Day"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Waitangi_Day",
+    "checked": true
+  },
+  {
+    "id": "nz-132",
+    "text": "What Māori new year star cluster has a holiday?",
+    "answer": "Matariki",
+    "accept": [
+      "Pleiades"
+    ],
+    "reject": [
+      "Puanga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Matariki",
+    "checked": true
+  },
+  {
+    "id": "nz-133",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "New Zealand dollar",
+      "Kiwi dollar",
+      "NZD",
+      "Dollars"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_dollar",
+    "checked": true
+  },
+  {
+    "id": "nz-134",
+    "text": "What fence wire is the Kiwi fix for anything?",
+    "answer": "No. 8 wire",
+    "accept": [
+      "Number 8 wire",
+      "No 8 wire",
+      "Number eight wire",
+      "8 wire",
+      "No.8 wire"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Number_8_wire",
+    "checked": true
+  }
+]

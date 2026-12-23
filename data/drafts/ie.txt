@@ -1,0 +1,125 @@
+Which patron saint is said to have banished the snakes?|Patrick|Saint Patrick;St Patrick;St. Patrick|Brigid|hi e|Saint Patrick|snakes
+Which crop failed in the Great Famine?|Potato|Potatoes;Spud;Spuds|Wheat|hi e|Great Famine (Ireland)|potato
+In which year was the Easter Rising?|1916||1922;1921|hi e|Easter Rising|1916
+Which Dublin building was the rebels' headquarters in 1916?|GPO|General Post Office;Post office;The GPO|Four Courts|hi m|General Post Office, Dublin|1916
+Which leader known as the Big Fellow was killed in 1922?|Michael Collins|Collins;Mick Collins|De Valera|hi m|Michael Collins (Irish leader)|1922
+Which high king defeated Vikings at Clontarf?|Brian Boru|Boru||hi h|Brian Boru|Clontarf
+Which New York-born leader became Taoiseach and president?|De Valera|Éamon de Valera;Eamon de Valera;Dev;Valera|Collins|hi h|Éamon de Valera|New York
+Which Mayo pirate queen met Elizabeth I?|Grace O'Malley|Gráinne Mhaol;Granuaile;O'Malley;Grainne Mhaol||hi m|Grace O'Malley|Elizabeth
+Who was Ireland's first woman president?|Mary Robinson|Robinson|McAleese|hi e|Mary Robinson|first
+Which people founded Dublin as a trading port?|Vikings|The Vikings;Viking;Norse|Normans|hi m|History of Dublin|Viking
+What is the capital of Ireland?|Dublin|Baile Átha Cliath|Cork;Belfast|pl e|Dublin|capital
+Which river flows through Dublin?|Liffey|The Liffey;River Liffey|Shannon;Lee|pl e|River Liffey|Dublin
+Which is the longest river?|Shannon|The Shannon;River Shannon|Liffey|pl e|River Shannon|longest
+Which high sea cliffs in Clare draw tourists?|Moher|Cliffs of Moher;The Cliffs of Moher|Slieve League|pl e|Cliffs of Moher|Clare
+Which is the highest mountain?|Carrauntoohil|Carrantuohill;Corrán Tuathail|Croagh Patrick|pl m|Carrauntoohil|highest
+Which county calls itself the Rebel County?|Cork|County Cork|Kerry|pl e|County Cork|[Rr]ebel
+Which county is called the Kingdom?|Kerry|County Kerry|Cork|pl e|County Kerry|The Kingdom
+Which island off Kerry was Luke Skywalker's hideaway?|Skellig Michael|Skellig;Great Skellig|Valentia|pl m|Skellig Michael|Star Wars
+Which Stone Age tomb lights up at winter solstice?|Newgrange||Knowth|pl m|Newgrange|solstice
+Which stone at a Cork castle gives the gift of the gab?|Blarney|Blarney Stone;The Blarney Stone||pl e|Blarney Stone|(gift of|eloquence)
+Which rocky limestone landscape is in Clare?|Burren|The Burren|Connemara|pl m|The Burren|limestone
+Which western city is called the City of the Tribes?|Galway|Galway City|Limerick|pl m|Galway|Tribes
+Which three islands lie across Galway Bay?|Aran Islands|Aran;The Aran Islands;Arans|Blaskets|pl m|Aran Islands|Galway Bay
+Which city gave its name to a five-line funny poem?|Limerick||Waterford|pl e|Limerick (poetry)|five
+Which city is famous for crystal glass?|Waterford||Kilkenny|pl e|Waterford Crystal|Waterford
+Which pilgrimage mountain is climbed on Reek Sunday?|Croagh Patrick|The Reek|Carrauntoohil|pl h|Croagh Patrick|Reek
+Which hill was the seat of the high kings?|Tara|Hill of Tara;The Hill of Tara|Slane|pl h|Hill of Tara|[Kk]ing
+Which cobbled Dublin quarter is full of pubs?|Temple Bar||Smithfield|pl e|Temple Bar, Dublin|(pub|nightlife)
+Which tall steel needle stands on O'Connell Street?|Spire|The Spire;Spire of Dublin;The Spire of Dublin||pl m|Spire of Dublin|O'Connell Street
+Which stadium replaced Lansdowne Road?|Aviva|Aviva Stadium;The Aviva|Croke Park|pl m|Aviva Stadium|Lansdowne Road
+Which Dublin prison held 1916 leaders and is now a museum?|Kilmainham|Kilmainham Gaol|Mountjoy|pl m|Kilmainham Gaol|1916
+Which coastal driving route runs from Donegal to Cork?|Wild Atlantic|Wild Atlantic Way;The Wild Atlantic Way||pl m|Wild Atlantic Way|Donegal
+How many counties are in the Republic?|26|Twenty-six;Twenty six|32|pl m|Counties of Ireland|26
+How many traditional provinces are there?|4|Four|5|pl m|Provinces of Ireland|four
+Which is the most northerly county?|Donegal|County Donegal|Derry;Sligo|pl h|Malin Head|Donegal
+Which is the smallest county?|Louth|County Louth|Carlow|pl h|County Louth|smallest
+Which ferry town was the Titanic's last port of call?|Cobh|Queenstown|Kinsale|pl m|Cobh|last port~final port~Titanic
+Which medieval city is called the Marble City?|Kilkenny||Waterford|pl m|Kilkenny|Marble City
+Which monastic site in Wicklow has two lakes?|Glendalough||Clonmacnoise|pl m|Glendalough|Wicklow
+Which cathedral ruin crowns a rock in Tipperary?|Cashel|Rock of Cashel;The Rock of Cashel|Cahir|pl h|Rock of Cashel|Tipperary
+Which peninsula town had Fungie the dolphin?|Dingle|An Daingean|Kenmare|pl m|Fungie|Dingle
+Which sport uses a hurley and sliotar?|Hurling|Camogie|Gaelic football|sp e|Hurling|sliotar
+Which stadium hosts the All-Ireland finals?|Croke Park|Croker;Páirc an Chrócaigh|Aviva|sp e|Croke Park|All-Ireland
+What is the women's version of hurling called?|Camogie||Rounders|sp e|Camogie|hurling
+Which cup goes to the All-Ireland football champions?|Sam Maguire|Sam;Sam Maguire Cup;The Sam Maguire|Liam MacCarthy|sp m|Sam Maguire Cup|football
+Which cup goes to the hurling champions?|Liam MacCarthy|Liam MacCarthy Cup;MacCarthy Cup;Liam McCarthy|Sam Maguire|sp h|Liam MacCarthy Cup|hurling
+Which county has won the most football All-Irelands?|Kerry||Dublin;Mayo|sp m|All-Ireland Senior Football Championship|Kerry
+Which county won six football titles in a row to 2020?|Dublin||Kerry|sp m|Dublin GAA|six.{0,20}(consecutive|in a row)~six-in-a-row
+Which county's hurlers wear black and amber stripes?|Kilkenny||Tipperary|sp m|Kilkenny GAA|(black and amber|Black and amber)
+Which UFC fighter called himself Notorious?|McGregor|Conor McGregor||sp e|Conor McGregor|Notorious
+Which boxer from Bray won Olympic gold in 2012?|Katie Taylor|Taylor|Kellie Harrington|sp e|Katie Taylor|2012
+Which Dublin boxer won gold in Tokyo and Paris?|Harrington|Kellie Harrington|Katie Taylor|sp m|Kellie Harrington|2024 (Summer|Paris|Olymp)~Paris 2024
+Which midfielder walked out of the 2002 World Cup camp?|Roy Keane|Keane|Robbie Keane|sp e|Roy Keane|(Saipan|sent home)
+Which Englishman managed Ireland at Italia 90?|Jack Charlton|Charlton;Big Jack|Trapattoni|sp e|Jack Charlton|1990
+Which rugby centre was known as BOD?|O'Driscoll|Brian O'Driscoll;BOD|O'Connell|sp e|Brian O'Driscoll|BOD
+Which fly-half is Ireland's record points scorer?|Sexton|Johnny Sexton;Johnny Sexton;Johnathan Sexton|O'Gara|sp e|Johnny Sexton|(record|points)
+Which team did Ireland's rugby men beat in Chicago in 2016?|All Blacks|New Zealand|Australia;USA|sp m|Ireland national rugby union team|Chicago
+Which cyclist won the 1987 Tour de France?|Stephen Roche|Roche|Sean Kelly|sp m|Stephen Roche|1987
+Which golfer from Offaly won the 2019 Open?|Shane Lowry|Lowry|McIlroy;Harrington|sp m|Shane Lowry|Open Championship
+Which golfer won three majors in 2007 and 2008?|Harrington|Pádraig Harrington;Padraig Harrington|Lowry|sp h|Pádraig Harrington|three major
+Which runner won 1995 world 5000m gold?|O'Sullivan|Sonia O'Sullivan;Sonia||sp h|Sonia O'Sullivan|1995.{0,60}World Championships~World Champion.{0,60}1995
+Which swimmer won 800m freestyle gold in Paris?|Wiffen|Daniel Wiffen|McSharry|sp m|Daniel Wiffen|800
+Which horse won three Cheltenham Gold Cups in the 1960s?|Arkle||Red Rum|sp h|Arkle|Cheltenham Gold Cup
+Which Kildare racecourse hosts the Irish Derby?|Curragh|The Curragh|Leopardstown|sp h|Irish Derby|Curragh
+Which black stout is brewed at St James's Gate?|Guinness||Murphy's;Beamish|fo e|Guinness|James.{0,3}s Gate
+Which lamb or mutton dish is the national stew?|Irish stew|Stew;Lamb stew|Coddle|fo e|Irish stew|(lamb|mutton)
+Which mash is mixed with cabbage or kale?|Colcannon||Champ|fo m|Colcannon|(cabbage|kale)
+Which mash is mixed with scallions?|Champ||Colcannon|fo m|Champ (food)|scallion
+Which grated potato pancake is a western favourite?|Boxty||Champ|fo h|Boxty|potato
+Which bread is made with buttermilk instead of yeast?|Soda bread|Soda;Irish soda bread|Barmbrack|fo e|Soda bread|buttermilk
+Which fruit loaf hides a ring at Halloween?|Barmbrack|Brack;Bairín breac|Soda bread|fo m|Barmbrack|(ring|Halloween)
+Which Dublin dish stews sausages and rashers?|Coddle|Dublin coddle|Boxty|fo h|Coddle|sausage
+What are slices of bacon called?|Rashers|Rasher||fo m|Bacon|rasher
+Which warm drink mixes whiskey, cream and a hot brew?|Irish coffee||Baileys|fo e|Irish coffee|whiskey
+Which creamy whiskey liqueur launched in 1974?|Baileys|Bailey's;Baileys Irish Cream|Carolans|fo e|Baileys Irish Cream|1974
+Which whiskey is named after founder John of Bow Street?|Jameson||Bushmills;Powers|fo e|Jameson Irish Whiskey|Bow Street
+Which crisps brand has a potato man mascot?|Tayto|Mr Tayto|King|fo e|Tayto (Republic of Ireland)|(Mr\.? Tayto|crisps)
+Which tea brand from Cork is Lyons's great rival?|Barry's|Barrys;Barry's Tea|Bewley's|fo m|Barry's Tea|tea
+Which shellfish has a Galway festival?|Oyster|Oysters|Mussel|fo m|Galway International Oyster Festival|[Oo]yster
+Which reddish seaweed is chewed as a snack?|Dulse|Dillisk|Carrageen|fo h|Palmaria palmata|(dulse|dillisk)
+Which gold-wrapped butter is sold around the world?|Kerrygold||Avonmore|fo e|Kerrygold|butter
+Which blood sausage from West Cork is famous?|Clonakilty|Clonakilty black pudding;Black pudding||fo h|Clonakilty|black pudding
+What is illegal home-made spirit called?|Poitín|Poitin;Poteen;Potcheen|Moonshine|fo m|Poitín|(illegal|distilled)
+Who wrote "Ulysses"?|James Joyce|Joyce|Yeats;Beckett|cu e|James Joyce|Ulysses
+Which day celebrates Leopold Bloom's walk?|Bloomsday|16 June;June 16||cu m|Bloomsday|16 June
+Who wrote "Waiting for Godot"?|Beckett|Samuel Beckett|Joyce;Shaw|cu m|Samuel Beckett|Godot
+Which poet wrote "The Lake Isle of Innisfree"?|Yeats|W. B. Yeats;William Butler Yeats;WB Yeats|Heaney|cu m|The Lake Isle of Innisfree|Yeats
+Who wrote "Dracula"?|Bram Stoker|Stoker|Le Fanu|cu e|Bram Stoker|Dracula
+Who wrote "The Importance of Being Earnest"?|Oscar Wilde|Wilde|Shaw|cu e|Oscar Wilde|Earnest
+Who wrote "Gulliver's Travels"?|Swift|Jonathan Swift|Goldsmith|cu m|Jonathan Swift|Gulliver
+Who wrote "Normal People"?|Sally Rooney|Rooney|Marian Keyes|cu e|Sally Rooney|Normal People
+Which illuminated gospel book is at Trinity College?|Book of Kells|Kells;The Book of Kells||cu e|Book of Kells|Trinity College
+Which band is led by Bono?|U2||The Cranberries|cu e|U2|Bono
+Which band from Limerick sang "Zombie"?|Cranberries|The Cranberries|The Corrs|cu e|The Cranberries|Zombie
+Which rock band had a hit with "Whiskey in the Jar"?|Thin Lizzy|Lizzy|The Dubliners|cu h|Thin Lizzy|Whiskey in the Jar
+Who sang "Nothing Compares 2 U"?|Sinéad O'Connor|Sinead O'Connor;Sinead;O'Connor|Enya|cu e|Sinéad O'Connor|Nothing Compares
+Which singer from Donegal made "Orinoco Flow"?|Enya||Clannad|cu m|Enya|Orinoco Flow
+Which singer from Bray made "Take Me to Church"?|Hozier||Glen Hansard|cu e|Hozier|Take Me to Church
+Which boy band had Shane, Nicky, Kian and Mark?|Westlife||Boyzone|cu e|Westlife|Kian
+Which singer won Eurovision twice?|Johnny Logan|Logan|Dana|cu m|Johnny Logan (singer)|Eurovision
+Which dance show stunned Eurovision in 1994?|Riverdance||Lord of the Dance|cu e|Riverdance|1994
+Which sitcom has three priests on Craggy Island?|Father Ted|Fr Ted||cu e|Father Ted|Craggy Island
+Which teen comedy is set in 1990s Derry?|Derry Girls|||cu e|Derry Girls|1990s
+Which actor from Cork won an Oscar for "Oppenheimer"?|Cillian Murphy|Murphy|Colin Farrell|cu e|Cillian Murphy|Oppenheimer
+Which actor from Kildare starred in "Normal People"?|Paul Mescal|Mescal|Barry Keoghan|cu e|Paul Mescal|Normal People
+Which frame drum is beaten in trad music?|Bodhrán|Bodhran|Lambeg|cu m|Bodhrán|drum
+Which bellows-blown pipes are Irish?|Uilleann|Uilleann pipes;Uileann pipes|Bagpipes|cu h|Uilleann pipes|bellows
+Which mythical hero built the Giant's Causeway?|Finn McCool|Fionn mac Cumhaill;Fionn;Finn;Finn MacCool;Fionn MacCool;Finn McCool the giant|Cú Chulainn|cu m|Fionn mac Cumhaill|Causeway
+Which hero's name means "hound of Culann"?|Cú Chulainn|Cuchulainn;Cu Chulainn|Fionn|cu m|Cú Chulainn|Culann
+Which fairy cobbler hides a pot of gold?|Leprechaun|A leprechaun|Banshee|cu e|Leprechaun|gold
+Which wailing spirit warns of death?|Banshee|A banshee|Púca|cu m|Banshee|(wail|death)
+Which RTÉ talk show began in 1962?|Late Late Show|The Late Late Show;Late Late||cu m|The Late Late Show (Irish talk show)|1962
+Which four-sided woven cross is made on 1 February?|Brigid's cross|St Brigid's cross;Saint Brigid's cross;Brigid;Brigids cross||cu h|Brigid's cross|February
+Which instrument is the national emblem?|Harp|The harp|Shamrock|ev e|Coat of arms of Ireland|harp
+Which three-leaf plant is worn on 17 March?|Shamrock|Clover||ev e|Shamrock|Patrick
+Which three colours are on the flag: green, white and ...?|Orange|Gold|Red|ev e|Flag of Ireland|orange
+What is the prime minister called?|Taoiseach|An Taoiseach|Tánaiste|ev e|Taoiseach|(prime minister|head of government)
+What is the national anthem in English?|Soldier's Song|The Soldier's Song;Soldiers Song;Amhrán na bhFiann|Ireland's Call|ev m|Amhrán na bhFiann|Soldier's Song
+What is the police force called?|Garda|Gardaí;Gardai;An Garda Síochána;Garda Síochána;The Guards;Guards||ev m|Garda Síochána|police
+Which toast means "health"?|Sláinte|Slainte|Fáilte|ev e|Sláinte|health
+Which word means fun and good chat?|Craic|The craic|Gab|ev e|Craic|fun
+What are Irish-speaking areas called?|Gaeltacht|The Gaeltacht;Gaeltachtaí||ev m|Gaeltacht|Irish
+What does a "press" mean in an Irish kitchen?|Cupboard|A cupboard|Fridge|ev h|Hiberno-English|(cupboard|press)
+What currency came before the euro?|Pound|Punt;Irish pound|Sterling|ev m|Irish pound|euro
+What is the school exam at the end of secondary?|Leaving Cert|Leaving Certificate;The Leaving Cert;Leaving|Junior Cert|ev m|Leaving Certificate (Ireland)|secondary

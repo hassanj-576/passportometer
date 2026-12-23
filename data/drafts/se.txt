@@ -1,0 +1,130 @@
+Which seafaring raiders sailed from Scandinavia around the year 900?|Vikings|Viking;The Vikings;Norsemen|Goths|hi e|Vikings|Scandinavia
+Which king broke away from the Kalmar Union in 1523?|Gustav Vasa|Vasa;Gustav I;Gustav I Vasa;Gustav Eriksson|Gustavus Adolphus|hi h|Gustav Vasa|1523
+Which king fell at Lützen in 1632?|Gustav II Adolf|Gustavus Adolphus;Gustav Adolf;Gustaf II Adolf;Gustav II Adolph|Charles XII|hi m|Gustavus Adolphus|Lützen
+Which queen gave up her throne and moved to Rome?|Christina|Kristina;Queen Christina;Drottning Kristina|Silvia;Victoria|hi m|Christina, Queen of Sweden|Rome
+Which warrior king lost to Russia at Poltava?|Charles XII|Karl XII;Charles 12;Karl 12|Charles XI|hi m|Charles XII of Sweden|Poltava
+Which giant warship sank on its maiden voyage in 1628?|Vasa|The Vasa;Wasa;Regalskeppet Vasa|Kronan|hi e|Vasa (ship)|1628
+Which French marshal founded the present royal house?|Bernadotte|Jean Bernadotte;Jean-Baptiste Bernadotte;Karl XIV Johan;Charles XIV John|Napoleon|hi m|Charles XIV John|Marshal
+Which prime minister was shot in Stockholm in 1986?|Olof Palme|Palme|Anna Lindh|hi e|Olof Palme|1986
+Which king was shot at a masked ball in 1792?|Gustav III|Gustaf III;Gustav 3|Gustav IV Adolf|hi h|Gustav III|mask
+Which country split from its union with Sweden in 1905?|Norway|Norge|Finland;Denmark|hi m|Dissolution of the union between Norway and Sweden|1905
+In 1967, traffic switched to which side of the road?|Right|The right;Right side;Höger|Left|hi m|Dagen H|right
+What is the capital of Sweden?|Stockholm||Gothenburg|pl e|Stockholm|capital
+Which west coast city is the second largest?|Gothenburg|Göteborg;Goteborg|Malmö|pl e|Gothenburg|second
+Which southern city is linked by bridge to Copenhagen?|Malmö|Malmo|Helsingborg|pl e|Malmö|(Copenhagen|bridge)
+What is the bridge from Sweden to Denmark called?|Öresund|Oresund;Öresund Bridge;Oresund Bridge;Öresundsbron;Øresund;The Bridge|Great Belt|pl m|Øresund Bridge|Denmark
+What is Stockholm's old town called?|Gamla Stan|Gamla stan|Södermalm|pl e|Gamla stan|[Oo]ld [Tt]own
+Which open-air museum and zoo is in Stockholm?|Skansen||Gröna Lund|pl m|Skansen|open-air
+Which amusement park is Gothenburg's pride?|Liseberg||Gröna Lund|pl m|Liseberg|Gothenburg
+Which is the largest lake?|Vänern|Vanern|Vättern;Mälaren|pl m|Vänern|largest
+Which is the highest mountain?|Kebnekaise||Sarek|pl m|Kebnekaise|highest
+Which is the largest island?|Gotland||Öland|pl e|Gotland|largest
+Which walled medieval town is on Gotland?|Visby||Kalmar|pl m|Visby|(wall|medieval)
+Which university city is north of Stockholm?|Uppsala||Lund|pl m|Uppsala University|Uppsala
+Which southern university city has an ancient cathedral with a clock?|Lund||Uppsala|pl h|Lund Cathedral|clock
+Which northern region is home to the Sámi?|Lapland|Lappland;Sápmi;Sapmi|Skåne|pl m|Sápmi|(Sámi|Sweden)
+Which hotel near Kiruna is rebuilt every winter?|Icehotel|Ice Hotel;The Ice Hotel;Ice;ICEHOTEL||pl m|Icehotel (Jukkasjärvi)|(ice|Kiruna)
+Which mining town is being moved because of the mine?|Kiruna||Gällivare;Falun|pl m|Kiruna|(mov|relocat)
+Which copper mine town gave its name to red paint?|Falun||Sala|pl h|Falu red|Falun
+Which lake town is home of the red wooden horse?|Mora||Rättvik|pl h|Dalecarlian horse|Mora
+Which palace is the royal family's home?|Drottningholm|Drottningholm Palace|Stockholm Palace|pl m|Drottningholm Palace|(residence|royal)
+Which canal joins Gothenburg to the Baltic?|Göta|Göta Canal;Gota Canal;Gota;Göta kanal|Dalsland|pl h|Göta Canal|Baltic
+Which southern province has its own flag and dialect?|Skåne|Skane;Scania|Småland|pl m|Scania|(flag|dialect|Scanian)
+Which glass-making province was also IKEA's birthplace?|Småland|Smaland|Skåne|pl m|Småland|(glass|IKEA)
+Which stone ship stands on a cliff in Skåne?|Ales stenar|Ale's Stones;Ales stones||pl h|Ale's Stones|ship
+Which concert arena in Stockholm is a giant white ball?|Globe|The Globe;Globen;Avicii Arena;Ericsson Globe||pl m|Avicii Arena|(spherical|Globe)
+Which underground is called the world's longest art gallery?|Stockholm metro|Stockholm;Tunnelbana;Tunnelbanan|Gothenburg|pl h|Stockholm Metro|art gallery
+Which two countries border Sweden: Finland and ...?|Norway|Norge|Denmark|pl e|Sweden|Norway
+Which striker called himself a lion and wore a ponytail?|Ibrahimović|Zlatan;Zlatan Ibrahimović;Ibrahimovic;Zlatan Ibrahimovic;Ibra|Larsson;Isak|sp e|Zlatan Ibrahimović|striker
+Which dreadlocked striker was a Celtic legend?|Larsson|Henrik Larsson;Henke Larsson|Ljungberg|sp m|Henrik Larsson|Celtic
+Which Arsenal midfielder had red streaks and modelled underwear?|Ljungberg|Freddie Ljungberg;Fredrik Ljungberg|Larsson|sp m|Freddie Ljungberg|Arsenal
+In which year did Sweden host the men's World Cup?|1958||1994|sp m|1958 FIFA World Cup|Sweden
+Who won five Wimbledons in a row from 1976?|Björn Borg|Borg;Bjorn Borg|Edberg;Wilander|sp e|Björn Borg|five
+Which serve-and-volley player won Wimbledon in 1988 and 1990?|Edberg|Stefan Edberg|Wilander;Borg|sp m|Stefan Edberg|1990
+Which player won three of four majors in 1988?|Wilander|Mats Wilander|Edberg|sp h|Mats Wilander|three.{0,40}(majors|major titles|Grand Slam)~1988
+Which pole vaulter won gold in Tokyo and Paris?|Duplantis|Armand Duplantis;Mondo Duplantis;Mondo||sp e|Armand Duplantis|2024 (Summer )?Olympic~Paris
+Which heptathlete won gold in Athens?|Carolina Klüft|Kluft;Klüft;Carolina Kluft|Kallur|sp m|Carolina Klüft|2004 (Summer )?Olympic~Athens
+Which skier won 86 World Cup races?|Stenmark|Ingemar Stenmark|Pärson|sp m|Ingemar Stenmark|86
+Which swimmer won 100m butterfly gold in Rio?|Sjöström|Sarah Sjöström;Sjostrom;Sarah Sjostrom|Alshammar|sp m|Sarah Sjöström|2016 (Summer )?Olympic~Rio
+Which golfer shot a round of 59 and won ten majors?|Sörenstam|Annika Sörenstam;Sorenstam;Annika;Annika Sorenstam|Stenson|sp m|Annika Sörenstam|59
+Which golfer won the 2016 Open?|Stenson|Henrik Stenson|Parnevik|sp h|Henrik Stenson|2016
+Which ski race runs 90 km to Mora?|Vasaloppet|Vasa race;The Vasaloppet|Marcialonga|sp e|Vasaloppet|90
+What is the ice hockey team called?|Tre Kronor|Three Crowns|Lejonen|sp m|Sweden men's national ice hockey team|(Tre Kronor|Three Crowns)
+Which defenceman was Detroit's captain with seven Norris Trophies?|Lidström|Nicklas Lidström;Lidstrom;Nicklas Lidstrom|Karlsson|sp h|Nicklas Lidström|Norris
+Which goalkeeper was called King Henrik in New York?|Lundqvist|Henrik Lundqvist|Markström|sp m|Henrik Lundqvist|(King|New York)
+Which boxer took the heavyweight title from Patterson in 1959?|Johansson|Ingemar Johansson;Ingo|Stenmark|sp h|Ingemar Johansson|1959
+Which table tennis star won 1992 Olympic gold?|Waldner|Jan-Ove Waldner|Persson|sp h|Jan-Ove Waldner|1992
+Which discus thrower won gold in Tokyo?|Daniel Ståhl|Ståhl;Stahl;Daniel Stahl;Daniel|Simon Pettersson|sp h|Daniel Ståhl|2020
+Which cross-country skier won four Olympic golds in the 1980s?|Gunde Svan|Svan|Wassberg|sp h|Gunde Svan|four
+What dish do people eat with lingonberry jam and cream sauce?|Meatballs|Köttbullar;Swedish meatballs;Kottbullar;Meatball|Falukorv|fo e|Meatball|(Swedish|lingon)
+What is the coffee and cake break called?|Fika|A fika|Lagom|fo e|Coffee in Sweden|fika
+Which spiral spiced bun has its own day?|Cinnamon bun|Kanelbulle;Kanelbullar;Cinnamon roll;Cinnamon buns|Semla|fo e|Cinnamon roll|(Sweden|Swedish)
+Which cream-filled bun is eaten on Fat Tuesday?|Semla|Semlor;Fastlagsbulle|Kanelbulle|fo e|Semla|(cream|Tuesday)
+Which yellow bun is eaten on Lucia?|Lussekatt|Lussekatter;Saffron bun;Lussebulle;Lussebullar;Saffron buns|Semla|fo m|Saffron bun|Lucia
+Which fermented herring smells terrible?|Surströmming|Surstromming|Pickled herring;Sill|fo e|Surströmming|ferment
+Which cured salmon comes with dill and mustard sauce?|Gravlax|Gravad lax;Gravlaks|Smoked salmon|fo m|Gravlax|dill
+Which buffet has many hot and cold dishes?|Smörgåsbord|Smorgasbord;Julbord|Tapas|fo e|Smörgåsbord|buffet
+Which potato and sprat gratin has a tempting name?|Jansson's|Jansson's Temptation;Janssons frestelse;Janssons;Jansson|Raggmunk|fo m|Jansson's temptation|potato
+Which soup is eaten with pancakes on Thursdays?|Pea soup|Ärtsoppa;Artsoppa;Pea|Nettle soup|fo m|Pea soup|Thursday
+Which crustaceans are boiled for August parties?|Crayfish|Kräftor;Kraftor;Crawfish|Prawns;Lobster|fo m|Crayfish party|August
+Which golden berry grows in northern bogs?|Cloudberry|Cloudberries;Hjortron|Lingonberry|fo m|Rubus chamaemorus|cloudberry
+Which thick ring of sausage is sliced and fried?|Falukorv||Isterband|fo h|Falukorv|sausage
+Which crunchy rye bread keeps for months?|Crispbread|Knäckebröd;Knackebrod;Crisp bread|Limpa|fo m|Crispbread|rye
+Which green marzipan cake is for birthdays?|Prinsesstårta|Princess cake;Prinsesstarta|Kladdkaka|fo m|Princess cake|marzipan
+Which gooey chocolate cake is a café favourite?|Kladdkaka|Mud cake;Sticky chocolate cake|Prinsesstårta|fo m|Kladdkaka|chocolate
+Which chewy red candy animal is a hit in America?|Fish|Swedish Fish;Red fish;Pastellfiskar|Ahlgrens bilar|fo m|Swedish Fish|Swedish Fish
+Which day is candy day for children?|Saturday|Saturdays;Lördag;Lördagsgodis|Friday|fo m|Lördagsgodis|Saturday
+Which spiced spirit is drunk with songs?|Aquavit|Akvavit;Snaps;Schnapps|Punsch|fo m|Akvavit|(spice|caraway)
+Which vodka comes in a medicine-style bottle?|Absolut|Absolut Vodka|Explorer|fo m|Absolut Vodka|bottle
+Which blue-tubed cod roe spread is put on eggs?|Kalles|Kalles kaviar;Caviar;Kaviar||fo m|Smörgåskaviar|Kalles
+Which Christmas soda outsells Coca-Cola in December?|Julmust|Must|Glögg|fo m|Julmust|(Coca-Cola|Christmas)
+Which spiced hot wine is drunk at Christmas?|Glögg|Glogg;Mulled wine|Julmust|fo m|Mulled wine|glögg
+Which fish topped sandwich cake is a party classic?|Smörgåstårta|Smorgastarta;Sandwich cake|Prinsesstårta|fo h|Sandwich cake|Swed
+Which band won Eurovision with "Waterloo"?|ABBA||Roxette|cu e|ABBA|Waterloo
+Which duo made "It Must Have Been Love"?|Roxette||Ace of Base|cu e|Roxette|It Must Have Been Love
+Which group made "The Sign"?|Ace of Base||Roxette|cu m|Ace of Base|The Sign
+Which band made "The Final Countdown"?|Europe||Hammerfall|cu e|Europe (band)|Final Countdown
+Which DJ made "Wake Me Up"?|Avicii|Tim Bergling|Alesso;Axwell|cu e|Avicii|Wake Me Up
+Who won Eurovision in both 2012 and 2023?|Loreen||Måns Zelmerlöw|cu e|Loreen|2023
+Who won Eurovision in 2015 with "Heroes"?|Måns Zelmerlöw|Mans Zelmerlow;Zelmerlöw;Måns;Zelmerlow;Mans|Loreen|cu m|Måns Zelmerlöw|2015
+Which singer made "Dancing On My Own"?|Robyn||Zara Larsson|cu h|Robyn|Dancing On My Own
+Which producer wrote hits for Britney and Taylor Swift?|Max Martin||Denniz Pop|cu m|Max Martin|Britney
+What is the Swedish Eurovision final nicknamed?|Mello|Melodifestivalen;Melfest;Melodifestival|Allsång|cu m|Melodifestivalen|Eurovision
+Which strong red-haired girl lives in Villa Villekulla?|Pippi|Pippi Longstocking;Pippi Långstrump||cu e|Pippi Longstocking|(Villekulla|strong)
+Who wrote "Pippi Longstocking"?|Astrid Lindgren|Lindgren|Tove Jansson|cu e|Astrid Lindgren|Pippi
+Which man with a propeller did Astrid Lindgren create?|Karlsson|Karlsson-on-the-Roof;Karlsson on the Roof;Karlsson på taket|Emil|cu h|Karlsson-on-the-Roof|propeller
+Which cat and farmer live in Sven Nordqvist's books: Pettson and ...?|Findus||Mulle|cu m|Pettson and Findus|Findus
+Which hacker stars in "The Girl with the Dragon Tattoo"?|Salander|Lisbeth Salander;Lisbeth|Blomkvist|cu m|Lisbeth Salander|hacker
+Who wrote "The Girl with the Dragon Tattoo"?|Stieg Larsson|Larsson|Henning Mankell|cu m|Stieg Larsson|Dragon Tattoo
+Which Ystad detective did Henning Mankell create?|Wallander|Kurt Wallander|Beck|cu m|Kurt Wallander|Mankell
+Which director made "The Seventh Seal"?|Bergman|Ingmar Bergman|Ingrid Bergman|cu m|Ingmar Bergman|Seventh Seal
+Which actor starred in "Casablanca"?|Ingrid Bergman|Bergman|Greta Garbo|cu m|Ingrid Bergman|Casablanca
+Which silent film star said "I want to be alone"?|Greta Garbo|Garbo|Ingrid Bergman|cu m|Greta Garbo|alone
+Who wrote "Miss Julie"?|Strindberg|August Strindberg|Lagerlöf|cu m|August Strindberg|Miss Julie
+Which novelist sent Nils off on a goose?|Lagerlöf|Selma Lagerlöf;Lagerlof;Selma Lagerlof|Lindgren|cu m|Selma Lagerlöf|Nils
+Which blocky building game did Notch create?|Minecraft|||cu e|Minecraft|(Notch|Persson)
+Which painter showed cosy family life at Sundborn?|Carl Larsson|Larsson|Zorn|cu h|Carl Larsson|Sundborn
+Which inventor of dynamite founded famous prizes?|Nobel|Alfred Nobel|Celsius|pe e|Alfred Nobel|dynamite
+Who founded IKEA?|Ingvar Kamprad|Kamprad|Persson|pe e|Ingvar Kamprad|IKEA
+Which scientist gave us a temperature scale?|Celsius|Anders Celsius|Ångström|pe e|Anders Celsius|temperature
+Which botanist named plants and animals in Latin?|Linnaeus|Carl Linnaeus;Carl von Linné;Linné;Linne;Carl von Linne|Celsius|pe m|Carl Linnaeus|(botanist|nomenclature)
+Which teenager began a school strike for climate?|Thunberg|Greta Thunberg;Greta||pe e|Greta Thunberg|strike
+Which UN chief died in a 1961 plane crash?|Hammarskjöld|Dag Hammarskjöld;Hammarskjold;Dag Hammarskjold;Hammarskjoeld|Palme|pe m|Dag Hammarskjöld|1961
+Which diplomat saved thousands of Jews in Budapest?|Wallenberg|Raoul Wallenberg|Bernadotte|pe m|Raoul Wallenberg|Budapest
+Who became king in 1973?|Carl XVI Gustaf|Carl Gustaf;Carl Gustav;Karl Gustav;Carl XVI Gustav|Gustaf VI Adolf|pe m|Carl XVI Gustaf|1973
+What two colours are on the flag: blue and ...?|Yellow|Gold;Gul|White|ev e|Flag of Sweden|(yellow|gold)
+What currency is used?|Krona|Kronor;Swedish krona;Crown;Kroner;SEK|Euro|ev e|Swedish krona|currency
+Which festival dances round a pole in June?|Midsummer|Midsommar;Midsummer's Eve|Valborg|ev e|Midsummer|(pole|Sweden)
+Which white-gowned girl wears candles on 13 December?|Lucia|Saint Lucia;St Lucia;Saint Lucy;Sankta Lucia||ev e|Saint Lucy's Day|13 December
+What word means "not too much, not too little"?|Lagom||Mysig;Hygge|ev e|Lagom|(just|right amount)
+Which day is the national day?|6 June|June 6;6;6th June;June 6th|Midsummer|ev m|National Day of Sweden|6 June
+Which Disney duck is watched on Christmas Eve at three?|Donald Duck|Kalle Anka;Donald Duck and Friends;Disney||ev m|From All of Us to All of You|(Donald Duck|Kalle Anka)
+Which straw animal burns in Gävle most Christmases?|Goat|Yule goat;Julbock;Gävle goat;Gävlebocken;The goat|Horse|ev m|Gävle goat|goat
+What is the alcohol shop run by the state?|Systembolaget|Systemet;Bolaget|ICA|ev m|Systembolaget|(alcohol|state)
+What law lets everyone roam and pick berries?|Allemansrätten|Allemansratten;Right to roam;Right of public access;Allemansrätt;Freedom to roam||ev m|Freedom to roam|(Allemans|allemans)
+Which car brand invented the three-point seat belt?|Volvo||Saab|ev e|Seat belt|Volvo
+Which car maker came from Trollhättan?|Saab|SAAB|Volvo|ev m|Saab Automobile|Trollhättan
+Which payment app replaced cash?|Swish||Klarna|ev m|Swish (payment)|(payment|mobile)
+Which music streaming company began in Stockholm?|Spotify||SoundCloud|ev e|Spotify|Stockholm
+Which clothes chain began in Västerås?|H&M|H & M;Hennes & Mauritz;Hennes och Mauritz;H and M|Lindex|ev h|H&M|Västerås
+Which animal is on road signs tourists steal?|Moose|Elk;Älg;Alg|Reindeer|ev m|Moose|Swed

@@ -49,10 +49,10 @@ async function loadPages(code: string, titles: string[]): Promise<Pages> {
   const missing = [...new Set(titles)].filter((t) => !cache[t]);
   for (let i = 0; i < missing.length; i += 25) {
     const batch = missing.slice(i, i + 25);
-    let more: Record<string, string> = {};
-    do {
-      const query = new URLSearchParams({ action: "query", prop: "revisions", rvprop: "content", rvslots: "main", redirects: "1", format: "json", formatversion: "2", maxlag: "5", titles: batch.join("|"), ...more });
-      const response = await fetch(`https://en.wikipedia.org/w/api.php?${query}`, { headers: { "user-agent": "quiz-fact-check/1.0" } });
+    let more: Record<string, string> | null = {};
+    while (more) {
+      const query: URLSearchParams = new URLSearchParams({ action: "query", prop: "revisions", rvprop: "content", rvslots: "main", redirects: "1", format: "json", formatversion: "2", maxlag: "5", titles: batch.join("|"), ...more });
+      const response: Response = await fetch(`https://en.wikipedia.org/w/api.php?${query}`, { headers: { "user-agent": "quiz-fact-check/1.0" } });
       if (response.status === 429 || response.status >= 500) {
         await new Promise((r) => setTimeout(r, 1000 * Math.min(60, Number(response.headers.get("retry-after")) || 10)));
         continue;
@@ -66,9 +66,9 @@ async function loadPages(code: string, titles: string[]): Promise<Pages> {
         const content = data.query.pages.find((p: any) => p.title === title)?.revisions?.[0]?.slots?.main?.content;
         if (content) cache[asked] = own[asked] = { title, text: clean(content) };
       }
-      more = data.continue ?? {};
+      more = data.continue ?? null;
       await new Promise((r) => setTimeout(r, 1500));
-    } while (Object.keys(more).length || batch.some((t) => !cache[t] && !more.done && Object.keys(more).length));
+    }
   }
   if (!missing.length) return cache;
   mkdirSync(".cache", { recursive: true });
