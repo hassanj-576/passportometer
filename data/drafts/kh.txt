@@ -1,0 +1,42 @@
+Which giant temple is on the flag?|Angkor Wat|Angkor|Borobudur;Bayon|hi e|Flag of Cambodia|Angkor Wat
+Which people built the great medieval empire?|Khmer|Khmers;The Khmer|Cham;Thai|hi e|Khmer Empire|Khmer
+Which brutal regime ruled from 1975 to 1979?|Khmer Rouge|The Khmer Rouge|Viet Cong|hi e|Khmer Rouge|1975
+Which king began building the giant temple?|Suryavarman II|Suryavarman|Jayavarman VII|hi m|Suryavarman II|Angkor Wat
+Which king built the Bayon and Angkor Thom?|Jayavarman VII|Jayavarman|Suryavarman|hi h|Jayavarman VII|Bayon
+From which country did it win independence in 1953?|France||Britain;Japan|hi m|Cambodia|1953
+Which film-making king led independence?|Sihanouk|Norodom Sihanouk|Sihamoni|hi m|Norodom Sihanouk|(film|independence)
+What is the capital?|Phnom Penh|Phnom Phen|Siem Reap|pl e|Phnom Penh|capital
+Which town is the base for the temples?|Siem Reap|Siemreap|Battambang|pl e|Siem Reap|Angkor
+Which great lake changes size with the seasons?|Tonlé Sap|Tonle Sap;Tonlesap|Mekong|pl e|Tonlé Sap|lake
+Which jungle temple has trees growing through it?|Ta Prohm|Taprohm|Bayon|pl m|Ta Prohm|(tree|jungle)
+Which temple has over 200 giant smiling faces?|Bayon|The Bayon|Ta Prohm|pl m|Bayon|face
+Which pink sandstone temple is called the citadel of women?|Banteay Srei|Banteay Srey|Bayon|pl h|Banteay Srei|([Cc]itadel|women)
+Which city has the bamboo train?|Battambang||Kampot|pl m|Battambang|bamboo
+Which island is loved for white beaches off Sihanoukville?|Koh Rong|Koh Rong Samloem|Phu Quoc|pl m|Koh Rong|beach
+Which mountain range holds elephants in the southwest?|Cardamom|Cardamom Mountains;Cardamoms|Dangrek|pl h|Cardamom Mountains|elephant
+Which old French hill station is near Kampot?|Bokor|Bokor Hill Station;Bokor Hill|Kep|pl h|Bokor Hill Station|French
+Which highest mountain is in the southwest?|Phnom Aural|Aural;Aoral||pl h|Phnom Aural|highest
+Which creamy fish curry is steamed in banana leaf?|Amok|Fish amok;Amok trey|Lok lak|fo e|Fish amok|(steam|banana)
+Which stir-fried beef dish has lime and pepper dip?|Lok lak|Beef lok lak;Loc lac|Amok|fo m|Bò lúc lắc|(beef|lime)
+Which peppercorn from the south is world famous?|Kampot|Kampot pepper|Sichuan|fo e|Kampot pepper|pepper
+Which smelly fermented fish paste is the key flavour?|Prahok||Fish sauce|fo m|Prahok|(ferment|paste)
+Which thin rice noodles are eaten at breakfast?|Num banh chok|Nom banh chok;Nom ban chok;Khmer noodles|Pho|fo h|Num banhchok|(noodle|breakfast)
+Which eight-legged snack is fried in Skuon?|Tarantula|Tarantulas;Spider;Spiders|Cricket|fo e|Fried spider|(Skuon|tarantula)
+Which lager shares its name with the temples?|Angkor|Angkor Beer|Chang;Tiger|fo m|Angkor Beer|Angkor
+Which rice steamed inside a tube of bamboo?|Kralan|Krolan|Lemang|fo h|Kralan|bamboo
+What currency is used?|Riel|Riels;Cambodian riel|Baht;Dong|ev e|Cambodian riel|currency
+Which foreign money is used everywhere too?|US dollar|Dollar;USD;Dollars|Baht|ev e|Cambodian riel|dollar
+Which checked scarf does everyone own?|Krama|Kroma|Sarong|ev m|Krama|scarf
+What is the main religion?|Buddhism|Buddhist;Theravada Buddhism|Hinduism|ev e|Religion in Cambodia|Buddhis
+Which motorbike carriage takes you around town?|Tuk-tuk|Tuk tuk;Remork;Remorque|Jeepney|ev e|Auto rickshaw|Cambodia
+Which month is the big New Year in?|April||January;February|ev m|Cambodian New Year|April
+Which water festival has long boat races?|Bon Om Touk|Om Touk;Water Festival;Bon Om Tuk|Pchum Ben|cu m|Bon Om Touk|(boat|water)
+Which 15-day festival feeds the ancestors?|Pchum Ben||Bon Om Touk|cu m|Pchum Ben|(ancestor|dead|15)
+Which graceful dance has curled-back fingers?|Apsara|Apsara dance;Royal ballet|Lakhon|cu m|Apsara Dance|(finger|dance|hand)
+Which 1984 film told journalist Dith Pran's story?|Killing Fields|The Killing Fields;The Killing Field|Apocalypse Now|cu e|The Killing Fields (film)|Dith Pran
+Which singer was the golden voice of the 1960s?|Sinn Sisamouth|Sisamouth;Sin Sisamouth|Ros Serey Sothea|cu h|Sinn Sisamouth|(golden|King of Khmer)
+Which "Tomb Raider" star adopted a son here?|Angelina Jolie|Jolie||cu e|Angelina Jolie|Cambodia
+Which kickboxing style is on UNESCO's list?|Kun Khmer|Bokator;Kun Lbokator;Pradal Serey;Lbokator|Muay Thai|sp e|Bokator|UNESCO
+Which taekwondo fighter won Asian Games gold in 2014?|Sorn Seavmey|Seavmey|Sorn Davin|sp h|Sorn Seavmey|2014
+Which year did Cambodia first host the SEA Games?|2023||2019;2021|sp m|2023 SEA Games|Cambodia
+What are the footballers called?|Angkor Warriors|Warriors;The Angkor Warriors|Elephants|sp h|Cambodia national football team|Angkor Warriors

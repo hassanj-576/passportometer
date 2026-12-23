@@ -1,0 +1,628 @@
+[
+  {
+    "id": "bt-001",
+    "text": "What does Bhutan measure instead of just money?",
+    "answer": "Happiness",
+    "accept": [
+      "Gross National Happiness",
+      "GNH"
+    ],
+    "reject": [
+      "Wealth"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gross_National_Happiness",
+    "checked": true
+  },
+  {
+    "id": "bt-002",
+    "text": "Which family has ruled since 1907?",
+    "answer": "Wangchuck",
+    "accept": [
+      "The Wangchucks",
+      "Wangchuk"
+    ],
+    "reject": [
+      "Namgyal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wangchuck_dynasty",
+    "checked": true
+  },
+  {
+    "id": "bt-003",
+    "text": "Who was the first king?",
+    "answer": "Ugyen Wangchuck",
+    "accept": [
+      "Ugyen"
+    ],
+    "reject": [
+      "Jigme"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ugyen_Wangchuck",
+    "checked": true
+  },
+  {
+    "id": "bt-004",
+    "text": "Which Tibetan lama united Bhutan in the 1600s?",
+    "answer": "Ngawang Namgyal",
+    "accept": [
+      "Zhabdrung",
+      "Namgyal",
+      "Shabdrung"
+    ],
+    "reject": [
+      "Guru Rinpoche"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ngawang_Namgyal",
+    "checked": true
+  },
+  {
+    "id": "bt-005",
+    "text": "In which year did TV and internet arrive?",
+    "answer": "1999",
+    "accept": [],
+    "reject": [
+      "1989",
+      "2008"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-006",
+    "text": "In which year was the first general election held?",
+    "answer": "2008",
+    "accept": [],
+    "reject": [
+      "1999",
+      "2013"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-007",
+    "text": "Which saint flew here on a tigress?",
+    "answer": "Guru Rinpoche",
+    "accept": [
+      "Padmasambhava"
+    ],
+    "reject": [
+      "Buddha"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paro_Taktsang",
+    "checked": true
+  },
+  {
+    "id": "bt-008",
+    "text": "What is the capital?",
+    "answer": "Thimphu",
+    "accept": [
+      "Thimpu"
+    ],
+    "reject": [
+      "Paro",
+      "Punakha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thimphu",
+    "checked": true
+  },
+  {
+    "id": "bt-009",
+    "text": "Which cliff monastery is called the Tiger's Nest?",
+    "answer": "Paro Taktsang",
+    "accept": [
+      "Taktsang",
+      "Taktshang"
+    ],
+    "reject": [
+      "Punakha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paro_Taktsang",
+    "checked": true
+  },
+  {
+    "id": "bt-010",
+    "text": "Which town has the only international airport?",
+    "answer": "Paro",
+    "accept": [],
+    "reject": [
+      "Thimphu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paro%2C_Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-011",
+    "text": "Which old capital has a fortress between two rivers?",
+    "answer": "Punakha",
+    "accept": [],
+    "reject": [
+      "Paro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Punakha_Dzong",
+    "checked": true
+  },
+  {
+    "id": "bt-012",
+    "text": "What are the fortress-monasteries called?",
+    "answer": "Dzong",
+    "accept": [
+      "Dzongs"
+    ],
+    "reject": [
+      "Stupa",
+      "Gompa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dzong_architecture",
+    "checked": true
+  },
+  {
+    "id": "bt-013",
+    "text": "Which pass has 108 stupas?",
+    "answer": "Dochula",
+    "accept": [
+      "Dochu La",
+      "Dochula Pass"
+    ],
+    "reject": [
+      "Chele La"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dochula_Pass",
+    "checked": true
+  },
+  {
+    "id": "bt-014",
+    "text": "Which mountain is the world's highest unclimbed?",
+    "answer": "Gangkhar",
+    "accept": [
+      "Gangkhar Puensum",
+      "Kangkar Pünsum"
+    ],
+    "reject": [
+      "K2"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gangkhar_Puensum",
+    "checked": true
+  },
+  {
+    "id": "bt-015",
+    "text": "Which valley do black-necked cranes visit in winter?",
+    "answer": "Phobjikha",
+    "accept": [
+      "Phobjikha Valley",
+      "Gangteng",
+      "Gangtey"
+    ],
+    "reject": [
+      "Haa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phobjikha_Valley",
+    "checked": true
+  },
+  {
+    "id": "bt-016",
+    "text": "Which two giant countries are the neighbours: India and ...?",
+    "answer": "China",
+    "accept": [
+      "Tibet"
+    ],
+    "reject": [
+      "Nepal",
+      "Bangladesh"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-017",
+    "text": "Which central valley region has the oldest temples?",
+    "answer": "Bumthang",
+    "accept": [],
+    "reject": [
+      "Paro"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bumthang_District",
+    "checked": true
+  },
+  {
+    "id": "bt-018",
+    "text": "What is missing from the capital's crossroads?",
+    "answer": "Traffic lights",
+    "accept": [
+      "Traffic light",
+      "Lights"
+    ],
+    "reject": [
+      "Police"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thimphu",
+    "checked": true
+  },
+  {
+    "id": "bt-019",
+    "text": "Which chilli and cheese dish is the national dish?",
+    "answer": "Ema datshi",
+    "accept": [
+      "Ema datse",
+      "Ema dashi"
+    ],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ema_datshi",
+    "checked": true
+  },
+  {
+    "id": "bt-020",
+    "text": "Which colour of rice is the local favourite?",
+    "answer": "Red",
+    "accept": [
+      "Red rice"
+    ],
+    "reject": [
+      "Black",
+      "White"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bt-021",
+    "text": "Which salty tea has butter in it?",
+    "answer": "Suja",
+    "accept": [
+      "Butter tea"
+    ],
+    "reject": [
+      "Masala chai"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Butter_tea",
+    "checked": true
+  },
+  {
+    "id": "bt-022",
+    "text": "Which spirit is made from rice or maize?",
+    "answer": "Ara",
+    "accept": [
+      "Arra"
+    ],
+    "reject": [
+      "Raksi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ara_(drink)",
+    "checked": true
+  },
+  {
+    "id": "bt-023",
+    "text": "Which stuffed dumplings are eaten here too?",
+    "answer": "Momo",
+    "accept": [
+      "Momos"
+    ],
+    "reject": [
+      "Samosa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Momo_(food)",
+    "checked": true
+  },
+  {
+    "id": "bt-024",
+    "text": "Which dried pork or beef dish is cooked with chillies?",
+    "answer": "Phaksha paa",
+    "accept": [
+      "Shakam paa",
+      "Phaksha pa",
+      "Shakam"
+    ],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bt-025",
+    "text": "Which rock-hard dried yak cheese is chewed?",
+    "answer": "Chugo",
+    "accept": [
+      "Chhurpi",
+      "Chhugo",
+      "Chugo cheese"
+    ],
+    "reject": [
+      "Paneer"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chhurpi",
+    "checked": true
+  },
+  {
+    "id": "bt-026",
+    "text": "Which mythical animal is on the flag?",
+    "answer": "Dragon",
+    "accept": [
+      "Thunder dragon",
+      "Druk",
+      "White dragon"
+    ],
+    "reject": [
+      "Tiger",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-027",
+    "text": "Druk Yul means land of the ... what?",
+    "answer": "Thunder Dragon",
+    "accept": [
+      "Dragon",
+      "Dragons",
+      "Thunder Dragons"
+    ],
+    "reject": [
+      "Tiger",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-028",
+    "text": "What currency is used?",
+    "answer": "Ngultrum",
+    "accept": [
+      "Ngultrums",
+      "Nu",
+      "BTN"
+    ],
+    "reject": [
+      "Rupee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhutanese_ngultrum",
+    "checked": true
+  },
+  {
+    "id": "bt-029",
+    "text": "What is the national language?",
+    "answer": "Dzongkha",
+    "accept": [],
+    "reject": [
+      "Nepali",
+      "Tibetan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dzongkha",
+    "checked": true
+  },
+  {
+    "id": "bt-030",
+    "text": "What knee-length robe do men wear?",
+    "answer": "Gho",
+    "accept": [
+      "Go"
+    ],
+    "reject": [
+      "Kira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gho",
+    "checked": true
+  },
+  {
+    "id": "bt-031",
+    "text": "What ankle-length dress do women wear?",
+    "answer": "Kira",
+    "accept": [],
+    "reject": [
+      "Gho"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kira_(Bhutan)",
+    "checked": true
+  },
+  {
+    "id": "bt-032",
+    "text": "Which goat-cow animal is the national animal?",
+    "answer": "Takin",
+    "accept": [],
+    "reject": [
+      "Yak",
+      "Snow leopard"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Takin",
+    "checked": true
+  },
+  {
+    "id": "bt-033",
+    "text": "Which blue flower is the national flower?",
+    "answer": "Blue poppy",
+    "accept": [
+      "Poppy",
+      "Meconopsis"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Meconopsis_gakyidiana",
+    "checked": true
+  },
+  {
+    "id": "bt-034",
+    "text": "What plastic item was banned here in 1999?",
+    "answer": "Bags",
+    "accept": [
+      "Plastic bags",
+      "Bag",
+      "Plastic bag"
+    ],
+    "reject": [
+      "Bottles",
+      "Straws"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Plastic_bag_ban",
+    "checked": true
+  },
+  {
+    "id": "bt-035",
+    "text": "Which masked dance festivals are held at fortresses?",
+    "answer": "Tshechu",
+    "accept": [
+      "Tshechus",
+      "Tsechu"
+    ],
+    "reject": [
+      "Losar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tshechu",
+    "checked": true
+  },
+  {
+    "id": "bt-036",
+    "text": "Which boy-monk film was nominated for an Oscar: \"Lunana: A ... in the Classroom\"?",
+    "answer": "Yak",
+    "accept": [],
+    "reject": [
+      "Dragon"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lunana%3A_A_Yak_in_the_Classroom",
+    "checked": true
+  },
+  {
+    "id": "bt-037",
+    "text": "Which lama made the football film \"The Cup\"?",
+    "answer": "Khyentse Norbu",
+    "accept": [
+      "Norbu",
+      "Dzongsar Khyentse"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khyentse_Norbu",
+    "checked": true
+  },
+  {
+    "id": "bt-038",
+    "text": "Which new year is celebrated in February or March?",
+    "answer": "Losar",
+    "accept": [],
+    "reject": [
+      "Tshechu"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Losar",
+    "checked": true
+  },
+  {
+    "id": "bt-039",
+    "text": "Which sport is the national sport?",
+    "answer": "Archery",
+    "accept": [],
+    "reject": [
+      "Football",
+      "Darts"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Archery_in_Bhutan",
+    "checked": true
+  },
+  {
+    "id": "bt-040",
+    "text": "Which big-dart throwing game is played outdoors?",
+    "answer": "Khuru",
+    "accept": [],
+    "reject": [
+      "Archery"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khuru_(sport)",
+    "checked": true
+  },
+  {
+    "id": "bt-041",
+    "text": "Which team lost to Bhutan on World Cup final day 2002?",
+    "answer": "Montserrat",
+    "accept": [],
+    "reject": [
+      "Nepal",
+      "Brunei"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Other_Final",
+    "checked": true
+  }
+]

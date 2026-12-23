@@ -1,0 +1,34 @@
+Which country invaded Grenada in 1983?|USA|United States;America;US;The United States|Cuba;Britain|hi e|United States invasion of Grenada|1983
+Which young revolutionary leader was killed that year?|Maurice Bishop|Bishop|Gairy|hi m|Maurice Bishop|1983
+Which planter led the 1795 revolt against the British?|Fédon|Fedon;Julien Fédon;Julien Fedon|Bishop|hi h|Julien Fédon|1795
+In which year did the country become independent?|1974||1979;1966|hi m|Grenada|1974
+Who was the first prime minister?|Eric Gairy|Gairy|Bishop|hi h|Eric Gairy|first
+What is the capital?|St. George's|St Georges;Saint George's;St George's|Gouyave|pl e|St. George's, Grenada|capital
+Which world-first attraction did a sculptor sink offshore?|Underwater park|Underwater Sculpture Park;Sculpture park;Sculptures;Underwater sculptures;Statues|Shipwreck|pl m|Molinere Underwater Sculpture Park|[Ss]culptur
+Which crater lake sits in the rainforest?|Grand Etang|Grand Étang;Grand Etang Lake|Antoine|pl m|Grand Etang Lake|(crater|lake|Lake)
+Which sister island is known for boat building?|Carriacou||Petite Martinique;Bequia|pl m|Carriacou|(boat|island)
+Which highest mountain is an old volcano?|Saint Catherine|Mount Saint Catherine;Mount St Catherine;St Catherine;St. Catherine||pl h|Mount Saint Catherine (Grenada)|highest
+Which underwater volcano rumbles to the north?|Kick 'em Jenny|Kick em Jenny;Kick-'em-Jenny|Soufrière|pl m|Kick 'em Jenny|(submarine|volcano)
+Which western town holds Fish Friday?|Gouyave||Grenville|pl h|Gouyave|([Ff]ish)
+Which second town is on the east coast?|Grenville|La Baye|Sauteurs|pl h|Grenville, Grenada|(second|east)
+What is the island's nickname?|Spice Island|Isle of Spice;The Spice Island;Spice Isle;The Spice Isle||pl e|Grenada|(Spice|spice)
+Which spice is on the flag?|Nutmeg||Cinnamon;Clove|fo e|Flag of Grenada|nutmeg
+Which one-pot dish of breadfruit and coconut is the national dish?|Oil down|Oildown;Oil-down|Pelau|fo e|Oil down|(breadfruit|national)
+Which red lacy spice grows around the nutmeg?|Mace||Saffron|fo m|Nutmeg|mace
+Which leafy greens go into oil down?|Callaloo||Kale|fo m|Grenadian cuisine|[Cc]allaloo
+What sweet treat does a small farm-owned company make from trees?|Chocolate|Cocoa;Grenada Chocolate|Honey|fo m|Grenada|chocolate
+What currency is used?|EC dollar|Dollar;Eastern Caribbean dollar;XCD;East Caribbean dollar|Pound|ev e|Eastern Caribbean dollar|Grenada
+How many stars are on the flag?|7|Seven|6;5|ev e|Flag of Grenada|(seven|six)
+Which rare bird is the national bird?|Grenada dove|Dove|Parrot|ev m|Grenada dove|national bird
+What are the islanders called?|Grenadians|Grenadian|Granadans|ev e|Grenada|Grenadian
+Which medical school teaches many Americans here?|St. George's|St George's University;SGU;St. George's University;St Georges||ev h|St. George's University|(medic|Grenada)
+Which monkey hangs around the rainforest lake?|Mona|Mona monkey|Baboon|ev h|Mona monkey|Grenada
+Which August street carnival has oil-covered devils?|Spicemas|Spice Mas;Carnival;Grenada Carnival||cu m|Culture of Grenada|([Cc]arnival|[Ss]pice)
+Which calypso king was born in Grenada?|Mighty Sparrow|Slinger Francisco;Sparrow|Lord Kitchener|cu m|Mighty Sparrow|Grenad
+Which drum dance is kept alive on Carriacou?|Big Drum|Big drum;Nation dance|Bele|cu h|Carriacou|[Bb]ig [Dd]rum
+Which American poet's mother came from Carriacou?|Audre Lorde|Lorde||cu h|Audre Lorde|Carriacou
+Which runner won 400m gold in 2012?|Kirani James|James|LaShawn Merritt|sp e|Kirani James|2012
+Which javelin thrower won world gold in 2019 and 2022?|Anderson Peters|Peters||sp e|Anderson Peters|2019
+Which decathlete won bronze in Paris?|Lindon Victor|Victor|Kurt Felix|sp m|Lindon Victor|(bronze|2024)
+Which Formula One champion's family roots are here?|Lewis Hamilton|Hamilton||sp m|Lewis Hamilton|Grenad
+Which left-handed opener played Tests for the West Indies?|Devon Smith|Smith||sp h|Devon Smith|Grenad

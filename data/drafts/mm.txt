@@ -1,0 +1,42 @@
+What was the country called before 1989?|Burma||Siam;Ceylon|hi e|Myanmar|Burma
+Which Nobel winner spent years under house arrest?|Suu Kyi|Aung San Suu Kyi;Daw Suu|Ne Win|hi e|Aung San Suu Kyi|house arrest
+Which general, the independence hero, was shot in 1947?|Aung San|General Aung San|Ne Win;U Nu|hi m|Aung San|1947
+In which year did it become independent?|1948||1947;1962|hi m|Myanmar|1948
+Which general took power in 1962?|Ne Win|General Ne Win|Than Shwe|hi m|Ne Win|1962
+Which UN Secretary-General came from here?|U Thant|Thant|Kofi Annan|hi h|U Thant|Secretary.General
+Which last king was exiled to India in 1885?|Thibaw|King Thibaw;Thibaw Min|Mindon|hi h|Thibaw Min|1885
+What is the capital since 2006?|Naypyidaw|Naypyitaw;Nay Pyi Taw|Yangon;Mandalay|pl e|Naypyidaw|capital
+Which largest city was the old capital?|Yangon|Rangoon|Mandalay|pl e|Yangon|largest
+Which golden pagoda towers over the largest city?|Shwedagon|Shwedagon Pagoda|Sule|pl e|Shwedagon Pagoda|(gold|gilded)
+Which plain holds over 2,000 old temples?|Bagan|Pagan|Inle|pl e|Bagan|(temple|pagoda)
+Which lake has leg-rowing fishermen?|Inle|Inle Lake|Indawgyi|pl e|Inle Lake|(leg|row)
+Which city was the last royal capital?|Mandalay||Bago|pl m|Mandalay|royal
+Which golden boulder balances on a cliff edge?|Golden Rock|Kyaiktiyo;Kyaiktiyo Pagoda||pl m|Kyaiktiyo Pagoda|(boulder|rock)
+Which great river runs north to south?|Irrawaddy|Ayeyarwady|Mekong;Salween|pl m|Irrawaddy River|(largest|river)
+Which long teak bridge is near Mandalay?|U Bein|U Bein Bridge|Ava|pl m|U Bein Bridge|(teak|wood)
+Which highest mountain is in the far north?|Hkakabo Razi|Hkakabo|Popa|pl h|Hkakabo Razi|highest
+Which monastery sits on top of a volcanic plug?|Popa|Mount Popa;Popa Taungkalat;Taung Kalat|Bagan|pl h|Mount Popa|(monaster|volcan)
+Which southern archipelago has sea nomads?|Mergui|Myeik;Mergui Archipelago|Andaman|pl h|Mergui Archipelago|(Moken|nomad)
+Which beach resort is on the Bay of Bengal?|Ngapali||Phuket|pl h|Ngapali Beach|beach
+Which fish noodle soup is the national dish?|Mohinga|Mohinka|Laksa;Pho|fo e|Mohinga|(fish|national)
+Which leaf is pickled and eaten as a salad?|Tea|Tea leaf;Tea leaves;Lahpet;Laphet|Betel|fo e|Lahpet|tea
+Which coconut chicken noodle dish is like khao soi?|Ohn no khao swe|Ohn no khauk swe;Khow suey;Khao suey|Mohinga|fo h|Ohn no khao swè|(coconut|noodle)
+Which tofu here is made from chickpeas?|Burmese tofu|Shan tofu;Shan;Burmese|Silken|fo m|Burmese tofu|(chickpea|Shan)
+Which noodles are named after an eastern state?|Shan|Shan noodles;Shan khauk swe|Rakhine|fo m|Burmese cuisine|Shan
+Which strong fermented shrimp or fish paste is used?|Ngapi|Ngapi yay|Prahok|fo h|Ngapi|(paste|ferment)
+Which nut wrapped in a leaf is chewed?|Betel|Betel nut;Areca nut;Kun-ya;Areca|Cashew|ev m|Betel nut chewing|(Myanmar|Burm)
+Which hot drink is served in street shops all day?|Tea|Milk tea;Laphet yay|Coffee|fo e|Burmese milk tea|tea
+What yellow-white paste do people wear on their cheeks?|Thanaka|Thanakha|Turmeric|ev e|Thanaka|(paste|bark)
+What long cloth do both men and women wear?|Longyi|Longgyi;Sarong|Kimono|ev e|Longyi|cloth
+What currency is used?|Kyat|Kyats|Baht;Rupee|ev e|Myanmar kyat|currency
+How many big white stars are on the flag?|1|One|3;5|ev m|Flag of Myanmar|star
+Which red gems come from Mogok?|Rubies|Ruby|Emerald;Sapphire|ev m|Mogok|rub
+Which big New Year party throws water in April?|Thingyan|Water Festival;Songkran|Tazaungdaing|cu e|Thingyan|(water|April)
+Which boat-shaped string instrument is the national one?|Harp|Saung;Saung gauk;Burmese harp;Arched harp|Sitar|cu h|Saung|harp
+Which author wrote "Burmese Days"?|George Orwell|Orwell|Kipling|cu m|Burmese Days|Orwell
+Which poet wrote a poem called "Mandalay"?|Kipling|Rudyard Kipling|Orwell|cu m|Mandalay (poem)|Kipling
+Which 2011 film showed Suu Kyi, played by Michelle Yeoh?|The Lady||The Queen|cu h|The Lady (2011 film)|Yeoh
+Which bare-knuckle boxing allows headbutts?|Lethwei|Burmese boxing|Muay Thai|sp e|Lethwei|headbutt
+Which circle game keeps a cane ball in the air?|Chinlone|Chin lone|Sepak takraw|sp e|Chinlone|(ball|circle)
+Which MMA star is the "Burmese Python"?|Aung La Nsang|Aung La N Sang;Nsang||sp m|Aung La Nsang|Python
+What are the footballers called?|White Angels|The White Angels;Asian Lions;The Asian Lions;Chinthe|War Elephants|sp h|Myanmar national football team|(White Angels|Asian Lions|Chinthe)

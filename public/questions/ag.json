@@ -1,0 +1,559 @@
+[
+  {
+    "id": "ag-001",
+    "text": "Which admiral had a dockyard at English Harbour?",
+    "answer": "Nelson",
+    "accept": [
+      "Horatio Nelson",
+      "Admiral Nelson",
+      "Lord Nelson"
+    ],
+    "reject": [
+      "Drake"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nelson's_Dockyard",
+    "checked": true
+  },
+  {
+    "id": "ag-002",
+    "text": "In which year did the country become independent?",
+    "answer": "1981",
+    "accept": [],
+    "reject": [
+      "1966",
+      "1967"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-003",
+    "text": "Which enslaved leader planned a 1736 revolt?",
+    "answer": "Prince Klaas",
+    "accept": [
+      "Klaas",
+      "King Court",
+      "Court",
+      "Tackey"
+    ],
+    "reject": [
+      "Bussa"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Prince_Klaas",
+    "checked": true
+  },
+  {
+    "id": "ag-004",
+    "text": "Who was the first prime minister?",
+    "answer": "Vere Bird",
+    "accept": [
+      "V. C. Bird",
+      "VC Bird",
+      "Bird"
+    ],
+    "reject": [
+      "Lester Bird"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vere_Bird",
+    "checked": true
+  },
+  {
+    "id": "ag-005",
+    "text": "Which crop covered the island in windmills?",
+    "answer": "Sugar",
+    "accept": [
+      "Sugarcane",
+      "Sugar cane"
+    ],
+    "reject": [
+      "Cotton"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Betty's_Hope",
+    "checked": true
+  },
+  {
+    "id": "ag-006",
+    "text": "What is the capital?",
+    "answer": "St. John's",
+    "accept": [
+      "Saint John's",
+      "St Johns",
+      "St John's"
+    ],
+    "reject": [
+      "Codrington"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/St._John's%2C_Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-007",
+    "text": "How many beaches does Antigua boast?",
+    "answer": "365",
+    "accept": [
+      "One for every day of the year"
+    ],
+    "reject": [
+      "100",
+      "200"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua",
+    "checked": true
+  },
+  {
+    "id": "ag-008",
+    "text": "Which is the smaller sister island?",
+    "answer": "Barbuda",
+    "accept": [],
+    "reject": [
+      "Redonda",
+      "Nevis"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-009",
+    "text": "Which is Barbuda's only town?",
+    "answer": "Codrington",
+    "accept": [],
+    "reject": [
+      "All Saints"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Codrington%2C_Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-010",
+    "text": "Which uninhabited rocky island belongs to the country?",
+    "answer": "Redonda",
+    "accept": [],
+    "reject": [
+      "Barbuda"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Redonda",
+    "checked": true
+  },
+  {
+    "id": "ag-011",
+    "text": "Which natural rock arch is on the Atlantic side?",
+    "answer": "Devil's Bridge",
+    "accept": [
+      "Devils Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Devil's_Bridge",
+    "checked": true
+  },
+  {
+    "id": "ag-012",
+    "text": "Which harbour on the west coast has a big marina?",
+    "answer": "Jolly Harbour",
+    "accept": [
+      "Jolly"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jolly_Harbour",
+    "checked": true
+  },
+  {
+    "id": "ag-013",
+    "text": "Which highest hill was renamed Obama for a while?",
+    "answer": "Boggy Peak",
+    "accept": [
+      "Mount Obama",
+      "Boggy"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boggy_Peak",
+    "checked": true
+  },
+  {
+    "id": "ag-014",
+    "text": "Which restored sugar mill estate can you visit?",
+    "answer": "Betty's Hope",
+    "accept": [
+      "Bettys Hope"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Betty's_Hope",
+    "checked": true
+  },
+  {
+    "id": "ag-015",
+    "text": "Which cornmeal and okra dish goes with pepperpot?",
+    "answer": "Fungi",
+    "accept": [
+      "Fungee",
+      "Fungie",
+      "Cou-cou"
+    ],
+    "reject": [
+      "Ugali"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ag-016",
+    "text": "Which thick stew of greens and meat is the national dish?",
+    "answer": "Pepperpot",
+    "accept": [
+      "Pepper pot"
+    ],
+    "reject": [
+      "Goat water"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ag-017",
+    "text": "Which sweet dumpling is steamed in a banana leaf?",
+    "answer": "Ducana",
+    "accept": [],
+    "reject": [
+      "Conkies"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ducana",
+    "checked": true
+  },
+  {
+    "id": "ag-018",
+    "text": "Which salted fish is eaten for Sunday breakfast?",
+    "answer": "Saltfish",
+    "accept": [
+      "Salt fish",
+      "Cod",
+      "Salted cod"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ag-019",
+    "text": "Which super sweet fruit is on the coat of arms?",
+    "answer": "Pineapple",
+    "accept": [
+      "Black pineapple",
+      "Antigua black pineapple",
+      "Antigua Black"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-020",
+    "text": "Which beer is brewed here?",
+    "answer": "Wadadli",
+    "accept": [],
+    "reject": [
+      "Carib",
+      "Kalik"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ag-021",
+    "text": "Which Christmas drink is made from red flowers?",
+    "answer": "Sorrel",
+    "accept": [],
+    "reject": [
+      "Ginger beer"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "ag-022",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "ag-023",
+    "text": "What rises on the flag?",
+    "answer": "Sun",
+    "accept": [
+      "The sun",
+      "A sun"
+    ],
+    "reject": [
+      "Star",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-024",
+    "text": "What is the native name for Antigua?",
+    "answer": "Wadadli",
+    "accept": [
+      "Waladli"
+    ],
+    "reject": [
+      "Hairoun"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antigua",
+    "checked": true
+  },
+  {
+    "id": "ag-025",
+    "text": "Which seabird has a huge colony on Barbuda?",
+    "answer": "Frigatebird",
+    "accept": [
+      "Frigate bird",
+      "Magnificent frigatebird",
+      "Frigate"
+    ],
+    "reject": [
+      "Pelican"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-026",
+    "text": "Which deer is the national animal?",
+    "answer": "Fallow",
+    "accept": [
+      "Fallow deer"
+    ],
+    "reject": [
+      "Red deer"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/European_fallow_deer",
+    "checked": true
+  },
+  {
+    "id": "ag-027",
+    "text": "Which hurricane emptied Barbuda in 2017?",
+    "answer": "Irma",
+    "accept": [
+      "Hurricane Irma"
+    ],
+    "reject": [
+      "Maria",
+      "Katrina"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hurricane_Irma",
+    "checked": true
+  },
+  {
+    "id": "ag-028",
+    "text": "What do locals call themselves?",
+    "answer": "Antiguans",
+    "accept": [
+      "Antiguan",
+      "Barbudan",
+      "Barbudans"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+    "checked": true
+  },
+  {
+    "id": "ag-029",
+    "text": "Which writer wrote \"A Small Place\"?",
+    "answer": "Jamaica Kincaid",
+    "accept": [
+      "Kincaid"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jamaica_Kincaid",
+    "checked": true
+  },
+  {
+    "id": "ag-030",
+    "text": "Which soca band is named after \"burning\" something?",
+    "answer": "Flames",
+    "accept": [
+      "Burning Flames"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burning_Flames",
+    "checked": true
+  },
+  {
+    "id": "ag-031",
+    "text": "Which big summer party runs in late July and August?",
+    "answer": "Carnival",
+    "accept": [
+      "Antigua Carnival",
+      "Antigua's Carnival"
+    ],
+    "reject": [
+      "Crop Over"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antigua_Carnival",
+    "checked": true
+  },
+  {
+    "id": "ag-032",
+    "text": "Which guitarist owns a home and rehab clinic here?",
+    "answer": "Eric Clapton",
+    "accept": [
+      "Clapton"
+    ],
+    "reject": [
+      "Keith Richards"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eric_Clapton",
+    "checked": true
+  },
+  {
+    "id": "ag-033",
+    "text": "Which batsman was called the Master Blaster?",
+    "answer": "Viv Richards",
+    "accept": [
+      "Richards",
+      "Vivian Richards",
+      "Sir Viv Richards"
+    ],
+    "reject": [
+      "Lara"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Viv_Richards",
+    "checked": true
+  },
+  {
+    "id": "ag-034",
+    "text": "Which tall fast bowler took 405 Test wickets?",
+    "answer": "Curtly Ambrose",
+    "accept": [
+      "Ambrose"
+    ],
+    "reject": [
+      "Walsh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Curtly_Ambrose",
+    "checked": true
+  },
+  {
+    "id": "ag-035",
+    "text": "Which batsman captained the West Indies in the 1992 World Cup?",
+    "answer": "Richardson",
+    "accept": [
+      "Richie Richardson"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Richie_Richardson",
+    "checked": true
+  },
+  {
+    "id": "ag-036",
+    "text": "Which yacht event is held in April and May?",
+    "answer": "Sailing Week",
+    "accept": [
+      "Antigua Sailing Week"
+    ],
+    "reject": [
+      "Regatta"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antigua_Sailing_Week",
+    "checked": true
+  },
+  {
+    "id": "ag-037",
+    "text": "Which T20 cricket team was the Antigua side from 2013?",
+    "answer": "Hawksbills",
+    "accept": [
+      "Antigua Hawksbills"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Antigua_Hawksbills",
+    "checked": true
+  }
+]

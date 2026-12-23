@@ -1,0 +1,655 @@
+[
+  {
+    "id": "mm-001",
+    "text": "What was the country called before 1989?",
+    "answer": "Burma",
+    "accept": [],
+    "reject": [
+      "Siam",
+      "Ceylon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "checked": true
+  },
+  {
+    "id": "mm-002",
+    "text": "Which Nobel winner spent years under house arrest?",
+    "answer": "Suu Kyi",
+    "accept": [
+      "Aung San Suu Kyi",
+      "Daw Suu"
+    ],
+    "reject": [
+      "Ne Win"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+    "checked": true
+  },
+  {
+    "id": "mm-003",
+    "text": "Which general, the independence hero, was shot in 1947?",
+    "answer": "Aung San",
+    "accept": [
+      "General Aung San"
+    ],
+    "reject": [
+      "Ne Win",
+      "U Nu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aung_San",
+    "checked": true
+  },
+  {
+    "id": "mm-004",
+    "text": "In which year did it become independent?",
+    "answer": "1948",
+    "accept": [],
+    "reject": [
+      "1947",
+      "1962"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "checked": true
+  },
+  {
+    "id": "mm-005",
+    "text": "Which general took power in 1962?",
+    "answer": "Ne Win",
+    "accept": [
+      "General Ne Win"
+    ],
+    "reject": [
+      "Than Shwe"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ne_Win",
+    "checked": true
+  },
+  {
+    "id": "mm-006",
+    "text": "Which UN Secretary-General came from here?",
+    "answer": "U Thant",
+    "accept": [
+      "Thant"
+    ],
+    "reject": [
+      "Kofi Annan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/U_Thant",
+    "checked": true
+  },
+  {
+    "id": "mm-007",
+    "text": "Which last king was exiled to India in 1885?",
+    "answer": "Thibaw",
+    "accept": [
+      "King Thibaw",
+      "Thibaw Min"
+    ],
+    "reject": [
+      "Mindon"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thibaw_Min",
+    "checked": true
+  },
+  {
+    "id": "mm-008",
+    "text": "What is the capital since 2006?",
+    "answer": "Naypyidaw",
+    "accept": [
+      "Naypyitaw",
+      "Nay Pyi Taw"
+    ],
+    "reject": [
+      "Yangon",
+      "Mandalay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naypyidaw",
+    "checked": true
+  },
+  {
+    "id": "mm-009",
+    "text": "Which largest city was the old capital?",
+    "answer": "Yangon",
+    "accept": [
+      "Rangoon"
+    ],
+    "reject": [
+      "Mandalay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yangon",
+    "checked": true
+  },
+  {
+    "id": "mm-010",
+    "text": "Which golden pagoda towers over the largest city?",
+    "answer": "Shwedagon",
+    "accept": [
+      "Shwedagon Pagoda"
+    ],
+    "reject": [
+      "Sule"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+    "checked": true
+  },
+  {
+    "id": "mm-011",
+    "text": "Which plain holds over 2,000 old temples?",
+    "answer": "Bagan",
+    "accept": [
+      "Pagan"
+    ],
+    "reject": [
+      "Inle"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bagan",
+    "checked": true
+  },
+  {
+    "id": "mm-012",
+    "text": "Which lake has leg-rowing fishermen?",
+    "answer": "Inle",
+    "accept": [
+      "Inle Lake"
+    ],
+    "reject": [
+      "Indawgyi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Inle_Lake",
+    "checked": true
+  },
+  {
+    "id": "mm-013",
+    "text": "Which city was the last royal capital?",
+    "answer": "Mandalay",
+    "accept": [],
+    "reject": [
+      "Bago"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandalay",
+    "checked": true
+  },
+  {
+    "id": "mm-014",
+    "text": "Which golden boulder balances on a cliff edge?",
+    "answer": "Golden Rock",
+    "accept": [
+      "Kyaiktiyo",
+      "Kyaiktiyo Pagoda"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyaiktiyo_Pagoda",
+    "checked": true
+  },
+  {
+    "id": "mm-015",
+    "text": "Which great river runs north to south?",
+    "answer": "Irrawaddy",
+    "accept": [
+      "Ayeyarwady"
+    ],
+    "reject": [
+      "Mekong",
+      "Salween"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Irrawaddy_River",
+    "checked": true
+  },
+  {
+    "id": "mm-016",
+    "text": "Which long teak bridge is near Mandalay?",
+    "answer": "U Bein",
+    "accept": [
+      "U Bein Bridge"
+    ],
+    "reject": [
+      "Ava"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/U_Bein_Bridge",
+    "checked": true
+  },
+  {
+    "id": "mm-017",
+    "text": "Which highest mountain is in the far north?",
+    "answer": "Hkakabo Razi",
+    "accept": [
+      "Hkakabo"
+    ],
+    "reject": [
+      "Popa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hkakabo_Razi",
+    "checked": true
+  },
+  {
+    "id": "mm-018",
+    "text": "Which monastery sits on top of a volcanic plug?",
+    "answer": "Popa",
+    "accept": [
+      "Mount Popa",
+      "Popa Taungkalat",
+      "Taung Kalat"
+    ],
+    "reject": [
+      "Bagan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Popa",
+    "checked": true
+  },
+  {
+    "id": "mm-019",
+    "text": "Which southern archipelago has sea nomads?",
+    "answer": "Mergui",
+    "accept": [
+      "Myeik",
+      "Mergui Archipelago"
+    ],
+    "reject": [
+      "Andaman"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mergui_Archipelago",
+    "checked": true
+  },
+  {
+    "id": "mm-020",
+    "text": "Which beach resort is on the Bay of Bengal?",
+    "answer": "Ngapali",
+    "accept": [],
+    "reject": [
+      "Phuket"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ngapali_Beach",
+    "checked": true
+  },
+  {
+    "id": "mm-021",
+    "text": "Which fish noodle soup is the national dish?",
+    "answer": "Mohinga",
+    "accept": [
+      "Mohinka"
+    ],
+    "reject": [
+      "Laksa",
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mohinga",
+    "checked": true
+  },
+  {
+    "id": "mm-022",
+    "text": "Which leaf is pickled and eaten as a salad?",
+    "answer": "Tea",
+    "accept": [
+      "Tea leaf",
+      "Tea leaves",
+      "Lahpet",
+      "Laphet"
+    ],
+    "reject": [
+      "Betel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lahpet",
+    "checked": true
+  },
+  {
+    "id": "mm-023",
+    "text": "Which coconut chicken noodle dish is like khao soi?",
+    "answer": "Ohn no khao swe",
+    "accept": [
+      "Ohn no khauk swe",
+      "Khow suey",
+      "Khao suey"
+    ],
+    "reject": [
+      "Mohinga"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ohn_no_khao_sw%C3%A8",
+    "checked": true
+  },
+  {
+    "id": "mm-024",
+    "text": "Which tofu here is made from chickpeas?",
+    "answer": "Burmese tofu",
+    "accept": [
+      "Shan tofu",
+      "Shan",
+      "Burmese"
+    ],
+    "reject": [
+      "Silken"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burmese_tofu",
+    "checked": true
+  },
+  {
+    "id": "mm-025",
+    "text": "Which noodles are named after an eastern state?",
+    "answer": "Shan",
+    "accept": [
+      "Shan noodles",
+      "Shan khauk swe"
+    ],
+    "reject": [
+      "Rakhine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burmese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mm-026",
+    "text": "Which strong fermented shrimp or fish paste is used?",
+    "answer": "Ngapi",
+    "accept": [
+      "Ngapi yay"
+    ],
+    "reject": [
+      "Prahok"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ngapi",
+    "checked": true
+  },
+  {
+    "id": "mm-027",
+    "text": "Which nut wrapped in a leaf is chewed?",
+    "answer": "Betel",
+    "accept": [
+      "Betel nut",
+      "Areca nut",
+      "Kun-ya",
+      "Areca"
+    ],
+    "reject": [
+      "Cashew"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Betel_nut_chewing",
+    "checked": true
+  },
+  {
+    "id": "mm-028",
+    "text": "Which hot drink is served in street shops all day?",
+    "answer": "Tea",
+    "accept": [
+      "Milk tea",
+      "Laphet yay"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burmese_milk_tea",
+    "checked": true
+  },
+  {
+    "id": "mm-029",
+    "text": "What yellow-white paste do people wear on their cheeks?",
+    "answer": "Thanaka",
+    "accept": [
+      "Thanakha"
+    ],
+    "reject": [
+      "Turmeric"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thanaka",
+    "checked": true
+  },
+  {
+    "id": "mm-030",
+    "text": "What long cloth do both men and women wear?",
+    "answer": "Longyi",
+    "accept": [
+      "Longgyi",
+      "Sarong"
+    ],
+    "reject": [
+      "Kimono"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Longyi",
+    "checked": true
+  },
+  {
+    "id": "mm-031",
+    "text": "What currency is used?",
+    "answer": "Kyat",
+    "accept": [
+      "Kyats"
+    ],
+    "reject": [
+      "Baht",
+      "Rupee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Myanmar_kyat",
+    "checked": true
+  },
+  {
+    "id": "mm-032",
+    "text": "How many big white stars are on the flag?",
+    "answer": "1",
+    "accept": [
+      "One"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Myanmar",
+    "checked": true
+  },
+  {
+    "id": "mm-033",
+    "text": "Which red gems come from Mogok?",
+    "answer": "Rubies",
+    "accept": [
+      "Ruby"
+    ],
+    "reject": [
+      "Emerald",
+      "Sapphire"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mogok",
+    "checked": true
+  },
+  {
+    "id": "mm-034",
+    "text": "Which big New Year party throws water in April?",
+    "answer": "Thingyan",
+    "accept": [
+      "Water Festival",
+      "Songkran"
+    ],
+    "reject": [
+      "Tazaungdaing"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thingyan",
+    "checked": true
+  },
+  {
+    "id": "mm-035",
+    "text": "Which boat-shaped string instrument is the national one?",
+    "answer": "Harp",
+    "accept": [
+      "Saung",
+      "Saung gauk",
+      "Burmese harp",
+      "Arched harp"
+    ],
+    "reject": [
+      "Sitar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saung",
+    "checked": true
+  },
+  {
+    "id": "mm-036",
+    "text": "Which author wrote \"Burmese Days\"?",
+    "answer": "George Orwell",
+    "accept": [
+      "Orwell"
+    ],
+    "reject": [
+      "Kipling"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burmese_Days",
+    "checked": true
+  },
+  {
+    "id": "mm-037",
+    "text": "Which poet wrote a poem called \"Mandalay\"?",
+    "answer": "Kipling",
+    "accept": [
+      "Rudyard Kipling"
+    ],
+    "reject": [
+      "Orwell"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandalay_(poem)",
+    "checked": true
+  },
+  {
+    "id": "mm-038",
+    "text": "Which 2011 film showed Suu Kyi, played by Michelle Yeoh?",
+    "answer": "The Lady",
+    "accept": [],
+    "reject": [
+      "The Queen"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Lady_(2011_film)",
+    "checked": true
+  },
+  {
+    "id": "mm-039",
+    "text": "Which bare-knuckle boxing allows headbutts?",
+    "answer": "Lethwei",
+    "accept": [
+      "Burmese boxing"
+    ],
+    "reject": [
+      "Muay Thai"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lethwei",
+    "checked": true
+  },
+  {
+    "id": "mm-040",
+    "text": "Which circle game keeps a cane ball in the air?",
+    "answer": "Chinlone",
+    "accept": [
+      "Chin lone"
+    ],
+    "reject": [
+      "Sepak takraw"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chinlone",
+    "checked": true
+  },
+  {
+    "id": "mm-041",
+    "text": "Which MMA star is the \"Burmese Python\"?",
+    "answer": "Aung La Nsang",
+    "accept": [
+      "Aung La N Sang",
+      "Nsang"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aung_La_Nsang",
+    "checked": true
+  },
+  {
+    "id": "mm-042",
+    "text": "What are the footballers called?",
+    "answer": "White Angels",
+    "accept": [
+      "The White Angels",
+      "Asian Lions",
+      "The Asian Lions",
+      "Chinthe"
+    ],
+    "reject": [
+      "War Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Myanmar_national_football_team",
+    "checked": true
+  }
+]

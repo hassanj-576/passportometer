@@ -1,0 +1,565 @@
+[
+  {
+    "id": "lc-001",
+    "text": "How many times did the island change hands between Britain and France?",
+    "answer": "14",
+    "accept": [
+      "Fourteen"
+    ],
+    "reject": [
+      "7",
+      "10"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-002",
+    "text": "In which year did the country become independent?",
+    "answer": "1979",
+    "accept": [],
+    "reject": [
+      "1978",
+      "1981"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-003",
+    "text": "Who was the first prime minister?",
+    "answer": "John Compton",
+    "accept": [
+      "Compton"
+    ],
+    "reject": [
+      "Kenny Anthony"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_Compton",
+    "checked": true
+  },
+  {
+    "id": "lc-004",
+    "text": "Which hill fort above the capital was fought over?",
+    "answer": "Morne Fortune",
+    "accept": [
+      "Fort Charlotte"
+    ],
+    "reject": [
+      "Pigeon Island"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Morne_Fortune",
+    "checked": true
+  },
+  {
+    "id": "lc-005",
+    "text": "What is the capital?",
+    "answer": "Castries",
+    "accept": [],
+    "reject": [
+      "Soufrière"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Castries",
+    "checked": true
+  },
+  {
+    "id": "lc-006",
+    "text": "Which two volcanic peaks rise from the sea?",
+    "answer": "Pitons",
+    "accept": [
+      "The Pitons",
+      "Gros Piton",
+      "Petit Piton"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pitons_(Saint_Lucia)",
+    "checked": true
+  },
+  {
+    "id": "lc-007",
+    "text": "Which western town was the old French capital?",
+    "answer": "Soufrière",
+    "accept": [
+      "Soufriere"
+    ],
+    "reject": [
+      "Vieux Fort"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soufri%C3%A8re%2C_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-008",
+    "text": "Which volcano can cars drive up to?",
+    "answer": "Sulphur Springs",
+    "accept": [
+      "Soufrière",
+      "Sulfur Springs",
+      "Soufriere",
+      "Qualibou"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soufri%C3%A8re%2C_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-009",
+    "text": "Which northern marina bay is lined with bars?",
+    "answer": "Rodney Bay",
+    "accept": [
+      "Rodney"
+    ],
+    "reject": [
+      "Marigot Bay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rodney_Bay",
+    "checked": true
+  },
+  {
+    "id": "lc-010",
+    "text": "Which hidden bay was called the most beautiful by James Michener?",
+    "answer": "Marigot",
+    "accept": [
+      "Marigot Bay"
+    ],
+    "reject": [
+      "Rodney Bay"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marigot_Bay",
+    "checked": true
+  },
+  {
+    "id": "lc-011",
+    "text": "Which is the highest mountain?",
+    "answer": "Mount Gimie",
+    "accept": [
+      "Gimie"
+    ],
+    "reject": [
+      "Gros Piton"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Gimie",
+    "checked": true
+  },
+  {
+    "id": "lc-012",
+    "text": "Which former island is now joined by a causeway?",
+    "answer": "Pigeon Island",
+    "accept": [
+      "Pigeon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pigeon_Island_(Saint_Lucia)",
+    "checked": true
+  },
+  {
+    "id": "lc-013",
+    "text": "Which southern town has the main airport?",
+    "answer": "Vieux Fort",
+    "accept": [
+      "Hewanorra"
+    ],
+    "reject": [
+      "Castries"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vieux_Fort%2C_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-014",
+    "text": "Which boiled green fruit and salted cod is the national dish?",
+    "answer": "Green fig",
+    "accept": [
+      "Green figs",
+      "Green fig and saltfish",
+      "Green banana",
+      "Green bananas"
+    ],
+    "reject": [
+      "Ackee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lc-015",
+    "text": "Which leafy soup is popular across the island?",
+    "answer": "Callaloo",
+    "accept": [],
+    "reject": [
+      "Pumpkin"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lc-016",
+    "text": "Which rolled sticks are grated for hot tea?",
+    "answer": "Cocoa",
+    "accept": [
+      "Cacao",
+      "Cocoa sticks",
+      "Chocolate"
+    ],
+    "reject": [
+      "Cinnamon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lc-017",
+    "text": "Which beer is named after the peaks?",
+    "answer": "Piton",
+    "accept": [],
+    "reject": [
+      "Carib"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Piton_(beer)",
+    "checked": true
+  },
+  {
+    "id": "lc-018",
+    "text": "Which big roasted starchy fruit is served with fish?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lc-019",
+    "text": "Which fried or baked breads are eaten at breakfast?",
+    "answer": "Bakes",
+    "accept": [
+      "Bake"
+    ],
+    "reject": [
+      "Bagels"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lc-020",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "lc-021",
+    "text": "What shape is on the flag?",
+    "answer": "Triangle",
+    "accept": [
+      "Triangles"
+    ],
+    "reject": [
+      "Star",
+      "Circle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-022",
+    "text": "Which saint is the country named after?",
+    "answer": "Lucy",
+    "accept": [
+      "Saint Lucy",
+      "Lucia",
+      "St Lucy"
+    ],
+    "reject": [
+      "Mary"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-023",
+    "text": "Which French-based language do people speak at home?",
+    "answer": "Kwéyòl",
+    "accept": [
+      "Kweyol",
+      "Creole",
+      "Patois",
+      "Saint Lucian Creole"
+    ],
+    "reject": [
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucian_Creole",
+    "checked": true
+  },
+  {
+    "id": "lc-024",
+    "text": "Which green parrot is the national bird?",
+    "answer": "Jacquot",
+    "accept": [
+      "Saint Lucia amazon",
+      "St Lucia parrot",
+      "Saint Lucia parrot",
+      "Jacko"
+    ],
+    "reject": [
+      "Sisserou"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia_amazon",
+    "checked": true
+  },
+  {
+    "id": "lc-025",
+    "text": "What are the islanders called?",
+    "answer": "Saint Lucians",
+    "accept": [
+      "St Lucians",
+      "St Lucian",
+      "Saint Lucian",
+      "Lucians",
+      "Lucian"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-026",
+    "text": "Which December day honours the island's saint?",
+    "answer": "13",
+    "accept": [
+      "13 December",
+      "December 13",
+      "13th"
+    ],
+    "reject": [
+      "25"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucy's_Day",
+    "checked": true
+  },
+  {
+    "id": "lc-027",
+    "text": "Which poet won the 1992 Nobel Prize?",
+    "answer": "Derek Walcott",
+    "accept": [
+      "Walcott"
+    ],
+    "reject": [
+      "Naipaul"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Derek_Walcott",
+    "checked": true
+  },
+  {
+    "id": "lc-028",
+    "text": "Which epic poem did Derek Walcott write in 1990?",
+    "answer": "Omeros",
+    "accept": [],
+    "reject": [
+      "The Odyssey"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omeros",
+    "checked": true
+  },
+  {
+    "id": "lc-029",
+    "text": "Which economist won the 1979 Nobel Prize?",
+    "answer": "Arthur Lewis",
+    "accept": [
+      "Lewis",
+      "Sir Arthur Lewis",
+      "W. Arthur Lewis"
+    ],
+    "reject": [
+      "Walcott"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/W._Arthur_Lewis",
+    "checked": true
+  },
+  {
+    "id": "lc-030",
+    "text": "Which May music festival draws big stars?",
+    "answer": "Jazz Festival",
+    "accept": [
+      "Saint Lucia Jazz Festival",
+      "Jazz",
+      "Jazz & Arts Festival",
+      "St Lucia Jazz"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Lucia_Jazz_and_Arts_Festival",
+    "checked": true
+  },
+  {
+    "id": "lc-031",
+    "text": "Which two flower festivals compete: La Rose and La ...?",
+    "answer": "Marguerite",
+    "accept": [
+      "La Marguerite"
+    ],
+    "reject": [
+      "Lily"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-032",
+    "text": "Which October day celebrates Creole heritage?",
+    "answer": "Jounen Kwéyòl",
+    "accept": [
+      "Jounen Kweyol",
+      "Creole Day"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Saint_Lucia",
+    "checked": true
+  },
+  {
+    "id": "lc-033",
+    "text": "Which sprinter won 100m gold in Paris?",
+    "answer": "Julien Alfred",
+    "accept": [
+      "Alfred"
+    ],
+    "reject": [
+      "Richardson"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Julien_Alfred",
+    "checked": true
+  },
+  {
+    "id": "lc-034",
+    "text": "Which captain won two T20 World Cups?",
+    "answer": "Daren Sammy",
+    "accept": [
+      "Sammy"
+    ],
+    "reject": [
+      "Bravo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Daren_Sammy",
+    "checked": true
+  },
+  {
+    "id": "lc-035",
+    "text": "Which high jumper won Commonwealth gold in 2018?",
+    "answer": "Levern Spencer",
+    "accept": [
+      "Spencer"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Levern_Spencer",
+    "checked": true
+  },
+  {
+    "id": "lc-036",
+    "text": "Which medal did Julien Alfred win in the Paris 200m?",
+    "answer": "Silver",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Bronze"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Julien_Alfred",
+    "checked": true
+  },
+  {
+    "id": "lc-037",
+    "text": "Which cricket stadium was named after the captain?",
+    "answer": "Daren Sammy",
+    "accept": [
+      "Daren Sammy Cricket Ground",
+      "Sammy"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daren_Sammy_Cricket_Ground",
+    "checked": true
+  }
+]

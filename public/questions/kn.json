@@ -1,0 +1,603 @@
+[
+  {
+    "id": "kn-001",
+    "text": "Which US founding father was born on Nevis?",
+    "answer": "Hamilton",
+    "accept": [
+      "Alexander Hamilton"
+    ],
+    "reject": [
+      "Jefferson",
+      "Franklin"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+    "checked": true
+  },
+  {
+    "id": "kn-002",
+    "text": "In which year did the country become independent?",
+    "answer": "1983",
+    "accept": [],
+    "reject": [
+      "1981",
+      "1979"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-003",
+    "text": "Which admiral married on Nevis in 1787?",
+    "answer": "Nelson",
+    "accept": [
+      "Horatio Nelson",
+      "Lord Nelson"
+    ],
+    "reject": [
+      "Drake"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frances_Nelson%2C_Viscountess_Nelson",
+    "checked": true
+  },
+  {
+    "id": "kn-004",
+    "text": "In which year did Nevis vote on leaving?",
+    "answer": "1998",
+    "accept": [
+      "98"
+    ],
+    "reject": [
+      "1983",
+      "2003"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/1998_Nevis_independence_referendum",
+    "checked": true
+  },
+  {
+    "id": "kn-005",
+    "text": "Which explorer named the bigger island after his saint?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus"
+    ],
+    "reject": [
+      "Hudson"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts",
+    "checked": true
+  },
+  {
+    "id": "kn-006",
+    "text": "Who was the first prime minister?",
+    "answer": "Simmonds",
+    "accept": [
+      "Kennedy Simmonds"
+    ],
+    "reject": [
+      "Bradshaw",
+      "Denzil Douglas"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kennedy_Simmonds",
+    "checked": true
+  },
+  {
+    "id": "kn-007",
+    "text": "What is the capital?",
+    "answer": "Basseterre",
+    "accept": [],
+    "reject": [
+      "Charlestown"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Basseterre",
+    "checked": true
+  },
+  {
+    "id": "kn-008",
+    "text": "Which is the main town on Nevis?",
+    "answer": "Charlestown",
+    "accept": [],
+    "reject": [
+      "Basseterre"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charlestown%2C_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-009",
+    "text": "Which UNESCO fortress is the \"Gibraltar of the Caribbean\"?",
+    "answer": "Brimstone Hill",
+    "accept": [
+      "Brimstone Hill Fortress",
+      "Brimstone"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brimstone_Hill_Fortress_National_Park",
+    "checked": true
+  },
+  {
+    "id": "kn-010",
+    "text": "Which is the highest mountain, a volcano?",
+    "answer": "Mount Liamuiga",
+    "accept": [
+      "Liamuiga",
+      "Mount Misery"
+    ],
+    "reject": [
+      "Nevis Peak"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Liamuiga",
+    "checked": true
+  },
+  {
+    "id": "kn-011",
+    "text": "What runs on the old sugar line for tourists?",
+    "answer": "Train",
+    "accept": [
+      "Railway",
+      "A train",
+      "Scenic railway",
+      "Sugar train"
+    ],
+    "reject": [
+      "Tram"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._Kitts_Scenic_Railway",
+    "checked": true
+  },
+  {
+    "id": "kn-012",
+    "text": "Which cone-shaped volcano is the centre of Nevis?",
+    "answer": "Nevis Peak",
+    "accept": [
+      "The Peak"
+    ],
+    "reject": [
+      "Liamuiga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nevis_Peak",
+    "checked": true
+  },
+  {
+    "id": "kn-013",
+    "text": "Which narrow water separates the two islands?",
+    "answer": "The Narrows",
+    "accept": [
+      "Narrows"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts",
+    "checked": true
+  },
+  {
+    "id": "kn-014",
+    "text": "Which square was the slave market in the capital?",
+    "answer": "Independence",
+    "accept": [
+      "Independence Square",
+      "Pall Mall",
+      "Pall Mall Square"
+    ],
+    "reject": [
+      "Circus"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Basseterre",
+    "checked": true
+  },
+  {
+    "id": "kn-015",
+    "text": "Which beach on Nevis is the best known?",
+    "answer": "Pinney's",
+    "accept": [
+      "Pinney's Beach",
+      "Pinneys",
+      "Pinneys Beach"
+    ],
+    "reject": [
+      "Frigate Bay"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-016",
+    "text": "Which estate makes batik cloth in its gardens?",
+    "answer": "Romney Manor",
+    "accept": [
+      "Romney"
+    ],
+    "reject": [
+      "Montpelier"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Romney_Manor",
+    "checked": true
+  },
+  {
+    "id": "kn-017",
+    "text": "Which round capital traffic circle copies one in London?",
+    "answer": "The Circus",
+    "accept": [
+      "Circus",
+      "Piccadilly",
+      "Piccadilly Circus"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basseterre",
+    "checked": true
+  },
+  {
+    "id": "kn-018",
+    "text": "Which thick meat stew is a Nevis favourite?",
+    "answer": "Goat water",
+    "accept": [
+      "Goat stew",
+      "Goat"
+    ],
+    "reject": [
+      "Oil down"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Goat_water",
+    "checked": true
+  },
+  {
+    "id": "kn-019",
+    "text": "Which cooked rice, peas and meat is a one-pot?",
+    "answer": "Pelau",
+    "accept": [
+      "Cook-up",
+      "Cookup",
+      "Cook up"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pelau",
+    "checked": true
+  },
+  {
+    "id": "kn-020",
+    "text": "Which grapefruit soda is mixed into the local cocktail?",
+    "answer": "Ting",
+    "accept": [],
+    "reject": [
+      "Sprite"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ting_(drink)",
+    "checked": true
+  },
+  {
+    "id": "kn-021",
+    "text": "Which crop did the state stop growing in 2005?",
+    "answer": "Sugar",
+    "accept": [
+      "Sugarcane",
+      "Sugar cane"
+    ],
+    "reject": [
+      "Bananas",
+      "Cotton"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-022",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "kn-023",
+    "text": "How many stars are on the flag?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "3"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-024",
+    "text": "What bird is the national bird?",
+    "answer": "Brown pelican",
+    "accept": [
+      "Pelican"
+    ],
+    "reject": [
+      "Flamingo",
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brown_pelican",
+    "checked": true
+  },
+  {
+    "id": "kn-025",
+    "text": "What are the people of the bigger island called?",
+    "answer": "Kittitians",
+    "accept": [
+      "Kittitian"
+    ],
+    "reject": [
+      "Kittens"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-026",
+    "text": "Which small monkeys outnumber people, some say?",
+    "answer": "Green monkeys",
+    "accept": [
+      "Green monkey",
+      "Vervet",
+      "Vervet monkeys",
+      "Monkeys"
+    ],
+    "reject": [
+      "Baboons"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Green_monkey",
+    "checked": true
+  },
+  {
+    "id": "kn-027",
+    "text": "What can rich people buy here since 1984?",
+    "answer": "Passport",
+    "accept": [
+      "Citizenship",
+      "Passports",
+      "A passport"
+    ],
+    "reject": [
+      "Island"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_passport",
+    "checked": true
+  },
+  {
+    "id": "kn-028",
+    "text": "How does it rank by size among countries in the Americas?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest"
+    ],
+    "reject": [
+      "Largest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-029",
+    "text": "Which red-flowered tree is the national flower?",
+    "answer": "Poinciana",
+    "accept": [
+      "Flamboyant",
+      "Royal poinciana",
+      "Delonix regia"
+    ],
+    "reject": [
+      "Hibiscus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Delonix_regia",
+    "checked": true
+  },
+  {
+    "id": "kn-030",
+    "text": "Which carnival is held over Christmas and New Year?",
+    "answer": "Sugar Mas",
+    "accept": [
+      "Carnival",
+      "National Carnival",
+      "Sugarmas"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-031",
+    "text": "Which summer festival is held on Nevis?",
+    "answer": "Culturama",
+    "accept": [],
+    "reject": [
+      "Crop Over"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-032",
+    "text": "Which carnival dancers wear tall peacock feather hats?",
+    "answer": "Masquerades",
+    "accept": [
+      "Masquerade",
+      "Masqueraders"
+    ],
+    "reject": [
+      "Moko jumbies"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Saint_Kitts_and_Nevis",
+    "checked": true
+  },
+  {
+    "id": "kn-033",
+    "text": "Which hip-hop musical's hero was born on Nevis?",
+    "answer": "Hamilton",
+    "accept": [],
+    "reject": [
+      "Rent",
+      "Evita"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+    "checked": true
+  },
+  {
+    "id": "kn-034",
+    "text": "Which sprinter won the 100m world title in 2003?",
+    "answer": "Kim Collins",
+    "accept": [
+      "Collins"
+    ],
+    "reject": [
+      "Bolt"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kim_Collins",
+    "checked": true
+  },
+  {
+    "id": "kn-035",
+    "text": "At what age did Kim Collins run 100m under 10 seconds?",
+    "answer": "40",
+    "accept": [
+      "Forty"
+    ],
+    "reject": [
+      "30",
+      "35"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kim_Collins",
+    "checked": true
+  },
+  {
+    "id": "kn-036",
+    "text": "What is the football team called?",
+    "answer": "Sugar Boyz",
+    "accept": [
+      "Sugar Boys"
+    ],
+    "reject": [
+      "Reggae Boyz"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "kn-037",
+    "text": "Which cricket ground is in the capital?",
+    "answer": "Warner Park",
+    "accept": [],
+    "reject": [
+      "Kensington Oval"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Warner_Park_Sporting_Complex",
+    "checked": true
+  },
+  {
+    "id": "kn-038",
+    "text": "Which West Indies wicketkeeper came from Nevis?",
+    "answer": "Runako Morton",
+    "accept": [
+      "Morton",
+      "Keith Arthurton",
+      "Arthurton"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Runako_Morton",
+    "checked": true
+  },
+  {
+    "id": "kn-039",
+    "text": "What is the islands' T20 cricket team called?",
+    "answer": "Patriots",
+    "accept": [
+      "St Kitts & Nevis Patriots",
+      "St Kitts and Nevis Patriots",
+      "St. Kitts and Nevis Patriots"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/St_Kitts_%26_Nevis_Patriots",
+    "checked": true
+  }
+]

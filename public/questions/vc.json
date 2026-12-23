@@ -1,0 +1,496 @@
+[
+  {
+    "id": "vc-001",
+    "text": "Which people, descended from Africans and Caribs, fought the British?",
+    "answer": "Garifuna",
+    "accept": [
+      "Garinagu",
+      "Black Caribs",
+      "Black Carib",
+      "Kalinago"
+    ],
+    "reject": [
+      "Maroons"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garifuna",
+    "checked": true
+  },
+  {
+    "id": "vc-002",
+    "text": "Which chief is the national hero?",
+    "answer": "Chatoyer",
+    "accept": [
+      "Joseph Chatoyer"
+    ],
+    "reject": [
+      "Bussa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Chatoyer",
+    "checked": true
+  },
+  {
+    "id": "vc-003",
+    "text": "In which year did the country become independent?",
+    "answer": "1979",
+    "accept": [],
+    "reject": [
+      "1978",
+      "1981"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-004",
+    "text": "Which plant did Captain Bligh bring here in 1793?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Banana",
+      "Mango"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Breadfruit",
+    "checked": true
+  },
+  {
+    "id": "vc-005",
+    "text": "Which small island were the Garifuna exiled to in 1797?",
+    "answer": "Balliceaux",
+    "accept": [
+      "Baliceaux"
+    ],
+    "reject": [
+      "Mustique"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baliceaux",
+    "checked": true
+  },
+  {
+    "id": "vc-006",
+    "text": "What is the capital?",
+    "answer": "Kingstown",
+    "accept": [],
+    "reject": [
+      "Kingston",
+      "Georgetown"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kingstown",
+    "checked": true
+  },
+  {
+    "id": "vc-007",
+    "text": "Which volcano erupted in 2021?",
+    "answer": "La Soufrière",
+    "accept": [
+      "Soufrière",
+      "Soufriere",
+      "La Soufriere"
+    ],
+    "reject": [
+      "Pelée"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/La_Soufri%C3%A8re_(Saint_Vincent)",
+    "checked": true
+  },
+  {
+    "id": "vc-008",
+    "text": "Which private island is loved by rock stars?",
+    "answer": "Mustique",
+    "accept": [],
+    "reject": [
+      "Bequia",
+      "Canouan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mustique",
+    "checked": true
+  },
+  {
+    "id": "vc-009",
+    "text": "Which island is known for model boats and whaling?",
+    "answer": "Bequia",
+    "accept": [],
+    "reject": [
+      "Union Island"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bequia",
+    "checked": true
+  },
+  {
+    "id": "vc-010",
+    "text": "Which tiny uninhabited cays are a marine park?",
+    "answer": "Tobago Cays",
+    "accept": [
+      "The Tobago Cays"
+    ],
+    "reject": [
+      "Grenadines"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tobago_Cays",
+    "checked": true
+  },
+  {
+    "id": "vc-011",
+    "text": "Which island is a kitesurfing hub at Clifton?",
+    "answer": "Union Island",
+    "accept": [
+      "Union"
+    ],
+    "reject": [
+      "Bequia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Union_Island",
+    "checked": true
+  },
+  {
+    "id": "vc-012",
+    "text": "Which fort overlooks the capital?",
+    "answer": "Fort Charlotte",
+    "accept": [
+      "Charlotte"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingstown",
+    "checked": true
+  },
+  {
+    "id": "vc-013",
+    "text": "Which gardens are the oldest of their kind in the Americas?",
+    "answer": "Botanical",
+    "accept": [
+      "Botanic Gardens",
+      "Botanical Gardens",
+      "Botanic"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingstown",
+    "checked": true
+  },
+  {
+    "id": "vc-014",
+    "text": "Which island has a big resort and golf course?",
+    "answer": "Canouan",
+    "accept": [],
+    "reject": [
+      "Mayreau"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Canouan",
+    "checked": true
+  },
+  {
+    "id": "vc-015",
+    "text": "Which root starch is the island the top producer of?",
+    "answer": "Arrowroot",
+    "accept": [
+      "Arrow root"
+    ],
+    "reject": [
+      "Cassava",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arrowroot",
+    "checked": true
+  },
+  {
+    "id": "vc-016",
+    "text": "Which yellow fruit was the top crop?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas",
+      "Plantain"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-017",
+    "text": "Which grated coconut and cassava parcel is steamed in leaves?",
+    "answer": "Ducana",
+    "accept": [
+      "Dukuna",
+      "Dukna",
+      "Doucouna"
+    ],
+    "reject": [
+      "Conkies"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ducana",
+    "checked": true
+  },
+  {
+    "id": "vc-018",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "vc-019",
+    "text": "How many green diamonds are on the flag?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "4",
+      "2"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-020",
+    "text": "Which letter do the diamonds form?",
+    "answer": "V",
+    "accept": [],
+    "reject": [
+      "S",
+      "G"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-021",
+    "text": "What are the islanders called for short?",
+    "answer": "Vincies",
+    "accept": [
+      "Vincy",
+      "Vincentian",
+      "Vincentians",
+      "Vincie"
+    ],
+    "reject": [
+      "Bajans"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-022",
+    "text": "Which native name means \"Land of the Blessed\"?",
+    "answer": "Hairoun",
+    "accept": [
+      "Hairouna",
+      "Hairoon"
+    ],
+    "reject": [
+      "Wadadli"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Vincent_(Saint_Vincent_and_the_Grenadines)",
+    "checked": true
+  },
+  {
+    "id": "vc-023",
+    "text": "Which tree, sharing the volcano's name, has the national flower?",
+    "answer": "Soufriere",
+    "accept": [
+      "Soufriere tree",
+      "Soufrière",
+      "Soufrière tree",
+      "Spachea perforata"
+    ],
+    "reject": [
+      "Hibiscus"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Spachea_perforata",
+    "checked": true
+  },
+  {
+    "id": "vc-024",
+    "text": "Which soca hit by Kevin Lyttle went global in 2004?",
+    "answer": "Turn Me On",
+    "accept": [
+      "Turn me on"
+    ],
+    "reject": [
+      "Hot Hot Hot"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turn_Me_On_(Kevin_Lyttle_song)",
+    "checked": true
+  },
+  {
+    "id": "vc-025",
+    "text": "Which film pirate was shot here: Captain Jack ...?",
+    "answer": "Sparrow",
+    "accept": [
+      "Jack Sparrow"
+    ],
+    "reject": [
+      "Morgan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean%3A_The_Curse_of_the_Black_Pearl",
+    "checked": true
+  },
+  {
+    "id": "vc-026",
+    "text": "Which drum-led music has shak-shak and call and response?",
+    "answer": "Big Drum",
+    "accept": [
+      "Big drum",
+      "Big Drum dance"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Saint_Vincent_and_the_Grenadines",
+    "checked": true
+  },
+  {
+    "id": "vc-027",
+    "text": "Which royal had a villa on the private island?",
+    "answer": "Margaret",
+    "accept": [
+      "Princess Margaret",
+      "Princess Margret"
+    ],
+    "reject": [
+      "Diana",
+      "Anne"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Princess_Margaret%2C_Countess_of_Snowdon",
+    "checked": true
+  },
+  {
+    "id": "vc-028",
+    "text": "Which island did Mick Jagger and David Bowie buy homes on?",
+    "answer": "Mustique",
+    "accept": [],
+    "reject": [
+      "Bequia"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mustique",
+    "checked": true
+  },
+  {
+    "id": "vc-029",
+    "text": "Which NBA player came from Canouan?",
+    "answer": "Foyle",
+    "accept": [
+      "Adonal Foyle"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Adonal_Foyle",
+    "checked": true
+  },
+  {
+    "id": "vc-030",
+    "text": "Which WNBA star was born on Saint Vincent?",
+    "answer": "Sophia Young",
+    "accept": [
+      "Young",
+      "Sophia Young-Malcolm"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sophia_Young",
+    "checked": true
+  },
+  {
+    "id": "vc-031",
+    "text": "Which sport is played at Arnos Vale?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arnos_Vale_Stadium",
+    "checked": true
+  },
+  {
+    "id": "vc-032",
+    "text": "What is the football team called?",
+    "answer": "Vincy Heat",
+    "accept": [
+      "Heat"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "vc-033",
+    "text": "Which team sport on grass do the Windward Islands play together?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Netball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Windward_Islands_cricket_team",
+    "checked": true
+  }
+]

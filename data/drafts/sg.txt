@@ -1,0 +1,43 @@
+Which British official founded modern Singapore in 1819?|Raffles|Stamford Raffles;Sir Stamford Raffles|Farquhar;Clive|hi e|Stamford Raffles|1819
+In which year did Singapore leave Malaysia?|1965||1963;1959|hi e|Singapore|1965
+Who was the first prime minister?|Lee Kuan Yew|LKY;Kuan Yew|Goh Chok Tong|hi e|Lee Kuan Yew|first
+Which country occupied Singapore from 1942 to 1945?|Japan||China;Germany|hi m|Japanese occupation of Singapore|1942
+What did the Japanese rename the island?|Syonan|Syonan-to;Shonan;Syonanto|Temasek|hi h|Japanese occupation of Singapore|Sy[oō]nan
+Which prince is said to have seen a lion here?|Sang Nila Utama|Nila Utama;Utama|Parameswara|hi m|Sang Nila Utama|lion
+Which old name means "sea town"?|Temasek|Temasik;Tumasik|Syonan|hi h|Temasek|(sea|Sea)
+Which hotel looks like a ship on three towers?|MBS|Marina Bay Sands;Marina Bay|Raffles|pl e|Marina Bay Sands|tower
+Which animal is on the statue that spits water?|Merlion|Lion;Fish;Lion fish|Dragon|pl e|Merlion|(lion|fish)
+Which airport has a giant indoor waterfall?|Changi|Changi Airport;Jewel;Jewel Changi|Seletar|pl e|Jewel Changi Airport|waterfall
+Which island has beaches and Universal Studios?|Sentosa||Pulau Ubin|pl e|Sentosa|Universal
+Which main shopping street was once full of fruit farms?|Orchard Road|Orchard|Bugis|pl e|Orchard Road|(shop|orchard)
+Which garden is on UNESCO's list?|Botanic Gardens|Singapore Botanic Gardens;Botanical Gardens;Botanic|Gardens by the Bay|pl m|Singapore Botanic Gardens|(UNESCO|World Heritage)
+What are the giant metal garden towers called?|Supertrees|Supertree;Supertree Grove|Domes|pl m|Gardens by the Bay|Supertree
+Which is the highest natural hill?|Bukit Timah|Bukit Timah Hill|Mount Faber|pl h|Bukit Timah Hill|highest
+Which rustic island still has a village and bicycles?|Pulau Ubin|Ubin|Sentosa|pl m|Pulau Ubin|(kampong|bicycle|village)
+Which strait lies between Singapore and Malaysia?|Johor|Johor Strait;Straits of Johor;Johor Straits;Strait of Johor|Malacca|pl h|Straits of Johor|Malaysia
+Which street food centres hold dozens of cheap stalls?|Hawker centres|Hawker;Hawker centre;Hawker center;Hawker centers|Kopitiam|fo e|Hawker centre|(stall|food)
+Which crab dish is messy and tomato-red?|Chilli crab|Chili crab|Black pepper crab|fo e|Chilli crab|(tomato|crab)
+Which poached chicken dish comes with fragrant rice?|Chicken rice|Hainanese chicken rice;Hainan chicken rice|Nasi lemak|fo e|Hainanese chicken rice|(chicken|rice)
+Which spicy coconut noodle soup is from Katong?|Laksa|Katong laksa|Mee siam|fo m|Laksa|(coconut|Katong)
+Which jam of coconut and egg goes on toast?|Kaya||Peanut butter|fo m|Coconut jam|(toast|kaya)
+Which peppery pork rib soup has a "tea" name?|Bak kut teh|Bakkutteh|Laksa|fo m|Bak kut teh|(pork|rib)
+Which stinky fruit is banned on trains?|Durian||Jackfruit|fo e|Durian|(Singapore|ban)
+Which pink gin cocktail was invented at a hotel here?|Singapore Sling|Sling|Cosmopolitan|fo m|Singapore sling|(gin|Raffles)
+Which raw fish salad is tossed high at New Year?|Yusheng|Lo hei;Yu sheng;Yee sang|Sashimi|fo h|Yusheng|(toss|raw fish)
+Which Malay-Chinese culture cooks laksa and wears kebaya?|Peranakan|Nyonya;Peranakans;Straits Chinese|Hakka|cu m|Peranakan Chinese|(kebaya|cuisine|Nyonya)
+Which snack import is banned from shops?|Chewing gum|Gum|Durian;Candy|ev e|Chewing gum sales ban in Singapore|ban
+What do people put on a table to save a seat?|Tissue packet|Tissue;Tissues;Tissue paper;Pack of tissues|Bag;Umbrella|ev m|Chope|(tissue|chope)
+Which word means "to reserve" in Singlish?|Chope|Choping|Kiasu|ev h|Singlish vocabulary|[Cc]hope
+Which Hokkien word means afraid of losing out?|Kiasu||Kiasi;Chope|ev m|Kiasu|(fear|afraid|lose|losing)
+What are the four official languages: English, Malay, Mandarin and ...?|Tamil||Hindi|ev e|Languages of Singapore|Tamil
+What are public housing flats known as?|HDB|HDB flats|Condo;MRT|ev m|Public housing in Singapore|HDB
+Which flower is the national flower?|Orchid|Vanda Miss Joaquim;Vanda|Hibiscus;Lotus|ev m|Vanda Miss Joaquim|national flower
+What is on the flag beside the five stars?|Crescent|Moon;Crescent moon|Lion;Sun|ev e|Flag of Singapore|crescent
+Crazy Rich ... who, in the hit 2018 film?|Asians|Crazy Rich Asians|Parasite|cu e|Crazy Rich Asians (film)|Singapore
+Which 2013 film won a Cannes Caméra d'Or?|Ilo Ilo||Money No Enough|cu h|Ilo Ilo|Cam[eé]ra d'Or
+Which singer sang many National Day songs, incl. "Home"?|Kit Chan||Stefanie Sun|cu h|Kit Chan|Home
+Which mandopop star Stefanie is from here?|Sun|Stefanie Sun;Sun Yanzi|JJ Lin|cu h|Stefanie Sun|Singapore
+Which swimmer beat Michael Phelps in 2016?|Schooling|Joseph Schooling|Quah|sp e|Joseph Schooling|Phelps
+Which kind of motor race is held here at night?|Formula One|F1;Formula 1;Grand Prix;Singapore Grand Prix|Le Mans|sp e|Singapore Grand Prix|night
+Which badminton player won the 2021 world title?|Loh Kean Yew|Loh||sp m|Loh Kean Yew|2021
+Which table tennis medal did the women win in 2008?|Silver||Gold;Bronze|sp h|Singapore at the 2008 Summer Olympics|([Ss]ilver)

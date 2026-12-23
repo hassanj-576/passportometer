@@ -1,0 +1,672 @@
+[
+  {
+    "id": "la-001",
+    "text": "Which kingdom's name meant a million elephants?",
+    "answer": "Lan Xang",
+    "accept": [
+      "Lane Xang",
+      "Lanxang"
+    ],
+    "reject": [
+      "Lanna"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lan_Xang",
+    "checked": true
+  },
+  {
+    "id": "la-002",
+    "text": "Which king founded Lan Xang in 1353?",
+    "answer": "Fa Ngum",
+    "accept": [
+      "Fa Ngoum"
+    ],
+    "reject": [
+      "Setthathirath"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fa_Ngum",
+    "checked": true
+  },
+  {
+    "id": "la-003",
+    "text": "Which country ruled Laos from 1893?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos",
+    "checked": true
+  },
+  {
+    "id": "la-004",
+    "text": "Which party took power in 1975?",
+    "answer": "Pathet Lao",
+    "accept": [
+      "Lao People's Revolutionary Party",
+      "Communists",
+      "Communist"
+    ],
+    "reject": [
+      "Khmer Rouge"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pathet_Lao",
+    "checked": true
+  },
+  {
+    "id": "la-005",
+    "text": "What was dropped on Laos more than on any country per person?",
+    "answer": "Bombs",
+    "accept": [
+      "Bomb",
+      "Cluster bombs",
+      "American bombs"
+    ],
+    "reject": [
+      "Leaflets"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "checked": true
+  },
+  {
+    "id": "la-006",
+    "text": "What is the capital?",
+    "answer": "Vientiane",
+    "accept": [],
+    "reject": [
+      "Luang Prabang",
+      "Pakse"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vientiane",
+    "checked": true
+  },
+  {
+    "id": "la-007",
+    "text": "Which old royal town is on UNESCO's list?",
+    "answer": "Luang Prabang",
+    "accept": [
+      "Luang Phabang"
+    ],
+    "reject": [
+      "Vientiane"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luang_Prabang",
+    "checked": true
+  },
+  {
+    "id": "la-008",
+    "text": "Which river runs along most of the border with Thailand?",
+    "answer": "Mekong",
+    "accept": [
+      "The Mekong"
+    ],
+    "reject": [
+      "Red River",
+      "Irrawaddy"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "checked": true
+  },
+  {
+    "id": "la-009",
+    "text": "Which riverside party town has karst cliffs?",
+    "answer": "Vang Vieng",
+    "accept": [
+      "Vangvieng"
+    ],
+    "reject": [
+      "Pakse"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vang_Vieng",
+    "checked": true
+  },
+  {
+    "id": "la-010",
+    "text": "Which turquoise falls are near the old royal town?",
+    "answer": "Kuang Si",
+    "accept": [
+      "Kuang Si Falls",
+      "Kouang Si"
+    ],
+    "reject": [
+      "Khone"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuang_Si_Falls",
+    "checked": true
+  },
+  {
+    "id": "la-011",
+    "text": "Which field has thousands of giant stone jars?",
+    "answer": "Plain of Jars",
+    "accept": [
+      "Jars",
+      "The Plain of Jars"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+    "checked": true
+  },
+  {
+    "id": "la-012",
+    "text": "Which southern river islands number four thousand?",
+    "answer": "Si Phan Don",
+    "accept": [
+      "Four Thousand Islands",
+      "4000 islands",
+      "4,000 Islands"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Si_Phan_Don",
+    "checked": true
+  },
+  {
+    "id": "la-013",
+    "text": "Which Khmer temple stands near Champasak?",
+    "answer": "Wat Phu",
+    "accept": [
+      "Vat Phou",
+      "Wat Phou",
+      "Vat Phu"
+    ],
+    "reject": [
+      "Angkor Wat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vat_Phou",
+    "checked": true
+  },
+  {
+    "id": "la-014",
+    "text": "Which golden stupa is the national symbol?",
+    "answer": "Pha That Luang",
+    "accept": [
+      "That Luang"
+    ],
+    "reject": [
+      "Wat Phu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pha_That_Luang",
+    "checked": true
+  },
+  {
+    "id": "la-015",
+    "text": "Which concrete arch looks like one in Paris?",
+    "answer": "Patuxai",
+    "accept": [
+      "Patuxay",
+      "Victory Gate"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Patuxai",
+    "checked": true
+  },
+  {
+    "id": "la-016",
+    "text": "Which cool plateau grows coffee?",
+    "answer": "Bolaven",
+    "accept": [
+      "Bolaven Plateau"
+    ],
+    "reject": [
+      "Xiangkhoang"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bolaven_Plateau",
+    "checked": true
+  },
+  {
+    "id": "la-017",
+    "text": "Which highest mountain is in the centre?",
+    "answer": "Phou Bia",
+    "accept": [
+      "Bia"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phou_Bia",
+    "checked": true
+  },
+  {
+    "id": "la-018",
+    "text": "Which seven-kilometre river cave can you boat through?",
+    "answer": "Kong Lor",
+    "accept": [
+      "Konglor",
+      "Tham Kong Lo",
+      "Kong Lo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tham_Kong_Lo",
+    "checked": true
+  },
+  {
+    "id": "la-019",
+    "text": "How many seas does Laos border?",
+    "answer": "None",
+    "accept": [
+      "0",
+      "Zero",
+      "No seas"
+    ],
+    "reject": [
+      "1",
+      "One",
+      "Two"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "checked": true
+  },
+  {
+    "id": "la-020",
+    "text": "Which spicy minced meat salad is the national dish?",
+    "answer": "Larb",
+    "accept": [
+      "Laap",
+      "Laab",
+      "Lap",
+      "Larp"
+    ],
+    "reject": [
+      "Som tam"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Larb",
+    "checked": true
+  },
+  {
+    "id": "la-021",
+    "text": "Which rice is eaten by hand from a basket?",
+    "answer": "Sticky rice",
+    "accept": [
+      "Khao niao",
+      "Glutinous rice",
+      "Khao niew",
+      "Sticky"
+    ],
+    "reject": [
+      "Jasmine rice"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Glutinous_rice",
+    "checked": true
+  },
+  {
+    "id": "la-022",
+    "text": "Which pounded green papaya salad is loved?",
+    "answer": "Tam mak hoong",
+    "accept": [
+      "Som tam",
+      "Papaya salad",
+      "Tam som"
+    ],
+    "reject": [
+      "Larb"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Green_papaya_salad",
+    "checked": true
+  },
+  {
+    "id": "la-023",
+    "text": "Which beer has a tiger's head logo?",
+    "answer": "Beerlao",
+    "accept": [
+      "Beer Lao"
+    ],
+    "reject": [
+      "Chang",
+      "Singha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beerlao",
+    "checked": true
+  },
+  {
+    "id": "la-024",
+    "text": "Which rice whisky is home-made?",
+    "answer": "Lao-Lao",
+    "accept": [
+      "Lao Lao",
+      "Laolao",
+      "Lao lao"
+    ],
+    "reject": [
+      "Mekhong"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lao-Lao",
+    "checked": true
+  },
+  {
+    "id": "la-025",
+    "text": "Which river weed snack is fried with sesame?",
+    "answer": "Kaipen",
+    "accept": [
+      "Kai pen",
+      "Khai paen"
+    ],
+    "reject": [
+      "Nori"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaipen",
+    "checked": true
+  },
+  {
+    "id": "la-026",
+    "text": "Which herby stew has a woody chilli vine in it?",
+    "answer": "Or lam",
+    "accept": [
+      "O-lam",
+      "Olam",
+      "Aw lam",
+      "O lam"
+    ],
+    "reject": [
+      "Larb"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Or_lam",
+    "checked": true
+  },
+  {
+    "id": "la-027",
+    "text": "Which long bread shows the French years?",
+    "answer": "Baguette",
+    "accept": [
+      "Khao jee",
+      "Khao jee pâté",
+      "Bread"
+    ],
+    "reject": [
+      "Ciabatta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lao_cuisine",
+    "checked": true
+  },
+  {
+    "id": "la-028",
+    "text": "What currency is used?",
+    "answer": "Kip",
+    "accept": [
+      "Lao kip"
+    ],
+    "reject": [
+      "Baht",
+      "Dong"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lao_kip",
+    "checked": true
+  },
+  {
+    "id": "la-029",
+    "text": "What is in the middle of the flag?",
+    "answer": "White circle",
+    "accept": [
+      "Circle",
+      "White disc",
+      "Moon",
+      "White moon",
+      "Disc"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Laos",
+    "checked": true
+  },
+  {
+    "id": "la-030",
+    "text": "Which white and yellow blossom is the national flower?",
+    "answer": "Frangipani",
+    "accept": [
+      "Champa",
+      "Plumeria",
+      "Dok champa"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plumeria",
+    "checked": true
+  },
+  {
+    "id": "la-031",
+    "text": "Which animals gave the country its old nickname?",
+    "answer": "Elephants",
+    "accept": [
+      "Elephant"
+    ],
+    "reject": [
+      "Tigers"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lan_Xang",
+    "checked": true
+  },
+  {
+    "id": "la-032",
+    "text": "What do monks collect each dawn?",
+    "answer": "Alms",
+    "accept": [
+      "Food",
+      "Rice",
+      "Sticky rice"
+    ],
+    "reject": [
+      "Money"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luang_Prabang",
+    "checked": true
+  },
+  {
+    "id": "la-033",
+    "text": "Which long skirt do women wear?",
+    "answer": "Sinh",
+    "accept": [
+      "Sin"
+    ],
+    "reject": [
+      "Sarong",
+      "Longyi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sinh_(clothing)",
+    "checked": true
+  },
+  {
+    "id": "la-034",
+    "text": "Which month is the water-splashing New Year in?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "January",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lao_New_Year",
+    "checked": true
+  },
+  {
+    "id": "la-035",
+    "text": "Which bamboo mouth organ is the national instrument?",
+    "answer": "Khaen",
+    "accept": [
+      "Khene",
+      "Khen"
+    ],
+    "reject": [
+      "Ranat"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khaen",
+    "checked": true
+  },
+  {
+    "id": "la-036",
+    "text": "Which thread-tying ceremony brings good luck?",
+    "answer": "Baci",
+    "accept": [
+      "Basi",
+      "Baci ceremony",
+      "Sou khuan"
+    ],
+    "reject": [
+      "Songkran"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baci",
+    "checked": true
+  },
+  {
+    "id": "la-037",
+    "text": "Which circle dance does everyone join at parties?",
+    "answer": "Lam vong",
+    "accept": [
+      "Lamvong",
+      "Lam Vong"
+    ],
+    "reject": [
+      "Apsara"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Romvong",
+    "checked": true
+  },
+  {
+    "id": "la-038",
+    "text": "Kahn from Laos is a neighbour in which cartoon: King of the ...?",
+    "answer": "Hill",
+    "accept": [
+      "King of the Hill"
+    ],
+    "reject": [
+      "The Simpsons"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/King_of_the_Hill",
+    "checked": true
+  },
+  {
+    "id": "la-039",
+    "text": "Which Suni won gymnastics gold with Hmong Lao roots?",
+    "answer": "Suni Lee",
+    "accept": [
+      "Lee",
+      "Sunisa Lee"
+    ],
+    "reject": [
+      "Simone Biles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sunisa_Lee",
+    "checked": true
+  },
+  {
+    "id": "la-040",
+    "text": "Which foot-and-net ball game uses a rattan ball?",
+    "answer": "Sepak takraw",
+    "accept": [
+      "Kataw",
+      "Takraw",
+      "Kick volleyball"
+    ],
+    "reject": [
+      "Petanque"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sepak_takraw",
+    "checked": true
+  },
+  {
+    "id": "la-041",
+    "text": "Which French boules game do old men play?",
+    "answer": "Pétanque",
+    "accept": [
+      "Petanque",
+      "Boules"
+    ],
+    "reject": [
+      "Golf"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/P%C3%A9tanque",
+    "checked": true
+  },
+  {
+    "id": "la-042",
+    "text": "Which year did Laos host the SEA Games?",
+    "answer": "2009",
+    "accept": [],
+    "reject": [
+      "2013",
+      "2005"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2009_SEA_Games",
+    "checked": true
+  }
+]

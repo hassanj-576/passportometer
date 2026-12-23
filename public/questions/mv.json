@@ -1,0 +1,611 @@
+[
+  {
+    "id": "mv-001",
+    "text": "Which European power was beaten off in 1573?",
+    "answer": "Portugal",
+    "accept": [
+      "Portuguese",
+      "The Portuguese"
+    ],
+    "reject": [
+      "Netherlands",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Thakurufaanu_al-Auzam",
+    "checked": true
+  },
+  {
+    "id": "mv-002",
+    "text": "In which year did the Maldives become independent?",
+    "answer": "1965",
+    "accept": [],
+    "reject": [
+      "1948",
+      "1968"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-003",
+    "text": "In which century did the country convert to Islam?",
+    "answer": "12th",
+    "accept": [
+      "12",
+      "Twelfth",
+      "12th century"
+    ],
+    "reject": [
+      "7th",
+      "15th"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-004",
+    "text": "Which president held an underwater cabinet meeting?",
+    "answer": "Nasheed",
+    "accept": [
+      "Mohamed Nasheed"
+    ],
+    "reject": [
+      "Gayoom"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Nasheed",
+    "checked": true
+  },
+  {
+    "id": "mv-005",
+    "text": "Which president ruled for 30 years until 2008?",
+    "answer": "Gayoom",
+    "accept": [
+      "Maumoon Abdul Gayoom",
+      "Maumoon"
+    ],
+    "reject": [
+      "Nasheed"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maumoon_Abdul_Gayoom",
+    "checked": true
+  },
+  {
+    "id": "mv-006",
+    "text": "Which famous Moroccan traveller worked here as a judge?",
+    "answer": "Ibn Battuta",
+    "accept": [
+      "Ibn Batuta"
+    ],
+    "reject": [
+      "Marco Polo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+    "checked": true
+  },
+  {
+    "id": "mv-007",
+    "text": "What is the capital?",
+    "answer": "Malé",
+    "accept": [
+      "Male"
+    ],
+    "reject": [
+      "Addu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mal%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "mv-008",
+    "text": "Which ocean is it in?",
+    "answer": "Indian Ocean",
+    "accept": [
+      "Indian"
+    ],
+    "reject": [
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-009",
+    "text": "What are the ring-shaped island groups called?",
+    "answer": "Atolls",
+    "accept": [
+      "Atoll"
+    ],
+    "reject": [
+      "Lagoons"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Atolls_of_the_Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-010",
+    "text": "What record does it hold for its height?",
+    "answer": "Lowest",
+    "accept": [
+      "Lowest country",
+      "Flattest",
+      "The lowest"
+    ],
+    "reject": [
+      "Highest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-011",
+    "text": "Which man-made island city is next to the capital?",
+    "answer": "Hulhumalé",
+    "accept": [
+      "Hulhumale"
+    ],
+    "reject": [
+      "Villingili"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hulhumal%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "mv-012",
+    "text": "Which bridge links the capital to the airport island?",
+    "answer": "Sinamalé",
+    "accept": [
+      "Sinamale",
+      "Sinamalé Bridge",
+      "Friendship Bridge",
+      "China-Maldives Friendship Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sinamal%C3%A9_Bridge",
+    "checked": true
+  },
+  {
+    "id": "mv-013",
+    "text": "Which southern atoll had a British air base?",
+    "answer": "Addu",
+    "accept": [
+      "Addu Atoll",
+      "Gan"
+    ],
+    "reject": [
+      "Baa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/RAF_Gan",
+    "checked": true
+  },
+  {
+    "id": "mv-014",
+    "text": "Which UNESCO atoll attracts manta rays to Hanifaru?",
+    "answer": "Baa",
+    "accept": [
+      "Baa Atoll"
+    ],
+    "reject": [
+      "Addu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baa_Atoll",
+    "checked": true
+  },
+  {
+    "id": "mv-015",
+    "text": "Which southern city is the second largest?",
+    "answer": "Addu City",
+    "accept": [
+      "Addu"
+    ],
+    "reject": [
+      "Kulhudhuffushi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Addu_City",
+    "checked": true
+  },
+  {
+    "id": "mv-016",
+    "text": "Which island is known for budget guesthouses near the airport?",
+    "answer": "Maafushi",
+    "accept": [],
+    "reject": [
+      "Hulhumalé"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maafushi",
+    "checked": true
+  },
+  {
+    "id": "mv-017",
+    "text": "How do most guests reach far resorts by air?",
+    "answer": "Seaplane",
+    "accept": [
+      "Seaplanes",
+      "Sea plane",
+      "Float plane"
+    ],
+    "reject": [
+      "Helicopter"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trans_Maldivian_Airways",
+    "checked": true
+  },
+  {
+    "id": "mv-018",
+    "text": "Which fish is in almost every meal?",
+    "answer": "Tuna",
+    "accept": [
+      "Skipjack tuna",
+      "Skipjack"
+    ],
+    "reject": [
+      "Salmon",
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mv-019",
+    "text": "Which tuna, coconut and onion mix is for breakfast?",
+    "answer": "Mas huni",
+    "accept": [
+      "Mashuni",
+      "Mas-huni"
+    ],
+    "reject": [
+      "Garudhiya"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mas_huni",
+    "checked": true
+  },
+  {
+    "id": "mv-020",
+    "text": "Which clear fish broth is served with rice?",
+    "answer": "Garudhiya",
+    "accept": [
+      "Garudiya"
+    ],
+    "reject": [
+      "Rihaakuru"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Garudhiya",
+    "checked": true
+  },
+  {
+    "id": "mv-021",
+    "text": "Which thick brown fish paste is boiled for hours?",
+    "answer": "Rihaakuru",
+    "accept": [
+      "Rihakuru"
+    ],
+    "reject": [
+      "Garudhiya"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rihaakuru",
+    "checked": true
+  },
+  {
+    "id": "mv-022",
+    "text": "Which flat bread goes with breakfast tuna?",
+    "answer": "Roshi",
+    "accept": [
+      "Chapati",
+      "Huni roshi"
+    ],
+    "reject": [
+      "Naan"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mv-023",
+    "text": "Which fried tuna snack balls are for tea time?",
+    "answer": "Gulha",
+    "accept": [
+      "Bajiya",
+      "Masroshi"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mv-024",
+    "text": "Which tree gives food, drink, rope and is on the coat of arms?",
+    "answer": "Coconut",
+    "accept": [
+      "Coconut palm",
+      "Palm",
+      "Coconut tree"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_the_Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-025",
+    "text": "What is the language called?",
+    "answer": "Dhivehi",
+    "accept": [
+      "Maldivian",
+      "Divehi"
+    ],
+    "reject": [
+      "Sinhala",
+      "Arabic"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maldivian_language",
+    "checked": true
+  },
+  {
+    "id": "mv-026",
+    "text": "What is unusual about the Thaana script's direction?",
+    "answer": "Right to left",
+    "accept": [
+      "Right-to-left",
+      "It goes right to left",
+      "Written right to left"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thaana",
+    "checked": true
+  },
+  {
+    "id": "mv-027",
+    "text": "What currency is used?",
+    "answer": "Rufiyaa",
+    "accept": [
+      "Maldivian rufiyaa",
+      "Rufiya"
+    ],
+    "reject": [
+      "Rupee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maldivian_rufiyaa",
+    "checked": true
+  },
+  {
+    "id": "mv-028",
+    "text": "Which day starts the weekend?",
+    "answer": "Friday",
+    "accept": [],
+    "reject": [
+      "Sunday"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Workweek_and_weekend",
+    "checked": true
+  },
+  {
+    "id": "mv-029",
+    "text": "What shape is on the green of the flag?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon",
+      "White crescent"
+    ],
+    "reject": [
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-030",
+    "text": "What is the only state religion?",
+    "answer": "Islam",
+    "accept": [
+      "Muslim",
+      "Sunni Islam"
+    ],
+    "reject": [
+      "Buddhism"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Islam_in_the_Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-031",
+    "text": "Which small shells were once used as money?",
+    "answer": "Cowrie",
+    "accept": [
+      "Cowries",
+      "Cowry",
+      "Cowrie shells"
+    ],
+    "reject": [
+      "Clam"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shell_money",
+    "checked": true
+  },
+  {
+    "id": "mv-032",
+    "text": "What makes the beaches glow at night?",
+    "answer": "Plankton",
+    "accept": [
+      "Bioluminescence",
+      "Bioluminescent plankton",
+      "Phytoplankton"
+    ],
+    "reject": [
+      "Crabs"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vaadhoo_(Raa_Atoll)",
+    "checked": true
+  },
+  {
+    "id": "mv-033",
+    "text": "Which drum music came from Africa?",
+    "answer": "Boduberu",
+    "accept": [
+      "Bodu beru"
+    ],
+    "reject": [
+      "Bandiyaa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boduberu",
+    "checked": true
+  },
+  {
+    "id": "mv-034",
+    "text": "Which red, black and yellow craft is from Thulhaadhoo?",
+    "answer": "Lacquerwork",
+    "accept": [
+      "Lacquer",
+      "Laajehun",
+      "Lacquer work"
+    ],
+    "reject": [
+      "Pottery"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thulhaadhoo",
+    "checked": true
+  },
+  {
+    "id": "mv-035",
+    "text": "Which old mosque in the capital has carved coral walls?",
+    "answer": "Friday Mosque",
+    "accept": [
+      "Hukuru Miskiy",
+      "Old Friday Mosque",
+      "Malé Friday Mosque"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mal%C3%A9_Friday_Mosque",
+    "checked": true
+  },
+  {
+    "id": "mv-036",
+    "text": "Which long-haired sea monster legend was chased by a saint?",
+    "answer": "Rannamaari",
+    "accept": [
+      "Ranna Maari",
+      "Rannamari"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rannamaari",
+    "checked": true
+  },
+  {
+    "id": "mv-037",
+    "text": "Which sport is the most played by the islanders?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_the_Maldives",
+    "checked": true
+  },
+  {
+    "id": "mv-038",
+    "text": "Which striker called Dhagandey is a legend?",
+    "answer": "Ali Ashfaq",
+    "accept": [
+      "Ashfaq"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ali_Ashfaq",
+    "checked": true
+  },
+  {
+    "id": "mv-039",
+    "text": "Which regional football cup did they win in 2008 and 2018?",
+    "answer": "SAFF",
+    "accept": [
+      "SAFF Championship",
+      "SAFF Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/SAFF_Championship",
+    "checked": true
+  }
+]

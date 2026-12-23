@@ -1,0 +1,597 @@
+[
+  {
+    "id": "dm-001",
+    "text": "Which native people have their own territory here?",
+    "answer": "Kalinago",
+    "accept": [
+      "Caribs",
+      "Carib",
+      "Island Caribs"
+    ],
+    "reject": [
+      "Arawak",
+      "Maya"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kalinago_Territory",
+    "checked": true
+  },
+  {
+    "id": "dm-002",
+    "text": "In which year did Dominica become independent?",
+    "answer": "1978",
+    "accept": [],
+    "reject": [
+      "1981",
+      "1967"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-003",
+    "text": "Which woman prime minister was the Iron Lady of the Caribbean?",
+    "answer": "Eugenia Charles",
+    "accept": [
+      "Charles",
+      "Mary Eugenia Charles"
+    ],
+    "reject": [
+      "Mia Mottley"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eugenia_Charles",
+    "checked": true
+  },
+  {
+    "id": "dm-004",
+    "text": "Which explorer named the island after Sunday?",
+    "answer": "Columbus",
+    "accept": [
+      "Christopher Columbus"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-005",
+    "text": "What is the capital?",
+    "answer": "Roseau",
+    "accept": [],
+    "reject": [
+      "Portsmouth",
+      "Castries"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Roseau",
+    "checked": true
+  },
+  {
+    "id": "dm-006",
+    "text": "Which second town is by the Cabrits?",
+    "answer": "Portsmouth",
+    "accept": [],
+    "reject": [
+      "Marigot"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Portsmouth%2C_Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-007",
+    "text": "Which steaming lake is reached by a hard day's hike?",
+    "answer": "Boiling Lake",
+    "accept": [
+      "The Boiling Lake"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boiling_Lake",
+    "checked": true
+  },
+  {
+    "id": "dm-008",
+    "text": "Which twin waterfalls are near Laudat?",
+    "answer": "Trafalgar",
+    "accept": [
+      "Trafalgar Falls"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trafalgar%2C_Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-009",
+    "text": "Which national park is on UNESCO's list?",
+    "answer": "Trois Pitons",
+    "accept": [
+      "Morne Trois Pitons",
+      "Morne Trois Pitons National Park"
+    ],
+    "reject": [
+      "Cabrits"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Morne_Trois_Pitons_National_Park",
+    "checked": true
+  },
+  {
+    "id": "dm-010",
+    "text": "Which is the highest mountain?",
+    "answer": "Diablotins",
+    "accept": [
+      "Morne Diablotins",
+      "Morne Diablotin"
+    ],
+    "reject": [
+      "Trois Pitons"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Morne_Diablotins",
+    "checked": true
+  },
+  {
+    "id": "dm-011",
+    "text": "Which river boat trip was in \"Pirates of the Caribbean\"?",
+    "answer": "Indian River",
+    "accept": [
+      "Indian"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indian_River_(Dominica)",
+    "checked": true
+  },
+  {
+    "id": "dm-012",
+    "text": "Which British fort stands on the Cabrits?",
+    "answer": "Fort Shirley",
+    "accept": [
+      "Shirley"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cabrits_National_Park",
+    "checked": true
+  },
+  {
+    "id": "dm-013",
+    "text": "What is the island's nickname?",
+    "answer": "Nature Island",
+    "accept": [
+      "The Nature Island",
+      "Nature Isle",
+      "The Nature Isle"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-014",
+    "text": "Which leafy soup is the national dish since 2013?",
+    "answer": "Callaloo",
+    "accept": [
+      "Calaloo"
+    ],
+    "reject": [
+      "Pepperpot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Callaloo",
+    "checked": true
+  },
+  {
+    "id": "dm-015",
+    "text": "The big frog once eaten here is called \"mountain ...\" what?",
+    "answer": "Chicken",
+    "accept": [
+      "Mountain chicken"
+    ],
+    "reject": [
+      "Bullfrog"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leptodactylus_fallax",
+    "checked": true
+  },
+  {
+    "id": "dm-016",
+    "text": "Which fried breads go with saltfish for breakfast?",
+    "answer": "Bakes",
+    "accept": [
+      "Bake",
+      "Fried bakes"
+    ],
+    "reject": [
+      "Roti"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dm-017",
+    "text": "Which root is made into bread by the native people?",
+    "answer": "Cassava",
+    "accept": [
+      "Manioc",
+      "Yuca"
+    ],
+    "reject": [
+      "Yam",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalinago",
+    "checked": true
+  },
+  {
+    "id": "dm-018",
+    "text": "Which rainforest rum is made at a water-wheel mill?",
+    "answer": "Macoucherie",
+    "accept": [
+      "Macoucherie Rum"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dm-019",
+    "text": "Which beer has a parrot-coloured label?",
+    "answer": "Kubuli",
+    "accept": [],
+    "reject": [
+      "Carib",
+      "Wadadli"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dm-020",
+    "text": "What are boiled root vegetables and plantains called here?",
+    "answer": "Provisions",
+    "accept": [
+      "Ground provisions",
+      "Provision"
+    ],
+    "reject": [
+      "Dumplings"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dm-021",
+    "text": "Which yellow fruit was the main export?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-022",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "dm-023",
+    "text": "Which bird is on the flag?",
+    "answer": "Sisserou",
+    "accept": [
+      "Parrot",
+      "Sisserou parrot",
+      "Imperial amazon",
+      "Imperial parrot"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-024",
+    "text": "What rare colour is the parrot on the flag?",
+    "answer": "Purple",
+    "accept": [
+      "Violet"
+    ],
+    "reject": [
+      "Blue",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-025",
+    "text": "What are the islanders called?",
+    "answer": "Dominicans",
+    "accept": [
+      "Dominican"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-026",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "French",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominica",
+    "checked": true
+  },
+  {
+    "id": "dm-027",
+    "text": "Which French-based language do many also speak?",
+    "answer": "Kwéyòl",
+    "accept": [
+      "Kweyol",
+      "Creole",
+      "Patois",
+      "Antillean Creole",
+      "French Creole"
+    ],
+    "reject": [
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antillean_Creole",
+    "checked": true
+  },
+  {
+    "id": "dm-028",
+    "text": "Which hurricane tore off nearly every roof in 2017?",
+    "answer": "Maria",
+    "accept": [
+      "Hurricane Maria"
+    ],
+    "reject": [
+      "Irma"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hurricane_Maria",
+    "checked": true
+  },
+  {
+    "id": "dm-029",
+    "text": "Which whales live here all year?",
+    "answer": "Sperm whales",
+    "accept": [
+      "Sperm whale",
+      "Sperm"
+    ],
+    "reject": [
+      "Humpback",
+      "Blue whale"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sperm_whale",
+    "checked": true
+  },
+  {
+    "id": "dm-030",
+    "text": "Which October festival celebrates Creole music?",
+    "answer": "World Creole",
+    "accept": [
+      "World Creole Music Festival",
+      "Creole Festival"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/World_Creole_Music_Festival",
+    "checked": true
+  },
+  {
+    "id": "dm-031",
+    "text": "Which writer of \"Wide Sargasso Sea\" was born here?",
+    "answer": "Jean Rhys",
+    "accept": [
+      "Rhys"
+    ],
+    "reject": [
+      "Kincaid"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jean_Rhys",
+    "checked": true
+  },
+  {
+    "id": "dm-032",
+    "text": "Which dance music did Gordon Henderson create?",
+    "answer": "Cadence-lypso",
+    "accept": [
+      "Cadence",
+      "Cadence lypso"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cadence-lypso",
+    "checked": true
+  },
+  {
+    "id": "dm-033",
+    "text": "Which 1990s band made bouyon music?",
+    "answer": "WCK",
+    "accept": [
+      "Windward Caribbean Kulture"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bouyon_music",
+    "checked": true
+  },
+  {
+    "id": "dm-034",
+    "text": "Which bright checked cloth is part of national dress?",
+    "answer": "Madras",
+    "accept": [
+      "Madras cloth"
+    ],
+    "reject": [
+      "Tartan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madras_(cloth)",
+    "checked": true
+  },
+  {
+    "id": "dm-035",
+    "text": "What is Dominica's carnival called?",
+    "answer": "Mas Domnik",
+    "accept": [
+      "Carnival",
+      "Dominica Carnival"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carnival",
+    "checked": true
+  },
+  {
+    "id": "dm-036",
+    "text": "Which long walking trail crosses the entire island?",
+    "answer": "Waitukubuli",
+    "accept": [
+      "Waitukubuli National Trail"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Waitukubuli_Trail",
+    "checked": true
+  },
+  {
+    "id": "dm-037",
+    "text": "Which triple jumper won Dominica's first gold in 2024?",
+    "answer": "Thea LaFond",
+    "accept": [
+      "LaFond",
+      "La Fond"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thea_LaFond",
+    "checked": true
+  },
+  {
+    "id": "dm-038",
+    "text": "Which event did Thea LaFond win Olympic gold in?",
+    "answer": "Triple jump",
+    "accept": [
+      "Triple-jump"
+    ],
+    "reject": [
+      "Long jump"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thea_LaFond",
+    "checked": true
+  },
+  {
+    "id": "dm-039",
+    "text": "Which Dominican off-spinner played for the West Indies?",
+    "answer": "Shillingford",
+    "accept": [
+      "Shane Shillingford"
+    ],
+    "reject": [
+      "Narine"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shane_Shillingford",
+    "checked": true
+  },
+  {
+    "id": "dm-040",
+    "text": "Which cricket ground opened in 2007 in the capital?",
+    "answer": "Windsor Park",
+    "accept": [],
+    "reject": [
+      "Kensington Oval"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+    "checked": true
+  }
+]

@@ -1,0 +1,41 @@
+Which country ruled the east for 400 years?|Portugal|Portuguese|Netherlands;Spain|hi e|Portuguese Timor|Portug
+Which country invaded in 1975?|Indonesia||Australia;Japan|hi e|East Timor|1975
+In which year did it become fully independent?|2002||1999;1975|hi m|East Timor|2002
+Which guerrilla leader became the first president?|Xanana Gusmão|Gusmão;Gusmao;Xanana;Xanana Gusmao|Ramos-Horta|hi m|Xanana Gusmão|first
+Which diplomat shared the 1996 Nobel Peace Prize?|Ramos-Horta|José Ramos-Horta;Ramos Horta;Horta;Jose Ramos-Horta;Belo|Gusmão|hi m|José Ramos-Horta|1996
+Which bishop shared the 1996 Nobel Peace Prize?|Belo|Carlos Belo;Bishop Belo;Ximenes Belo|Tutu|hi h|Carlos Filipe Ximenes Belo|1996
+In which cemetery were protesters shot in 1991?|Santa Cruz|Santa Cruz cemetery||hi h|Santa Cruz massacre|1991
+What is the capital?|Dili|Díli|Baucau|pl e|Dili|capital
+Which country has the other half of the island?|Indonesia||Australia|pl e|Timor|Indonesia
+Which giant statue looks over the capital's bay?|Cristo Rei|Christ;Jesus;Christ the King|Buddha|pl e|Cristo Rei of Dili|(Christ|statue)
+Which is the highest mountain?|Ramelau|Mount Ramelau;Tatamailau|Matebian|pl m|Mount Ramelau|highest
+Which island is a diving spot opposite the capital?|Atauro|Ataúro;Atauro Island|Jaco|pl m|Atauro Island|(div|reef)
+Which uninhabited sacred island is at the eastern tip?|Jaco|Jaco Island|Atauro|pl m|Jaco Island|(uninhabited|sacred)
+Which second city has a hilltop old town?|Baucau||Suai|pl m|Baucau|second
+Which part of the country is cut off in the west?|Oecusse|Oecussi;Oé-Cusse|Lautém|pl h|Oecusse|(exclave|coastal)
+Which national park covers the eastern tip?|Konis Santana|Nino Konis Santana||pl h|Nino Konis Santana National Park|[Pp]ark
+Which big lake has crocodiles in the east?|Ira Lalaro|Iralalaro||pl h|Ira Lalaro|(lake|crocodile)
+Which continent does it belong to?|Asia|Southeast Asia;South East Asia|Oceania;Africa|pl e|East Timor|Asia
+Which reptile is the island said to be made from?|Crocodile|Crocodiles;Croc|Snake;Turtle|ev e|Timor|crocodile
+What does "Timor" mean in Malay?|East||West;Island|ev m|Timor|east
+Which hot drink is the main export crop?|Coffee|Café|Tea;Cocoa|fo e|Economy of East Timor|coffee
+Which grilled mackerel dish has a tamarind marinade?|Ikan sabuko|Ikan;Sabuko;Ikan pepes|Satay|fo h|East Timorese cuisine|sabuko
+Which maize, bean and pumpkin dish is a staple?|Batar da'an|Batar daan;Batar|Budu|fo m|East Timorese cuisine|[Bb]atar
+Which lime and tomato relish is spicy?|Budu|Ai-manas;Ai manas|Sambal|fo h|East Timorese cuisine|([Bb]udu|[Aa]i-?manas)
+Which grain is eaten most days?|Rice|Maize;Corn|Wheat|fo e|East Timorese cuisine|rice
+Which Portuguese-style bean and pork stew is eaten here?|Feijoada|Fejoada|Paella|fo m|Feijoada|Timor
+Which palm drink is called tua?|Palm wine|Tua;Tua mutin;Tuak|Beer|fo m|Palm wine|Timor
+Which two official languages: Portuguese and ...?|Tetum|Tetun|Indonesian;English|ev e|Tetum language|official
+What currency is used?|US dollar|Dollar;USD;Dollars|Rupiah;Euro|ev e|East Timor centavo coins|dollar
+Which religion do most people follow?|Catholicism|Catholic;Roman Catholic;Christianity;Christian|Islam|ev e|Religion in East Timor|Catholic
+What is on the black triangle of the flag?|Star|White star;A star|Sun;Crescent|ev e|Flag of East Timor|star
+What liquid treasure lies in the Timor Sea?|Oil|Oil and gas;Gas;Petroleum;Natural gas|Gold|ev m|Economy of East Timor|(oil|petroleum)
+Which month marks Restoration of Independence Day?|May|20 May|August;November|ev m|Public holidays in East Timor|May
+Which hand-woven cloth is made on back looms?|Tais||Batik;Ikat|cu e|Tais|(weav|cloth|textile)
+Which thatched house on stilts is sacred?|Uma lulik|Uma Lulik;Lulik|Longhouse|cu m|Uma Lulik|(sacred|house)
+Which film told of the five journalists killed in 1975?|Balibo||The Killing Fields|cu m|Balibo (film)|1975
+Which local-language film was the first feature made here?|Beatriz's War|A Guerra da Beatriz;Beatriz|Balibo|cu h|Beatriz's War|first
+Which betting sport with birds draws crowds?|Cockfighting|Cock fighting;Cockfight;Cock fight|Falconry|cu m|Cockfight|(Timor|cock)
+Which cycling race is named after the country?|Tour de Timor|Tour of Timor|Tour de France|sp m|Tour de Timor|(cycl|bike)
+Which winter Olympian skied for the country in 2014?|Gonçalves|Yohan Goutt Gonçalves;Yohan Gonçalves;Goutt Gonçalves;Goncalves||sp h|Yohan Goutt Gonçalves|(ski|2014)
+Which sport is the most popular?|Football|Soccer|Basketball|sp e|East Timor national football team|football

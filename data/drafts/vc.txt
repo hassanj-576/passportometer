@@ -1,0 +1,33 @@
+Which people, descended from Africans and Caribs, fought the British?|Garifuna|Garinagu;Black Caribs;Black Carib;Kalinago|Maroons|hi e|Garifuna|Saint Vincent
+Which chief is the national hero?|Chatoyer|Joseph Chatoyer|Bussa|hi m|Joseph Chatoyer|(chief|hero)
+In which year did the country become independent?|1979||1978;1981|hi m|Saint Vincent and the Grenadines|1979
+Which plant did Captain Bligh bring here in 1793?|Breadfruit||Banana;Mango|hi h|Breadfruit|(Bligh|breadfruit)
+Which small island were the Garifuna exiled to in 1797?|Balliceaux|Baliceaux|Mustique|hi h|Baliceaux|Garifuna
+What is the capital?|Kingstown||Kingston;Georgetown|pl e|Kingstown|capital
+Which volcano erupted in 2021?|La Soufrière|Soufrière;Soufriere;La Soufriere|Pelée|pl e|La Soufrière (volcano)|2021
+Which private island is loved by rock stars?|Mustique||Bequia;Canouan|pl e|Mustique|private
+Which island is known for model boats and whaling?|Bequia||Union Island|pl m|Bequia|(boat|whal)
+Which tiny uninhabited cays are a marine park?|Tobago Cays|The Tobago Cays|Grenadines|pl m|Tobago Cays|(uninhabited|marine|Marine)
+Which island is a kitesurfing hub at Clifton?|Union Island|Union|Bequia|pl h|Union Island|(Clifton|kite)
+Which fort overlooks the capital?|Fort Charlotte|Charlotte||pl m|Kingstown|(Fort Charlotte|fort)
+Which gardens are the oldest of their kind in the Americas?|Botanical|Botanic Gardens;Botanical Gardens;Botanic||pl m|Kingstown|([Bb]otanic)
+Which island has a big resort and golf course?|Canouan||Mayreau|pl h|Canouan|(golf|resort)
+Which root starch is the island the top producer of?|Arrowroot|Arrow root|Cassava;Potato|fo e|Arrowroot|Vincent
+Which yellow fruit was the top crop?|Banana|Bananas;Plantain|Mango|fo e|Economy of Saint Vincent and the Grenadines|banana
+Which grated coconut and cassava parcel is steamed in leaves?|Ducana|Dukuna;Dukna;Doucouna|Conkies|fo h|Ducana|(Vincent|coconut)
+What currency is used?|EC dollar|Dollar;Eastern Caribbean dollar;XCD;East Caribbean dollar|Pound|ev e|Eastern Caribbean dollar|Vincent
+How many green diamonds are on the flag?|3|Three|4;2|ev e|Flag of Saint Vincent and the Grenadines|(three|diamond)
+Which letter do the diamonds form?|V||S;G|ev m|Flag of Saint Vincent and the Grenadines|V
+What are the islanders called for short?|Vincies|Vincy;Vincentian;Vincentians;Vincie|Bajans|ev e|Saint Vincent and the Grenadines|Vincentian
+Which native name means "Land of the Blessed"?|Hairoun|Hairouna;Hairoon|Wadadli|ev m|Saint Vincent (Saint Vincent and the Grenadines)|Hairoun
+Which tree, sharing the volcano's name, has the national flower?|Soufriere|Soufriere tree;Soufrière;Soufrière tree;Spachea perforata|Hibiscus|ev h|Spachea perforata|(national flower|Vincent)
+Which soca hit by Kevin Lyttle went global in 2004?|Turn Me On|Turn me on|Hot Hot Hot|cu e|Turn Me On (Kevin Lyttle song)|2004
+Which film pirate was shot here: Captain Jack ...?|Sparrow|Jack Sparrow|Morgan|cu m|Pirates of the Caribbean: The Curse of the Black Pearl|Vincent
+Which drum-led music has shak-shak and call and response?|Big Drum|Big drum;Big Drum dance||cu h|Music of Saint Vincent and the Grenadines|[Bb]ig [Dd]rum
+Which royal had a villa on the private island?|Margaret|Princess Margaret;Princess Margret|Diana;Anne|cu m|Princess Margaret, Countess of Snowdon|Mustique
+Which island did Mick Jagger and David Bowie buy homes on?|Mustique||Bequia|cu m|Mustique|(Jagger|Bowie)
+Which NBA player came from Canouan?|Foyle|Adonal Foyle||sp h|Adonal Foyle|(Canouan|Vincent)
+Which WNBA star was born on Saint Vincent?|Sophia Young|Young;Sophia Young-Malcolm||sp h|Sophia Young|(Vincent|WNBA)
+Which sport is played at Arnos Vale?|Cricket||Baseball|sp e|Arnos Vale Stadium|cricket
+What is the football team called?|Vincy Heat|Heat||sp m|Saint Vincent and the Grenadines national football team|Vincy Heat
+Which team sport on grass do the Windward Islands play together?|Cricket||Netball|sp m|Windward Islands cricket team|cricket

@@ -1,0 +1,646 @@
+[
+  {
+    "id": "tl-001",
+    "text": "Which country ruled the east for 400 years?",
+    "answer": "Portugal",
+    "accept": [
+      "Portuguese"
+    ],
+    "reject": [
+      "Netherlands",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Timor",
+    "checked": true
+  },
+  {
+    "id": "tl-002",
+    "text": "Which country invaded in 1975?",
+    "answer": "Indonesia",
+    "accept": [],
+    "reject": [
+      "Australia",
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-003",
+    "text": "In which year did it become fully independent?",
+    "answer": "2002",
+    "accept": [],
+    "reject": [
+      "1999",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-004",
+    "text": "Which guerrilla leader became the first president?",
+    "answer": "Xanana Gusmão",
+    "accept": [
+      "Gusmão",
+      "Gusmao",
+      "Xanana",
+      "Xanana Gusmao"
+    ],
+    "reject": [
+      "Ramos-Horta"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o",
+    "checked": true
+  },
+  {
+    "id": "tl-005",
+    "text": "Which diplomat shared the 1996 Nobel Peace Prize?",
+    "answer": "Ramos-Horta",
+    "accept": [
+      "José Ramos-Horta",
+      "Ramos Horta",
+      "Horta",
+      "Jose Ramos-Horta",
+      "Belo"
+    ],
+    "reject": [
+      "Gusmão"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta",
+    "checked": true
+  },
+  {
+    "id": "tl-006",
+    "text": "Which bishop shared the 1996 Nobel Peace Prize?",
+    "answer": "Belo",
+    "accept": [
+      "Carlos Belo",
+      "Bishop Belo",
+      "Ximenes Belo"
+    ],
+    "reject": [
+      "Tutu"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carlos_Filipe_Ximenes_Belo",
+    "checked": true
+  },
+  {
+    "id": "tl-007",
+    "text": "In which cemetery were protesters shot in 1991?",
+    "answer": "Santa Cruz",
+    "accept": [
+      "Santa Cruz cemetery"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Santa_Cruz_massacre",
+    "checked": true
+  },
+  {
+    "id": "tl-008",
+    "text": "What is the capital?",
+    "answer": "Dili",
+    "accept": [
+      "Díli"
+    ],
+    "reject": [
+      "Baucau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dili",
+    "checked": true
+  },
+  {
+    "id": "tl-009",
+    "text": "Which country has the other half of the island?",
+    "answer": "Indonesia",
+    "accept": [],
+    "reject": [
+      "Australia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor",
+    "checked": true
+  },
+  {
+    "id": "tl-010",
+    "text": "Which giant statue looks over the capital's bay?",
+    "answer": "Cristo Rei",
+    "accept": [
+      "Christ",
+      "Jesus",
+      "Christ the King"
+    ],
+    "reject": [
+      "Buddha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cristo_Rei_of_Dili",
+    "checked": true
+  },
+  {
+    "id": "tl-011",
+    "text": "Which is the highest mountain?",
+    "answer": "Ramelau",
+    "accept": [
+      "Mount Ramelau",
+      "Tatamailau"
+    ],
+    "reject": [
+      "Matebian"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tatamailau",
+    "checked": true
+  },
+  {
+    "id": "tl-012",
+    "text": "Which island is a diving spot opposite the capital?",
+    "answer": "Atauro",
+    "accept": [
+      "Ataúro",
+      "Atauro Island"
+    ],
+    "reject": [
+      "Jaco"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Atauro",
+    "checked": true
+  },
+  {
+    "id": "tl-013",
+    "text": "Which uninhabited sacred island is at the eastern tip?",
+    "answer": "Jaco",
+    "accept": [
+      "Jaco Island"
+    ],
+    "reject": [
+      "Atauro"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaco_Island",
+    "checked": true
+  },
+  {
+    "id": "tl-014",
+    "text": "Which second city has a hilltop old town?",
+    "answer": "Baucau",
+    "accept": [],
+    "reject": [
+      "Suai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baucau",
+    "checked": true
+  },
+  {
+    "id": "tl-015",
+    "text": "Which part of the country is cut off in the west?",
+    "answer": "Oecusse",
+    "accept": [
+      "Oecussi",
+      "Oé-Cusse"
+    ],
+    "reject": [
+      "Lautém"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oecusse",
+    "checked": true
+  },
+  {
+    "id": "tl-016",
+    "text": "Which national park covers the eastern tip?",
+    "answer": "Konis Santana",
+    "accept": [
+      "Nino Konis Santana"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nino_Konis_Santana_National_Park",
+    "checked": true
+  },
+  {
+    "id": "tl-017",
+    "text": "Which big lake has crocodiles in the east?",
+    "answer": "Ira Lalaro",
+    "accept": [
+      "Iralalaro"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ira_Lalaro",
+    "checked": true
+  },
+  {
+    "id": "tl-018",
+    "text": "Which continent does it belong to?",
+    "answer": "Asia",
+    "accept": [
+      "Southeast Asia",
+      "South East Asia"
+    ],
+    "reject": [
+      "Oceania",
+      "Africa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-019",
+    "text": "Which reptile is the island said to be made from?",
+    "answer": "Crocodile",
+    "accept": [
+      "Crocodiles",
+      "Croc"
+    ],
+    "reject": [
+      "Snake",
+      "Turtle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor",
+    "checked": true
+  },
+  {
+    "id": "tl-020",
+    "text": "What does \"Timor\" mean in Malay?",
+    "answer": "East",
+    "accept": [],
+    "reject": [
+      "West",
+      "Island"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timor",
+    "checked": true
+  },
+  {
+    "id": "tl-021",
+    "text": "Which hot drink is the main export crop?",
+    "answer": "Coffee",
+    "accept": [
+      "Café"
+    ],
+    "reject": [
+      "Tea",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-022",
+    "text": "Which grilled mackerel dish has a tamarind marinade?",
+    "answer": "Ikan sabuko",
+    "accept": [
+      "Ikan",
+      "Sabuko",
+      "Ikan pepes"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-023",
+    "text": "Which maize, bean and pumpkin dish is a staple?",
+    "answer": "Batar da'an",
+    "accept": [
+      "Batar daan",
+      "Batar"
+    ],
+    "reject": [
+      "Budu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-024",
+    "text": "Which lime and tomato relish is spicy?",
+    "answer": "Budu",
+    "accept": [
+      "Ai-manas",
+      "Ai manas"
+    ],
+    "reject": [
+      "Sambal"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-025",
+    "text": "Which grain is eaten most days?",
+    "answer": "Rice",
+    "accept": [
+      "Maize",
+      "Corn"
+    ],
+    "reject": [
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-026",
+    "text": "Which Portuguese-style bean and pork stew is eaten here?",
+    "answer": "Feijoada",
+    "accept": [
+      "Fejoada"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Feijoada",
+    "checked": true
+  },
+  {
+    "id": "tl-027",
+    "text": "Which palm drink is called tua?",
+    "answer": "Palm wine",
+    "accept": [
+      "Tua",
+      "Tua mutin",
+      "Tuak"
+    ],
+    "reject": [
+      "Beer"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palm_wine",
+    "checked": true
+  },
+  {
+    "id": "tl-028",
+    "text": "Which two official languages: Portuguese and ...?",
+    "answer": "Tetum",
+    "accept": [
+      "Tetun"
+    ],
+    "reject": [
+      "Indonesian",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tetun_language",
+    "checked": true
+  },
+  {
+    "id": "tl-029",
+    "text": "What currency is used?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "Dollars"
+    ],
+    "reject": [
+      "Rupiah",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor-Leste_centavo_coins",
+    "checked": true
+  },
+  {
+    "id": "tl-030",
+    "text": "Which religion do most people follow?",
+    "answer": "Catholicism",
+    "accept": [
+      "Catholic",
+      "Roman Catholic",
+      "Christianity",
+      "Christian"
+    ],
+    "reject": [
+      "Islam"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Religion_in_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-031",
+    "text": "What is on the black triangle of the flag?",
+    "answer": "Star",
+    "accept": [
+      "White star",
+      "A star"
+    ],
+    "reject": [
+      "Sun",
+      "Crescent"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-032",
+    "text": "What liquid treasure lies in the Timor Sea?",
+    "answer": "Oil",
+    "accept": [
+      "Oil and gas",
+      "Gas",
+      "Petroleum",
+      "Natural gas"
+    ],
+    "reject": [
+      "Gold"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-033",
+    "text": "Which month marks Restoration of Independence Day?",
+    "answer": "May",
+    "accept": [
+      "20 May"
+    ],
+    "reject": [
+      "August",
+      "November"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Timor-Leste",
+    "checked": true
+  },
+  {
+    "id": "tl-034",
+    "text": "Which hand-woven cloth is made on back looms?",
+    "answer": "Tais",
+    "accept": [],
+    "reject": [
+      "Batik",
+      "Ikat"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tais",
+    "checked": true
+  },
+  {
+    "id": "tl-035",
+    "text": "Which thatched house on stilts is sacred?",
+    "answer": "Uma lulik",
+    "accept": [
+      "Uma Lulik",
+      "Lulik"
+    ],
+    "reject": [
+      "Longhouse"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uma_Lulik",
+    "checked": true
+  },
+  {
+    "id": "tl-036",
+    "text": "Which film told of the five journalists killed in 1975?",
+    "answer": "Balibo",
+    "accept": [],
+    "reject": [
+      "The Killing Fields"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Balibo_(film)",
+    "checked": true
+  },
+  {
+    "id": "tl-037",
+    "text": "Which local-language film was the first feature made here?",
+    "answer": "Beatriz's War",
+    "accept": [
+      "A Guerra da Beatriz",
+      "Beatriz"
+    ],
+    "reject": [
+      "Balibo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Beatriz's_War",
+    "checked": true
+  },
+  {
+    "id": "tl-038",
+    "text": "Which betting sport with birds draws crowds?",
+    "answer": "Cockfighting",
+    "accept": [
+      "Cock fighting",
+      "Cockfight",
+      "Cock fight"
+    ],
+    "reject": [
+      "Falconry"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cockfighting",
+    "checked": true
+  },
+  {
+    "id": "tl-039",
+    "text": "Which cycling race is named after the country?",
+    "answer": "Tour de Timor",
+    "accept": [
+      "Tour of Timor"
+    ],
+    "reject": [
+      "Tour de France"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tour_de_Timor",
+    "checked": true
+  },
+  {
+    "id": "tl-040",
+    "text": "Which winter Olympian skied for the country in 2014?",
+    "answer": "Gonçalves",
+    "accept": [
+      "Yohan Goutt Gonçalves",
+      "Yohan Gonçalves",
+      "Goutt Gonçalves",
+      "Goncalves"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yohan_Goutt_Gon%C3%A7alves",
+    "checked": true
+  },
+  {
+    "id": "tl-041",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timor-Leste_national_football_team",
+    "checked": true
+  }
+]

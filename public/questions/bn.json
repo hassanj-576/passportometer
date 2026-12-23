@@ -1,0 +1,625 @@
+[
+  {
+    "id": "bn-001",
+    "text": "Which family title does the ruler hold?",
+    "answer": "Sultan",
+    "accept": [],
+    "reject": [
+      "King",
+      "Emir"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hassanal_Bolkiah",
+    "checked": true
+  },
+  {
+    "id": "bn-002",
+    "text": "Who became ruler in 1967?",
+    "answer": "Bolkiah",
+    "accept": [
+      "Hassanal Bolkiah"
+    ],
+    "reject": [
+      "Omar Ali Saifuddien"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hassanal_Bolkiah",
+    "checked": true
+  },
+  {
+    "id": "bn-003",
+    "text": "In which year did Brunei become independent?",
+    "answer": "1984",
+    "accept": [],
+    "reject": [
+      "1963",
+      "1957"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-004",
+    "text": "Which country protected Brunei until independence?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Netherlands",
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-005",
+    "text": "Which sultan's 1500s navy earned a singing nickname?",
+    "answer": "Bolkiah",
+    "accept": [
+      "Sultan Bolkiah",
+      "Nakhoda Ragam"
+    ],
+    "reject": [
+      "Omar Ali"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bolkiah",
+    "checked": true
+  },
+  {
+    "id": "bn-006",
+    "text": "What black treasure was found at Seria in 1929?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Coal"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seria",
+    "checked": true
+  },
+  {
+    "id": "bn-007",
+    "text": "What is the capital?",
+    "answer": "BSB",
+    "accept": [
+      "Bandar Seri Begawan",
+      "Bandar"
+    ],
+    "reject": [
+      "Kuala Belait"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bandar_Seri_Begawan",
+    "checked": true
+  },
+  {
+    "id": "bn-008",
+    "text": "Which island is Brunei on?",
+    "answer": "Borneo",
+    "accept": [],
+    "reject": [
+      "Sumatra",
+      "Java"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-009",
+    "text": "Which country surrounds it on land?",
+    "answer": "Malaysia",
+    "accept": [],
+    "reject": [
+      "Indonesia",
+      "Philippines"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-010",
+    "text": "Which old settlement stands on stilts?",
+    "answer": "Kampong Ayer",
+    "accept": [
+      "Water village",
+      "Kampung Ayer"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Ayer",
+    "checked": true
+  },
+  {
+    "id": "bn-011",
+    "text": "Which golden-domed mosque has a stone boat beside it?",
+    "answer": "Omar Ali",
+    "accept": [
+      "Omar Ali Saifuddien",
+      "Omar Ali Saifuddien Mosque"
+    ],
+    "reject": [
+      "Jame Asr"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque",
+    "checked": true
+  },
+  {
+    "id": "bn-012",
+    "text": "Which mosque has 29 golden domes?",
+    "answer": "Jame' Asr",
+    "accept": [
+      "Jame Asr",
+      "Jame Asr Hassanil Bolkiah",
+      "Jame'Asr Hassanil Bolkiah Mosque"
+    ],
+    "reject": [
+      "Omar Ali"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jame'_Asr_Hassanil_Bolkiah_Mosque",
+    "checked": true
+  },
+  {
+    "id": "bn-013",
+    "text": "Which palace is the largest home in the world?",
+    "answer": "Istana",
+    "accept": [
+      "Istana Nurul Iman",
+      "Nurul Iman"
+    ],
+    "reject": [
+      "Buckingham"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Istana_Nurul_Iman",
+    "checked": true
+  },
+  {
+    "id": "bn-014",
+    "text": "Which jungle district is cut off from the rest?",
+    "answer": "Temburong",
+    "accept": [],
+    "reject": [
+      "Tutong",
+      "Belait"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Temburong_District",
+    "checked": true
+  },
+  {
+    "id": "bn-015",
+    "text": "Which district does the very long new bridge lead to?",
+    "answer": "Temburong",
+    "accept": [
+      "Temburong Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sultan_Haji_Omar_Ali_Saifuddien_Bridge",
+    "checked": true
+  },
+  {
+    "id": "bn-016",
+    "text": "Which rainforest park has a canopy walkway?",
+    "answer": "Ulu Temburong",
+    "accept": [
+      "Ulu Temburong National Park"
+    ],
+    "reject": [
+      "Tasek Merimbun"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ulu_Temburong_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bn-017",
+    "text": "Which is the largest lake?",
+    "answer": "Tasek Merimbun",
+    "accept": [
+      "Merimbun"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tasek_Merimbun",
+    "checked": true
+  },
+  {
+    "id": "bn-018",
+    "text": "Which highest mountain is on the border?",
+    "answer": "Bukit Pagon",
+    "accept": [
+      "Pagon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bukit_Pagon",
+    "checked": true
+  },
+  {
+    "id": "bn-019",
+    "text": "Which sticky sago paste is eaten with a fork of sticks?",
+    "answer": "Ambuyat",
+    "accept": [],
+    "reject": [
+      "Laksa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ambuyat",
+    "checked": true
+  },
+  {
+    "id": "bn-020",
+    "text": "Which two-pronged bamboo stick is used to eat ambuyat?",
+    "answer": "Candas",
+    "accept": [
+      "Chandas"
+    ],
+    "reject": [
+      "Spoon"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ambuyat",
+    "checked": true
+  },
+  {
+    "id": "bn-021",
+    "text": "Which rice, chicken and chilli packet costs a dollar?",
+    "answer": "Nasi katok",
+    "accept": [],
+    "reject": [
+      "Nasi lemak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nasi_katok",
+    "checked": true
+  },
+  {
+    "id": "bn-022",
+    "text": "Which folded pancake is filled with peanut and sugar?",
+    "answer": "Kuih malaya",
+    "accept": [
+      "Malaya",
+      "Apam balik"
+    ],
+    "reject": [
+      "Roti canai"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Martabak_manis",
+    "checked": true
+  },
+  {
+    "id": "bn-023",
+    "text": "Which spiced dry beef is made for Hari Raya?",
+    "answer": "Rendang",
+    "accept": [
+      "Beef rendang"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rendang",
+    "checked": true
+  },
+  {
+    "id": "bn-024",
+    "text": "Which grilled meat sticks come with peanut sauce?",
+    "answer": "Satay",
+    "accept": [
+      "Sate"
+    ],
+    "reject": [
+      "Kebab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Satay",
+    "checked": true
+  },
+  {
+    "id": "bn-025",
+    "text": "What is the official language?",
+    "answer": "Malay",
+    "accept": [
+      "Bahasa Melayu",
+      "Melayu"
+    ],
+    "reject": [
+      "English",
+      "Chinese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-026",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "Brunei dollar",
+      "BND",
+      "Ringgit"
+    ],
+    "reject": [
+      "Rupiah"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei_dollar",
+    "checked": true
+  },
+  {
+    "id": "bn-027",
+    "text": "Which country's dollar is worth the same and accepted?",
+    "answer": "Singapore",
+    "accept": [],
+    "reject": [
+      "Malaysia",
+      "Australia"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brunei_dollar",
+    "checked": true
+  },
+  {
+    "id": "bn-028",
+    "text": "What drink can you not buy in shops?",
+    "answer": "Alcohol",
+    "accept": [
+      "Beer",
+      "Wine"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-029",
+    "text": "What is the main background colour of the flag?",
+    "answer": "Yellow",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-030",
+    "text": "Brunei's full name ends with which word, meaning \"Abode of Peace\"?",
+    "answer": "Darussalam",
+    "accept": [
+      "Darul Salam",
+      "Darussalam (Abode of Peace)"
+    ],
+    "reject": [
+      "Darul Islam"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-031",
+    "text": "Which day is a day off, along with Sunday?",
+    "answer": "Friday",
+    "accept": [],
+    "reject": [
+      "Saturday"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brunei",
+    "checked": true
+  },
+  {
+    "id": "bn-032",
+    "text": "Which big-nosed monkey is seen from the river?",
+    "answer": "Proboscis",
+    "accept": [
+      "Proboscis monkey"
+    ],
+    "reject": [
+      "Macaque"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Proboscis_monkey",
+    "checked": true
+  },
+  {
+    "id": "bn-033",
+    "text": "Which festival opens the palace to everyone?",
+    "answer": "Hari Raya",
+    "accept": [
+      "Hari Raya Aidilfitri",
+      "Eid",
+      "Eid al-Fitr",
+      "Aidilfitri"
+    ],
+    "reject": [
+      "Christmas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Istana_Nurul_Iman",
+    "checked": true
+  },
+  {
+    "id": "bn-034",
+    "text": "Which gold-thread cloth is woven by hand?",
+    "answer": "Kain tenunan",
+    "accept": [
+      "Songket",
+      "Kain songket",
+      "Jong sarat",
+      "Tenunan"
+    ],
+    "reject": [
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Songket",
+    "checked": true
+  },
+  {
+    "id": "bn-035",
+    "text": "Which gong music is on national occasions?",
+    "answer": "Gulintangan",
+    "accept": [
+      "Kulintang",
+      "Gulingtangan"
+    ],
+    "reject": [
+      "Gamelan"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kulintang",
+    "checked": true
+  },
+  {
+    "id": "bn-036",
+    "text": "Which 1996 pop star played a birthday concert for the ruler?",
+    "answer": "Michael Jackson",
+    "accept": [
+      "Jackson"
+    ],
+    "reject": [
+      "Elton John"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Jerudong",
+    "checked": true
+  },
+  {
+    "id": "bn-037",
+    "text": "Which museum shows royal chariots and crowns?",
+    "answer": "Royal Regalia",
+    "accept": [
+      "Royal Regalia Museum",
+      "Regalia"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Royal_Regalia_Museum",
+    "checked": true
+  },
+  {
+    "id": "bn-038",
+    "text": "What did the ruler collect by the thousand?",
+    "answer": "Cars",
+    "accept": [
+      "Car",
+      "Supercars",
+      "Luxury cars"
+    ],
+    "reject": [
+      "Stamps",
+      "Watches"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hassanal_Bolkiah",
+    "checked": true
+  },
+  {
+    "id": "bn-039",
+    "text": "Which Leicester-trained royal footballer was the world's richest?",
+    "answer": "Faiq Bolkiah",
+    "accept": [
+      "Faiq",
+      "Bolkiah"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Faiq_Bolkiah",
+    "checked": true
+  },
+  {
+    "id": "bn-040",
+    "text": "Which club plays in Singapore's league?",
+    "answer": "DPMM",
+    "accept": [
+      "DPMM FC",
+      "Brunei DPMM"
+    ],
+    "reject": [
+      "Kasuka"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/DPMM_FC",
+    "checked": true
+  },
+  {
+    "id": "bn-041",
+    "text": "What is the national team called?",
+    "answer": "Wasps",
+    "accept": [
+      "The Wasps",
+      "Tebuan"
+    ],
+    "reject": [
+      "Tigers"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brunei_national_football_team",
+    "checked": true
+  }
+]

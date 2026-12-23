@@ -1,0 +1,520 @@
+[
+  {
+    "id": "gd-001",
+    "text": "Which country invaded Grenada in 1983?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US",
+      "The United States"
+    ],
+    "reject": [
+      "Cuba",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-002",
+    "text": "Which young revolutionary leader was killed that year?",
+    "answer": "Maurice Bishop",
+    "accept": [
+      "Bishop"
+    ],
+    "reject": [
+      "Gairy"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maurice_Bishop",
+    "checked": true
+  },
+  {
+    "id": "gd-003",
+    "text": "Which planter led the 1795 revolt against the British?",
+    "answer": "Fédon",
+    "accept": [
+      "Fedon",
+      "Julien Fédon",
+      "Julien Fedon"
+    ],
+    "reject": [
+      "Bishop"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Julien_F%C3%A9don",
+    "checked": true
+  },
+  {
+    "id": "gd-004",
+    "text": "In which year did the country become independent?",
+    "answer": "1974",
+    "accept": [],
+    "reject": [
+      "1979",
+      "1966"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-005",
+    "text": "Who was the first prime minister?",
+    "answer": "Eric Gairy",
+    "accept": [
+      "Gairy"
+    ],
+    "reject": [
+      "Bishop"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eric_Gairy",
+    "checked": true
+  },
+  {
+    "id": "gd-006",
+    "text": "What is the capital?",
+    "answer": "St. George's",
+    "accept": [
+      "St Georges",
+      "Saint George's",
+      "St George's"
+    ],
+    "reject": [
+      "Gouyave"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/St._George's%2C_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-007",
+    "text": "Which world-first attraction did a sculptor sink offshore?",
+    "answer": "Underwater park",
+    "accept": [
+      "Underwater Sculpture Park",
+      "Sculpture park",
+      "Sculptures",
+      "Underwater sculptures",
+      "Statues"
+    ],
+    "reject": [
+      "Shipwreck"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Molinere_Underwater_Sculpture_Park",
+    "checked": true
+  },
+  {
+    "id": "gd-008",
+    "text": "Which crater lake sits in the rainforest?",
+    "answer": "Grand Etang",
+    "accept": [
+      "Grand Étang",
+      "Grand Etang Lake"
+    ],
+    "reject": [
+      "Antoine"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grand_Etang",
+    "checked": true
+  },
+  {
+    "id": "gd-009",
+    "text": "Which sister island is known for boat building?",
+    "answer": "Carriacou",
+    "accept": [],
+    "reject": [
+      "Petite Martinique",
+      "Bequia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carriacou",
+    "checked": true
+  },
+  {
+    "id": "gd-010",
+    "text": "Which highest mountain is an old volcano?",
+    "answer": "Saint Catherine",
+    "accept": [
+      "Mount Saint Catherine",
+      "Mount St Catherine",
+      "St Catherine",
+      "St. Catherine"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Saint_Catherine_(Grenada)",
+    "checked": true
+  },
+  {
+    "id": "gd-011",
+    "text": "Which underwater volcano rumbles to the north?",
+    "answer": "Kick 'em Jenny",
+    "accept": [
+      "Kick em Jenny",
+      "Kick-'em-Jenny"
+    ],
+    "reject": [
+      "Soufrière"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kick_'em_Jenny",
+    "checked": true
+  },
+  {
+    "id": "gd-012",
+    "text": "Which western town holds Fish Friday?",
+    "answer": "Gouyave",
+    "accept": [],
+    "reject": [
+      "Grenville"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gouyave",
+    "checked": true
+  },
+  {
+    "id": "gd-013",
+    "text": "Which second town is on the east coast?",
+    "answer": "Grenville",
+    "accept": [
+      "La Baye"
+    ],
+    "reject": [
+      "Sauteurs"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Grenville%2C_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-014",
+    "text": "What is the island's nickname?",
+    "answer": "Spice Island",
+    "accept": [
+      "Isle of Spice",
+      "The Spice Island",
+      "Spice Isle",
+      "The Spice Isle"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-015",
+    "text": "Which spice is on the flag?",
+    "answer": "Nutmeg",
+    "accept": [],
+    "reject": [
+      "Cinnamon",
+      "Clove"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-016",
+    "text": "Which one-pot dish of breadfruit and coconut is the national dish?",
+    "answer": "Oil down",
+    "accept": [
+      "Oildown",
+      "Oil-down"
+    ],
+    "reject": [
+      "Pelau"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oil_down",
+    "checked": true
+  },
+  {
+    "id": "gd-017",
+    "text": "Which red lacy spice grows around the nutmeg?",
+    "answer": "Mace",
+    "accept": [],
+    "reject": [
+      "Saffron"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nutmeg",
+    "checked": true
+  },
+  {
+    "id": "gd-018",
+    "text": "Which leafy greens go into oil down?",
+    "answer": "Callaloo",
+    "accept": [],
+    "reject": [
+      "Kale"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-019",
+    "text": "What sweet treat does a small farm-owned company make from trees?",
+    "answer": "Chocolate",
+    "accept": [
+      "Cocoa",
+      "Grenada Chocolate"
+    ],
+    "reject": [
+      "Honey"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-020",
+    "text": "What currency is used?",
+    "answer": "EC dollar",
+    "accept": [
+      "Dollar",
+      "Eastern Caribbean dollar",
+      "XCD",
+      "East Caribbean dollar"
+    ],
+    "reject": [
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Caribbean_dollar",
+    "checked": true
+  },
+  {
+    "id": "gd-021",
+    "text": "How many stars are on the flag?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "6",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-022",
+    "text": "Which rare bird is the national bird?",
+    "answer": "Grenada dove",
+    "accept": [
+      "Dove"
+    ],
+    "reject": [
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grenada_dove",
+    "checked": true
+  },
+  {
+    "id": "gd-023",
+    "text": "What are the islanders called?",
+    "answer": "Grenadians",
+    "accept": [
+      "Grenadian"
+    ],
+    "reject": [
+      "Granadans"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-024",
+    "text": "Which medical school teaches many Americans here?",
+    "answer": "St. George's",
+    "accept": [
+      "St George's University",
+      "SGU",
+      "St. George's University",
+      "St Georges"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/St._George's_University",
+    "checked": true
+  },
+  {
+    "id": "gd-025",
+    "text": "Which monkey hangs around the rainforest lake?",
+    "answer": "Mona",
+    "accept": [
+      "Mona monkey"
+    ],
+    "reject": [
+      "Baboon"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mona_monkey",
+    "checked": true
+  },
+  {
+    "id": "gd-026",
+    "text": "Which August street carnival has oil-covered devils?",
+    "answer": "Spicemas",
+    "accept": [
+      "Spice Mas",
+      "Carnival",
+      "Grenada Carnival"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Grenada",
+    "checked": true
+  },
+  {
+    "id": "gd-027",
+    "text": "Which calypso king was born in Grenada?",
+    "answer": "Mighty Sparrow",
+    "accept": [
+      "Slinger Francisco",
+      "Sparrow"
+    ],
+    "reject": [
+      "Lord Kitchener"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mighty_Sparrow",
+    "checked": true
+  },
+  {
+    "id": "gd-028",
+    "text": "Which drum dance is kept alive on Carriacou?",
+    "answer": "Big Drum",
+    "accept": [
+      "Big drum",
+      "Nation dance"
+    ],
+    "reject": [
+      "Bele"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Carriacou",
+    "checked": true
+  },
+  {
+    "id": "gd-029",
+    "text": "Which American poet's mother came from Carriacou?",
+    "answer": "Audre Lorde",
+    "accept": [
+      "Lorde"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Audre_Lorde",
+    "checked": true
+  },
+  {
+    "id": "gd-030",
+    "text": "Which runner won 400m gold in 2012?",
+    "answer": "Kirani James",
+    "accept": [
+      "James"
+    ],
+    "reject": [
+      "LaShawn Merritt"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kirani_James",
+    "checked": true
+  },
+  {
+    "id": "gd-031",
+    "text": "Which javelin thrower won world gold in 2019 and 2022?",
+    "answer": "Anderson Peters",
+    "accept": [
+      "Peters"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anderson_Peters",
+    "checked": true
+  },
+  {
+    "id": "gd-032",
+    "text": "Which decathlete won bronze in Paris?",
+    "answer": "Lindon Victor",
+    "accept": [
+      "Victor"
+    ],
+    "reject": [
+      "Kurt Felix"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lindon_Victor",
+    "checked": true
+  },
+  {
+    "id": "gd-033",
+    "text": "Which Formula One champion's family roots are here?",
+    "answer": "Lewis Hamilton",
+    "accept": [
+      "Hamilton"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+    "checked": true
+  },
+  {
+    "id": "gd-034",
+    "text": "Which left-handed opener played Tests for the West Indies?",
+    "answer": "Devon Smith",
+    "accept": [
+      "Smith"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Devon_Smith",
+    "checked": true
+  }
+]

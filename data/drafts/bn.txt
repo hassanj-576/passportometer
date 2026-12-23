@@ -1,0 +1,41 @@
+Which family title does the ruler hold?|Sultan||King;Emir|hi e|Hassanal Bolkiah|[Ss]ultan
+Who became ruler in 1967?|Bolkiah|Hassanal Bolkiah|Omar Ali Saifuddien|hi m|Hassanal Bolkiah|1967
+In which year did Brunei become independent?|1984||1963;1957|hi m|Brunei|1984
+Which country protected Brunei until independence?|Britain|UK;United Kingdom;Great Britain;England|Netherlands;Japan|hi e|Brunei|Brit
+Which sultan's 1500s navy earned a singing nickname?|Bolkiah|Sultan Bolkiah;Nakhoda Ragam|Omar Ali|hi h|Bolkiah|(Nakhoda Ragam|singing|captain)
+What black treasure was found at Seria in 1929?|Oil|Petroleum;Crude oil|Coal|hi m|Seria|(oil|1929)
+What is the capital?|BSB|Bandar Seri Begawan;Bandar|Kuala Belait|pl e|Bandar Seri Begawan|capital
+Which island is Brunei on?|Borneo||Sumatra;Java|pl e|Brunei|Borneo
+Which country surrounds it on land?|Malaysia||Indonesia;Philippines|pl e|Brunei|Malaysia
+Which old settlement stands on stilts?|Kampong Ayer|Water village;Kampung Ayer||pl e|Kampong Ayer|(stilt|water)
+Which golden-domed mosque has a stone boat beside it?|Omar Ali|Omar Ali Saifuddien;Omar Ali Saifuddien Mosque|Jame Asr|pl m|Omar Ali Saifuddien Mosque|(dome|boat|barge)
+Which mosque has 29 golden domes?|Jame' Asr|Jame Asr;Jame Asr Hassanil Bolkiah;Jame'Asr Hassanil Bolkiah Mosque|Omar Ali|pl h|Jame' Asr Hassanil Bolkiah Mosque|(29|dome)
+Which palace is the largest home in the world?|Istana|Istana Nurul Iman;Nurul Iman|Buckingham|pl m|Istana Nurul Iman|largest
+Which jungle district is cut off from the rest?|Temburong||Tutong;Belait|pl m|Temburong District|(exclave|separat|district)
+Which district does the very long new bridge lead to?|Temburong|Temburong Bridge||pl h|Temburong Bridge|2020
+Which rainforest park has a canopy walkway?|Ulu Temburong|Ulu Temburong National Park|Tasek Merimbun|pl h|Ulu Temburong National Park|(canopy|rainforest|forest)
+Which is the largest lake?|Tasek Merimbun|Merimbun||pl h|Tasek Merimbun|largest
+Which highest mountain is on the border?|Bukit Pagon|Pagon||pl h|Bukit Pagon|highest
+Which sticky sago paste is eaten with a fork of sticks?|Ambuyat||Laksa|fo e|Ambuyat|(sago|starch)
+Which two-pronged bamboo stick is used to eat ambuyat?|Candas|Chandas|Spoon|fo h|Ambuyat|[Cc]h?andas
+Which rice, chicken and chilli packet costs a dollar?|Nasi katok||Nasi lemak|fo e|Nasi katok|(rice|chicken)
+Which folded pancake is filled with peanut and sugar?|Kuih malaya|Malaya;Apam balik|Roti canai|fo h|Apam balik|(Brunei|peanut)
+Which spiced dry beef is made for Hari Raya?|Rendang|Beef rendang|Satay|fo m|Rendang|beef
+Which grilled meat sticks come with peanut sauce?|Satay|Sate|Kebab|fo e|Satay|peanut
+What is the official language?|Malay|Bahasa Melayu;Melayu|English;Chinese|ev e|Brunei|Malay
+What currency is used?|Dollar|Brunei dollar;BND;Ringgit|Rupiah|ev e|Brunei dollar|currency
+Which country's dollar is worth the same and accepted?|Singapore||Malaysia;Australia|ev m|Brunei dollar|Singapore
+What drink can you not buy in shops?|Alcohol|Beer;Wine|Coffee|ev e|Brunei|alcohol
+What is the main background colour of the flag?|Yellow||Green;Red|ev e|Flag of Brunei|yellow
+Brunei's full name ends with which word, meaning "Abode of Peace"?|Darussalam|Darul Salam;Darussalam (Abode of Peace)|Darul Islam|ev m|Brunei|(Darussalam|Abode of Peace)
+Which day is a day off, along with Sunday?|Friday||Saturday|ev m|Brunei|Friday
+Which big-nosed monkey is seen from the river?|Proboscis|Proboscis monkey|Macaque|ev m|Proboscis monkey|Brunei
+Which festival opens the palace to everyone?|Hari Raya|Hari Raya Aidilfitri;Eid;Eid al-Fitr;Aidilfitri|Christmas|cu m|Istana Nurul Iman|(Hari|Eid|Fitr|open)
+Which gold-thread cloth is woven by hand?|Kain tenunan|Songket;Kain songket;Jong sarat;Tenunan|Batik|cu h|Songket|Brunei
+Which gong music is on national occasions?|Gulintangan|Kulintang;Gulingtangan|Gamelan|cu h|Kulintang|Brunei
+Which 1996 pop star played a birthday concert for the ruler?|Michael Jackson|Jackson|Elton John|cu m|Jerudong|Michael Jackson
+Which museum shows royal chariots and crowns?|Royal Regalia|Royal Regalia Museum;Regalia||cu h|Royal Regalia Museum|([Rr]egalia|chariot)
+What did the ruler collect by the thousand?|Cars|Car;Supercars;Luxury cars|Stamps;Watches|cu e|Hassanal Bolkiah|(car|Rolls-Royce)
+Which Leicester-trained royal footballer was the world's richest?|Faiq Bolkiah|Faiq;Bolkiah||sp m|Faiq Bolkiah|Leicester
+Which club plays in Singapore's league?|DPMM|DPMM FC;Brunei DPMM|Kasuka|sp h|DPMM FC|Singapore
+What is the national team called?|Wasps|The Wasps;Tebuan|Tigers|sp h|Brunei national football team|(Wasps|Tebuan)

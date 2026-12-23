@@ -1,0 +1,37 @@
+Which admiral had a dockyard at English Harbour?|Nelson|Horatio Nelson;Admiral Nelson;Lord Nelson|Drake|hi e|Nelson's Dockyard|Nelson
+In which year did the country become independent?|1981||1966;1967|hi m|Antigua and Barbuda|1981
+Which enslaved leader planned a 1736 revolt?|Prince Klaas|Klaas;King Court;Court;Tackey|Bussa|hi h|Prince Klaas|1736
+Who was the first prime minister?|Vere Bird|V. C. Bird;VC Bird;Bird|Lester Bird|hi m|Vere Bird|(first|First)
+Which crop covered the island in windmills?|Sugar|Sugarcane;Sugar cane|Cotton|hi e|Betty's Hope|sugar
+What is the capital?|St. John's|Saint John's;St Johns;St John's|Codrington|pl e|St. John's, Antigua and Barbuda|capital
+How many beaches does Antigua boast?|365|One for every day of the year|100;200|pl e|Antigua|365
+Which is the smaller sister island?|Barbuda||Redonda;Nevis|pl e|Barbuda|island
+Which is Barbuda's only town?|Codrington||All Saints|pl h|Codrington, Barbuda|(town|Barbuda)
+Which uninhabited rocky island belongs to the country?|Redonda||Barbuda|pl m|Redonda|uninhabited
+Which natural rock arch is on the Atlantic side?|Devil's Bridge|Devils Bridge||pl h|Devil's Bridge|(arch|bridge)
+Which harbour on the west coast has a big marina?|Jolly Harbour|Jolly||pl h|Jolly Harbour|(harbour|marina|Harbour)
+Which highest hill was renamed Obama for a while?|Boggy Peak|Mount Obama;Boggy||pl m|Boggy Peak|(Obama|highest)
+Which restored sugar mill estate can you visit?|Betty's Hope|Bettys Hope||pl h|Betty's Hope|(mill|plantation)
+Which cornmeal and okra dish goes with pepperpot?|Fungi|Fungee;Fungie;Cou-cou|Ugali|fo e|Antigua and Barbuda cuisine|(corn|okra)
+Which thick stew of greens and meat is the national dish?|Pepperpot|Pepper pot|Goat water|fo e|Antigua and Barbuda cuisine|[Pp]epperpot
+Which sweet dumpling is steamed in a banana leaf?|Ducana||Conkies|fo m|Ducana|(sweet potato|dumpling|banana)
+Which salted fish is eaten for Sunday breakfast?|Saltfish|Salt fish;Cod;Salted cod|Tuna|fo m|Antigua and Barbuda cuisine|[Ss]altfish
+Which super sweet fruit is on the coat of arms?|Pineapple|Black pineapple;Antigua black pineapple;Antigua Black|Mango|fo e|Coat of arms of Antigua and Barbuda|pineapple
+Which beer is brewed here?|Wadadli||Carib;Kalik|fo m|Antigua and Barbuda cuisine|Wadadli
+Which Christmas drink is made from red flowers?|Sorrel||Ginger beer|fo h|Hibiscus tea|sorrel
+What currency is used?|EC dollar|Dollar;Eastern Caribbean dollar;XCD;East Caribbean dollar|Pound|ev e|Eastern Caribbean dollar|Antigua
+What rises on the flag?|Sun|The sun;A sun|Star;Moon|ev e|Flag of Antigua and Barbuda|sun
+What is the native name for Antigua?|Wadadli|Waladli|Hairoun|ev m|Antigua|Wa[dl]adli
+Which seabird has a huge colony on Barbuda?|Frigatebird|Frigate bird;Magnificent frigatebird;Frigate|Pelican|ev m|Barbuda|[Ff]rigate
+Which deer is the national animal?|Fallow|Fallow deer|Red deer|ev h|European fallow deer|(deer|fallow)
+Which hurricane emptied Barbuda in 2017?|Irma|Hurricane Irma|Maria;Katrina|ev m|Hurricane Irma|Barbuda
+What do locals call themselves?|Antiguans|Antiguan;Barbudan;Barbudans||ev e|Antigua and Barbuda|Antiguan
+Which writer wrote "A Small Place"?|Jamaica Kincaid|Kincaid||cu m|Jamaica Kincaid|A Small Place
+Which soca band is named after "burning" something?|Flames|Burning Flames||cu h|Burning Flames|(soca|Antigua)
+Which big summer party runs in late July and August?|Carnival|Antigua Carnival;Antigua's Carnival|Crop Over|cu e|Antigua Carnival|(July|August)
+Which guitarist owns a home and rehab clinic here?|Eric Clapton|Clapton|Keith Richards|cu m|Eric Clapton|Antigua
+Which batsman was called the Master Blaster?|Viv Richards|Richards;Vivian Richards;Sir Viv Richards|Lara|sp e|Viv Richards|Master Blaster
+Which tall fast bowler took 405 Test wickets?|Curtly Ambrose|Ambrose|Walsh|sp m|Curtly Ambrose|405
+Which batsman captained the West Indies in the 1992 World Cup?|Richardson|Richie Richardson||sp h|Richie Richardson|captain
+Which yacht event is held in April and May?|Sailing Week|Antigua Sailing Week|Regatta|sp m|Antigua Sailing Week|(regatta|yacht)
+Which T20 cricket team was the Antigua side from 2013?|Hawksbills|Antigua Hawksbills||sp h|Antigua Hawksbills|2013

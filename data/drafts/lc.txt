@@ -1,0 +1,37 @@
+How many times did the island change hands between Britain and France?|14|Fourteen|7;10|hi m|Saint Lucia|(fourteen|14|seven)
+In which year did the country become independent?|1979||1978;1981|hi e|Saint Lucia|1979
+Who was the first prime minister?|John Compton|Compton|Kenny Anthony|hi m|John Compton|(first|First)
+Which hill fort above the capital was fought over?|Morne Fortune|Fort Charlotte|Pigeon Island|hi h|Morne Fortune|(fort|battle|Fort)
+What is the capital?|Castries||Soufrière|pl e|Castries|capital
+Which two volcanic peaks rise from the sea?|Pitons|The Pitons;Gros Piton;Petit Piton||pl e|Pitons (Saint Lucia)|(peak|volcanic)
+Which western town was the old French capital?|Soufrière|Soufriere|Vieux Fort|pl m|Soufrière, Saint Lucia|(French|capital)
+Which volcano can cars drive up to?|Sulphur Springs|Soufrière;Sulfur Springs;Soufriere;Qualibou||pl m|Soufrière, Saint Lucia|(drive|[Ss]ul)
+Which northern marina bay is lined with bars?|Rodney Bay|Rodney|Marigot Bay|pl m|Rodney Bay|(marina|bay|Bay)
+Which hidden bay was called the most beautiful by James Michener?|Marigot|Marigot Bay|Rodney Bay|pl h|Marigot Bay|(Michener|beautiful)
+Which is the highest mountain?|Mount Gimie|Gimie|Gros Piton|pl h|Mount Gimie|highest
+Which former island is now joined by a causeway?|Pigeon Island|Pigeon||pl h|Pigeon Island (Saint Lucia)|(causeway|joined|connected)
+Which southern town has the main airport?|Vieux Fort|Hewanorra|Castries|pl h|Vieux Fort, Saint Lucia|(airport|Airport)
+Which boiled green fruit and salted cod is the national dish?|Green fig|Green figs;Green fig and saltfish;Green banana;Green bananas|Ackee|fo e|Saint Lucian cuisine|[Gg]reen fig
+Which leafy soup is popular across the island?|Callaloo||Pumpkin|fo m|Saint Lucian cuisine|[Cc]allaloo
+Which rolled sticks are grated for hot tea?|Cocoa|Cacao;Cocoa sticks;Chocolate|Cinnamon|fo m|Saint Lucian cuisine|[Cc]ocoa
+Which beer is named after the peaks?|Piton||Carib|fo e|Piton (beer)|(beer|lager)
+Which big roasted starchy fruit is served with fish?|Breadfruit||Jackfruit|fo m|Saint Lucian cuisine|[Bb]readfruit
+Which fried or baked breads are eaten at breakfast?|Bakes|Bake|Bagels|fo m|Saint Lucian cuisine|[Bb]ake
+What currency is used?|EC dollar|Dollar;Eastern Caribbean dollar;XCD;East Caribbean dollar|Euro|ev e|Eastern Caribbean dollar|Lucia
+What shape is on the flag?|Triangle|Triangles|Star;Circle|ev e|Flag of Saint Lucia|triangle
+Which saint is the country named after?|Lucy|Saint Lucy;Lucia;St Lucy|Mary|ev e|Saint Lucia|Luc[yi]
+Which French-based language do people speak at home?|Kwéyòl|Kweyol;Creole;Patois;Saint Lucian Creole|French|ev m|Saint Lucian Creole|(French|Creole)
+Which green parrot is the national bird?|Jacquot|Saint Lucia amazon;St Lucia parrot;Saint Lucia parrot;Jacko|Sisserou|ev m|Saint Lucia amazon|national bird
+What are the islanders called?|Saint Lucians|St Lucians;St Lucian;Saint Lucian;Lucians;Lucian||ev e|Saint Lucia|Saint Lucian
+Which December day honours the island's saint?|13|13 December;December 13;13th|25|ev h|Saint Lucy's Day|13 December
+Which poet won the 1992 Nobel Prize?|Derek Walcott|Walcott|Naipaul|cu e|Derek Walcott|1992
+Which epic poem did Derek Walcott write in 1990?|Omeros||The Odyssey|cu m|Omeros|Walcott
+Which economist won the 1979 Nobel Prize?|Arthur Lewis|Lewis;Sir Arthur Lewis;W. Arthur Lewis|Walcott|pe m|W. Arthur Lewis|1979
+Which May music festival draws big stars?|Jazz Festival|Saint Lucia Jazz Festival;Jazz;Jazz & Arts Festival;St Lucia Jazz||cu m|Saint Lucia Jazz Festival|([Jj]azz)
+Which two flower festivals compete: La Rose and La ...?|Marguerite|La Marguerite|Lily|cu h|Music of Saint Lucia|Marguerite
+Which October day celebrates Creole heritage?|Jounen Kwéyòl|Jounen Kweyol;Creole Day||cu h|Culture of Saint Lucia|(Jounen|Creole)
+Which sprinter won 100m gold in Paris?|Julien Alfred|Alfred|Richardson|sp e|Julien Alfred|2024
+Which captain won two T20 World Cups?|Daren Sammy|Sammy|Bravo|sp e|Daren Sammy|(World T20|T20 World Cup)
+Which high jumper won Commonwealth gold in 2018?|Levern Spencer|Spencer||sp h|Levern Spencer|2018
+Which medal did Julien Alfred win in the Paris 200m?|Silver||Gold;Bronze|sp m|Julien Alfred|silver
+Which cricket stadium was named after the captain?|Daren Sammy|Daren Sammy Cricket Ground;Sammy||sp m|Daren Sammy Cricket Ground|(cricket|named)

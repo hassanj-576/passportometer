@@ -1,0 +1,669 @@
+[
+  {
+    "id": "sg-001",
+    "text": "Which British official founded modern Singapore in 1819?",
+    "answer": "Raffles",
+    "accept": [
+      "Stamford Raffles",
+      "Sir Stamford Raffles"
+    ],
+    "reject": [
+      "Farquhar",
+      "Clive"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stamford_Raffles",
+    "checked": true
+  },
+  {
+    "id": "sg-002",
+    "text": "In which year did Singapore leave Malaysia?",
+    "answer": "1965",
+    "accept": [],
+    "reject": [
+      "1963",
+      "1959"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-003",
+    "text": "Who was the first prime minister?",
+    "answer": "Lee Kuan Yew",
+    "accept": [
+      "LKY",
+      "Kuan Yew"
+    ],
+    "reject": [
+      "Goh Chok Tong"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+    "checked": true
+  },
+  {
+    "id": "sg-004",
+    "text": "Which country occupied Singapore from 1942 to 1945?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-005",
+    "text": "What did the Japanese rename the island?",
+    "answer": "Syonan",
+    "accept": [
+      "Syonan-to",
+      "Shonan",
+      "Syonanto"
+    ],
+    "reject": [
+      "Temasek"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-006",
+    "text": "Which prince is said to have seen a lion here?",
+    "answer": "Sang Nila Utama",
+    "accept": [
+      "Nila Utama",
+      "Utama"
+    ],
+    "reject": [
+      "Parameswara"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sang_Nila_Utama",
+    "checked": true
+  },
+  {
+    "id": "sg-007",
+    "text": "Which old name means \"sea town\"?",
+    "answer": "Temasek",
+    "accept": [
+      "Temasik",
+      "Tumasik"
+    ],
+    "reject": [
+      "Syonan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Temasek",
+    "checked": true
+  },
+  {
+    "id": "sg-008",
+    "text": "Which hotel looks like a ship on three towers?",
+    "answer": "MBS",
+    "accept": [
+      "Marina Bay Sands",
+      "Marina Bay"
+    ],
+    "reject": [
+      "Raffles"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+    "checked": true
+  },
+  {
+    "id": "sg-009",
+    "text": "Which animal is on the statue that spits water?",
+    "answer": "Merlion",
+    "accept": [
+      "Lion",
+      "Fish",
+      "Lion fish"
+    ],
+    "reject": [
+      "Dragon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Merlion",
+    "checked": true
+  },
+  {
+    "id": "sg-010",
+    "text": "Which airport has a giant indoor waterfall?",
+    "answer": "Changi",
+    "accept": [
+      "Changi Airport",
+      "Jewel",
+      "Jewel Changi"
+    ],
+    "reject": [
+      "Seletar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport",
+    "checked": true
+  },
+  {
+    "id": "sg-011",
+    "text": "Which island has beaches and Universal Studios?",
+    "answer": "Sentosa",
+    "accept": [],
+    "reject": [
+      "Pulau Ubin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sentosa",
+    "checked": true
+  },
+  {
+    "id": "sg-012",
+    "text": "Which main shopping street was once full of fruit farms?",
+    "answer": "Orchard Road",
+    "accept": [
+      "Orchard"
+    ],
+    "reject": [
+      "Bugis"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Orchard_Road",
+    "checked": true
+  },
+  {
+    "id": "sg-013",
+    "text": "Which garden is on UNESCO's list?",
+    "answer": "Botanic Gardens",
+    "accept": [
+      "Singapore Botanic Gardens",
+      "Botanical Gardens",
+      "Botanic"
+    ],
+    "reject": [
+      "Gardens by the Bay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens",
+    "checked": true
+  },
+  {
+    "id": "sg-014",
+    "text": "What are the giant metal garden towers called?",
+    "answer": "Supertrees",
+    "accept": [
+      "Supertree",
+      "Supertree Grove"
+    ],
+    "reject": [
+      "Domes"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay",
+    "checked": true
+  },
+  {
+    "id": "sg-015",
+    "text": "Which is the highest natural hill?",
+    "answer": "Bukit Timah",
+    "accept": [
+      "Bukit Timah Hill"
+    ],
+    "reject": [
+      "Mount Faber"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bukit_Timah_Hill",
+    "checked": true
+  },
+  {
+    "id": "sg-016",
+    "text": "Which rustic island still has a village and bicycles?",
+    "answer": "Pulau Ubin",
+    "accept": [
+      "Ubin"
+    ],
+    "reject": [
+      "Sentosa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pulau_Ubin",
+    "checked": true
+  },
+  {
+    "id": "sg-017",
+    "text": "Which strait lies between Singapore and Malaysia?",
+    "answer": "Johor",
+    "accept": [
+      "Johor Strait",
+      "Straits of Johor",
+      "Johor Straits",
+      "Strait of Johor"
+    ],
+    "reject": [
+      "Malacca"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Straits_of_Johor",
+    "checked": true
+  },
+  {
+    "id": "sg-018",
+    "text": "Which street food centres hold dozens of cheap stalls?",
+    "answer": "Hawker centres",
+    "accept": [
+      "Hawker",
+      "Hawker centre",
+      "Hawker center",
+      "Hawker centers"
+    ],
+    "reject": [
+      "Kopitiam"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hawker_centre",
+    "checked": true
+  },
+  {
+    "id": "sg-019",
+    "text": "Which crab dish is messy and tomato-red?",
+    "answer": "Chilli crab",
+    "accept": [
+      "Chili crab"
+    ],
+    "reject": [
+      "Black pepper crab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chilli_crab",
+    "checked": true
+  },
+  {
+    "id": "sg-020",
+    "text": "Which poached chicken dish comes with fragrant rice?",
+    "answer": "Chicken rice",
+    "accept": [
+      "Hainanese chicken rice",
+      "Hainan chicken rice"
+    ],
+    "reject": [
+      "Nasi lemak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+    "checked": true
+  },
+  {
+    "id": "sg-021",
+    "text": "Which spicy coconut noodle soup is from Katong?",
+    "answer": "Laksa",
+    "accept": [
+      "Katong laksa"
+    ],
+    "reject": [
+      "Mee siam"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Laksa",
+    "checked": true
+  },
+  {
+    "id": "sg-022",
+    "text": "Which jam of coconut and egg goes on toast?",
+    "answer": "Kaya",
+    "accept": [],
+    "reject": [
+      "Peanut butter"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coconut_jam",
+    "checked": true
+  },
+  {
+    "id": "sg-023",
+    "text": "Which peppery pork rib soup has a \"tea\" name?",
+    "answer": "Bak kut teh",
+    "accept": [
+      "Bakkutteh"
+    ],
+    "reject": [
+      "Laksa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bak_kut_teh",
+    "checked": true
+  },
+  {
+    "id": "sg-024",
+    "text": "Which stinky fruit is banned on trains?",
+    "answer": "Durian",
+    "accept": [],
+    "reject": [
+      "Jackfruit"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Durian",
+    "checked": true
+  },
+  {
+    "id": "sg-025",
+    "text": "Which pink gin cocktail was invented at a hotel here?",
+    "answer": "Singapore Sling",
+    "accept": [
+      "Sling"
+    ],
+    "reject": [
+      "Cosmopolitan"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Singapore_sling",
+    "checked": true
+  },
+  {
+    "id": "sg-026",
+    "text": "Which raw fish salad is tossed high at New Year?",
+    "answer": "Yusheng",
+    "accept": [
+      "Lo hei",
+      "Yu sheng",
+      "Yee sang"
+    ],
+    "reject": [
+      "Sashimi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yusheng",
+    "checked": true
+  },
+  {
+    "id": "sg-027",
+    "text": "Which Malay-Chinese culture cooks laksa and wears kebaya?",
+    "answer": "Peranakan",
+    "accept": [
+      "Nyonya",
+      "Peranakans",
+      "Straits Chinese"
+    ],
+    "reject": [
+      "Hakka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peranakan_Chinese",
+    "checked": true
+  },
+  {
+    "id": "sg-028",
+    "text": "Which snack import is banned from shops?",
+    "answer": "Chewing gum",
+    "accept": [
+      "Gum"
+    ],
+    "reject": [
+      "Durian",
+      "Candy"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-029",
+    "text": "What do people put on a table to save a seat?",
+    "answer": "Tissue packet",
+    "accept": [
+      "Tissue",
+      "Tissues",
+      "Tissue paper",
+      "Pack of tissues"
+    ],
+    "reject": [
+      "Bag",
+      "Umbrella"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chope",
+    "checked": true
+  },
+  {
+    "id": "sg-030",
+    "text": "Which word means \"to reserve\" in Singlish?",
+    "answer": "Chope",
+    "accept": [
+      "Choping"
+    ],
+    "reject": [
+      "Kiasu"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Singlish_vocabulary",
+    "checked": true
+  },
+  {
+    "id": "sg-031",
+    "text": "Which Hokkien word means afraid of losing out?",
+    "answer": "Kiasu",
+    "accept": [],
+    "reject": [
+      "Kiasi",
+      "Chope"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kiasu",
+    "checked": true
+  },
+  {
+    "id": "sg-032",
+    "text": "What are the four official languages: English, Malay, Mandarin and ...?",
+    "answer": "Tamil",
+    "accept": [],
+    "reject": [
+      "Hindi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-033",
+    "text": "What are public housing flats known as?",
+    "answer": "HDB",
+    "accept": [
+      "HDB flats"
+    ],
+    "reject": [
+      "Condo",
+      "MRT"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_housing_in_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-034",
+    "text": "Which flower is the national flower?",
+    "answer": "Orchid",
+    "accept": [
+      "Vanda Miss Joaquim",
+      "Vanda"
+    ],
+    "reject": [
+      "Hibiscus",
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papilionanthe_Miss_Joaquim",
+    "checked": true
+  },
+  {
+    "id": "sg-035",
+    "text": "What is on the flag beside the five stars?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon"
+    ],
+    "reject": [
+      "Lion",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Singapore",
+    "checked": true
+  },
+  {
+    "id": "sg-036",
+    "text": "Crazy Rich ... who, in the hit 2018 film?",
+    "answer": "Asians",
+    "accept": [
+      "Crazy Rich Asians"
+    ],
+    "reject": [
+      "Parasite"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians",
+    "checked": true
+  },
+  {
+    "id": "sg-037",
+    "text": "Which 2013 film won a Cannes Caméra d'Or?",
+    "answer": "Ilo Ilo",
+    "accept": [],
+    "reject": [
+      "Money No Enough"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ilo_Ilo",
+    "checked": true
+  },
+  {
+    "id": "sg-038",
+    "text": "Which singer sang many National Day songs, incl. \"Home\"?",
+    "answer": "Kit Chan",
+    "accept": [],
+    "reject": [
+      "Stefanie Sun"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kit_Chan",
+    "checked": true
+  },
+  {
+    "id": "sg-039",
+    "text": "Which mandopop star Stefanie is from here?",
+    "answer": "Sun",
+    "accept": [
+      "Stefanie Sun",
+      "Sun Yanzi"
+    ],
+    "reject": [
+      "JJ Lin"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Stefanie_Sun",
+    "checked": true
+  },
+  {
+    "id": "sg-040",
+    "text": "Which swimmer beat Michael Phelps in 2016?",
+    "answer": "Schooling",
+    "accept": [
+      "Joseph Schooling"
+    ],
+    "reject": [
+      "Quah"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Schooling",
+    "checked": true
+  },
+  {
+    "id": "sg-041",
+    "text": "Which kind of motor race is held here at night?",
+    "answer": "Formula One",
+    "accept": [
+      "F1",
+      "Formula 1",
+      "Grand Prix",
+      "Singapore Grand Prix"
+    ],
+    "reject": [
+      "Le Mans"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Singapore_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "sg-042",
+    "text": "Which badminton player won the 2021 world title?",
+    "answer": "Loh Kean Yew",
+    "accept": [
+      "Loh"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Loh_Kean_Yew",
+    "checked": true
+  },
+  {
+    "id": "sg-043",
+    "text": "Which table tennis medal did the women win in 2008?",
+    "answer": "Silver",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Bronze"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Singapore_at_the_2008_Summer_Olympics",
+    "checked": true
+  }
+]

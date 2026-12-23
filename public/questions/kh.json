@@ -1,0 +1,649 @@
+[
+  {
+    "id": "kh-001",
+    "text": "Which giant temple is on the flag?",
+    "answer": "Angkor Wat",
+    "accept": [
+      "Angkor"
+    ],
+    "reject": [
+      "Borobudur",
+      "Bayon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "checked": true
+  },
+  {
+    "id": "kh-002",
+    "text": "Which people built the great medieval empire?",
+    "answer": "Khmer",
+    "accept": [
+      "Khmers",
+      "The Khmer"
+    ],
+    "reject": [
+      "Cham",
+      "Thai"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khmer_Empire",
+    "checked": true
+  },
+  {
+    "id": "kh-003",
+    "text": "Which brutal regime ruled from 1975 to 1979?",
+    "answer": "Khmer Rouge",
+    "accept": [
+      "The Khmer Rouge"
+    ],
+    "reject": [
+      "Viet Cong"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khmer_Rouge",
+    "checked": true
+  },
+  {
+    "id": "kh-004",
+    "text": "Which king began building the giant temple?",
+    "answer": "Suryavarman II",
+    "accept": [
+      "Suryavarman"
+    ],
+    "reject": [
+      "Jayavarman VII"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Suryavarman_II",
+    "checked": true
+  },
+  {
+    "id": "kh-005",
+    "text": "Which king built the Bayon and Angkor Thom?",
+    "answer": "Jayavarman VII",
+    "accept": [
+      "Jayavarman"
+    ],
+    "reject": [
+      "Suryavarman"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jayavarman_VII",
+    "checked": true
+  },
+  {
+    "id": "kh-006",
+    "text": "From which country did it win independence in 1953?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "checked": true
+  },
+  {
+    "id": "kh-007",
+    "text": "Which film-making king led independence?",
+    "answer": "Sihanouk",
+    "accept": [
+      "Norodom Sihanouk"
+    ],
+    "reject": [
+      "Sihamoni"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+    "checked": true
+  },
+  {
+    "id": "kh-008",
+    "text": "What is the capital?",
+    "answer": "Phnom Penh",
+    "accept": [
+      "Phnom Phen"
+    ],
+    "reject": [
+      "Siem Reap"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Phnom_Penh",
+    "checked": true
+  },
+  {
+    "id": "kh-009",
+    "text": "Which town is the base for the temples?",
+    "answer": "Siem Reap",
+    "accept": [
+      "Siemreap"
+    ],
+    "reject": [
+      "Battambang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siem_Reap",
+    "checked": true
+  },
+  {
+    "id": "kh-010",
+    "text": "Which great lake changes size with the seasons?",
+    "answer": "Tonlé Sap",
+    "accept": [
+      "Tonle Sap",
+      "Tonlesap"
+    ],
+    "reject": [
+      "Mekong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tonle_Sap",
+    "checked": true
+  },
+  {
+    "id": "kh-011",
+    "text": "Which jungle temple has trees growing through it?",
+    "answer": "Ta Prohm",
+    "accept": [
+      "Taprohm"
+    ],
+    "reject": [
+      "Bayon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ta_Prohm",
+    "checked": true
+  },
+  {
+    "id": "kh-012",
+    "text": "Which temple has over 200 giant smiling faces?",
+    "answer": "Bayon",
+    "accept": [
+      "The Bayon"
+    ],
+    "reject": [
+      "Ta Prohm"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bayon",
+    "checked": true
+  },
+  {
+    "id": "kh-013",
+    "text": "Which pink sandstone temple is called the citadel of women?",
+    "answer": "Banteay Srei",
+    "accept": [
+      "Banteay Srey"
+    ],
+    "reject": [
+      "Bayon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Banteay_Srei",
+    "checked": true
+  },
+  {
+    "id": "kh-014",
+    "text": "Which city has the bamboo train?",
+    "answer": "Battambang",
+    "accept": [],
+    "reject": [
+      "Kampot"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battambang",
+    "checked": true
+  },
+  {
+    "id": "kh-015",
+    "text": "Which island is loved for white beaches off Sihanoukville?",
+    "answer": "Koh Rong",
+    "accept": [
+      "Koh Rong Samloem"
+    ],
+    "reject": [
+      "Phu Quoc"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Koh_Rong",
+    "checked": true
+  },
+  {
+    "id": "kh-016",
+    "text": "Which mountain range holds elephants in the southwest?",
+    "answer": "Cardamom",
+    "accept": [
+      "Cardamom Mountains",
+      "Cardamoms"
+    ],
+    "reject": [
+      "Dangrek"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cardamom_Mountains",
+    "checked": true
+  },
+  {
+    "id": "kh-017",
+    "text": "Which old French hill station is near Kampot?",
+    "answer": "Bokor",
+    "accept": [
+      "Bokor Hill Station",
+      "Bokor Hill"
+    ],
+    "reject": [
+      "Kep"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bokor_Hill_Station",
+    "checked": true
+  },
+  {
+    "id": "kh-018",
+    "text": "Which highest mountain is in the southwest?",
+    "answer": "Phnom Aural",
+    "accept": [
+      "Aural",
+      "Aoral"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phnom_Aural",
+    "checked": true
+  },
+  {
+    "id": "kh-019",
+    "text": "Which creamy fish curry is steamed in banana leaf?",
+    "answer": "Amok",
+    "accept": [
+      "Fish amok",
+      "Amok trey"
+    ],
+    "reject": [
+      "Lok lak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fish_amok",
+    "checked": true
+  },
+  {
+    "id": "kh-020",
+    "text": "Which stir-fried beef dish has lime and pepper dip?",
+    "answer": "Lok lak",
+    "accept": [
+      "Beef lok lak",
+      "Loc lac"
+    ],
+    "reject": [
+      "Amok"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shaking_beef",
+    "checked": true
+  },
+  {
+    "id": "kh-021",
+    "text": "Which peppercorn from the south is world famous?",
+    "answer": "Kampot",
+    "accept": [
+      "Kampot pepper"
+    ],
+    "reject": [
+      "Sichuan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kampot_pepper",
+    "checked": true
+  },
+  {
+    "id": "kh-022",
+    "text": "Which smelly fermented fish paste is the key flavour?",
+    "answer": "Prahok",
+    "accept": [],
+    "reject": [
+      "Fish sauce"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prahok",
+    "checked": true
+  },
+  {
+    "id": "kh-023",
+    "text": "Which thin rice noodles are eaten at breakfast?",
+    "answer": "Num banh chok",
+    "accept": [
+      "Nom banh chok",
+      "Nom ban chok",
+      "Khmer noodles"
+    ],
+    "reject": [
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Num_banhchok",
+    "checked": true
+  },
+  {
+    "id": "kh-024",
+    "text": "Which eight-legged snack is fried in Skuon?",
+    "answer": "Tarantula",
+    "accept": [
+      "Tarantulas",
+      "Spider",
+      "Spiders"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fried_spider",
+    "checked": true
+  },
+  {
+    "id": "kh-025",
+    "text": "Which lager shares its name with the temples?",
+    "answer": "Angkor",
+    "accept": [
+      "Angkor Beer"
+    ],
+    "reject": [
+      "Chang",
+      "Tiger"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angkor_Beer",
+    "checked": true
+  },
+  {
+    "id": "kh-026",
+    "text": "Which rice steamed inside a tube of bamboo?",
+    "answer": "Kralan",
+    "accept": [
+      "Krolan"
+    ],
+    "reject": [
+      "Lemang"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sticky_rice_in_bamboo",
+    "checked": true
+  },
+  {
+    "id": "kh-027",
+    "text": "What currency is used?",
+    "answer": "Riel",
+    "accept": [
+      "Riels",
+      "Cambodian riel"
+    ],
+    "reject": [
+      "Baht",
+      "Dong"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_riel",
+    "checked": true
+  },
+  {
+    "id": "kh-028",
+    "text": "Which foreign money is used everywhere too?",
+    "answer": "US dollar",
+    "accept": [
+      "Dollar",
+      "USD",
+      "Dollars"
+    ],
+    "reject": [
+      "Baht"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_riel",
+    "checked": true
+  },
+  {
+    "id": "kh-029",
+    "text": "Which checked scarf does everyone own?",
+    "answer": "Krama",
+    "accept": [
+      "Kroma"
+    ],
+    "reject": [
+      "Sarong"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Krama",
+    "checked": true
+  },
+  {
+    "id": "kh-030",
+    "text": "What is the main religion?",
+    "answer": "Buddhism",
+    "accept": [
+      "Buddhist",
+      "Theravada Buddhism"
+    ],
+    "reject": [
+      "Hinduism"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Religion_in_Cambodia",
+    "checked": true
+  },
+  {
+    "id": "kh-031",
+    "text": "Which motorbike carriage takes you around town?",
+    "answer": "Tuk-tuk",
+    "accept": [
+      "Tuk tuk",
+      "Remork",
+      "Remorque"
+    ],
+    "reject": [
+      "Jeepney"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "kh-032",
+    "text": "Which month is the big New Year in?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "January",
+      "February"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_New_Year",
+    "checked": true
+  },
+  {
+    "id": "kh-033",
+    "text": "Which water festival has long boat races?",
+    "answer": "Bon Om Touk",
+    "accept": [
+      "Om Touk",
+      "Water Festival",
+      "Bon Om Tuk"
+    ],
+    "reject": [
+      "Pchum Ben"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bon_Om_Touk",
+    "checked": true
+  },
+  {
+    "id": "kh-034",
+    "text": "Which 15-day festival feeds the ancestors?",
+    "answer": "Pchum Ben",
+    "accept": [],
+    "reject": [
+      "Bon Om Touk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pchum_Ben",
+    "checked": true
+  },
+  {
+    "id": "kh-035",
+    "text": "Which graceful dance has curled-back fingers?",
+    "answer": "Apsara",
+    "accept": [
+      "Apsara dance",
+      "Royal ballet"
+    ],
+    "reject": [
+      "Lakhon"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Apsara_Dance",
+    "checked": true
+  },
+  {
+    "id": "kh-036",
+    "text": "Which 1984 film told journalist Dith Pran's story?",
+    "answer": "Killing Fields",
+    "accept": [
+      "The Killing Fields",
+      "The Killing Field"
+    ],
+    "reject": [
+      "Apocalypse Now"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Killing_Fields_(film)",
+    "checked": true
+  },
+  {
+    "id": "kh-037",
+    "text": "Which singer was the golden voice of the 1960s?",
+    "answer": "Sinn Sisamouth",
+    "accept": [
+      "Sisamouth",
+      "Sin Sisamouth"
+    ],
+    "reject": [
+      "Ros Serey Sothea"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sinn_Sisamouth",
+    "checked": true
+  },
+  {
+    "id": "kh-038",
+    "text": "Which \"Tomb Raider\" star adopted a son here?",
+    "answer": "Angelina Jolie",
+    "accept": [
+      "Jolie"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+    "checked": true
+  },
+  {
+    "id": "kh-039",
+    "text": "Which kickboxing style is on UNESCO's list?",
+    "answer": "Kun Khmer",
+    "accept": [
+      "Bokator",
+      "Kun Lbokator",
+      "Pradal Serey",
+      "Lbokator"
+    ],
+    "reject": [
+      "Muay Thai"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bokator",
+    "checked": true
+  },
+  {
+    "id": "kh-040",
+    "text": "Which taekwondo fighter won Asian Games gold in 2014?",
+    "answer": "Sorn Seavmey",
+    "accept": [
+      "Seavmey"
+    ],
+    "reject": [
+      "Sorn Davin"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sorn_Seavmey",
+    "checked": true
+  },
+  {
+    "id": "kh-041",
+    "text": "Which year did Cambodia first host the SEA Games?",
+    "answer": "2023",
+    "accept": [],
+    "reject": [
+      "2019",
+      "2021"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2023_SEA_Games",
+    "checked": true
+  },
+  {
+    "id": "kh-042",
+    "text": "What are the footballers called?",
+    "answer": "Angkor Warriors",
+    "accept": [
+      "Warriors",
+      "The Angkor Warriors"
+    ],
+    "reject": [
+      "Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cambodia_national_football_team",
+    "checked": true
+  }
+]
