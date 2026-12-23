@@ -1,0 +1,750 @@
+[
+  {
+    "id": "mn-001",
+    "text": "Who united the tribes and founded an empire in 1206?",
+    "answer": "Genghis Khan",
+    "accept": [
+      "Chinggis Khan",
+      "Genghis",
+      "Chinggis",
+      "Temujin"
+    ],
+    "reject": [
+      "Kublai Khan",
+      "Attila"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "checked": true
+  },
+  {
+    "id": "mn-002",
+    "text": "Which grandson ruled China as emperor?",
+    "answer": "Kublai Khan",
+    "accept": [
+      "Kublai",
+      "Khubilai Khan"
+    ],
+    "reject": [
+      "Ögedei"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kublai_Khan",
+    "checked": true
+  },
+  {
+    "id": "mn-003",
+    "text": "What was the old Mongol imperial capital in the steppe?",
+    "answer": "Karakorum",
+    "accept": [
+      "Kharkhorin",
+      "Harhorin"
+    ],
+    "reject": [
+      "Xanadu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karakorum",
+    "checked": true
+  },
+  {
+    "id": "mn-004",
+    "text": "What boyhood name did the great khan have?",
+    "answer": "Temujin",
+    "accept": [
+      "Temüjin"
+    ],
+    "reject": [
+      "Jamukha"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "checked": true
+  },
+  {
+    "id": "mn-005",
+    "text": "Which country did Mongolia break away from in 1911?",
+    "answer": "China",
+    "accept": [
+      "Qing",
+      "Qing dynasty"
+    ],
+    "reject": [
+      "Russia",
+      "Japan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1911",
+    "checked": true
+  },
+  {
+    "id": "mn-006",
+    "text": "Which hero has the capital's main square named after him?",
+    "answer": "Sükhbaatar",
+    "accept": [
+      "Sukhbaatar",
+      "Damdin Sukhbaatar",
+      "Damdin Sükhbaatar"
+    ],
+    "reject": [
+      "Choibalsan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S%C3%BCkhbaatar_Square",
+    "checked": true
+  },
+  {
+    "id": "mn-007",
+    "text": "What is the capital?",
+    "answer": "Ulaanbaatar",
+    "accept": [
+      "Ulan Bator",
+      "UB"
+    ],
+    "reject": [
+      "Darkhan",
+      "Erdenet"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+    "checked": true
+  },
+  {
+    "id": "mn-008",
+    "text": "Which desert covers the south?",
+    "answer": "Gobi",
+    "accept": [
+      "Gobi Desert",
+      "The Gobi"
+    ],
+    "reject": [
+      "Sahara",
+      "Karakum"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gobi_Desert",
+    "checked": true
+  },
+  {
+    "id": "mn-009",
+    "text": "How many countries border Mongolia?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "3"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mongolia",
+    "checked": true
+  },
+  {
+    "id": "mn-010",
+    "text": "Which record does it hold for people per square kilometre?",
+    "answer": "Lowest",
+    "accept": [
+      "Least",
+      "Least dense",
+      "Fewest",
+      "Most sparse",
+      "Sparsest"
+    ],
+    "reject": [
+      "Highest"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mongolia",
+    "checked": true
+  },
+  {
+    "id": "mn-011",
+    "text": "Which deep blue lake is the \"younger sister\" of Baikal?",
+    "answer": "Khövsgöl",
+    "accept": [
+      "Khovsgol",
+      "Khuvsgul",
+      "Lake Khövsgöl",
+      "Khövsgöl Nuur",
+      "Hovsgol"
+    ],
+    "reject": [
+      "Issyk-Kul"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Kh%C3%B6vsg%C3%B6l",
+    "checked": true
+  },
+  {
+    "id": "mn-012",
+    "text": "Which red cliffs gave the first dinosaur eggs?",
+    "answer": "Flaming Cliffs",
+    "accept": [
+      "Bayanzag",
+      "Flaming"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flaming_Cliffs",
+    "checked": true
+  },
+  {
+    "id": "mn-013",
+    "text": "Which giant steel statue is east of the capital?",
+    "answer": "Genghis Khan",
+    "accept": [
+      "Chinggis Khan",
+      "Genghis",
+      "Chinggis Khaan"
+    ],
+    "reject": [
+      "Buddha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Genghis_Khan",
+    "checked": true
+  },
+  {
+    "id": "mn-014",
+    "text": "Which western mountains are home to eagle hunters?",
+    "answer": "Altai",
+    "accept": [
+      "Altai Mountains",
+      "Altay"
+    ],
+    "reject": [
+      "Tian Shan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Altai_Mountains",
+    "checked": true
+  },
+  {
+    "id": "mn-015",
+    "text": "Which highest peak is in the far west?",
+    "answer": "Khüiten",
+    "accept": [
+      "Khüiten Peak",
+      "Khuiten",
+      "Khuiten Peak"
+    ],
+    "reject": [
+      "Otgontenger"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kh%C3%BCiten_Peak",
+    "checked": true
+  },
+  {
+    "id": "mn-016",
+    "text": "Which sand dunes are said to sing?",
+    "answer": "Khongor",
+    "accept": [
+      "Khongoryn Els",
+      "Khongor Els",
+      "Khongoryn"
+    ],
+    "reject": [
+      "Erg Chebbi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khongoryn_Els",
+    "checked": true
+  },
+  {
+    "id": "mn-017",
+    "text": "Which national park close to the capital has Turtle Rock?",
+    "answer": "Terelj",
+    "accept": [
+      "Gorkhi-Terelj",
+      "Gorkhi Terelj"
+    ],
+    "reject": [
+      "Hustai"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gorkhi-Terelj_National_Park",
+    "checked": true
+  },
+  {
+    "id": "mn-018",
+    "text": "Which valley is on UNESCO's list for nomad history?",
+    "answer": "Orkhon",
+    "accept": [
+      "Orkhon Valley"
+    ],
+    "reject": [
+      "Fergana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Orkhon_Valley",
+    "checked": true
+  },
+  {
+    "id": "mn-019",
+    "text": "Which steamed meat dumplings are for New Year?",
+    "answer": "Buuz",
+    "accept": [],
+    "reject": [
+      "Momo",
+      "Gyoza"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Buuz",
+    "checked": true
+  },
+  {
+    "id": "mn-020",
+    "text": "Which fried meat pancakes are eaten at summer games?",
+    "answer": "Khuushuur",
+    "accept": [
+      "Huushuur",
+      "Khushuur"
+    ],
+    "reject": [
+      "Buuz"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khuushuur",
+    "checked": true
+  },
+  {
+    "id": "mn-021",
+    "text": "Which fermented horse milk is drunk?",
+    "answer": "Airag",
+    "accept": [
+      "Kumis",
+      "Ayrag",
+      "Koumiss"
+    ],
+    "reject": [
+      "Suutei tsai"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kumis",
+    "checked": true
+  },
+  {
+    "id": "mn-022",
+    "text": "Which milky drink has salt in it?",
+    "answer": "Tea",
+    "accept": [
+      "Suutei tsai",
+      "Milk tea",
+      "Salty tea"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suutei_tsai",
+    "checked": true
+  },
+  {
+    "id": "mn-023",
+    "text": "Which lamb dish is cooked with hot stones in a can?",
+    "answer": "Khorkhog",
+    "accept": [
+      "Horhog"
+    ],
+    "reject": [
+      "Boodog"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khorkhog",
+    "checked": true
+  },
+  {
+    "id": "mn-024",
+    "text": "Which noodle and mutton stir-fry is daily food?",
+    "answer": "Tsuivan",
+    "accept": [
+      "Tsuiwan"
+    ],
+    "reject": [
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsuivan",
+    "checked": true
+  },
+  {
+    "id": "mn-025",
+    "text": "Which marmot or goat is cooked from the inside?",
+    "answer": "Boodog",
+    "accept": [],
+    "reject": [
+      "Khorkhog"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boodog",
+    "checked": true
+  },
+  {
+    "id": "mn-026",
+    "text": "Which dried curds are hard on the teeth?",
+    "answer": "Aaruul",
+    "accept": [
+      "Aaruuls",
+      "Kurt",
+      "Qurut"
+    ],
+    "reject": [
+      "Cheese"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kashk",
+    "checked": true
+  },
+  {
+    "id": "mn-027",
+    "text": "What is the round felt home called?",
+    "answer": "Ger",
+    "accept": [
+      "Yurt"
+    ],
+    "reject": [
+      "Igloo",
+      "Tipi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yurt",
+    "checked": true
+  },
+  {
+    "id": "mn-028",
+    "text": "What currency is used?",
+    "answer": "Tögrög",
+    "accept": [
+      "Tugrik",
+      "Togrog",
+      "Tugrug"
+    ],
+    "reject": [
+      "Yuan",
+      "Ruble"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mongolian_t%C3%B6gr%C3%B6g",
+    "checked": true
+  },
+  {
+    "id": "mn-029",
+    "text": "What are the flag's two colours: blue and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mongolia",
+    "checked": true
+  },
+  {
+    "id": "mn-030",
+    "text": "What is the national symbol on the flag called?",
+    "answer": "Soyombo",
+    "accept": [
+      "Soyombo symbol"
+    ],
+    "reject": [
+      "Yin yang"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soyombo_symbol",
+    "checked": true
+  },
+  {
+    "id": "mn-031",
+    "text": "Which wild horse was brought back at Hustai?",
+    "answer": "Przewalski's",
+    "accept": [
+      "Takhi",
+      "Przewalski",
+      "Przewalski's horse",
+      "Przewalski horse"
+    ],
+    "reject": [
+      "Mustang"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Przewalski's_horse",
+    "checked": true
+  },
+  {
+    "id": "mn-032",
+    "text": "Which soft wool is a top export?",
+    "answer": "Cashmere",
+    "accept": [
+      "Kashmir"
+    ],
+    "reject": [
+      "Cotton",
+      "Merino"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mongolia",
+    "checked": true
+  },
+  {
+    "id": "mn-033",
+    "text": "How many humps do camels here have?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "One"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bactrian_camel",
+    "checked": true
+  },
+  {
+    "id": "mn-034",
+    "text": "Which alphabet is mainly used today?",
+    "answer": "Cyrillic",
+    "accept": [
+      "Russian",
+      "Mongolian Cyrillic"
+    ],
+    "reject": [
+      "Latin",
+      "Arabic"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mongolian_Cyrillic_alphabet",
+    "checked": true
+  },
+  {
+    "id": "mn-035",
+    "text": "What does Tsagaan Sar, the New Year, mean: \"White ...\"?",
+    "answer": "Moon",
+    "accept": [
+      "Month"
+    ],
+    "reject": [
+      "Snow",
+      "Day"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsagaan_Sar",
+    "checked": true
+  },
+  {
+    "id": "mn-036",
+    "text": "Which singing makes two notes at once?",
+    "answer": "Throat singing",
+    "accept": [
+      "Khoomei",
+      "Khöömii",
+      "Overtone singing",
+      "Throat",
+      "Hoomii"
+    ],
+    "reject": [
+      "Opera"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+    "checked": true
+  },
+  {
+    "id": "mn-037",
+    "text": "Which two-stringed fiddle has a horse's head?",
+    "answer": "Morin khuur",
+    "accept": [
+      "Horsehead fiddle",
+      "Morin huur",
+      "Horse head fiddle",
+      "Morin Khuur"
+    ],
+    "reject": [
+      "Erhu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Morin_khuur",
+    "checked": true
+  },
+  {
+    "id": "mn-038",
+    "text": "Which rock band mixes metal with throat singing?",
+    "answer": "The Hu",
+    "accept": [
+      "Hu",
+      "The HU"
+    ],
+    "reject": [
+      "Rammstein"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Hu",
+    "checked": true
+  },
+  {
+    "id": "mn-039",
+    "text": "Which long robe is worn with a sash?",
+    "answer": "Deel",
+    "accept": [
+      "Del"
+    ],
+    "reject": [
+      "Kimono",
+      "Hanbok"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Deel_(clothing)",
+    "checked": true
+  },
+  {
+    "id": "mn-040",
+    "text": "Which film is about a baby animal: \"The Story of the ... Camel\"?",
+    "answer": "Weeping",
+    "accept": [],
+    "reject": [
+      "Laughing"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Story_of_the_Weeping_Camel",
+    "checked": true
+  },
+  {
+    "id": "mn-041",
+    "text": "Which music with drawn-out words is on UNESCO's list?",
+    "answer": "Long song",
+    "accept": [
+      "Urtiin duu",
+      "Urtyn duu",
+      "Long songs"
+    ],
+    "reject": [
+      "Throat singing"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Long_song",
+    "checked": true
+  },
+  {
+    "id": "mn-042",
+    "text": "Which summer festival has the \"three manly games\"?",
+    "answer": "Naadam",
+    "accept": [
+      "Nadaam"
+    ],
+    "reject": [
+      "Tsagaan Sar"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naadam",
+    "checked": true
+  },
+  {
+    "id": "mn-043",
+    "text": "Naadam's three games are wrestling, horse racing and ...?",
+    "answer": "Archery",
+    "accept": [],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naadam",
+    "checked": true
+  },
+  {
+    "id": "mn-044",
+    "text": "Which sumo grand champion holds the record for titles?",
+    "answer": "Hakuho",
+    "accept": [
+      "Hakuhō",
+      "Hakuhō Shō"
+    ],
+    "reject": [
+      "Asashoryu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hakuh%C5%8D_Sh%C5%8D",
+    "checked": true
+  },
+  {
+    "id": "mn-045",
+    "text": "Which judoka won the first Olympic gold, in 2008?",
+    "answer": "Tüvshinbayar",
+    "accept": [
+      "Tuvshinbayar",
+      "Naidangiin Tüvshinbayar",
+      "Naidangiin Tuvshinbayar"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Naidangiin_T%C3%BCvshinbayar",
+    "checked": true
+  },
+  {
+    "id": "mn-046",
+    "text": "Who ride in the long horse races?",
+    "answer": "Children",
+    "accept": [
+      "Kids",
+      "Child jockeys",
+      "Child",
+      "Boys and girls"
+    ],
+    "reject": [
+      "Women",
+      "Soldiers"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Naadam",
+    "checked": true
+  }
+]

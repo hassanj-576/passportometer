@@ -1,0 +1,49 @@
+Which ancient city is said to be among the world's oldest?|Jericho|Ariha|Hebron|hi e|Jericho|(oldest|inhabited)
+Which leader wore a chequered scarf and won a Nobel in 1994?|Yasser Arafat|Arafat;Yasir Arafat|Mahmoud Abbas|hi e|Yasser Arafat|1994
+Which empire ruled for 400 years until 1917?|Ottoman|Ottomans;Ottoman Empire;Turkish|Roman;British|hi m|History of Palestine|Ottoman
+Which European country governed under a mandate from 1920?|Britain|UK;United Kingdom;Great Britain;England|France|hi m|Mandatory Palestine|(Brit|United Kingdom)
+Which year of upheaval is remembered as the Nakba?|1948||1967;1917|hi m|Nakba|1948
+In which year was the State of Palestine declared in Algiers?|1988||1948;1994|hi h|Palestinian Declaration of Independence|1988
+Which caliph's palace has mosaics near Jericho?|Hisham|Hisham's Palace;Hisham ibn Abd al-Malik|Umar|hi h|Hisham's Palace|(mosaic|Umayyad)
+Which town is Jesus's birthplace in the Bible?|Bethlehem||Nazareth;Jericho|pl e|Bethlehem|(birthplace|Jesus)
+Which busy city is home to the government offices?|Ramallah||Nablus;Jenin|pl e|Ramallah|(administrative|Authority)
+Which city is known for soap and knafeh?|Nablus||Hebron|pl m|Nablus|(soap|kanafeh|knafeh)
+Which city is known for glass and ceramics?|Hebron|Al-Khalil;Khalil|Jenin|pl m|Hebron|(glass|pottery)
+Which city by the sea is an ancient port?|Gaza|Gaza City|Jericho|pl m|Gaza City|(port|Mediterranean)
+Which salty lake is at the lowest point on land?|Dead Sea|The Dead Sea|Red Sea|pl e|Dead Sea|(lowest|salt)
+Which terraced village near Bethlehem is on UNESCO's list?|Battir||Taybeh|pl h|Battir|(UNESCO|World Heritage|terrace)
+Which church marks the birth of Jesus?|Nativity|Church of the Nativity;The Nativity;Nativity Church|Holy Sepulchre|pl m|Church of the Nativity|(birth|Bethlehem)
+Which old monastery clings to a cliff east of Bethlehem?|Mar Saba|Holy Lavra of Saint Sabbas||pl h|Mar Saba|(monaster|cliff|Kidron)
+Which hill in Nablus is home to the Samaritans?|Gerizim|Mount Gerizim|Ebal|pl h|Mount Gerizim|Samaritan
+Which sumac chicken on flatbread is the national dish?|Musakhan|Msakhan;Musakhkhan|Mansaf|fo e|Musakhan|(sumac|chicken)
+Which orange cheese pastry is from Nablus?|Knafeh|Kunafa;Kanafeh;Knafe;Kunafeh|Baklava|fo e|Knafeh|Nablus
+Which upside-down rice dish is turned over?|Maqluba|Maklouba;Maqlooba;Maqlouba|Musakhan|fo e|Maqluba|(upside|Palestin)
+Which oil from old trees is in every kitchen?|Olive oil|Olive|Palm oil|fo e|Olive production in Palestine|olive
+Which herb and sesame mix is eaten with bread and oil?|Za'atar|Zaatar;Dukkah|Oregano|fo m|Za'atar|Palestin
+Which giant couscous is served with chicken and chickpeas?|Maftoul|Moghrabieh;Maftool|Bulgur|fo m|Maftoul|(couscous|Palestin)
+Which spiny wild plant is picked in spring and cooked?|Akkoub|Gundelia;Akoub;Aqoub;Akub|Mallow;Spinach|fo h|Gundelia|(akkoub|[Aa]kub|akoub)
+Which Gazan clay-pot dish has shrimp and chilli?|Zibdiyit|Zibdiyit gambari;Zibdiya;Shrimp;Zibdieh||fo h|Palestinian cuisine|(shrimp|[Zz]ibd)
+Which date-filled biscuits are baked for Eid?|Ma'amoul|Maamoul;Ka'ak;Kaak|Baklava|fo m|Ma'amoul|(date|Palestin)
+Which brewery town makes the best-known beer?|Taybeh||Ramallah|fo h|Taybeh Brewery|(beer|Taybeh)
+Which bread rings with sesame are sold from carts?|Ka'ak|Kaak;Ka'ak al-Quds;Kaek|Bagel;Pretzel|fo m|Ka'ak|(sesame|bread)
+Which chequered scarf is a national symbol?|Keffiyeh|Kufiya;Kuffiyeh;Kaffiyeh;Kufiyah|Turban;Fez|ev e|Palestinian keffiyeh|(black|Palestin)
+What are the flag's stripe colours: black, white and ...?|Green||Red;Blue|ev e|Flag of Palestine|green
+What colour is the triangle on the flag?|Red||Green;Black|ev e|Flag of Palestine|red
+Which fruit stands in for the flag's colours?|Watermelon||Tomato;Apple|ev e|Watermelon (Palestinian symbol)|(flag|watermelon)
+What old household object is a symbol of return?|Key|Keys;House key|Lamp|ev m|Palestinian key|key
+Which small bright bird is the national one?|Sunbird|Palestine sunbird|Hoopoe;Dove|ev m|Palestine sunbird|(national|bird)
+Which citrus fruit made Jaffa famous?|Orange|Oranges;Jaffa orange|Lemon;Lime|ev m|Jaffa orange|orange
+In which month is Independence Day?|November||May;March|ev h|Palestinian Declaration of Independence|November
+Which cross-stitch embroidery is on dresses?|Tatreez|Tatriz;Tatrīz|Crochet|cu e|Tatreez|(embroider|stitch)
+Which line dance is done at weddings?|Dabke|Dabkeh|Salsa|cu e|Dabke|Palestin
+Which cartoon boy with his back turned did Naji al-Ali draw?|Handala|Hanthala;Hanzala|Tintin|cu m|Handala|Naji al-Ali
+Which poet wrote "Identity Card"?|Mahmoud Darwish|Darwish|Ghassan Kanafani|cu m|Mahmoud Darwish|Identity Card
+Which author wrote "Orientalism"?|Edward Said|Said|Darwish|cu m|Edward Said|Orientalism
+Which author wrote "Men in the Sun"?|Kanafani|Ghassan Kanafani|Emile Habibi|cu h|Ghassan Kanafani|Men in the Sun
+Which singer from Gaza won Arab Idol in 2013?|Mohammed Assaf|Assaf|Elyanna|cu m|Mohammed Assaf|2013
+Which film by Hany Abu-Assad was up for an Oscar in 2006?|Paradise Now||Omar|cu h|Paradise Now|(Academy|Oscar)
+Which English street artist opened a hotel in Bethlehem?|Banksy||Damien Hirst|cu m|The Walled Off Hotel|Banksy
+Which sport is the most popular?|Football|Soccer|Basketball|sp e|Palestine national football team|football
+Which stage did the team reach at the 2023 Asian Cup for the first time?|Round of 16|Last 16;Last sixteen;Knockout stage;Knockouts;Knockout|Final|sp m|Palestine national football team|(Round of 16|knockout)
+Which South American club was founded by Palestinian migrants?|Palestino|CD Palestino;Club Palestino;Deportivo Palestino|Boca Juniors|sp h|Club Deportivo Palestino|Chile
+In which year did they first go to the Olympics?|1996||2000;1988|sp h|Palestine at the Olympics|1996

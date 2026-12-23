@@ -1,0 +1,44 @@
+What was the ancient land between the two rivers called?|Mesopotamia||Persia;Anatolia|hi e|Mesopotamia|Iraq
+Which people invented writing here?|Sumerians|Sumerian;The Sumerians|Greeks;Romans|hi e|Sumer|writing
+Which king of Babylon made a famous law code?|Hammurabi||Nebuchadnezzar;Gilgamesh|hi e|Hammurabi|(code|Code)
+Which wedge-shaped writing was pressed in clay?|Cuneiform||Hieroglyphs|hi m|Cuneiform|(wedge|clay)
+Which hero king of Uruk has the oldest great story?|Gilgamesh||Hammurabi;Sinbad|hi m|Epic of Gilgamesh|Uruk
+Which hanging wonder was said to be in Babylon?|Gardens|Hanging Gardens;The Hanging Gardens;Garden|Bridge|hi m|Hanging Gardens of Babylon|Babylon
+Which caliphs founded Baghdad in 762?|Abbasids|Abbasid;The Abbasids|Umayyads;Ottomans|hi h|Baghdad|Abbasid
+Which library made medieval Baghdad famous: House of ...?|Wisdom||Books;Knowledge|hi h|House of Wisdom|Baghdad
+Which empire with winged bulls ruled from Nineveh?|Assyria|Assyrian;Assyrians;Assyrian Empire|Persian;Roman|hi h|Nineveh|Assyria
+What is the capital?|Baghdad|Bagdad|Basra;Mosul|pl e|Baghdad|capital
+Which two rivers cross Iraq: Euphrates and ...?|Tigris|The Tigris|Nile;Jordan|pl e|Iraq|Tigris
+Which southern city is the main port area?|Basra|Basrah|Mosul|pl m|Basra|port
+Which northern city has a citadel lived in for thousands of years?|Erbil|Arbil;Hewler;Irbil|Kirkuk|pl m|Citadel of Erbil|(inhabited|occup|settle)
+Which reed-house wetlands are in the south?|Marshes|Mesopotamian Marshes;Iraqi Marshes;Marshlands|Lakes|pl m|Mesopotamian Marshes|(reed|wetland|marsh)
+Which stepped temple tower stands at Ur?|Ziggurat|Great Ziggurat;Ziggurat of Ur|Pyramid|pl m|Ziggurat of Ur|(Ur|ziggurat)
+Which city's Great Mosque has a spiral minaret?|Samarra||Najaf|pl m|Great Mosque of Samarra|(spiral|minaret)
+Which ruined city was home to Nebuchadnezzar?|Babylon||Nineveh|pl e|Babylon|Nebuchadnezzar
+Which ancient caravan city of great arches is near Mosul?|Hatra||Palmyra|pl h|Hatra|(Mosul|temple|caravan)
+Which highest peak is on the Iranian border?|Cheekha Dar|Cheekah Dar;Halgurd||pl h|Cheekha Dar|highest
+Which gulf does the short coastline touch?|Persian Gulf|Gulf;The Gulf;Arabian Gulf|Red Sea|pl h|Iraq|Persian Gulf
+Which grilled river carp is the national dish?|Masgouf|Mazgouf;Masguf|Salmon|fo e|Masgouf|(carp|fish)
+Which stuffed vegetable dish is loved at home?|Dolma|Dolmas|Ravioli|fo e|Iraqi cuisine|[Dd]olma
+Which date-filled cookie is the national one?|Kleicha|Klecha;Kleecha|Ma'amoul|fo m|Kleicha|(date|Iraq)
+Which grilled meat sticks are on every corner?|Kebab|Kebabs;Tikka|Satay|fo e|Iraqi cuisine|[Kk]ebab
+Which palm fruit does Iraq grow hundreds of kinds of?|Dates|Date|Coconut|fo e|Date palm|Iraq
+Which hot drink is served in tiny glasses with sugar?|Tea|Chai|Coffee|fo e|Iraqi cuisine|tea
+Which breakfast has bread soaked in broad bean broth?|Bagilla|Tashreeb;Bagila;Baqilla;Bagilla bil dihin||fo h|Iraqi cuisine|([Tt]ashr[ei]+b|[Bb]agh?il)
+Which mango pickle sauce goes on street food?|Amba||Harissa|fo m|Amba (condiment)|(mango|Iraq)
+Which white creamy topping is eaten with honey?|Gaimar|Geymar;Qaimar;Kaymak;Geimar|Butter|fo h|Kaymak|(Iraq|cream)
+What currency is used?|Dinar|Iraqi dinar|Riyal;Pound|ev e|Iraqi dinar|currency
+Which language is official with Arabic?|Kurdish||Turkish;Persian|ev e|Iraq|Kurdish
+What colour is the writing on the flag?|Green||Red;Blue|ev m|Flag of Iraq|green
+Which bird is on the coat of arms?|Eagle|Eagle of Saladin|Falcon;Dove|ev m|Coat of arms of Iraq|eagle
+What fuel brings almost all the export money?|Oil|Petroleum;Crude oil|Coal|ev e|Economy of Iraq|oil
+How many minutes in an hour did ancient counting here give us?|60|Sixty|100;24|ev m|Sexagesimal|(Sumer|Babylon)
+Which pear-shaped lute is the national instrument?|Oud|Ud|Sitar;Guitar|cu m|Oud|(lute|Iraq)
+Which architect, born in Baghdad, made curving buildings?|Zaha Hadid|Hadid|Frank Gehry|cu e|Zaha Hadid|Baghdad
+Which singer is called the "Caesar of Arabic song"?|Kadim Al Sahir|Kazem Al Saher;Al Sahir;Kadim Al-Saher;Kathem Al Saher||cu m|Kadim Al Sahir|(sing|Iraq)
+Which collection of tales has Harun al-Rashid's Baghdad?|Arabian Nights|1001 Nights;One Thousand and One Nights;The Arabian Nights;Thousand and One Nights|Aesop|cu m|One Thousand and One Nights|Baghdad
+Which cup did the footballers win in 2007?|Asian Cup|AFC Asian Cup;The Asian Cup|World Cup;Gulf Cup|sp e|2007 AFC Asian Cup|Iraq
+Which striker's header won the 2007 Asian Cup final?|Younis Mahmoud|Younis;Mahmoud||sp m|Younis Mahmoud|2007
+What are the footballers called: Lions of ...?|Mesopotamia||Babylon;Atlas|sp m|Iraq national football team|Lions of Mesopotamia
+In which year did they first play at the World Cup?|1986||1982;1990|sp h|Iraq national football team|1986
+In which sport did Iraq win its only Olympic medal, in 1960?|Weightlifting|Weight lifting|Wrestling;Boxing|sp h|Iraq at the Olympics|[Ww]eightlifting

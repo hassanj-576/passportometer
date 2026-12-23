@@ -1,0 +1,864 @@
+[
+  {
+    "id": "cn-001",
+    "text": "Which wall was built to keep out northern raiders?",
+    "answer": "Great Wall",
+    "accept": [
+      "The Great Wall",
+      "Great Wall of China"
+    ],
+    "reject": [
+      "Berlin Wall"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "checked": true
+  },
+  {
+    "id": "cn-002",
+    "text": "Which first emperor had a clay army buried with him?",
+    "answer": "Qin Shi Huang",
+    "accept": [
+      "Qin",
+      "Qin Shi Huangdi",
+      "Shi Huang",
+      "Qin Shihuang"
+    ],
+    "reject": [
+      "Puyi",
+      "Kublai Khan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "checked": true
+  },
+  {
+    "id": "cn-003",
+    "text": "Which dynasty built the Forbidden City?",
+    "answer": "Ming",
+    "accept": [],
+    "reject": [
+      "Qing",
+      "Tang"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Forbidden_City",
+    "checked": true
+  },
+  {
+    "id": "cn-004",
+    "text": "Who was the last emperor?",
+    "answer": "Puyi",
+    "accept": [
+      "Pu Yi",
+      "Aisin-Gioro Puyi"
+    ],
+    "reject": [
+      "Qin Shi Huang"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Puyi",
+    "checked": true
+  },
+  {
+    "id": "cn-005",
+    "text": "Which admiral led giant treasure ships in the 1400s?",
+    "answer": "Zheng He",
+    "accept": [
+      "Cheng Ho",
+      "Zheng"
+    ],
+    "reject": [
+      "Marco Polo"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zheng_He",
+    "checked": true
+  },
+  {
+    "id": "cn-006",
+    "text": "Which invention made fireworks and cannons possible?",
+    "answer": "Gunpowder",
+    "accept": [
+      "Black powder"
+    ],
+    "reject": [
+      "Dynamite",
+      "Petrol"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gunpowder",
+    "checked": true
+  },
+  {
+    "id": "cn-007",
+    "text": "Which was the first imperial dynasty, from 221 BC?",
+    "answer": "Qin",
+    "accept": [],
+    "reject": [
+      "Han",
+      "Tang"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qin_dynasty",
+    "checked": true
+  },
+  {
+    "id": "cn-008",
+    "text": "What is the capital?",
+    "answer": "Beijing",
+    "accept": [
+      "Peking"
+    ],
+    "reject": [
+      "Shanghai",
+      "Hong Kong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "checked": true
+  },
+  {
+    "id": "cn-009",
+    "text": "Which is the largest city, with the Bund?",
+    "answer": "Shanghai",
+    "accept": [],
+    "reject": [
+      "Beijing",
+      "Guangzhou"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shanghai",
+    "checked": true
+  },
+  {
+    "id": "cn-010",
+    "text": "Which is the longest river?",
+    "answer": "Yangtze",
+    "accept": [
+      "Yangtze River",
+      "Chang Jiang",
+      "Yangzi"
+    ],
+    "reject": [
+      "Yellow River",
+      "Mekong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "checked": true
+  },
+  {
+    "id": "cn-011",
+    "text": "Which muddy river is called the \"Mother River\"?",
+    "answer": "Yellow River",
+    "accept": [
+      "Yellow",
+      "Huang He",
+      "Huanghe"
+    ],
+    "reject": [
+      "Yangtze"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yellow_River",
+    "checked": true
+  },
+  {
+    "id": "cn-012",
+    "text": "Which city has the Terracotta Army?",
+    "answer": "Xi'an",
+    "accept": [
+      "Xian",
+      "Xi An"
+    ],
+    "reject": [
+      "Nanjing",
+      "Luoyang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "checked": true
+  },
+  {
+    "id": "cn-013",
+    "text": "Which province is the home of pandas and hot peppers?",
+    "answer": "Sichuan",
+    "accept": [
+      "Szechuan",
+      "Szechwan"
+    ],
+    "reject": [
+      "Yunnan",
+      "Hunan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sichuan",
+    "checked": true
+  },
+  {
+    "id": "cn-014",
+    "text": "Which \"Avatar\"-like stone pillars are in Hunan?",
+    "answer": "Zhangjiajie",
+    "accept": [
+      "Zhangjiajie National Forest Park"
+    ],
+    "reject": [
+      "Guilin",
+      "Huangshan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park",
+    "checked": true
+  },
+  {
+    "id": "cn-015",
+    "text": "Which giant dam crosses the longest river?",
+    "answer": "Three Gorges",
+    "accept": [
+      "Three Gorges Dam",
+      "The Three Gorges"
+    ],
+    "reject": [
+      "Hoover"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+    "checked": true
+  },
+  {
+    "id": "cn-016",
+    "text": "Which northern city holds the giant ice festival?",
+    "answer": "Harbin",
+    "accept": [],
+    "reject": [
+      "Shenyang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harbin_International_Ice_and_Snow_Sculpture_Festival",
+    "checked": true
+  },
+  {
+    "id": "cn-017",
+    "text": "Which karst hills by the Li River are on the 20 yuan note?",
+    "answer": "Guilin",
+    "accept": [
+      "Yangshuo"
+    ],
+    "reject": [
+      "Zhangjiajie"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guilin",
+    "checked": true
+  },
+  {
+    "id": "cn-018",
+    "text": "How many official time zones does the country use?",
+    "answer": "1",
+    "accept": [
+      "One"
+    ],
+    "reject": [
+      "5",
+      "Five"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Time_in_China",
+    "checked": true
+  },
+  {
+    "id": "cn-019",
+    "text": "Which bamboo-eating animal is a national symbol?",
+    "answer": "Panda",
+    "accept": [
+      "Giant panda",
+      "Pandas"
+    ],
+    "reject": [
+      "Tiger",
+      "Koala"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Giant_panda",
+    "checked": true
+  },
+  {
+    "id": "cn-020",
+    "text": "Which colour means luck?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "White",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Red_envelope",
+    "checked": true
+  },
+  {
+    "id": "cn-021",
+    "text": "How many stars are on the flag?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "1",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_China",
+    "checked": true
+  },
+  {
+    "id": "cn-022",
+    "text": "What currency is used?",
+    "answer": "Yuan",
+    "accept": [
+      "Renminbi",
+      "RMB",
+      "CNY"
+    ],
+    "reject": [
+      "Yen",
+      "Won"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Renminbi",
+    "checked": true
+  },
+  {
+    "id": "cn-023",
+    "text": "Which language is the official one, by its English name?",
+    "answer": "Mandarin",
+    "accept": [
+      "Mandarin Chinese",
+      "Chinese",
+      "Putonghua"
+    ],
+    "reject": [
+      "Cantonese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Standard_Chinese",
+    "checked": true
+  },
+  {
+    "id": "cn-024",
+    "text": "How many animals are in the zodiac?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "10",
+      "8"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chinese_zodiac",
+    "checked": true
+  },
+  {
+    "id": "cn-025",
+    "text": "Which number is lucky as it sounds like \"prosper\"?",
+    "answer": "8",
+    "accept": [
+      "Eight"
+    ],
+    "reject": [
+      "4",
+      "7"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chinese_numerology",
+    "checked": true
+  },
+  {
+    "id": "cn-026",
+    "text": "Which number is avoided as it sounds like \"death\"?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "8",
+      "13"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tetraphobia",
+    "checked": true
+  },
+  {
+    "id": "cn-027",
+    "text": "Which app is used for chat, payments and all else?",
+    "answer": "WeChat",
+    "accept": [
+      "Weixin",
+      "We Chat"
+    ],
+    "reject": [
+      "WhatsApp",
+      "TikTok"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/WeChat",
+    "checked": true
+  },
+  {
+    "id": "cn-028",
+    "text": "Which duck dish is the capital's pride?",
+    "answer": "Peking duck",
+    "accept": [
+      "Beijing duck",
+      "Roast duck",
+      "Peking"
+    ],
+    "reject": [
+      "Crispy duck"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Peking_duck",
+    "checked": true
+  },
+  {
+    "id": "cn-029",
+    "text": "Which spicy tofu dish is from Sichuan?",
+    "answer": "Mapo tofu",
+    "accept": [
+      "Mapo",
+      "Mapo doufu"
+    ],
+    "reject": [
+      "Stinky tofu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mapo_tofu",
+    "checked": true
+  },
+  {
+    "id": "cn-030",
+    "text": "Which boiled or fried dumplings are for New Year?",
+    "answer": "Jiaozi",
+    "accept": [
+      "Dumplings",
+      "Dumpling",
+      "Gyoza"
+    ],
+    "reject": [
+      "Baozi",
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jiaozi",
+    "checked": true
+  },
+  {
+    "id": "cn-031",
+    "text": "Which meal is cooked at the table in bubbling broth?",
+    "answer": "Hot pot",
+    "accept": [
+      "Hotpot",
+      "Huoguo"
+    ],
+    "reject": [
+      "Fondue"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hot_pot",
+    "checked": true
+  },
+  {
+    "id": "cn-032",
+    "text": "Which hot drink was discovered here?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea"
+    ],
+    "reject": [
+      "Coffee",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "checked": true
+  },
+  {
+    "id": "cn-033",
+    "text": "Which clear strong spirit is drunk in tiny cups?",
+    "answer": "Baijiu",
+    "accept": [
+      "Maotai",
+      "Moutai"
+    ],
+    "reject": [
+      "Sake",
+      "Soju"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baijiu",
+    "checked": true
+  },
+  {
+    "id": "cn-034",
+    "text": "Which small shared dishes come from Guangdong tea houses?",
+    "answer": "Dim sum",
+    "accept": [
+      "Yum cha",
+      "Dimsum"
+    ],
+    "reject": [
+      "Tapas"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dim_sum",
+    "checked": true
+  },
+  {
+    "id": "cn-035",
+    "text": "Which soup dumplings are from the Shanghai area?",
+    "answer": "Xiaolongbao",
+    "accept": [
+      "Xiao long bao",
+      "Soup dumplings",
+      "XLB"
+    ],
+    "reject": [
+      "Wonton"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Xiaolongbao",
+    "checked": true
+  },
+  {
+    "id": "cn-036",
+    "text": "Which cake is eaten at the Mid-Autumn Festival?",
+    "answer": "Mooncake",
+    "accept": [
+      "Moon cake",
+      "Mooncakes"
+    ],
+    "reject": [
+      "Rice cake"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mooncake",
+    "checked": true
+  },
+  {
+    "id": "cn-037",
+    "text": "Which sticky rice parcels go with the Dragon Boat Festival?",
+    "answer": "Zongzi",
+    "accept": [
+      "Zong"
+    ],
+    "reject": [
+      "Mochi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zongzi",
+    "checked": true
+  },
+  {
+    "id": "cn-038",
+    "text": "Which numbing Sichuan spice isn't really a pepper?",
+    "answer": "Sichuan pepper",
+    "accept": [
+      "Sichuan peppercorn",
+      "Huajiao",
+      "Peppercorn",
+      "Hua jiao"
+    ],
+    "reject": [
+      "Chilli"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sichuan_pepper",
+    "checked": true
+  },
+  {
+    "id": "cn-039",
+    "text": "Journey to the ...: which novel has the Monkey King?",
+    "answer": "West",
+    "accept": [
+      "Journey to the West",
+      "The West"
+    ],
+    "reject": [
+      "East"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+    "checked": true
+  },
+  {
+    "id": "cn-040",
+    "text": "Which thinker's sayings are in the \"Analects\"?",
+    "answer": "Confucius",
+    "accept": [
+      "Kongzi",
+      "Kong Fuzi"
+    ],
+    "reject": [
+      "Laozi",
+      "Sun Tzu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Analects",
+    "checked": true
+  },
+  {
+    "id": "cn-041",
+    "text": "Who wrote \"The Art of War\"?",
+    "answer": "Sun Tzu",
+    "accept": [
+      "Sunzi",
+      "Sun Zi"
+    ],
+    "reject": [
+      "Confucius"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Art_of_War",
+    "checked": true
+  },
+  {
+    "id": "cn-042",
+    "text": "Which martial arts star of \"Rush Hour\" is from Hong Kong?",
+    "answer": "Jackie Chan",
+    "accept": [
+      "Chan"
+    ],
+    "reject": [
+      "Jet Li",
+      "Bruce Lee"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jackie_Chan",
+    "checked": true
+  },
+  {
+    "id": "cn-043",
+    "text": "Which 2000 Ang Lee film has \"Crouching Tiger, Hidden ...\"?",
+    "answer": "Dragon",
+    "accept": [],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Crouching_Tiger%2C_Hidden_Dragon",
+    "checked": true
+  },
+  {
+    "id": "cn-044",
+    "text": "Which Nobel writer wrote \"Red Sorghum\"?",
+    "answer": "Mo Yan",
+    "accept": [
+      "Yan Mo"
+    ],
+    "reject": [
+      "Lu Xun"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mo_Yan",
+    "checked": true
+  },
+  {
+    "id": "cn-045",
+    "text": "Which sci-fi novel is Liu Cixin's: \"The Three-Body ...\"?",
+    "answer": "Problem",
+    "accept": [],
+    "reject": [
+      "Solution"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+    "checked": true
+  },
+  {
+    "id": "cn-046",
+    "text": "Which pianist from Shenyang is a world star?",
+    "answer": "Lang Lang",
+    "accept": [],
+    "reject": [
+      "Yo-Yo Ma"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lang_Lang",
+    "checked": true
+  },
+  {
+    "id": "cn-047",
+    "text": "Which video app is called Douyin at home?",
+    "answer": "TikTok",
+    "accept": [
+      "Tik Tok"
+    ],
+    "reject": [
+      "WeChat",
+      "YouTube"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/TikTok",
+    "checked": true
+  },
+  {
+    "id": "cn-048",
+    "text": "Which bat and tiny ball sport do they rule?",
+    "answer": "Table tennis",
+    "accept": [
+      "Ping pong",
+      "Ping-pong",
+      "Pingpong"
+    ],
+    "reject": [
+      "Tennis",
+      "Badminton"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Table_tennis",
+    "checked": true
+  },
+  {
+    "id": "cn-049",
+    "text": "Which 2.29 m tall basketball star played for Houston?",
+    "answer": "Yao Ming",
+    "accept": [
+      "Yao"
+    ],
+    "reject": [
+      "Yi Jianlian"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yao_Ming",
+    "checked": true
+  },
+  {
+    "id": "cn-050",
+    "text": "Which city hosted the Olympics in 2008 and 2022?",
+    "answer": "Beijing",
+    "accept": [
+      "Peking"
+    ],
+    "reject": [
+      "Shanghai"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "checked": true
+  },
+  {
+    "id": "cn-051",
+    "text": "What is the 2008 Olympic stadium's nickname?",
+    "answer": "Bird's Nest",
+    "accept": [
+      "Birds Nest",
+      "The Bird's Nest",
+      "Birdsnest"
+    ],
+    "reject": [
+      "Water Cube"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Beijing_National_Stadium",
+    "checked": true
+  },
+  {
+    "id": "cn-052",
+    "text": "Which hurdler won gold in Athens?",
+    "answer": "Liu Xiang",
+    "accept": [
+      "Liu"
+    ],
+    "reject": [
+      "Su Bingtian"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liu_Xiang",
+    "checked": true
+  },
+  {
+    "id": "cn-053",
+    "text": "Which tennis player won the French Open in 2011?",
+    "answer": "Li Na",
+    "accept": [
+      "Na Li"
+    ],
+    "reject": [
+      "Zheng Qinwen"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Li_Na",
+    "checked": true
+  },
+  {
+    "id": "cn-054",
+    "text": "Which panda was the 2022 Winter Olympics mascot?",
+    "answer": "Bing Dwen Dwen",
+    "accept": [
+      "Bing Dwen-Dwen",
+      "Bingdundun"
+    ],
+    "reject": [
+      "Fuwa",
+      "Po"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bing_Dwen_Dwen_and_Shuey_Rhon_Rhon",
+    "checked": true
+  }
+]

@@ -1,0 +1,761 @@
+[
+  {
+    "id": "ps-001",
+    "text": "Which ancient city is said to be among the world's oldest?",
+    "answer": "Jericho",
+    "accept": [
+      "Ariha"
+    ],
+    "reject": [
+      "Hebron"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jericho",
+    "checked": true
+  },
+  {
+    "id": "ps-002",
+    "text": "Which leader wore a chequered scarf and won a Nobel in 1994?",
+    "answer": "Yasser Arafat",
+    "accept": [
+      "Arafat",
+      "Yasir Arafat"
+    ],
+    "reject": [
+      "Mahmoud Abbas"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yasser_Arafat",
+    "checked": true
+  },
+  {
+    "id": "ps-003",
+    "text": "Which empire ruled for 400 years until 1917?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottomans",
+      "Ottoman Empire",
+      "Turkish"
+    ],
+    "reject": [
+      "Roman",
+      "British"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Palestine",
+    "checked": true
+  },
+  {
+    "id": "ps-004",
+    "text": "Which European country governed under a mandate from 1920?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandatory_Palestine",
+    "checked": true
+  },
+  {
+    "id": "ps-005",
+    "text": "Which year of upheaval is remembered as the Nakba?",
+    "answer": "1948",
+    "accept": [],
+    "reject": [
+      "1967",
+      "1917"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nakba",
+    "checked": true
+  },
+  {
+    "id": "ps-006",
+    "text": "In which year was the State of Palestine declared in Algiers?",
+    "answer": "1988",
+    "accept": [],
+    "reject": [
+      "1948",
+      "1994"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palestinian_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ps-007",
+    "text": "Which caliph's palace has mosaics near Jericho?",
+    "answer": "Hisham",
+    "accept": [
+      "Hisham's Palace",
+      "Hisham ibn Abd al-Malik"
+    ],
+    "reject": [
+      "Umar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hisham's_Palace",
+    "checked": true
+  },
+  {
+    "id": "ps-008",
+    "text": "Which town is Jesus's birthplace in the Bible?",
+    "answer": "Bethlehem",
+    "accept": [],
+    "reject": [
+      "Nazareth",
+      "Jericho"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bethlehem",
+    "checked": true
+  },
+  {
+    "id": "ps-009",
+    "text": "Which busy city is home to the government offices?",
+    "answer": "Ramallah",
+    "accept": [],
+    "reject": [
+      "Nablus",
+      "Jenin"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ramallah",
+    "checked": true
+  },
+  {
+    "id": "ps-010",
+    "text": "Which city is known for soap and knafeh?",
+    "answer": "Nablus",
+    "accept": [],
+    "reject": [
+      "Hebron"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nablus",
+    "checked": true
+  },
+  {
+    "id": "ps-011",
+    "text": "Which city is known for glass and ceramics?",
+    "answer": "Hebron",
+    "accept": [
+      "Al-Khalil",
+      "Khalil"
+    ],
+    "reject": [
+      "Jenin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hebron",
+    "checked": true
+  },
+  {
+    "id": "ps-012",
+    "text": "Which city by the sea is an ancient port?",
+    "answer": "Gaza",
+    "accept": [
+      "Gaza City"
+    ],
+    "reject": [
+      "Jericho"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gaza_City",
+    "checked": true
+  },
+  {
+    "id": "ps-013",
+    "text": "Which salty lake is at the lowest point on land?",
+    "answer": "Dead Sea",
+    "accept": [
+      "The Dead Sea"
+    ],
+    "reject": [
+      "Red Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "checked": true
+  },
+  {
+    "id": "ps-014",
+    "text": "Which terraced village near Bethlehem is on UNESCO's list?",
+    "answer": "Battir",
+    "accept": [],
+    "reject": [
+      "Taybeh"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Battir",
+    "checked": true
+  },
+  {
+    "id": "ps-015",
+    "text": "Which church marks the birth of Jesus?",
+    "answer": "Nativity",
+    "accept": [
+      "Church of the Nativity",
+      "The Nativity",
+      "Nativity Church"
+    ],
+    "reject": [
+      "Holy Sepulchre"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Church_of_the_Nativity",
+    "checked": true
+  },
+  {
+    "id": "ps-016",
+    "text": "Which old monastery clings to a cliff east of Bethlehem?",
+    "answer": "Mar Saba",
+    "accept": [
+      "Holy Lavra of Saint Sabbas"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mar_Saba",
+    "checked": true
+  },
+  {
+    "id": "ps-017",
+    "text": "Which hill in Nablus is home to the Samaritans?",
+    "answer": "Gerizim",
+    "accept": [
+      "Mount Gerizim"
+    ],
+    "reject": [
+      "Ebal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Gerizim",
+    "checked": true
+  },
+  {
+    "id": "ps-018",
+    "text": "Which sumac chicken on flatbread is the national dish?",
+    "answer": "Musakhan",
+    "accept": [
+      "Msakhan",
+      "Musakhkhan"
+    ],
+    "reject": [
+      "Mansaf"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Musakhan",
+    "checked": true
+  },
+  {
+    "id": "ps-019",
+    "text": "Which orange cheese pastry is from Nablus?",
+    "answer": "Knafeh",
+    "accept": [
+      "Kunafa",
+      "Kanafeh",
+      "Knafe",
+      "Kunafeh"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Knafeh",
+    "checked": true
+  },
+  {
+    "id": "ps-020",
+    "text": "Which upside-down rice dish is turned over?",
+    "answer": "Maqluba",
+    "accept": [
+      "Maklouba",
+      "Maqlooba",
+      "Maqlouba"
+    ],
+    "reject": [
+      "Musakhan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maqluba",
+    "checked": true
+  },
+  {
+    "id": "ps-021",
+    "text": "Which oil from old trees is in every kitchen?",
+    "answer": "Olive oil",
+    "accept": [
+      "Olive"
+    ],
+    "reject": [
+      "Palm oil"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Olive_cultivation_in_Palestine",
+    "checked": true
+  },
+  {
+    "id": "ps-022",
+    "text": "Which herb and sesame mix is eaten with bread and oil?",
+    "answer": "Za'atar",
+    "accept": [
+      "Zaatar",
+      "Dukkah"
+    ],
+    "reject": [
+      "Oregano"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Za'atar",
+    "checked": true
+  },
+  {
+    "id": "ps-023",
+    "text": "Which giant couscous is served with chicken and chickpeas?",
+    "answer": "Maftoul",
+    "accept": [
+      "Moghrabieh",
+      "Maftool"
+    ],
+    "reject": [
+      "Bulgur"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Couscous",
+    "checked": true
+  },
+  {
+    "id": "ps-024",
+    "text": "Which spiny wild plant is picked in spring and cooked?",
+    "answer": "Akkoub",
+    "accept": [
+      "Gundelia",
+      "Akoub",
+      "Aqoub",
+      "Akub"
+    ],
+    "reject": [
+      "Mallow",
+      "Spinach"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gundelia",
+    "checked": true
+  },
+  {
+    "id": "ps-025",
+    "text": "Which Gazan clay-pot dish has shrimp and chilli?",
+    "answer": "Zibdiyit",
+    "accept": [
+      "Zibdiyit gambari",
+      "Zibdiya",
+      "Shrimp",
+      "Zibdieh"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ps-026",
+    "text": "Which date-filled biscuits are baked for Eid?",
+    "answer": "Ma'amoul",
+    "accept": [
+      "Maamoul",
+      "Ka'ak",
+      "Kaak"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ma'amoul",
+    "checked": true
+  },
+  {
+    "id": "ps-027",
+    "text": "Which brewery town makes the best-known beer?",
+    "answer": "Taybeh",
+    "accept": [],
+    "reject": [
+      "Ramallah"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taybeh_Brewery",
+    "checked": true
+  },
+  {
+    "id": "ps-028",
+    "text": "Which bread rings with sesame are sold from carts?",
+    "answer": "Ka'ak",
+    "accept": [
+      "Kaak",
+      "Ka'ak al-Quds",
+      "Kaek"
+    ],
+    "reject": [
+      "Bagel",
+      "Pretzel"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ka'ak",
+    "checked": true
+  },
+  {
+    "id": "ps-029",
+    "text": "Which chequered scarf is a national symbol?",
+    "answer": "Keffiyeh",
+    "accept": [
+      "Kufiya",
+      "Kuffiyeh",
+      "Kaffiyeh",
+      "Kufiyah"
+    ],
+    "reject": [
+      "Turban",
+      "Fez"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palestinian_keffiyeh",
+    "checked": true
+  },
+  {
+    "id": "ps-030",
+    "text": "What are the flag's stripe colours: black, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Palestine",
+    "checked": true
+  },
+  {
+    "id": "ps-031",
+    "text": "What colour is the triangle on the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Palestine",
+    "checked": true
+  },
+  {
+    "id": "ps-032",
+    "text": "Which fruit stands in for the flag's colours?",
+    "answer": "Watermelon",
+    "accept": [],
+    "reject": [
+      "Tomato",
+      "Apple"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Watermelon_as_a_Palestinian_symbol",
+    "checked": true
+  },
+  {
+    "id": "ps-033",
+    "text": "What old household object is a symbol of return?",
+    "answer": "Key",
+    "accept": [
+      "Keys",
+      "House key"
+    ],
+    "reject": [
+      "Lamp"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palestinian_key",
+    "checked": true
+  },
+  {
+    "id": "ps-034",
+    "text": "Which small bright bird is the national one?",
+    "answer": "Sunbird",
+    "accept": [
+      "Palestine sunbird"
+    ],
+    "reject": [
+      "Hoopoe",
+      "Dove"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palestine_sunbird",
+    "checked": true
+  },
+  {
+    "id": "ps-035",
+    "text": "Which citrus fruit made Jaffa famous?",
+    "answer": "Orange",
+    "accept": [
+      "Oranges",
+      "Jaffa orange"
+    ],
+    "reject": [
+      "Lemon",
+      "Lime"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaffa_orange",
+    "checked": true
+  },
+  {
+    "id": "ps-036",
+    "text": "In which month is Independence Day?",
+    "answer": "November",
+    "accept": [],
+    "reject": [
+      "May",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palestinian_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "ps-037",
+    "text": "Which cross-stitch embroidery is on dresses?",
+    "answer": "Tatreez",
+    "accept": [
+      "Tatriz",
+      "Tatrīz"
+    ],
+    "reject": [
+      "Crochet"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tatreez",
+    "checked": true
+  },
+  {
+    "id": "ps-038",
+    "text": "Which line dance is done at weddings?",
+    "answer": "Dabke",
+    "accept": [
+      "Dabkeh"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dabke",
+    "checked": true
+  },
+  {
+    "id": "ps-039",
+    "text": "Which cartoon boy with his back turned did Naji al-Ali draw?",
+    "answer": "Handala",
+    "accept": [
+      "Hanthala",
+      "Hanzala"
+    ],
+    "reject": [
+      "Tintin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Handala",
+    "checked": true
+  },
+  {
+    "id": "ps-040",
+    "text": "Which poet wrote \"Identity Card\"?",
+    "answer": "Mahmoud Darwish",
+    "accept": [
+      "Darwish"
+    ],
+    "reject": [
+      "Ghassan Kanafani"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mahmoud_Darwish",
+    "checked": true
+  },
+  {
+    "id": "ps-041",
+    "text": "Which author wrote \"Orientalism\"?",
+    "answer": "Edward Said",
+    "accept": [
+      "Said"
+    ],
+    "reject": [
+      "Darwish"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Edward_Said",
+    "checked": true
+  },
+  {
+    "id": "ps-042",
+    "text": "Which author wrote \"Men in the Sun\"?",
+    "answer": "Kanafani",
+    "accept": [
+      "Ghassan Kanafani"
+    ],
+    "reject": [
+      "Emile Habibi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ghassan_Kanafani",
+    "checked": true
+  },
+  {
+    "id": "ps-043",
+    "text": "Which singer from Gaza won Arab Idol in 2013?",
+    "answer": "Mohammed Assaf",
+    "accept": [
+      "Assaf"
+    ],
+    "reject": [
+      "Elyanna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Assaf",
+    "checked": true
+  },
+  {
+    "id": "ps-044",
+    "text": "Which film by Hany Abu-Assad was up for an Oscar in 2006?",
+    "answer": "Paradise Now",
+    "accept": [],
+    "reject": [
+      "Omar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paradise_Now",
+    "checked": true
+  },
+  {
+    "id": "ps-045",
+    "text": "Which English street artist opened a hotel in Bethlehem?",
+    "answer": "Banksy",
+    "accept": [],
+    "reject": [
+      "Damien Hirst"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Walled_Off_Hotel",
+    "checked": true
+  },
+  {
+    "id": "ps-046",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palestine_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ps-047",
+    "text": "Which stage did the team reach at the 2023 Asian Cup for the first time?",
+    "answer": "Round of 16",
+    "accept": [
+      "Last 16",
+      "Last sixteen",
+      "Knockout stage",
+      "Knockouts",
+      "Knockout"
+    ],
+    "reject": [
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palestine_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ps-048",
+    "text": "Which South American club was founded by Palestinian migrants?",
+    "answer": "Palestino",
+    "accept": [
+      "CD Palestino",
+      "Club Palestino",
+      "Deportivo Palestino"
+    ],
+    "reject": [
+      "Boca Juniors"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Club_Deportivo_Palestino",
+    "checked": true
+  },
+  {
+    "id": "ps-049",
+    "text": "In which year did they first go to the Olympics?",
+    "answer": "1996",
+    "accept": [],
+    "reject": [
+      "2000",
+      "1988"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palestine_at_the_Olympics",
+    "checked": true
+  }
+]

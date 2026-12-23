@@ -1,0 +1,48 @@
+Which European traders built Fort Zeelandia?|Dutch|The Dutch;Netherlands;Dutch East India Company|Portuguese;British|hi m|Fort Zeelandia (Taiwan)|Dutch
+What did Portuguese sailors call the island?|Formosa|Ilha Formosa;Beautiful island|Macau|hi m|Taiwan|Formosa
+Which country ruled the island from 1895 to 1945?|Japan||China;Netherlands|hi e|Taiwan under Japanese rule|1895
+Which loyalist drove out the Dutch in 1662?|Koxinga|Zheng Chenggong|Zheng He|hi h|Koxinga|Dutch
+Which woman was elected president in 2016?|Tsai Ing-wen|Tsai;Tsai Ing wen|Lai Ching-te|hi m|Tsai Ing-wen|2016
+Which leader moved here in 1949?|Chiang Kai-shek|Chiang;Chiang Kai shek|Sun Yat-sen;Mao|hi m|Chiang Kai-shek|1949
+What is the capital?|Taipei||Kaohsiung;Tainan|pl e|Taipei|capital
+Which bamboo-like tower was once the world's tallest?|Taipei 101|101;Taipei101|Petronas|pl e|Taipei 101|tallest
+Which southern port is a very large city?|Kaohsiung||Taichung;Hualien|pl m|Kaohsiung|(port|harbor)
+Which old southern city was the first capital?|Tainan||Taichung|pl m|Tainan|capital
+Which lake is the largest and has two shapes in its name?|Sun Moon Lake|Sun Moon;Sun and Moon|West Lake|pl e|Sun Moon Lake|(largest|lake)
+Which marble gorge is near Hualien?|Taroko|Taroko Gorge;Toroko|Alishan|pl m|Taroko National Park|(gorge|marble|Gorge)
+Which highest peak is also called Yushan?|Jade Mountain|Yushan;Yu Shan;Jade;Mount Jade|Alishan|pl m|Yu Shan|highest
+Which mountain railway goes up to a sea of clouds?|Alishan|Ali Shan;Alishan Forest Railway|Jiufen|pl m|Alishan Forest Railway|(railway|mountain)
+Which hillside gold town is full of red lanterns?|Jiufen|Chiufen|Tamsui|pl h|Jiufen|(gold|town)
+Which hot spring area is a metro ride from the city?|Beitou|Xinbeitou;Peitou|Wulai|pl h|Beitou District|hot spring
+Which southern tip is a beach national park?|Kenting||Taroko|pl h|Kenting National Park|south
+Which mushroom-like rock park is on the north coast?|Yehliu|Yeliu;Yehliu Geopark|Jiufen|pl h|Yehliu|(rock|cape)
+Which milky drink with chewy balls was invented here?|Bubble tea|Boba;Pearl milk tea;Boba tea;Milk tea|Matcha|fo e|Bubble tea|Taiwan
+Which soup is the national favourite with noodles?|Beef noodle|Beef noodle soup;Beef noodles;Niu rou mian|Ramen;Pho|fo e|Beef noodle soup|Taiwan
+Which strong-smelling snack is fried?|Stinky tofu|Tofu;Chou doufu|Durian;Mapo tofu|fo e|Stinky tofu|(odor|smell|Taiwan)
+Which evening places sell street food?|Night markets|Night market|Malls|fo e|Night markets in Taiwan|(food|night)
+Which block-shaped fruit cake is a gift?|Pineapple cake|Pineapple cakes;Pineapple|Mooncake|fo m|Pineapple cake|Taiwan
+Which restaurant chain is famous for soup dumplings?|Din Tai Fung||Gong Cha|fo m|Din Tai Fung|(xiaolongbao|dumpling|restaurant)
+Which small shellfish go in the island's omelette?|Oysters|Oyster|Clams;Mussels|fo m|Oyster omelette|Taiwan
+Which minced pork dish is on rice?|Lu rou fan|Lurou fan;Braised pork rice;Minced pork rice;Lu rou|Bibimbap|fo m|Minced pork rice|(Taiwan|pork)
+Which mountain tea is half-green, half-black?|Oolong|High mountain oolong;Oolong tea|Matcha;Sencha|fo h|Taiwanese tea|[Oo]olong
+Which shaved ice comes with an orange fruit?|Mango|Mango shaved ice;Mango ice|Orange;Peach|fo h|Baobing|(mango|ice)
+What currency is used?|Dollar|New Taiwan dollar;NT dollar;TWD;NTD|Yuan;Yen|ev e|New Taiwan dollar|currency
+Which chip company is the giant of the island?|TSMC|Taiwan Semiconductor|Intel;Samsung|ev e|TSMC|(semiconductor|foundry)
+What tune-playing vehicles make people run out?|Garbage trucks|Garbage truck;Bin lorry;Rubbish trucks;Trash truck;Bin lorries|Ice cream vans|ev m|Waste management in Taiwan|(truck|Beethoven|Maiden)
+Which 24-hour shops are on every corner?|7-Eleven|Convenience stores;Convenience store;FamilyMart;7 Eleven;Seven Eleven|Bookshops|ev m|Convenience store|Taiwan
+Which computer brand is named after a winged horse?|Asus||Acer;HTC|ev m|Asus|Pegasus
+Which bubble-eared black animal is the emblem of the mountains?|Black bear|Formosan black bear;Bear|Panda;Tiger|ev m|Formosan black bear|(bear|Taiwan)
+Which festival sends paper lamps into the sky at Pingxi?|Lantern|Lantern Festival;Sky lanterns;Sky lantern;Lanterns|Moon|cu e|Sky lantern|Pingxi
+Which director made "Life of Pi" and "Brokeback Mountain"?|Ang Lee|Lee|Edward Yang|cu e|Ang Lee|Life of Pi
+Which director made "Yi Yi"?|Edward Yang|Yang|Ang Lee|cu h|Yi Yi|Edward Yang
+Which sweet-voiced singer sang "The Moon Represents My Heart"?|Teresa Teng|Teng|Jolin Tsai;A-Mei|cu m|Teresa Teng|Moon
+Which king of Mandopop sang "Nunchucks"?|Jay Chou|Chou|JJ Lin|cu m|Jay Chou|(Mandopop|singer)
+Which goddess of the sea has a nine-day walk?|Mazu|Matsu|Guanyin|cu m|Mazu|(sea|pilgrimage)
+Which glove dolls act out sword stories on TV?|Puppets|Puppet;Glove puppets;Budaixi;Pili;Hand puppets|Robots|cu h|Glove puppetry|(puppet|Taiwan)
+Which bat and ball sport is the national one?|Baseball||Cricket|sp e|Baseball in Taiwan|(national|baseball)
+Which 2024 baseball world title did they win?|Premier12|Premier 12;WBSC Premier12|World Series|sp h|2024 WBSC Premier12|(champion|won|Premier12)
+Which badminton player was number one for 214 weeks?|Tai Tzu-ying|Tai;Tai Tzu ying|An Se-young|sp m|Tai Tzu-ying|(214|number 1|No\. 1)
+Which NBA player with roots here started "Linsanity"?|Jeremy Lin|Lin|Yao Ming|sp m|Jeremy Lin|(Linsanity|Taiwan)
+Which weightlifter won gold in Tokyo?|Kuo Hsing-chun|Kuo||sp h|Kuo Hsing-chun|gold
+Which boxer won Olympic gold in Paris?|Lin Yu-ting|Lin||sp m|Lin Yu-ting|gold
+Which indigenous people of Orchid Island build painted boats?|Tao|Yami;Tao people|Amis;Atayal|cu h|Yami people|(boat|canoe)

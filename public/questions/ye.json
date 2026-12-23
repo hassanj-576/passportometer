@@ -1,0 +1,678 @@
+[
+  {
+    "id": "ye-001",
+    "text": "Which queen visited Solomon, in legend from here?",
+    "answer": "Sheba",
+    "accept": [
+      "Queen of Sheba",
+      "Bilqis"
+    ],
+    "reject": [
+      "Cleopatra",
+      "Zenobia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Queen_of_Sheba",
+    "checked": true
+  },
+  {
+    "id": "ye-002",
+    "text": "Which great ancient dam stood near the old Sabaean capital?",
+    "answer": "Marib",
+    "accept": [
+      "Marib Dam",
+      "Ma'rib",
+      "Great Dam of Marib"
+    ],
+    "reject": [
+      "Aswan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marib_Dam",
+    "checked": true
+  },
+  {
+    "id": "ye-003",
+    "text": "What did the Romans call this green corner: \"Arabia ...\"?",
+    "answer": "Felix",
+    "accept": [
+      "Arabia Felix"
+    ],
+    "reject": [
+      "Deserta",
+      "Petraea"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arabia_Felix",
+    "checked": true
+  },
+  {
+    "id": "ye-004",
+    "text": "Which country ran the port of Aden until 1967?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aden_Colony",
+    "checked": true
+  },
+  {
+    "id": "ye-005",
+    "text": "In which year did North and South unite?",
+    "answer": "1990",
+    "accept": [],
+    "reject": [
+      "1967",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yemeni_unification",
+    "checked": true
+  },
+  {
+    "id": "ye-006",
+    "text": "Which smell of burning tree resin made kingdoms here rich?",
+    "answer": "Frankincense",
+    "accept": [
+      "Incense",
+      "Myrrh"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Incense_trade_route",
+    "checked": true
+  },
+  {
+    "id": "ye-007",
+    "text": "Which woman ruled for decades in the 1100s from Jibla?",
+    "answer": "Arwa",
+    "accept": [
+      "Queen Arwa",
+      "Arwa al-Sulayhi"
+    ],
+    "reject": [
+      "Sheba"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arwa_al-Sulayhi",
+    "checked": true
+  },
+  {
+    "id": "ye-008",
+    "text": "What is the constitutional capital?",
+    "answer": "Sanaa",
+    "accept": [
+      "Sana'a",
+      "Sana"
+    ],
+    "reject": [
+      "Aden",
+      "Taiz"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sanaa",
+    "checked": true
+  },
+  {
+    "id": "ye-009",
+    "text": "Which southern port sits in an old volcano crater?",
+    "answer": "Aden",
+    "accept": [],
+    "reject": [
+      "Mukalla",
+      "Hodeidah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aden",
+    "checked": true
+  },
+  {
+    "id": "ye-010",
+    "text": "Which island has umbrella-shaped dragon blood trees?",
+    "answer": "Socotra",
+    "accept": [
+      "Soqotra"
+    ],
+    "reject": [
+      "Masirah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Socotra",
+    "checked": true
+  },
+  {
+    "id": "ye-011",
+    "text": "What is the mud skyscraper city of the desert?",
+    "answer": "Shibam",
+    "accept": [
+      "Shibam Hadramawt"
+    ],
+    "reject": [
+      "Sanaa",
+      "Zabid"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shibam",
+    "checked": true
+  },
+  {
+    "id": "ye-012",
+    "text": "Which wide valley in the east has mud-brick towns?",
+    "answer": "Hadhramaut",
+    "accept": [
+      "Hadramaut",
+      "Hadramawt",
+      "Wadi Hadhramaut"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hadhramaut",
+    "checked": true
+  },
+  {
+    "id": "ye-013",
+    "text": "Which palace stands on top of a rock near Sanaa?",
+    "answer": "Dar al-Hajar",
+    "accept": [
+      "Dar al Hajar",
+      "Rock Palace",
+      "Dar Al Hajar"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dar_al-Hajar",
+    "checked": true
+  },
+  {
+    "id": "ye-014",
+    "text": "Which strait means \"Gate of Tears\"?",
+    "answer": "Bab-el-Mandeb",
+    "accept": [
+      "Bab el Mandeb",
+      "Bab al-Mandab",
+      "Bab al Mandab"
+    ],
+    "reject": [
+      "Hormuz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bab_al-Mandab_Strait",
+    "checked": true
+  },
+  {
+    "id": "ye-015",
+    "text": "Which red-named sea is to the west?",
+    "answer": "Red Sea",
+    "accept": [
+      "The Red Sea"
+    ],
+    "reject": [
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-016",
+    "text": "Which old university town by the coast is on UNESCO's list?",
+    "answer": "Zabid",
+    "accept": [],
+    "reject": [
+      "Shibam",
+      "Taiz"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zabid",
+    "checked": true
+  },
+  {
+    "id": "ye-017",
+    "text": "Which city at the foot of Jabal Sabir is a cultural one?",
+    "answer": "Taiz",
+    "accept": [
+      "Ta'izz"
+    ],
+    "reject": [
+      "Ibb"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taiz",
+    "checked": true
+  },
+  {
+    "id": "ye-018",
+    "text": "Which bubbling meat stew with froth is the national dish?",
+    "answer": "Saltah",
+    "accept": [
+      "Salta",
+      "Fahsa"
+    ],
+    "reject": [
+      "Mandi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saltah",
+    "checked": true
+  },
+  {
+    "id": "ye-019",
+    "text": "Which green froth goes on top of saltah?",
+    "answer": "Hulba",
+    "accept": [
+      "Hilbeh",
+      "Hulbah",
+      "Helba",
+      "Fenugreek",
+      "Holba"
+    ],
+    "reject": [
+      "Mint"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saltah",
+    "checked": true
+  },
+  {
+    "id": "ye-020",
+    "text": "Which meat and rice dish is cooked in a pit oven?",
+    "answer": "Mandi",
+    "accept": [
+      "Zurbian"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mandi_(food)",
+    "checked": true
+  },
+  {
+    "id": "ye-021",
+    "text": "Which layered honey bread is baked for guests?",
+    "answer": "Bint al-sahn",
+    "accept": [
+      "Bint al sahn",
+      "Sabayah",
+      "Bint alsahn",
+      "Bint AlSahn"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bint_al-sahn",
+    "checked": true
+  },
+  {
+    "id": "ye-022",
+    "text": "Which coffee's name comes from an old port here?",
+    "answer": "Mocha",
+    "accept": [
+      "Mokha"
+    ],
+    "reject": [
+      "Arabica",
+      "Latte"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mokha",
+    "checked": true
+  },
+  {
+    "id": "ye-023",
+    "text": "What very expensive sweet thing comes from the sidr tree?",
+    "answer": "Honey",
+    "accept": [
+      "Sidr honey"
+    ],
+    "reject": [
+      "Sugar",
+      "Syrup"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yemeni_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ye-024",
+    "text": "Which drink is made from the husks of coffee?",
+    "answer": "Qishr",
+    "accept": [
+      "Kishr",
+      "Qisher"
+    ],
+    "reject": [
+      "Mocha"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qishr",
+    "checked": true
+  },
+  {
+    "id": "ye-025",
+    "text": "Which spicy green sauce is on the table: sahawiq or ...?",
+    "answer": "Zhug",
+    "accept": [
+      "Skhug",
+      "Schug",
+      "Zhoug",
+      "Sahawiq",
+      "Sahaweq"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zhug",
+    "checked": true
+  },
+  {
+    "id": "ye-026",
+    "text": "Which wide layered flatbread is torn by hand?",
+    "answer": "Malooga",
+    "accept": [
+      "Malawah",
+      "Mulawah",
+      "Malawach",
+      "Mulawwah",
+      "Khubz"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yemeni_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ye-027",
+    "text": "What currency is used?",
+    "answer": "Rial",
+    "accept": [
+      "Yemeni rial",
+      "Riyal"
+    ],
+    "reject": [
+      "Dinar",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yemeni_rial",
+    "checked": true
+  },
+  {
+    "id": "ye-028",
+    "text": "What are the flag's three stripe colours: red, white and ...?",
+    "answer": "Black",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-029",
+    "text": "What curved dagger do men wear?",
+    "answer": "Janbiya",
+    "accept": [
+      "Jambiya",
+      "Jambia",
+      "Khanjar"
+    ],
+    "reject": [
+      "Sword",
+      "Kris"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jambiya",
+    "checked": true
+  },
+  {
+    "id": "ye-030",
+    "text": "Which leaf do many people chew in the afternoon?",
+    "answer": "Khat",
+    "accept": [
+      "Qat"
+    ],
+    "reject": [
+      "Betel",
+      "Coca"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khat",
+    "checked": true
+  },
+  {
+    "id": "ye-031",
+    "text": "Which bird is on the emblem?",
+    "answer": "Eagle",
+    "accept": [
+      "Golden eagle"
+    ],
+    "reject": [
+      "Falcon",
+      "Dove"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-032",
+    "text": "Which red resin comes from a Socotra tree?",
+    "answer": "Dragon's blood",
+    "accept": [
+      "Dragon blood",
+      "Dragons blood"
+    ],
+    "reject": [
+      "Myrrh",
+      "Frankincense"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dragon's_blood",
+    "checked": true
+  },
+  {
+    "id": "ye-033",
+    "text": "What colours decorate the windows of old tower houses?",
+    "answer": "White",
+    "accept": [
+      "Gypsum",
+      "White gypsum"
+    ],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sanaa",
+    "checked": true
+  },
+  {
+    "id": "ye-034",
+    "text": "Which song style of the capital is on UNESCO's list?",
+    "answer": "Song of Sana'a",
+    "accept": [
+      "Sanaani",
+      "Al-Ghina al-San'ani",
+      "Homayni",
+      "Song of Sanaa",
+      "Sana'ani"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-035",
+    "text": "Which activist won the 2011 Nobel Peace Prize?",
+    "answer": "Tawakkol Karman",
+    "accept": [
+      "Karman",
+      "Tawakkul Karman"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tawakkol_Karman",
+    "checked": true
+  },
+  {
+    "id": "ye-036",
+    "text": "Which short documentary was up for an Oscar: \"Karama Has No ...\"?",
+    "answer": "Walls",
+    "accept": [],
+    "reject": [
+      "Doors"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karama_Has_No_Walls",
+    "checked": true
+  },
+  {
+    "id": "ye-037",
+    "text": "Which 2011 film is about \"Salmon ... in the Yemen\"?",
+    "answer": "Fishing",
+    "accept": [],
+    "reject": [
+      "Farming"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salmon_Fishing_in_the_Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-038",
+    "text": "Which boxer, a \"Prince\", has Yemeni parents?",
+    "answer": "Naseem Hamed",
+    "accept": [
+      "Hamed",
+      "Prince Naseem",
+      "Naz"
+    ],
+    "reject": [
+      "Amir Khan"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naseem_Hamed",
+    "checked": true
+  },
+  {
+    "id": "ye-039",
+    "text": "What sport is the national passion?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Yemen",
+    "checked": true
+  },
+  {
+    "id": "ye-040",
+    "text": "Which animal do men of the Zaraniq tribe jump over?",
+    "answer": "Camels",
+    "accept": [
+      "Camel"
+    ],
+    "reject": [
+      "Horses",
+      "Cows"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Camel_jumping",
+    "checked": true
+  },
+  {
+    "id": "ye-041",
+    "text": "Which age group of footballers won the 2021 West Asian title?",
+    "answer": "Under-15",
+    "accept": [
+      "U15",
+      "Under 15",
+      "U-15",
+      "15"
+    ],
+    "reject": [
+      "Under-23"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/WAFF_Championship",
+    "checked": true
+  },
+  {
+    "id": "ye-042",
+    "text": "Which region's cup did Aden host in 2010?",
+    "answer": "Gulf",
+    "accept": [
+      "Gulf Cup",
+      "Arabian Gulf Cup"
+    ],
+    "reject": [
+      "Asia",
+      "Africa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/20th_Arabian_Gulf_Cup",
+    "checked": true
+  }
+]

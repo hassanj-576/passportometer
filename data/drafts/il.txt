@@ -1,0 +1,51 @@
+In which year was Israel founded?|1948||1967;1917|hi e|Israel|1948
+Who was the first prime minister?|Ben-Gurion|David Ben-Gurion;Ben Gurion;David Ben Gurion|Golda Meir|hi e|David Ben-Gurion|first
+Which woman became prime minister in 1969?|Golda Meir|Meir|Tzipi Livni|hi e|Golda Meir|1969
+Which physicist turned down the job of president?|Einstein|Albert Einstein|Oppenheimer|hi m|Albert Einstein|[Pp]resident of Israel
+Which king built the great harbour city of Caesarea?|Herod|Herod the Great|David;Solomon|hi m|Caesarea Maritima|Herod
+Which desert fortress above the Dead Sea fell to Rome?|Masada||Caesarea|hi m|Masada|Rom
+What ancient texts were found in the Qumran caves?|Scrolls|Dead Sea Scrolls;The Dead Sea Scrolls;Dead Sea|Rosetta|hi m|Dead Sea Scrolls|(cave|Qumran)
+Which journalist's book "Der Judenstaat" launched the Zionist movement?|Herzl|Theodor Herzl|Ben-Gurion|hi h|Theodor Herzl|Judenstaat
+Which beach city is called the "White City"?|Tel Aviv|Tel Aviv-Yafo|Haifa;Eilat|pl e|White City (Tel Aviv)|Tel Aviv
+Which northern port has stepped Baháʼí gardens?|Haifa||Acre;Eilat|pl m|Haifa|Bah
+Which southern resort is on the Red Sea?|Eilat||Ashdod|pl m|Eilat|Red Sea
+Which salty lake lets you float?|Dead Sea|The Dead Sea|Red Sea|pl e|Dead Sea|(salt|float)
+Which freshwater lake is known from the story of Jesus walking on water?|Sea of Galilee|Galilee;Kinneret;Lake Tiberias|Dead Sea|pl m|Sea of Galilee|(freshwater|Jesus)
+Which desert fills the south?|Negev|The Negev;Negev Desert|Sinai;Sahara|pl m|Negev|desert
+Which giant erosion crater is in the desert?|Ramon|Makhtesh Ramon;Ramon Crater;Mitzpe Ramon||pl h|Makhtesh Ramon|(crater|erosion)
+Which old port is now joined to the big beach city?|Jaffa|Yafo;Joppa|Acre|pl m|Jaffa|(port|Tel Aviv)
+Which crusader sea-walled city is in the north?|Acre|Akko;Akka|Caesarea|pl h|Acre, Israel|(Crusader|wall)
+Which town in Galilee is Mary's in the Bible?|Nazareth||Tiberias|pl m|Nazareth|(Mary|Jesus|Annunciation)
+Which fried chickpea balls are stuffed in pita?|Falafel||Kibbeh|fo e|Falafel|Israel
+Which eggs in tomato sauce are for breakfast?|Shakshuka|Shakshouka|Omelette|fo e|Shakshouka|Israel
+Which pita is stuffed with fried aubergine and egg?|Sabich|Sabih|Falafel|fo m|Sabich|(eggplant|egg)
+Which tiny toasted pasta is called ptitim?|Couscous|Israeli couscous;Pearl couscous;Giant couscous|Orzo;Rice|fo m|Ptitim|(couscous|pasta)
+Which peanut-flavoured puffed snack do kids love?|Bamba||Bissli;Cheetos|fo e|Bamba (snack)|(peanut|snack)
+Which plaited bread is for Friday night?|Challah|Hallah|Bagel;Pita|fo e|Challah|(bread|braid)
+Which small tomato was made popular by breeders here?|Cherry tomato|Cherry;Cherry tomatoes|Beef tomato|fo m|Cherry tomato|Israel
+Which jam-filled doughnuts are for Hanukkah?|Sufganiyah|Sufganiyot;Sufganiyots;Sufganiya|Churros|fo m|Sufganiyah|Hanukkah
+Which slow Saturday stew cooks overnight?|Cholent|Hamin;Chamin;Jachnun|Goulash|fo h|Cholent|(stew|Shabbat|Sabbath)
+Which chocolate twist cake is a bakery star?|Babka|Krantz;Kranz|Brownie|fo h|Babka|(chocolate|Israel)
+What currency is used?|Shekel|New shekel;Israeli shekel;Shekels;NIS|Lira;Dinar|ev e|Israeli new shekel|currency
+What language was brought back to daily life?|Hebrew|Modern Hebrew;Ivrit|Yiddish;Aramaic|ev e|Revival of the Hebrew language|Hebrew
+Which two colours are on the flag: white and ...?|Blue||Red;Green|ev e|Flag of Israel|blue
+How many points does the star on the flag have?|6|Six|5;8|ev e|Flag of Israel|(hexagram|Star of David)
+Which day of the week do buses mostly stop?|Saturday|Shabbat;Sabbath|Sunday;Friday|ev m|Shabbat|(Saturday|Friday|transport)
+What is a shared farming village called?|Kibbutz|Kibbutzim;Moshav|Ranch|ev e|Kibbutz|(communit|agricult)
+Which bird with a crown of feathers is the national bird?|Hoopoe|Eurasian hoopoe|Falcon;Dove|ev m|Hoopoe|(Israel|national)
+Which traffic app was born here?|Waze||Google Maps;Uber|ev m|Waze|Israel
+Which small storage gadget did M-Systems pioneer?|USB stick|USB flash drive;Flash drive;USB;Memory stick;USB drive;Disk on key;DiskOnKey|Hard disk|ev h|USB flash drive|M-Systems
+Which way of watering plants was made modern here?|Drip irrigation|Drip;Drip watering|Sprinkler|ev h|Drip irrigation|Israel
+Which cactus fruit is a nickname for people born here?|Sabra|Tzabar;Prickly pear|Olive;Fig|ev m|Sabra (person)|(cactus|prickly)
+Which actor played Wonder Woman?|Gal Gadot|Gadot|Natalie Portman|cu e|Gal Gadot|Wonder Woman
+Which singer won Eurovision 2018 with "Toy"?|Netta|Netta Barzilai|Dana International|cu m|Netta Barzilai|(Toy|2018)
+Which singer won Eurovision 1998 with "Diva"?|Dana|Dana International|Netta;Ofra Haza|cu h|Dana International|(1998|Diva)
+Which historian wrote "Sapiens"?|Harari|Yuval Noah Harari;Yuval Harari|Amos Oz|cu m|Yuval Noah Harari|Sapiens
+Which writer told his childhood in "A Tale of Love and Darkness"?|Amos Oz|Oz|David Grossman|cu h|Amos Oz|Love and Darkness
+Which spy series with Lior Raz is a Netflix hit?|Fauda||Homeland|cu m|Fauda|(series|Netflix)
+Which self-defence system was taught to soldiers here?|Krav Maga||Karate;Judo|sp e|Krav Maga|Israel
+Which jumping circle dance is done at weddings?|Hora|Horah|Dabke;Salsa|cu m|Hora (dance)|(Israel|circle)
+Which martial art won the first Olympic medals, in 1992?|Judo||Karate;Boxing|sp m|Yael Arad|[Jj]udo
+Which windsurfer won the first Olympic gold?|Gal Fridman|Fridman||sp m|Gal Fridman|gold
+Which gymnast won floor gold in Tokyo?|Artem Dolgopyat|Dolgopyat||sp h|Artem Dolgopyat|gold
+Which basketball giant wears yellow?|Maccabi|Maccabi Tel Aviv|Hapoel|sp e|Maccabi Tel Aviv B.C.|(yellow|EuroLeague)

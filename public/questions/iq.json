@@ -1,0 +1,679 @@
+[
+  {
+    "id": "iq-001",
+    "text": "What was the ancient land between the two rivers called?",
+    "answer": "Mesopotamia",
+    "accept": [],
+    "reject": [
+      "Persia",
+      "Anatolia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia",
+    "checked": true
+  },
+  {
+    "id": "iq-002",
+    "text": "Which people invented writing here?",
+    "answer": "Sumerians",
+    "accept": [
+      "Sumerian",
+      "The Sumerians"
+    ],
+    "reject": [
+      "Greeks",
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sumer",
+    "checked": true
+  },
+  {
+    "id": "iq-003",
+    "text": "Which king of Babylon made a famous law code?",
+    "answer": "Hammurabi",
+    "accept": [],
+    "reject": [
+      "Nebuchadnezzar",
+      "Gilgamesh"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hammurabi",
+    "checked": true
+  },
+  {
+    "id": "iq-004",
+    "text": "Which wedge-shaped writing was pressed in clay?",
+    "answer": "Cuneiform",
+    "accept": [],
+    "reject": [
+      "Hieroglyphs"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuneiform",
+    "checked": true
+  },
+  {
+    "id": "iq-005",
+    "text": "Which hero king of Uruk has the oldest great story?",
+    "answer": "Gilgamesh",
+    "accept": [],
+    "reject": [
+      "Hammurabi",
+      "Sinbad"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+    "checked": true
+  },
+  {
+    "id": "iq-006",
+    "text": "Which hanging wonder was said to be in Babylon?",
+    "answer": "Gardens",
+    "accept": [
+      "Hanging Gardens",
+      "The Hanging Gardens",
+      "Garden"
+    ],
+    "reject": [
+      "Bridge"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "checked": true
+  },
+  {
+    "id": "iq-007",
+    "text": "Which caliphs founded Baghdad in 762?",
+    "answer": "Abbasids",
+    "accept": [
+      "Abbasid",
+      "The Abbasids"
+    ],
+    "reject": [
+      "Umayyads",
+      "Ottomans"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baghdad",
+    "checked": true
+  },
+  {
+    "id": "iq-008",
+    "text": "Which library made medieval Baghdad famous: House of ...?",
+    "answer": "Wisdom",
+    "accept": [],
+    "reject": [
+      "Books",
+      "Knowledge"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/House_of_Wisdom",
+    "checked": true
+  },
+  {
+    "id": "iq-009",
+    "text": "Which empire with winged bulls ruled from Nineveh?",
+    "answer": "Assyria",
+    "accept": [
+      "Assyrian",
+      "Assyrians",
+      "Assyrian Empire"
+    ],
+    "reject": [
+      "Persian",
+      "Roman"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nineveh",
+    "checked": true
+  },
+  {
+    "id": "iq-010",
+    "text": "What is the capital?",
+    "answer": "Baghdad",
+    "accept": [
+      "Bagdad"
+    ],
+    "reject": [
+      "Basra",
+      "Mosul"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baghdad",
+    "checked": true
+  },
+  {
+    "id": "iq-011",
+    "text": "Which two rivers cross Iraq: Euphrates and ...?",
+    "answer": "Tigris",
+    "accept": [
+      "The Tigris"
+    ],
+    "reject": [
+      "Nile",
+      "Jordan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-012",
+    "text": "Which southern city is the main port area?",
+    "answer": "Basra",
+    "accept": [
+      "Basrah"
+    ],
+    "reject": [
+      "Mosul"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basra",
+    "checked": true
+  },
+  {
+    "id": "iq-013",
+    "text": "Which northern city has a citadel lived in for thousands of years?",
+    "answer": "Erbil",
+    "accept": [
+      "Arbil",
+      "Hewler",
+      "Irbil"
+    ],
+    "reject": [
+      "Kirkuk"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Citadel_of_Erbil",
+    "checked": true
+  },
+  {
+    "id": "iq-014",
+    "text": "Which reed-house wetlands are in the south?",
+    "answer": "Marshes",
+    "accept": [
+      "Mesopotamian Marshes",
+      "Iraqi Marshes",
+      "Marshlands"
+    ],
+    "reject": [
+      "Lakes"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamian_Marshes",
+    "checked": true
+  },
+  {
+    "id": "iq-015",
+    "text": "Which stepped temple tower stands at Ur?",
+    "answer": "Ziggurat",
+    "accept": [
+      "Great Ziggurat",
+      "Ziggurat of Ur"
+    ],
+    "reject": [
+      "Pyramid"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
+    "checked": true
+  },
+  {
+    "id": "iq-016",
+    "text": "Which city's Great Mosque has a spiral minaret?",
+    "answer": "Samarra",
+    "accept": [],
+    "reject": [
+      "Najaf"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra",
+    "checked": true
+  },
+  {
+    "id": "iq-017",
+    "text": "Which ruined city was home to Nebuchadnezzar?",
+    "answer": "Babylon",
+    "accept": [],
+    "reject": [
+      "Nineveh"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Babylon",
+    "checked": true
+  },
+  {
+    "id": "iq-018",
+    "text": "Which ancient caravan city of great arches is near Mosul?",
+    "answer": "Hatra",
+    "accept": [],
+    "reject": [
+      "Palmyra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hatra",
+    "checked": true
+  },
+  {
+    "id": "iq-019",
+    "text": "Which highest peak is on the Iranian border?",
+    "answer": "Cheekha Dar",
+    "accept": [
+      "Cheekah Dar",
+      "Halgurd"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cheekha_Dar",
+    "checked": true
+  },
+  {
+    "id": "iq-020",
+    "text": "Which gulf does the short coastline touch?",
+    "answer": "Persian Gulf",
+    "accept": [
+      "Gulf",
+      "The Gulf",
+      "Arabian Gulf"
+    ],
+    "reject": [
+      "Red Sea"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-021",
+    "text": "Which grilled river carp is the national dish?",
+    "answer": "Masgouf",
+    "accept": [
+      "Mazgouf",
+      "Masguf"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Masgouf",
+    "checked": true
+  },
+  {
+    "id": "iq-022",
+    "text": "Which stuffed vegetable dish is loved at home?",
+    "answer": "Dolma",
+    "accept": [
+      "Dolmas"
+    ],
+    "reject": [
+      "Ravioli"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "checked": true
+  },
+  {
+    "id": "iq-023",
+    "text": "Which date-filled cookie is the national one?",
+    "answer": "Kleicha",
+    "accept": [
+      "Klecha",
+      "Kleecha"
+    ],
+    "reject": [
+      "Ma'amoul"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kleicha",
+    "checked": true
+  },
+  {
+    "id": "iq-024",
+    "text": "Which grilled meat sticks are on every corner?",
+    "answer": "Kebab",
+    "accept": [
+      "Kebabs",
+      "Tikka"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "checked": true
+  },
+  {
+    "id": "iq-025",
+    "text": "Which palm fruit does Iraq grow hundreds of kinds of?",
+    "answer": "Dates",
+    "accept": [
+      "Date"
+    ],
+    "reject": [
+      "Coconut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Date_palm",
+    "checked": true
+  },
+  {
+    "id": "iq-026",
+    "text": "Which hot drink is served in tiny glasses with sugar?",
+    "answer": "Tea",
+    "accept": [
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "checked": true
+  },
+  {
+    "id": "iq-027",
+    "text": "Which breakfast has bread soaked in broad bean broth?",
+    "answer": "Bagilla",
+    "accept": [
+      "Tashreeb",
+      "Bagila",
+      "Baqilla",
+      "Bagilla bil dihin"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "checked": true
+  },
+  {
+    "id": "iq-028",
+    "text": "Which mango pickle sauce goes on street food?",
+    "answer": "Amba",
+    "accept": [],
+    "reject": [
+      "Harissa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amba_(condiment)",
+    "checked": true
+  },
+  {
+    "id": "iq-029",
+    "text": "Which white creamy topping is eaten with honey?",
+    "answer": "Gaimar",
+    "accept": [
+      "Geymar",
+      "Qaimar",
+      "Kaymak",
+      "Geimar"
+    ],
+    "reject": [
+      "Butter"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaymak",
+    "checked": true
+  },
+  {
+    "id": "iq-030",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Iraqi dinar"
+    ],
+    "reject": [
+      "Riyal",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_dinar",
+    "checked": true
+  },
+  {
+    "id": "iq-031",
+    "text": "Which language is official with Arabic?",
+    "answer": "Kurdish",
+    "accept": [],
+    "reject": [
+      "Turkish",
+      "Persian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-032",
+    "text": "What colour is the writing on the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-033",
+    "text": "Which bird is on the coat of arms?",
+    "answer": "Eagle",
+    "accept": [
+      "Eagle of Saladin"
+    ],
+    "reject": [
+      "Falcon",
+      "Dove"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-034",
+    "text": "What fuel brings almost all the export money?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Coal"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Iraq",
+    "checked": true
+  },
+  {
+    "id": "iq-035",
+    "text": "How many minutes in an hour did ancient counting here give us?",
+    "answer": "60",
+    "accept": [
+      "Sixty"
+    ],
+    "reject": [
+      "100",
+      "24"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sexagesimal",
+    "checked": true
+  },
+  {
+    "id": "iq-036",
+    "text": "Which pear-shaped lute is the national instrument?",
+    "answer": "Oud",
+    "accept": [
+      "Ud"
+    ],
+    "reject": [
+      "Sitar",
+      "Guitar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oud",
+    "checked": true
+  },
+  {
+    "id": "iq-037",
+    "text": "Which architect, born in Baghdad, made curving buildings?",
+    "answer": "Zaha Hadid",
+    "accept": [
+      "Hadid"
+    ],
+    "reject": [
+      "Frank Gehry"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zaha_Hadid",
+    "checked": true
+  },
+  {
+    "id": "iq-038",
+    "text": "Which singer is called the \"Caesar of Arabic song\"?",
+    "answer": "Kadim Al Sahir",
+    "accept": [
+      "Kazem Al Saher",
+      "Al Sahir",
+      "Kadim Al-Saher",
+      "Kathem Al Saher"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kadim_Al_Sahir",
+    "checked": true
+  },
+  {
+    "id": "iq-039",
+    "text": "Which collection of tales has Harun al-Rashid's Baghdad?",
+    "answer": "Arabian Nights",
+    "accept": [
+      "1001 Nights",
+      "One Thousand and One Nights",
+      "The Arabian Nights",
+      "Thousand and One Nights"
+    ],
+    "reject": [
+      "Aesop"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+    "checked": true
+  },
+  {
+    "id": "iq-040",
+    "text": "Which cup did the footballers win in 2007?",
+    "answer": "Asian Cup",
+    "accept": [
+      "AFC Asian Cup",
+      "The Asian Cup"
+    ],
+    "reject": [
+      "World Cup",
+      "Gulf Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2007_AFC_Asian_Cup",
+    "checked": true
+  },
+  {
+    "id": "iq-041",
+    "text": "Which striker's header won the 2007 Asian Cup final?",
+    "answer": "Younis Mahmoud",
+    "accept": [
+      "Younis",
+      "Mahmoud"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Younis_Mahmoud",
+    "checked": true
+  },
+  {
+    "id": "iq-042",
+    "text": "What are the footballers called: Lions of ...?",
+    "answer": "Mesopotamia",
+    "accept": [],
+    "reject": [
+      "Babylon",
+      "Atlas"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iraq_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "iq-043",
+    "text": "In which year did they first play at the World Cup?",
+    "answer": "1986",
+    "accept": [],
+    "reject": [
+      "1982",
+      "1990"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iraq_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "iq-044",
+    "text": "In which sport did Iraq win its only Olympic medal, in 1960?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Wrestling",
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iraq_at_the_Olympics",
+    "checked": true
+  }
+]

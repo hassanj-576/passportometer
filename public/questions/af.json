@@ -1,0 +1,733 @@
+[
+  {
+    "id": "af-001",
+    "text": "Which founder of 1747 is called the father of the nation?",
+    "answer": "Ahmad Shah",
+    "accept": [
+      "Ahmad Shah Durrani",
+      "Ahmad Shah Abdali",
+      "Durrani"
+    ],
+    "reject": [
+      "Babur"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani",
+    "checked": true
+  },
+  {
+    "id": "af-002",
+    "text": "Which giant statues stood at Bamiyan?",
+    "answer": "Buddhas",
+    "accept": [
+      "Buddha",
+      "The Buddhas",
+      "Buddhas of Bamiyan"
+    ],
+    "reject": [
+      "Sphinxes"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
+    "checked": true
+  },
+  {
+    "id": "af-003",
+    "text": "Which country's empire fought three wars here from 1839?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "British",
+      "United Kingdom",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War",
+    "checked": true
+  },
+  {
+    "id": "af-004",
+    "text": "In which year did full independence come?",
+    "answer": "1919",
+    "accept": [],
+    "reject": [
+      "1947",
+      "1905"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afghanistan",
+    "checked": true
+  },
+  {
+    "id": "af-005",
+    "text": "Which country's army was here from 1979 to 1989?",
+    "answer": "Soviet Union",
+    "accept": [
+      "USSR",
+      "Russia",
+      "Soviet",
+      "The Soviet Union"
+    ],
+    "reject": [
+      "USA",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+    "checked": true
+  },
+  {
+    "id": "af-006",
+    "text": "Which last king ruled until 1973?",
+    "answer": "Zahir Shah",
+    "accept": [
+      "Mohammed Zahir Shah",
+      "Zahir"
+    ],
+    "reject": [
+      "Amanullah"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohammad_Zahir_Shah",
+    "checked": true
+  },
+  {
+    "id": "af-007",
+    "text": "Which Mughal emperor is buried in Kabul?",
+    "answer": "Babur",
+    "accept": [],
+    "reject": [
+      "Akbar",
+      "Humayun"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gardens_of_Babur",
+    "checked": true
+  },
+  {
+    "id": "af-008",
+    "text": "What is the capital?",
+    "answer": "Kabul",
+    "accept": [],
+    "reject": [
+      "Kandahar",
+      "Herat"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabul",
+    "checked": true
+  },
+  {
+    "id": "af-009",
+    "text": "Which mountains cross the country?",
+    "answer": "Hindu Kush",
+    "accept": [],
+    "reject": [
+      "Himalayas",
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hindu_Kush",
+    "checked": true
+  },
+  {
+    "id": "af-010",
+    "text": "Which western city has a blue-tiled Friday mosque?",
+    "answer": "Herat",
+    "accept": [],
+    "reject": [
+      "Kunduz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Herat",
+    "checked": true
+  },
+  {
+    "id": "af-011",
+    "text": "Which northern city has a Blue Mosque and white doves?",
+    "answer": "Mazar-i-Sharif",
+    "accept": [
+      "Mazar",
+      "Mazar e Sharif",
+      "Mazar-e-Sharif"
+    ],
+    "reject": [
+      "Herat"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+    "checked": true
+  },
+  {
+    "id": "af-012",
+    "text": "Which southern city is known for pomegranates?",
+    "answer": "Kandahar",
+    "accept": [],
+    "reject": [
+      "Kabul"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kandahar",
+    "checked": true
+  },
+  {
+    "id": "af-013",
+    "text": "Which deep blue lakes became the first national park?",
+    "answer": "Band-e Amir",
+    "accept": [
+      "Band-e-Amir",
+      "Band e Amir"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park",
+    "checked": true
+  },
+  {
+    "id": "af-014",
+    "text": "Which narrow north-eastern strip reaches China?",
+    "answer": "Wakhan",
+    "accept": [
+      "Wakhan Corridor"
+    ],
+    "reject": [
+      "Panjshir"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wakhan_Corridor",
+    "checked": true
+  },
+  {
+    "id": "af-015",
+    "text": "Which lonely 65 m minaret stands in Ghor?",
+    "answer": "Jam",
+    "accept": [
+      "Minaret of Jam"
+    ],
+    "reject": [
+      "Herat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Minaret_of_Jam",
+    "checked": true
+  },
+  {
+    "id": "af-016",
+    "text": "Which pass links Afghanistan with Pakistan?",
+    "answer": "Khyber",
+    "accept": [
+      "Khyber Pass"
+    ],
+    "reject": [
+      "Salang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khyber_Pass",
+    "checked": true
+  },
+  {
+    "id": "af-017",
+    "text": "Which highest peak is on the Pakistani border?",
+    "answer": "Noshaq",
+    "accept": [],
+    "reject": [
+      "Tirich Mir"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Noshaq",
+    "checked": true
+  },
+  {
+    "id": "af-018",
+    "text": "Which long river ends in a desert lake?",
+    "answer": "Helmand",
+    "accept": [
+      "Helmand River"
+    ],
+    "reject": [
+      "Kabul"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Helmand_River",
+    "checked": true
+  },
+  {
+    "id": "af-019",
+    "text": "Which rice with carrots, raisins and lamb is the national dish?",
+    "answer": "Kabuli pulao",
+    "accept": [
+      "Kabuli palaw",
+      "Qabili palaw",
+      "Kabuli palau",
+      "Kabuli",
+      "Kabuli palao",
+      "Pulao"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabuli_pulao",
+    "checked": true
+  },
+  {
+    "id": "af-020",
+    "text": "Which leek-filled dumplings come with yoghurt?",
+    "answer": "Ashak",
+    "accept": [
+      "Aushak",
+      "Aushaak"
+    ],
+    "reject": [
+      "Mantu",
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aushak",
+    "checked": true
+  },
+  {
+    "id": "af-021",
+    "text": "Which stuffed fried flatbread is a street snack?",
+    "answer": "Bolani",
+    "accept": [
+      "Boolani"
+    ],
+    "reject": [
+      "Naan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bolani",
+    "checked": true
+  },
+  {
+    "id": "af-022",
+    "text": "Which hot drink is served all day with sweets?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea",
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Afghan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "af-023",
+    "text": "Which long flat bread is baked in clay ovens?",
+    "answer": "Naan",
+    "accept": [
+      "Nan",
+      "Noni"
+    ],
+    "reject": [
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afghan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "af-024",
+    "text": "Which red spice from Herat costs more than silver?",
+    "answer": "Saffron",
+    "accept": [],
+    "reject": [
+      "Paprika",
+      "Cumin"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Afghanistan",
+    "checked": true
+  },
+  {
+    "id": "af-025",
+    "text": "Which nut and dried fruit drink is for New Year?",
+    "answer": "Haft mewa",
+    "accept": [
+      "Haft Mewa",
+      "Haft mewah"
+    ],
+    "reject": [
+      "Egg nog"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "af-026",
+    "text": "Which noodle soup has beans, yoghurt and mint?",
+    "answer": "Aush",
+    "accept": [
+      "Ash",
+      "Ash reshteh",
+      "Aush reshteh"
+    ],
+    "reject": [
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aush",
+    "checked": true
+  },
+  {
+    "id": "af-027",
+    "text": "What currency is used?",
+    "answer": "Afghani",
+    "accept": [
+      "Afghan afghani"
+    ],
+    "reject": [
+      "Rupee",
+      "Rial"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Afghan_afghani",
+    "checked": true
+  },
+  {
+    "id": "af-028",
+    "text": "What are the two official languages: Pashto and ...?",
+    "answer": "Dari",
+    "accept": [
+      "Persian",
+      "Farsi"
+    ],
+    "reject": [
+      "Urdu",
+      "Uzbek"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Afghanistan",
+    "checked": true
+  },
+  {
+    "id": "af-029",
+    "text": "Which bright blue stone is mined in Badakhshan?",
+    "answer": "Lapis lazuli",
+    "accept": [
+      "Lapis",
+      "Lazuli"
+    ],
+    "reject": [
+      "Turquoise",
+      "Sapphire"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lapis_lazuli",
+    "checked": true
+  },
+  {
+    "id": "af-030",
+    "text": "Which spotted big cat lives in the Wakhan?",
+    "answer": "Snow leopard",
+    "accept": [
+      "Snow leopards"
+    ],
+    "reject": [
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Snow_leopard",
+    "checked": true
+  },
+  {
+    "id": "af-031",
+    "text": "Which long-haired hunting dog has the country's name?",
+    "answer": "Afghan hound",
+    "accept": [
+      "Hound",
+      "Afghan"
+    ],
+    "reject": [
+      "Husky",
+      "Saluki"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Afghan_Hound",
+    "checked": true
+  },
+  {
+    "id": "af-032",
+    "text": "Which spring new year is on 21 March?",
+    "answer": "Nowruz",
+    "accept": [
+      "Nawroz",
+      "Navruz",
+      "Newroz"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "af-033",
+    "text": "Which round soft wool hat is worn by men?",
+    "answer": "Pakol",
+    "accept": [
+      "Pakul"
+    ],
+    "reject": [
+      "Fez",
+      "Turban"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pakol",
+    "checked": true
+  },
+  {
+    "id": "af-034",
+    "text": "What handmade floor item is a famous export?",
+    "answer": "Carpet",
+    "accept": [
+      "Carpets",
+      "Rug",
+      "Rugs"
+    ],
+    "reject": [
+      "Tiles"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Afghan_rug",
+    "checked": true
+  },
+  {
+    "id": "af-035",
+    "text": "Which lute with a goat-skin front is the national instrument?",
+    "answer": "Rubab",
+    "accept": [
+      "Robab",
+      "Rabab"
+    ],
+    "reject": [
+      "Sitar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rubab_(lute)",
+    "checked": true
+  },
+  {
+    "id": "af-036",
+    "text": "Which group dance is done in a circle at weddings?",
+    "answer": "Attan",
+    "accept": [],
+    "reject": [
+      "Bhangra"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Attan",
+    "checked": true
+  },
+  {
+    "id": "af-037",
+    "text": "Which Khaled Hosseini novel is about boys and flying toys?",
+    "answer": "The Kite Runner",
+    "accept": [
+      "Kite Runner"
+    ],
+    "reject": [
+      "And the Mountains Echoed"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Kite_Runner",
+    "checked": true
+  },
+  {
+    "id": "af-038",
+    "text": "Which poet known as Mawlana was born in Balkh?",
+    "answer": "Rumi",
+    "accept": [
+      "Jalaluddin Rumi",
+      "Mawlana",
+      "Jalal al-Din Rumi"
+    ],
+    "reject": [
+      "Hafez"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rumi",
+    "checked": true
+  },
+  {
+    "id": "af-039",
+    "text": "Which 2003 film was the first after 2001: about a girl dressed as a boy?",
+    "answer": "Osama",
+    "accept": [],
+    "reject": [
+      "Kandahar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Osama_(film)",
+    "checked": true
+  },
+  {
+    "id": "af-040",
+    "text": "Which singer is called the \"Elvis of Afghanistan\"?",
+    "answer": "Ahmad Zahir",
+    "accept": [
+      "Zahir"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmad_Zahir",
+    "checked": true
+  },
+  {
+    "id": "af-041",
+    "text": "Which toy with glass-coated string is a boys' passion?",
+    "answer": "Kite",
+    "accept": [
+      "Kites",
+      "Kite flying",
+      "Kite fighting"
+    ],
+    "reject": [
+      "Yo-yo",
+      "Drone"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Kite_Runner",
+    "checked": true
+  },
+  {
+    "id": "af-042",
+    "text": "Which horseback sport uses a goat carcass?",
+    "answer": "Buzkashi",
+    "accept": [],
+    "reject": [
+      "Polo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Buzkashi",
+    "checked": true
+  },
+  {
+    "id": "af-043",
+    "text": "Which bat and ball sport is the big favourite?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cricket_in_Afghanistan",
+    "checked": true
+  },
+  {
+    "id": "af-044",
+    "text": "Which leg-spinner is a world star?",
+    "answer": "Rashid Khan",
+    "accept": [
+      "Rashid"
+    ],
+    "reject": [
+      "Mohammad Nabi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rashid_Khan",
+    "checked": true
+  },
+  {
+    "id": "af-045",
+    "text": "Which all-rounder is called \"The President\"?",
+    "answer": "Mohammad Nabi",
+    "accept": [
+      "Nabi"
+    ],
+    "reject": [
+      "Rashid Khan"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohammad_Nabi",
+    "checked": true
+  },
+  {
+    "id": "af-046",
+    "text": "Which stage did they reach at the 2024 T20 World Cup?",
+    "answer": "Semi-final",
+    "accept": [
+      "Semi-finals",
+      "Semifinal",
+      "Semifinals",
+      "Semi finals",
+      "Semis"
+    ],
+    "reject": [
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afghanistan_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "af-047",
+    "text": "Which martial artist won two Olympic bronzes?",
+    "answer": "Rohullah Nikpai",
+    "accept": [
+      "Nikpai",
+      "Rohullah Nikpah",
+      "Nikpah"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rohullah_Nikpai",
+    "checked": true
+  }
+]

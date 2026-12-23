@@ -1,0 +1,53 @@
+Which king founded the Persian Empire?|Cyrus|Cyrus the Great;Cyrus II;Kourosh|Xerxes;Darius|hi e|Cyrus the Great|(found|Achaemenid)
+Which ceremonial capital did Alexander burn?|Persepolis|Takht-e Jamshid|Babylon;Susa|hi e|Persepolis|Alexander
+Which ancient ruler had a rock inscription cut at Behistun?|Darius|Darius the Great;Darius I|Cyrus;Xerxes|hi m|Behistun Inscription|Darius
+Which old faith with fire temples began here?|Zoroastrianism|Zoroastrian;Zoroaster|Buddhism;Hinduism|hi m|Zoroastrianism|Iran
+Which dynasty made Isfahan its shining capital?|Safavid|Safavids;The Safavids|Qajar;Sasanian|hi m|Isfahan|Safavid
+Which clay object of 539 BC holds a king's words?|Cyrus Cylinder|The Cyrus Cylinder;Cylinder|Rosetta Stone|hi h|Cyrus Cylinder|(539|clay)
+Until 1935 what did the West call the country?|Persia||Parthia;Mesopotamia|hi e|Name of Iran|Persia
+Which shah built Isfahan's great square?|Abbas|Shah Abbas;Abbas the Great;Abbas I|Nader Shah|hi h|Abbas the Great|Isfahan
+What is the capital?|Tehran|Teheran|Isfahan;Shiraz|pl e|Tehran|capital
+Which city is "half the world" in a saying?|Isfahan|Esfahan;Ispahan|Tabriz|pl m|Isfahan|[Hh]alf
+Which city of poets and roses is in the south?|Shiraz||Mashhad|pl m|Shiraz|(poet|Hafez)
+Which highest mountain is a volcano near the capital?|Damavand|Mount Damavand|Ararat|pl e|Mount Damavand|(highest|volcano)
+Which sea is to the north?|Caspian|Caspian Sea|Black Sea;Aral|pl e|Iran|Caspian
+Which desert city has wind-catching towers?|Yazd||Tabriz|pl m|Yazd|[Ww]ind ?catcher
+Which holy city in the north-east is the second largest?|Mashhad|Mashad|Qom|pl m|Mashhad|(second|Reza)
+Which covered old market in the north-west is on UNESCO's list?|Tabriz|Tabriz Bazaar;Bazaar of Tabriz|Shiraz|pl h|Bazaar of Tabriz|(UNESCO|World Heritage)
+Which shrinking salt lake turns red?|Urmia|Lake Urmia;Orumiyeh|Van|pl h|Lake Urmia|(salt|red)
+Which island in the Gulf has rainbow soil?|Hormuz|Hormuz Island;Hormoz|Kish|pl h|Hormuz Island|(soil|colou?r|red)
+Which desert holds the record for hot ground?|Lut|Dasht-e Lut;Lut Desert;Dasht-e-Lut|Kavir|pl m|Lut Desert|(hot|temperature)
+Which red spice does Iran grow the most of?|Saffron||Paprika;Sumac|fo e|Saffron|Iran
+Which herb and bean stew is a national favourite?|Ghormeh sabzi|Ghorme sabzi;Qormeh sabzi;Ghormeh;Gormeh sabzi|Fesenjan|fo e|Ghormeh sabzi|(herb|stew)
+Which walnut and pomegranate stew is for feasts?|Fesenjan|Fesenjoon;Fesenjān|Gheymeh|fo m|Fesenjān|(walnut|pomegranate)
+What is the crispy rice at the bottom of the pot?|Tahdig|Tah dig;Tahdiq|Paella|fo e|Tahdig|(rice|crisp)
+Which grilled meat with rice is the national plate?|Chelo kebab|Kebab;Chelow kabab;Kabab;Chelo kabab;Koobideh|Satay|fo e|Chelow kabab|(national|rice)
+Which green nut is a top export?|Pistachio|Pistachios|Almond;Cashew|fo m|Pistachio|Iran
+Which frozen noodle dessert has rose water?|Faloodeh|Falooda;Faludeh;Paloodeh|Bastani|fo m|Faloodeh|(noodle|rose)
+Which salty yoghurt drink goes with a grill?|Doogh|Dugh;Ayran|Lassi|fo m|Doogh|(yogh?urt|Iran)
+Which lamb and chickpea stew is mashed at the table?|Abgoosht|Dizi;Ab goosht;Ābgoosht|Goulash|fo h|Abgoosht|(mash|chickpea|Iran)
+Which flatbread is baked on hot pebbles?|Sangak|Sangak bread|Lavash;Barbari|fo h|Sangak|(stone|pebble)
+Which caviar fish lives in the northern sea?|Sturgeon|Beluga;Beluga sturgeon|Salmon|fo h|Beluga (sturgeon)|(Caspian|caviar)
+What currency is used on paper?|Rial|Iranian rial|Dinar;Lira|ev e|Iranian rial|currency
+What do people usually count prices in: ten rials?|Toman|Tomans;Tuman|Dinar|ev m|Iranian rial|[Tt]oman
+What is the main language?|Persian|Farsi|Arabic;Turkish|ev e|Persian language|Iran
+Which spring new year has a table of seven S's?|Nowruz|Norooz;Noruz;Navruz|Yalda|ev e|Nowruz|(Haft|Iran)
+Which longest night is spent with watermelon and poems?|Yalda|Yalda Night;Shab-e Yalda;Shab e Yalda|Nowruz|ev m|Yaldā Night|(longest|winter)
+Which polite back-and-forth is it when a shopkeeper says "no charge"?|Taarof|Tarof;Ta'arof|Haggle|ev m|Taarof|(politeness|etiquette|civility)
+Which rare spotted wild cat survives only here?|Cheetah|Asiatic cheetah;Asian cheetah;Persian cheetah|Leopard;Lion|ev m|Asiatic cheetah|Iran
+Which festival has people jump over fire?|Red Wednesday|Chaharshanbe Suri;Chaharshanbeh Suri;Chaharshanbe Soori;Wednesday|Yalda|ev h|Chaharshanbe Suri|(jump|fire)
+Which poet's book is opened to tell fortunes?|Hafez|Hafiz|Ferdowsi;Khayyam|cu e|Hafez|(poet|divin)
+Which epic "Book of Kings" did Ferdowsi write?|Shahnameh|Shahnama;Shah Nameh|Masnavi|cu m|Shahnameh|Ferdowsi
+Which poet of the Rubaiyat was also an astronomer?|Omar Khayyam|Khayyam|Saadi;Hafez|cu m|Omar Khayyam|(astronom|Rub)
+Which handmade floor covering is famous worldwide?|Carpet|Persian carpet;Rug;Carpets;Persian rug;Rugs|Tile|cu e|Persian carpet|(Iran|carpet)
+Which director won two Oscars, one for "A Separation"?|Asghar Farhadi|Farhadi|Kiarostami;Panahi|cu m|Asghar Farhadi|A Separation
+Which Marjane Satrapi comic book became a film?|Persepolis||Maus|cu m|Persepolis (comics)|Satrapi
+Which director made "Taste of Cherry"?|Kiarostami|Abbas Kiarostami|Farhadi|cu h|Taste of Cherry|Kiarostami
+Which woman won the Fields Medal in 2014?|Mirzakhani|Maryam Mirzakhani|Shirin Ebadi|cu h|Maryam Mirzakhani|Fields
+Which plucked long-necked lute is a classic?|Tar|Setar;Sitar|Oud|cu h|Tar (string instrument)|(Iran|lute)
+Which strength sport is a national passion?|Wrestling|Freestyle wrestling;Koshti|Boxing;Judo|sp e|Sport in Iran|[Ww]restling
+Which traditional gym has clubs and drums?|Zurkhaneh|Zoorkhaneh;House of strength;Zurkhane|Dojo|sp h|Zurkhaneh|(club|gym|train)
+Which striker scored 108 goals for the country?|Ali Daei|Daei|Azmoun;Taremi|sp e|Ali Daei|(108|109)
+Which strongest-man weightlifter won gold in 2000 and 2004?|Rezazadeh|Hossein Rezazadeh||sp m|Hossein Rezazadeh|2004
+Which country did they beat 2-1 at the 1998 World Cup?|USA|United States;America;US|Germany|sp m|1998 FIFA World Cup|(United States|Iran)
+Which horse game with mallets began in old Persia?|Polo||Hockey;Buzkashi|sp e|Polo|(Persia|Iran)

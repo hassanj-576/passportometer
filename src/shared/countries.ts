@@ -1,6 +1,7 @@
 import type { Country } from "./types.ts";
 
 export const COUNTRIES: Country[] = [
+  { code: "af", name: "Afghanistan", tint: "#cfedd8", accent: "#a3261d", ink: "#124429", ready: true },
   { code: "al", name: "Albania", aliases: ["Shqipëria"], tint: "#f9cdd0", accent: "#b3202c", ink: "#571017", ready: true },
   { code: "dz", name: "Algeria", tint: "#cfeed3", accent: "#12713a", ink: "#114422", ready: true },
   { code: "ad", name: "Andorra", tint: "#fae5a6", accent: "#1f449c", ink: "#463604", ready: true },
@@ -26,6 +27,7 @@ export const COUNTRIES: Country[] = [
   { code: "kh", name: "Cambodia", tint: "#d3dcf8", accent: "#b01f2e", ink: "#1b2d6a", ready: true },
   { code: "ca", name: "Canada", tint: "#f8d0dc", accent: "#b3264f", ink: "#66132d", ready: true },
   { code: "cl", name: "Chile", tint: "#cfdcf5", accent: "#c0222f", ink: "#152f66", ready: true },
+  { code: "cn", name: "China", tint: "#fbd0c9", accent: "#b81a1c", ink: "#5a130c", ready: true },
   { code: "co", name: "Colombia", tint: "#fdeaa0", accent: "#1f4fa3", ink: "#4a3608", ready: true },
   { code: "cr", name: "Costa Rica", tint: "#d2e6d0", accent: "#b3202f", ink: "#1b4527", ready: true },
   { code: "hr", name: "Croatia", aliases: ["Hrvatska"], tint: "#c9e4f5", accent: "#c0262d", ink: "#143f5e", ready: true },
@@ -56,7 +58,10 @@ export const COUNTRIES: Country[] = [
   { code: "is", name: "Iceland", aliases: ["Ísland"], tint: "#cfeaf2", accent: "#12688a", ink: "#0d4056", ready: true },
   { code: "in", name: "India", aliases: ["Bharat"], tint: "#ffe0bf", accent: "#b8570f", ink: "#6a3208", ready: true },
   { code: "id", name: "Indonesia", tint: "#f3d3c3", accent: "#b0452a", ink: "#5f2312", ready: true },
+  { code: "ir", name: "Iran", tint: "#cdeed9", accent: "#a92a26", ink: "#0f4429", ready: true },
+  { code: "iq", name: "Iraq", tint: "#fbe0b8", accent: "#a62420", ink: "#4f2f07", ready: true },
   { code: "ie", name: "Ireland", aliases: ["Éire", "Republic of Ireland"], tint: "#c5ecd0", accent: "#1a7a45", ink: "#0f4429", ready: true },
+  { code: "il", name: "Israel", tint: "#cfe2fb", accent: "#1c55b0", ink: "#0f3164", ready: true },
   { code: "it", name: "Italy", aliases: ["Italia"], tint: "#cdebc8", accent: "#1f7a3d", ink: "#1c4a22", ready: true },
   { code: "jm", name: "Jamaica", tint: "#d6efb8", accent: "#1c7a3a", ink: "#22470f", ready: true },
   { code: "jp", name: "Japan", aliases: ["Nippon", "Nihon"], tint: "#ffdbe5", accent: "#c2304a", ink: "#5e1a2c", ready: true },
@@ -81,6 +86,7 @@ export const COUNTRIES: Country[] = [
   { code: "fm", name: "Micronesia", aliases: ["Federated States of Micronesia"], tint: "#cfe6fa", accent: "#1d62a5", ink: "#0e3b62", ready: true },
   { code: "md", name: "Moldova", tint: "#e8d3ea", accent: "#7c2f86", ink: "#451b4b", ready: true },
   { code: "mc", name: "Monaco", tint: "#f8d4d4", accent: "#b5202b", ink: "#571318", ready: true },
+  { code: "mn", name: "Mongolia", tint: "#cbe4fb", accent: "#b8242c", ink: "#0c3a60", ready: true },
   { code: "me", name: "Montenegro", aliases: ["Crna Gora"], tint: "#f5dcae", accent: "#a5281f", ink: "#533308", ready: true },
   { code: "ma", name: "Morocco", aliases: ["Maroc", "Maghrib"], tint: "#f9cbb8", accent: "#b03a2e", ink: "#5c1f16", ready: true },
   { code: "mm", name: "Myanmar", aliases: ["Burma"], tint: "#fbe59c", accent: "#1d7a3c", ink: "#443604", ready: true },
@@ -95,6 +101,7 @@ export const COUNTRIES: Country[] = [
   { code: "om", name: "Oman", tint: "#f9d5d0", accent: "#1b7738", ink: "#551813", ready: true },
   { code: "pk", name: "Pakistan", tint: "#bfe8d2", accent: "#1d7a4c", ink: "#17543a", ready: true },
   { code: "pw", name: "Palau", tint: "#c8eef2", accent: "#0b6f8c", ink: "#0a4552", ready: true },
+  { code: "ps", name: "Palestine", tint: "#d2efd0", accent: "#b3212a", ink: "#15441a", ready: true },
   { code: "pa", name: "Panama", aliases: ["Panamá"], tint: "#f7d3d6", accent: "#b41d31", ink: "#58131e", ready: true },
   { code: "pg", name: "Papua New Guinea", aliases: ["PNG"], tint: "#fbd9a6", accent: "#b81d24", ink: "#4d2b05", ready: true },
   { code: "py", name: "Paraguay", tint: "#d3dcf6", accent: "#b3202c", ink: "#1a2f69", ready: true },
@@ -124,6 +131,8 @@ export const COUNTRIES: Country[] = [
   { code: "sr", name: "Suriname", tint: "#d9edc3", accent: "#2d7438", ink: "#274612", ready: true },
   { code: "se", name: "Sweden", aliases: ["Sverige"], tint: "#c3e3fb", accent: "#0b5fa5", ink: "#0d3c66", ready: true },
   { code: "ch", name: "Switzerland", aliases: ["Schweiz", "Suisse", "Svizzera"], tint: "#fbd0d0", accent: "#c0262d", ink: "#5e1417", ready: true },
+  { code: "sy", name: "Syria", tint: "#cfeed6", accent: "#15703a", ink: "#114424", ready: true },
+  { code: "tw", name: "Taiwan", tint: "#cfdcfb", accent: "#b42036", ink: "#17296a", ready: true },
   { code: "tj", name: "Tajikistan", tint: "#d3efcf", accent: "#b3202a", ink: "#15431f", ready: true },
   { code: "th", name: "Thailand", tint: "#e2d0f5", accent: "#7a3fb0", ink: "#3d1f63", ready: true },
   { code: "tl", name: "Timor-Leste", aliases: ["East Timor", "Timor"], tint: "#f9d4cf", accent: "#b0222a", ink: "#571715", ready: true },
@@ -141,6 +150,7 @@ export const COUNTRIES: Country[] = [
   { code: "vu", name: "Vanuatu", tint: "#f8d3cf", accent: "#0f7a43", ink: "#551712", ready: true },
   { code: "ve", name: "Venezuela", tint: "#fbe7a1", accent: "#8f1f33", ink: "#4a3603", ready: true },
   { code: "vn", name: "Vietnam", aliases: ["Viet Nam"], tint: "#f7d9a0", accent: "#b8322a", ink: "#5a2410", ready: true },
+  { code: "ye", name: "Yemen", tint: "#fad2cb", accent: "#a81e24", ink: "#561812", ready: true },
 ];
 
 /** The name as used in the middle of a sentence. */

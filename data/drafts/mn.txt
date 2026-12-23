@@ -1,0 +1,46 @@
+Who united the tribes and founded an empire in 1206?|Genghis Khan|Chinggis Khan;Genghis;Chinggis;Temujin|Kublai Khan;Attila|hi e|Genghis Khan|1206
+Which grandson ruled China as emperor?|Kublai Khan|Kublai;Khubilai Khan|Ögedei|hi m|Kublai Khan|grandson
+What was the old Mongol imperial capital in the steppe?|Karakorum|Kharkhorin;Harhorin|Xanadu|hi m|Karakorum|capital
+What boyhood name did the great khan have?|Temujin|Temüjin|Jamukha|hi m|Genghis Khan|Tem[uü]jin
+Which country did Mongolia break away from in 1911?|China|Qing;Qing dynasty|Russia;Japan|hi h|Mongolian Revolution of 1911|(Qing|China)
+Which hero has the capital's main square named after him?|Sükhbaatar|Sukhbaatar;Damdin Sukhbaatar;Damdin Sükhbaatar|Choibalsan|hi h|Sükhbaatar Square|S[uü]khbaatar
+What is the capital?|Ulaanbaatar|Ulan Bator;UB|Darkhan;Erdenet|pl e|Ulaanbaatar|capital
+Which desert covers the south?|Gobi|Gobi Desert;The Gobi|Sahara;Karakum|pl e|Gobi Desert|Mongolia
+How many countries border Mongolia?|2|Two|1;3|pl m|Mongolia|(Russia|two)
+Which record does it hold for people per square kilometre?|Lowest|Least;Least dense;Fewest;Most sparse;Sparsest|Highest|pl m|Mongolia|(sparsely|density)
+Which deep blue lake is the "younger sister" of Baikal?|Khövsgöl|Khovsgol;Khuvsgul;Lake Khövsgöl;Khövsgöl Nuur;Hovsgol|Issyk-Kul|pl m|Lake Khövsgöl|(sister|Baikal)
+Which red cliffs gave the first dinosaur eggs?|Flaming Cliffs|Bayanzag;Flaming||pl m|Flaming Cliffs|(dinosaur|egg)
+Which giant steel statue is east of the capital?|Genghis Khan|Chinggis Khan;Genghis;Chinggis Khaan|Buddha|pl e|Equestrian statue of Genghis Khan|(statue|steel)
+Which western mountains are home to eagle hunters?|Altai|Altai Mountains;Altay|Tian Shan|pl m|Altai Mountains|Mongolia
+Which highest peak is in the far west?|Khüiten|Khüiten Peak;Khuiten;Khuiten Peak|Otgontenger|pl h|Khüiten Peak|highest
+Which sand dunes are said to sing?|Khongor|Khongoryn Els;Khongor Els;Khongoryn|Erg Chebbi|pl h|Khongoryn Els|(dune|sand|sing)
+Which national park close to the capital has Turtle Rock?|Terelj|Gorkhi-Terelj;Gorkhi Terelj|Hustai|pl h|Gorkhi-Terelj National Park|([Tt]urtle|Ulaanbaatar)
+Which valley is on UNESCO's list for nomad history?|Orkhon|Orkhon Valley|Fergana|pl h|Orkhon Valley|(UNESCO|World Heritage)
+Which steamed meat dumplings are for New Year?|Buuz||Momo;Gyoza|fo e|Buuz|(dumpling|steamed)
+Which fried meat pancakes are eaten at summer games?|Khuushuur|Huushuur;Khushuur|Buuz|fo m|Khuushuur|(fried|Naadam)
+Which fermented horse milk is drunk?|Airag|Kumis;Ayrag;Koumiss|Suutei tsai|fo e|Kumis|(airag|Mongol)
+Which milky drink has salt in it?|Tea|Suutei tsai;Milk tea;Salty tea|Coffee|fo e|Suutei tsai|(salt|tea)
+Which lamb dish is cooked with hot stones in a can?|Khorkhog|Horhog|Boodog|fo m|Khorkhog|(stone|rock)
+Which noodle and mutton stir-fry is daily food?|Tsuivan|Tsuiwan|Ramen|fo m|Tsuivan|([Tt]suivan|noodle)
+Which marmot or goat is cooked from the inside?|Boodog||Khorkhog|fo h|Boodog|(marmot|goat)
+Which dried curds are hard on the teeth?|Aaruul|Aaruuls;Kurt;Qurut|Cheese|fo h|Qurut|([Aa]aruul|dried)
+What is the round felt home called?|Ger|Yurt|Igloo;Tipi|ev e|Yurt|(ger|Mongol)
+What currency is used?|Tögrög|Tugrik;Togrog;Tugrug|Yuan;Ruble|ev e|Mongolian tögrög|currency
+What are the flag's two colours: blue and ...?|Red||Green;Yellow|ev e|Flag of Mongolia|red
+What is the national symbol on the flag called?|Soyombo|Soyombo symbol|Yin yang|ev m|Soyombo symbol|(flag|national)
+Which wild horse was brought back at Hustai?|Przewalski's|Takhi;Przewalski;Przewalski's horse;Przewalski horse|Mustang|ev m|Przewalski's horse|(Mongolia|Hustai)
+Which soft wool is a top export?|Cashmere|Kashmir|Cotton;Merino|ev e|Economy of Mongolia|cashmere
+How many humps do camels here have?|2|Two|1;One|ev e|Bactrian camel|(two|Mongolia)
+Which alphabet is mainly used today?|Cyrillic|Russian;Mongolian Cyrillic|Latin;Arabic|ev m|Mongolian Cyrillic alphabet|Cyrillic
+What does Tsagaan Sar, the New Year, mean: "White ..."?|Moon|Month|Snow;Day|ev m|Tsagaan Sar|([Ww]hite [Mm]o)
+Which singing makes two notes at once?|Throat singing|Khoomei;Khöömii;Overtone singing;Throat;Hoomii|Opera|cu e|Tuvan throat singing|(throat|overtone)
+Which two-stringed fiddle has a horse's head?|Morin khuur|Horsehead fiddle;Morin huur;Horse head fiddle;Morin Khuur|Erhu|cu e|Morin khuur|(horse|string)
+Which rock band mixes metal with throat singing?|The Hu|Hu;The HU|Rammstein|cu m|The Hu|(metal|throat)
+Which long robe is worn with a sash?|Deel|Del|Kimono;Hanbok|cu m|Deel (clothing)|(Mongol|garment|robe)
+Which film is about a baby animal: "The Story of the ... Camel"?|Weeping||Laughing|cu h|The Story of the Weeping Camel|camel
+Which music with drawn-out words is on UNESCO's list?|Long song|Urtiin duu;Urtyn duu;Long songs|Throat singing|cu h|Long song|(UNESCO|Mongol)
+Which summer festival has the "three manly games"?|Naadam|Nadaam|Tsagaan Sar|sp e|Naadam|(three|games)
+Naadam's three games are wrestling, horse racing and ...?|Archery||Boxing;Judo|sp e|Naadam|archery
+Which sumo grand champion holds the record for titles?|Hakuho|Hakuhō;Hakuhō Shō|Asashoryu|sp m|Hakuhō Shō|(record|championship)
+Which judoka won the first Olympic gold, in 2008?|Tüvshinbayar|Tuvshinbayar;Naidangiin Tüvshinbayar;Naidangiin Tuvshinbayar||sp h|Naidangiin Tüvshinbayar|2008
+Who ride in the long horse races?|Children|Kids;Child jockeys;Child;Boys and girls|Women;Soldiers|sp m|Naadam|([Cc]hild|boy)

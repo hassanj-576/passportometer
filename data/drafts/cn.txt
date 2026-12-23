@@ -1,0 +1,54 @@
+Which wall was built to keep out northern raiders?|Great Wall|The Great Wall;Great Wall of China|Berlin Wall|hi e|Great Wall of China|(wall|Wall)
+Which first emperor had a clay army buried with him?|Qin Shi Huang|Qin;Qin Shi Huangdi;Shi Huang;Qin Shihuang|Puyi;Kublai Khan|hi m|Qin Shi Huang|(Terracotta|first emperor)
+Which dynasty built the Forbidden City?|Ming||Qing;Tang|hi m|Forbidden City|Ming
+Who was the last emperor?|Puyi|Pu Yi;Aisin-Gioro Puyi|Qin Shi Huang|hi m|Puyi|last
+Which admiral led giant treasure ships in the 1400s?|Zheng He|Cheng Ho;Zheng|Marco Polo|hi m|Zheng He|(admiral|treasure)
+Which invention made fireworks and cannons possible?|Gunpowder|Black powder|Dynamite;Petrol|hi e|Gunpowder|(China|Chinese)
+Which was the first imperial dynasty, from 221 BC?|Qin||Han;Tang|hi h|Qin dynasty|221
+What is the capital?|Beijing|Peking|Shanghai;Hong Kong|pl e|Beijing|capital
+Which is the largest city, with the Bund?|Shanghai||Beijing;Guangzhou|pl e|Shanghai|(Bund|populous)
+Which is the longest river?|Yangtze|Yangtze River;Chang Jiang;Yangzi|Yellow River;Mekong|pl e|Yangtze|longest
+Which muddy river is called the "Mother River"?|Yellow River|Yellow;Huang He;Huanghe|Yangtze|pl m|Yellow River|(mother|cradle|birthplace)
+Which city has the Terracotta Army?|Xi'an|Xian;Xi An|Nanjing;Luoyang|pl m|Terracotta Army|Xi'an
+Which province is the home of pandas and hot peppers?|Sichuan|Szechuan;Szechwan|Yunnan;Hunan|pl m|Sichuan|(panda|pepper)
+Which "Avatar"-like stone pillars are in Hunan?|Zhangjiajie|Zhangjiajie National Forest Park|Guilin;Huangshan|pl h|Zhangjiajie National Forest Park|(pillar|Avatar)
+Which giant dam crosses the longest river?|Three Gorges|Three Gorges Dam;The Three Gorges|Hoover|pl m|Three Gorges Dam|Yangtze
+Which northern city holds the giant ice festival?|Harbin||Shenyang|pl m|Harbin International Ice and Snow Sculpture Festival|Harbin
+Which karst hills by the Li River are on the 20 yuan note?|Guilin|Yangshuo|Zhangjiajie|pl h|Guilin|(Li River|karst)
+How many official time zones does the country use?|1|One|5;Five|pl m|Time in China|(single|one)
+Which bamboo-eating animal is a national symbol?|Panda|Giant panda;Pandas|Tiger;Koala|ev e|Giant panda|(bamboo|China)
+Which colour means luck?|Red||White;Black|ev e|Red envelope|red
+How many stars are on the flag?|5|Five|1;4|ev e|Flag of China|five
+What currency is used?|Yuan|Renminbi;RMB;CNY|Yen;Won|ev e|Renminbi|currency
+Which language is the official one, by its English name?|Mandarin|Mandarin Chinese;Chinese;Putonghua|Cantonese|ev e|Standard Chinese|Mandarin
+How many animals are in the zodiac?|12|Twelve|10;8|ev e|Chinese zodiac|(twelve|12)
+Which number is lucky as it sounds like "prosper"?|8|Eight|4;7|ev m|Chinese numerology|(8|[Ee]ight)
+Which number is avoided as it sounds like "death"?|4|Four|8;13|ev m|Tetraphobia|(four|4)
+Which app is used for chat, payments and all else?|WeChat|Weixin;We Chat|WhatsApp;TikTok|ev e|WeChat|(messaging|payment)
+Which duck dish is the capital's pride?|Peking duck|Beijing duck;Roast duck;Peking|Crispy duck|fo e|Peking duck|Beijing
+Which spicy tofu dish is from Sichuan?|Mapo tofu|Mapo;Mapo doufu|Stinky tofu|fo m|Mapo tofu|Sichuan
+Which boiled or fried dumplings are for New Year?|Jiaozi|Dumplings;Dumpling;Gyoza|Baozi;Momo|fo e|Jiaozi|(dumpling|New Year)
+Which meal is cooked at the table in bubbling broth?|Hot pot|Hotpot;Huoguo|Fondue|fo e|Hot pot|(broth|soup)
+Which hot drink was discovered here?|Tea|Green tea|Coffee;Cocoa|fo e|Tea|China
+Which clear strong spirit is drunk in tiny cups?|Baijiu|Maotai;Moutai|Sake;Soju|fo m|Baijiu|(liquor|spirit)
+Which small shared dishes come from Guangdong tea houses?|Dim sum|Yum cha;Dimsum|Tapas|fo m|Dim sum|(Canton|Guangdong)
+Which soup dumplings are from the Shanghai area?|Xiaolongbao|Xiao long bao;Soup dumplings;XLB|Wonton|fo m|Xiaolongbao|(soup|Shanghai|Nanxiang)
+Which cake is eaten at the Mid-Autumn Festival?|Mooncake|Moon cake;Mooncakes|Rice cake|fo m|Mooncake|Mid-Autumn
+Which sticky rice parcels go with the Dragon Boat Festival?|Zongzi|Zong|Mochi|fo h|Zongzi|Dragon Boat
+Which numbing Sichuan spice isn't really a pepper?|Sichuan pepper|Sichuan peppercorn;Huajiao;Peppercorn;Hua jiao|Chilli|fo h|Sichuan pepper|(numb|tingl)
+Journey to the ...: which novel has the Monkey King?|West|Journey to the West;The West|East|cu m|Journey to the West|Monkey
+Which thinker's sayings are in the "Analects"?|Confucius|Kongzi;Kong Fuzi|Laozi;Sun Tzu|cu e|Analects|Confuci
+Who wrote "The Art of War"?|Sun Tzu|Sunzi;Sun Zi|Confucius|cu m|The Art of War|Sun
+Which martial arts star of "Rush Hour" is from Hong Kong?|Jackie Chan|Chan|Jet Li;Bruce Lee|cu e|Jackie Chan|Rush Hour
+Which 2000 Ang Lee film has "Crouching Tiger, Hidden ..."?|Dragon||Lion|cu e|Crouching Tiger, Hidden Dragon|(Ang Lee|2000)
+Which Nobel writer wrote "Red Sorghum"?|Mo Yan|Yan Mo|Lu Xun|cu h|Mo Yan|Red Sorghum
+Which sci-fi novel is Liu Cixin's: "The Three-Body ..."?|Problem||Solution|cu h|The Three-Body Problem (novel)|Liu Cixin
+Which pianist from Shenyang is a world star?|Lang Lang||Yo-Yo Ma|cu m|Lang Lang|(pianist|Shenyang)
+Which video app is called Douyin at home?|TikTok|Tik Tok|WeChat;YouTube|cu e|TikTok|Douyin
+Which bat and tiny ball sport do they rule?|Table tennis|Ping pong;Ping-pong;Pingpong|Tennis;Badminton|sp e|Table tennis|China
+Which 2.29 m tall basketball star played for Houston?|Yao Ming|Yao|Yi Jianlian|sp e|Yao Ming|Houston
+Which city hosted the Olympics in 2008 and 2022?|Beijing|Peking|Shanghai|sp e|Beijing|(2008|2022)
+What is the 2008 Olympic stadium's nickname?|Bird's Nest|Birds Nest;The Bird's Nest;Birdsnest|Water Cube|sp m|Beijing National Stadium|[Nn]est
+Which hurdler won gold in Athens?|Liu Xiang|Liu|Su Bingtian|sp h|Liu Xiang|(110|hurdle)
+Which tennis player won the French Open in 2011?|Li Na|Na Li|Zheng Qinwen|sp m|Li Na|2011
+Which panda was the 2022 Winter Olympics mascot?|Bing Dwen Dwen|Bing Dwen-Dwen;Bingdundun|Fuwa;Po|sp h|Bing Dwen Dwen|(mascot|2022)

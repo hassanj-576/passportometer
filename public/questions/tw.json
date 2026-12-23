@@ -1,0 +1,766 @@
+[
+  {
+    "id": "tw-001",
+    "text": "Which European traders built Fort Zeelandia?",
+    "answer": "Dutch",
+    "accept": [
+      "The Dutch",
+      "Netherlands",
+      "Dutch East India Company"
+    ],
+    "reject": [
+      "Portuguese",
+      "British"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fort_Zeelandia_(Taiwan)",
+    "checked": true
+  },
+  {
+    "id": "tw-002",
+    "text": "What did Portuguese sailors call the island?",
+    "answer": "Formosa",
+    "accept": [
+      "Ilha Formosa",
+      "Beautiful island"
+    ],
+    "reject": [
+      "Macau"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taiwan",
+    "checked": true
+  },
+  {
+    "id": "tw-003",
+    "text": "Which country ruled the island from 1895 to 1945?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China",
+      "Netherlands"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taiwan_under_Japanese_rule",
+    "checked": true
+  },
+  {
+    "id": "tw-004",
+    "text": "Which loyalist drove out the Dutch in 1662?",
+    "answer": "Koxinga",
+    "accept": [
+      "Zheng Chenggong"
+    ],
+    "reject": [
+      "Zheng He"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Koxinga",
+    "checked": true
+  },
+  {
+    "id": "tw-005",
+    "text": "Which woman was elected president in 2016?",
+    "answer": "Tsai Ing-wen",
+    "accept": [
+      "Tsai",
+      "Tsai Ing wen"
+    ],
+    "reject": [
+      "Lai Ching-te"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsai_Ing-wen",
+    "checked": true
+  },
+  {
+    "id": "tw-006",
+    "text": "Which leader moved here in 1949?",
+    "answer": "Chiang Kai-shek",
+    "accept": [
+      "Chiang",
+      "Chiang Kai shek"
+    ],
+    "reject": [
+      "Sun Yat-sen",
+      "Mao"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+    "checked": true
+  },
+  {
+    "id": "tw-007",
+    "text": "What is the capital?",
+    "answer": "Taipei",
+    "accept": [],
+    "reject": [
+      "Kaohsiung",
+      "Tainan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taipei",
+    "checked": true
+  },
+  {
+    "id": "tw-008",
+    "text": "Which bamboo-like tower was once the world's tallest?",
+    "answer": "Taipei 101",
+    "accept": [
+      "101",
+      "Taipei101"
+    ],
+    "reject": [
+      "Petronas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taipei_101",
+    "checked": true
+  },
+  {
+    "id": "tw-009",
+    "text": "Which southern port is a very large city?",
+    "answer": "Kaohsiung",
+    "accept": [],
+    "reject": [
+      "Taichung",
+      "Hualien"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaohsiung",
+    "checked": true
+  },
+  {
+    "id": "tw-010",
+    "text": "Which old southern city was the first capital?",
+    "answer": "Tainan",
+    "accept": [],
+    "reject": [
+      "Taichung"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tainan",
+    "checked": true
+  },
+  {
+    "id": "tw-011",
+    "text": "Which lake is the largest and has two shapes in its name?",
+    "answer": "Sun Moon Lake",
+    "accept": [
+      "Sun Moon",
+      "Sun and Moon"
+    ],
+    "reject": [
+      "West Lake"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sun_Moon_Lake",
+    "checked": true
+  },
+  {
+    "id": "tw-012",
+    "text": "Which marble gorge is near Hualien?",
+    "answer": "Taroko",
+    "accept": [
+      "Taroko Gorge",
+      "Toroko"
+    ],
+    "reject": [
+      "Alishan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taroko_National_Park",
+    "checked": true
+  },
+  {
+    "id": "tw-013",
+    "text": "Which highest peak is also called Yushan?",
+    "answer": "Jade Mountain",
+    "accept": [
+      "Yushan",
+      "Yu Shan",
+      "Jade",
+      "Mount Jade"
+    ],
+    "reject": [
+      "Alishan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yushan_(mountain)",
+    "checked": true
+  },
+  {
+    "id": "tw-014",
+    "text": "Which mountain railway goes up to a sea of clouds?",
+    "answer": "Alishan",
+    "accept": [
+      "Ali Shan",
+      "Alishan Forest Railway"
+    ],
+    "reject": [
+      "Jiufen"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alishan_Forest_Railway",
+    "checked": true
+  },
+  {
+    "id": "tw-015",
+    "text": "Which hillside gold town is full of red lanterns?",
+    "answer": "Jiufen",
+    "accept": [
+      "Chiufen"
+    ],
+    "reject": [
+      "Tamsui"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jiufen",
+    "checked": true
+  },
+  {
+    "id": "tw-016",
+    "text": "Which hot spring area is a metro ride from the city?",
+    "answer": "Beitou",
+    "accept": [
+      "Xinbeitou",
+      "Peitou"
+    ],
+    "reject": [
+      "Wulai"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Beitou_District",
+    "checked": true
+  },
+  {
+    "id": "tw-017",
+    "text": "Which southern tip is a beach national park?",
+    "answer": "Kenting",
+    "accept": [],
+    "reject": [
+      "Taroko"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kenting_National_Park",
+    "checked": true
+  },
+  {
+    "id": "tw-018",
+    "text": "Which mushroom-like rock park is on the north coast?",
+    "answer": "Yehliu",
+    "accept": [
+      "Yeliu",
+      "Yehliu Geopark"
+    ],
+    "reject": [
+      "Jiufen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yehliu",
+    "checked": true
+  },
+  {
+    "id": "tw-019",
+    "text": "Which milky drink with chewy balls was invented here?",
+    "answer": "Bubble tea",
+    "accept": [
+      "Boba",
+      "Pearl milk tea",
+      "Boba tea",
+      "Milk tea"
+    ],
+    "reject": [
+      "Matcha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bubble_tea",
+    "checked": true
+  },
+  {
+    "id": "tw-020",
+    "text": "Which soup is the national favourite with noodles?",
+    "answer": "Beef noodle",
+    "accept": [
+      "Beef noodle soup",
+      "Beef noodles",
+      "Niu rou mian"
+    ],
+    "reject": [
+      "Ramen",
+      "Pho"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beef_noodle_soup",
+    "checked": true
+  },
+  {
+    "id": "tw-021",
+    "text": "Which strong-smelling snack is fried?",
+    "answer": "Stinky tofu",
+    "accept": [
+      "Tofu",
+      "Chou doufu"
+    ],
+    "reject": [
+      "Durian",
+      "Mapo tofu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stinky_tofu",
+    "checked": true
+  },
+  {
+    "id": "tw-022",
+    "text": "Which evening places sell street food?",
+    "answer": "Night markets",
+    "accept": [
+      "Night market"
+    ],
+    "reject": [
+      "Malls"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Night_markets_in_Taiwan",
+    "checked": true
+  },
+  {
+    "id": "tw-023",
+    "text": "Which block-shaped fruit cake is a gift?",
+    "answer": "Pineapple cake",
+    "accept": [
+      "Pineapple cakes",
+      "Pineapple"
+    ],
+    "reject": [
+      "Mooncake"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pineapple_cake",
+    "checked": true
+  },
+  {
+    "id": "tw-024",
+    "text": "Which restaurant chain is famous for soup dumplings?",
+    "answer": "Din Tai Fung",
+    "accept": [],
+    "reject": [
+      "Gong Cha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Din_Tai_Fung",
+    "checked": true
+  },
+  {
+    "id": "tw-025",
+    "text": "Which small shellfish go in the island's omelette?",
+    "answer": "Oysters",
+    "accept": [
+      "Oyster"
+    ],
+    "reject": [
+      "Clams",
+      "Mussels"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oyster_omelette",
+    "checked": true
+  },
+  {
+    "id": "tw-026",
+    "text": "Which minced pork dish is on rice?",
+    "answer": "Lu rou fan",
+    "accept": [
+      "Lurou fan",
+      "Braised pork rice",
+      "Minced pork rice",
+      "Lu rou"
+    ],
+    "reject": [
+      "Bibimbap"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Minced_pork_rice",
+    "checked": true
+  },
+  {
+    "id": "tw-027",
+    "text": "Which mountain tea is half-green, half-black?",
+    "answer": "Oolong",
+    "accept": [
+      "High mountain oolong",
+      "Oolong tea"
+    ],
+    "reject": [
+      "Matcha",
+      "Sencha"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taiwanese_tea",
+    "checked": true
+  },
+  {
+    "id": "tw-028",
+    "text": "Which shaved ice comes with an orange fruit?",
+    "answer": "Mango",
+    "accept": [
+      "Mango shaved ice",
+      "Mango ice"
+    ],
+    "reject": [
+      "Orange",
+      "Peach"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Baobing",
+    "checked": true
+  },
+  {
+    "id": "tw-029",
+    "text": "What currency is used?",
+    "answer": "Dollar",
+    "accept": [
+      "New Taiwan dollar",
+      "NT dollar",
+      "TWD",
+      "NTD"
+    ],
+    "reject": [
+      "Yuan",
+      "Yen"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/New_Taiwan_dollar",
+    "checked": true
+  },
+  {
+    "id": "tw-030",
+    "text": "Which chip company is the giant of the island?",
+    "answer": "TSMC",
+    "accept": [
+      "Taiwan Semiconductor"
+    ],
+    "reject": [
+      "Intel",
+      "Samsung"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/TSMC",
+    "checked": true
+  },
+  {
+    "id": "tw-031",
+    "text": "What tune-playing vehicles make people run out?",
+    "answer": "Garbage trucks",
+    "accept": [
+      "Garbage truck",
+      "Bin lorry",
+      "Rubbish trucks",
+      "Trash truck",
+      "Bin lorries"
+    ],
+    "reject": [
+      "Ice cream vans"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waste_management_in_Taiwan",
+    "checked": true
+  },
+  {
+    "id": "tw-032",
+    "text": "Which 24-hour shops are on every corner?",
+    "answer": "7-Eleven",
+    "accept": [
+      "Convenience stores",
+      "Convenience store",
+      "FamilyMart",
+      "7 Eleven",
+      "Seven Eleven"
+    ],
+    "reject": [
+      "Bookshops"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Convenience_store",
+    "checked": true
+  },
+  {
+    "id": "tw-033",
+    "text": "Which computer brand is named after a winged horse?",
+    "answer": "Asus",
+    "accept": [],
+    "reject": [
+      "Acer",
+      "HTC"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asus",
+    "checked": true
+  },
+  {
+    "id": "tw-034",
+    "text": "Which bubble-eared black animal is the emblem of the mountains?",
+    "answer": "Black bear",
+    "accept": [
+      "Formosan black bear",
+      "Bear"
+    ],
+    "reject": [
+      "Panda",
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Formosan_black_bear",
+    "checked": true
+  },
+  {
+    "id": "tw-035",
+    "text": "Which festival sends paper lamps into the sky at Pingxi?",
+    "answer": "Lantern",
+    "accept": [
+      "Lantern Festival",
+      "Sky lanterns",
+      "Sky lantern",
+      "Lanterns"
+    ],
+    "reject": [
+      "Moon"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sky_lantern",
+    "checked": true
+  },
+  {
+    "id": "tw-036",
+    "text": "Which director made \"Life of Pi\" and \"Brokeback Mountain\"?",
+    "answer": "Ang Lee",
+    "accept": [
+      "Lee"
+    ],
+    "reject": [
+      "Edward Yang"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ang_Lee",
+    "checked": true
+  },
+  {
+    "id": "tw-037",
+    "text": "Which director made \"Yi Yi\"?",
+    "answer": "Edward Yang",
+    "accept": [
+      "Yang"
+    ],
+    "reject": [
+      "Ang Lee"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yi_Yi",
+    "checked": true
+  },
+  {
+    "id": "tw-038",
+    "text": "Which sweet-voiced singer sang \"The Moon Represents My Heart\"?",
+    "answer": "Teresa Teng",
+    "accept": [
+      "Teng"
+    ],
+    "reject": [
+      "Jolin Tsai",
+      "A-Mei"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teresa_Teng",
+    "checked": true
+  },
+  {
+    "id": "tw-039",
+    "text": "Which king of Mandopop sang \"Nunchucks\"?",
+    "answer": "Jay Chou",
+    "accept": [
+      "Chou"
+    ],
+    "reject": [
+      "JJ Lin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jay_Chou",
+    "checked": true
+  },
+  {
+    "id": "tw-040",
+    "text": "Which goddess of the sea has a nine-day walk?",
+    "answer": "Mazu",
+    "accept": [
+      "Matsu"
+    ],
+    "reject": [
+      "Guanyin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mazu",
+    "checked": true
+  },
+  {
+    "id": "tw-041",
+    "text": "Which glove dolls act out sword stories on TV?",
+    "answer": "Puppets",
+    "accept": [
+      "Puppet",
+      "Glove puppets",
+      "Budaixi",
+      "Pili",
+      "Hand puppets"
+    ],
+    "reject": [
+      "Robots"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Glove_puppetry",
+    "checked": true
+  },
+  {
+    "id": "tw-042",
+    "text": "Which bat and ball sport is the national one?",
+    "answer": "Baseball",
+    "accept": [],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baseball_in_Taiwan",
+    "checked": true
+  },
+  {
+    "id": "tw-043",
+    "text": "Which 2024 baseball world title did they win?",
+    "answer": "Premier12",
+    "accept": [
+      "Premier 12",
+      "WBSC Premier12"
+    ],
+    "reject": [
+      "World Series"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2024_WBSC_Premier12",
+    "checked": true
+  },
+  {
+    "id": "tw-044",
+    "text": "Which badminton player was number one for 214 weeks?",
+    "answer": "Tai Tzu-ying",
+    "accept": [
+      "Tai",
+      "Tai Tzu ying"
+    ],
+    "reject": [
+      "An Se-young"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tai_Tzu-ying",
+    "checked": true
+  },
+  {
+    "id": "tw-045",
+    "text": "Which NBA player with roots here started \"Linsanity\"?",
+    "answer": "Jeremy Lin",
+    "accept": [
+      "Lin"
+    ],
+    "reject": [
+      "Yao Ming"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jeremy_Lin",
+    "checked": true
+  },
+  {
+    "id": "tw-046",
+    "text": "Which weightlifter won gold in Tokyo?",
+    "answer": "Kuo Hsing-chun",
+    "accept": [
+      "Kuo"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kuo_Hsing-chun",
+    "checked": true
+  },
+  {
+    "id": "tw-047",
+    "text": "Which boxer won Olympic gold in Paris?",
+    "answer": "Lin Yu-ting",
+    "accept": [
+      "Lin"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lin_Yu-ting",
+    "checked": true
+  },
+  {
+    "id": "tw-048",
+    "text": "Which indigenous people of Orchid Island build painted boats?",
+    "answer": "Tao",
+    "accept": [
+      "Yami",
+      "Tao people"
+    ],
+    "reject": [
+      "Amis",
+      "Atayal"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tao_people",
+    "checked": true
+  }
+]

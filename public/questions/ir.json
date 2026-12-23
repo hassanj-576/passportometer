@@ -1,0 +1,854 @@
+[
+  {
+    "id": "ir-001",
+    "text": "Which king founded the Persian Empire?",
+    "answer": "Cyrus",
+    "accept": [
+      "Cyrus the Great",
+      "Cyrus II",
+      "Kourosh"
+    ],
+    "reject": [
+      "Xerxes",
+      "Darius"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "checked": true
+  },
+  {
+    "id": "ir-002",
+    "text": "Which ceremonial capital did Alexander burn?",
+    "answer": "Persepolis",
+    "accept": [
+      "Takht-e Jamshid"
+    ],
+    "reject": [
+      "Babylon",
+      "Susa"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Persepolis",
+    "checked": true
+  },
+  {
+    "id": "ir-003",
+    "text": "Which ancient ruler had a rock inscription cut at Behistun?",
+    "answer": "Darius",
+    "accept": [
+      "Darius the Great",
+      "Darius I"
+    ],
+    "reject": [
+      "Cyrus",
+      "Xerxes"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Behistun_inscription",
+    "checked": true
+  },
+  {
+    "id": "ir-004",
+    "text": "Which old faith with fire temples began here?",
+    "answer": "Zoroastrianism",
+    "accept": [
+      "Zoroastrian",
+      "Zoroaster"
+    ],
+    "reject": [
+      "Buddhism",
+      "Hinduism"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "checked": true
+  },
+  {
+    "id": "ir-005",
+    "text": "Which dynasty made Isfahan its shining capital?",
+    "answer": "Safavid",
+    "accept": [
+      "Safavids",
+      "The Safavids"
+    ],
+    "reject": [
+      "Qajar",
+      "Sasanian"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isfahan",
+    "checked": true
+  },
+  {
+    "id": "ir-006",
+    "text": "Which clay object of 539 BC holds a king's words?",
+    "answer": "Cyrus Cylinder",
+    "accept": [
+      "The Cyrus Cylinder",
+      "Cylinder"
+    ],
+    "reject": [
+      "Rosetta Stone"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_Cylinder",
+    "checked": true
+  },
+  {
+    "id": "ir-007",
+    "text": "Until 1935 what did the West call the country?",
+    "answer": "Persia",
+    "accept": [],
+    "reject": [
+      "Parthia",
+      "Mesopotamia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Name_of_Iran",
+    "checked": true
+  },
+  {
+    "id": "ir-008",
+    "text": "Which shah built Isfahan's great square?",
+    "answer": "Abbas",
+    "accept": [
+      "Shah Abbas",
+      "Abbas the Great",
+      "Abbas I"
+    ],
+    "reject": [
+      "Nader Shah"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Abbas_the_Great",
+    "checked": true
+  },
+  {
+    "id": "ir-009",
+    "text": "What is the capital?",
+    "answer": "Tehran",
+    "accept": [
+      "Teheran"
+    ],
+    "reject": [
+      "Isfahan",
+      "Shiraz"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tehran",
+    "checked": true
+  },
+  {
+    "id": "ir-010",
+    "text": "Which city is \"half the world\" in a saying?",
+    "answer": "Isfahan",
+    "accept": [
+      "Esfahan",
+      "Ispahan"
+    ],
+    "reject": [
+      "Tabriz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isfahan",
+    "checked": true
+  },
+  {
+    "id": "ir-011",
+    "text": "Which city of poets and roses is in the south?",
+    "answer": "Shiraz",
+    "accept": [],
+    "reject": [
+      "Mashhad"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shiraz",
+    "checked": true
+  },
+  {
+    "id": "ir-012",
+    "text": "Which highest mountain is a volcano near the capital?",
+    "answer": "Damavand",
+    "accept": [
+      "Mount Damavand"
+    ],
+    "reject": [
+      "Ararat"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "checked": true
+  },
+  {
+    "id": "ir-013",
+    "text": "Which sea is to the north?",
+    "answer": "Caspian",
+    "accept": [
+      "Caspian Sea"
+    ],
+    "reject": [
+      "Black Sea",
+      "Aral"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "checked": true
+  },
+  {
+    "id": "ir-014",
+    "text": "Which desert city has wind-catching towers?",
+    "answer": "Yazd",
+    "accept": [],
+    "reject": [
+      "Tabriz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yazd",
+    "checked": true
+  },
+  {
+    "id": "ir-015",
+    "text": "Which holy city in the north-east is the second largest?",
+    "answer": "Mashhad",
+    "accept": [
+      "Mashad"
+    ],
+    "reject": [
+      "Qom"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mashhad",
+    "checked": true
+  },
+  {
+    "id": "ir-016",
+    "text": "Which covered old market in the north-west is on UNESCO's list?",
+    "answer": "Tabriz",
+    "accept": [
+      "Tabriz Bazaar",
+      "Bazaar of Tabriz"
+    ],
+    "reject": [
+      "Shiraz"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz",
+    "checked": true
+  },
+  {
+    "id": "ir-017",
+    "text": "Which shrinking salt lake turns red?",
+    "answer": "Urmia",
+    "accept": [
+      "Lake Urmia",
+      "Orumiyeh"
+    ],
+    "reject": [
+      "Van"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Urmia",
+    "checked": true
+  },
+  {
+    "id": "ir-018",
+    "text": "Which island in the Gulf has rainbow soil?",
+    "answer": "Hormuz",
+    "accept": [
+      "Hormuz Island",
+      "Hormoz"
+    ],
+    "reject": [
+      "Kish"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hormuz_Island",
+    "checked": true
+  },
+  {
+    "id": "ir-019",
+    "text": "Which desert holds the record for hot ground?",
+    "answer": "Lut",
+    "accept": [
+      "Dasht-e Lut",
+      "Lut Desert",
+      "Dasht-e-Lut"
+    ],
+    "reject": [
+      "Kavir"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lut_Desert",
+    "checked": true
+  },
+  {
+    "id": "ir-020",
+    "text": "Which red spice does Iran grow the most of?",
+    "answer": "Saffron",
+    "accept": [],
+    "reject": [
+      "Paprika",
+      "Sumac"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saffron",
+    "checked": true
+  },
+  {
+    "id": "ir-021",
+    "text": "Which herb and bean stew is a national favourite?",
+    "answer": "Ghormeh sabzi",
+    "accept": [
+      "Ghorme sabzi",
+      "Qormeh sabzi",
+      "Ghormeh",
+      "Gormeh sabzi"
+    ],
+    "reject": [
+      "Fesenjan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ghormeh_sabzi",
+    "checked": true
+  },
+  {
+    "id": "ir-022",
+    "text": "Which walnut and pomegranate stew is for feasts?",
+    "answer": "Fesenjan",
+    "accept": [
+      "Fesenjoon",
+      "Fesenjān"
+    ],
+    "reject": [
+      "Gheymeh"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fesenj%C4%81n",
+    "checked": true
+  },
+  {
+    "id": "ir-023",
+    "text": "What is the crispy rice at the bottom of the pot?",
+    "answer": "Tahdig",
+    "accept": [
+      "Tah dig",
+      "Tahdiq"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Scorched_rice",
+    "checked": true
+  },
+  {
+    "id": "ir-024",
+    "text": "Which grilled meat with rice is the national plate?",
+    "answer": "Chelo kebab",
+    "accept": [
+      "Kebab",
+      "Chelow kabab",
+      "Kabab",
+      "Chelo kabab",
+      "Koobideh"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chelow_kabab",
+    "checked": true
+  },
+  {
+    "id": "ir-025",
+    "text": "Which green nut is a top export?",
+    "answer": "Pistachio",
+    "accept": [
+      "Pistachios"
+    ],
+    "reject": [
+      "Almond",
+      "Cashew"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pistachio",
+    "checked": true
+  },
+  {
+    "id": "ir-026",
+    "text": "Which frozen noodle dessert has rose water?",
+    "answer": "Faloodeh",
+    "accept": [
+      "Falooda",
+      "Faludeh",
+      "Paloodeh"
+    ],
+    "reject": [
+      "Bastani"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Faloodeh",
+    "checked": true
+  },
+  {
+    "id": "ir-027",
+    "text": "Which salty yoghurt drink goes with a grill?",
+    "answer": "Doogh",
+    "accept": [
+      "Dugh",
+      "Ayran"
+    ],
+    "reject": [
+      "Lassi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doogh",
+    "checked": true
+  },
+  {
+    "id": "ir-028",
+    "text": "Which lamb and chickpea stew is mashed at the table?",
+    "answer": "Abgoosht",
+    "accept": [
+      "Dizi",
+      "Ab goosht",
+      "Ābgoosht"
+    ],
+    "reject": [
+      "Goulash"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Abgoosht",
+    "checked": true
+  },
+  {
+    "id": "ir-029",
+    "text": "Which flatbread is baked on hot pebbles?",
+    "answer": "Sangak",
+    "accept": [
+      "Sangak bread"
+    ],
+    "reject": [
+      "Lavash",
+      "Barbari"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sangak",
+    "checked": true
+  },
+  {
+    "id": "ir-030",
+    "text": "Which caviar fish lives in the northern sea?",
+    "answer": "Sturgeon",
+    "accept": [
+      "Beluga",
+      "Beluga sturgeon"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Beluga_(sturgeon)",
+    "checked": true
+  },
+  {
+    "id": "ir-031",
+    "text": "What currency is used on paper?",
+    "answer": "Rial",
+    "accept": [
+      "Iranian rial"
+    ],
+    "reject": [
+      "Dinar",
+      "Lira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iranian_rial",
+    "checked": true
+  },
+  {
+    "id": "ir-032",
+    "text": "What do people usually count prices in: ten rials?",
+    "answer": "Toman",
+    "accept": [
+      "Tomans",
+      "Tuman"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iranian_rial",
+    "checked": true
+  },
+  {
+    "id": "ir-033",
+    "text": "What is the main language?",
+    "answer": "Persian",
+    "accept": [
+      "Farsi"
+    ],
+    "reject": [
+      "Arabic",
+      "Turkish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Persian_language",
+    "checked": true
+  },
+  {
+    "id": "ir-034",
+    "text": "Which spring new year has a table of seven S's?",
+    "answer": "Nowruz",
+    "accept": [
+      "Norooz",
+      "Noruz",
+      "Navruz"
+    ],
+    "reject": [
+      "Yalda"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "ir-035",
+    "text": "Which longest night is spent with watermelon and poems?",
+    "answer": "Yalda",
+    "accept": [
+      "Yalda Night",
+      "Shab-e Yalda",
+      "Shab e Yalda"
+    ],
+    "reject": [
+      "Nowruz"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yalda_Night",
+    "checked": true
+  },
+  {
+    "id": "ir-036",
+    "text": "Which polite back-and-forth is it when a shopkeeper says \"no charge\"?",
+    "answer": "Taarof",
+    "accept": [
+      "Tarof",
+      "Ta'arof"
+    ],
+    "reject": [
+      "Haggle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taarof",
+    "checked": true
+  },
+  {
+    "id": "ir-037",
+    "text": "Which rare spotted wild cat survives only here?",
+    "answer": "Cheetah",
+    "accept": [
+      "Asiatic cheetah",
+      "Asian cheetah",
+      "Persian cheetah"
+    ],
+    "reject": [
+      "Leopard",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asiatic_cheetah",
+    "checked": true
+  },
+  {
+    "id": "ir-038",
+    "text": "Which festival has people jump over fire?",
+    "answer": "Red Wednesday",
+    "accept": [
+      "Chaharshanbe Suri",
+      "Chaharshanbeh Suri",
+      "Chaharshanbe Soori",
+      "Wednesday"
+    ],
+    "reject": [
+      "Yalda"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chaharshanbe_Suri",
+    "checked": true
+  },
+  {
+    "id": "ir-039",
+    "text": "Which poet's book is opened to tell fortunes?",
+    "answer": "Hafez",
+    "accept": [
+      "Hafiz"
+    ],
+    "reject": [
+      "Ferdowsi",
+      "Khayyam"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hafez",
+    "checked": true
+  },
+  {
+    "id": "ir-040",
+    "text": "Which epic \"Book of Kings\" did Ferdowsi write?",
+    "answer": "Shahnameh",
+    "accept": [
+      "Shahnama",
+      "Shah Nameh"
+    ],
+    "reject": [
+      "Masnavi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shahnameh",
+    "checked": true
+  },
+  {
+    "id": "ir-041",
+    "text": "Which poet of the Rubaiyat was also an astronomer?",
+    "answer": "Omar Khayyam",
+    "accept": [
+      "Khayyam"
+    ],
+    "reject": [
+      "Saadi",
+      "Hafez"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+    "checked": true
+  },
+  {
+    "id": "ir-042",
+    "text": "Which handmade floor covering is famous worldwide?",
+    "answer": "Carpet",
+    "accept": [
+      "Persian carpet",
+      "Rug",
+      "Carpets",
+      "Persian rug",
+      "Rugs"
+    ],
+    "reject": [
+      "Tile"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Persian_carpet",
+    "checked": true
+  },
+  {
+    "id": "ir-043",
+    "text": "Which director won two Oscars, one for \"A Separation\"?",
+    "answer": "Asghar Farhadi",
+    "accept": [
+      "Farhadi"
+    ],
+    "reject": [
+      "Kiarostami",
+      "Panahi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asghar_Farhadi",
+    "checked": true
+  },
+  {
+    "id": "ir-044",
+    "text": "Which Marjane Satrapi comic book became a film?",
+    "answer": "Persepolis",
+    "accept": [],
+    "reject": [
+      "Maus"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Persepolis_(comics)",
+    "checked": true
+  },
+  {
+    "id": "ir-045",
+    "text": "Which director made \"Taste of Cherry\"?",
+    "answer": "Kiarostami",
+    "accept": [
+      "Abbas Kiarostami"
+    ],
+    "reject": [
+      "Farhadi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taste_of_Cherry",
+    "checked": true
+  },
+  {
+    "id": "ir-046",
+    "text": "Which woman won the Fields Medal in 2014?",
+    "answer": "Mirzakhani",
+    "accept": [
+      "Maryam Mirzakhani"
+    ],
+    "reject": [
+      "Shirin Ebadi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+    "checked": true
+  },
+  {
+    "id": "ir-047",
+    "text": "Which plucked long-necked lute is a classic?",
+    "answer": "Tar",
+    "accept": [
+      "Setar",
+      "Sitar"
+    ],
+    "reject": [
+      "Oud"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tar_(string_instrument)",
+    "checked": true
+  },
+  {
+    "id": "ir-048",
+    "text": "Which strength sport is a national passion?",
+    "answer": "Wrestling",
+    "accept": [
+      "Freestyle wrestling",
+      "Koshti"
+    ],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_Iran",
+    "checked": true
+  },
+  {
+    "id": "ir-049",
+    "text": "Which traditional gym has clubs and drums?",
+    "answer": "Zurkhaneh",
+    "accept": [
+      "Zoorkhaneh",
+      "House of strength",
+      "Zurkhane"
+    ],
+    "reject": [
+      "Dojo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pahlevani_and_zoorkhaneh_rituals",
+    "checked": true
+  },
+  {
+    "id": "ir-050",
+    "text": "Which striker scored 108 goals for the country?",
+    "answer": "Ali Daei",
+    "accept": [
+      "Daei"
+    ],
+    "reject": [
+      "Azmoun",
+      "Taremi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ali_Daei",
+    "checked": true
+  },
+  {
+    "id": "ir-051",
+    "text": "Which strongest-man weightlifter won gold in 2000 and 2004?",
+    "answer": "Rezazadeh",
+    "accept": [
+      "Hossein Rezazadeh"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hossein_Rezazadeh",
+    "checked": true
+  },
+  {
+    "id": "ir-052",
+    "text": "Which country did they beat 2-1 at the 1998 World Cup?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Germany"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ir-053",
+    "text": "Which horse game with mallets began in old Persia?",
+    "answer": "Polo",
+    "accept": [],
+    "reject": [
+      "Hockey",
+      "Buzkashi"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Polo",
+    "checked": true
+  }
+]

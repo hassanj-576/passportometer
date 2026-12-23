@@ -1,0 +1,741 @@
+[
+  {
+    "id": "sy-001",
+    "text": "Which desert queen fought Rome?",
+    "answer": "Zenobia",
+    "accept": [],
+    "reject": [
+      "Cleopatra",
+      "Dido"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zenobia",
+    "checked": true
+  },
+  {
+    "id": "sy-002",
+    "text": "Which ruined desert caravan city had a queen?",
+    "answer": "Palmyra",
+    "accept": [
+      "Tadmur",
+      "Tadmor"
+    ],
+    "reject": [
+      "Petra"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palmyra",
+    "checked": true
+  },
+  {
+    "id": "sy-003",
+    "text": "Which dynasty made Damascus the capital of its caliphate?",
+    "answer": "Umayyad",
+    "accept": [
+      "Umayyads",
+      "The Umayyads"
+    ],
+    "reject": [
+      "Abbasid"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+    "checked": true
+  },
+  {
+    "id": "sy-004",
+    "text": "Which European country ran Syria until 1946?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "sy-005",
+    "text": "Which great sultan is buried in Damascus?",
+    "answer": "Saladin",
+    "accept": [
+      "Salah ad-Din",
+      "Salahuddin"
+    ],
+    "reject": [
+      "Baybars"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mausoleum_of_Saladin",
+    "checked": true
+  },
+  {
+    "id": "sy-006",
+    "text": "Which ancient city gave one of the first alphabets?",
+    "answer": "Ugarit",
+    "accept": [
+      "Ras Shamra"
+    ],
+    "reject": [
+      "Ebla",
+      "Mari"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ugarit",
+    "checked": true
+  },
+  {
+    "id": "sy-007",
+    "text": "Which Bronze Age city left thousands of clay tablets near Idlib?",
+    "answer": "Ebla",
+    "accept": [],
+    "reject": [
+      "Mari",
+      "Ugarit"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ebla",
+    "checked": true
+  },
+  {
+    "id": "sy-008",
+    "text": "What is the capital?",
+    "answer": "Damascus",
+    "accept": [
+      "Dimashq"
+    ],
+    "reject": [
+      "Aleppo",
+      "Homs"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Damascus",
+    "checked": true
+  },
+  {
+    "id": "sy-009",
+    "text": "Which northern city has a huge citadel on a hill?",
+    "answer": "Aleppo",
+    "accept": [
+      "Halab"
+    ],
+    "reject": [
+      "Homs"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Citadel_of_Aleppo",
+    "checked": true
+  },
+  {
+    "id": "sy-010",
+    "text": "Which main port is on the Mediterranean?",
+    "answer": "Latakia",
+    "accept": [
+      "Lattakia"
+    ],
+    "reject": [
+      "Tartus"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Latakia",
+    "checked": true
+  },
+  {
+    "id": "sy-011",
+    "text": "Which city has giant old wooden water wheels?",
+    "answer": "Hama",
+    "accept": [],
+    "reject": [
+      "Homs"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hama",
+    "checked": true
+  },
+  {
+    "id": "sy-012",
+    "text": "Which great river crosses the east?",
+    "answer": "Euphrates",
+    "accept": [
+      "The Euphrates"
+    ],
+    "reject": [
+      "Tigris",
+      "Jordan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Euphrates",
+    "checked": true
+  },
+  {
+    "id": "sy-013",
+    "text": "Which crusader castle is one of the best preserved?",
+    "answer": "Krak",
+    "accept": [
+      "Krak des Chevaliers",
+      "Crac des Chevaliers",
+      "Qalaat al-Hosn"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers",
+    "checked": true
+  },
+  {
+    "id": "sy-014",
+    "text": "Which southern black-stone town has a Roman theatre?",
+    "answer": "Bosra",
+    "accept": [
+      "Busra"
+    ],
+    "reject": [
+      "Palmyra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bosra",
+    "checked": true
+  },
+  {
+    "id": "sy-015",
+    "text": "Which old mosque is the great one of Damascus?",
+    "answer": "Umayyad",
+    "accept": [
+      "Umayyad Mosque"
+    ],
+    "reject": [
+      "Blue Mosque"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Umayyad_Mosque",
+    "checked": true
+  },
+  {
+    "id": "sy-016",
+    "text": "Which covered market is the most famous in Damascus?",
+    "answer": "Al-Hamidiyah",
+    "accept": [
+      "Hamidiyah",
+      "Hamidiyeh",
+      "Al-Hamidiyah Souq",
+      "Hamidiya",
+      "Souq al-Hamidiyah"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al-Hamidiyah_Souq",
+    "checked": true
+  },
+  {
+    "id": "sy-017",
+    "text": "In which hill village is Aramaic still spoken?",
+    "answer": "Maaloula",
+    "accept": [
+      "Ma'loula",
+      "Malula"
+    ],
+    "reject": [
+      "Saidnaya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maaloula",
+    "checked": true
+  },
+  {
+    "id": "sy-018",
+    "text": "Which ancient language of Jesus is still spoken in a few villages?",
+    "answer": "Aramaic",
+    "accept": [
+      "Western Aramaic",
+      "Western Neo-Aramaic"
+    ],
+    "reject": [
+      "Hebrew",
+      "Latin"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Western_Neo-Aramaic",
+    "checked": true
+  },
+  {
+    "id": "sy-019",
+    "text": "Which meat and bulgur balls are Aleppo's pride?",
+    "answer": "Kibbeh",
+    "accept": [
+      "Kibbe",
+      "Kubbeh"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kibbeh",
+    "checked": true
+  },
+  {
+    "id": "sy-020",
+    "text": "Which chickpea dip starts every meal?",
+    "answer": "Hummus",
+    "accept": [
+      "Houmous",
+      "Humus"
+    ],
+    "reject": [
+      "Tahini"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Syrian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sy-021",
+    "text": "Which cherry dish is cooked with meat in Aleppo?",
+    "answer": "Kebab karaz",
+    "accept": [
+      "Cherry kebab",
+      "Kabab karaz",
+      "Kebab",
+      "Kabab"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Syrian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sy-022",
+    "text": "Which mild red chilli flakes are named after a city?",
+    "answer": "Aleppo",
+    "accept": [
+      "Aleppo pepper",
+      "Halaby"
+    ],
+    "reject": [
+      "Damascus"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aleppo_pepper",
+    "checked": true
+  },
+  {
+    "id": "sy-023",
+    "text": "Which flatbread salad has sumac and mint?",
+    "answer": "Fattoush",
+    "accept": [
+      "Fatoush",
+      "Fattoosh"
+    ],
+    "reject": [
+      "Tabbouleh"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fattoush",
+    "checked": true
+  },
+  {
+    "id": "sy-024",
+    "text": "Which pistachio-covered ice cream is pounded in Damascus?",
+    "answer": "Booza",
+    "accept": [
+      "Bakdash",
+      "Buza",
+      "Bouza"
+    ],
+    "reject": [
+      "Gelato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Booza",
+    "checked": true
+  },
+  {
+    "id": "sy-025",
+    "text": "Which nutty layered pastry is sold by the tray?",
+    "answer": "Baklava",
+    "accept": [
+      "Baklawa"
+    ],
+    "reject": [
+      "Croissant"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baklava",
+    "checked": true
+  },
+  {
+    "id": "sy-026",
+    "text": "Which hot South American drink do Syrians love?",
+    "answer": "Mate",
+    "accept": [
+      "Yerba mate",
+      "Maté"
+    ],
+    "reject": [
+      "Coffee",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "checked": true
+  },
+  {
+    "id": "sy-027",
+    "text": "Which aniseed drink turns cloudy with water?",
+    "answer": "Arak",
+    "accept": [],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arak_(drink)",
+    "checked": true
+  },
+  {
+    "id": "sy-028",
+    "text": "Which cold drink is sold by men with a brass jug in Ramadan?",
+    "answer": "Tamarind",
+    "accept": [
+      "Tamarind juice",
+      "Tamr hindi",
+      "Liquorice",
+      "Licorice",
+      "Sous"
+    ],
+    "reject": [
+      "Vimto"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tamarind",
+    "checked": true
+  },
+  {
+    "id": "sy-029",
+    "text": "Which patterned cloth is named after the capital?",
+    "answer": "Damask",
+    "accept": [],
+    "reject": [
+      "Denim",
+      "Silk"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Damask",
+    "checked": true
+  },
+  {
+    "id": "sy-030",
+    "text": "Which rose is named after the capital?",
+    "answer": "Damask",
+    "accept": [
+      "Damask rose",
+      "Damascus rose"
+    ],
+    "reject": [
+      "Tudor"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rosa_%C3%97_damascena",
+    "checked": true
+  },
+  {
+    "id": "sy-031",
+    "text": "Which famous strong steel took the city's name?",
+    "answer": "Damascus",
+    "accept": [
+      "Damascus steel"
+    ],
+    "reject": [
+      "Sheffield"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Damascus_steel",
+    "checked": true
+  },
+  {
+    "id": "sy-032",
+    "text": "What soap of olive and laurel oil is a northern craft?",
+    "answer": "Aleppo",
+    "accept": [
+      "Aleppo soap",
+      "Ghar",
+      "Laurel soap"
+    ],
+    "reject": [
+      "Nabulsi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aleppo_soap",
+    "checked": true
+  },
+  {
+    "id": "sy-033",
+    "text": "What currency is used?",
+    "answer": "Pound",
+    "accept": [
+      "Syrian pound",
+      "Lira",
+      "Syrian lira"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Syrian_pound",
+    "checked": true
+  },
+  {
+    "id": "sy-034",
+    "text": "Which top stripe colour does the flag flown since 2024 have?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Syria",
+    "checked": true
+  },
+  {
+    "id": "sy-035",
+    "text": "How many stars are on the flag flown since 2024?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "2",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Syria",
+    "checked": true
+  },
+  {
+    "id": "sy-036",
+    "text": "What colour are the stars on the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Syria",
+    "checked": true
+  },
+  {
+    "id": "sy-037",
+    "text": "Which pet rodent was first caught near Aleppo?",
+    "answer": "Hamster",
+    "accept": [
+      "Golden hamster",
+      "Hamsters",
+      "Syrian hamster"
+    ],
+    "reject": [
+      "Rabbit",
+      "Guinea pig"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Golden_hamster",
+    "checked": true
+  },
+  {
+    "id": "sy-038",
+    "text": "Which white flower scents the lanes of Damascus?",
+    "answer": "Jasmine",
+    "accept": [
+      "Jasmin"
+    ],
+    "reject": [
+      "Rose",
+      "Tulip"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jasmine",
+    "checked": true
+  },
+  {
+    "id": "sy-039",
+    "text": "Which poet of love was born in Damascus in 1923?",
+    "answer": "Nizar Qabbani",
+    "accept": [
+      "Qabbani",
+      "Nizar Kabbani",
+      "Kabbani"
+    ],
+    "reject": [
+      "Adonis"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nizar_Qabbani",
+    "checked": true
+  },
+  {
+    "id": "sy-040",
+    "text": "Which poet born Ali Ahmad Said uses a Greek god's name?",
+    "answer": "Adonis",
+    "accept": [
+      "Adunis"
+    ],
+    "reject": [
+      "Apollo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Adonis_(poet)",
+    "checked": true
+  },
+  {
+    "id": "sy-041",
+    "text": "Which TV sword drama is set in an old Damascus lane?",
+    "answer": "Bab Al-Hara",
+    "accept": [
+      "Bab al Hara",
+      "Bab al-Hara",
+      "Bab El Hara"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bab_Al-Hara",
+    "checked": true
+  },
+  {
+    "id": "sy-042",
+    "text": "Which singer of long tarab songs was from Aleppo?",
+    "answer": "Sabah Fakhri",
+    "accept": [
+      "Fakhri"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sabah_Fakhri",
+    "checked": true
+  },
+  {
+    "id": "sy-043",
+    "text": "Which clarinet player lives between jazz and Damascus?",
+    "answer": "Kinan Azmeh",
+    "accept": [
+      "Azmeh"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kinan_Azmeh",
+    "checked": true
+  },
+  {
+    "id": "sy-044",
+    "text": "Which seven-event champion won Olympic gold in 1996?",
+    "answer": "Ghada Shouaa",
+    "accept": [
+      "Shouaa"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghada_Shouaa",
+    "checked": true
+  },
+  {
+    "id": "sy-045",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Syria",
+    "checked": true
+  },
+  {
+    "id": "sy-046",
+    "text": "Which striker Omar played for Al Hilal and Al Ahli?",
+    "answer": "Al Somah",
+    "accept": [
+      "Omar Al Somah",
+      "Al-Somah",
+      "Somah",
+      "Omar Khribin",
+      "Khribin"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Omar_Al_Somah",
+    "checked": true
+  },
+  {
+    "id": "sy-047",
+    "text": "Which swimmer pulled a boat to safety, then swam at the Olympics?",
+    "answer": "Yusra Mardini",
+    "accept": [
+      "Mardini",
+      "Yusra"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yusra_Mardini",
+    "checked": true
+  },
+  {
+    "id": "sy-048",
+    "text": "Which film tells the Mardini sisters' story: \"The ...\"?",
+    "answer": "Swimmers",
+    "accept": [],
+    "reject": [
+      "Sisters"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Swimmers_(2022_film)",
+    "checked": true
+  }
+]
