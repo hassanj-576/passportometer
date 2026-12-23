@@ -1,0 +1,48 @@
+What is the capital?|Pyongyang||Seoul;Hamhung|pl e|Pyongyang|capital
+Who was the first leader?|Kim Il Sung|Kim Il-sung|Kim Jong Il;Kim Jong Un|hi e|Kim Il Sung|(founder|first)
+Who led from 1994 to 2011?|Kim Jong Il|Kim Jong-il|Kim Il Sung;Kim Jong Un|hi m|Kim Jong Il|(1994|2011)
+In which year was the state founded?|1948||1945;1953|hi m|North Korea|1948
+Which country ruled all Korea from 1910 to 1945?|Japan||China;Russia|hi e|Korea under Japanese rule|1910
+In which year did the Korean War start?|1950||1948;1953|hi m|Korean War|1950
+Which ancient kingdom's painted tombs are near the capital?|Goguryeo|Koguryo;Goguryo|Silla;Baekje|hi h|Complex of Koguryo Tombs|(Koguryo|Goguryeo)
+Which medieval kingdom gave Korea its name?|Goryeo|Koryo|Joseon;Silla|hi h|Goryeo|(name|Korea)
+Which southern city was the capital of old Goryeo?|Kaesong|Gaeseong|Wonsan|pl m|Kaesong|(capital|Goryeo)
+Which holy volcano has a crater lake?|Paektu|Mount Paektu;Baekdu;Paektusan;Mount Baekdu|Kumgang|pl e|Paektu Mountain|(volcan|lake)
+What is Mount Paektu's crater lake called?|Heaven Lake|Chonji;Cheonji;Heaven|Baikal|pl m|Heaven Lake|(crater|Paektu)
+Which mountains' name means "Diamond"?|Kumgang|Mount Kumgang;Geumgang;Kumgangsan|Myohyang|pl m|Mount Kumgang|[Dd]iamond
+Which river runs through the capital?|Taedong|Taedong River;Daedong|Yalu;Han|pl m|Taedong River|Pyongyang
+Which river is the border with China?|Yalu|Yalu River;Amnok;Amrok;Tumen|Taedong|pl m|Yalu River|China
+Which giant pyramid hotel was never opened?|Ryugyong|Ryugyong Hotel||pl m|Ryugyong Hotel|(pyramid|unfinished|hotel)
+Which tall tower with a flame stands by the river?|Juche Tower|Juche;Tower of the Juche Idea||pl h|Juche Tower|(flame|torch|tower)
+Which arch is bigger than the one in Paris?|Triumph|Arch of Triumph;Triumphal Arch|Reunification|pl m|Arch of Triumph (Pyongyang)|(Arc de Triomphe|taller|Paris)
+Which very deep underground trains are in the capital?|Metro|Pyongyang Metro;Subway;The metro|Trams|pl e|Pyongyang Metro|deep
+Which main holiday beach city is on the east coast?|Wonsan||Nampo;Sinuiju|pl h|Wonsan|(beach|port|resort)
+Which strip divides the two Koreas?|DMZ|Demilitarized Zone;Demilitarised Zone;Korean Demilitarized Zone|Berlin Wall|pl e|Korean Demilitarized Zone|(strip|border)
+Which cold buckwheat noodles are the capital's pride?|Naengmyeon|Raengmyon;Naengmyun;Cold noodles;Pyongyang naengmyeon;Raengmyeon|Ramen;Udon|fo e|Naengmyeon|Pyongyang
+Which spicy fermented cabbage is made for winter?|Kimchi|Gimchi|Sauerkraut|fo e|Kimchi|(ferment|cabbage)
+Which stuffed blood sausage is a classic?|Sundae|Soondae;Sundae sausage|Chorizo|fo m|Sundae (sausage)|(sausage|blood)
+Which clear strong spirit is made of rice or corn?|Soju||Sake;Vodka|fo e|Soju|Korea
+Which rice and vegetable bowl from Haeju or Jeonju is mixed?|Bibimbap||Kimbap;Sushi|fo m|Bibimbap|(mix|Korea)
+Which root is a famous health product of Kaesong?|Ginseng|Insam|Ginger;Turmeric|fo m|Kaesong|(ginseng|insam)
+Which street sausage-like snack is rice in fried soy skin?|Injogogi|Injo gogi;Injogogi-bap;Injogogibap|Tteokbokki|fo h|North Korean cuisine|(soy|[Ii]njo)
+Which bean-flour pancake is fried in the north?|Bindaetteok|Nokdujeon;Bindaeduk|Okonomiyaki|fo h|Bindaetteok|(mung|bean)
+What currency is used?|Won|North Korean won|Yen;Yuan|ev e|North Korean won|currency
+What is on the flag's white circle?|Star|A star;Red star|Crescent;Sun|ev e|Flag of North Korea|star
+What is the main colour of the flag?|Red||Green;Yellow|ev e|Flag of North Korea|red
+What is the Korean alphabet called here?|Chosongul|Chosŏn'gŭl;Choson'gul;Chosŏn'gŭl|Hanja;Kanji|ev m|Hangul|Chos[oŏ]n
+What do people call the country itself in Korean?|Choson|Chosŏn;Joseon;Chosun|Hanguk|ev h|Names of Korea|Cho[sŏo]
+What does the calendar count from: 1912, the birth of ...?|Kim Il Sung|Kim Il-sung|Kim Jong Il|ev m|Juche calendar|(1912|birth)
+Which tall flower is named after the first leader?|Kimilsungia||Kimjongilia;Orchid|ev h|Kimilsungia|(orchid|flower)
+Which winged horse of legend gives its name to monuments?|Chollima|Cheollima|Pegasus|cu m|Chollima|(horse|winged)
+Which song of love and hills is on UNESCO's list?|Arirang||Aegukka|cu e|Arirang|UNESCO
+Which giant stadium show has thousands in step?|Mass Games|Arirang Festival;Arirang;Arirang Mass Games|Olympics|cu e|Arirang Festival|([Gg]ymnast|games)
+Which wide high-waisted dress is worn on holidays?|Hanbok|Choson-ot;Chosonot;Joseonot|Kimono|cu m|Hanbok|(North Korea|Chos)
+Which long zither is played on the lap?|Gayageum|Kayagum;Gayageum zither|Koto;Sitar|cu h|Gayageum|(zither|string)
+Which 1985 monster film was made here?|Pulgasari||Godzilla|cu h|Pulgasari|1985
+Which all-woman pop band started in 2012?|Moranbong|Moranbong Band|Red Velvet|cu h|Moranbong Band|2012
+Which big stadium is said to be the world's largest?|May Day|Rungrado;Rungrado May Day Stadium;Rungrado 1st of May Stadium;1st of May|Kim Il Sung|sp m|Rungrado 1st of May Stadium|(largest|capacity)
+Which country did they shock at the 1966 World Cup?|Italy||Brazil;England|sp e|1966 FIFA World Cup|(North Korea|Italy)
+Which Portuguese star scored four against them in 1966?|Eusébio|Eusebio|Pelé|sp m|1966 FIFA World Cup|Eus[eé]bio
+Which strength sport brings the most Olympic medals?|Weightlifting|Weight lifting|Boxing;Judo|sp m|North Korea at the Olympics|[Ww]eightlifting
+Which gymnast won vault gold in 2016?|Ri Se-gwang|Ri Se Gwang;Ri||sp h|Ri Se-gwang|(vault|gold)
+What throws and kicks martial art was split into ITF and WT?|Taekwondo||Karate;Judo|sp e|Taekwondo|(ITF|International Taekwon-Do)

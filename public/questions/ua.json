@@ -1,0 +1,866 @@
+[
+  {
+    "id": "ua-001",
+    "text": "Which medieval state had its capital in Kyiv?",
+    "answer": "Kyivan Rus",
+    "accept": [
+      "Kievan Rus",
+      "Kyivan Rus'",
+      "Kievan Rus'",
+      "Rus"
+    ],
+    "reject": [
+      "Muscovy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kievan_Rus'",
+    "checked": true
+  },
+  {
+    "id": "ua-002",
+    "text": "In which year did Ukraine become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1989"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ukraine",
+    "checked": true
+  },
+  {
+    "id": "ua-003",
+    "text": "Which free horsemen lived beyond the rapids?",
+    "answer": "Cossacks",
+    "accept": [
+      "Cossack",
+      "The Cossacks",
+      "Zaporozhian Cossacks"
+    ],
+    "reject": [
+      "Tatars",
+      "Huns"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zaporozhian_Cossacks",
+    "checked": true
+  },
+  {
+    "id": "ua-004",
+    "text": "Which hetman led the uprising of 1648?",
+    "answer": "Khmelnytsky",
+    "accept": [
+      "Bohdan Khmelnytsky",
+      "Khmelnitsky",
+      "Bogdan Khmelnitsky"
+    ],
+    "reject": [
+      "Mazepa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bohdan_Khmelnytsky",
+    "checked": true
+  },
+  {
+    "id": "ua-005",
+    "text": "Which prince baptised his people in 988?",
+    "answer": "Volodymyr",
+    "accept": [
+      "Vladimir",
+      "Volodymyr the Great",
+      "Vladimir the Great"
+    ],
+    "reject": [
+      "Yaroslav"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+    "checked": true
+  },
+  {
+    "id": "ua-006",
+    "text": "Which 2004 protest was named after a colour?",
+    "answer": "Orange",
+    "accept": [
+      "Orange Revolution",
+      "The Orange Revolution"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orange_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ua-007",
+    "text": "Which Kyiv princess became queen of France?",
+    "answer": "Anna",
+    "accept": [
+      "Anne",
+      "Anna of Kyiv",
+      "Anne of Kiev",
+      "Anna Yaroslavna"
+    ],
+    "reject": [
+      "Olga"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anne_of_Kiev",
+    "checked": true
+  },
+  {
+    "id": "ua-008",
+    "text": "What is the capital?",
+    "answer": "Kyiv",
+    "accept": [
+      "Kiev"
+    ],
+    "reject": [
+      "Lviv",
+      "Odesa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyiv",
+    "checked": true
+  },
+  {
+    "id": "ua-009",
+    "text": "Which western city is known for coffee and chocolate?",
+    "answer": "Lviv",
+    "accept": [
+      "Lvov",
+      "Lwow"
+    ],
+    "reject": [
+      "Odesa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lviv",
+    "checked": true
+  },
+  {
+    "id": "ua-010",
+    "text": "Which port city has famous steps to the sea?",
+    "answer": "Odesa",
+    "accept": [
+      "Odessa"
+    ],
+    "reject": [
+      "Lviv"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Potemkin_Stairs",
+    "checked": true
+  },
+  {
+    "id": "ua-011",
+    "text": "Which great river flows through the capital?",
+    "answer": "Dnipro",
+    "accept": [
+      "Dnieper",
+      "Dnepr"
+    ],
+    "reject": [
+      "Danube",
+      "Dniester"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dnieper",
+    "checked": true
+  },
+  {
+    "id": "ua-012",
+    "text": "Which mountains are in the west?",
+    "answer": "Carpathians",
+    "accept": [
+      "Carpathian",
+      "Carpathian Mountains",
+      "The Carpathians"
+    ],
+    "reject": [
+      "Alps",
+      "Urals"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ua-013",
+    "text": "Which highest mountain is 2,061 m tall?",
+    "answer": "Hoverla",
+    "accept": [
+      "Mount Hoverla"
+    ],
+    "reject": [
+      "Elbrus"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hoverla",
+    "checked": true
+  },
+  {
+    "id": "ua-014",
+    "text": "Which green-domed cave monastery is in the capital?",
+    "answer": "Pechersk Lavra",
+    "accept": [
+      "Lavra",
+      "Kyiv Pechersk Lavra",
+      "Pecherska Lavra",
+      "Kiev Pechersk Lavra"
+    ],
+    "reject": [
+      "St Sophia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra",
+    "checked": true
+  },
+  {
+    "id": "ua-015",
+    "text": "Which cathedral of 1037 has famous mosaics?",
+    "answer": "St Sophia",
+    "accept": [
+      "Saint Sophia",
+      "Saint Sophia Cathedral",
+      "St Sophia's",
+      "Sophia",
+      "Saint Sofia"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Kyiv",
+    "checked": true
+  },
+  {
+    "id": "ua-016",
+    "text": "Which leafy railway arch is a place for couples?",
+    "answer": "Tunnel of Love",
+    "accept": [
+      "Love tunnel",
+      "The Tunnel of Love"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Klevan",
+    "checked": true
+  },
+  {
+    "id": "ua-017",
+    "text": "Which main square of the capital has the \"independence\" name?",
+    "answer": "Maidan",
+    "accept": [
+      "Maidan Nezalezhnosti",
+      "Independence Square"
+    ],
+    "reject": [
+      "Red Square"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maidan_Nezalezhnosti",
+    "checked": true
+  },
+  {
+    "id": "ua-018",
+    "text": "Which metro station is among the world's deepest?",
+    "answer": "Arsenalna",
+    "accept": [
+      "Arsenal",
+      "Arsenal'na"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arsenalna_(Kyiv_Metro)",
+    "checked": true
+  },
+  {
+    "id": "ua-019",
+    "text": "Which western castle town stands in a river loop?",
+    "answer": "Kamianets",
+    "accept": [
+      "Kamianets-Podilskyi",
+      "Kamyanets-Podilsky",
+      "Kamianets Podilskyi",
+      "Kamenets"
+    ],
+    "reject": [
+      "Uzhhorod"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kamianets-Podilskyi",
+    "checked": true
+  },
+  {
+    "id": "ua-020",
+    "text": "Which beetroot soup is on UNESCO's list?",
+    "answer": "Borscht",
+    "accept": [
+      "Borshch",
+      "Borsch"
+    ],
+    "reject": [
+      "Shchi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Borscht",
+    "checked": true
+  },
+  {
+    "id": "ua-021",
+    "text": "Which stuffed dumplings have potato or cherries?",
+    "answer": "Varenyky",
+    "accept": [
+      "Vareniki",
+      "Varenyk",
+      "Pierogi",
+      "Pyrohy"
+    ],
+    "reject": [
+      "Pelmeni"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Varenyky",
+    "checked": true
+  },
+  {
+    "id": "ua-022",
+    "text": "Which cured pork fat is eaten on black bread?",
+    "answer": "Salo",
+    "accept": [],
+    "reject": [
+      "Bacon",
+      "Lard"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salo_(food)",
+    "checked": true
+  },
+  {
+    "id": "ua-023",
+    "text": "Which breaded chicken roll has butter inside?",
+    "answer": "Chicken Kyiv",
+    "accept": [
+      "Chicken Kiev",
+      "Kyiv",
+      "Kiev",
+      "Kyiv cutlet"
+    ],
+    "reject": [
+      "Schnitzel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chicken_Kiev",
+    "checked": true
+  },
+  {
+    "id": "ua-024",
+    "text": "Which stuffed cabbage rolls are cooked slowly?",
+    "answer": "Holubtsi",
+    "accept": [
+      "Golubtsy",
+      "Holubtsy",
+      "Sarma",
+      "Cabbage rolls"
+    ],
+    "reject": [
+      "Dolma"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cabbage_roll",
+    "checked": true
+  },
+  {
+    "id": "ua-025",
+    "text": "Which garlic buns go with the beetroot soup?",
+    "answer": "Pampushky",
+    "accept": [
+      "Pampushka",
+      "Pampushki"
+    ],
+    "reject": [
+      "Bagels"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pampushka",
+    "checked": true
+  },
+  {
+    "id": "ua-026",
+    "text": "Which wheat and poppy seed dish is for Christmas Eve?",
+    "answer": "Kutia",
+    "accept": [
+      "Kutya",
+      "Kutja"
+    ],
+    "reject": [
+      "Kasha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kutia",
+    "checked": true
+  },
+  {
+    "id": "ua-027",
+    "text": "Which nutty meringue cake has the capital's name?",
+    "answer": "Kyiv",
+    "accept": [
+      "Kyiv cake",
+      "Kiev cake",
+      "Kiev"
+    ],
+    "reject": [
+      "Prague"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyiv_cake",
+    "checked": true
+  },
+  {
+    "id": "ua-028",
+    "text": "Which strong drink is made with honey and pepper?",
+    "answer": "Horilka",
+    "accept": [
+      "Gorilka"
+    ],
+    "reject": [
+      "Mead",
+      "Rum"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Horilka",
+    "checked": true
+  },
+  {
+    "id": "ua-029",
+    "text": "Which Hutsul maize porridge has cheese and mushrooms?",
+    "answer": "Banosh",
+    "accept": [
+      "Banush"
+    ],
+    "reject": [
+      "Polenta",
+      "Mamaliga"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Banosh",
+    "checked": true
+  },
+  {
+    "id": "ua-030",
+    "text": "Which dried fruit drink is served at Christmas?",
+    "answer": "Uzvar",
+    "accept": [
+      "Vzvar",
+      "Uzvarets"
+    ],
+    "reject": [
+      "Kompot",
+      "Kvass"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kompot",
+    "checked": true
+  },
+  {
+    "id": "ua-031",
+    "text": "What currency is used?",
+    "answer": "Hryvnia",
+    "accept": [
+      "Hryvna",
+      "Grivna"
+    ],
+    "reject": [
+      "Ruble",
+      "Zloty"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_hryvnia",
+    "checked": true
+  },
+  {
+    "id": "ua-032",
+    "text": "What are the flag's two colours: blue and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "White",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ukraine",
+    "checked": true
+  },
+  {
+    "id": "ua-033",
+    "text": "Which tall yellow flower fills the fields?",
+    "answer": "Sunflower",
+    "accept": [
+      "Sunflowers"
+    ],
+    "reject": [
+      "Tulip",
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Common_sunflower",
+    "checked": true
+  },
+  {
+    "id": "ua-034",
+    "text": "What is the three-pointed sign on the coat of arms?",
+    "answer": "Trident",
+    "accept": [
+      "Tryzub"
+    ],
+    "reject": [
+      "Eagle",
+      "Cross"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ukraine",
+    "checked": true
+  },
+  {
+    "id": "ua-035",
+    "text": "Which very dark rich soil covers the fields?",
+    "answer": "Black earth",
+    "accept": [
+      "Chernozem",
+      "Black soil",
+      "Chornozem"
+    ],
+    "reject": [
+      "Clay"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chernozem",
+    "checked": true
+  },
+  {
+    "id": "ua-036",
+    "text": "Which giant cargo plane was the biggest ever?",
+    "answer": "Mriya",
+    "accept": [
+      "An-225",
+      "Antonov An-225",
+      "Antonov 225",
+      "An-225 Mriya"
+    ],
+    "reject": [
+      "Ruslan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
+    "checked": true
+  },
+  {
+    "id": "ua-037",
+    "text": "What do citizens say to answer \"Slava Ukraini\": \"... slava\"?",
+    "answer": "Heroiam",
+    "accept": [
+      "Geroyam",
+      "Heroyam",
+      "Heroiam slava"
+    ],
+    "reject": [
+      "Budmo"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Slava_Ukraini",
+    "checked": true
+  },
+  {
+    "id": "ua-038",
+    "text": "What embroidered shirt is worn on a May holiday?",
+    "answer": "Vyshyvanka",
+    "accept": [
+      "Vishivanka",
+      "Vyshyvanky"
+    ],
+    "reject": [
+      "Sarafan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vyshyvanka",
+    "checked": true
+  },
+  {
+    "id": "ua-039",
+    "text": "Which wax-decorated eggs are for Easter?",
+    "answer": "Pysanka",
+    "accept": [
+      "Pysanky",
+      "Pisanki",
+      "Pysanki"
+    ],
+    "reject": [
+      "Fabergé"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Egg_decorating_in_Slavic_culture",
+    "checked": true
+  },
+  {
+    "id": "ua-040",
+    "text": "Which many-stringed instrument did blind bards play?",
+    "answer": "Bandura",
+    "accept": [
+      "Kobza"
+    ],
+    "reject": [
+      "Balalaika",
+      "Lute"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bandura",
+    "checked": true
+  },
+  {
+    "id": "ua-041",
+    "text": "Which poet wrote \"Kobzar\"?",
+    "answer": "Shevchenko",
+    "accept": [
+      "Taras Shevchenko"
+    ],
+    "reject": [
+      "Franko",
+      "Pushkin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taras_Shevchenko",
+    "checked": true
+  },
+  {
+    "id": "ua-042",
+    "text": "Which Christmas tune is known in English as \"Carol of the Bells\"?",
+    "answer": "Shchedryk",
+    "accept": [
+      "Schedryk",
+      "Shchedrik"
+    ],
+    "reject": [
+      "Jingle Bells"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shchedryk_(song)",
+    "checked": true
+  },
+  {
+    "id": "ua-043",
+    "text": "Which acrobatic Cossack dance has high jumps?",
+    "answer": "Hopak",
+    "accept": [
+      "Gopak"
+    ],
+    "reject": [
+      "Hora",
+      "Polka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hopak",
+    "checked": true
+  },
+  {
+    "id": "ua-044",
+    "text": "Which rap-folk band won Eurovision 2022?",
+    "answer": "Kalush",
+    "accept": [
+      "Kalush Orchestra"
+    ],
+    "reject": [
+      "Go_A",
+      "DakhaBrakha"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalush_Orchestra",
+    "checked": true
+  },
+  {
+    "id": "ua-045",
+    "text": "Which singer won Eurovision 2004 with \"Wild Dances\"?",
+    "answer": "Ruslana",
+    "accept": [],
+    "reject": [
+      "Jamala"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ruslana",
+    "checked": true
+  },
+  {
+    "id": "ua-046",
+    "text": "Which video game series is set near Chornobyl?",
+    "answer": "Stalker",
+    "accept": [
+      "S.T.A.L.K.E.R.",
+      "S.T.A.L.K.E.R"
+    ],
+    "reject": [
+      "Metro",
+      "Fallout"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/S.T.A.L.K.E.R.",
+    "checked": true
+  },
+  {
+    "id": "ua-047",
+    "text": "Which striker won the 2004 Ballon d'Or?",
+    "answer": "Shevchenko",
+    "accept": [
+      "Andriy Shevchenko",
+      "Sheva"
+    ],
+    "reject": [
+      "Rebrov",
+      "Dovbyk"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+    "checked": true
+  },
+  {
+    "id": "ua-048",
+    "text": "Which boxer beat Tyson Fury to unify the belts?",
+    "answer": "Usyk",
+    "accept": [
+      "Oleksandr Usyk"
+    ],
+    "reject": [
+      "Lomachenko",
+      "Klitschko"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
+    "checked": true
+  },
+  {
+    "id": "ua-049",
+    "text": "Which boxing brothers were champions together?",
+    "answer": "Klitschko",
+    "accept": [
+      "Klitschkos",
+      "Klitschko brothers",
+      "Vitali and Wladimir Klitschko"
+    ],
+    "reject": [
+      "Usyk"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Klitschko_brothers",
+    "checked": true
+  },
+  {
+    "id": "ua-050",
+    "text": "Which pole vaulter set 35 world records?",
+    "answer": "Bubka",
+    "accept": [
+      "Sergey Bubka",
+      "Serhiy Bubka",
+      "Sergei Bubka"
+    ],
+    "reject": [
+      "Duplantis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sergey_Bubka",
+    "checked": true
+  },
+  {
+    "id": "ua-051",
+    "text": "Which high jumper broke the 1987 world record in 2024?",
+    "answer": "Mahuchikh",
+    "accept": [
+      "Yaroslava Mahuchikh"
+    ],
+    "reject": [
+      "Levchenko"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yaroslava_Mahuchikh",
+    "checked": true
+  },
+  {
+    "id": "ua-052",
+    "text": "Which fencer has won the most Olympic medals for Ukraine?",
+    "answer": "Olga Kharlan",
+    "accept": [
+      "Kharlan",
+      "Olha Kharlan"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olga_Kharlan",
+    "checked": true
+  },
+  {
+    "id": "ua-053",
+    "text": "With whom did Ukraine co-host Euro 2012?",
+    "answer": "Poland",
+    "accept": [],
+    "reject": [
+      "Russia",
+      "Hungary"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2012",
+    "checked": true
+  }
+]

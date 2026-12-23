@@ -1,0 +1,43 @@
+Which country ruled Djibouti until 1977?|France||Britain;Italy|hi e|Djibouti|(French|France)
+In which year did Djibouti become independent?|1977||1960;1974|hi e|Djibouti|1977
+What was it called before 1967: French ...?|Somaliland||Sudan;Guinea|hi m|French Somaliland|1967
+Who was the first president?|Hassan Gouled|Hassan Gouled Aptidon;Gouled;Aptidon|Guelleh|hi h|Hassan Gouled Aptidon|(first|president)
+Which two main peoples live here: Issa Somalis and ...?|Afar|Afars;The Afar|Oromo;Tigray|hi m|Djibouti|Afar
+The old railway of 1917 ran to which inland capital?|Addis Ababa|Addis|Khartoum;Asmara|hi h|Ethio-Djibouti Railways|Addis Ababa
+What is the capital?|Djibouti|Djibouti City|Tadjoura;Obock|pl e|Djibouti (city)|capital
+Which very salty lake is Africa's lowest point?|Assal|Lake Assal;Lac Assal|Abbe;Tana|pl e|Lake Assal (Djibouti)|lowest
+Which lake with steaming chimneys looks like the Moon?|Abbe|Lake Abbe;Abhe;Lac Abbe|Assal|pl m|Lake Abbe|chimney
+Which strait does Djibouti look over?|Bab-el-Mandeb|Bab el Mandeb;Bab al-Mandab;Bab al Mandab|Hormuz|pl m|Bab-el-Mandeb|Djibouti
+Which gulf cuts into the land?|Tadjoura|Gulf of Tadjoura|Aqaba|pl m|Gulf of Tadjoura|Djibouti
+Which white-washed town of seven mosques is the oldest?|Tadjoura|Tadjourah|Obock|pl h|Tadjoura|(mosque|oldest)
+Which northern port was the first French base?|Obock|Obok|Ali Sabieh|pl h|Obock|(French|port)
+Which highest mountain is on the Ethiopian border?|Mousa Ali|Moussa Ali;Mount Mousa Ali;Musa Ali||pl h|Mousa Ali|highest
+Which forest in the Goda Mountains is an old juniper wood?|Day|Day Forest;Forêt du Day;Day Forest National Park||pl h|Day Forest National Park|(forest|Goda)
+Which country lies to the south-east?|Somalia||Kenya;Yemen|pl e|Djibouti|Somalia
+Which crack in the Earth's crust can you see at Ghoubbet: the ... Rift?|Assal|Asal;East African;Great|Baikal|pl h|Lake Assal (Djibouti)|([Rr]ift|volcan)
+Which spongy pancake is for breakfast?|Lahoh|Laxoox;Canjeero;Lahooh;Laxoh|Crepe|fo e|Lahoh|Djibouti
+Which triangle pastry is a street snack?|Samosa|Sambusa;Sambuus;Sambus|Spring roll|fo e|Djiboutian cuisine|([Ss]amb|[Ss]amos)
+Which sticky sweet of sugar and ghee is for weddings?|Xalwo|Halwo;Halva;Xalwa;Halwa|Baklava|fo m|Halva|(Djibouti|[Xx]alwo)
+Which Yemeni-style baked thing is split open and grilled?|Fish|Poisson yéménite;Yemeni fish|Bread;Chicken|fo m|Djiboutian cuisine|(fish|Yemen)
+Which stew has lentils or meat and tomato: "fah-fah" is a ...?|Soup|Stew|Cake;Salad|fo h|Djiboutian cuisine|([Ff]ah|soup|stew)
+Which French bread is bought daily?|Baguette|Baguettes|Croissant;Brioche|fo e|Djiboutian cuisine|(baguette|French)
+Which butter is used for cooking?|Ghee|Niter kibbeh;Subag;Clarified butter|Margarine|fo h|Djiboutian cuisine|(ghee|niter|butter)
+Which leaf arrives from Ethiopia at lunchtime each day?|Khat|Qat|Tea;Mint|ev e|Khat|Djibouti
+What currency is used?|Franc|Djiboutian franc;Djibouti franc|Birr;Dinar|ev e|Djiboutian franc|currency
+Which red shape is on the flag's white triangle?|Star|Red star;A star|Crescent;Sun|ev e|Flag of Djibouti|star
+What colours are the flag's two bands: light blue and ...?|Green||Red;Yellow|ev e|Flag of Djibouti|green
+Which two official languages: Arabic and ...?|French||Somali;English|ev e|Djibouti|French
+What white stuff is cut from Lake Assal?|Salt||Sugar;Chalk|ev e|Lake Assal (Djibouti)|salt
+Which big gentle fish visits the gulf from October?|Whale shark|Whale sharks;Shark|Dolphin;Tuna|ev m|Whale shark|Djibouti
+Which Asian country opened its first foreign base here in 2017?|China||Japan;India|ev m|Djibouti|China
+What are the coat of arms' hands holding: big ...?|Knives|Machetes;Swords;Knife;Machete;Daggers|Flags|ev h|Coat of arms of Djibouti|(knife|knives|machete)
+Which month has Independence Day?|June||July;May|ev m|Public holidays in Djibouti|June
+Which writer wrote "In the United States of Africa"?|Waberi|Abdourahman Waberi;Abdourahman A. Waberi||cu h|Abdourahman Waberi|(novel|writ|United States of Africa)
+What are nomads' domed homes covered with?|Mats|Woven mats;Mat;Skins;Palm mats|Tiles;Bricks|cu m|Afar people|(mat|hut)
+Which curved dagger do Afar men carry?|Gile|Jile;Jambiya|Khanjar|cu h|Afar people|([Jg]ile|jile|knife|dagger)
+What loose cotton dress do Somali women wear?|Dirac|Diric;Guntiino|Sari|cu h|Dirac (dress)|([Dd]irac)
+What art of spoken word do Somalis prize most?|Poetry|Poems;Poem|Rap;Opera|cu m|Culture of Djibouti|(poet|oral)
+Which distance runner won the first Olympic medal?|Ahmed Salah|Hussein Ahmed Salah;Salah;Hussein Salah||sp e|Hussein Ahmed Salah|1988
+In which race did Djibouti win its first Olympic medal?|Marathon|The marathon|100 metres;Mile|sp m|Hussein Ahmed Salah|marathon
+Which runner won the 2014 world indoor 1500 m title?|Souleiman|Ayanleh Souleiman;Ayanleh||sp h|Ayanleh Souleiman|(indoor|1500)
+Which sport is the most popular?|Football|Soccer|Cricket;Rugby|sp e|Djibouti national football team|football

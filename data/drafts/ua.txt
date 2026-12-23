@@ -1,0 +1,53 @@
+Which medieval state had its capital in Kyiv?|Kyivan Rus|Kievan Rus;Kyivan Rus';Kievan Rus';Rus|Muscovy|hi e|Kievan Rus'|(Kiev|Kyiv)
+In which year did Ukraine become independent?|1991||1990;1989|hi e|Ukraine|1991
+Which free horsemen lived beyond the rapids?|Cossacks|Cossack;The Cossacks;Zaporozhian Cossacks|Tatars;Huns|hi e|Zaporozhian Cossacks|(Cossack|rapids)
+Which hetman led the uprising of 1648?|Khmelnytsky|Bohdan Khmelnytsky;Khmelnitsky;Bogdan Khmelnitsky|Mazepa|hi m|Bohdan Khmelnytsky|1648
+Which prince baptised his people in 988?|Volodymyr|Vladimir;Volodymyr the Great;Vladimir the Great|Yaroslav|hi m|Vladimir the Great|988
+Which 2004 protest was named after a colour?|Orange|Orange Revolution;The Orange Revolution|Rose|hi m|Orange Revolution|2004
+Which Kyiv princess became queen of France?|Anna|Anne;Anna of Kyiv;Anne of Kiev;Anna Yaroslavna|Olga|hi h|Anne of Kiev|France
+What is the capital?|Kyiv|Kiev|Lviv;Odesa|pl e|Kyiv|capital
+Which western city is known for coffee and chocolate?|Lviv|Lvov;Lwow|Odesa|pl m|Lviv|(coffee|chocolate)
+Which port city has famous steps to the sea?|Odesa|Odessa|Lviv|pl e|Potemkin Stairs|Odes
+Which great river flows through the capital?|Dnipro|Dnieper;Dnepr|Danube;Dniester|pl e|Dnieper|(Kyiv|Kiev)
+Which mountains are in the west?|Carpathians|Carpathian;Carpathian Mountains;The Carpathians|Alps;Urals|pl m|Carpathian Mountains|Ukrain
+Which highest mountain is 2,061 m tall?|Hoverla|Mount Hoverla|Elbrus|pl h|Hoverla|highest
+Which green-domed cave monastery is in the capital?|Pechersk Lavra|Lavra;Kyiv Pechersk Lavra;Pecherska Lavra;Kiev Pechersk Lavra|St Sophia|pl m|Kyiv Pechersk Lavra|(cave|monastery)
+Which cathedral of 1037 has famous mosaics?|St Sophia|Saint Sophia;Saint Sophia Cathedral;St Sophia's;Sophia;Saint Sofia||pl h|Saint Sophia Cathedral, Kyiv|mosaic
+Which leafy railway arch is a place for couples?|Tunnel of Love|Love tunnel;The Tunnel of Love||pl m|Klevan|[Tt]unnel of [Ll]ove
+Which main square of the capital has the "independence" name?|Maidan|Maidan Nezalezhnosti;Independence Square|Red Square|pl m|Maidan Nezalezhnosti|(Independence|square)
+Which metro station is among the world's deepest?|Arsenalna|Arsenal;Arsenal'na||pl h|Arsenalna (Kyiv Metro)|deepest
+Which western castle town stands in a river loop?|Kamianets|Kamianets-Podilskyi;Kamyanets-Podilsky;Kamianets Podilskyi;Kamenets|Uzhhorod|pl h|Kamianets-Podilskyi|(castle|loop|Smotrych)
+Which beetroot soup is on UNESCO's list?|Borscht|Borshch;Borsch|Shchi|fo e|Borscht|(beet|UNESCO)
+Which stuffed dumplings have potato or cherries?|Varenyky|Vareniki;Varenyk;Pierogi;Pyrohy|Pelmeni|fo e|Varenyky|(dumpling|potato)
+Which cured pork fat is eaten on black bread?|Salo||Bacon;Lard|fo e|Salo (food)|(fat|pork)
+Which breaded chicken roll has butter inside?|Chicken Kyiv|Chicken Kiev;Kyiv;Kiev;Kyiv cutlet|Schnitzel|fo e|Chicken Kiev|(butter|chicken)
+Which stuffed cabbage rolls are cooked slowly?|Holubtsi|Golubtsy;Holubtsy;Sarma;Cabbage rolls|Dolma|fo m|Cabbage roll|(Ukrain|[Hh]olubt)
+Which garlic buns go with the beetroot soup?|Pampushky|Pampushka;Pampushki|Bagels|fo m|Pampushka|(garlic|bun)
+Which wheat and poppy seed dish is for Christmas Eve?|Kutia|Kutya;Kutja|Kasha|fo m|Kutia|(Christmas|poppy|wheat)
+Which nutty meringue cake has the capital's name?|Kyiv|Kyiv cake;Kiev cake;Kiev|Prague|fo m|Kiev cake|(cake|meringue)
+Which strong drink is made with honey and pepper?|Horilka|Gorilka|Mead;Rum|fo m|Horilka|(honey|pepper)
+Which Hutsul maize porridge has cheese and mushrooms?|Banosh|Banush|Polenta;Mamaliga|fo h|Banosh|(maize|corn)
+Which dried fruit drink is served at Christmas?|Uzvar|Vzvar;Uzvarets|Kompot;Kvass|fo h|Uzvar|(fruit|drink)
+What currency is used?|Hryvnia|Hryvna;Grivna|Ruble;Zloty|ev e|Ukrainian hryvnia|currency
+What are the flag's two colours: blue and ...?|Yellow|Gold|White;Red|ev e|Flag of Ukraine|yellow
+Which tall yellow flower fills the fields?|Sunflower|Sunflowers|Tulip;Rose|ev e|Sunflower|Ukrain
+What is the three-pointed sign on the coat of arms?|Trident|Tryzub|Eagle;Cross|ev e|Coat of arms of Ukraine|(trident|tryzub)
+Which very dark rich soil covers the fields?|Black earth|Chernozem;Black soil;Chornozem|Clay|ev m|Chernozem|Ukrain
+Which giant cargo plane was the biggest ever?|Mriya|An-225;Antonov An-225;Antonov 225;An-225 Mriya|Ruslan|ev m|Antonov An-225 Mriya|(largest|heaviest)
+What do citizens say to answer "Slava Ukraini": "... slava"?|Heroiam|Geroyam;Heroyam;Heroiam slava|Budmo|ev h|Slava Ukraini|([Hh]ero)
+What embroidered shirt is worn on a May holiday?|Vyshyvanka|Vishivanka;Vyshyvanky|Sarafan|cu e|Vyshyvanka|embroider
+Which wax-decorated eggs are for Easter?|Pysanka|Pysanky;Pisanki;Pysanki|Fabergé|cu e|Pysanka|(egg|wax)
+Which many-stringed instrument did blind bards play?|Bandura|Kobza|Balalaika;Lute|cu m|Bandura|(string|Ukrain)
+Which poet wrote "Kobzar"?|Shevchenko|Taras Shevchenko|Franko;Pushkin|cu e|Taras Shevchenko|Shevchenko
+Which Christmas tune is known in English as "Carol of the Bells"?|Shchedryk|Schedryk;Shchedrik|Jingle Bells|cu m|Shchedryk (song)|Carol of the Bells
+Which acrobatic Cossack dance has high jumps?|Hopak|Gopak|Hora;Polka|cu m|Hopak|(dance|Cossack)
+Which rap-folk band won Eurovision 2022?|Kalush|Kalush Orchestra|Go_A;DakhaBrakha|cu m|Kalush Orchestra|2022
+Which singer won Eurovision 2004 with "Wild Dances"?|Ruslana||Jamala|cu h|Ruslana|(2004|Wild Dances)
+Which video game series is set near Chornobyl?|Stalker|S.T.A.L.K.E.R.;S.T.A.L.K.E.R|Metro;Fallout|cu h|S.T.A.L.K.E.R.|(Chernobyl|Chornobyl)
+Which striker won the 2004 Ballon d'Or?|Shevchenko|Andriy Shevchenko;Sheva|Rebrov;Dovbyk|sp e|Andriy Shevchenko|Ballon
+Which boxer beat Tyson Fury to unify the belts?|Usyk|Oleksandr Usyk|Lomachenko;Klitschko|sp e|Oleksandr Usyk|Fury
+Which boxing brothers were champions together?|Klitschko|Klitschkos;Klitschko brothers;Vitali and Wladimir Klitschko|Usyk|sp e|Klitschko brothers|(box|brother)
+Which pole vaulter set 35 world records?|Bubka|Sergey Bubka;Serhiy Bubka;Sergei Bubka|Duplantis|sp m|Sergey Bubka|(35|world record)
+Which high jumper broke the 1987 world record in 2024?|Mahuchikh|Yaroslava Mahuchikh|Levchenko|sp m|Yaroslava Mahuchikh|(world record|2024)
+Which fencer has won the most Olympic medals for Ukraine?|Olga Kharlan|Kharlan;Olha Kharlan||sp h|Olga Kharlan|(fencer|Olympic)
+With whom did Ukraine co-host Euro 2012?|Poland||Russia;Hungary|sp m|UEFA Euro 2012|Poland

@@ -1,0 +1,713 @@
+[
+  {
+    "id": "et-001",
+    "text": "Which country tried to conquer Ethiopia and lost at Adwa in 1896?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+    "checked": true
+  },
+  {
+    "id": "et-002",
+    "text": "Who was the last emperor?",
+    "answer": "Haile Selassie",
+    "accept": [
+      "Selassie",
+      "Ras Tafari"
+    ],
+    "reject": [
+      "Menelik"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haile_Selassie",
+    "checked": true
+  },
+  {
+    "id": "et-003",
+    "text": "Which emperor won at Adwa?",
+    "answer": "Menelik II",
+    "accept": [
+      "Menelik",
+      "Menelik the Second"
+    ],
+    "reject": [
+      "Tewodros",
+      "Haile Selassie"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Menelik_II",
+    "checked": true
+  },
+  {
+    "id": "et-004",
+    "text": "Which ancient kingdom raised giant stone pillars?",
+    "answer": "Aksum",
+    "accept": [
+      "Axum",
+      "Aksumite",
+      "Kingdom of Aksum"
+    ],
+    "reject": [
+      "Kush",
+      "Punt"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+    "checked": true
+  },
+  {
+    "id": "et-005",
+    "text": "Which famous 3.2 million-year-old skeleton was found in 1974?",
+    "answer": "Lucy",
+    "accept": [
+      "Dinkinesh"
+    ],
+    "reject": [
+      "Ardi",
+      "Eve"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lucy_(hominid)",
+    "checked": true
+  },
+  {
+    "id": "et-006",
+    "text": "Which holy box is said to be kept in Axum?",
+    "answer": "Ark",
+    "accept": [
+      "Ark of the Covenant",
+      "The Ark"
+    ],
+    "reject": [
+      "Holy Grail"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_Mary_of_Zion",
+    "checked": true
+  },
+  {
+    "id": "et-007",
+    "text": "What was the country called by Europeans before?",
+    "answer": "Abyssinia",
+    "accept": [],
+    "reject": [
+      "Nubia",
+      "Punt"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_Empire",
+    "checked": true
+  },
+  {
+    "id": "et-008",
+    "text": "What is the capital?",
+    "answer": "Addis Ababa",
+    "accept": [
+      "Addis Abeba",
+      "Addis"
+    ],
+    "reject": [
+      "Gondar",
+      "Dire Dawa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Addis_Ababa",
+    "checked": true
+  },
+  {
+    "id": "et-009",
+    "text": "Which town has churches cut down into the rock?",
+    "answer": "Lalibela",
+    "accept": [],
+    "reject": [
+      "Axum",
+      "Gondar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rock-Hewn_Churches%2C_Lalibela",
+    "checked": true
+  },
+  {
+    "id": "et-010",
+    "text": "Which lake is the source of the Blue Nile?",
+    "answer": "Tana",
+    "accept": [
+      "Lake Tana"
+    ],
+    "reject": [
+      "Victoria",
+      "Awasa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Tana",
+    "checked": true
+  },
+  {
+    "id": "et-011",
+    "text": "Which very hot, colourful, salty low land is in the north-east?",
+    "answer": "Danakil",
+    "accept": [
+      "Danakil Depression",
+      "Dallol",
+      "Afar"
+    ],
+    "reject": [
+      "Rift Valley"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Danakil_Depression",
+    "checked": true
+  },
+  {
+    "id": "et-012",
+    "text": "Which city has royal castles from the 1600s?",
+    "answer": "Gondar",
+    "accept": [
+      "Gonder"
+    ],
+    "reject": [
+      "Harar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
+    "checked": true
+  },
+  {
+    "id": "et-013",
+    "text": "Which walled city lets people feed hyenas?",
+    "answer": "Harar",
+    "accept": [],
+    "reject": [
+      "Axum"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harar",
+    "checked": true
+  },
+  {
+    "id": "et-014",
+    "text": "Which mountains in the north are home to gelada monkeys?",
+    "answer": "Simien",
+    "accept": [
+      "Simien Mountains",
+      "Semien",
+      "Semien Mountains"
+    ],
+    "reject": [
+      "Bale"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Simien_Mountains",
+    "checked": true
+  },
+  {
+    "id": "et-015",
+    "text": "Which highest peak is 4,550 m?",
+    "answer": "Ras Dashen",
+    "accept": [
+      "Ras Dejen",
+      "Ras Dashen Mountain"
+    ],
+    "reject": [
+      "Kenya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ras_Dashen",
+    "checked": true
+  },
+  {
+    "id": "et-016",
+    "text": "Which volcano holds a lava lake?",
+    "answer": "Erta Ale",
+    "accept": [],
+    "reject": [
+      "Nyiragongo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Erta_Ale",
+    "checked": true
+  },
+  {
+    "id": "et-017",
+    "text": "Which southern river valley has many peoples and lip plates?",
+    "answer": "Omo",
+    "accept": [
+      "Omo Valley",
+      "Omo River",
+      "Lower Omo"
+    ],
+    "reject": [
+      "Awash"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Omo_River",
+    "checked": true
+  },
+  {
+    "id": "et-018",
+    "text": "Which sour, spongy flatbread is eaten with every stew?",
+    "answer": "Injera",
+    "accept": [
+      "Enjera"
+    ],
+    "reject": [
+      "Naan",
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Injera",
+    "checked": true
+  },
+  {
+    "id": "et-019",
+    "text": "Which tiny grain is injera made from?",
+    "answer": "Teff",
+    "accept": [
+      "Tef"
+    ],
+    "reject": [
+      "Wheat",
+      "Millet"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teff",
+    "checked": true
+  },
+  {
+    "id": "et-020",
+    "text": "Which spicy stew is served on injera?",
+    "answer": "Wat",
+    "accept": [
+      "Wot",
+      "Doro wat",
+      "Wet"
+    ],
+    "reject": [
+      "Curry",
+      "Tagine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wat_(food)",
+    "checked": true
+  },
+  {
+    "id": "et-021",
+    "text": "Which hot drink comes from here first of all?",
+    "answer": "Coffee",
+    "accept": [
+      "Buna"
+    ],
+    "reject": [
+      "Tea",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee",
+    "checked": true
+  },
+  {
+    "id": "et-022",
+    "text": "Which spice mix is red and hot?",
+    "answer": "Berbere",
+    "accept": [],
+    "reject": [
+      "Harissa",
+      "Mitmita"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Berbere",
+    "checked": true
+  },
+  {
+    "id": "et-023",
+    "text": "Which honey wine is drunk from a round bottle?",
+    "answer": "Tej",
+    "accept": [
+      "T'ej"
+    ],
+    "reject": [
+      "Mead",
+      "Tella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tej",
+    "checked": true
+  },
+  {
+    "id": "et-024",
+    "text": "Which raw minced beef dish is with spiced butter?",
+    "answer": "Kitfo",
+    "accept": [],
+    "reject": [
+      "Tartare",
+      "Gored gored"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kitfo",
+    "checked": true
+  },
+  {
+    "id": "et-025",
+    "text": "Which chickpea powder stew is for fasting days?",
+    "answer": "Shiro",
+    "accept": [
+      "Shiro wat"
+    ],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shiro_(food)",
+    "checked": true
+  },
+  {
+    "id": "et-026",
+    "text": "Which goat herder in legend saw goats dance after eating beans?",
+    "answer": "Kaldi",
+    "accept": [],
+    "reject": [
+      "Lucy"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kaldi",
+    "checked": true
+  },
+  {
+    "id": "et-027",
+    "text": "What currency is used?",
+    "answer": "Birr",
+    "accept": [
+      "Ethiopian birr"
+    ],
+    "reject": [
+      "Shilling",
+      "Nakfa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_birr",
+    "checked": true
+  },
+  {
+    "id": "et-028",
+    "text": "What are the flag's stripe colours: green, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Ethiopia",
+    "checked": true
+  },
+  {
+    "id": "et-029",
+    "text": "How many months does the calendar have?",
+    "answer": "13",
+    "accept": [
+      "Thirteen"
+    ],
+    "reject": [
+      "12",
+      "10"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar",
+    "checked": true
+  },
+  {
+    "id": "et-030",
+    "text": "What script do Amharic writers use?",
+    "answer": "Ge'ez",
+    "accept": [
+      "Geez",
+      "Fidel",
+      "Ethiopic",
+      "Fidäl"
+    ],
+    "reject": [
+      "Arabic",
+      "Latin"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ge%CA%BDez_script",
+    "checked": true
+  },
+  {
+    "id": "et-031",
+    "text": "Which language is used across the federal state?",
+    "answer": "Amharic",
+    "accept": [],
+    "reject": [
+      "Swahili",
+      "Somali"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amharic",
+    "checked": true
+  },
+  {
+    "id": "et-032",
+    "text": "Which rare red-coated wild dog lives in the Bale Mountains?",
+    "answer": "Ethiopian wolf",
+    "accept": [
+      "Wolf",
+      "Simien fox",
+      "Red fox"
+    ],
+    "reject": [
+      "Jackal",
+      "Hyena"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ethiopian_wolf",
+    "checked": true
+  },
+  {
+    "id": "et-033",
+    "text": "Which movement took its name from the last emperor?",
+    "answer": "Rastafari",
+    "accept": [
+      "Rastafarian",
+      "Rastafarianism",
+      "Rasta"
+    ],
+    "reject": [
+      "Hare Krishna"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rastafari",
+    "checked": true
+  },
+  {
+    "id": "et-034",
+    "text": "Which continental union has its head office here?",
+    "answer": "African Union",
+    "accept": [
+      "AU",
+      "The African Union"
+    ],
+    "reject": [
+      "European Union"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/African_Union",
+    "checked": true
+  },
+  {
+    "id": "et-035",
+    "text": "Which January festival marks Jesus's baptism with water?",
+    "answer": "Timkat",
+    "accept": [
+      "Timket"
+    ],
+    "reject": [
+      "Meskel",
+      "Genna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Timkat",
+    "checked": true
+  },
+  {
+    "id": "et-036",
+    "text": "Which festival with yellow daisies and a bonfire is in September?",
+    "answer": "Meskel",
+    "accept": [
+      "Meskal"
+    ],
+    "reject": [
+      "Timkat"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Meskel",
+    "checked": true
+  },
+  {
+    "id": "et-037",
+    "text": "Which shoulder-shaking dance is a must?",
+    "answer": "Eskista",
+    "accept": [
+      "Iskista"
+    ],
+    "reject": [
+      "Salsa",
+      "Kizomba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eskista",
+    "checked": true
+  },
+  {
+    "id": "et-038",
+    "text": "Which jazz style did Mulatu Astatke make?",
+    "answer": "Ethio-jazz",
+    "accept": [
+      "Ethio jazz",
+      "Ethiojazz"
+    ],
+    "reject": [
+      "Afrobeat"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mulatu_Astatke",
+    "checked": true
+  },
+  {
+    "id": "et-039",
+    "text": "Which singer born Abel has parents from here?",
+    "answer": "The Weeknd",
+    "accept": [
+      "Weeknd"
+    ],
+    "reject": [
+      "Drake",
+      "Usher"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Weeknd",
+    "checked": true
+  },
+  {
+    "id": "et-040",
+    "text": "Which hockey-like game is played at Christmas?",
+    "answer": "Genna",
+    "accept": [
+      "Gena",
+      "Ganna"
+    ],
+    "reject": [
+      "Polo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Genna",
+    "checked": true
+  },
+  {
+    "id": "et-041",
+    "text": "Who ran the 1960 Olympic marathon barefoot?",
+    "answer": "Abebe Bikila",
+    "accept": [
+      "Bikila",
+      "Abebe"
+    ],
+    "reject": [
+      "Haile Gebrselassie"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+    "checked": true
+  },
+  {
+    "id": "et-042",
+    "text": "Which smiling runner won 10,000 m gold in 1996 and 2000?",
+    "answer": "Gebrselassie",
+    "accept": [
+      "Haile Gebrselassie",
+      "Haile",
+      "Gebreselassie"
+    ],
+    "reject": [
+      "Bekele",
+      "Bikila"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Haile_Gebrselassie",
+    "checked": true
+  },
+  {
+    "id": "et-043",
+    "text": "Which runner won 10,000 m gold in 2004 and 2008?",
+    "answer": "Bekele",
+    "accept": [
+      "Kenenisa Bekele",
+      "Kenenisa"
+    ],
+    "reject": [
+      "Mo Farah"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kenenisa_Bekele",
+    "checked": true
+  },
+  {
+    "id": "et-044",
+    "text": "Which woman runner won the 5,000 and 10,000 m in Beijing?",
+    "answer": "Tirunesh Dibaba",
+    "accept": [
+      "Dibaba",
+      "Tirunesh"
+    ],
+    "reject": [
+      "Derartu Tulu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tirunesh_Dibaba",
+    "checked": true
+  },
+  {
+    "id": "et-045",
+    "text": "Who was the first black African woman to win Olympic gold, in 1992?",
+    "answer": "Derartu Tulu",
+    "accept": [
+      "Tulu",
+      "Derartu"
+    ],
+    "reject": [
+      "Dibaba"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Derartu_Tulu",
+    "checked": true
+  }
+]

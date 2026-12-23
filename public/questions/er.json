@@ -1,0 +1,654 @@
+[
+  {
+    "id": "er-001",
+    "text": "Which European country ruled Eritrea from 1890?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italian_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-002",
+    "text": "In which year did Eritrea become independent?",
+    "answer": "1993",
+    "accept": [],
+    "reject": [
+      "1991",
+      "1962"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-003",
+    "text": "From which neighbour did Eritrea become independent?",
+    "answer": "Ethiopia",
+    "accept": [],
+    "reject": [
+      "Italy",
+      "Sudan"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "er-004",
+    "text": "How many years did the independence war last: 3, 10 or 30?",
+    "answer": "30",
+    "accept": [
+      "Thirty"
+    ],
+    "reject": [
+      "3",
+      "10"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "er-005",
+    "text": "Which ancient port served the Aksumite kingdom?",
+    "answer": "Adulis",
+    "accept": [],
+    "reject": [
+      "Zanzibar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Adulis",
+    "checked": true
+  },
+  {
+    "id": "er-006",
+    "text": "Which mountain town was the fighters' trench base?",
+    "answer": "Nakfa",
+    "accept": [],
+    "reject": [
+      "Keren"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nakfa%2C_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-007",
+    "text": "What is the capital?",
+    "answer": "Asmara",
+    "accept": [
+      "Asmera"
+    ],
+    "reject": [
+      "Massawa",
+      "Keren"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Asmara",
+    "checked": true
+  },
+  {
+    "id": "er-008",
+    "text": "Which main port has coral-built houses?",
+    "answer": "Massawa",
+    "accept": [
+      "Mitsiwa"
+    ],
+    "reject": [
+      "Assab"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Massawa",
+    "checked": true
+  },
+  {
+    "id": "er-009",
+    "text": "Which sea has a long coastline here?",
+    "answer": "Red Sea",
+    "accept": [
+      "The Red Sea"
+    ],
+    "reject": [
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-010",
+    "text": "Which islands off the coast are a marine park?",
+    "answer": "Dahlak",
+    "accept": [
+      "Dahlak Islands",
+      "Dahlak Archipelago"
+    ],
+    "reject": [
+      "Socotra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dahlak_Archipelago",
+    "checked": true
+  },
+  {
+    "id": "er-011",
+    "text": "Which aeroplane-shaped petrol station is in the capital?",
+    "answer": "Fiat Tagliero",
+    "accept": [
+      "Tagliero"
+    ],
+    "reject": [
+      "Cinema Impero"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fiat_Tagliero_Building",
+    "checked": true
+  },
+  {
+    "id": "er-012",
+    "text": "Which art deco cinema opened in 1937?",
+    "answer": "Cinema Impero",
+    "accept": [
+      "Impero"
+    ],
+    "reject": [
+      "Roma"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cinema_Impero",
+    "checked": true
+  },
+  {
+    "id": "er-013",
+    "text": "Which second city has a camel and livestock market?",
+    "answer": "Keren",
+    "accept": [],
+    "reject": [
+      "Assab"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Keren%2C_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-014",
+    "text": "Which southern port is near the Bab-el-Mandeb?",
+    "answer": "Assab",
+    "accept": [
+      "Asseb"
+    ],
+    "reject": [
+      "Massawa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Assab",
+    "checked": true
+  },
+  {
+    "id": "er-015",
+    "text": "Which highest mountain is in the south?",
+    "answer": "Emba Soira",
+    "accept": [
+      "Soira"
+    ],
+    "reject": [
+      "Ras Dashen"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emba_Soira",
+    "checked": true
+  },
+  {
+    "id": "er-016",
+    "text": "The old steam railway climbs from Massawa to which city?",
+    "answer": "Asmara",
+    "accept": [
+      "Asmera"
+    ],
+    "reject": [
+      "Keren",
+      "Assab"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_Railway",
+    "checked": true
+  },
+  {
+    "id": "er-017",
+    "text": "Why is the capital on UNESCO's list: for modernist ...?",
+    "answer": "Architecture",
+    "accept": [
+      "Buildings",
+      "Building"
+    ],
+    "reject": [
+      "Food",
+      "Music"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asmara",
+    "checked": true
+  },
+  {
+    "id": "er-018",
+    "text": "Which sour flatbread is eaten with stew?",
+    "answer": "Injera",
+    "accept": [
+      "Taita"
+    ],
+    "reject": [
+      "Naan"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Injera",
+    "checked": true
+  },
+  {
+    "id": "er-019",
+    "text": "Which spicy meat stew is Sunday lunch?",
+    "answer": "Zigni",
+    "accept": [
+      "Tsebhi",
+      "Zigni stew"
+    ],
+    "reject": [
+      "Goulash"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "er-020",
+    "text": "Which hot drink has a long three-cup ceremony?",
+    "answer": "Coffee",
+    "accept": [
+      "Bun"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-021",
+    "text": "What are the coffee's three rounds: awel, kalai and ...?",
+    "answer": "Bereka",
+    "accept": [
+      "Baraka"
+    ],
+    "reject": [
+      "Jebena"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-022",
+    "text": "Which stiff porridge ring holds spiced butter in the middle?",
+    "answer": "Ga'at",
+    "accept": [
+      "Gaat",
+      "Genfo",
+      "Akelet"
+    ],
+    "reject": [
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Genfo",
+    "checked": true
+  },
+  {
+    "id": "er-023",
+    "text": "Which home-made beer is called suwa: brewed from which grain?",
+    "answer": "Sorghum",
+    "accept": [
+      "Barley",
+      "Millet",
+      "Teff"
+    ],
+    "reject": [
+      "Rice"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "er-024",
+    "text": "Which pasta dish is found in every café?",
+    "answer": "Spaghetti",
+    "accept": [
+      "Lasagna",
+      "Pasta",
+      "Lasagne"
+    ],
+    "reject": [
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "er-025",
+    "text": "What currency is used?",
+    "answer": "Nakfa",
+    "accept": [
+      "Eritrean nakfa"
+    ],
+    "reject": [
+      "Birr",
+      "Lira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eritrean_nakfa",
+    "checked": true
+  },
+  {
+    "id": "er-026",
+    "text": "Which triangle colour is on the flag's left?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-027",
+    "text": "What golden plant wreath is on the flag?",
+    "answer": "Olive",
+    "accept": [
+      "Olive branch",
+      "Olive wreath"
+    ],
+    "reject": [
+      "Laurel",
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-028",
+    "text": "Which animal is on the coat of arms?",
+    "answer": "Camel",
+    "accept": [
+      "Dromedary"
+    ],
+    "reject": [
+      "Lion",
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-029",
+    "text": "Which language is the most widely spoken?",
+    "answer": "Tigrinya",
+    "accept": [
+      "Tigrigna"
+    ],
+    "reject": [
+      "Amharic",
+      "Italian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tigrinya_language",
+    "checked": true
+  },
+  {
+    "id": "er-030",
+    "text": "How many ethnic groups are officially counted?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "5",
+      "80"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Demographics_of_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-031",
+    "text": "Which month has Independence Day?",
+    "answer": "May",
+    "accept": [],
+    "reject": [
+      "July",
+      "January"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-032",
+    "text": "What white cotton dress do women wear?",
+    "answer": "Zuria",
+    "accept": [
+      "Habesha kemis",
+      "Kemis",
+      "Netsela",
+      "Kemis zuria"
+    ],
+    "reject": [
+      "Sari"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Habesha_kemis",
+    "checked": true
+  },
+  {
+    "id": "er-033",
+    "text": "Which five- or six-string lyre is plucked?",
+    "answer": "Krar",
+    "accept": [
+      "Kirar"
+    ],
+    "reject": [
+      "Oud",
+      "Harp"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Krar",
+    "checked": true
+  },
+  {
+    "id": "er-034",
+    "text": "Which shoulder-shaking circle dance is at weddings?",
+    "answer": "Guayla",
+    "accept": [
+      "Kuda",
+      "Quda",
+      "Eskista"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-035",
+    "text": "Which freedom singer in Tigrinya was a refugee star?",
+    "answer": "Yemane Barya",
+    "accept": [
+      "Yemane Baria",
+      "Yemane Ghebremichael",
+      "Barya"
+    ],
+    "reject": [
+      "Helen Meles"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yemane_Ghebremichael",
+    "checked": true
+  },
+  {
+    "id": "er-036",
+    "text": "Which comedian Tiffany took citizenship here?",
+    "answer": "Haddish",
+    "accept": [
+      "Tiffany Haddish"
+    ],
+    "reject": [
+      "Pollard"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tiffany_Haddish",
+    "checked": true
+  },
+  {
+    "id": "er-037",
+    "text": "Which wheeled sport is the national passion?",
+    "answer": "Cycling",
+    "accept": [
+      "Bike racing",
+      "Bicycle racing",
+      "Cycle racing"
+    ],
+    "reject": [
+      "Motor racing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_Eritrea",
+    "checked": true
+  },
+  {
+    "id": "er-038",
+    "text": "Which sprinter won three stages of the 2024 Tour de France?",
+    "answer": "Biniam Girmay",
+    "accept": [
+      "Girmay",
+      "Biniam",
+      "Bini"
+    ],
+    "reject": [
+      "Daniel Teklehaimanot"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biniam_Girmay",
+    "checked": true
+  },
+  {
+    "id": "er-039",
+    "text": "Which rider first wore the polka-dot jersey in 2015?",
+    "answer": "Teklehaimanot",
+    "accept": [
+      "Daniel Teklehaimanot"
+    ],
+    "reject": [
+      "Girmay"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Daniel_Teklehaimanot",
+    "checked": true
+  },
+  {
+    "id": "er-040",
+    "text": "Which runner won the first Olympic medal, in 2004?",
+    "answer": "Tadese",
+    "accept": [
+      "Zersenay Tadese",
+      "Zersenay"
+    ],
+    "reject": [
+      "Bekele"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zersenay_Tadese",
+    "checked": true
+  },
+  {
+    "id": "er-041",
+    "text": "Which marathon runner was world champion at 19?",
+    "answer": "Ghebreslassie",
+    "accept": [
+      "Ghirmay Ghebreslassie"
+    ],
+    "reject": [
+      "Tadese"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ghirmay_Ghebreslassie",
+    "checked": true
+  },
+  {
+    "id": "er-042",
+    "text": "Which colour jersey did Girmay win at the 2024 Tour?",
+    "answer": "Green",
+    "accept": [
+      "Points"
+    ],
+    "reject": [
+      "Yellow",
+      "White"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Biniam_Girmay",
+    "checked": true
+  }
+]

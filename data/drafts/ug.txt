@@ -1,0 +1,45 @@
+Which country ruled Uganda until 1962?|Britain|UK;United Kingdom;Great Britain;England|France;Germany|hi e|Uganda Protectorate|Brit
+In which year did Uganda become independent?|1962||1960;1971|hi e|Uganda|1962
+Which general took power in 1971?|Idi Amin|Amin|Obote;Museveni|hi e|Idi Amin|1971
+Which old kingdom gave the country its name?|Buganda||Bunyoro;Toro|hi m|Buganda|(kingdom|name)
+What title does the king of Buganda have?|Kabaka||Omukama;Emir|hi m|Kabaka of Buganda|king
+Which president has led since 1986?|Museveni|Yoweri Museveni|Obote|hi m|Yoweri Museveni|1986
+Which airport was the 1976 hostage rescue at?|Entebbe||Kampala|hi h|Entebbe raid|1976
+What is the capital?|Kampala||Entebbe;Jinja|pl e|Kampala|capital
+Which great lake is on the south side?|Victoria|Lake Victoria|Tana;Malawi|pl e|Lake Victoria|Uganda
+Which town is at the source of the White Nile?|Jinja||Gulu|pl m|Jinja, Uganda|(source|Nile)
+Which forest park is famous for gorillas?|Bwindi|Bwindi Impenetrable;Bwindi Impenetrable National Park;Mgahinga|Serengeti|pl e|Bwindi Impenetrable National Park|gorilla
+Which snowy mountains are "of the Moon"?|Rwenzori|Ruwenzori;Rwenzori Mountains;Rwenzoris|Elgon|pl m|Rwenzori Mountains|Moon
+Mount Stanley's highest point is which peak?|Margherita|Margherita Peak;Mount Stanley|Speke|pl h|Mount Stanley|Margherita
+Which waterfall squeezes the Nile through a 7 m gap?|Murchison|Murchison Falls;Kabalega|Victoria|pl m|Murchison Falls|(Nile|gap|gorge)
+Which park has tree-climbing lions?|Queen Elizabeth|Queen Elizabeth National Park;Ishasha|Kidepo|pl h|Queen Elizabeth National Park|(tree|lion)
+Which imaginary line crosses the road south of the capital?|Equator|The equator|Tropic of Cancer|pl e|Uganda|[Ee]quator
+Which royal tombs are on UNESCO's list?|Kasubi|Kasubi Tombs||pl h|Kasubi Tombs|(UNESCO|World Heritage)
+Which old volcano is on the Kenyan border?|Elgon|Mount Elgon|Kilimanjaro|pl h|Mount Elgon|Uganda
+Who called this land the "Pearl of Africa"?|Churchill|Winston Churchill|Livingstone;Speke|ev m|My African Journey|([Pp]earl|Churchill)
+Which rolled chapati with eggs is a street hit?|Rolex|Rolex chapati|Omega;Burrito|fo e|Rolex (food)|(egg|chapati)
+Which mashed green banana is the staple?|Matoke|Matooke|Fufu;Ugali|fo e|Matoke|(banana|Uganda)
+Which purple nut sauce goes on matoke?|Groundnut|Groundnut sauce;Peanut;G-nut;G-nut sauce;Binyebwa;Ebinyebwa|Pesto|fo m|Ugandan cuisine|([Gg]roundnut|peanut)
+Which stew is steamed in banana leaves?|Luwombo|Oluwombo|Tagine|fo m|Luwombo|(banana lea|steam)
+Which insects are fried as a seasonal treat?|Grasshoppers|Nsenene;Grasshopper;Bush crickets;Crickets|Ants;Bees|fo m|Ruspolia differens|(grasshopper|cricket|nsenene|Uganda)
+Which banana gin is famous?|Waragi|Uganda Waragi|Konyagi|fo m|Waragi|(gin|banana)
+Which hot drink is the top export?|Coffee||Tea;Cocoa|fo e|Coffee production in Uganda|coffee
+Which lake fish is sold with chips on the shore?|Tilapia|Nile perch|Salmon;Tuna|fo h|Ugandan cuisine|([Tt]ilapia|fish)
+Which stiff maize porridge is called posho or ...?|Ugali|Kawunga;Sadza;Nsima|Couscous|fo h|Ugali|(posho|Uganda)
+What currency is used?|Shilling|Ugandan shilling|Franc;Pound|ev e|Ugandan shilling|currency
+Which bird is on the flag?|Crested crane|Crane;Grey crowned crane;Crowned crane|Eagle;Stork|ev e|Flag of Uganda|crane
+What are the flag's colours: black, yellow and ...?|Red||Green;Blue|ev e|Flag of Uganda|red
+What are the motorbike taxis called?|Boda boda|Boda-boda;Boda;Bodaboda|Tuk-tuk;Matatu|ev e|Boda boda|(motorcycle|taxi)
+What long dress with pointed shoulders do women wear?|Gomesi|Busuuti;Gomes|Sari;Kanga|ev m|Gomesi|(dress|shoulder)
+Which language is official with English?|Swahili|Kiswahili|Luganda;French|ev m|Uganda|Swahili
+Which tree's bark is beaten into cloth?|Fig|Mutuba;Fig tree;Ficus|Oak;Baobab|cu h|Barkcloth making in Uganda|([Ff]ig|[Mm]utuba|Ficus)
+Which month has Independence Day?|October||June;January|ev h|Public holidays in Uganda|October
+"The Last King of ...": which film has Forest Whitaker as Amin?|Scotland|The Last King of Scotland;Last King of Scotland|England|cu m|The Last King of Scotland (film)|Whitaker
+Which Disney film is about a chess girl from Katwe?|Queen of Katwe|Katwe;The Queen of Katwe|Moana|cu m|Queen of Katwe|chess
+Which singer ran for president in 2021?|Bobi Wine|Bobi;Robert Kyagulanyi|Jose Chameleone|cu e|Bobi Wine|2021
+Which action film from Wakaliwood is "Who Killed Captain ..."?|Alex||America|cu h|Who Killed Captain Alex?|Wakaliwood
+Which hurdler won the first gold in 1972?|Akii-Bua|John Akii-Bua;Akii Bua|Kiprotich|sp m|John Akii-Bua|1972
+Which runner won 5,000 m gold in Tokyo and 10,000 m in Paris?|Cheptegei|Joshua Cheptegei|Kiplimo|sp e|Joshua Cheptegei|(5000|5,000)
+Which marathon runner won gold in London in 2012?|Kiprotich|Stephen Kiprotich|Kipchoge|sp m|Stephen Kiprotich|2012
+Which steeplechaser won gold in Tokyo?|Chemutai|Peruth Chemutai|Jebet|sp h|Peruth Chemutai|(steeplechase|gold)
+What are the footballers called?|Cranes|The Cranes|Lions;Elephants|sp e|Uganda national football team|Cranes

@@ -1,0 +1,45 @@
+Which country tried to conquer Ethiopia and lost at Adwa in 1896?|Italy||Britain;France|hi e|Battle of Adwa|Ital
+Who was the last emperor?|Haile Selassie|Selassie;Ras Tafari|Menelik|hi e|Haile Selassie|(last|[Ee]mperor)
+Which emperor won at Adwa?|Menelik II|Menelik;Menelik the Second|Tewodros;Haile Selassie|hi m|Menelik II|Adwa
+Which ancient kingdom raised giant stone pillars?|Aksum|Axum;Aksumite;Kingdom of Aksum|Kush;Punt|hi m|Kingdom of Aksum|(stel|obelisk)
+Which famous 3.2 million-year-old skeleton was found in 1974?|Lucy|Dinkinesh|Ardi;Eve|hi e|Lucy (Australopithecus)|1974
+Which holy box is said to be kept in Axum?|Ark|Ark of the Covenant;The Ark|Holy Grail|hi m|Church of Our Lady Mary of Zion|Ark
+What was the country called by Europeans before?|Abyssinia||Nubia;Punt|hi h|Ethiopian Empire|(Abyssinia)
+What is the capital?|Addis Ababa|Addis Abeba;Addis|Gondar;Dire Dawa|pl e|Addis Ababa|capital
+Which town has churches cut down into the rock?|Lalibela||Axum;Gondar|pl e|Rock-Hewn Churches, Lalibela|Lalibela
+Which lake is the source of the Blue Nile?|Tana|Lake Tana|Victoria;Awasa|pl m|Lake Tana|Blue Nile
+Which very hot, colourful, salty low land is in the north-east?|Danakil|Danakil Depression;Dallol;Afar|Rift Valley|pl m|Danakil Depression|(hot|low)
+Which city has royal castles from the 1600s?|Gondar|Gonder|Harar|pl m|Fasil Ghebbi|(Gondar|castle)
+Which walled city lets people feed hyenas?|Harar||Axum|pl m|Harar|(hyena|wall)
+Which mountains in the north are home to gelada monkeys?|Simien|Simien Mountains;Semien;Semien Mountains|Bale|pl h|Semien Mountains|(gelada|Gelada)
+Which highest peak is 4,550 m?|Ras Dashen|Ras Dejen;Ras Dashen Mountain|Kenya|pl h|Ras Dashen|highest
+Which volcano holds a lava lake?|Erta Ale||Nyiragongo|pl h|Erta Ale|lava
+Which southern river valley has many peoples and lip plates?|Omo|Omo Valley;Omo River;Lower Omo|Awash|pl h|Omo River|(Omo|valley)
+Which sour, spongy flatbread is eaten with every stew?|Injera|Enjera|Naan;Pita|fo e|Injera|(flat|sour)
+Which tiny grain is injera made from?|Teff|Tef|Wheat;Millet|fo m|Teff|(grain|injera)
+Which spicy stew is served on injera?|Wat|Wot;Doro wat;Wet|Curry;Tagine|fo m|Wat (food)|(stew|injera)
+Which hot drink comes from here first of all?|Coffee|Buna|Tea;Cocoa|fo e|Coffee|Ethiopia
+Which spice mix is red and hot?|Berbere||Harissa;Mitmita|fo m|Berbere|(spice|chil)
+Which honey wine is drunk from a round bottle?|Tej|T'ej|Mead;Tella|fo m|Tej|honey
+Which raw minced beef dish is with spiced butter?|Kitfo||Tartare;Gored gored|fo h|Kitfo|(raw|beef)
+Which chickpea powder stew is for fasting days?|Shiro|Shiro wat|Hummus|fo h|Shiro (food)|(chickpea|stew)
+Which goat herder in legend saw goats dance after eating beans?|Kaldi||Lucy|fo h|Kaldi|(goat|coffee)
+What currency is used?|Birr|Ethiopian birr|Shilling;Nakfa|ev e|Ethiopian birr|currency
+What are the flag's stripe colours: green, yellow and ...?|Red||Blue;Black|ev e|Flag of Ethiopia|red
+How many months does the calendar have?|13|Thirteen|12;10|ev e|Ethiopian calendar|(13|thirteen)
+What script do Amharic writers use?|Ge'ez|Geez;Fidel;Ethiopic;Fidäl|Arabic;Latin|ev m|Geʽez script|Amharic
+Which language is used across the federal state?|Amharic||Swahili;Somali|ev e|Amharic|(Ethiopia|official)
+Which rare red-coated wild dog lives in the Bale Mountains?|Ethiopian wolf|Wolf;Simien fox;Red fox|Jackal;Hyena|ev m|Ethiopian wolf|Bale
+Which movement took its name from the last emperor?|Rastafari|Rastafarian;Rastafarianism;Rasta|Hare Krishna|ev m|Rastafari|(Haile|Ras Tafari)
+Which continental union has its head office here?|African Union|AU;The African Union|European Union|ev h|African Union|Addis
+Which January festival marks Jesus's baptism with water?|Timkat|Timket|Meskel;Genna|cu m|Timkat|(baptism|Epiphany)
+Which festival with yellow daisies and a bonfire is in September?|Meskel|Meskal|Timkat|cu h|Meskel|(bonfire|September)
+Which shoulder-shaking dance is a must?|Eskista|Iskista|Salsa;Kizomba|cu m|Eskista|(shoulder|dance)
+Which jazz style did Mulatu Astatke make?|Ethio-jazz|Ethio jazz;Ethiojazz|Afrobeat|cu h|Mulatu Astatke|(Ethio-jazz|jazz)
+Which singer born Abel has parents from here?|The Weeknd|Weeknd|Drake;Usher|cu e|The Weeknd|Ethiopia
+Which hockey-like game is played at Christmas?|Genna|Gena;Ganna|Polo|sp h|Genna|(hockey|Christmas)
+Who ran the 1960 Olympic marathon barefoot?|Abebe Bikila|Bikila;Abebe|Haile Gebrselassie|sp e|Abebe Bikila|barefoot
+Which smiling runner won 10,000 m gold in 1996 and 2000?|Gebrselassie|Haile Gebrselassie;Haile;Gebreselassie|Bekele;Bikila|sp e|Haile Gebrselassie|10,000
+Which runner won 10,000 m gold in 2004 and 2008?|Bekele|Kenenisa Bekele;Kenenisa|Mo Farah|sp m|Kenenisa Bekele|(2008|10,000)
+Which woman runner won the 5,000 and 10,000 m in Beijing?|Tirunesh Dibaba|Dibaba;Tirunesh|Derartu Tulu|sp m|Tirunesh Dibaba|(2008|Beijing)
+Who was the first black African woman to win Olympic gold, in 1992?|Derartu Tulu|Tulu;Derartu|Dibaba|sp h|Derartu Tulu|(first|1992)

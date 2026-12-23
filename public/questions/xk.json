@@ -1,0 +1,740 @@
+[
+  {
+    "id": "xk-001",
+    "text": "In which year did Kosovo declare independence?",
+    "answer": "2008",
+    "accept": [],
+    "reject": [
+      "1999",
+      "2005"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2008_Kosovo_declaration_of_independence",
+    "checked": true
+  },
+  {
+    "id": "xk-002",
+    "text": "Who was the peaceful leader and first president?",
+    "answer": "Ibrahim Rugova",
+    "accept": [
+      "Rugova"
+    ],
+    "reject": [
+      "Hashim Thaçi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ibrahim_Rugova",
+    "checked": true
+  },
+  {
+    "id": "xk-003",
+    "text": "Which empire ruled here for five centuries?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottomans",
+      "Ottoman Empire",
+      "Turkish"
+    ],
+    "reject": [
+      "Roman",
+      "Austrian"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-004",
+    "text": "Which old name was used for the ancient land here?",
+    "answer": "Dardania",
+    "accept": [],
+    "reject": [
+      "Illyria",
+      "Macedonia"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Dardania",
+    "checked": true
+  },
+  {
+    "id": "xk-005",
+    "text": "Which Roman town ruins are near Lipjan?",
+    "answer": "Ulpiana",
+    "accept": [],
+    "reject": [
+      "Stobi"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ulpiana",
+    "checked": true
+  },
+  {
+    "id": "xk-006",
+    "text": "Which league was formed here in 1878?",
+    "answer": "Prizren",
+    "accept": [
+      "League of Prizren",
+      "Prizren League"
+    ],
+    "reject": [
+      "Hanseatic"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/League_of_Prizren",
+    "checked": true
+  },
+  {
+    "id": "xk-007",
+    "text": "What is the capital?",
+    "answer": "Pristina",
+    "accept": [
+      "Prishtina",
+      "Prishtinë"
+    ],
+    "reject": [
+      "Prizren",
+      "Tirana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pristina",
+    "checked": true
+  },
+  {
+    "id": "xk-008",
+    "text": "Which old city has a stone bridge and a fortress?",
+    "answer": "Prizren",
+    "accept": [],
+    "reject": [
+      "Peja",
+      "Gjakova"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prizren",
+    "checked": true
+  },
+  {
+    "id": "xk-009",
+    "text": "Which city lies by the Rugova Gorge?",
+    "answer": "Peja",
+    "accept": [
+      "Peć",
+      "Pec",
+      "Pejë"
+    ],
+    "reject": [
+      "Mitrovica"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rugova_Canyon",
+    "checked": true
+  },
+  {
+    "id": "xk-010",
+    "text": "Which marble cave is close to the capital?",
+    "answer": "Gadime",
+    "accept": [
+      "Gadime Cave"
+    ],
+    "reject": [
+      "Postojna"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marble_Cave%2C_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-011",
+    "text": "Which mountain is counted as the highest?",
+    "answer": "Gjeravica",
+    "accept": [
+      "Velika Rudoka",
+      "Rudoka",
+      "Rudoka e Madhe",
+      "Đeravica",
+      "Deravica"
+    ],
+    "reject": [
+      "Korab"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Velika_Rudoka",
+    "checked": true
+  },
+  {
+    "id": "xk-012",
+    "text": "Which ski resort is in the Šar Mountains?",
+    "answer": "Brezovica",
+    "accept": [],
+    "reject": [
+      "Bansko"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brezovica_ski_resort",
+    "checked": true
+  },
+  {
+    "id": "xk-013",
+    "text": "Which giant yellow letters sign gets a new coat each year?",
+    "answer": "Newborn",
+    "accept": [
+      "NEWBORN"
+    ],
+    "reject": [
+      "Welcome"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Newborn_monument",
+    "checked": true
+  },
+  {
+    "id": "xk-014",
+    "text": "Which strange domed building in the capital holds books?",
+    "answer": "Library",
+    "accept": [
+      "National Library",
+      "The National Library",
+      "National Library of Kosovo",
+      "Library of Kosovo"
+    ],
+    "reject": [
+      "British Library"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Library_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-015",
+    "text": "Which animals are cared for in a forest sanctuary near the capital?",
+    "answer": "Bears",
+    "accept": [
+      "Bear",
+      "Brown bears"
+    ],
+    "reject": [
+      "Wolves",
+      "Lynx"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bear_Sanctuary_Prishtina",
+    "checked": true
+  },
+  {
+    "id": "xk-016",
+    "text": "Which old town has the longest Ottoman bazaar here?",
+    "answer": "Gjakova",
+    "accept": [
+      "Đakovica",
+      "Djakovica"
+    ],
+    "reject": [
+      "Ferizaj"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gjakova",
+    "checked": true
+  },
+  {
+    "id": "xk-017",
+    "text": "Which country lies to the south-west?",
+    "answer": "Albania",
+    "accept": [],
+    "reject": [
+      "Greece",
+      "Bulgaria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-018",
+    "text": "Which waterfall falls near Peja?",
+    "answer": "White Drin",
+    "accept": [
+      "Radavc",
+      "White Drin Waterfall",
+      "Radavac"
+    ],
+    "reject": [
+      "Mirusha"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/White_Drin",
+    "checked": true
+  },
+  {
+    "id": "xk-019",
+    "text": "Which layered pancake pie is cooked under hot coals?",
+    "answer": "Flija",
+    "accept": [
+      "Fli",
+      "Flia"
+    ],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flia",
+    "checked": true
+  },
+  {
+    "id": "xk-020",
+    "text": "Which filled filo pie is for breakfast?",
+    "answer": "Burek",
+    "accept": [
+      "Byrek",
+      "Pite",
+      "Börek"
+    ],
+    "reject": [
+      "Pizza"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kosovan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "xk-021",
+    "text": "Which strong fruit spirit is drunk?",
+    "answer": "Rakia",
+    "accept": [
+      "Raki",
+      "Rakija"
+    ],
+    "reject": [
+      "Vodka",
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rakia",
+    "checked": true
+  },
+  {
+    "id": "xk-022",
+    "text": "Which red pepper spread is made in autumn?",
+    "answer": "Ajvar",
+    "accept": [],
+    "reject": [
+      "Pesto",
+      "Salsa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ajvar",
+    "checked": true
+  },
+  {
+    "id": "xk-023",
+    "text": "Which wine town is in the south-west?",
+    "answer": "Rahovec",
+    "accept": [
+      "Orahovac"
+    ],
+    "reject": [
+      "Prizren"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rahovec",
+    "checked": true
+  },
+  {
+    "id": "xk-024",
+    "text": "Which corn bread is baked with milk or spinach?",
+    "answer": "Leqenik",
+    "accept": [
+      "Leçenik",
+      "Krelan",
+      "Krelane",
+      "Pite misri"
+    ],
+    "reject": [
+      "Focaccia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Albanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "xk-025",
+    "text": "Which milk-soaked cake is very popular?",
+    "answer": "Trileçe",
+    "accept": [
+      "Trilece",
+      "Tres leches",
+      "Trileqe"
+    ],
+    "reject": [
+      "Tiramisu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tres_leches_cake",
+    "checked": true
+  },
+  {
+    "id": "xk-026",
+    "text": "What currency is used?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Lek",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-027",
+    "text": "What shape is in yellow on the flag?",
+    "answer": "Map",
+    "accept": [
+      "Map of Kosovo",
+      "The map",
+      "Country",
+      "Kosovo"
+    ],
+    "reject": [
+      "Eagle",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-028",
+    "text": "How many stars are on the flag?",
+    "answer": "6",
+    "accept": [
+      "Six"
+    ],
+    "reject": [
+      "5",
+      "12"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-029",
+    "text": "What colour is the background of the flag?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-030",
+    "text": "Which is the most spoken language?",
+    "answer": "Albanian",
+    "accept": [],
+    "reject": [
+      "Serbian",
+      "Turkish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Demographics_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-031",
+    "text": "Which month has Independence Day?",
+    "answer": "February",
+    "accept": [],
+    "reject": [
+      "June",
+      "November"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kosovo_Independence_Day",
+    "checked": true
+  },
+  {
+    "id": "xk-032",
+    "text": "What record does the population hold in Europe?",
+    "answer": "Youngest",
+    "accept": [
+      "The youngest"
+    ],
+    "reject": [
+      "Oldest"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Demographics_of_Kosovo",
+    "checked": true
+  },
+  {
+    "id": "xk-033",
+    "text": "Which US president has a boulevard and statue here?",
+    "answer": "Bill Clinton",
+    "accept": [
+      "Clinton"
+    ],
+    "reject": [
+      "Obama",
+      "Reagan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bill_Clinton_Boulevard",
+    "checked": true
+  },
+  {
+    "id": "xk-034",
+    "text": "Which felt white cap do older men wear?",
+    "answer": "Plis",
+    "accept": [
+      "Qeleshe",
+      "Plisi",
+      "Qeleshja"
+    ],
+    "reject": [
+      "Fez",
+      "Kalpak"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qeleshe",
+    "checked": true
+  },
+  {
+    "id": "xk-035",
+    "text": "Which pop star of \"New Rules\" has parents from here?",
+    "answer": "Dua Lipa",
+    "accept": [
+      "Lipa"
+    ],
+    "reject": [
+      "Rita Ora"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dua_Lipa",
+    "checked": true
+  },
+  {
+    "id": "xk-036",
+    "text": "Which singer of \"R.I.P.\" was born in Pristina?",
+    "answer": "Rita Ora",
+    "accept": [
+      "Ora"
+    ],
+    "reject": [
+      "Dua Lipa",
+      "Era Istrefi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rita_Ora",
+    "checked": true
+  },
+  {
+    "id": "xk-037",
+    "text": "Which singer had a hit with \"Bonbon\"?",
+    "answer": "Era Istrefi",
+    "accept": [
+      "Era",
+      "Istrefi"
+    ],
+    "reject": [
+      "Rita Ora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Era_Istrefi",
+    "checked": true
+  },
+  {
+    "id": "xk-038",
+    "text": "Which documentary film festival is held in Prizren?",
+    "answer": "DokuFest",
+    "accept": [
+      "Doku Fest",
+      "Dokufest"
+    ],
+    "reject": [
+      "Sundance"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dokufest",
+    "checked": true
+  },
+  {
+    "id": "xk-039",
+    "text": "Which 2021 film about women making ajvar won at Sundance?",
+    "answer": "Hive",
+    "accept": [
+      "Zgjoi"
+    ],
+    "reject": [
+      "Honeyland"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hive_(2021_film)",
+    "checked": true
+  },
+  {
+    "id": "xk-040",
+    "text": "Which nun with a Nobel has a cathedral named after her in the capital?",
+    "answer": "Mother Teresa",
+    "accept": [
+      "Saint Teresa",
+      "Teresa"
+    ],
+    "reject": [
+      "Joan of Arc"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Mother_Teresa",
+    "checked": true
+  },
+  {
+    "id": "xk-041",
+    "text": "Which summer music festival did Dua Lipa's family start?",
+    "answer": "Sunny Hill",
+    "accept": [
+      "Sunny Hill Festival"
+    ],
+    "reject": [
+      "Exit",
+      "Tomorrowland"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sunny_Hill_Festival",
+    "checked": true
+  },
+  {
+    "id": "xk-042",
+    "text": "Which martial art has brought all the Olympic golds?",
+    "answer": "Judo",
+    "accept": [],
+    "reject": [
+      "Karate",
+      "Boxing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kosovo_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "xk-043",
+    "text": "Who won the first Olympic gold, in Rio?",
+    "answer": "Kelmendi",
+    "accept": [
+      "Majlinda Kelmendi"
+    ],
+    "reject": [
+      "Nora Gjakova"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Majlinda_Kelmendi",
+    "checked": true
+  },
+  {
+    "id": "xk-044",
+    "text": "Which judoka won gold in Tokyo at under 48 kg?",
+    "answer": "Krasniqi",
+    "accept": [
+      "Distria Krasniqi"
+    ],
+    "reject": [
+      "Kelmendi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Distria_Krasniqi",
+    "checked": true
+  },
+  {
+    "id": "xk-045",
+    "text": "Which striker Vedat scored in LaLiga for Mallorca?",
+    "answer": "Muriqi",
+    "accept": [
+      "Vedat Muriqi"
+    ],
+    "reject": [
+      "Rashica"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vedat_Muriqi",
+    "checked": true
+  },
+  {
+    "id": "xk-046",
+    "text": "What are the footballers called?",
+    "answer": "Dardanians",
+    "accept": [
+      "Dardanët",
+      "Dardanet",
+      "The Dardanians"
+    ],
+    "reject": [
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kosovo_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "xk-047",
+    "text": "In which year did Kosovo join FIFA?",
+    "answer": "2016",
+    "accept": [],
+    "reject": [
+      "2008",
+      "2012"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kosovo_national_football_team",
+    "checked": true
+  }
+]

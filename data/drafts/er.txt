@@ -1,0 +1,42 @@
+Which European country ruled Eritrea from 1890?|Italy||Britain;France|hi e|Italian Eritrea|Ital
+In which year did Eritrea become independent?|1993||1991;1962|hi e|Eritrea|1993
+From which neighbour did Eritrea become independent?|Ethiopia||Italy;Sudan|hi e|Eritrean War of Independence|Ethiopia
+How many years did the independence war last: 3, 10 or 30?|30|Thirty|3;10|hi m|Eritrean War of Independence|(1961|30)
+Which ancient port served the Aksumite kingdom?|Adulis||Zanzibar|hi h|Adulis|(port|Aksum)
+Which mountain town was the fighters' trench base?|Nakfa||Keren|hi h|Nakfa, Eritrea|(war|EPLF|town)
+What is the capital?|Asmara|Asmera|Massawa;Keren|pl e|Asmara|capital
+Which main port has coral-built houses?|Massawa|Mitsiwa|Assab|pl e|Massawa|(port|coral)
+Which sea has a long coastline here?|Red Sea|The Red Sea|Black Sea|pl e|Eritrea|Red Sea
+Which islands off the coast are a marine park?|Dahlak|Dahlak Islands;Dahlak Archipelago|Socotra|pl m|Dahlak Archipelago|(island|Red Sea)
+Which aeroplane-shaped petrol station is in the capital?|Fiat Tagliero|Tagliero|Cinema Impero|pl m|Fiat Tagliero Building|(airplane|aeroplane|aircraft)
+Which art deco cinema opened in 1937?|Cinema Impero|Impero|Roma|pl h|Cinema Impero|(1937|Art Deco)
+Which second city has a camel and livestock market?|Keren||Assab|pl m|Keren, Eritrea|(second|market)
+Which southern port is near the Bab-el-Mandeb?|Assab|Asseb|Massawa|pl h|Assab|port
+Which highest mountain is in the south?|Emba Soira|Soira|Ras Dashen|pl h|Emba Soira|highest
+The old steam railway climbs from Massawa to which city?|Asmara|Asmera|Keren;Assab|pl h|Eritrean Railway|(Asmara|steam)
+Why is the capital on UNESCO's list: for modernist ...?|Architecture|Buildings;Building|Food;Music|pl m|Asmara|(architectur)
+Which sour flatbread is eaten with stew?|Injera|Taita|Naan|fo e|Injera|Eritrea
+Which spicy meat stew is Sunday lunch?|Zigni|Tsebhi;Zigni stew|Goulash|fo m|Eritrean cuisine|([Zz]igni|[Tt]sebhi)
+Which hot drink has a long three-cup ceremony?|Coffee|Bun|Tea|fo e|Coffee ceremony of Ethiopia and Eritrea|coffee
+What are the coffee's three rounds: awel, kalai and ...?|Bereka|Baraka|Jebena|fo h|Coffee ceremony of Ethiopia and Eritrea|([Bb]ere[kc]a|[Bb]araka)
+Which stiff porridge ring holds spiced butter in the middle?|Ga'at|Gaat;Genfo;Akelet|Polenta|fo m|Ga'at|([Gg]a'?at|porridge)
+Which home-made beer is called suwa: brewed from which grain?|Sorghum|Barley;Millet;Teff|Rice|fo h|Eritrean cuisine|([Ss]orghum|[Ss]u?wa|barley)
+Which pasta dish is found in every café?|Spaghetti|Lasagna;Pasta;Lasagne|Ramen|fo e|Eritrean cuisine|(pasta|[Ss]paghetti|[Ll]asagn)
+What currency is used?|Nakfa|Eritrean nakfa|Birr;Lira|ev e|Eritrean nakfa|currency
+Which triangle colour is on the flag's left?|Red||Blue;Green|ev e|Flag of Eritrea|red
+What golden plant wreath is on the flag?|Olive|Olive branch;Olive wreath|Laurel;Palm|ev m|Flag of Eritrea|olive
+Which animal is on the coat of arms?|Camel|Dromedary|Lion;Eagle|ev e|Emblem of Eritrea|camel
+Which language is the most widely spoken?|Tigrinya|Tigrigna|Amharic;Italian|ev e|Tigrinya language|Eritrea
+How many ethnic groups are officially counted?|9|Nine|5;80|ev m|Demographics of Eritrea|nine
+Which month has Independence Day?|May||July;January|ev h|Public holidays in Eritrea|May
+What white cotton dress do women wear?|Zuria|Habesha kemis;Kemis;Netsela;Kemis zuria|Sari|cu m|Habesha kemis|(Eritrea|dress)
+Which five- or six-string lyre is plucked?|Krar|Kirar|Oud;Harp|cu h|Krar|(lyre|string)
+Which shoulder-shaking circle dance is at weddings?|Guayla|Kuda;Quda;Eskista|Salsa|cu h|Music of Eritrea|([Gg]uayla|[Kk]uda|shoulder)
+Which freedom singer in Tigrinya was a refugee star?|Yemane Barya|Yemane Baria;Yemane Ghebremichael;Barya|Helen Meles|cu h|Yemane Barya|(sing|Eritrea)
+Which comedian Tiffany took citizenship here?|Haddish|Tiffany Haddish|Pollard|cu m|Tiffany Haddish|Eritrea
+Which wheeled sport is the national passion?|Cycling|Bike racing;Bicycle racing;Cycle racing|Motor racing|sp e|Sport in Eritrea|[Cc]ycling
+Which sprinter won three stages of the 2024 Tour de France?|Biniam Girmay|Girmay;Biniam;Bini|Daniel Teklehaimanot|sp e|Biniam Girmay|2024
+Which rider first wore the polka-dot jersey in 2015?|Teklehaimanot|Daniel Teklehaimanot|Girmay|sp m|Daniel Teklehaimanot|2015
+Which runner won the first Olympic medal, in 2004?|Tadese|Zersenay Tadese;Zersenay|Bekele|sp m|Zersenay Tadese|(2004|first)
+Which marathon runner was world champion at 19?|Ghebreslassie|Ghirmay Ghebreslassie|Tadese|sp h|Ghirmay Ghebreslassie|(world|champion)
+Which colour jersey did Girmay win at the 2024 Tour?|Green|Points|Yellow;White|sp m|Biniam Girmay|(green|points)

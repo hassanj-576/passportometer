@@ -1,0 +1,692 @@
+[
+  {
+    "id": "ug-001",
+    "text": "Which country ruled Uganda until 1962?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Protectorate_of_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-002",
+    "text": "In which year did Uganda become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1971"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-003",
+    "text": "Which general took power in 1971?",
+    "answer": "Idi Amin",
+    "accept": [
+      "Amin"
+    ],
+    "reject": [
+      "Obote",
+      "Museveni"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Idi_Amin",
+    "checked": true
+  },
+  {
+    "id": "ug-004",
+    "text": "Which old kingdom gave the country its name?",
+    "answer": "Buganda",
+    "accept": [],
+    "reject": [
+      "Bunyoro",
+      "Toro"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buganda",
+    "checked": true
+  },
+  {
+    "id": "ug-005",
+    "text": "What title does the king of Buganda have?",
+    "answer": "Kabaka",
+    "accept": [],
+    "reject": [
+      "Omukama",
+      "Emir"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kabaka_of_Buganda",
+    "checked": true
+  },
+  {
+    "id": "ug-006",
+    "text": "Which president has led since 1986?",
+    "answer": "Museveni",
+    "accept": [
+      "Yoweri Museveni"
+    ],
+    "reject": [
+      "Obote"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yoweri_Museveni",
+    "checked": true
+  },
+  {
+    "id": "ug-007",
+    "text": "Which airport was the 1976 hostage rescue at?",
+    "answer": "Entebbe",
+    "accept": [],
+    "reject": [
+      "Kampala"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Entebbe_raid",
+    "checked": true
+  },
+  {
+    "id": "ug-008",
+    "text": "What is the capital?",
+    "answer": "Kampala",
+    "accept": [],
+    "reject": [
+      "Entebbe",
+      "Jinja"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kampala",
+    "checked": true
+  },
+  {
+    "id": "ug-009",
+    "text": "Which great lake is on the south side?",
+    "answer": "Victoria",
+    "accept": [
+      "Lake Victoria"
+    ],
+    "reject": [
+      "Tana",
+      "Malawi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "checked": true
+  },
+  {
+    "id": "ug-010",
+    "text": "Which town is at the source of the White Nile?",
+    "answer": "Jinja",
+    "accept": [],
+    "reject": [
+      "Gulu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jinja%2C_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-011",
+    "text": "Which forest park is famous for gorillas?",
+    "answer": "Bwindi",
+    "accept": [
+      "Bwindi Impenetrable",
+      "Bwindi Impenetrable National Park",
+      "Mgahinga"
+    ],
+    "reject": [
+      "Serengeti"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ug-012",
+    "text": "Which snowy mountains are \"of the Moon\"?",
+    "answer": "Rwenzori",
+    "accept": [
+      "Ruwenzori",
+      "Rwenzori Mountains",
+      "Rwenzoris"
+    ],
+    "reject": [
+      "Elgon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rwenzori_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ug-013",
+    "text": "Mount Stanley's highest point is which peak?",
+    "answer": "Margherita",
+    "accept": [
+      "Margherita Peak",
+      "Mount Stanley"
+    ],
+    "reject": [
+      "Speke"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Stanley",
+    "checked": true
+  },
+  {
+    "id": "ug-014",
+    "text": "Which waterfall squeezes the Nile through a 7 m gap?",
+    "answer": "Murchison",
+    "accept": [
+      "Murchison Falls",
+      "Kabalega"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Murchison_Falls",
+    "checked": true
+  },
+  {
+    "id": "ug-015",
+    "text": "Which park has tree-climbing lions?",
+    "answer": "Queen Elizabeth",
+    "accept": [
+      "Queen Elizabeth National Park",
+      "Ishasha"
+    ],
+    "reject": [
+      "Kidepo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Queen_Elizabeth_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ug-016",
+    "text": "Which imaginary line crosses the road south of the capital?",
+    "answer": "Equator",
+    "accept": [
+      "The equator"
+    ],
+    "reject": [
+      "Tropic of Cancer"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-017",
+    "text": "Which royal tombs are on UNESCO's list?",
+    "answer": "Kasubi",
+    "accept": [
+      "Kasubi Tombs"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+    "checked": true
+  },
+  {
+    "id": "ug-018",
+    "text": "Which old volcano is on the Kenyan border?",
+    "answer": "Elgon",
+    "accept": [
+      "Mount Elgon"
+    ],
+    "reject": [
+      "Kilimanjaro"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Elgon",
+    "checked": true
+  },
+  {
+    "id": "ug-019",
+    "text": "Which rolled chapati with eggs is a street hit?",
+    "answer": "Rolex",
+    "accept": [
+      "Rolex chapati"
+    ],
+    "reject": [
+      "Omega",
+      "Burrito"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rolex_(food)",
+    "checked": true
+  },
+  {
+    "id": "ug-020",
+    "text": "Which mashed green banana is the staple?",
+    "answer": "Matoke",
+    "accept": [
+      "Matooke"
+    ],
+    "reject": [
+      "Fufu",
+      "Ugali"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Matoke",
+    "checked": true
+  },
+  {
+    "id": "ug-021",
+    "text": "Which purple nut sauce goes on matoke?",
+    "answer": "Groundnut",
+    "accept": [
+      "Groundnut sauce",
+      "Peanut",
+      "G-nut",
+      "G-nut sauce",
+      "Binyebwa",
+      "Ebinyebwa"
+    ],
+    "reject": [
+      "Pesto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ug-022",
+    "text": "Which stew is steamed in banana leaves?",
+    "answer": "Luwombo",
+    "accept": [
+      "Oluwombo"
+    ],
+    "reject": [
+      "Tagine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luwombo",
+    "checked": true
+  },
+  {
+    "id": "ug-023",
+    "text": "Which insects are fried as a seasonal treat?",
+    "answer": "Grasshoppers",
+    "accept": [
+      "Nsenene",
+      "Grasshopper",
+      "Bush crickets",
+      "Crickets"
+    ],
+    "reject": [
+      "Ants",
+      "Bees"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nsenene",
+    "checked": true
+  },
+  {
+    "id": "ug-024",
+    "text": "Which banana gin is famous?",
+    "answer": "Waragi",
+    "accept": [
+      "Uganda Waragi"
+    ],
+    "reject": [
+      "Konyagi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waragi",
+    "checked": true
+  },
+  {
+    "id": "ug-025",
+    "text": "Which hot drink is the top export?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Tea",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-026",
+    "text": "Which lake fish is sold with chips on the shore?",
+    "answer": "Tilapia",
+    "accept": [
+      "Nile perch"
+    ],
+    "reject": [
+      "Salmon",
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ug-027",
+    "text": "Which stiff maize porridge is called posho or ...?",
+    "answer": "Ugali",
+    "accept": [
+      "Kawunga",
+      "Sadza",
+      "Nsima"
+    ],
+    "reject": [
+      "Couscous"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "ug-028",
+    "text": "What currency is used?",
+    "answer": "Shilling",
+    "accept": [
+      "Ugandan shilling"
+    ],
+    "reject": [
+      "Franc",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugandan_shilling",
+    "checked": true
+  },
+  {
+    "id": "ug-029",
+    "text": "Which bird is on the flag?",
+    "answer": "Crested crane",
+    "accept": [
+      "Crane",
+      "Grey crowned crane",
+      "Crowned crane"
+    ],
+    "reject": [
+      "Eagle",
+      "Stork"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-030",
+    "text": "What are the flag's colours: black, yellow and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-031",
+    "text": "What are the motorbike taxis called?",
+    "answer": "Boda boda",
+    "accept": [
+      "Boda-boda",
+      "Boda",
+      "Bodaboda"
+    ],
+    "reject": [
+      "Tuk-tuk",
+      "Matatu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boda_boda",
+    "checked": true
+  },
+  {
+    "id": "ug-032",
+    "text": "What long dress with pointed shoulders do women wear?",
+    "answer": "Gomesi",
+    "accept": [
+      "Busuuti",
+      "Gomes"
+    ],
+    "reject": [
+      "Sari",
+      "Kanga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gomesi",
+    "checked": true
+  },
+  {
+    "id": "ug-033",
+    "text": "Which language is official with English?",
+    "answer": "Swahili",
+    "accept": [
+      "Kiswahili"
+    ],
+    "reject": [
+      "Luganda",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-034",
+    "text": "Which tree's bark is beaten into cloth?",
+    "answer": "Fig",
+    "accept": [
+      "Mutuba",
+      "Fig tree",
+      "Ficus"
+    ],
+    "reject": [
+      "Oak",
+      "Baobab"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Barkcloth",
+    "checked": true
+  },
+  {
+    "id": "ug-035",
+    "text": "Which month has Independence Day?",
+    "answer": "October",
+    "accept": [],
+    "reject": [
+      "June",
+      "January"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Uganda",
+    "checked": true
+  },
+  {
+    "id": "ug-036",
+    "text": "\"The Last King of ...\": which film has Forest Whitaker as Amin?",
+    "answer": "Scotland",
+    "accept": [
+      "The Last King of Scotland",
+      "Last King of Scotland"
+    ],
+    "reject": [
+      "England"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Last_King_of_Scotland_(film)",
+    "checked": true
+  },
+  {
+    "id": "ug-037",
+    "text": "Which Disney film is about a chess girl from Katwe?",
+    "answer": "Queen of Katwe",
+    "accept": [
+      "Katwe",
+      "The Queen of Katwe"
+    ],
+    "reject": [
+      "Moana"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Queen_of_Katwe",
+    "checked": true
+  },
+  {
+    "id": "ug-038",
+    "text": "Which singer ran for president in 2021?",
+    "answer": "Bobi Wine",
+    "accept": [
+      "Bobi",
+      "Robert Kyagulanyi"
+    ],
+    "reject": [
+      "Jose Chameleone"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bobi_Wine",
+    "checked": true
+  },
+  {
+    "id": "ug-039",
+    "text": "Which action film from Wakaliwood is \"Who Killed Captain ...\"?",
+    "answer": "Alex",
+    "accept": [],
+    "reject": [
+      "America"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Who_Killed_Captain_Alex%3F",
+    "checked": true
+  },
+  {
+    "id": "ug-040",
+    "text": "Which hurdler won the first gold in 1972?",
+    "answer": "Akii-Bua",
+    "accept": [
+      "John Akii-Bua",
+      "Akii Bua"
+    ],
+    "reject": [
+      "Kiprotich"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_Akii-Bua",
+    "checked": true
+  },
+  {
+    "id": "ug-041",
+    "text": "Which runner won 5,000 m gold in Tokyo and 10,000 m in Paris?",
+    "answer": "Cheptegei",
+    "accept": [
+      "Joshua Cheptegei"
+    ],
+    "reject": [
+      "Kiplimo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joshua_Cheptegei",
+    "checked": true
+  },
+  {
+    "id": "ug-042",
+    "text": "Which marathon runner won gold in London in 2012?",
+    "answer": "Kiprotich",
+    "accept": [
+      "Stephen Kiprotich"
+    ],
+    "reject": [
+      "Kipchoge"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stephen_Kiprotich",
+    "checked": true
+  },
+  {
+    "id": "ug-043",
+    "text": "Which steeplechaser won gold in Tokyo?",
+    "answer": "Chemutai",
+    "accept": [
+      "Peruth Chemutai"
+    ],
+    "reject": [
+      "Jebet"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Peruth_Chemutai",
+    "checked": true
+  },
+  {
+    "id": "ug-044",
+    "text": "What are the footballers called?",
+    "answer": "Cranes",
+    "accept": [
+      "The Cranes"
+    ],
+    "reject": [
+      "Lions",
+      "Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uganda_national_football_team",
+    "checked": true
+  }
+]

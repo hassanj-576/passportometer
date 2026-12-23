@@ -1,0 +1,739 @@
+[
+  {
+    "id": "va-001",
+    "text": "Who is the head of the state?",
+    "answer": "Pope",
+    "accept": [
+      "The Pope",
+      "The pope"
+    ],
+    "reject": [
+      "King",
+      "President"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-002",
+    "text": "In which year did the Vatican become a state?",
+    "answer": "1929",
+    "accept": [],
+    "reject": [
+      "1870",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-003",
+    "text": "Which treaties created the state?",
+    "answer": "Lateran",
+    "accept": [
+      "Lateran Treaty",
+      "Lateran Pacts",
+      "The Lateran Treaty"
+    ],
+    "reject": [
+      "Versailles"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lateran_Treaty",
+    "checked": true
+  },
+  {
+    "id": "va-004",
+    "text": "Which saint is said to be buried under the great church?",
+    "answer": "Peter",
+    "accept": [
+      "Saint Peter",
+      "St Peter"
+    ],
+    "reject": [
+      "Paul",
+      "Mark"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Peter's_tomb",
+    "checked": true
+  },
+  {
+    "id": "va-005",
+    "text": "Which pope began the new great church in 1506?",
+    "answer": "Julius II",
+    "accept": [
+      "Julius"
+    ],
+    "reject": [
+      "Leo X",
+      "Sixtus"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pope_Julius_II",
+    "checked": true
+  },
+  {
+    "id": "va-006",
+    "text": "Which Polish pope led for 26 years?",
+    "answer": "John Paul II",
+    "accept": [
+      "John Paul",
+      "Karol Wojtyła",
+      "Wojtyla"
+    ],
+    "reject": [
+      "Benedict XVI"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+    "checked": true
+  },
+  {
+    "id": "va-007",
+    "text": "Which country did Pope Francis come from?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [
+      "Brazil",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pope_Francis",
+    "checked": true
+  },
+  {
+    "id": "va-008",
+    "text": "What new name did the pope of 2025 take?",
+    "answer": "Leo XIV",
+    "accept": [
+      "Leo",
+      "Pope Leo",
+      "Pope Leo XIV"
+    ],
+    "reject": [
+      "Francis",
+      "Pius"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
+    "checked": true
+  },
+  {
+    "id": "va-009",
+    "text": "Which city surrounds it on all sides?",
+    "answer": "Rome",
+    "accept": [
+      "Roma"
+    ],
+    "reject": [
+      "Milan",
+      "Naples"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-010",
+    "text": "What record does it hold among countries?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest",
+      "Smallest country"
+    ],
+    "reject": [
+      "Oldest",
+      "Largest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-011",
+    "text": "Which great domed church is the main one?",
+    "answer": "St Peter's",
+    "accept": [
+      "Saint Peter's",
+      "St Peter's Basilica",
+      "St Peters",
+      "Saint Peter's Basilica"
+    ],
+    "reject": [
+      "St Paul's"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
+    "checked": true
+  },
+  {
+    "id": "va-012",
+    "text": "Which chapel has the painted ceiling?",
+    "answer": "Sistine",
+    "accept": [
+      "Sistine Chapel",
+      "The Sistine Chapel"
+    ],
+    "reject": [
+      "Pauline"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sistine_Chapel",
+    "checked": true
+  },
+  {
+    "id": "va-013",
+    "text": "Which river is close by?",
+    "answer": "Tiber",
+    "accept": [
+      "The Tiber",
+      "Tevere"
+    ],
+    "reject": [
+      "Arno",
+      "Po"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-014",
+    "text": "What tall Egyptian stone is in the middle of the square?",
+    "answer": "Obelisk",
+    "accept": [
+      "Vatican obelisk",
+      "An obelisk"
+    ],
+    "reject": [
+      "Sphinx",
+      "Pyramid"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._Peter's_Square",
+    "checked": true
+  },
+  {
+    "id": "va-015",
+    "text": "Who designed the square's curved columns?",
+    "answer": "Bernini",
+    "accept": [
+      "Gian Lorenzo Bernini"
+    ],
+    "reject": [
+      "Michelangelo",
+      "Borromini"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/St._Peter's_Square",
+    "checked": true
+  },
+  {
+    "id": "va-016",
+    "text": "Which round castle by the river was a popes' refuge?",
+    "answer": "Sant'Angelo",
+    "accept": [
+      "Castel Sant'Angelo",
+      "Castel Sant Angelo",
+      "Sant Angelo"
+    ],
+    "reject": [
+      "Gandolfo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Castel_Sant'Angelo",
+    "checked": true
+  },
+  {
+    "id": "va-017",
+    "text": "Which hill town has the popes' summer palace?",
+    "answer": "Castel Gandolfo",
+    "accept": [
+      "Gandolfo"
+    ],
+    "reject": [
+      "Tivoli",
+      "Assisi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Castel_Gandolfo",
+    "checked": true
+  },
+  {
+    "id": "va-018",
+    "text": "What green area covers about half of the state?",
+    "answer": "Gardens",
+    "accept": [
+      "Vatican Gardens",
+      "Garden",
+      "The gardens"
+    ],
+    "reject": [
+      "Vineyards",
+      "Forest"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gardens_of_Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-019",
+    "text": "What is odd about its railway: it is the world's ...?",
+    "answer": "Shortest",
+    "accept": [
+      "The shortest",
+      "Smallest"
+    ],
+    "reject": [
+      "Longest",
+      "Oldest"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatican_Railway",
+    "checked": true
+  },
+  {
+    "id": "va-020",
+    "text": "Which spiral thing leads out of the museums?",
+    "answer": "Staircase",
+    "accept": [
+      "Stairs",
+      "Bramante Staircase",
+      "Stairway",
+      "Spiral staircase"
+    ],
+    "reject": [
+      "Slide"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bramante_Staircase",
+    "checked": true
+  },
+  {
+    "id": "va-021",
+    "text": "What are the popes' colourful guards called?",
+    "answer": "Swiss Guard",
+    "accept": [
+      "Swiss Guards",
+      "Swiss",
+      "The Swiss Guard"
+    ],
+    "reject": [
+      "Beefeaters"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swiss_Guard",
+    "checked": true
+  },
+  {
+    "id": "va-022",
+    "text": "What colours are on the flag: white and ...?",
+    "answer": "Yellow",
+    "accept": [
+      "Gold"
+    ],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-023",
+    "text": "What crossed objects are on the flag?",
+    "answer": "Keys",
+    "accept": [
+      "Two keys",
+      "Key",
+      "Keys of heaven"
+    ],
+    "reject": [
+      "Swords",
+      "Arrows"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-024",
+    "text": "What currency is used?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Lira",
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-025",
+    "text": "What colour smoke means a new pope?",
+    "answer": "White",
+    "accept": [],
+    "reject": [
+      "Black",
+      "Grey"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Conclave",
+    "checked": true
+  },
+  {
+    "id": "va-026",
+    "text": "What is the meeting that picks a pope called?",
+    "answer": "Conclave",
+    "accept": [
+      "Papal conclave",
+      "The conclave"
+    ],
+    "reject": [
+      "Senate",
+      "Synod"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Conclave",
+    "checked": true
+  },
+  {
+    "id": "va-027",
+    "text": "Which men in red elect the pope?",
+    "answer": "Cardinals",
+    "accept": [
+      "Cardinal",
+      "The cardinals"
+    ],
+    "reject": [
+      "Bishops",
+      "Monks"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)",
+    "checked": true
+  },
+  {
+    "id": "va-028",
+    "text": "Under what age must a cardinal be to vote?",
+    "answer": "80",
+    "accept": [
+      "Eighty"
+    ],
+    "reject": [
+      "70",
+      "75"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Conclave",
+    "checked": true
+  },
+  {
+    "id": "va-029",
+    "text": "What bulletproof car carries the pope?",
+    "answer": "Popemobile",
+    "accept": [
+      "Pope mobile",
+      "The Popemobile"
+    ],
+    "reject": [
+      "Batmobile"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Popemobile",
+    "checked": true
+  },
+  {
+    "id": "va-030",
+    "text": "Which two-word blessing is for \"the city and the world\"?",
+    "answer": "Urbi et Orbi",
+    "accept": [],
+    "reject": [
+      "Habemus papam"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Urbi_et_Orbi",
+    "checked": true
+  },
+  {
+    "id": "va-031",
+    "text": "What two Latin words follow the smoke: \"Habemus ...\"?",
+    "answer": "Papam",
+    "accept": [],
+    "reject": [
+      "Papa",
+      "Regem"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Habemus_papam",
+    "checked": true
+  },
+  {
+    "id": "va-032",
+    "text": "How many square km is it, about: 0.5, 5 or 50?",
+    "answer": "0.5",
+    "accept": [
+      "Half",
+      "0.44",
+      "0.49",
+      "Half a km"
+    ],
+    "reject": [
+      "5",
+      "50"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City",
+    "checked": true
+  },
+  {
+    "id": "va-033",
+    "text": "Which news and radio voice started with Marconi in 1931?",
+    "answer": "Vatican Radio",
+    "accept": [
+      "Radio Vaticana",
+      "Radio"
+    ],
+    "reject": [
+      "BBC"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatican_Radio",
+    "checked": true
+  },
+  {
+    "id": "va-034",
+    "text": "Who painted the famous chapel ceiling?",
+    "answer": "Michelangelo",
+    "accept": [],
+    "reject": [
+      "Raphael",
+      "Leonardo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+    "checked": true
+  },
+  {
+    "id": "va-035",
+    "text": "Which scene shows two fingers nearly touching: \"The Creation of ...\"?",
+    "answer": "Adam",
+    "accept": [],
+    "reject": [
+      "Eve",
+      "Man"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+    "checked": true
+  },
+  {
+    "id": "va-036",
+    "text": "What marble sculpture shows Mary holding Jesus?",
+    "answer": "Pietà",
+    "accept": [
+      "Pieta",
+      "The Pietà"
+    ],
+    "reject": [
+      "David",
+      "Moses"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)",
+    "checked": true
+  },
+  {
+    "id": "va-037",
+    "text": "Which painter made \"The School of Athens\"?",
+    "answer": "Raphael",
+    "accept": [
+      "Raffaello"
+    ],
+    "reject": [
+      "Michelangelo",
+      "Titian"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_School_of_Athens",
+    "checked": true
+  },
+  {
+    "id": "va-038",
+    "text": "Which statue shows a priest and sons with sea snakes?",
+    "answer": "Laocoön",
+    "accept": [
+      "Laocoon",
+      "Laocoön and His Sons"
+    ],
+    "reject": [
+      "Apollo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laoco%C3%B6n_and_His_Sons",
+    "checked": true
+  },
+  {
+    "id": "va-039",
+    "text": "Which Dan Brown thriller is set here: \"Angels and ...\"?",
+    "answer": "Demons",
+    "accept": [
+      "& Demons"
+    ],
+    "reject": [
+      "Saints"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angels_%26_Demons",
+    "checked": true
+  },
+  {
+    "id": "va-040",
+    "text": "Which 2019 film has Hopkins and Pryce as \"The Two ...\"?",
+    "answer": "Popes",
+    "accept": [],
+    "reject": [
+      "Kings"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Two_Popes",
+    "checked": true
+  },
+  {
+    "id": "va-041",
+    "text": "Which 2024 film with Ralph Fiennes is about picking a pope?",
+    "answer": "Conclave",
+    "accept": [],
+    "reject": [
+      "The Two Popes"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Conclave_(film)",
+    "checked": true
+  },
+  {
+    "id": "va-042",
+    "text": "What is the pope's old papal ring called: Ring of the ...?",
+    "answer": "Fisherman",
+    "accept": [],
+    "reject": [
+      "Shepherd",
+      "King"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ring_of_the_Fisherman",
+    "checked": true
+  },
+  {
+    "id": "va-043",
+    "text": "What do priests and seminarians' football teams play: the ... Cup?",
+    "answer": "Clericus",
+    "accept": [
+      "Clericus Cup"
+    ],
+    "reject": [
+      "World"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Clericus_Cup",
+    "checked": true
+  },
+  {
+    "id": "va-044",
+    "text": "Which sport do the guards and museum staff play in a league?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "va-045",
+    "text": "Which bat and ball club was founded in 2013?",
+    "answer": "Cricket",
+    "accept": [
+      "St Peter's Cricket Club",
+      "Cricket club"
+    ],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatican_City_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "va-046",
+    "text": "Which two-wheel sport club joined the world body in 2021?",
+    "answer": "Cycling",
+    "accept": [
+      "Bike racing",
+      "Cycle racing"
+    ],
+    "reject": [
+      "Motocross"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vatican_Athletics",
+    "checked": true
+  }
+]

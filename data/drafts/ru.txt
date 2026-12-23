@@ -1,0 +1,54 @@
+Who was the first man in space?|Yuri Gagarin|Gagarin|Neil Armstrong;Titov|hi e|Yuri Gagarin|first
+Which tsar founded St Petersburg?|Peter the Great|Peter;Peter I|Ivan the Terrible;Nicholas II|hi m|Saint Petersburg|Peter
+Which empress wrote letters to Voltaire?|Catherine|Catherine the Great;Catherine II|Anna;Elizabeth|hi m|Catherine the Great|Voltaire
+Who was the last tsar?|Nicholas II|Nicholas|Alexander II;Peter|hi m|Nicholas II|last
+Which satellite went up first, in 1957?|Sputnik|Sputnik 1|Apollo;Laika|hi e|Sputnik 1|1957
+Which street dog flew to space?|Laika||Belka;Strelka|hi e|Laika|(dog|space)
+Which chemist drew up the periodic table?|Mendeleev|Dmitri Mendeleev;Dmitry Mendeleev|Pavlov|hi m|Dmitri Mendeleev|[Pp]eriodic
+Who was the first woman in space?|Tereshkova|Valentina Tereshkova|Sally Ride|hi h|Valentina Tereshkova|first
+What is the capital?|Moscow|Moskva|St Petersburg|pl e|Moscow|capital
+Which deepest lake is in Siberia?|Baikal|Lake Baikal|Ladoga;Caspian|pl e|Lake Baikal|deepest
+Which cathedral with coloured domes is on Red Square?|St Basil's|Saint Basil's;St Basil;St Basils;Saint Basil's Cathedral;St Basil's Cathedral|Kazan|pl m|Saint Basil's Cathedral|Red Square
+Which art museum fills the Winter Palace?|Hermitage|The Hermitage;Hermitage Museum;State Hermitage|Tretyakov|pl m|Hermitage Museum|Winter Palace
+Which railway goes from the capital to Vladivostok?|Trans-Siberian|Trans Siberian;Trans-Siberian Railway;Transsiberian|Orient Express|pl e|Trans-Siberian Railway|Vladivostok
+Which is Europe's longest river?|Volga||Don;Danube|pl m|Volga|longest
+Which mountains split Europe and Asia?|Urals|Ural;Ural Mountains;The Urals|Caucasus;Altai|pl m|Ural Mountains|(Europe|Asia)
+Which Caucasus peak is the highest in Europe?|Elbrus|Mount Elbrus|Mont Blanc|pl m|Mount Elbrus|highest
+Which far-eastern peninsula is full of volcanoes?|Kamchatka||Kola|pl h|Kamchatka Peninsula|volcan
+Which village is among the coldest places people live?|Oymyakon||Norilsk|pl h|Oymyakon|cold
+Which river runs through St Petersburg?|Neva||Volga;Moskva|pl h|Neva|(Petersburg|river)
+How many time zones does the country have?|11|Eleven|9;5|pl h|Time in Russia|(11|eleven)
+Which beetroot-free cabbage soup is an old classic?|Shchi|Schi;Shchy|Borscht|fo m|Shchi|cabbage
+Which small meat dumplings are boiled?|Pelmeni||Ravioli;Vareniki|fo e|Pelmeni|dumpling
+Which thin pancakes are for Maslenitsa?|Blini|Blin;Bliny;Blinis|Crêpes|fo e|Blini|pancake
+Which mayonnaise potato salad is on every New Year table?|Olivier|Olivier salad;Russian salad|Caesar|fo m|Olivier salad|(potato|New Year)
+Which black fish eggs are a luxury?|Caviar|Black caviar;Ikra|Roe|fo e|Caviar|(sturgeon|roe)
+Which clear spirit is the best known?|Vodka||Gin;Whisky|fo e|Vodka|Russia
+Which fermented bread drink is for summer?|Kvass|Kvas|Kombucha;Kefir|fo m|Kvass|(bread|rye)
+Which cold summer soup is made with kvass?|Okroshka||Gazpacho|fo h|Okroshka|(cold|kvass)
+Which beef dish in sour cream has a count's name?|Stroganoff|Beef Stroganoff;Beef stroganov;Stroganov|Wellington|fo e|Beef Stroganoff|(beef|sour cream)
+What is a big metal tea urn called?|Samovar||Teapot;Kettle|ev e|Samovar|(tea|water)
+Which nesting wooden dolls are a souvenir?|Matryoshka|Matryoshka doll;Matryoshka dolls;Russian dolls;Matrioshka;Babushka|Barbie|ev e|Matryoshka doll|doll
+What currency is used?|Ruble|Rouble;Russian ruble|Hryvnia;Euro|ev e|Russian ruble|currency
+Which alphabet is used?|Cyrillic|Russian|Latin;Greek|ev e|Russian alphabet|Cyrillic
+How many letters does the alphabet have?|33|Thirty-three;Thirty three|26;30|ev h|Russian alphabet|33
+What is a country house for weekends called?|Dacha||Izba;Villa|ev m|Dacha|(house|second home)
+What warm hat has ear flaps?|Ushanka||Beret;Kokoshnik|ev m|Ushanka|(ear|hat)
+Which steam bath is hit with birch twigs?|Banya||Sauna;Hammam|ev m|Russian bath|(steam|birch)
+What do people wear on their feet of thick felt?|Valenki|Valenok|Ugg;Moccasins|ev h|Valenki|felt
+Who wrote "War and Peace"?|Tolstoy|Leo Tolstoy|Dostoevsky;Chekhov|cu e|War and Peace|Tolstoy
+Who wrote "Crime and Punishment"?|Dostoevsky|Fyodor Dostoevsky;Dostoyevsky|Tolstoy;Gogol|cu m|Crime and Punishment|Dosto
+Who composed "Swan Lake"?|Tchaikovsky|Pyotr Tchaikovsky;Chaikovsky|Stravinsky;Rachmaninoff|cu e|Swan Lake|Tchaikovsky
+Which poet wrote "Eugene Onegin"?|Pushkin|Alexander Pushkin|Lermontov|cu m|Eugene Onegin|Pushkin
+Which theatre is the home of ballet in the capital?|Bolshoi|Bolshoi Theatre;The Bolshoi;Bolshoy|Mariinsky|cu e|Bolshoi Theatre|ballet
+Which jeweller made eggs for the tsars?|Fabergé|Faberge;Peter Carl Fabergé|Tiffany;Cartier|cu m|Fabergé egg|(Fabergé|tsar|Tsar)
+Which witch lives in a hut on chicken legs?|Baba Yaga||Snow Maiden|cu m|Baba Yaga|(chicken|hut)
+Which cartoon girl lives with a bear?|Masha||Dasha;Peppa|cu e|Masha and the Bear|Masha
+Which animated friend with big ears came in a box of oranges?|Cheburashka||Winnie|cu h|Cheburashka|(orange|ears)
+Which Tarkovsky film is set on a planet's ocean?|Solaris||Stalker|cu h|Solaris (1972 film)|Tarkovsky
+Which board game had Karpov and Kasparov?|Chess||Go;Checkers|sp e|World Chess Championship|(Karpov|Kasparov)
+Which tennis player won Wimbledon at 17?|Sharapova|Maria Sharapova|Kournikova|sp e|Maria Sharapova|(17|Wimbledon)
+Which goalkeeper was the "Black Spider"?|Lev Yashin|Yashin|Akinfeev|sp m|Lev Yashin|[Bb]lack [Ss]pider
+Which city hosted the 2014 Winter Olympics?|Sochi||Moscow;Kazan|sp m|2014 Winter Olympics|Sochi
+Which NHL star broke Gretzky's goal record?|Ovechkin|Alexander Ovechkin;Alex Ovechkin|Malkin|sp m|Alexander Ovechkin|Gretzky
+Which wrestler won three Olympic golds and lost once in 2000?|Karelin|Aleksandr Karelin;Alexander Karelin||sp h|Aleksandr Karelin|(wrestl|2000)

@@ -1,0 +1,836 @@
+[
+  {
+    "id": "ru-001",
+    "text": "Who was the first man in space?",
+    "answer": "Yuri Gagarin",
+    "accept": [
+      "Gagarin"
+    ],
+    "reject": [
+      "Neil Armstrong",
+      "Titov"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+    "checked": true
+  },
+  {
+    "id": "ru-002",
+    "text": "Which tsar founded St Petersburg?",
+    "answer": "Peter the Great",
+    "accept": [
+      "Peter",
+      "Peter I"
+    ],
+    "reject": [
+      "Ivan the Terrible",
+      "Nicholas II"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+    "checked": true
+  },
+  {
+    "id": "ru-003",
+    "text": "Which empress wrote letters to Voltaire?",
+    "answer": "Catherine",
+    "accept": [
+      "Catherine the Great",
+      "Catherine II"
+    ],
+    "reject": [
+      "Anna",
+      "Elizabeth"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "checked": true
+  },
+  {
+    "id": "ru-004",
+    "text": "Who was the last tsar?",
+    "answer": "Nicholas II",
+    "accept": [
+      "Nicholas"
+    ],
+    "reject": [
+      "Alexander II",
+      "Peter"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nicholas_II",
+    "checked": true
+  },
+  {
+    "id": "ru-005",
+    "text": "Which satellite went up first, in 1957?",
+    "answer": "Sputnik",
+    "accept": [
+      "Sputnik 1"
+    ],
+    "reject": [
+      "Apollo",
+      "Laika"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "checked": true
+  },
+  {
+    "id": "ru-006",
+    "text": "Which street dog flew to space?",
+    "answer": "Laika",
+    "accept": [],
+    "reject": [
+      "Belka",
+      "Strelka"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Laika",
+    "checked": true
+  },
+  {
+    "id": "ru-007",
+    "text": "Which chemist drew up the periodic table?",
+    "answer": "Mendeleev",
+    "accept": [
+      "Dmitri Mendeleev",
+      "Dmitry Mendeleev"
+    ],
+    "reject": [
+      "Pavlov"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "checked": true
+  },
+  {
+    "id": "ru-008",
+    "text": "Who was the first woman in space?",
+    "answer": "Tereshkova",
+    "accept": [
+      "Valentina Tereshkova"
+    ],
+    "reject": [
+      "Sally Ride"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+    "checked": true
+  },
+  {
+    "id": "ru-009",
+    "text": "What is the capital?",
+    "answer": "Moscow",
+    "accept": [
+      "Moskva"
+    ],
+    "reject": [
+      "St Petersburg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moscow",
+    "checked": true
+  },
+  {
+    "id": "ru-010",
+    "text": "Which deepest lake is in Siberia?",
+    "answer": "Baikal",
+    "accept": [
+      "Lake Baikal"
+    ],
+    "reject": [
+      "Ladoga",
+      "Caspian"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "checked": true
+  },
+  {
+    "id": "ru-011",
+    "text": "Which cathedral with coloured domes is on Red Square?",
+    "answer": "St Basil's",
+    "accept": [
+      "Saint Basil's",
+      "St Basil",
+      "St Basils",
+      "Saint Basil's Cathedral",
+      "St Basil's Cathedral"
+    ],
+    "reject": [
+      "Kazan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral",
+    "checked": true
+  },
+  {
+    "id": "ru-012",
+    "text": "Which art museum fills the Winter Palace?",
+    "answer": "Hermitage",
+    "accept": [
+      "The Hermitage",
+      "Hermitage Museum",
+      "State Hermitage"
+    ],
+    "reject": [
+      "Tretyakov"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hermitage_Museum",
+    "checked": true
+  },
+  {
+    "id": "ru-013",
+    "text": "Which railway goes from the capital to Vladivostok?",
+    "answer": "Trans-Siberian",
+    "accept": [
+      "Trans Siberian",
+      "Trans-Siberian Railway",
+      "Transsiberian"
+    ],
+    "reject": [
+      "Orient Express"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+    "checked": true
+  },
+  {
+    "id": "ru-014",
+    "text": "Which is Europe's longest river?",
+    "answer": "Volga",
+    "accept": [],
+    "reject": [
+      "Don",
+      "Danube"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Volga",
+    "checked": true
+  },
+  {
+    "id": "ru-015",
+    "text": "Which mountains split Europe and Asia?",
+    "answer": "Urals",
+    "accept": [
+      "Ural",
+      "Ural Mountains",
+      "The Urals"
+    ],
+    "reject": [
+      "Caucasus",
+      "Altai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ural_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ru-016",
+    "text": "Which Caucasus peak is the highest in Europe?",
+    "answer": "Elbrus",
+    "accept": [
+      "Mount Elbrus"
+    ],
+    "reject": [
+      "Mont Blanc"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "checked": true
+  },
+  {
+    "id": "ru-017",
+    "text": "Which far-eastern peninsula is full of volcanoes?",
+    "answer": "Kamchatka",
+    "accept": [],
+    "reject": [
+      "Kola"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kamchatka_Peninsula",
+    "checked": true
+  },
+  {
+    "id": "ru-018",
+    "text": "Which village is among the coldest places people live?",
+    "answer": "Oymyakon",
+    "accept": [],
+    "reject": [
+      "Norilsk"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oymyakon",
+    "checked": true
+  },
+  {
+    "id": "ru-019",
+    "text": "Which river runs through St Petersburg?",
+    "answer": "Neva",
+    "accept": [],
+    "reject": [
+      "Volga",
+      "Moskva"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Neva",
+    "checked": true
+  },
+  {
+    "id": "ru-020",
+    "text": "How many time zones does the country have?",
+    "answer": "11",
+    "accept": [
+      "Eleven"
+    ],
+    "reject": [
+      "9",
+      "5"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "checked": true
+  },
+  {
+    "id": "ru-021",
+    "text": "Which beetroot-free cabbage soup is an old classic?",
+    "answer": "Shchi",
+    "accept": [
+      "Schi",
+      "Shchy"
+    ],
+    "reject": [
+      "Borscht"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shchi",
+    "checked": true
+  },
+  {
+    "id": "ru-022",
+    "text": "Which small meat dumplings are boiled?",
+    "answer": "Pelmeni",
+    "accept": [],
+    "reject": [
+      "Ravioli",
+      "Vareniki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pelmeni",
+    "checked": true
+  },
+  {
+    "id": "ru-023",
+    "text": "Which thin pancakes are for Maslenitsa?",
+    "answer": "Blini",
+    "accept": [
+      "Blin",
+      "Bliny",
+      "Blinis"
+    ],
+    "reject": [
+      "Crêpes"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blini",
+    "checked": true
+  },
+  {
+    "id": "ru-024",
+    "text": "Which mayonnaise potato salad is on every New Year table?",
+    "answer": "Olivier",
+    "accept": [
+      "Olivier salad",
+      "Russian salad"
+    ],
+    "reject": [
+      "Caesar"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olivier_salad",
+    "checked": true
+  },
+  {
+    "id": "ru-025",
+    "text": "Which black fish eggs are a luxury?",
+    "answer": "Caviar",
+    "accept": [
+      "Black caviar",
+      "Ikra"
+    ],
+    "reject": [
+      "Roe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caviar",
+    "checked": true
+  },
+  {
+    "id": "ru-026",
+    "text": "Which clear spirit is the best known?",
+    "answer": "Vodka",
+    "accept": [],
+    "reject": [
+      "Gin",
+      "Whisky"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vodka",
+    "checked": true
+  },
+  {
+    "id": "ru-027",
+    "text": "Which fermented bread drink is for summer?",
+    "answer": "Kvass",
+    "accept": [
+      "Kvas"
+    ],
+    "reject": [
+      "Kombucha",
+      "Kefir"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kvass",
+    "checked": true
+  },
+  {
+    "id": "ru-028",
+    "text": "Which cold summer soup is made with kvass?",
+    "answer": "Okroshka",
+    "accept": [],
+    "reject": [
+      "Gazpacho"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Okroshka",
+    "checked": true
+  },
+  {
+    "id": "ru-029",
+    "text": "Which beef dish in sour cream has a count's name?",
+    "answer": "Stroganoff",
+    "accept": [
+      "Beef Stroganoff",
+      "Beef stroganov",
+      "Stroganov"
+    ],
+    "reject": [
+      "Wellington"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beef_Stroganoff",
+    "checked": true
+  },
+  {
+    "id": "ru-030",
+    "text": "What is a big metal tea urn called?",
+    "answer": "Samovar",
+    "accept": [],
+    "reject": [
+      "Teapot",
+      "Kettle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samovar",
+    "checked": true
+  },
+  {
+    "id": "ru-031",
+    "text": "Which nesting wooden dolls are a souvenir?",
+    "answer": "Matryoshka",
+    "accept": [
+      "Matryoshka doll",
+      "Matryoshka dolls",
+      "Russian dolls",
+      "Matrioshka",
+      "Babushka"
+    ],
+    "reject": [
+      "Barbie"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Matryoshka_doll",
+    "checked": true
+  },
+  {
+    "id": "ru-032",
+    "text": "What currency is used?",
+    "answer": "Ruble",
+    "accept": [
+      "Rouble",
+      "Russian ruble"
+    ],
+    "reject": [
+      "Hryvnia",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Russian_ruble",
+    "checked": true
+  },
+  {
+    "id": "ru-033",
+    "text": "Which alphabet is used?",
+    "answer": "Cyrillic",
+    "accept": [
+      "Russian"
+    ],
+    "reject": [
+      "Latin",
+      "Greek"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Russian_alphabet",
+    "checked": true
+  },
+  {
+    "id": "ru-034",
+    "text": "How many letters does the alphabet have?",
+    "answer": "33",
+    "accept": [
+      "Thirty-three",
+      "Thirty three"
+    ],
+    "reject": [
+      "26",
+      "30"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Russian_alphabet",
+    "checked": true
+  },
+  {
+    "id": "ru-035",
+    "text": "What is a country house for weekends called?",
+    "answer": "Dacha",
+    "accept": [],
+    "reject": [
+      "Izba",
+      "Villa"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dacha",
+    "checked": true
+  },
+  {
+    "id": "ru-036",
+    "text": "What warm hat has ear flaps?",
+    "answer": "Ushanka",
+    "accept": [],
+    "reject": [
+      "Beret",
+      "Kokoshnik"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ushanka",
+    "checked": true
+  },
+  {
+    "id": "ru-037",
+    "text": "Which steam bath is hit with birch twigs?",
+    "answer": "Banya",
+    "accept": [],
+    "reject": [
+      "Sauna",
+      "Hammam"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Banya_(sauna)",
+    "checked": true
+  },
+  {
+    "id": "ru-038",
+    "text": "What do people wear on their feet of thick felt?",
+    "answer": "Valenki",
+    "accept": [
+      "Valenok"
+    ],
+    "reject": [
+      "Ugg",
+      "Moccasins"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Valenki",
+    "checked": true
+  },
+  {
+    "id": "ru-039",
+    "text": "Who wrote \"War and Peace\"?",
+    "answer": "Tolstoy",
+    "accept": [
+      "Leo Tolstoy"
+    ],
+    "reject": [
+      "Dostoevsky",
+      "Chekhov"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/War_and_Peace",
+    "checked": true
+  },
+  {
+    "id": "ru-040",
+    "text": "Who wrote \"Crime and Punishment\"?",
+    "answer": "Dostoevsky",
+    "accept": [
+      "Fyodor Dostoevsky",
+      "Dostoyevsky"
+    ],
+    "reject": [
+      "Tolstoy",
+      "Gogol"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+    "checked": true
+  },
+  {
+    "id": "ru-041",
+    "text": "Who composed \"Swan Lake\"?",
+    "answer": "Tchaikovsky",
+    "accept": [
+      "Pyotr Tchaikovsky",
+      "Chaikovsky"
+    ],
+    "reject": [
+      "Stravinsky",
+      "Rachmaninoff"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swan_Lake",
+    "checked": true
+  },
+  {
+    "id": "ru-042",
+    "text": "Which poet wrote \"Eugene Onegin\"?",
+    "answer": "Pushkin",
+    "accept": [
+      "Alexander Pushkin"
+    ],
+    "reject": [
+      "Lermontov"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eugene_Onegin",
+    "checked": true
+  },
+  {
+    "id": "ru-043",
+    "text": "Which theatre is the home of ballet in the capital?",
+    "answer": "Bolshoi",
+    "accept": [
+      "Bolshoi Theatre",
+      "The Bolshoi",
+      "Bolshoy"
+    ],
+    "reject": [
+      "Mariinsky"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bolshoi_Theatre",
+    "checked": true
+  },
+  {
+    "id": "ru-044",
+    "text": "Which jeweller made eggs for the tsars?",
+    "answer": "Fabergé",
+    "accept": [
+      "Faberge",
+      "Peter Carl Fabergé"
+    ],
+    "reject": [
+      "Tiffany",
+      "Cartier"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Faberg%C3%A9_egg",
+    "checked": true
+  },
+  {
+    "id": "ru-045",
+    "text": "Which witch lives in a hut on chicken legs?",
+    "answer": "Baba Yaga",
+    "accept": [],
+    "reject": [
+      "Snow Maiden"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baba_Yaga",
+    "checked": true
+  },
+  {
+    "id": "ru-046",
+    "text": "Which cartoon girl lives with a bear?",
+    "answer": "Masha",
+    "accept": [],
+    "reject": [
+      "Dasha",
+      "Peppa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Masha_and_the_Bear",
+    "checked": true
+  },
+  {
+    "id": "ru-047",
+    "text": "Which animated friend with big ears came in a box of oranges?",
+    "answer": "Cheburashka",
+    "accept": [],
+    "reject": [
+      "Winnie"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cheburashka",
+    "checked": true
+  },
+  {
+    "id": "ru-048",
+    "text": "Which Tarkovsky film is set on a planet's ocean?",
+    "answer": "Solaris",
+    "accept": [],
+    "reject": [
+      "Stalker"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Solaris_(1972_film)",
+    "checked": true
+  },
+  {
+    "id": "ru-049",
+    "text": "Which board game had Karpov and Kasparov?",
+    "answer": "Chess",
+    "accept": [],
+    "reject": [
+      "Go",
+      "Checkers"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/World_Chess_Championship",
+    "checked": true
+  },
+  {
+    "id": "ru-050",
+    "text": "Which tennis player won Wimbledon at 17?",
+    "answer": "Sharapova",
+    "accept": [
+      "Maria Sharapova"
+    ],
+    "reject": [
+      "Kournikova"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maria_Sharapova",
+    "checked": true
+  },
+  {
+    "id": "ru-051",
+    "text": "Which goalkeeper was the \"Black Spider\"?",
+    "answer": "Lev Yashin",
+    "accept": [
+      "Yashin"
+    ],
+    "reject": [
+      "Akinfeev"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lev_Yashin",
+    "checked": true
+  },
+  {
+    "id": "ru-052",
+    "text": "Which city hosted the 2014 Winter Olympics?",
+    "answer": "Sochi",
+    "accept": [],
+    "reject": [
+      "Moscow",
+      "Kazan"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2014_Winter_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ru-053",
+    "text": "Which NHL star broke Gretzky's goal record?",
+    "answer": "Ovechkin",
+    "accept": [
+      "Alexander Ovechkin",
+      "Alex Ovechkin"
+    ],
+    "reject": [
+      "Malkin"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Ovechkin",
+    "checked": true
+  },
+  {
+    "id": "ru-054",
+    "text": "Which wrestler won three Olympic golds and lost once in 2000?",
+    "answer": "Karelin",
+    "accept": [
+      "Aleksandr Karelin",
+      "Alexander Karelin"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aleksandr_Karelin",
+    "checked": true
+  }
+]

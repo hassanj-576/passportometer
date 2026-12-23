@@ -1,0 +1,49 @@
+Which ancient land of incense may have been here?|Punt|Land of Punt|Kush;Axum|hi m|Land of Punt|Somali
+In which year did Somalia become independent?|1960||1977;1956|hi e|Somalia|1960
+Which European country ruled the south?|Italy||France;Spain|hi e|Italian Somaliland|Ital
+Which country ruled the northern part?|Britain|UK;United Kingdom;Great Britain;England|France;Germany|hi m|British Somaliland|Brit
+Which leader did the British call the "Mad Mullah"?|Hassan|Mohammed Abdullah Hassan;Sayyid Mohammed;Mohammed Abdullah Hasan;Muhammad Abdullah Hassan|Siad Barre|hi h|Mohammed Abdullah Hassan|([Mm]ad [Mm]ullah|Dervish)
+Which general ruled from 1969 to 1991?|Siad Barre|Barre;Mohamed Siad Barre|Aidid|hi m|Siad Barre|1969
+Which medieval sultanate ruled the coast's trade?|Ajuran|Ajuran Sultanate|Songhai|hi h|Ajuran Sultanate|(Ocean|trade|Somal)
+What is the capital?|Mogadishu|Xamar;Muqdisho|Kismayo;Hargeisa|pl e|Mogadishu|capital
+Which part of Africa is it in: the ... of Africa?|Horn|The Horn|Cape;Heart|pl e|Horn of Africa|Somalia
+Which record does the coast hold on mainland Africa?|Longest|The longest|Shortest|pl m|Somalia|(longest coastline|coastline)
+Which ocean is on the east coast?|Indian Ocean|Indian|Atlantic;Pacific|pl e|Somalia|Indian Ocean
+Which southern port is by the Jubba?|Kismayo|Kismaayo|Bosaso|pl m|Kismayo|port
+Which cave near Hargeisa has cattle paintings?|Laas Geel|Laas Gaal;Las Geel||pl m|Laas Geel|(cave|rock art|paint)
+Which cape is Africa's easternmost mainland point?|Ras Hafun|Hafun;Cape Hafun|Guardafui|pl h|Ras Hafun|east
+Which cape is the tip of the Horn?|Guardafui|Cape Guardafui|Good Hope|pl h|Cape Guardafui|(Horn|tip|apex)
+Which river, with the Jubba, waters the south?|Shabelle|Shebelle;Webi Shabelle;Shabeelle|Nile|pl m|Shebelle River|Somalia
+Which highest mountain is in the north?|Shimbiris|Mount Shimbiris;Shimbir Beris;Surud Ad;Surud|Kenya|pl h|Shimbiris|highest
+Which beach is the capital's Friday place?|Lido|Liido;Lido Beach;Liido Beach|Copacabana|pl h|Mogadishu|(Lido|Liido)
+Which spongy pancake is for breakfast?|Canjeero|Anjero;Lahoh;Laxoox;Anjeero;Canjeelo|Crepe|fo e|Lahoh|([Cc]anjeero|Somali)
+What yellow fruit is eaten with rice?|Banana|Bananas;Moos|Mango;Lemon|fo e|Somali cuisine|banana
+Which spiced rice is served with meat?|Bariis|Bariis iskukaris;Baris;Bariis iskukaris|Biryani|fo e|Somali cuisine|[Bb]ariis
+Which fried triangle pastry is for Ramadan?|Sambuus|Sambusa;Samosa;Sambus|Spring roll|fo e|Somali cuisine|([Ss]amb|[Ss]amos)
+Which jelly-like sweet is for weddings?|Xalwo|Halwo;Halva;Xalwa|Turkish delight|fo m|Halva|([Xx]alwo|Somali)
+Which dried meat in ghee is kept for long trips?|Muqmad|Oodkac;Muqmaad;Odkac|Biltong|fo h|Somali cuisine|([Mm]uqmad|[Oo]dkac|[Oo]od)
+Which animal's milk is prized most?|Camel|Camels;Camel milk|Goat;Yak|fo m|Somali cuisine|camel
+Which pasta did the Italians leave?|Spaghetti|Baasto;Pasta|Ravioli|fo m|Somali cuisine|(pasta|[Bb]aasto|[Ss]paghetti)
+Which spiced tea is drunk all day?|Shaah|Shah;Shaax;Chai|Matcha|fo m|Somali cuisine|([Ss]haah|tea)
+Which corn or sorghum porridge is served with stew?|Soor|Sorr;Ugali;Shuuro|Risotto|fo h|Somali cuisine|([Ss]oor|[Ss]huuro|porridge)
+Which bean, sugar and butter supper is slow-cooked?|Cambuulo|Ambulo;Cambulo;Cambuulo iyo bun|Chilli|fo h|Somali cuisine|([Cc]ambuulo|[Aa]mbulo)
+What currency is used?|Shilling|Somali shilling|Birr;Dinar|ev e|Somali shilling|currency
+What is in the middle of the flag?|Star|White star;A star|Crescent;Sun|ev e|Flag of Somalia|star
+What colour is the background of the flag?|Blue|Light blue|Green;Red|ev e|Flag of Somalia|blue
+How many points does the flag's star have?|5|Five|6;7|ev m|Flag of Somalia|five
+Which spotted cat is on the coat of arms?|Leopard|Leopards|Lion;Cheetah|ev m|Coat of arms of Somalia|leopard
+Which animal does Somalia have the most of in the world?|Camel|Camels|Elephant;Cow|ev e|Somalia|(camel|Somalia)
+Which script has Somali used since 1972?|Latin|Latin alphabet;Roman|Arabic;Osmanya|ev m|Somali Latin alphabet|(1972|Latin)
+What is the country's nickname: Nation of ...?|Poets|Bards|Kings;Sailors|cu e|Culture of Somalia|([Pp]oets|[Bb]ards)
+Which model married David Bowie?|Iman||Waris Dirie;Naomi|cu e|Iman (model)|Bowie
+Which rapper sang "Wavin' Flag"?|K'naan|Knaan|Akon;Drake|cu e|K'naan|Wavin
+Which novelist wrote "Maps" and "Links"?|Nuruddin Farah|Farah|Nadifa Mohamed|cu m|Nuruddin Farah|(Maps|Links)
+Which model wrote "Desert Flower"?|Waris Dirie|Dirie|Iman|cu m|Waris Dirie|Desert Flower
+Which writer's "The Fortune Men" was up for the Booker?|Nadifa Mohamed|Mohamed|Warsan Shire|cu h|Nadifa Mohamed|Booker
+Which poet gave words to Beyoncé's "Lemonade"?|Warsan Shire|Shire|Nadifa Mohamed|cu h|Warsan Shire|(Beyonc|Lemonade)
+Which old wood game board "shax" is like nine men's ...?|Morris||Dance|sp h|Shax|([Mm]orris|board)
+Which distance runner born in Mogadishu won four golds for Britain?|Mo Farah|Farah;Mohamed Farah|Abdi Bile|sp e|Mo Farah|(Somali|Mogadishu)
+Which runner was the 1987 world 1500 m champion?|Abdi Bile|Bile|Mo Farah|sp m|Abdi Bile|1987
+Which sport is played with a stick on ice by a team in Sweden?|Bandy|Ice hockey;Hockey|Curling|sp h|Somalia national bandy team|bandy
+Which sport is the most popular?|Football|Soccer|Cricket|sp e|Somalia national football team|football
+What are the footballers called: Ocean ...?|Stars||Sharks;Lions|sp m|Somalia national football team|Ocean Stars

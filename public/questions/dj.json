@@ -1,0 +1,685 @@
+[
+  {
+    "id": "dj-001",
+    "text": "Which country ruled Djibouti until 1977?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-002",
+    "text": "In which year did Djibouti become independent?",
+    "answer": "1977",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1974"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-003",
+    "text": "What was it called before 1967: French ...?",
+    "answer": "Somaliland",
+    "accept": [],
+    "reject": [
+      "Sudan",
+      "Guinea"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/French_Somaliland",
+    "checked": true
+  },
+  {
+    "id": "dj-004",
+    "text": "Who was the first president?",
+    "answer": "Hassan Gouled",
+    "accept": [
+      "Hassan Gouled Aptidon",
+      "Gouled",
+      "Aptidon"
+    ],
+    "reject": [
+      "Guelleh"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hassan_Gouled_Aptidon",
+    "checked": true
+  },
+  {
+    "id": "dj-005",
+    "text": "Which two main peoples live here: Issa Somalis and ...?",
+    "answer": "Afar",
+    "accept": [
+      "Afars",
+      "The Afar"
+    ],
+    "reject": [
+      "Oromo",
+      "Tigray"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-006",
+    "text": "The old railway of 1917 ran to which inland capital?",
+    "answer": "Addis Ababa",
+    "accept": [
+      "Addis"
+    ],
+    "reject": [
+      "Khartoum",
+      "Asmara"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ethio-Djibouti_Railways",
+    "checked": true
+  },
+  {
+    "id": "dj-007",
+    "text": "What is the capital?",
+    "answer": "Djibouti",
+    "accept": [
+      "Djibouti City"
+    ],
+    "reject": [
+      "Tadjoura",
+      "Obock"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti_City",
+    "checked": true
+  },
+  {
+    "id": "dj-008",
+    "text": "Which very salty lake is Africa's lowest point?",
+    "answer": "Assal",
+    "accept": [
+      "Lake Assal",
+      "Lac Assal"
+    ],
+    "reject": [
+      "Abbe",
+      "Tana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+    "checked": true
+  },
+  {
+    "id": "dj-009",
+    "text": "Which lake with steaming chimneys looks like the Moon?",
+    "answer": "Abbe",
+    "accept": [
+      "Lake Abbe",
+      "Abhe",
+      "Lac Abbe"
+    ],
+    "reject": [
+      "Assal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Abbe",
+    "checked": true
+  },
+  {
+    "id": "dj-010",
+    "text": "Which strait does Djibouti look over?",
+    "answer": "Bab-el-Mandeb",
+    "accept": [
+      "Bab el Mandeb",
+      "Bab al-Mandab",
+      "Bab al Mandab"
+    ],
+    "reject": [
+      "Hormuz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bab_al-Mandab_Strait",
+    "checked": true
+  },
+  {
+    "id": "dj-011",
+    "text": "Which gulf cuts into the land?",
+    "answer": "Tadjoura",
+    "accept": [
+      "Gulf of Tadjoura"
+    ],
+    "reject": [
+      "Aqaba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gulf_of_Tadjoura",
+    "checked": true
+  },
+  {
+    "id": "dj-012",
+    "text": "Which white-washed town of seven mosques is the oldest?",
+    "answer": "Tadjoura",
+    "accept": [
+      "Tadjourah"
+    ],
+    "reject": [
+      "Obock"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tadjoura",
+    "checked": true
+  },
+  {
+    "id": "dj-013",
+    "text": "Which northern port was the first French base?",
+    "answer": "Obock",
+    "accept": [
+      "Obok"
+    ],
+    "reject": [
+      "Ali Sabieh"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Obock",
+    "checked": true
+  },
+  {
+    "id": "dj-014",
+    "text": "Which highest mountain is on the Ethiopian border?",
+    "answer": "Mousa Ali",
+    "accept": [
+      "Moussa Ali",
+      "Mount Mousa Ali",
+      "Musa Ali"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mousa_Ali",
+    "checked": true
+  },
+  {
+    "id": "dj-015",
+    "text": "Which forest in the Goda Mountains is an old juniper wood?",
+    "answer": "Day",
+    "accept": [
+      "Day Forest",
+      "Forêt du Day",
+      "Day Forest National Park"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Day_Forest_National_Park",
+    "checked": true
+  },
+  {
+    "id": "dj-016",
+    "text": "Which country lies to the south-east?",
+    "answer": "Somalia",
+    "accept": [],
+    "reject": [
+      "Kenya",
+      "Yemen"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-017",
+    "text": "Which crack in the Earth's crust can you see at Ghoubbet: the ... Rift?",
+    "answer": "Assal",
+    "accept": [
+      "Asal",
+      "East African",
+      "Great"
+    ],
+    "reject": [
+      "Baikal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+    "checked": true
+  },
+  {
+    "id": "dj-018",
+    "text": "Which spongy pancake is for breakfast?",
+    "answer": "Lahoh",
+    "accept": [
+      "Laxoox",
+      "Canjeero",
+      "Lahooh",
+      "Laxoh"
+    ],
+    "reject": [
+      "Crepe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lahoh",
+    "checked": true
+  },
+  {
+    "id": "dj-019",
+    "text": "Which triangle pastry is a street snack?",
+    "answer": "Samosa",
+    "accept": [
+      "Sambusa",
+      "Sambuus",
+      "Sambus"
+    ],
+    "reject": [
+      "Spring roll"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dj-020",
+    "text": "Which sticky sweet of sugar and ghee is for weddings?",
+    "answer": "Xalwo",
+    "accept": [
+      "Halwo",
+      "Halva",
+      "Xalwa",
+      "Halwa"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Halva",
+    "checked": true
+  },
+  {
+    "id": "dj-021",
+    "text": "Which Yemeni-style baked thing is split open and grilled?",
+    "answer": "Fish",
+    "accept": [
+      "Poisson yéménite",
+      "Yemeni fish"
+    ],
+    "reject": [
+      "Bread",
+      "Chicken"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dj-022",
+    "text": "Which stew has lentils or meat and tomato: \"fah-fah\" is a ...?",
+    "answer": "Soup",
+    "accept": [
+      "Stew"
+    ],
+    "reject": [
+      "Cake",
+      "Salad"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dj-023",
+    "text": "Which French bread is bought daily?",
+    "answer": "Baguette",
+    "accept": [
+      "Baguettes"
+    ],
+    "reject": [
+      "Croissant",
+      "Brioche"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dj-024",
+    "text": "Which butter is used for cooking?",
+    "answer": "Ghee",
+    "accept": [
+      "Niter kibbeh",
+      "Subag",
+      "Clarified butter"
+    ],
+    "reject": [
+      "Margarine"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dj-025",
+    "text": "Which leaf arrives from Ethiopia at lunchtime each day?",
+    "answer": "Khat",
+    "accept": [
+      "Qat"
+    ],
+    "reject": [
+      "Tea",
+      "Mint"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khat",
+    "checked": true
+  },
+  {
+    "id": "dj-026",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Djiboutian franc",
+      "Djibouti franc"
+    ],
+    "reject": [
+      "Birr",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djiboutian_franc",
+    "checked": true
+  },
+  {
+    "id": "dj-027",
+    "text": "Which red shape is on the flag's white triangle?",
+    "answer": "Star",
+    "accept": [
+      "Red star",
+      "A star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-028",
+    "text": "What colours are the flag's two bands: light blue and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-029",
+    "text": "Which two official languages: Arabic and ...?",
+    "answer": "French",
+    "accept": [],
+    "reject": [
+      "Somali",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-030",
+    "text": "What white stuff is cut from Lake Assal?",
+    "answer": "Salt",
+    "accept": [],
+    "reject": [
+      "Sugar",
+      "Chalk"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+    "checked": true
+  },
+  {
+    "id": "dj-031",
+    "text": "Which big gentle fish visits the gulf from October?",
+    "answer": "Whale shark",
+    "accept": [
+      "Whale sharks",
+      "Shark"
+    ],
+    "reject": [
+      "Dolphin",
+      "Tuna"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Whale_shark",
+    "checked": true
+  },
+  {
+    "id": "dj-032",
+    "text": "Which Asian country opened its first foreign base here in 2017?",
+    "answer": "China",
+    "accept": [],
+    "reject": [
+      "Japan",
+      "India"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-033",
+    "text": "What are the coat of arms' hands holding: big ...?",
+    "answer": "Knives",
+    "accept": [
+      "Machetes",
+      "Swords",
+      "Knife",
+      "Machete",
+      "Daggers"
+    ],
+    "reject": [
+      "Flags"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-034",
+    "text": "Which month has Independence Day?",
+    "answer": "June",
+    "accept": [],
+    "reject": [
+      "July",
+      "May"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-035",
+    "text": "Which writer wrote \"In the United States of Africa\"?",
+    "answer": "Waberi",
+    "accept": [
+      "Abdourahman Waberi",
+      "Abdourahman A. Waberi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Abdourahman_Waberi",
+    "checked": true
+  },
+  {
+    "id": "dj-036",
+    "text": "What are nomads' domed homes covered with?",
+    "answer": "Mats",
+    "accept": [
+      "Woven mats",
+      "Mat",
+      "Skins",
+      "Palm mats"
+    ],
+    "reject": [
+      "Tiles",
+      "Bricks"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afar_people",
+    "checked": true
+  },
+  {
+    "id": "dj-037",
+    "text": "Which curved dagger do Afar men carry?",
+    "answer": "Gile",
+    "accept": [
+      "Jile",
+      "Jambiya"
+    ],
+    "reject": [
+      "Khanjar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Afar_people",
+    "checked": true
+  },
+  {
+    "id": "dj-038",
+    "text": "What loose cotton dress do Somali women wear?",
+    "answer": "Dirac",
+    "accept": [
+      "Diric",
+      "Guntiino"
+    ],
+    "reject": [
+      "Sari"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dirac_(dress)",
+    "checked": true
+  },
+  {
+    "id": "dj-039",
+    "text": "What art of spoken word do Somalis prize most?",
+    "answer": "Poetry",
+    "accept": [
+      "Poems",
+      "Poem"
+    ],
+    "reject": [
+      "Rap",
+      "Opera"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Djibouti",
+    "checked": true
+  },
+  {
+    "id": "dj-040",
+    "text": "Which distance runner won the first Olympic medal?",
+    "answer": "Ahmed Salah",
+    "accept": [
+      "Hussein Ahmed Salah",
+      "Salah",
+      "Hussein Salah"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hussein_Ahmed_Salah",
+    "checked": true
+  },
+  {
+    "id": "dj-041",
+    "text": "In which race did Djibouti win its first Olympic medal?",
+    "answer": "Marathon",
+    "accept": [
+      "The marathon"
+    ],
+    "reject": [
+      "100 metres",
+      "Mile"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hussein_Ahmed_Salah",
+    "checked": true
+  },
+  {
+    "id": "dj-042",
+    "text": "Which runner won the 2014 world indoor 1500 m title?",
+    "answer": "Souleiman",
+    "accept": [
+      "Ayanleh Souleiman",
+      "Ayanleh"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ayanleh_Souleiman",
+    "checked": true
+  },
+  {
+    "id": "dj-043",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Djibouti_national_football_team",
+    "checked": true
+  }
+]

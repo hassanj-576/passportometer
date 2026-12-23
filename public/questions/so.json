@@ -1,0 +1,787 @@
+[
+  {
+    "id": "so-001",
+    "text": "Which ancient land of incense may have been here?",
+    "answer": "Punt",
+    "accept": [
+      "Land of Punt"
+    ],
+    "reject": [
+      "Kush",
+      "Axum"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Land_of_Punt",
+    "checked": true
+  },
+  {
+    "id": "so-002",
+    "text": "In which year did Somalia become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1977",
+      "1956"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-003",
+    "text": "Which European country ruled the south?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italian_Somaliland",
+    "checked": true
+  },
+  {
+    "id": "so-004",
+    "text": "Which country ruled the northern part?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/British_Somaliland",
+    "checked": true
+  },
+  {
+    "id": "so-005",
+    "text": "Which leader did the British call the \"Mad Mullah\"?",
+    "answer": "Hassan",
+    "accept": [
+      "Mohammed Abdullah Hassan",
+      "Sayyid Mohammed",
+      "Mohammed Abdullah Hasan",
+      "Muhammad Abdullah Hassan"
+    ],
+    "reject": [
+      "Siad Barre"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Abdullah_(Sayyid)",
+    "checked": true
+  },
+  {
+    "id": "so-006",
+    "text": "Which general ruled from 1969 to 1991?",
+    "answer": "Siad Barre",
+    "accept": [
+      "Barre",
+      "Mohamed Siad Barre"
+    ],
+    "reject": [
+      "Aidid"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Siad_Barre",
+    "checked": true
+  },
+  {
+    "id": "so-007",
+    "text": "Which medieval sultanate ruled the coast's trade?",
+    "answer": "Ajuran",
+    "accept": [
+      "Ajuran Sultanate"
+    ],
+    "reject": [
+      "Songhai"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ajuran_Sultanate",
+    "checked": true
+  },
+  {
+    "id": "so-008",
+    "text": "What is the capital?",
+    "answer": "Mogadishu",
+    "accept": [
+      "Xamar",
+      "Muqdisho"
+    ],
+    "reject": [
+      "Kismayo",
+      "Hargeisa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mogadishu",
+    "checked": true
+  },
+  {
+    "id": "so-009",
+    "text": "Which part of Africa is it in: the ... of Africa?",
+    "answer": "Horn",
+    "accept": [
+      "The Horn"
+    ],
+    "reject": [
+      "Cape",
+      "Heart"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Horn_of_Africa",
+    "checked": true
+  },
+  {
+    "id": "so-010",
+    "text": "Which record does the coast hold on mainland Africa?",
+    "answer": "Longest",
+    "accept": [
+      "The longest"
+    ],
+    "reject": [
+      "Shortest"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-011",
+    "text": "Which ocean is on the east coast?",
+    "answer": "Indian Ocean",
+    "accept": [
+      "Indian"
+    ],
+    "reject": [
+      "Atlantic",
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-012",
+    "text": "Which southern port is by the Jubba?",
+    "answer": "Kismayo",
+    "accept": [
+      "Kismaayo"
+    ],
+    "reject": [
+      "Bosaso"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kismayo",
+    "checked": true
+  },
+  {
+    "id": "so-013",
+    "text": "Which cave near Hargeisa has cattle paintings?",
+    "answer": "Laas Geel",
+    "accept": [
+      "Laas Gaal",
+      "Las Geel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Laas_Geel",
+    "checked": true
+  },
+  {
+    "id": "so-014",
+    "text": "Which cape is Africa's easternmost mainland point?",
+    "answer": "Ras Hafun",
+    "accept": [
+      "Hafun",
+      "Cape Hafun"
+    ],
+    "reject": [
+      "Guardafui"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ras_Hafun",
+    "checked": true
+  },
+  {
+    "id": "so-015",
+    "text": "Which cape is the tip of the Horn?",
+    "answer": "Guardafui",
+    "accept": [
+      "Cape Guardafui"
+    ],
+    "reject": [
+      "Good Hope"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Guardafui",
+    "checked": true
+  },
+  {
+    "id": "so-016",
+    "text": "Which river, with the Jubba, waters the south?",
+    "answer": "Shabelle",
+    "accept": [
+      "Shebelle",
+      "Webi Shabelle",
+      "Shabeelle"
+    ],
+    "reject": [
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shebelle_River",
+    "checked": true
+  },
+  {
+    "id": "so-017",
+    "text": "Which highest mountain is in the north?",
+    "answer": "Shimbiris",
+    "accept": [
+      "Mount Shimbiris",
+      "Shimbir Beris",
+      "Surud Ad",
+      "Surud"
+    ],
+    "reject": [
+      "Kenya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Shimbiris",
+    "checked": true
+  },
+  {
+    "id": "so-018",
+    "text": "Which beach is the capital's Friday place?",
+    "answer": "Lido",
+    "accept": [
+      "Liido",
+      "Lido Beach",
+      "Liido Beach"
+    ],
+    "reject": [
+      "Copacabana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mogadishu",
+    "checked": true
+  },
+  {
+    "id": "so-019",
+    "text": "Which spongy pancake is for breakfast?",
+    "answer": "Canjeero",
+    "accept": [
+      "Anjero",
+      "Lahoh",
+      "Laxoox",
+      "Anjeero",
+      "Canjeelo"
+    ],
+    "reject": [
+      "Crepe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lahoh",
+    "checked": true
+  },
+  {
+    "id": "so-020",
+    "text": "What yellow fruit is eaten with rice?",
+    "answer": "Banana",
+    "accept": [
+      "Bananas",
+      "Moos"
+    ],
+    "reject": [
+      "Mango",
+      "Lemon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-021",
+    "text": "Which spiced rice is served with meat?",
+    "answer": "Bariis",
+    "accept": [
+      "Bariis iskukaris",
+      "Baris",
+      "Bariis iskukaris"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-022",
+    "text": "Which fried triangle pastry is for Ramadan?",
+    "answer": "Sambuus",
+    "accept": [
+      "Sambusa",
+      "Samosa",
+      "Sambus"
+    ],
+    "reject": [
+      "Spring roll"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-023",
+    "text": "Which jelly-like sweet is for weddings?",
+    "answer": "Xalwo",
+    "accept": [
+      "Halwo",
+      "Halva",
+      "Xalwa"
+    ],
+    "reject": [
+      "Turkish delight"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Halva",
+    "checked": true
+  },
+  {
+    "id": "so-024",
+    "text": "Which dried meat in ghee is kept for long trips?",
+    "answer": "Muqmad",
+    "accept": [
+      "Oodkac",
+      "Muqmaad",
+      "Odkac"
+    ],
+    "reject": [
+      "Biltong"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-025",
+    "text": "Which animal's milk is prized most?",
+    "answer": "Camel",
+    "accept": [
+      "Camels",
+      "Camel milk"
+    ],
+    "reject": [
+      "Goat",
+      "Yak"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-026",
+    "text": "Which pasta did the Italians leave?",
+    "answer": "Spaghetti",
+    "accept": [
+      "Baasto",
+      "Pasta"
+    ],
+    "reject": [
+      "Ravioli"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-027",
+    "text": "Which spiced tea is drunk all day?",
+    "answer": "Shaah",
+    "accept": [
+      "Shah",
+      "Shaax",
+      "Chai"
+    ],
+    "reject": [
+      "Matcha"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-028",
+    "text": "Which corn or sorghum porridge is served with stew?",
+    "answer": "Soor",
+    "accept": [
+      "Sorr",
+      "Ugali",
+      "Shuuro"
+    ],
+    "reject": [
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-029",
+    "text": "Which bean, sugar and butter supper is slow-cooked?",
+    "answer": "Cambuulo",
+    "accept": [
+      "Ambulo",
+      "Cambulo",
+      "Cambuulo iyo bun"
+    ],
+    "reject": [
+      "Chilli"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "checked": true
+  },
+  {
+    "id": "so-030",
+    "text": "What currency is used?",
+    "answer": "Shilling",
+    "accept": [
+      "Somali shilling"
+    ],
+    "reject": [
+      "Birr",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somali_shilling",
+    "checked": true
+  },
+  {
+    "id": "so-031",
+    "text": "What is in the middle of the flag?",
+    "answer": "Star",
+    "accept": [
+      "White star",
+      "A star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-032",
+    "text": "What colour is the background of the flag?",
+    "answer": "Blue",
+    "accept": [
+      "Light blue"
+    ],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-033",
+    "text": "How many points does the flag's star have?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "6",
+      "7"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-034",
+    "text": "Which spotted cat is on the coat of arms?",
+    "answer": "Leopard",
+    "accept": [
+      "Leopards"
+    ],
+    "reject": [
+      "Lion",
+      "Cheetah"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-035",
+    "text": "Which animal does Somalia have the most of in the world?",
+    "answer": "Camel",
+    "accept": [
+      "Camels"
+    ],
+    "reject": [
+      "Elephant",
+      "Cow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-036",
+    "text": "Which script has Somali used since 1972?",
+    "answer": "Latin",
+    "accept": [
+      "Latin alphabet",
+      "Roman"
+    ],
+    "reject": [
+      "Arabic",
+      "Osmanya"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somali_Latin_alphabet",
+    "checked": true
+  },
+  {
+    "id": "so-037",
+    "text": "What is the country's nickname: Nation of ...?",
+    "answer": "Poets",
+    "accept": [
+      "Bards"
+    ],
+    "reject": [
+      "Kings",
+      "Sailors"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Somalia",
+    "checked": true
+  },
+  {
+    "id": "so-038",
+    "text": "Which model married David Bowie?",
+    "answer": "Iman",
+    "accept": [],
+    "reject": [
+      "Waris Dirie",
+      "Naomi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iman_(model)",
+    "checked": true
+  },
+  {
+    "id": "so-039",
+    "text": "Which rapper sang \"Wavin' Flag\"?",
+    "answer": "K'naan",
+    "accept": [
+      "Knaan"
+    ],
+    "reject": [
+      "Akon",
+      "Drake"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/K'naan",
+    "checked": true
+  },
+  {
+    "id": "so-040",
+    "text": "Which novelist wrote \"Maps\" and \"Links\"?",
+    "answer": "Nuruddin Farah",
+    "accept": [
+      "Farah"
+    ],
+    "reject": [
+      "Nadifa Mohamed"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nuruddin_Farah",
+    "checked": true
+  },
+  {
+    "id": "so-041",
+    "text": "Which model wrote \"Desert Flower\"?",
+    "answer": "Waris Dirie",
+    "accept": [
+      "Dirie"
+    ],
+    "reject": [
+      "Iman"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Waris_Dirie",
+    "checked": true
+  },
+  {
+    "id": "so-042",
+    "text": "Which writer's \"The Fortune Men\" was up for the Booker?",
+    "answer": "Nadifa Mohamed",
+    "accept": [
+      "Mohamed"
+    ],
+    "reject": [
+      "Warsan Shire"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nadifa_Mohamed",
+    "checked": true
+  },
+  {
+    "id": "so-043",
+    "text": "Which poet gave words to Beyoncé's \"Lemonade\"?",
+    "answer": "Warsan Shire",
+    "accept": [
+      "Shire"
+    ],
+    "reject": [
+      "Nadifa Mohamed"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Warsan_Shire",
+    "checked": true
+  },
+  {
+    "id": "so-044",
+    "text": "Which old wood game board \"shax\" is like nine men's ...?",
+    "answer": "Morris",
+    "accept": [],
+    "reject": [
+      "Dance"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shax",
+    "checked": true
+  },
+  {
+    "id": "so-045",
+    "text": "Which distance runner born in Mogadishu won four golds for Britain?",
+    "answer": "Mo Farah",
+    "accept": [
+      "Farah",
+      "Mohamed Farah"
+    ],
+    "reject": [
+      "Abdi Bile"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mo_Farah",
+    "checked": true
+  },
+  {
+    "id": "so-046",
+    "text": "Which runner was the 1987 world 1500 m champion?",
+    "answer": "Abdi Bile",
+    "accept": [
+      "Bile"
+    ],
+    "reject": [
+      "Mo Farah"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdi_Bile",
+    "checked": true
+  },
+  {
+    "id": "so-047",
+    "text": "Which sport is played with a stick on ice by a team in Sweden?",
+    "answer": "Bandy",
+    "accept": [
+      "Ice hockey",
+      "Hockey"
+    ],
+    "reject": [
+      "Curling"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somalia_national_bandy_team",
+    "checked": true
+  },
+  {
+    "id": "so-048",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Somalia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "so-049",
+    "text": "What are the footballers called: Ocean ...?",
+    "answer": "Stars",
+    "accept": [],
+    "reject": [
+      "Sharks",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Somalia_national_football_team",
+    "checked": true
+  }
+]

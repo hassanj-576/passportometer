@@ -1,0 +1,47 @@
+In which year did Kosovo declare independence?|2008||1999;2005|hi e|2008 Kosovo declaration of independence|2008
+Who was the peaceful leader and first president?|Ibrahim Rugova|Rugova|Hashim Thaçi|hi m|Ibrahim Rugova|(first|president)
+Which empire ruled here for five centuries?|Ottoman|Ottomans;Ottoman Empire;Turkish|Roman;Austrian|hi m|History of Kosovo|Ottoman
+Which old name was used for the ancient land here?|Dardania||Illyria;Macedonia|hi h|Kingdom of Dardania|Kosovo
+Which Roman town ruins are near Lipjan?|Ulpiana||Stobi|hi h|Ulpiana|(Roman|Lipjan|city)
+Which league was formed here in 1878?|Prizren|League of Prizren;Prizren League|Hanseatic|hi h|League of Prizren|1878
+What is the capital?|Pristina|Prishtina;Prishtinë|Prizren;Tirana|pl e|Pristina|capital
+Which old city has a stone bridge and a fortress?|Prizren||Peja;Gjakova|pl e|Prizren|(bridge|fortress)
+Which city lies by the Rugova Gorge?|Peja|Peć;Pec;Pejë|Mitrovica|pl m|Rugova Canyon|(Peja|Peć)
+Which marble cave is close to the capital?|Gadime|Gadime Cave|Postojna|pl h|Gadime Cave|(cave|marble)
+Which mountain is counted as the highest?|Gjeravica|Velika Rudoka;Rudoka;Rudoka e Madhe;Đeravica;Deravica|Korab|pl h|Velika Rudoka|(highest|Kosovo)
+Which ski resort is in the Šar Mountains?|Brezovica||Bansko|pl m|Brezovica ski resort|ski
+Which giant yellow letters sign gets a new coat each year?|Newborn|NEWBORN|Welcome|pl m|Newborn monument|(letter|paint)
+Which strange domed building in the capital holds books?|Library|National Library;The National Library;National Library of Kosovo;Library of Kosovo|British Library|pl m|National Library of Kosovo|(dome|librar)
+Which animals are cared for in a forest sanctuary near the capital?|Bears|Bear;Brown bears|Wolves;Lynx|pl m|Bear Sanctuary Prishtina|[Bb]ear
+Which old town has the longest Ottoman bazaar here?|Gjakova|Đakovica;Djakovica|Ferizaj|pl h|Gjakova|([Bb]azaar|[Čç]arshi)
+Which country lies to the south-west?|Albania||Greece;Bulgaria|pl e|Kosovo|Albania
+Which waterfall falls near Peja?|White Drin|Radavc;White Drin Waterfall;Radavac|Mirusha|pl h|White Drin|(waterfall|Radavc|Radavac)
+Which layered pancake pie is cooked under hot coals?|Flija|Fli;Flia|Burek|fo e|Flia|(layer|pancake|crêpe)
+Which filled filo pie is for breakfast?|Burek|Byrek;Pite;Börek|Pizza|fo e|Kosovan cuisine|([Bb]urek|[Bb]yrek|[Pp]ite)
+Which strong fruit spirit is drunk?|Rakia|Raki;Rakija|Vodka;Ouzo|fo e|Rakia|Kosovo
+Which red pepper spread is made in autumn?|Ajvar||Pesto;Salsa|fo m|Ajvar|(pepper|Kosovo)
+Which wine town is in the south-west?|Rahovec|Orahovac|Prizren|fo h|Rahovec|wine
+Which corn bread is baked with milk or spinach?|Leqenik|Leçenik;Krelan;Krelane;Pite misri|Focaccia|fo h|Albanian cuisine|(corn|maize|[Ll]eq)
+Which milk-soaked cake is very popular?|Trileçe|Trilece;Tres leches;Trileqe|Tiramisu|fo m|Tres leches cake|(Albania|Kosovo|[Tt]rile)
+What currency is used?|Euro|Euros|Lek;Dinar|ev e|Kosovo|[Ee]uro
+What shape is in yellow on the flag?|Map|Map of Kosovo;The map;Country;Kosovo|Eagle;Lion|ev e|Flag of Kosovo|(map|shape)
+How many stars are on the flag?|6|Six|5;12|ev m|Flag of Kosovo|six
+What colour is the background of the flag?|Blue||Red;Green|ev e|Flag of Kosovo|blue
+Which is the most spoken language?|Albanian||Serbian;Turkish|ev e|Languages of Kosovo|Albanian
+Which month has Independence Day?|February||June;November|ev m|Kosovo Independence Day|February
+What record does the population hold in Europe?|Youngest|The youngest|Oldest|ev m|Demographics of Kosovo|(young|age)
+Which US president has a boulevard and statue here?|Bill Clinton|Clinton|Obama;Reagan|ev m|Bill Clinton Boulevard|Clinton
+Which felt white cap do older men wear?|Plis|Qeleshe;Plisi;Qeleshja|Fez;Kalpak|ev h|Qeleshe|(cap|felt|hat)
+Which pop star of "New Rules" has parents from here?|Dua Lipa|Lipa|Rita Ora|cu e|Dua Lipa|(Kosovo|Pristina|Albanian)
+Which singer of "R.I.P." was born in Pristina?|Rita Ora|Ora|Dua Lipa;Era Istrefi|cu e|Rita Ora|Pristina
+Which singer had a hit with "Bonbon"?|Era Istrefi|Era;Istrefi|Rita Ora|cu h|Era Istrefi|(Bonbon|BonBon)
+Which documentary film festival is held in Prizren?|DokuFest|Doku Fest;Dokufest|Sundance|cu m|DokuFest|(documentary|Prizren)
+Which 2021 film about women making ajvar won at Sundance?|Hive|Zgjoi|Honeyland|cu h|Hive (2021 film)|Sundance
+Which nun with a Nobel has a cathedral named after her in the capital?|Mother Teresa|Saint Teresa;Teresa|Joan of Arc|cu m|Cathedral of Saint Mother Teresa in Pristina|Teresa
+Which summer music festival did Dua Lipa's family start?|Sunny Hill|Sunny Hill Festival|Exit;Tomorrowland|cu m|Sunny Hill Festival|(Dua Lipa|festival)
+Which martial art has brought all the Olympic golds?|Judo||Karate;Boxing|sp e|Kosovo at the Olympics|[Jj]udo
+Who won the first Olympic gold, in Rio?|Kelmendi|Majlinda Kelmendi|Nora Gjakova|sp m|Majlinda Kelmendi|gold
+Which judoka won gold in Tokyo at under 48 kg?|Krasniqi|Distria Krasniqi|Kelmendi|sp h|Distria Krasniqi|(gold|48)
+Which striker Vedat scored in LaLiga for Mallorca?|Muriqi|Vedat Muriqi|Rashica|sp m|Vedat Muriqi|Mallorca
+What are the footballers called?|Dardanians|Dardanët;Dardanet;The Dardanians|Eagles|sp h|Kosovo national football team|Dardan
+In which year did Kosovo join FIFA?|2016||2008;2012|sp m|Kosovo national football team|2016

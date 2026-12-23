@@ -1,0 +1,753 @@
+[
+  {
+    "id": "kp-001",
+    "text": "What is the capital?",
+    "answer": "Pyongyang",
+    "accept": [],
+    "reject": [
+      "Seoul",
+      "Hamhung"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pyongyang",
+    "checked": true
+  },
+  {
+    "id": "kp-002",
+    "text": "Who was the first leader?",
+    "answer": "Kim Il Sung",
+    "accept": [
+      "Kim Il-sung"
+    ],
+    "reject": [
+      "Kim Jong Il",
+      "Kim Jong Un"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+    "checked": true
+  },
+  {
+    "id": "kp-003",
+    "text": "Who led from 1994 to 2011?",
+    "answer": "Kim Jong Il",
+    "accept": [
+      "Kim Jong-il"
+    ],
+    "reject": [
+      "Kim Il Sung",
+      "Kim Jong Un"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kim_Jong_Il",
+    "checked": true
+  },
+  {
+    "id": "kp-004",
+    "text": "In which year was the state founded?",
+    "answer": "1948",
+    "accept": [],
+    "reject": [
+      "1945",
+      "1953"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/North_Korea",
+    "checked": true
+  },
+  {
+    "id": "kp-005",
+    "text": "Which country ruled all Korea from 1910 to 1945?",
+    "answer": "Japan",
+    "accept": [],
+    "reject": [
+      "China",
+      "Russia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+    "checked": true
+  },
+  {
+    "id": "kp-006",
+    "text": "In which year did the Korean War start?",
+    "answer": "1950",
+    "accept": [],
+    "reject": [
+      "1948",
+      "1953"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Korean_War",
+    "checked": true
+  },
+  {
+    "id": "kp-007",
+    "text": "Which ancient kingdom's painted tombs are near the capital?",
+    "answer": "Goguryeo",
+    "accept": [
+      "Koguryo",
+      "Goguryo"
+    ],
+    "reject": [
+      "Silla",
+      "Baekje"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goguryeo_tombs",
+    "checked": true
+  },
+  {
+    "id": "kp-008",
+    "text": "Which medieval kingdom gave Korea its name?",
+    "answer": "Goryeo",
+    "accept": [
+      "Koryo"
+    ],
+    "reject": [
+      "Joseon",
+      "Silla"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goryeo",
+    "checked": true
+  },
+  {
+    "id": "kp-009",
+    "text": "Which southern city was the capital of old Goryeo?",
+    "answer": "Kaesong",
+    "accept": [
+      "Gaeseong"
+    ],
+    "reject": [
+      "Wonsan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaesong",
+    "checked": true
+  },
+  {
+    "id": "kp-010",
+    "text": "Which holy volcano has a crater lake?",
+    "answer": "Paektu",
+    "accept": [
+      "Mount Paektu",
+      "Baekdu",
+      "Paektusan",
+      "Mount Baekdu"
+    ],
+    "reject": [
+      "Kumgang"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Paektu",
+    "checked": true
+  },
+  {
+    "id": "kp-011",
+    "text": "What is Mount Paektu's crater lake called?",
+    "answer": "Heaven Lake",
+    "accept": [
+      "Chonji",
+      "Cheonji",
+      "Heaven"
+    ],
+    "reject": [
+      "Baikal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heaven_Lake",
+    "checked": true
+  },
+  {
+    "id": "kp-012",
+    "text": "Which mountains' name means \"Diamond\"?",
+    "answer": "Kumgang",
+    "accept": [
+      "Mount Kumgang",
+      "Geumgang",
+      "Kumgangsan"
+    ],
+    "reject": [
+      "Myohyang"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Kumgang",
+    "checked": true
+  },
+  {
+    "id": "kp-013",
+    "text": "Which river runs through the capital?",
+    "answer": "Taedong",
+    "accept": [
+      "Taedong River",
+      "Daedong"
+    ],
+    "reject": [
+      "Yalu",
+      "Han"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taedong_River",
+    "checked": true
+  },
+  {
+    "id": "kp-014",
+    "text": "Which river is the border with China?",
+    "answer": "Yalu",
+    "accept": [
+      "Yalu River",
+      "Amnok",
+      "Amrok",
+      "Tumen"
+    ],
+    "reject": [
+      "Taedong"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yalu_River",
+    "checked": true
+  },
+  {
+    "id": "kp-015",
+    "text": "Which giant pyramid hotel was never opened?",
+    "answer": "Ryugyong",
+    "accept": [
+      "Ryugyong Hotel"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
+    "checked": true
+  },
+  {
+    "id": "kp-016",
+    "text": "Which tall tower with a flame stands by the river?",
+    "answer": "Juche Tower",
+    "accept": [
+      "Juche",
+      "Tower of the Juche Idea"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Juche_Tower",
+    "checked": true
+  },
+  {
+    "id": "kp-017",
+    "text": "Which arch is bigger than the one in Paris?",
+    "answer": "Triumph",
+    "accept": [
+      "Arch of Triumph",
+      "Triumphal Arch"
+    ],
+    "reject": [
+      "Reunification"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arch_of_Triumph_(Pyongyang)",
+    "checked": true
+  },
+  {
+    "id": "kp-018",
+    "text": "Which very deep underground trains are in the capital?",
+    "answer": "Metro",
+    "accept": [
+      "Pyongyang Metro",
+      "Subway",
+      "The metro"
+    ],
+    "reject": [
+      "Trams"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pyongyang_Metro",
+    "checked": true
+  },
+  {
+    "id": "kp-019",
+    "text": "Which main holiday beach city is on the east coast?",
+    "answer": "Wonsan",
+    "accept": [],
+    "reject": [
+      "Nampo",
+      "Sinuiju"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wonsan",
+    "checked": true
+  },
+  {
+    "id": "kp-020",
+    "text": "Which strip divides the two Koreas?",
+    "answer": "DMZ",
+    "accept": [
+      "Demilitarized Zone",
+      "Demilitarised Zone",
+      "Korean Demilitarized Zone"
+    ],
+    "reject": [
+      "Berlin Wall"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
+    "checked": true
+  },
+  {
+    "id": "kp-021",
+    "text": "Which cold buckwheat noodles are the capital's pride?",
+    "answer": "Naengmyeon",
+    "accept": [
+      "Raengmyon",
+      "Naengmyun",
+      "Cold noodles",
+      "Pyongyang naengmyeon",
+      "Raengmyeon"
+    ],
+    "reject": [
+      "Ramen",
+      "Udon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Naengmyeon",
+    "checked": true
+  },
+  {
+    "id": "kp-022",
+    "text": "Which spicy fermented cabbage is made for winter?",
+    "answer": "Kimchi",
+    "accept": [
+      "Gimchi"
+    ],
+    "reject": [
+      "Sauerkraut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kimchi",
+    "checked": true
+  },
+  {
+    "id": "kp-023",
+    "text": "Which stuffed blood sausage is a classic?",
+    "answer": "Sundae",
+    "accept": [
+      "Soondae",
+      "Sundae sausage"
+    ],
+    "reject": [
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sundae_(sausage)",
+    "checked": true
+  },
+  {
+    "id": "kp-024",
+    "text": "Which clear strong spirit is made of rice or corn?",
+    "answer": "Soju",
+    "accept": [],
+    "reject": [
+      "Sake",
+      "Vodka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soju",
+    "checked": true
+  },
+  {
+    "id": "kp-025",
+    "text": "Which rice and vegetable bowl from Haeju or Jeonju is mixed?",
+    "answer": "Bibimbap",
+    "accept": [],
+    "reject": [
+      "Kimbap",
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bibimbap",
+    "checked": true
+  },
+  {
+    "id": "kp-026",
+    "text": "Which root is a famous health product of Kaesong?",
+    "answer": "Ginseng",
+    "accept": [
+      "Insam"
+    ],
+    "reject": [
+      "Ginger",
+      "Turmeric"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaesong",
+    "checked": true
+  },
+  {
+    "id": "kp-027",
+    "text": "Which street sausage-like snack is rice in fried soy skin?",
+    "answer": "Injogogi",
+    "accept": [
+      "Injo gogi",
+      "Injogogi-bap",
+      "Injogogibap"
+    ],
+    "reject": [
+      "Tteokbokki"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/North_Korean_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kp-028",
+    "text": "Which bean-flour pancake is fried in the north?",
+    "answer": "Bindaetteok",
+    "accept": [
+      "Nokdujeon",
+      "Bindaeduk"
+    ],
+    "reject": [
+      "Okonomiyaki"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bindae-tteok",
+    "checked": true
+  },
+  {
+    "id": "kp-029",
+    "text": "What currency is used?",
+    "answer": "Won",
+    "accept": [
+      "North Korean won"
+    ],
+    "reject": [
+      "Yen",
+      "Yuan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/North_Korean_won",
+    "checked": true
+  },
+  {
+    "id": "kp-030",
+    "text": "What is on the flag's white circle?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Red star"
+    ],
+    "reject": [
+      "Crescent",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_North_Korea",
+    "checked": true
+  },
+  {
+    "id": "kp-031",
+    "text": "What is the main colour of the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_North_Korea",
+    "checked": true
+  },
+  {
+    "id": "kp-032",
+    "text": "What is the Korean alphabet called here?",
+    "answer": "Chosongul",
+    "accept": [
+      "Chosŏn'gŭl",
+      "Choson'gul",
+      "Chosŏn'gŭl"
+    ],
+    "reject": [
+      "Hanja",
+      "Kanji"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hangul",
+    "checked": true
+  },
+  {
+    "id": "kp-033",
+    "text": "What do people call the country itself in Korean?",
+    "answer": "Choson",
+    "accept": [
+      "Chosŏn",
+      "Joseon",
+      "Chosun"
+    ],
+    "reject": [
+      "Hanguk"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Names_of_Korea",
+    "checked": true
+  },
+  {
+    "id": "kp-034",
+    "text": "What does the calendar count from: 1912, the birth of ...?",
+    "answer": "Kim Il Sung",
+    "accept": [
+      "Kim Il-sung"
+    ],
+    "reject": [
+      "Kim Jong Il"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juche_calendar",
+    "checked": true
+  },
+  {
+    "id": "kp-035",
+    "text": "Which tall flower is named after the first leader?",
+    "answer": "Kimilsungia",
+    "accept": [],
+    "reject": [
+      "Kimjongilia",
+      "Orchid"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kimilsungia",
+    "checked": true
+  },
+  {
+    "id": "kp-036",
+    "text": "Which winged horse of legend gives its name to monuments?",
+    "answer": "Chollima",
+    "accept": [
+      "Cheollima"
+    ],
+    "reject": [
+      "Pegasus"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qianlima",
+    "checked": true
+  },
+  {
+    "id": "kp-037",
+    "text": "Which song of love and hills is on UNESCO's list?",
+    "answer": "Arirang",
+    "accept": [],
+    "reject": [
+      "Aegukka"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arirang",
+    "checked": true
+  },
+  {
+    "id": "kp-038",
+    "text": "Which giant stadium show has thousands in step?",
+    "answer": "Mass Games",
+    "accept": [
+      "Arirang Festival",
+      "Arirang",
+      "Arirang Mass Games"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arirang_Mass_Games",
+    "checked": true
+  },
+  {
+    "id": "kp-039",
+    "text": "Which wide high-waisted dress is worn on holidays?",
+    "answer": "Hanbok",
+    "accept": [
+      "Choson-ot",
+      "Chosonot",
+      "Joseonot"
+    ],
+    "reject": [
+      "Kimono"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hanbok",
+    "checked": true
+  },
+  {
+    "id": "kp-040",
+    "text": "Which long zither is played on the lap?",
+    "answer": "Gayageum",
+    "accept": [
+      "Kayagum",
+      "Gayageum zither"
+    ],
+    "reject": [
+      "Koto",
+      "Sitar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gayageum",
+    "checked": true
+  },
+  {
+    "id": "kp-041",
+    "text": "Which 1985 monster film was made here?",
+    "answer": "Pulgasari",
+    "accept": [],
+    "reject": [
+      "Godzilla"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pulgasari",
+    "checked": true
+  },
+  {
+    "id": "kp-042",
+    "text": "Which all-woman pop band started in 2012?",
+    "answer": "Moranbong",
+    "accept": [
+      "Moranbong Band"
+    ],
+    "reject": [
+      "Red Velvet"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moranbong_Band",
+    "checked": true
+  },
+  {
+    "id": "kp-043",
+    "text": "Which big stadium is said to be the world's largest?",
+    "answer": "May Day",
+    "accept": [
+      "Rungrado",
+      "Rungrado May Day Stadium",
+      "Rungrado 1st of May Stadium",
+      "1st of May"
+    ],
+    "reject": [
+      "Kim Il Sung"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rungrado_1st_of_May_Stadium",
+    "checked": true
+  },
+  {
+    "id": "kp-044",
+    "text": "Which country did they shock at the 1966 World Cup?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "Brazil",
+      "England"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "kp-045",
+    "text": "Which Portuguese star scored four against them in 1966?",
+    "answer": "Eusébio",
+    "accept": [
+      "Eusebio"
+    ],
+    "reject": [
+      "Pelé"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "kp-046",
+    "text": "Which strength sport brings the most Olympic medals?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/North_Korea_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "kp-047",
+    "text": "Which gymnast won vault gold in 2016?",
+    "answer": "Ri Se-gwang",
+    "accept": [
+      "Ri Se Gwang",
+      "Ri"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ri_Se-gwang",
+    "checked": true
+  },
+  {
+    "id": "kp-048",
+    "text": "What throws and kicks martial art was split into ITF and WT?",
+    "answer": "Taekwondo",
+    "accept": [],
+    "reject": [
+      "Karate",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Taekwondo",
+    "checked": true
+  }
+]

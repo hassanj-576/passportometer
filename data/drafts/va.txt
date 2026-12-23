@@ -1,0 +1,46 @@
+Who is the head of the state?|Pope|The Pope;The pope|King;President|hi e|Vatican City|[Pp]ope
+In which year did the Vatican become a state?|1929||1870;1945|hi m|Vatican City|1929
+Which treaties created the state?|Lateran|Lateran Treaty;Lateran Pacts;The Lateran Treaty|Versailles|hi h|Lateran Treaty|1929
+Which saint is said to be buried under the great church?|Peter|Saint Peter;St Peter|Paul;Mark|hi e|Saint Peter's tomb|Peter
+Which pope began the new great church in 1506?|Julius II|Julius|Leo X;Sixtus|hi h|Pope Julius II|(1506|Basilica)
+Which Polish pope led for 26 years?|John Paul II|John Paul;Karol Wojtyła;Wojtyla|Benedict XVI|hi m|Pope John Paul II|(Polish|Poland)
+Which country did Pope Francis come from?|Argentina||Brazil;Italy|hi e|Pope Francis|Argentin
+What new name did the pope of 2025 take?|Leo XIV|Leo;Pope Leo;Pope Leo XIV|Francis;Pius|hi m|Pope Leo XIV|2025
+Which city surrounds it on all sides?|Rome|Roma|Milan;Naples|pl e|Vatican City|Rome
+What record does it hold among countries?|Smallest|The smallest;Smallest country|Oldest;Largest|pl e|Vatican City|smallest
+Which great domed church is the main one?|St Peter's|Saint Peter's;St Peter's Basilica;St Peters;Saint Peter's Basilica|St Paul's|pl e|St. Peter's Basilica|(dome|largest|church)
+Which chapel has the painted ceiling?|Sistine|Sistine Chapel;The Sistine Chapel|Pauline|pl e|Sistine Chapel|ceiling
+Which river is close by?|Tiber|The Tiber;Tevere|Arno;Po|pl m|Vatican City|Tiber
+What tall Egyptian stone is in the middle of the square?|Obelisk|Vatican obelisk;An obelisk|Sphinx;Pyramid|pl m|St. Peter's Square|obelisk
+Who designed the square's curved columns?|Bernini|Gian Lorenzo Bernini|Michelangelo;Borromini|pl m|St. Peter's Square|Bernini
+Which round castle by the river was a popes' refuge?|Sant'Angelo|Castel Sant'Angelo;Castel Sant Angelo;Sant Angelo|Gandolfo|pl h|Castel Sant'Angelo|(pope|Pope|papal)
+Which hill town has the popes' summer palace?|Castel Gandolfo|Gandolfo|Tivoli;Assisi|pl m|Papal Palace of Castel Gandolfo|summer
+What green area covers about half of the state?|Gardens|Vatican Gardens;Garden;The gardens|Vineyards;Forest|pl m|Gardens of Vatican City|garden
+What is odd about its railway: it is the world's ...?|Shortest|The shortest;Smallest|Longest;Oldest|pl h|Vatican Railway|shortest
+Which spiral thing leads out of the museums?|Staircase|Stairs;Bramante Staircase;Stairway;Spiral staircase|Slide|pl h|Bramante Staircase|(spiral|stair)
+What are the popes' colourful guards called?|Swiss Guard|Swiss Guards;Swiss;The Swiss Guard|Beefeaters|ev e|Swiss Guard|(pope|Pope|Vatican)
+What colours are on the flag: white and ...?|Yellow|Gold|Red;Blue|ev e|Flag of Vatican City|(yellow|gold)
+What crossed objects are on the flag?|Keys|Two keys;Key;Keys of heaven|Swords;Arrows|ev e|Flag of Vatican City|keys
+What currency is used?|Euro|Euros|Lira;Franc|ev e|Vatican City|[Ee]uro
+What colour smoke means a new pope?|White||Black;Grey|ev e|Conclave|white
+What is the meeting that picks a pope called?|Conclave|Papal conclave;The conclave|Senate;Synod|ev e|Conclave|(elect|pope)
+Which men in red elect the pope?|Cardinals|Cardinal;The cardinals|Bishops;Monks|ev m|Cardinal (Catholic Church)|(elect|pope)
+Under what age must a cardinal be to vote?|80|Eighty|70;75|ev h|Conclave|80
+What bulletproof car carries the pope?|Popemobile|Pope mobile;The Popemobile|Batmobile|ev e|Popemobile|(pope|Pope)
+Which two-word blessing is for "the city and the world"?|Urbi et Orbi||Habemus papam|ev h|Urbi et Orbi|(city|world)
+What two Latin words follow the smoke: "Habemus ..."?|Papam||Papa;Regem|ev m|Habemus papam|[Pp]apam
+How many square km is it, about: 0.5, 5 or 50?|0.5|Half;0.44;0.49;Half a km|5;50|pl h|Vatican City|(0\.4|49 ha|44)
+Which news and radio voice started with Marconi in 1931?|Vatican Radio|Radio Vaticana;Radio|BBC|cu h|Vatican Radio|Marconi
+Who painted the famous chapel ceiling?|Michelangelo||Raphael;Leonardo|cu e|Sistine Chapel ceiling|Michelangelo
+Which scene shows two fingers nearly touching: "The Creation of ..."?|Adam||Eve;Man|cu m|The Creation of Adam|finger
+What marble sculpture shows Mary holding Jesus?|Pietà|Pieta;The Pietà|David;Moses|cu m|Pietà (Michelangelo)|(Mary|marble)
+Which painter made "The School of Athens"?|Raphael|Raffaello|Michelangelo;Titian|cu m|The School of Athens|Raphael
+Which statue shows a priest and sons with sea snakes?|Laocoön|Laocoon;Laocoön and His Sons|Apollo|cu h|Laocoön and His Sons|(snake|serpent|Vatican)
+Which Dan Brown thriller is set here: "Angels and ..."?|Demons|& Demons|Saints|cu m|Angels & Demons|(Vatican|Rome|Illuminati)
+Which 2019 film has Hopkins and Pryce as "The Two ..."?|Popes||Kings|cu m|The Two Popes|Hopkins
+Which 2024 film with Ralph Fiennes is about picking a pope?|Conclave||The Two Popes|cu h|Conclave (film)|Fiennes
+What is the pope's old papal ring called: Ring of the ...?|Fisherman||Shepherd;King|cu h|Ring of the Fisherman|Fisherman
+What do priests and seminarians' football teams play: the ... Cup?|Clericus|Clericus Cup|World|sp m|Clericus Cup|football
+Which sport do the guards and museum staff play in a league?|Football|Soccer|Rugby;Cricket|sp e|Football in Vatican City|football
+Which bat and ball club was founded in 2013?|Cricket|St Peter's Cricket Club;Cricket club|Baseball|sp h|Vatican cricket team|[Cc]ricket
+Which two-wheel sport club joined the world body in 2021?|Cycling|Bike racing;Cycle racing|Motocross|sp h|Athletica Vaticana|cycl
