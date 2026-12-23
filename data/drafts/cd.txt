@@ -1,0 +1,45 @@
+Which king owned the Congo as his private land?|Leopold II|Leopold;King Leopold|Baudouin;Albert|hi e|Congo Free State|Leopold
+Which country ruled it until 1960?|Belgium||France;Portugal|hi e|Belgian Congo|Belg
+What was the country called from 1971 to 1997?|Zaire|Zaïre|Rhodesia;Katanga|hi e|Zaire|1971
+Who was the first prime minister?|Lumumba|Patrice Lumumba|Kasavubu;Mobutu|hi e|Patrice Lumumba|(first|[Pp]rime)
+Which ruler wore a leopard-skin hat?|Mobutu|Mobutu Sese Seko|Kabila|hi m|Mobutu Sese Seko|leopard
+Which mine gave uranium for the first atom bombs?|Shinkolobwe||Kolwezi|hi h|Shinkolobwe|uranium
+What is the capital?|Kinshasa||Lubumbashi;Goma|pl e|Kinshasa|capital
+What was the capital called before 1966?|Léopoldville|Leopoldville|Elisabethville;Stanleyville|pl m|Kinshasa|L[ée]opoldville
+Which river is the world's deepest?|Congo|Congo River;Zaire|Nile;Niger|pl e|Congo River|deepest
+Which other capital is just across the river?|Brazzaville||Bangui;Luanda|pl m|Kinshasa|Brazzaville
+Which volcano near Goma has a lava lake?|Nyiragongo|Mount Nyiragongo|Karthala|pl m|Mount Nyiragongo|lava
+Which old gorilla park is in the east?|Virunga|Virunga National Park|Kruger|pl m|Virunga National Park|gorilla
+Which snowy highest peak is shared with Uganda?|Margherita|Mount Stanley;Stanley;Margherita Peak|Nyiragongo|pl h|Mount Stanley|(Congo|highest)
+Which mining city is second in size?|Lubumbashi||Kisangani|pl m|Lubumbashi|second
+Which rainforest is home to the okapi: the ... Forest?|Ituri||Black;Amazon|pl h|Ituri Rainforest|okapi
+Which falls and rapids stop ships near the sea?|Inga|Livingstone;Inga Falls;Livingstone Falls|Victoria|pl h|Inga Falls|(rapid|fall)
+Where does it rank by size in Africa?|Second|2nd;2|First;Fifth|pl m|Democratic Republic of the Congo|second-largest
+Which stiff cassava dough is the staple?|Fufu|Foufou;Bugali|Ugali;Injera|fo e|Cuisine of the Democratic Republic of the Congo|([Ff]ufu)
+Which cassava leaves are a daily side dish?|Pondu|Saka-saka;Saka saka;Sombe|Spinach|fo e|Saka saka|(cassava|leaves|Congo)
+Which chicken in palm nut sauce is the national dish?|Moambe|Poulet à la moambe;Mwambe;Poulet moambe;Moambe chicken|Yassa|fo m|Poulet moambe|(chicken|palm)
+Which fish parcels are cooked in leaves?|Liboke|Maboke;Liboké|Sushi|fo m|Cuisine of the Democratic Republic of the Congo|([Ll]iboke|[Mm]aboke|leaves)
+Which fermented cassava stick is wrapped in leaves?|Chikwangue|Kwanga;Chikwanga|Baguette|fo m|Chikwangue|(cassava|leaves)
+What currency is used?|Franc|Congolese franc|Kwanza;Shilling|ev e|Congolese franc|currency
+Which spotted cat's head is on the coat of arms?|Leopard||Lion;Cheetah|ev m|Coat of arms of the Democratic Republic of the Congo|leopard
+What shape is in the flag's top left corner?|Star|Yellow star;A star|Sun;Moon|ev e|Flag of the Democratic Republic of the Congo|star
+Which striped-legged relative of the giraffe lives here only?|Okapi||Zebra;Antelope|ev e|Okapi|Congo
+Which peaceful ape is found only here?|Bonobo|Bonobos;Pygmy chimpanzee|Gorilla;Gibbon|ev e|Bonobo|Congo
+Which battery metal comes mostly from here?|Cobalt||Lithium;Zinc|ev e|Mining industry of the Democratic Republic of the Congo|cobalt
+What is the official language?|French|Français|Dutch;English|ev e|Democratic Republic of the Congo|French
+Which language is used in songs and the capital?|Lingala||Swahili;Kikongo|ev m|Lingala|Kinshasa
+How many national languages are there, besides the official one?|4|Four|2;10|ev h|Languages of the Democratic Republic of the Congo|four
+Which month has Independence Day?|June||July;November|ev h|Public holidays in the Democratic Republic of the Congo|June
+Which guitar dance music is on UNESCO's list?|Rumba|Congolese rumba;Soukous|Samba;Salsa|cu e|Congolese rumba|UNESCO
+What are the sharply dressed men called?|Sapeurs|La Sape;Sapeur;Sape|Dandies|cu m|La Sape|(dress|elegan)
+Which rumba star is "Tcha Tcho" and "Mopao"?|Koffi Olomide|Olomide;Koffi|Fally Ipupa;Papa Wemba|cu m|Koffi Olomide|(Tcha|Mopao)
+Which singer was king of the sharp dressers?|Papa Wemba|Wemba|Franco|cu h|Papa Wemba|(Sape|sape)
+Which guitarist Franco led TPOK ...?|Jazz||Rumba|cu h|TPOK Jazz|Franco
+Which Conrad novel is set on the river: "Heart of ..."?|Darkness|Heart of Darkness|Lord Jim|cu m|Heart of Darkness|Congo
+Which comic hero visited the country in a 1931 book?|Tintin|Tintin and Snowy|Asterix;Spirou|cu h|Tintin in the Congo|1931
+What was the 1974 Kinshasa boxing match called: Rumble in the ...?|Jungle|Rumble in the Jungle;The Rumble in the Jungle|Ring;Manila|sp e|The Rumble in the Jungle|Kinshasa
+Whom did Muhammad Ali beat in Kinshasa in 1974?|George Foreman|Foreman|Joe Frazier|sp m|The Rumble in the Jungle|Foreman
+Which NBA giant wagged his finger after blocks?|Mutombo|Dikembe Mutombo|Ibaka;Biyombo|sp e|Dikembe Mutombo|finger
+What are the footballers called?|Leopards|The Leopards;Léopards|Lions;Gorillas|sp e|DR Congo national football team|(Leopards|Léopards)
+Which Lubumbashi club won five African Champions titles?|TP Mazembe|Mazembe|Vita|sp m|TP Mazembe|(five|Champions)
+In which year did Zaire play at the football World Cup?|1974||1982;1990|sp h|DR Congo national football team|1974

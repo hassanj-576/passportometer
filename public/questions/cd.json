@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cd-001",
+    "text": "Which king owned the Congo as his private land?",
+    "answer": "Leopold II",
+    "accept": [
+      "Leopold",
+      "King Leopold"
+    ],
+    "reject": [
+      "Baudouin",
+      "Albert"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congo_Free_State",
+    "checked": true
+  },
+  {
+    "id": "cd-002",
+    "text": "Which country ruled it until 1960?",
+    "answer": "Belgium",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belgian_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-003",
+    "text": "What was the country called from 1971 to 1997?",
+    "answer": "Zaire",
+    "accept": [
+      "Zaïre"
+    ],
+    "reject": [
+      "Rhodesia",
+      "Katanga"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zaire",
+    "checked": true
+  },
+  {
+    "id": "cd-004",
+    "text": "Who was the first prime minister?",
+    "answer": "Lumumba",
+    "accept": [
+      "Patrice Lumumba"
+    ],
+    "reject": [
+      "Kasavubu",
+      "Mobutu"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+    "checked": true
+  },
+  {
+    "id": "cd-005",
+    "text": "Which ruler wore a leopard-skin hat?",
+    "answer": "Mobutu",
+    "accept": [
+      "Mobutu Sese Seko"
+    ],
+    "reject": [
+      "Kabila"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko",
+    "checked": true
+  },
+  {
+    "id": "cd-006",
+    "text": "Which mine gave uranium for the first atom bombs?",
+    "answer": "Shinkolobwe",
+    "accept": [],
+    "reject": [
+      "Kolwezi"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shinkolobwe",
+    "checked": true
+  },
+  {
+    "id": "cd-007",
+    "text": "What is the capital?",
+    "answer": "Kinshasa",
+    "accept": [],
+    "reject": [
+      "Lubumbashi",
+      "Goma"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kinshasa",
+    "checked": true
+  },
+  {
+    "id": "cd-008",
+    "text": "What was the capital called before 1966?",
+    "answer": "Léopoldville",
+    "accept": [
+      "Leopoldville"
+    ],
+    "reject": [
+      "Elisabethville",
+      "Stanleyville"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kinshasa",
+    "checked": true
+  },
+  {
+    "id": "cd-009",
+    "text": "Which river is the world's deepest?",
+    "answer": "Congo",
+    "accept": [
+      "Congo River",
+      "Zaire"
+    ],
+    "reject": [
+      "Nile",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congo_River",
+    "checked": true
+  },
+  {
+    "id": "cd-010",
+    "text": "Which other capital is just across the river?",
+    "answer": "Brazzaville",
+    "accept": [],
+    "reject": [
+      "Bangui",
+      "Luanda"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kinshasa",
+    "checked": true
+  },
+  {
+    "id": "cd-011",
+    "text": "Which volcano near Goma has a lava lake?",
+    "answer": "Nyiragongo",
+    "accept": [
+      "Mount Nyiragongo"
+    ],
+    "reject": [
+      "Karthala"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+    "checked": true
+  },
+  {
+    "id": "cd-012",
+    "text": "Which old gorilla park is in the east?",
+    "answer": "Virunga",
+    "accept": [
+      "Virunga National Park"
+    ],
+    "reject": [
+      "Kruger"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Virunga_National_Park",
+    "checked": true
+  },
+  {
+    "id": "cd-013",
+    "text": "Which snowy highest peak is shared with Uganda?",
+    "answer": "Margherita",
+    "accept": [
+      "Mount Stanley",
+      "Stanley",
+      "Margherita Peak"
+    ],
+    "reject": [
+      "Nyiragongo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Stanley",
+    "checked": true
+  },
+  {
+    "id": "cd-014",
+    "text": "Which mining city is second in size?",
+    "answer": "Lubumbashi",
+    "accept": [],
+    "reject": [
+      "Kisangani"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lubumbashi",
+    "checked": true
+  },
+  {
+    "id": "cd-015",
+    "text": "Which rainforest is home to the okapi: the ... Forest?",
+    "answer": "Ituri",
+    "accept": [],
+    "reject": [
+      "Black",
+      "Amazon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ituri_Rainforest",
+    "checked": true
+  },
+  {
+    "id": "cd-016",
+    "text": "Which falls and rapids stop ships near the sea?",
+    "answer": "Inga",
+    "accept": [
+      "Livingstone",
+      "Inga Falls",
+      "Livingstone Falls"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Inga_Falls",
+    "checked": true
+  },
+  {
+    "id": "cd-017",
+    "text": "Where does it rank by size in Africa?",
+    "answer": "Second",
+    "accept": [
+      "2nd",
+      "2"
+    ],
+    "reject": [
+      "First",
+      "Fifth"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-018",
+    "text": "Which stiff cassava dough is the staple?",
+    "answer": "Fufu",
+    "accept": [
+      "Foufou",
+      "Bugali"
+    ],
+    "reject": [
+      "Ugali",
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cd-019",
+    "text": "Which cassava leaves are a daily side dish?",
+    "answer": "Pondu",
+    "accept": [
+      "Saka-saka",
+      "Saka saka",
+      "Sombe"
+    ],
+    "reject": [
+      "Spinach"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saka_saka",
+    "checked": true
+  },
+  {
+    "id": "cd-020",
+    "text": "Which chicken in palm nut sauce is the national dish?",
+    "answer": "Moambe",
+    "accept": [
+      "Poulet à la moambe",
+      "Mwambe",
+      "Poulet moambe",
+      "Moambe chicken"
+    ],
+    "reject": [
+      "Yassa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moambe_chicken",
+    "checked": true
+  },
+  {
+    "id": "cd-021",
+    "text": "Which fish parcels are cooked in leaves?",
+    "answer": "Liboke",
+    "accept": [
+      "Maboke",
+      "Liboké"
+    ],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "cd-022",
+    "text": "Which fermented cassava stick is wrapped in leaves?",
+    "answer": "Chikwangue",
+    "accept": [
+      "Kwanga",
+      "Chikwanga"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chikwangue",
+    "checked": true
+  },
+  {
+    "id": "cd-023",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Congolese franc"
+    ],
+    "reject": [
+      "Kwanza",
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congolese_franc",
+    "checked": true
+  },
+  {
+    "id": "cd-024",
+    "text": "Which spotted cat's head is on the coat of arms?",
+    "answer": "Leopard",
+    "accept": [],
+    "reject": [
+      "Lion",
+      "Cheetah"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_the_Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-025",
+    "text": "What shape is in the flag's top left corner?",
+    "answer": "Star",
+    "accept": [
+      "Yellow star",
+      "A star"
+    ],
+    "reject": [
+      "Sun",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-026",
+    "text": "Which striped-legged relative of the giraffe lives here only?",
+    "answer": "Okapi",
+    "accept": [],
+    "reject": [
+      "Zebra",
+      "Antelope"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Okapi",
+    "checked": true
+  },
+  {
+    "id": "cd-027",
+    "text": "Which peaceful ape is found only here?",
+    "answer": "Bonobo",
+    "accept": [
+      "Bonobos",
+      "Pygmy chimpanzee"
+    ],
+    "reject": [
+      "Gorilla",
+      "Gibbon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bonobo",
+    "checked": true
+  },
+  {
+    "id": "cd-028",
+    "text": "Which battery metal comes mostly from here?",
+    "answer": "Cobalt",
+    "accept": [],
+    "reject": [
+      "Lithium",
+      "Zinc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mining_industry_of_the_Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-029",
+    "text": "What is the official language?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [
+      "Dutch",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-030",
+    "text": "Which language is used in songs and the capital?",
+    "answer": "Lingala",
+    "accept": [],
+    "reject": [
+      "Swahili",
+      "Kikongo"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lingala",
+    "checked": true
+  },
+  {
+    "id": "cd-031",
+    "text": "How many national languages are there, besides the official one?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "2",
+      "10"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_the_Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-032",
+    "text": "Which month has Independence Day?",
+    "answer": "June",
+    "accept": [],
+    "reject": [
+      "July",
+      "November"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Democratic_Republic_of_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-033",
+    "text": "Which guitar dance music is on UNESCO's list?",
+    "answer": "Rumba",
+    "accept": [
+      "Congolese rumba",
+      "Soukous"
+    ],
+    "reject": [
+      "Samba",
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Congolese_rumba",
+    "checked": true
+  },
+  {
+    "id": "cd-034",
+    "text": "What are the sharply dressed men called?",
+    "answer": "Sapeurs",
+    "accept": [
+      "La Sape",
+      "Sapeur",
+      "Sape"
+    ],
+    "reject": [
+      "Dandies"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_Sape",
+    "checked": true
+  },
+  {
+    "id": "cd-035",
+    "text": "Which rumba star is \"Tcha Tcho\" and \"Mopao\"?",
+    "answer": "Koffi Olomide",
+    "accept": [
+      "Olomide",
+      "Koffi"
+    ],
+    "reject": [
+      "Fally Ipupa",
+      "Papa Wemba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Koffi_Olomide",
+    "checked": true
+  },
+  {
+    "id": "cd-036",
+    "text": "Which singer was king of the sharp dressers?",
+    "answer": "Papa Wemba",
+    "accept": [
+      "Wemba"
+    ],
+    "reject": [
+      "Franco"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Papa_Wemba",
+    "checked": true
+  },
+  {
+    "id": "cd-037",
+    "text": "Which guitarist Franco led TPOK ...?",
+    "answer": "Jazz",
+    "accept": [],
+    "reject": [
+      "Rumba"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/TPOK_Jazz",
+    "checked": true
+  },
+  {
+    "id": "cd-038",
+    "text": "Which Conrad novel is set on the river: \"Heart of ...\"?",
+    "answer": "Darkness",
+    "accept": [
+      "Heart of Darkness"
+    ],
+    "reject": [
+      "Lord Jim"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heart_of_Darkness",
+    "checked": true
+  },
+  {
+    "id": "cd-039",
+    "text": "Which comic hero visited the country in a 1931 book?",
+    "answer": "Tintin",
+    "accept": [
+      "Tintin and Snowy"
+    ],
+    "reject": [
+      "Asterix",
+      "Spirou"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tintin_in_the_Congo",
+    "checked": true
+  },
+  {
+    "id": "cd-040",
+    "text": "What was the 1974 Kinshasa boxing match called: Rumble in the ...?",
+    "answer": "Jungle",
+    "accept": [
+      "Rumble in the Jungle",
+      "The Rumble in the Jungle"
+    ],
+    "reject": [
+      "Ring",
+      "Manila"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+    "checked": true
+  },
+  {
+    "id": "cd-041",
+    "text": "Whom did Muhammad Ali beat in Kinshasa in 1974?",
+    "answer": "George Foreman",
+    "accept": [
+      "Foreman"
+    ],
+    "reject": [
+      "Joe Frazier"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+    "checked": true
+  },
+  {
+    "id": "cd-042",
+    "text": "Which NBA giant wagged his finger after blocks?",
+    "answer": "Mutombo",
+    "accept": [
+      "Dikembe Mutombo"
+    ],
+    "reject": [
+      "Ibaka",
+      "Biyombo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dikembe_Mutombo",
+    "checked": true
+  },
+  {
+    "id": "cd-043",
+    "text": "What are the footballers called?",
+    "answer": "Leopards",
+    "accept": [
+      "The Leopards",
+      "Léopards"
+    ],
+    "reject": [
+      "Lions",
+      "Gorillas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/DR_Congo_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "cd-044",
+    "text": "Which Lubumbashi club won five African Champions titles?",
+    "answer": "TP Mazembe",
+    "accept": [
+      "Mazembe"
+    ],
+    "reject": [
+      "Vita"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/TP_Mazembe",
+    "checked": true
+  },
+  {
+    "id": "cd-045",
+    "text": "In which year did Zaire play at the football World Cup?",
+    "answer": "1974",
+    "accept": [],
+    "reject": [
+      "1982",
+      "1990"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/DR_Congo_national_football_team",
+    "checked": true
+  }
+]

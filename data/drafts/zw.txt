@@ -1,0 +1,47 @@
+Which country ruled Zimbabwe before?|Britain|UK;United Kingdom;Great Britain;England|Portugal;France|hi e|Southern Rhodesia|Brit
+What was Zimbabwe called before 1980?|Rhodesia|Southern Rhodesia;Zimbabwe Rhodesia|Nyasaland|hi e|Rhodesia|Zimbabwe
+In which year did Zimbabwe become independent?|1980||1964;1990|hi e|Zimbabwe|1980
+Which leader ruled from 1980 to 2017?|Robert Mugabe|Mugabe|Mnangagwa;Nkomo|hi e|Robert Mugabe|2017
+Which spirit medium was a heroine of the 1896 rising?|Nehanda|Mbuya Nehanda;Nehanda Nyakasikana;Nehanda Charwe||hi m|Nehanda Charwe Nyakasikana|(medium|spirit)
+Which Ndebele king was the last?|Lobengula||Mzilikazi;Shaka|hi m|Lobengula|(Ndebele|last)
+What is the capital?|Harare||Bulawayo;Mutare|pl e|Harare|capital
+What was the capital called before 1982?|Salisbury||Umtali;Fort Victoria|pl m|Harare|Salisbury
+Which old stone city gave the country its name?|Great Zimbabwe||Khami|pl e|Great Zimbabwe|(stone|name)
+Which giant waterfall is in the north-west?|Victoria Falls|Victoria;Mosi-oa-Tunya|Niagara|pl e|Victoria Falls|Zimbabwe
+Which second city has wide streets?|Bulawayo||Gweru;Mutare|pl e|Bulawayo|second
+Which park has one of Africa's biggest elephant herds?|Hwange|Hwange National Park|Mana Pools|pl m|Hwange National Park|elephant
+Which balancing rock hills hold Cecil Rhodes's grave?|Matobo|Matopos;Matopo;Matobo Hills|Chimanimani|pl m|Matobo National Park|Rhodes
+Which Zambezi park lets people canoe by hippos?|Mana Pools|Mana Pools National Park|Hwange|pl h|Mana Pools National Park|(Zambezi|canoe|hippo)
+Which highest mountain is in the eastern highlands?|Nyangani|Mount Nyangani;Inyangani|Binga|pl h|Mount Nyangani|highest
+Which giant dam was built in the 1950s?|Kariba|Kariba Dam|Aswan|pl m|Kariba Dam|Zimbabwe
+Which southern park has red cliffs and baobabs?|Gonarezhou|Gonarezhou National Park|Hwange|pl h|Gonarezhou National Park|(Chilojo|cliff|elephant)
+Which stiff maize porridge is the staple?|Sadza|Isitshwala|Ugali;Pap|fo e|Sadza|(Zimbabwe|maize)
+Which worms are dried and eaten?|Mopane|Mopane worms;Madora;Mopani;Mopani worms;Amacimbi|Silkworms|fo m|Gonimbrasia belina|([Mm]opane|Zimbabwe)
+Which leafy greens go with the maize porridge?|Muriwo|Covo;Rape;Kale;Collard greens;Muriwo unedovi|Lettuce|fo m|Zimbabwean cuisine|(greens|[Mm]uriwo|rape|collard)
+Which sorghum beer comes in a big shared carton?|Chibuku|Chibuku Shake Shake;Shake Shake;Scud|Castle|fo m|Chibuku Shake Shake|(sorghum|beer)
+Which spread do cooks stir into greens, rice and porridge?|Peanut butter|Dovi;Peanut|Jam;Margarine|fo m|Zimbabwean cuisine|(peanut|[Dd]ovi)
+Which tiny lake fish is dried?|Kapenta|Matemba|Tuna|fo m|Kapenta|(Zimbabwe|Kariba)
+Which sweet fermented maize drink is sold cold?|Mahewu|Maheu;Mageu|Kvass|fo h|Mahewu|(maize|Zimbabwe)
+Which carved stone bird is on the flag?|Zimbabwe Bird|Bird;Hungwe|Ostrich;Crane|ev e|Zimbabwe Bird|flag
+What shape is behind the bird on the flag?|Star|Red star;A star|Sun;Moon|ev e|Flag of Zimbabwe|star
+What value was the biggest 2008 banknote: 100 ... dollars?|Trillion|100 trillion|Million;Billion|ev e|Hyperinflation in Zimbabwe|trillion
+How many official languages are there?|16|Sixteen|3;11|ev m|Languages of Zimbabwe|16
+Which language is the most widely spoken?|Shona|Chishona|Ndebele;Zulu|ev e|Shona language|Zimbabwe
+Which new gold-backed currency came in 2024?|ZiG|Zimbabwe Gold;Zig|Bond;Rand|ev h|Zimbabwean ZiG|2024
+Which fire-red climbing flower is the national one?|Flame lily|Gloriosa;Gloriosa superba|Protea;Rose|ev h|Gloriosa superba|Zimbabwe
+Which month has Independence Day?|April||October;August|ev h|Public holidays in Zimbabwe|April
+Which thumb piano is played at ceremonies?|Mbira||Marimba;Kora|cu e|Mbira|Zimbabwe
+Which chimurenga singer is the "Lion of Zimbabwe"?|Thomas Mapfumo|Mapfumo|Oliver Mtukudzi|cu h|Thomas Mapfumo|(Lion|chimurenga|Chimurenga)
+Which singer known as "Tuku" wrote "Neria"?|Mtukudzi|Oliver Mtukudzi;Tuku|Mapfumo|cu m|Oliver Mtukudzi|Neria
+Which art of polished figures began at the National Gallery?|Sculpture|Stone sculpture;Shona sculpture;Carving|Pottery|cu m|Sculpture of Zimbabwe|(sculpt)
+Which novel by Dangarembga is "Nervous ..."?|Conditions||Breakdown|cu m|Nervous Conditions|Dangarembga
+Which writer wrote "We Need New Names"?|Bulawayo|NoViolet Bulawayo;Noviolet Bulawayo|Dangarembga|cu h|NoViolet Bulawayo|We Need New Names
+Which "Black Panther" actress grew up here?|Danai Gurira|Gurira|Lupita Nyong'o|cu m|Danai Gurira|(Zimbabwe|Harare)
+Which swimmer won seven Olympic medals?|Kirsty Coventry|Coventry|Ledecky|sp e|Kirsty Coventry|seven
+Which body has Kirsty Coventry led since 2025?|IOC|International Olympic Committee;Olympics;Olympic Committee|FIFA|sp m|Kirsty Coventry|(IOC|International Olympic)
+Which team sport won a surprise Olympic gold in 1980?|Hockey|Field hockey;Women's hockey|Football;Netball|sp m|Field hockey at the 1980 Summer Olympics – Women's tournament|Zimbabwe
+Which bat and ball sport gave Test status in 1992?|Cricket||Baseball|sp e|Zimbabwe national cricket team|1992
+Which Liverpool goalkeeper had wobbly legs in 1984?|Grobbelaar|Bruce Grobbelaar|Clemence|sp m|Bruce Grobbelaar|(1984|wobbl|spaghetti)
+Which batter brothers were Andy and Grant?|Flower|Flowers;Flower brothers|Waugh|sp h|Andy Flower|Grant
+Which golfer won The Open in 1994?|Nick Price|Price|Ernie Els|sp h|Nick Price|1994
+What are the footballers called?|Warriors|The Warriors|Lions;Eagles|sp m|Zimbabwe national football team|Warriors

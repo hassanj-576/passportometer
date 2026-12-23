@@ -1,0 +1,739 @@
+[
+  {
+    "id": "zw-001",
+    "text": "Which country ruled Zimbabwe before?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Southern_Rhodesia",
+    "checked": true
+  },
+  {
+    "id": "zw-002",
+    "text": "What was Zimbabwe called before 1980?",
+    "answer": "Rhodesia",
+    "accept": [
+      "Southern Rhodesia",
+      "Zimbabwe Rhodesia"
+    ],
+    "reject": [
+      "Nyasaland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rhodesia",
+    "checked": true
+  },
+  {
+    "id": "zw-003",
+    "text": "In which year did Zimbabwe become independent?",
+    "answer": "1980",
+    "accept": [],
+    "reject": [
+      "1964",
+      "1990"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-004",
+    "text": "Which leader ruled from 1980 to 2017?",
+    "answer": "Robert Mugabe",
+    "accept": [
+      "Mugabe"
+    ],
+    "reject": [
+      "Mnangagwa",
+      "Nkomo"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+    "checked": true
+  },
+  {
+    "id": "zw-005",
+    "text": "Which spirit medium was a heroine of the 1896 rising?",
+    "answer": "Nehanda",
+    "accept": [
+      "Mbuya Nehanda",
+      "Nehanda Nyakasikana",
+      "Nehanda Charwe"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nehanda_Charwe_Nyakasikana",
+    "checked": true
+  },
+  {
+    "id": "zw-006",
+    "text": "Which Ndebele king was the last?",
+    "answer": "Lobengula",
+    "accept": [],
+    "reject": [
+      "Mzilikazi",
+      "Shaka"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lobengula",
+    "checked": true
+  },
+  {
+    "id": "zw-007",
+    "text": "What is the capital?",
+    "answer": "Harare",
+    "accept": [],
+    "reject": [
+      "Bulawayo",
+      "Mutare"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harare",
+    "checked": true
+  },
+  {
+    "id": "zw-008",
+    "text": "What was the capital called before 1982?",
+    "answer": "Salisbury",
+    "accept": [],
+    "reject": [
+      "Umtali",
+      "Fort Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harare",
+    "checked": true
+  },
+  {
+    "id": "zw-009",
+    "text": "Which old stone city gave the country its name?",
+    "answer": "Great Zimbabwe",
+    "accept": [],
+    "reject": [
+      "Khami"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-010",
+    "text": "Which giant waterfall is in the north-west?",
+    "answer": "Victoria Falls",
+    "accept": [
+      "Victoria",
+      "Mosi-oa-Tunya"
+    ],
+    "reject": [
+      "Niagara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "checked": true
+  },
+  {
+    "id": "zw-011",
+    "text": "Which second city has wide streets?",
+    "answer": "Bulawayo",
+    "accept": [],
+    "reject": [
+      "Gweru",
+      "Mutare"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bulawayo",
+    "checked": true
+  },
+  {
+    "id": "zw-012",
+    "text": "Which park has one of Africa's biggest elephant herds?",
+    "answer": "Hwange",
+    "accept": [
+      "Hwange National Park"
+    ],
+    "reject": [
+      "Mana Pools"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hwange_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zw-013",
+    "text": "Which balancing rock hills hold Cecil Rhodes's grave?",
+    "answer": "Matobo",
+    "accept": [
+      "Matopos",
+      "Matopo",
+      "Matobo Hills"
+    ],
+    "reject": [
+      "Chimanimani"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Matobo_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zw-014",
+    "text": "Which Zambezi park lets people canoe by hippos?",
+    "answer": "Mana Pools",
+    "accept": [
+      "Mana Pools National Park"
+    ],
+    "reject": [
+      "Hwange"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mana_Pools_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zw-015",
+    "text": "Which highest mountain is in the eastern highlands?",
+    "answer": "Nyangani",
+    "accept": [
+      "Mount Nyangani",
+      "Inyangani"
+    ],
+    "reject": [
+      "Binga"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Nyangani",
+    "checked": true
+  },
+  {
+    "id": "zw-016",
+    "text": "Which giant dam was built in the 1950s?",
+    "answer": "Kariba",
+    "accept": [
+      "Kariba Dam"
+    ],
+    "reject": [
+      "Aswan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kariba_Dam",
+    "checked": true
+  },
+  {
+    "id": "zw-017",
+    "text": "Which southern park has red cliffs and baobabs?",
+    "answer": "Gonarezhou",
+    "accept": [
+      "Gonarezhou National Park"
+    ],
+    "reject": [
+      "Hwange"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gonarezhou_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zw-018",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Sadza",
+    "accept": [
+      "Isitshwala"
+    ],
+    "reject": [
+      "Ugali",
+      "Pap"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "zw-019",
+    "text": "Which worms are dried and eaten?",
+    "answer": "Mopane",
+    "accept": [
+      "Mopane worms",
+      "Madora",
+      "Mopani",
+      "Mopani worms",
+      "Amacimbi"
+    ],
+    "reject": [
+      "Silkworms"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gonimbrasia_belina",
+    "checked": true
+  },
+  {
+    "id": "zw-020",
+    "text": "Which leafy greens go with the maize porridge?",
+    "answer": "Muriwo",
+    "accept": [
+      "Covo",
+      "Rape",
+      "Kale",
+      "Collard greens",
+      "Muriwo unedovi"
+    ],
+    "reject": [
+      "Lettuce"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-021",
+    "text": "Which sorghum beer comes in a big shared carton?",
+    "answer": "Chibuku",
+    "accept": [
+      "Chibuku Shake Shake",
+      "Shake Shake",
+      "Scud"
+    ],
+    "reject": [
+      "Castle"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chibuku",
+    "checked": true
+  },
+  {
+    "id": "zw-022",
+    "text": "Which spread do cooks stir into greens, rice and porridge?",
+    "answer": "Peanut butter",
+    "accept": [
+      "Dovi",
+      "Peanut"
+    ],
+    "reject": [
+      "Jam",
+      "Margarine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-023",
+    "text": "Which tiny lake fish is dried?",
+    "answer": "Kapenta",
+    "accept": [
+      "Matemba"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kapenta",
+    "checked": true
+  },
+  {
+    "id": "zw-024",
+    "text": "Which sweet fermented maize drink is sold cold?",
+    "answer": "Mahewu",
+    "accept": [
+      "Maheu",
+      "Mageu"
+    ],
+    "reject": [
+      "Kvass"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mageu",
+    "checked": true
+  },
+  {
+    "id": "zw-025",
+    "text": "Which carved stone bird is on the flag?",
+    "answer": "Zimbabwe Bird",
+    "accept": [
+      "Bird",
+      "Hungwe"
+    ],
+    "reject": [
+      "Ostrich",
+      "Crane"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_Bird",
+    "checked": true
+  },
+  {
+    "id": "zw-026",
+    "text": "What shape is behind the bird on the flag?",
+    "answer": "Star",
+    "accept": [
+      "Red star",
+      "A star"
+    ],
+    "reject": [
+      "Sun",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-027",
+    "text": "What value was the biggest 2008 banknote: 100 ... dollars?",
+    "answer": "Trillion",
+    "accept": [
+      "100 trillion"
+    ],
+    "reject": [
+      "Million",
+      "Billion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-028",
+    "text": "How many official languages are there?",
+    "answer": "16",
+    "accept": [
+      "Sixteen"
+    ],
+    "reject": [
+      "3",
+      "11"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-029",
+    "text": "Which language is the most widely spoken?",
+    "answer": "Shona",
+    "accept": [
+      "Chishona"
+    ],
+    "reject": [
+      "Ndebele",
+      "Zulu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shona_language",
+    "checked": true
+  },
+  {
+    "id": "zw-030",
+    "text": "Which new gold-backed currency came in 2024?",
+    "answer": "ZiG",
+    "accept": [
+      "Zimbabwe Gold",
+      "Zig"
+    ],
+    "reject": [
+      "Bond",
+      "Rand"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_Gold",
+    "checked": true
+  },
+  {
+    "id": "zw-031",
+    "text": "Which fire-red climbing flower is the national one?",
+    "answer": "Flame lily",
+    "accept": [
+      "Gloriosa",
+      "Gloriosa superba"
+    ],
+    "reject": [
+      "Protea",
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gloriosa_superba",
+    "checked": true
+  },
+  {
+    "id": "zw-032",
+    "text": "Which month has Independence Day?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "October",
+      "August"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-033",
+    "text": "Which thumb piano is played at ceremonies?",
+    "answer": "Mbira",
+    "accept": [],
+    "reject": [
+      "Marimba",
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mbira",
+    "checked": true
+  },
+  {
+    "id": "zw-034",
+    "text": "Which chimurenga singer is the \"Lion of Zimbabwe\"?",
+    "answer": "Thomas Mapfumo",
+    "accept": [
+      "Mapfumo"
+    ],
+    "reject": [
+      "Oliver Mtukudzi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Mapfumo",
+    "checked": true
+  },
+  {
+    "id": "zw-035",
+    "text": "Which singer known as \"Tuku\" wrote \"Neria\"?",
+    "answer": "Mtukudzi",
+    "accept": [
+      "Oliver Mtukudzi",
+      "Tuku"
+    ],
+    "reject": [
+      "Mapfumo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oliver_Mtukudzi",
+    "checked": true
+  },
+  {
+    "id": "zw-036",
+    "text": "Which art of polished figures began at the National Gallery?",
+    "answer": "Sculpture",
+    "accept": [
+      "Stone sculpture",
+      "Shona sculpture",
+      "Carving"
+    ],
+    "reject": [
+      "Pottery"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sculpture_of_Zimbabwe",
+    "checked": true
+  },
+  {
+    "id": "zw-037",
+    "text": "Which novel by Dangarembga is \"Nervous ...\"?",
+    "answer": "Conditions",
+    "accept": [],
+    "reject": [
+      "Breakdown"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nervous_Conditions",
+    "checked": true
+  },
+  {
+    "id": "zw-038",
+    "text": "Which writer wrote \"We Need New Names\"?",
+    "answer": "Bulawayo",
+    "accept": [
+      "NoViolet Bulawayo",
+      "Noviolet Bulawayo"
+    ],
+    "reject": [
+      "Dangarembga"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/NoViolet_Bulawayo",
+    "checked": true
+  },
+  {
+    "id": "zw-039",
+    "text": "Which \"Black Panther\" actress grew up here?",
+    "answer": "Danai Gurira",
+    "accept": [
+      "Gurira"
+    ],
+    "reject": [
+      "Lupita Nyong'o"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Danai_Gurira",
+    "checked": true
+  },
+  {
+    "id": "zw-040",
+    "text": "Which swimmer won seven Olympic medals?",
+    "answer": "Kirsty Coventry",
+    "accept": [
+      "Coventry"
+    ],
+    "reject": [
+      "Ledecky"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kirsty_Coventry",
+    "checked": true
+  },
+  {
+    "id": "zw-041",
+    "text": "Which body has Kirsty Coventry led since 2025?",
+    "answer": "IOC",
+    "accept": [
+      "International Olympic Committee",
+      "Olympics",
+      "Olympic Committee"
+    ],
+    "reject": [
+      "FIFA"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kirsty_Coventry",
+    "checked": true
+  },
+  {
+    "id": "zw-042",
+    "text": "Which team sport won a surprise Olympic gold in 1980?",
+    "answer": "Hockey",
+    "accept": [
+      "Field hockey",
+      "Women's hockey"
+    ],
+    "reject": [
+      "Football",
+      "Netball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1980_Summer_Olympics_%E2%80%93_Women's_tournament",
+    "checked": true
+  },
+  {
+    "id": "zw-043",
+    "text": "Which bat and ball sport gave Test status in 1992?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "zw-044",
+    "text": "Which Liverpool goalkeeper had wobbly legs in 1984?",
+    "answer": "Grobbelaar",
+    "accept": [
+      "Bruce Grobbelaar"
+    ],
+    "reject": [
+      "Clemence"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bruce_Grobbelaar",
+    "checked": true
+  },
+  {
+    "id": "zw-045",
+    "text": "Which batter brothers were Andy and Grant?",
+    "answer": "Flower",
+    "accept": [
+      "Flowers",
+      "Flower brothers"
+    ],
+    "reject": [
+      "Waugh"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Andy_Flower",
+    "checked": true
+  },
+  {
+    "id": "zw-046",
+    "text": "Which golfer won The Open in 1994?",
+    "answer": "Nick Price",
+    "accept": [
+      "Price"
+    ],
+    "reject": [
+      "Ernie Els"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nick_Price",
+    "checked": true
+  },
+  {
+    "id": "zw-047",
+    "text": "What are the footballers called?",
+    "answer": "Warriors",
+    "accept": [
+      "The Warriors"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_national_football_team",
+    "checked": true
+  }
+]

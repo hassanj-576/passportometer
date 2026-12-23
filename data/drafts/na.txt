@@ -1,0 +1,51 @@
+Which country ruled here before 1915?|Germany||France;Portugal|hi e|German South West Africa|German
+Which neighbour ruled Namibia until 1990?|South Africa||Angola;Botswana|hi e|South West Africa|South Africa
+In which year did Namibia become independent?|1990||1975;1994|hi e|Namibia|1990
+Who was the first president?|Sam Nujoma|Nujoma|Pohamba;Geingob|hi m|Sam Nujoma|(first|[Pp]resident)
+Which woman became president in 2025?|Nandi-Ndaitwah|Netumbo Nandi-Ndaitwah;Netumbo;NNN|Geingos|hi h|Netumbo Nandi-Ndaitwah|2025
+Which hero Hendrik was on the old banknotes?|Witbooi|Hendrik Witbooi|Maharero|hi h|Hendrik Witbooi (Namaqua chief)|(Nama|bank)
+What is the capital?|Windhoek||Swakopmund;Walvis Bay|pl e|Windhoek|capital
+Which desert gave the country its name?|Namib|Namib Desert;The Namib|Kalahari;Sahara|pl e|Namib|name
+Which clay pan has dead trees and red dunes?|Sossusvlei|Deadvlei;Dead Vlei|Etosha|pl m|Deadvlei|(clay|dune)
+Which coast is full of whale bones and shipwrecks?|Skeleton Coast|Skeleton|Gold Coast|pl e|Skeleton Coast|(wreck|whale)
+Which huge white salt pan is a wildlife park?|Etosha|Etosha National Park;Etosha pan|Makgadikgadi|pl e|Etosha National Park|(salt|pan)
+Which giant canyon is in the south?|Fish River|Fish River Canyon|Grand Canyon|pl m|Fish River Canyon|canyon
+Which ghost town is filled with sand?|Kolmanskop|Kolmannskuppe|Lüderitz|pl m|Kolmanskop|(ghost|sand)
+Which seaside town looks German?|Swakopmund|Lüderitz;Luderitz|Rundu|pl m|Swakopmund|German
+Which main port has pelicans and flamingos?|Walvis Bay|Walvis;Walvisbaai|Swakopmund|pl m|Walvis Bay|(port|flamingo)
+Which narrow strip points east to the Zambezi?|Caprivi|Caprivi Strip;Zambezi Region|Cabinda|pl h|Caprivi Strip|(Zambezi|strip)
+Which rock valley has thousands of old engravings?|Twyfelfontein||Spitzkoppe|pl h|Twyfelfontein|(engrav|petroglyph)
+Which highest mountain has the "White Lady" painting?|Brandberg|Brandberg Mountain|Spitzkoppe|pl h|Brandberg Mountain|(highest|White Lady)
+Which iron meteorite is the heaviest known?|Hoba|Hoba meteorite;Hoba West||pl h|Hoba meteorite|(heaviest|largest|meteorite)
+Which dried spiced meat is a road trip snack?|Biltong||Jerky;Salami|fo e|Biltong|([Nn]amibia|[Ss]outhern Africa)
+Which grilled beef strips are sold at Katutura market?|Kapana||Brochettes|fo m|Katutura|[Kk]apana
+Which sort of porridge is oshifima made from?|Pearl millet|Millet;Mahangu|Rice;Wheat|fo m|Namibian cuisine|(millet|[Mm]ahangu)
+Which caterpillar is fried or dried as a snack?|Mopane|Mopane worm;Mopane worms;Omagungu|Silkworm|fo m|Gonimbrasia belina|(Namibia|[Mm]opane)
+Which three-legged iron pot names a stew?|Potjie|Potjiekos|Wok;Tagine|fo m|Potjiekos|(pot|three)
+Which Namibian lager follows the German purity rules?|Windhoek|Windhoek Lager;Tafel;Tafel Lager|Castle|fo e|Windhoek Lager|(Reinheitsgebot|Windhoek)
+Which Atlantic shellfish are farmed at Walvis Bay?|Oysters|Oyster|Mussels;Clams|fo h|Walvis Bay|[Oo]yster
+What spiral sausage goes on the braai?|Boerewors||Bratwurst;Chorizo|fo m|Boerewors|(Namibia|sausage)
+Which straight-horned antelope is served as steak?|Oryx|Gemsbok|Kudu;Springbok|fo h|Gemsbok|Namibia
+What currency is used, besides the rand?|Namibian dollar|Dollar|Pula;Mark|ev e|Namibian dollar|currency
+Which straight-horned antelope is on the coat of arms?|Oryx|Gemsbok|Kudu;Impala|ev e|Coat of arms of Namibia|(oryx|gemsbok)
+What gold shape is on the flag's blue corner?|Sun|The sun|Star;Diamond|ev e|Flag of Namibia|sun
+Which big cat does Namibia have the most of?|Cheetah|Cheetahs|Lion;Tiger|ev e|Cheetah|Namibia
+Which desert plant with two leaves is on the coat of arms?|Welwitschia|Welwitschia mirabilis|Aloe;Baobab|ev m|Welwitschia|(coat of arms|Namibia)
+What is the official language?|English||German;Afrikaans|ev m|Languages of Namibia|English
+Which mysterious bare rings are in the desert grass?|Fairy circles|Fairy circle;Fairy rings|Crop circles|ev m|Fairy circle (arid grass formation)|Namibia
+Which gems are vacuumed from the sea bed?|Diamonds|Diamond|Pearls;Rubies|ev m|Mining in Namibia|[Dd]iamond
+Which month has Independence Day?|March||July;September|ev h|Public holidays in Namibia|March
+Which women cover skin and hair in red ochre?|Himba|OvaHimba;The Himba|Zulu;Maasai|cu e|Himba people|(otjize|ochre)
+Which women wear huge horn-shaped hats?|Herero|OvaHerero;The Herero|Himba|cu m|Herero people|(headdress|horn|hat|cow)
+What is the Himba's red ochre butter called?|Otjize||Henna|cu h|Otjize|(ochre|butter)
+Which 2015 "Mad Max" film was shot here?|Fury Road|Mad Max: Fury Road;Mad Max Fury Road|Thunderdome|cu m|Mad Max: Fury Road|Namibia
+Which clicking language is written with ! and ǂ?|Khoekhoe|Khoekhoegowab;Nama;Damara;Khoisan|Zulu;Herero|cu m|Khoekhoe language|(click|Namibia)
+Which actress had her baby Shiloh here in 2006?|Angelina Jolie|Jolie|Charlize Theron|cu m|Angelina Jolie|Namibia
+In which 1980 comedy did N!xau meet a Coke bottle: "The Gods Must Be ..."?|Crazy|The Gods Must Be Crazy;Gods Must Be Crazy|Black Panther|cu h|N!xau ǂToma|(Namibia|Gods Must)
+Which sprinter won four Olympic silvers?|Fredericks|Frankie Fredericks||sp e|Frankie Fredericks|silver
+Which sprinter took 200 m silver at 18 in Tokyo?|Christine Mboma|Mboma|Masilingi|sp m|Christine Mboma|(2020|silver)
+What are the rugby players called?|Welwitschias|Welwitschia|Springboks;Biltongboere|sp m|Namibia national rugby union team|Welwitschias
+What are the footballers called?|Brave Warriors|Warriors|Eagles;Lions|sp m|Namibia national football team|Brave Warriors
+Which bat and ball team are the "Eagles"?|Cricket||Baseball|sp e|Namibia national cricket team|[Cc]ricket
+Which board sport is done down the dunes?|Sandboarding|Sand boarding;Sandboard|Surfing;Snowboarding|sp e|Sandboarding|Namibia
+Which boxer called "The Hitman" was world champion?|Paulus Moses|Moses|Harry Simon;Indongo|sp h|Paulus Moses|(Hitman|champion)

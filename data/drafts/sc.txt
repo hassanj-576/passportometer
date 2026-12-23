@@ -1,0 +1,45 @@
+Which country ruled Seychelles until 1976?|Britain|UK;United Kingdom;Great Britain;England|Portugal;Spain|hi e|Seychelles|(Brit|United Kingdom)
+In which year did Seychelles become independent?|1976||1960;1968|hi e|Seychelles|1976
+Which country settled the islands first?|France||Netherlands;India|hi m|History of Seychelles|French
+Which first president was toppled in 1977?|James Mancham|Mancham|France-Albert René|hi h|James Mancham|(1977|first)
+Which pirate is said to have hidden treasure at Bel Ombre?|La Buse|Olivier Levasseur;Levasseur;The Buzzard;The Mouth|Blackbeard|hi h|Olivier Levasseur|(treasure|Seychelles)
+What is the capital?|Victoria||Port Louis;Anse Royale|pl e|Victoria, Seychelles|capital
+Which island is the biggest?|Mahé|Mahe|Praslin;La Digue|pl e|Mahé, Seychelles|largest
+Which second island has the famous palm valley?|Praslin||Mahé;Silhouette|pl e|Praslin|(second|palm)
+Which UNESCO palm forest is on Praslin?|Vallée de Mai|Vallee de Mai|Aldabra|pl m|Vallée de Mai|palm
+Which island has granite boulders and bicycles?|La Digue|Digue|Mahé|pl m|La Digue|(bicycle|bike)
+Which beach is among the world's most photographed?|Source d'Argent|Anse Source d'Argent;Anse Source dArgent;Source dArgent|Beau Vallon|pl h|Anse Source d'Argent|(Source d'Argent)
+Which giant coral atoll is full of tortoises?|Aldabra|Aldabra Atoll|Bikini;Cosmoledo|pl m|Aldabra|(tortoise|atoll)
+Complete the highest mountain's name: Morne ...|Seychellois|Morne Seychellois|Copolia;Brabant|pl h|Morne Seychellois|highest
+Which busy beach is near the capital?|Beau Vallon||Anse Lazio|pl m|Beau Vallon, Seychelles|(beach|bay)
+What small silver landmark stands in the capital?|Clock tower|Clock;Little Big Ben;Clocktower|Lighthouse|pl m|Victoria, Seychelles|[Cc]lock
+How many islands are there, about?|115|155;100|12;500|pl h|Seychelles|(115|155)
+Which island is home to millions of noisy terns: ... Island?|Bird|Bird Island|Fish;Cat|pl h|Bird Island, Seychelles|(tern|bird)
+Which rocky material makes the main islands special?|Granite||Marble;Coral|pl e|Geography of Seychelles|granit
+Which spiced dish with coconut milk uses fish or octopus?|Curry|Coconut curry;Octopus curry;Kari|Chowder|fo e|Seychellois cuisine|curr
+Which eight-armed animal is a favourite food?|Octopus|Zourit;Ourite|Squid;Crab|fo e|Seychellois cuisine|octopus
+Which flying mammal is a local curry?|Bat|Fruit bat;Fruit bats;Bats|Pigeon|fo m|Seychellois cuisine|bat
+Which grated fish chutney is a speciality?|Shark|Shark chutney;Satini;Satini reken;Satini rekin|Tuna|fo h|Seychellois cuisine|([Ss]hark|chutney)
+Which starchy fruit is turned into chips?|Breadfruit|Friyapen;Fruit à pain|Papaya;Potato|fo m|Seychellois cuisine|breadfruit
+Which banana or sweet potato dessert in coconut milk?|Ladob|Ladobe;Daube|Custard|fo m|Ladob|([Ll]adob)
+Which palm sap drink is called "toddy" or ...?|Kalou|Calou|Bacca;Kvass|fo h|Palm wine|([Kk]alou|Seychelles)
+Which local rum is named after a beach tree?|Takamaka|Takamaka Bay;Taka maka|Tiki|fo h|Takamaka|(Seychelles|[Rr]um)
+Which canned fish is a top export?|Tuna||Salmon;Sardine|fo e|Economy of Seychelles|tuna
+What currency is used?|Rupee|Seychellois rupee|Euro;Dollar|ev e|Seychellois rupee|currency
+Which palm seed, the world's largest, looks like a bottom?|Coco de mer|Coco-de-mer;Cocodemer|Coconut;Avocado|ev e|Lodoicea|(coco de mer|largest)
+How many colours does the flag have?|5|Five|3;4|ev m|Flag of Seychelles|(five|blue)
+Which language does everyone speak?|Creole|Seychellois Creole;Seselwa;Kreol;Kreol Seselwa|Swahili;French|ev e|Seychellois Creole|Seychelles
+Which slow giant is on the coat of arms?|Tortoise|Giant tortoise;Aldabra tortoise|Elephant;Whale|ev e|Coat of arms of Seychelles|tortoise
+Which old giant called Jonathan was brought to St Helena from here?|Tortoise|A tortoise;Jonathan|Parrot|ev h|Jonathan (tortoise)|Seychelles
+Which black bird with a long tail lives on La Digue: paradise ...?|Flycatcher|Flycatchers|Parrot|ev h|Seychelles paradise flycatcher|La Digue
+Which record in Africa does its population hold?|Smallest|The smallest;Least|Largest|ev m|Seychelles|(smallest|least)
+Which month has National Day, also Constitution or Independence Day?|June||March;December|ev m|Public holidays in Seychelles|June
+Which October festival celebrates the language?|Festival Kreol|Kreol;Creole Festival;Creol Festival;Kreol Festival|Carnival|cu m|Culture of Seychelles|([Kk]reol|[Cc]reole)
+Which slave dance to drums is on UNESCO's list?|Moutya|Moutia|Sega;Salsa|cu m|Moutya|(danc|slave)
+Which dance is shared with Mauritius?|Sega|Séga|Samba|cu e|Sega (genre)|Seychelles
+Which James Bond author wrote "The Hildebrand Rarity" here?|Ian Fleming|Fleming|Le Carré|cu h|The Hildebrand Rarity|Seychelles
+Which British royal couple honeymooned here in 2011?|William & Kate|William and Kate;Kate and William;Will and Kate;William;Kate;Kate Middleton;Prince William|Harry and Meghan|cu e|Wedding of Prince William and Catherine Middleton|Seychelles
+Which exiled Asante king lived here until 1924?|Prempeh|Prempeh I;King Prempeh|Osei Tutu|hi m|Prempeh I|Seychelles
+Which sport is the most popular?|Football|Soccer|Cricket;Rugby|sp e|Football in Seychelles|[Ff]ootball
+Which sand sport's World Cup came here in 2025?|Beach soccer|Beach football|Beach volleyball|sp m|2025 FIFA Beach Soccer World Cup|Seychelles
+What are the footballers called?|Pirates|The Pirates|Tortoises;Sharks|sp m|Seychelles national football team|Pirates

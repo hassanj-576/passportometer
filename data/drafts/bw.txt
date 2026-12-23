@@ -1,0 +1,47 @@
+Which country protected Botswana until 1966?|Britain|UK;United Kingdom;Great Britain;England|Germany;Portugal|hi e|Bechuanaland Protectorate|Brit
+What was Botswana called before independence?|Bechuanaland||Basutoland;Rhodesia|hi e|Bechuanaland Protectorate|Botswana
+Who was the first president?|Seretse Khama|Khama;Sir Seretse Khama|Masire;Mogae|hi e|Seretse Khama|(first|[Pp]resident)
+In which year did Botswana become independent?|1966||1960;1980|hi m|Botswana|1966
+How many chiefs went to London in 1895 to ask for protection?|3|Three|1;12|hi h|Three Dikgosi Monument|(three|Three)
+What is the capital?|Gaborone||Francistown;Maun|pl e|Gaborone|capital
+Which inland river delta is full of wildlife?|Okavango|Okavango Delta;The Okavango|Nile;Chobe|pl e|Okavango Delta|delta
+Which desert covers most of the country?|Kalahari|The Kalahari;Kgalagadi|Namib;Sahara|pl e|Kalahari Desert|Botswana
+Which park has the greatest crowds of elephants?|Chobe|Chobe National Park|Kruger|pl m|Chobe National Park|elephant
+Which huge salt pans are in the north-east?|Makgadikgadi|Makgadikgadi Pans;Makgadikgadi Pan;Sua|Etosha|pl m|Makgadikgadi Pan|salt
+Which hills have 4,500 rock paintings?|Tsodilo|Tsodilo Hills|Matobo|pl m|Tsodilo|(paint|rock)
+Which town is the gateway to the delta?|Maun||Kasane|pl m|Maun, Botswana|(Okavango|tourism|delta)
+Which granite "island" of baobabs is in the pans?|Kubu|Kubu Island;Lekhubu||pl h|Kubu Island|(baobab|granite)
+Which game reserve inside the delta did local people set up?|Moremi|Moremi Game Reserve|Chobe|pl h|Moremi Game Reserve|(Okavango|people)
+Which long new bridge crosses the Zambezi to Zambia?|Kazungula|Kazungula Bridge|Beitbridge|pl h|Kazungula Bridge|Zambia
+Which river forms the border with South Africa?|Limpopo|The Limpopo|Orange;Zambezi|pl m|Limpopo River|Botswana
+Which pounded meat dish is for weddings?|Seswaa|Chotlho;Loswao|Biltong;Morogo|fo e|Seswaa|(meat|pound|beef)
+Which stiff maize porridge is a staple?|Pap|Phaletšhe;Phaleche;Phaletshe;Papa|Fufu|fo m|Botswana cuisine|(maize|[Pp]ap|[Pp]hale)
+Which porridge is made of sorghum?|Bogobe|Ting;Mabele|Oats;Polenta|fo m|Botswana cuisine|([Bb]ogobe|sorghum)
+Which caterpillars are called phane?|Mopane|Mopane worms;Mopane worm|Silkworms|fo e|Gonimbrasia belina|([Pp]hane|Botswana)
+Which wild spinach-like leaves are cooked?|Morogo||Kale;Lettuce|fo m|Morogo|([Mm]orogo|leaf|spinach)
+Which fried dough balls are called magwinya, or fat ...?|Cakes|Fatcakes;Cake|Pies;Buns|fo m|Vetkoek|([Mm]agwinya|fat cake)
+Which desert melon did the San drink from?|Tsamma|Tsamma melon;Watermelon|Papaya;Honeydew|fo h|Citrullus lanatus|(Kalahari|Tsamma|melon)
+Which carton sorghum beer is shaken first?|Chibuku|Shake Shake;Chibuku Shake Shake|Castle|fo h|Chibuku Shake Shake|(Botswana|shak)
+Which meat is a proud export?|Beef||Pork;Chicken|fo e|Economy of Botswana|([Bb]eef|cattle)
+What currency is used?|Pula|Botswana pula|Rand;Kwacha|ev e|Botswana pula|currency
+What does the word "pula" mean?|Rain||Gold;Sun|ev e|Botswana pula|rain
+Which striped animal is the national one?|Zebra|Zebras|Giraffe;Tiger|ev e|Coat of arms of Botswana|zebra
+Which gems made the country rich?|Diamonds|Diamond|Emeralds;Rubies|ev e|Economy of Botswana|diamond
+Which mine is the richest in the world?|Jwaneng||Orapa;Letlhakane|ev h|Jwaneng diamond mine|(richest|valu)
+Which language does nearly everyone speak?|Setswana|Tswana|English;Zulu|ev e|Tswana language|Botswana
+What do you call one person from Botswana?|Motswana||Batswana;Botswanan|ev m|Botswana|Motswana
+What do you call the people, in the plural?|Batswana||Motswana;Basotho|ev m|Botswana|Batswana
+What is a village meeting place called?|Kgotla|Lekgotla|Kraal;Indaba|ev h|Kgotla|(meeting|court)
+What main colour is the flag?|Blue|Light blue|Green;Red|ev e|Flag of Botswana|blue
+Which month has Independence Day?|September||June;March|ev h|Public holidays in Botswana|September
+Which detective of the No. 1 Ladies' agency is from here?|Ramotswe|Precious Ramotswe;Mma Ramotswe;Precious|Miss Marple|cu e|Precious Ramotswe|(Ramotswe)
+Who wrote "The No. 1 Ladies' Detective Agency"?|McCall Smith|Alexander McCall Smith|Agatha Christie|cu m|The No. 1 Ladies' Detective Agency|McCall Smith
+Which writer in Serowe wrote "Maru"?|Bessie Head|Head|Unity Dow|cu h|Bessie Head|(Maru|Serowe)
+Which film tells of Seretse and Ruth: "A United ..."?|Kingdom||Nation|cu m|A United Kingdom|(Seretse|Khama)
+Which first people of the Kalahari speak with clicks?|San|Bushmen;Basarwa;The San|Himba;Zulu|cu e|San people|(Botswana|click)
+Which woven craft comes from palm leaves in Etsha?|Baskets|Basket;Basketry|Carpets|cu m|Culture of Botswana|[Bb]asket
+Which sprinter won the first gold, 200 m in Paris?|Letsile Tebogo|Tebogo;Letsile|Amos|sp e|Letsile Tebogo|200
+Which runner won 800 m silver at 18 in London?|Nijel Amos|Amos|Tebogo|sp m|Nijel Amos|silver
+Which woman was world 400 m champion in 2011?|Amantle Montsho|Montsho||sp h|Amantle Montsho|2011
+What are the footballers called?|Zebras|The Zebras|Lions;Elephants|sp e|Botswana national football team|Zebras
+Which relay did the men win at the 2025 world championships?|4x400 m|4x400;4 x 400;400;4 × 400 metres;4x400 metres|4x100|sp h|2025 World Athletics Championships – Men's 4 × 400 metres relay|Botswana

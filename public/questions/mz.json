@@ -1,0 +1,690 @@
+[
+  {
+    "id": "mz-001",
+    "text": "Which country ruled Mozambique until 1975?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-002",
+    "text": "In which year did Mozambique become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1964",
+      "1990"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-003",
+    "text": "Who was the first president?",
+    "answer": "Samora Machel",
+    "accept": [
+      "Machel",
+      "Samora"
+    ],
+    "reject": [
+      "Mondlane",
+      "Chissano"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samora_Machel",
+    "checked": true
+  },
+  {
+    "id": "mz-004",
+    "text": "Which explorer landed here in 1498?",
+    "answer": "Vasco da Gama",
+    "accept": [
+      "Da Gama",
+      "Gama"
+    ],
+    "reject": [
+      "Columbus",
+      "Magellan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Island_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-005",
+    "text": "Which first lady later married Nelson Mandela?",
+    "answer": "Graça Machel",
+    "accept": [
+      "Graca Machel",
+      "Graça",
+      "Graca"
+    ],
+    "reject": [
+      "Winnie"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gra%C3%A7a_Machel",
+    "checked": true
+  },
+  {
+    "id": "mz-006",
+    "text": "What is the capital?",
+    "answer": "Maputo",
+    "accept": [],
+    "reject": [
+      "Beira",
+      "Nampula"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maputo",
+    "checked": true
+  },
+  {
+    "id": "mz-007",
+    "text": "What was the capital called before 1976?",
+    "answer": "Lourenço",
+    "accept": [
+      "Lourenço Marques",
+      "Lourenco Marques",
+      "Lourenco"
+    ],
+    "reject": [
+      "Beira"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maputo",
+    "checked": true
+  },
+  {
+    "id": "mz-008",
+    "text": "Which ocean is on the long coast?",
+    "answer": "Indian Ocean",
+    "accept": [
+      "Indian"
+    ],
+    "reject": [
+      "Atlantic",
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-009",
+    "text": "Which port city in the middle was hit by Cyclone Idai?",
+    "answer": "Beira",
+    "accept": [],
+    "reject": [
+      "Maputo",
+      "Pemba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Beira%2C_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-010",
+    "text": "Which great river flows out to sea here?",
+    "answer": "Zambezi",
+    "accept": [
+      "The Zambezi"
+    ],
+    "reject": [
+      "Nile",
+      "Congo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zambezi",
+    "checked": true
+  },
+  {
+    "id": "mz-011",
+    "text": "Which huge dam makes power on the Zambezi?",
+    "answer": "Cahora Bassa",
+    "accept": [
+      "Cabora Bassa"
+    ],
+    "reject": [
+      "Kariba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cahora_Bassa_Dam",
+    "checked": true
+  },
+  {
+    "id": "mz-012",
+    "text": "Which park came back to life after the civil war?",
+    "answer": "Gorongosa",
+    "accept": [
+      "Gorongosa National Park"
+    ],
+    "reject": [
+      "Kruger"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gorongosa_National_Park",
+    "checked": true
+  },
+  {
+    "id": "mz-013",
+    "text": "Which old stone island town was the first capital?",
+    "answer": "Ilha",
+    "accept": [
+      "Ilha de Moçambique",
+      "Ilha de Mocambique",
+      "Mozambique Island",
+      "Island of Mozambique"
+    ],
+    "reject": [
+      "Bazaruto",
+      "Ibo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Island_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-014",
+    "text": "Which islands of dunes and dugongs are near Vilankulo?",
+    "answer": "Bazaruto",
+    "accept": [
+      "Bazaruto Archipelago"
+    ],
+    "reject": [
+      "Quirimbas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bazaruto_Archipelago",
+    "checked": true
+  },
+  {
+    "id": "mz-015",
+    "text": "Which northern chain of coral islands includes Ibo?",
+    "answer": "Quirimbas",
+    "accept": [
+      "Quirimba",
+      "Quirimbas Islands"
+    ],
+    "reject": [
+      "Bazaruto"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Quirimbas_Islands",
+    "checked": true
+  },
+  {
+    "id": "mz-016",
+    "text": "Which highest mountain is near Manica?",
+    "answer": "Monte Binga",
+    "accept": [
+      "Binga",
+      "Mount Binga"
+    ],
+    "reject": [
+      "Gorongosa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Monte_Binga",
+    "checked": true
+  },
+  {
+    "id": "mz-017",
+    "text": "Which beach town is famous for diving with manta rays?",
+    "answer": "Tofo",
+    "accept": [
+      "Praia do Tofo",
+      "Tofo Beach"
+    ],
+    "reject": [
+      "Beira"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tofo",
+    "checked": true
+  },
+  {
+    "id": "mz-018",
+    "text": "Which hot chilli sauce goes on grilled chicken?",
+    "answer": "Piri-piri",
+    "accept": [
+      "Piri piri",
+      "Peri peri",
+      "Peri-peri"
+    ],
+    "reject": [
+      "Tabasco",
+      "Harissa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Piri_piri",
+    "checked": true
+  },
+  {
+    "id": "mz-019",
+    "text": "Which big pink seafood is the country's pride?",
+    "answer": "Prawns",
+    "accept": [
+      "Prawn",
+      "Shrimp",
+      "Camarão",
+      "Tiger prawns"
+    ],
+    "reject": [
+      "Lobster",
+      "Crab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mz-020",
+    "text": "Which stew has cassava leaves, peanuts and coconut?",
+    "answer": "Matapa",
+    "accept": [],
+    "reject": [
+      "Feijoada"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Matapa",
+    "checked": true
+  },
+  {
+    "id": "mz-021",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Xima",
+    "accept": [
+      "Ncima",
+      "Nsima",
+      "Chima",
+      "Upswa",
+      "Sadza"
+    ],
+    "reject": [
+      "Ugali",
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mz-022",
+    "text": "Which nut was once the top export?",
+    "answer": "Cashew",
+    "accept": [
+      "Cashews",
+      "Cashew nut",
+      "Caju"
+    ],
+    "reject": [
+      "Almond",
+      "Walnut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-023",
+    "text": "Which spicy coconut chicken is from Zambezia?",
+    "answer": "Zambeziana",
+    "accept": [
+      "Galinha à Zambeziana",
+      "Galinha a Zambeziana",
+      "Zambezian chicken"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mz-024",
+    "text": "What currency is used?",
+    "answer": "Metical",
+    "accept": [
+      "Mozambican metical",
+      "Meticais"
+    ],
+    "reject": [
+      "Escudo",
+      "Rand"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambican_metical",
+    "checked": true
+  },
+  {
+    "id": "mz-025",
+    "text": "Which modern weapon is on the flag?",
+    "answer": "AK-47",
+    "accept": [
+      "Rifle",
+      "AK47",
+      "Kalashnikov",
+      "Gun",
+      "AK"
+    ],
+    "reject": [
+      "Spear",
+      "Sword"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-026",
+    "text": "Which open object is on the flag?",
+    "answer": "Book",
+    "accept": [
+      "A book"
+    ],
+    "reject": [
+      "Shell",
+      "Map"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-027",
+    "text": "Which farming tool is on the flag?",
+    "answer": "Hoe",
+    "accept": [
+      "A hoe"
+    ],
+    "reject": [
+      "Plough",
+      "Sickle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-028",
+    "text": "What is the official language?",
+    "answer": "Portuguese",
+    "accept": [
+      "Português"
+    ],
+    "reject": [
+      "English",
+      "Swahili"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-029",
+    "text": "Which largest native language is spoken in the north?",
+    "answer": "Makhuwa",
+    "accept": [
+      "Makua",
+      "Emakhuwa",
+      "Macua"
+    ],
+    "reject": [
+      "Tsonga",
+      "Sena"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Makhuwa_language",
+    "checked": true
+  },
+  {
+    "id": "mz-030",
+    "text": "Which month has Independence Day?",
+    "answer": "June",
+    "accept": [],
+    "reject": [
+      "July",
+      "September"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Mozambique",
+    "checked": true
+  },
+  {
+    "id": "mz-031",
+    "text": "What colourful wrap cloth do women wear?",
+    "answer": "Capulana",
+    "accept": [
+      "Capulanas"
+    ],
+    "reject": [
+      "Sari",
+      "Kimono"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Capulana",
+    "checked": true
+  },
+  {
+    "id": "mz-032",
+    "text": "Which white face mask do Makua women wear?",
+    "answer": "Mussiro",
+    "accept": [
+      "Musiro",
+      "Mūsiro",
+      "N'siro",
+      "Muciro"
+    ],
+    "reject": [
+      "Clay",
+      "Henna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makua_people",
+    "checked": true
+  },
+  {
+    "id": "mz-033",
+    "text": "Which Chopi wooden xylophones are on UNESCO's list?",
+    "answer": "Timbila",
+    "accept": [
+      "Mbila"
+    ],
+    "reject": [
+      "Marimba",
+      "Mbira"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Xylophone",
+    "checked": true
+  },
+  {
+    "id": "mz-034",
+    "text": "Which urban dance music is from Maputo?",
+    "answer": "Marrabenta",
+    "accept": [],
+    "reject": [
+      "Kizomba",
+      "Kuduro"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marrabenta",
+    "checked": true
+  },
+  {
+    "id": "mz-035",
+    "text": "Which writer wrote \"Sleepwalking Land\"?",
+    "answer": "Mia Couto",
+    "accept": [
+      "Couto"
+    ],
+    "reject": [
+      "Paulina Chiziane"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mia_Couto",
+    "checked": true
+  },
+  {
+    "id": "mz-036",
+    "text": "Which painter made crowded, big-eyed murals?",
+    "answer": "Malangatana",
+    "accept": [
+      "Malangatana Ngwenya",
+      "Malangatana Valente Ngwenya"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malangatana_Ngwenya",
+    "checked": true
+  },
+  {
+    "id": "mz-037",
+    "text": "Which woman won the 2021 Camões Prize?",
+    "answer": "Chiziane",
+    "accept": [
+      "Paulina Chiziane"
+    ],
+    "reject": [
+      "Mia Couto"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paulina_Chiziane",
+    "checked": true
+  },
+  {
+    "id": "mz-038",
+    "text": "Which people carve blackwood figures in the north?",
+    "answer": "Makonde",
+    "accept": [],
+    "reject": [
+      "Makua"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makonde_people",
+    "checked": true
+  },
+  {
+    "id": "mz-039",
+    "text": "Which runner won 800 m gold in 2000?",
+    "answer": "Maria Mutola",
+    "accept": [
+      "Mutola",
+      "Lurdes Mutola"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maria_Mutola",
+    "checked": true
+  },
+  {
+    "id": "mz-040",
+    "text": "Which star born here won the 1965 Ballon d'Or for Portugal?",
+    "answer": "Eusébio",
+    "accept": [
+      "Eusebio"
+    ],
+    "reject": [
+      "Coluna"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+    "checked": true
+  },
+  {
+    "id": "mz-041",
+    "text": "What are the footballers called?",
+    "answer": "Mambas",
+    "accept": [
+      "The Mambas",
+      "Os Mambas"
+    ],
+    "reject": [
+      "Lions",
+      "Cobras"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mozambique_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mz-042",
+    "text": "Which captain nicknamed \"O Monstro Sagrado\" left Maputo for Benfica?",
+    "answer": "Mário Coluna",
+    "accept": [
+      "Coluna",
+      "Mario Coluna"
+    ],
+    "reject": [
+      "Eusébio"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A1rio_Coluna",
+    "checked": true
+  },
+  {
+    "id": "mz-043",
+    "text": "Which roller sport is Mozambique strong at?",
+    "answer": "Roller hockey",
+    "accept": [
+      "Rink hockey",
+      "Hockey"
+    ],
+    "reject": [
+      "Skateboarding"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mozambique_national_roller_hockey_team",
+    "checked": true
+  }
+]

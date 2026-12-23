@@ -1,0 +1,43 @@
+Which country ruled Burundi until 1962?|Belgium||France;Portugal|hi e|Ruanda-Urundi|Belg
+In which year did Burundi become independent?|1962||1960;1972|hi e|Burundi|1962
+Which prince is the independence hero?|Louis Rwagasore|Rwagasore;Prince Louis Rwagasore|Ndadaye|hi m|Louis Rwagasore|(independence|prince|Prince)
+What title did the kings have?|Mwami||Kabaka|hi h|Mwami|(king|Burundi)
+What is the political capital since 2019?|Gitega||Bujumbura;Ngozi|pl e|Gitega|capital
+What is the largest city?|Bujumbura||Gitega;Ngozi|pl e|Bujumbura|largest
+Which very long deep lake is on the west?|Tanganyika|Lake Tanganyika|Victoria;Kivu|pl e|Lake Tanganyika|Burundi
+Which great river has its southernmost source here?|Nile|The Nile|Congo;Zambezi|pl m|Rutovu|Nile
+What small building marks the Nile source at Rutovu?|Pyramid|A pyramid;Small pyramid|Statue;Fountain|pl m|Rutovu|([Pp]yramid|Nile|source)
+Which river park near Bujumbura has hippos?|Rusizi|Rusizi National Park;Ruzizi|Kibira|pl m|Rusizi National Park|(hippo|Bujumbura)
+Which mountain rainforest park has chimpanzees?|Kibira|Kibira National Park|Rusizi|pl h|Kibira National Park|(chimp|forest)
+Which highest mountain is 2,684 m?|Heha|Mount Heha|Karisimbi|pl h|Mount Heha|highest
+Which waterfalls are in the south-east?|Karera|Karera Falls;Karera waterfalls|Victoria|pl h|Karera waterfalls|(fall|Rutana)
+A lakeside rock marks Stanley's stay with which explorer?|Livingstone|Livingstone-Stanley;Stanley;Livingstone Stanley;Livingstone and Stanley;Livingstone–Stanley Monument|Burton;Speke|pl h|Livingstone–Stanley Monument|(Stanley|rock)
+Which country lies to the north?|Rwanda||Uganda;Kenya|pl e|Burundi|Rwanda
+Which red or brown pulses are eaten almost daily?|Beans|Bean;Kidney beans;Red beans|Lentils;Peas|fo e|Burundian cuisine|bean
+Which stiff cassava dough is a staple?|Ugali|Ubugali;Bugali|Injera;Rice|fo e|Burundian cuisine|(ugali|cassava)
+Which drink is made from bananas?|Urwarwa|Banana beer;Beer;Banana wine;Wine|Vodka|fo m|Burundian cuisine|(banana|[Uu]rwarwa)
+Which bean brings in the most export money?|Coffee|Coffee beans|Cocoa;Vanilla|fo e|Economy of Burundi|[Cc]offee
+Which grilled meat on sticks is street food?|Brochettes|Brochette;Kebabs|Samosa|fo m|Burundian cuisine|([Bb]rochette|kebab)
+Which fried green fruit goes with goat?|Plantain|Plantains;Banana;Bananas|Mango|fo e|Burundian cuisine|(plantain|banana)
+Which leafy drink crop grows in Teza and Rwegura?|Tea||Coffee;Mint|fo m|Agriculture in Burundi|([Tt]ea)
+What currency is used?|Franc|Burundian franc|Shilling;Dollar|ev e|Burundian franc|currency
+How many stars are on the flag?|3|Three|1;5|ev e|Flag of Burundi|three
+What are the flag's colours: red, white and ...?|Green||Blue;Black|ev e|Flag of Burundi|green
+What shape does the white cross make on the flag?|Diagonal|Saltire;X;An X;Diagonal cross|Circle;Square|ev m|Flag of Burundi|(saltire|diagonal)
+Which language does nearly everyone speak?|Kirundi|Rundi;Ikirundi|Swahili;French|ev e|Kirundi|Burundi
+Which animal's head is on the coat of arms?|Lion||Leopard;Bull|ev e|Coat of arms of Burundi|lion
+How many spears are on the coat of arms?|3|Three|2;5|ev m|Coat of arms of Burundi|three
+Which month has Independence Day?|July||June;October|ev h|Public holidays in Burundi|July
+What is the big old crocodile of the lake called?|Gustave||Lolong;Henri|ev m|Gustave (crocodile)|[Cc]rocodile
+Which European language is official with Kirundi?|French|English|German;Portuguese|ev e|Languages of Burundi|French
+What are the famous royal performers beating?|Drums|Drum;Drumming;Ingoma|Harp;Flute|cu e|Ritual dance of the royal drum|drum
+Where do the royal drummers carry their drums?|On their heads|Carry them on their heads;Balance them on their heads;Head;On the head|On carts|cu h|Ritual dance of the royal drum|(head)
+Which UN body listed the royal drum dance in 2014?|UNESCO|Unesco|FIFA;WHO|cu m|Ritual dance of the royal drum|(2014|UNESCO)
+Which novel by Gaël Faye is set here: "Small ..."?|Country||Island|cu m|Small Country (novel)|(Burundi|Faye)
+Which long zither is sung with in a whisper?|Inanga||Kora|cu m|Inanga (instrument)|(zither|Burundi|whisper)
+Who won 5,000 m gold at the 1996 Olympics?|Niyongabo|Vénuste Niyongabo;Venuste Niyongabo|Francine Niyonsaba|sp m|Vénuste Niyongabo|1996
+Which woman won 800 m silver in Rio?|Niyonsaba|Francine Niyonsaba|Niyongabo|sp m|Francine Niyonsaba|(2016|silver)
+Which sport brought the Olympic medals?|Running|Athletics;Track|Boxing;Judo|sp e|Burundi at the Olympics|[Aa]thletics
+Which sport is the most popular?|Football|Soccer|Rugby;Cricket|sp e|Culture of Burundi|([Ff]ootball|soccer|[Ss]occer)
+What are the footballers called?|Swallows|The Swallows;Les Hirondelles;Hirondelles;Intamba|Wasps;Cranes|sp h|Burundi national football team|([Ss]wallows|Hirondelles|[Ii]ntamba)
+Which striker born in Bujumbura captained the team and played for Stoke?|Berahino|Saido Berahino|Amissi|sp h|Saido Berahino|(Burundi|Stoke)

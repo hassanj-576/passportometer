@@ -1,0 +1,709 @@
+[
+  {
+    "id": "rw-001",
+    "text": "Which country ruled Rwanda until 1962?",
+    "answer": "Belgium",
+    "accept": [],
+    "reject": [
+      "France",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ruanda-Urundi",
+    "checked": true
+  },
+  {
+    "id": "rw-002",
+    "text": "In which year did Rwanda become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1994"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-003",
+    "text": "Which European country ruled here before the First World War?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_East_Africa",
+    "checked": true
+  },
+  {
+    "id": "rw-004",
+    "text": "What title did the old kings have?",
+    "answer": "Mwami",
+    "accept": [],
+    "reject": [
+      "Kabaka"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mwami",
+    "checked": true
+  },
+  {
+    "id": "rw-005",
+    "text": "What is the capital?",
+    "answer": "Kigali",
+    "accept": [],
+    "reject": [
+      "Butare",
+      "Gisenyi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kigali",
+    "checked": true
+  },
+  {
+    "id": "rw-006",
+    "text": "What is the country called: Land of a Thousand ...?",
+    "answer": "Hills",
+    "accept": [],
+    "reject": [
+      "Lakes",
+      "Smiles"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-007",
+    "text": "Which great lake is on the west side?",
+    "answer": "Kivu",
+    "accept": [
+      "Lake Kivu"
+    ],
+    "reject": [
+      "Victoria",
+      "Tanganyika"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Kivu",
+    "checked": true
+  },
+  {
+    "id": "rw-008",
+    "text": "Which park is home to mountain gorillas?",
+    "answer": "Volcanoes",
+    "accept": [
+      "Volcanoes National Park",
+      "Virunga",
+      "Volcanos"
+    ],
+    "reject": [
+      "Akagera",
+      "Nyungwe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Volcanoes_National_Park",
+    "checked": true
+  },
+  {
+    "id": "rw-009",
+    "text": "Which eastern park has lions and rhinos again?",
+    "answer": "Akagera",
+    "accept": [
+      "Akagera National Park"
+    ],
+    "reject": [
+      "Nyungwe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akagera_National_Park",
+    "checked": true
+  },
+  {
+    "id": "rw-010",
+    "text": "Which rainforest has a high canopy walk?",
+    "answer": "Nyungwe",
+    "accept": [
+      "Nyungwe Forest",
+      "Nyungwe National Park"
+    ],
+    "reject": [
+      "Akagera"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nyungwe_Forest",
+    "checked": true
+  },
+  {
+    "id": "rw-011",
+    "text": "Which highest volcano is 4,507 m?",
+    "answer": "Karisimbi",
+    "accept": [
+      "Mount Karisimbi"
+    ],
+    "reject": [
+      "Muhabura",
+      "Bisoke"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Karisimbi",
+    "checked": true
+  },
+  {
+    "id": "rw-012",
+    "text": "Which southern town had the royal palace?",
+    "answer": "Nyanza",
+    "accept": [],
+    "reject": [
+      "Musanze"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nyanza%2C_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-013",
+    "text": "Which lakeside town is next to Goma?",
+    "answer": "Gisenyi",
+    "accept": [
+      "Rubavu"
+    ],
+    "reject": [
+      "Kibuye"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gisenyi",
+    "checked": true
+  },
+  {
+    "id": "rw-014",
+    "text": "Which kind of centre is the capital's glowing dome?",
+    "answer": "Convention",
+    "accept": [
+      "Convention Centre",
+      "Kigali Convention Centre",
+      "Convention Center",
+      "Kigali Convention Center",
+      "KCC"
+    ],
+    "reject": [
+      "BK Arena"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kigali_Convention_Centre",
+    "checked": true
+  },
+  {
+    "id": "rw-015",
+    "text": "Which country lies to the south?",
+    "answer": "Burundi",
+    "accept": [],
+    "reject": [
+      "Kenya",
+      "Uganda"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-016",
+    "text": "Which hot drink is a top export?",
+    "answer": "Coffee",
+    "accept": [
+      "Tea"
+    ],
+    "reject": [
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-017",
+    "text": "Which grilled goat skewers are the bar snack?",
+    "answer": "Brochettes",
+    "accept": [
+      "Brochette"
+    ],
+    "reject": [
+      "Samosa",
+      "Kebab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-018",
+    "text": "Which mashed cassava leaves are a stew?",
+    "answer": "Isombe",
+    "accept": [
+      "Sombe"
+    ],
+    "reject": [
+      "Ugali",
+      "Matoke"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-019",
+    "text": "Which stiff dough of cassava or maize is a staple?",
+    "answer": "Ugali",
+    "accept": [
+      "Ubugali"
+    ],
+    "reject": [
+      "Injera",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-020",
+    "text": "Which starchy green fruit is boiled or fried?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Banana",
+      "Bananas",
+      "Matoke"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-021",
+    "text": "Which drink is made from bananas?",
+    "answer": "Urwagwa",
+    "accept": [
+      "Banana beer",
+      "Beer",
+      "Wine",
+      "Banana wine"
+    ],
+    "reject": [
+      "Vodka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-022",
+    "text": "Which tiny lake fish are fried and eaten whole?",
+    "answer": "Sambaza",
+    "accept": [
+      "Isambaza"
+    ],
+    "reject": [
+      "Tilapia"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Kivu",
+    "checked": true
+  },
+  {
+    "id": "rw-023",
+    "text": "Which fermented milk is a traditional drink?",
+    "answer": "Ikivuguto",
+    "accept": [
+      "Kivuguto"
+    ],
+    "reject": [
+      "Kefir",
+      "Lassi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "rw-024",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Rwandan franc"
+    ],
+    "reject": [
+      "Shilling",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rwandan_franc",
+    "checked": true
+  },
+  {
+    "id": "rw-025",
+    "text": "What gold shape shines on the flag?",
+    "answer": "Sun",
+    "accept": [
+      "The sun"
+    ],
+    "reject": [
+      "Star",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-026",
+    "text": "What are the flag's colours: blue, yellow and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-027",
+    "text": "Which language does nearly everyone speak?",
+    "answer": "Kinyarwanda",
+    "accept": [
+      "Ikinyarwanda"
+    ],
+    "reject": [
+      "Swahili",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kinyarwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-028",
+    "text": "Which carrier item has been banned since 2008?",
+    "answer": "Plastic bags",
+    "accept": [
+      "Plastic bag",
+      "Plastic",
+      "Bags"
+    ],
+    "reject": [
+      "Bottles",
+      "Umbrellas"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plastic_bag_ban",
+    "checked": true
+  },
+  {
+    "id": "rw-029",
+    "text": "What is the monthly community clean-up day called?",
+    "answer": "Umuganda",
+    "accept": [],
+    "reject": [
+      "Ubuntu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Umuganda",
+    "checked": true
+  },
+  {
+    "id": "rw-030",
+    "text": "What flies medical supplies to clinics?",
+    "answer": "Drones",
+    "accept": [
+      "Drone",
+      "Zipline"
+    ],
+    "reject": [
+      "Balloons",
+      "Pigeons"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+    "checked": true
+  },
+  {
+    "id": "rw-031",
+    "text": "Parliament has the world's highest share of whom?",
+    "answer": "Women",
+    "accept": [
+      "Woman",
+      "Females"
+    ],
+    "reject": [
+      "Youth",
+      "Farmers"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-032",
+    "text": "What baby animals get names at a yearly ceremony?",
+    "answer": "Gorillas",
+    "accept": [
+      "Gorilla",
+      "Baby gorillas"
+    ],
+    "reject": [
+      "Lions",
+      "Elephants"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kwita_Izina",
+    "checked": true
+  },
+  {
+    "id": "rw-033",
+    "text": "What is the gorilla naming ceremony called?",
+    "answer": "Kwita Izina",
+    "accept": [],
+    "reject": [
+      "Umuganda",
+      "Umuganura"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kwita_Izina",
+    "checked": true
+  },
+  {
+    "id": "rw-034",
+    "text": "Which warrior dance has long grass wigs?",
+    "answer": "Intore",
+    "accept": [],
+    "reject": [
+      "Eskista"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Intore",
+    "checked": true
+  },
+  {
+    "id": "rw-035",
+    "text": "Which art of patterned cow dung paintings is local?",
+    "answer": "Imigongo",
+    "accept": [],
+    "reject": [
+      "Batik",
+      "Tingatinga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Imigongo",
+    "checked": true
+  },
+  {
+    "id": "rw-036",
+    "text": "What are \"peace\" goods woven from grass and sisal?",
+    "answer": "Baskets",
+    "accept": [
+      "Basket",
+      "Agaseke"
+    ],
+    "reject": [
+      "Carpets",
+      "Hats"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-037",
+    "text": "Which trough-shaped zither is played with fingers?",
+    "answer": "Inanga",
+    "accept": [],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Inanga_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "rw-038",
+    "text": "Which wrapped dress do women wear at weddings?",
+    "answer": "Mushanana",
+    "accept": [
+      "Umushanana"
+    ],
+    "reject": [
+      "Sari",
+      "Gomesi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mushanana",
+    "checked": true
+  },
+  {
+    "id": "rw-039",
+    "text": "Which film was about Paul Rusesabagina's hotel?",
+    "answer": "Hotel Rwanda",
+    "accept": [
+      "Rwanda"
+    ],
+    "reject": [
+      "Shooting Dogs"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hotel_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-040",
+    "text": "Which singer moved from Belgium with Rwandan roots: \"Papaoutai\"?",
+    "answer": "Stromae",
+    "accept": [],
+    "reject": [
+      "Angèle"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stromae",
+    "checked": true
+  },
+  {
+    "id": "rw-041",
+    "text": "Which wheeled sport has a big national tour?",
+    "answer": "Cycling",
+    "accept": [
+      "Bike racing",
+      "Cycle racing"
+    ],
+    "reject": [
+      "Motor racing"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tour_du_Rwanda",
+    "checked": true
+  },
+  {
+    "id": "rw-042",
+    "text": "Which 2025 world championships came to the capital: road ...?",
+    "answer": "Cycling",
+    "accept": [
+      "Road cycling",
+      "Bike",
+      "UCI"
+    ],
+    "reject": [
+      "Running"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2025_UCI_Road_World_Championships",
+    "checked": true
+  },
+  {
+    "id": "rw-043",
+    "text": "What are the footballers called: Amavubi, or ...?",
+    "answer": "Wasps",
+    "accept": [
+      "The Wasps",
+      "Wasp"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rwanda_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "rw-044",
+    "text": "Which English club wore \"Visit Rwanda\" on its sleeve from 2018?",
+    "answer": "Arsenal",
+    "accept": [],
+    "reject": [
+      "Chelsea",
+      "Liverpool"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "checked": true
+  },
+  {
+    "id": "rw-045",
+    "text": "Which bat and ball sport has its own stadium at Gahanga?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rwanda_Cricket_Stadium",
+    "checked": true
+  },
+  {
+    "id": "rw-046",
+    "text": "Which arena hosts the Basketball Africa League finals?",
+    "answer": "BK Arena",
+    "accept": [
+      "Kigali Arena",
+      "BK"
+    ],
+    "reject": [
+      "Amahoro"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/BK_Arena",
+    "checked": true
+  }
+]

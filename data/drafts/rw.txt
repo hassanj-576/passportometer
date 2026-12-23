@@ -1,0 +1,46 @@
+Which country ruled Rwanda until 1962?|Belgium||France;Germany|hi e|Ruanda-Urundi|Belg
+In which year did Rwanda become independent?|1962||1960;1994|hi e|Rwanda|1962
+Which European country ruled here before the First World War?|Germany||France;Britain|hi m|German East Africa|Rwanda
+What title did the old kings have?|Mwami||Kabaka|hi h|Mwami|(king|Rwanda)
+What is the capital?|Kigali||Butare;Gisenyi|pl e|Kigali|capital
+What is the country called: Land of a Thousand ...?|Hills||Lakes;Smiles|pl e|Rwanda|([Tt]housand [Hh]ills|hills)
+Which great lake is on the west side?|Kivu|Lake Kivu|Victoria;Tanganyika|pl e|Lake Kivu|Rwanda
+Which park is home to mountain gorillas?|Volcanoes|Volcanoes National Park;Virunga;Volcanos|Akagera;Nyungwe|pl m|Volcanoes National Park|gorilla
+Which eastern park has lions and rhinos again?|Akagera|Akagera National Park|Nyungwe|pl m|Akagera National Park|(lion|rhino)
+Which rainforest has a high canopy walk?|Nyungwe|Nyungwe Forest;Nyungwe National Park|Akagera|pl m|Nyungwe Forest|(canopy|rainforest|chimp)
+Which highest volcano is 4,507 m?|Karisimbi|Mount Karisimbi|Muhabura;Bisoke|pl h|Mount Karisimbi|highest
+Which southern town had the royal palace?|Nyanza||Musanze|pl h|Nyanza, Rwanda|(royal|palace|king|King)
+Which lakeside town is next to Goma?|Gisenyi|Rubavu|Kibuye|pl h|Gisenyi|Goma
+Which kind of centre is the capital's glowing dome?|Convention|Convention Centre;Kigali Convention Centre;Convention Center;Kigali Convention Center;KCC|BK Arena|pl m|Kigali Convention Centre|(dome|Kigali)
+Which country lies to the south?|Burundi||Kenya;Uganda|pl e|Rwanda|Burundi
+Which hot drink is a top export?|Coffee|Tea|Cocoa|fo e|Agriculture in Rwanda|(coffee|Coffee)
+Which grilled goat skewers are the bar snack?|Brochettes|Brochette|Samosa;Kebab|fo e|Rwandan cuisine|[Bb]rochette
+Which mashed cassava leaves are a stew?|Isombe|Sombe|Ugali;Matoke|fo m|Rwandan cuisine|[Ii]sombe
+Which stiff dough of cassava or maize is a staple?|Ugali|Ubugali|Injera;Fufu|fo e|Rwandan cuisine|([Uu]gali|[Uu]bugali)
+Which starchy green fruit is boiled or fried?|Plantain|Plantains;Banana;Bananas;Matoke|Mango|fo e|Rwandan cuisine|(plantain|banana)
+Which drink is made from bananas?|Urwagwa|Banana beer;Beer;Wine;Banana wine|Vodka|fo h|Rwandan cuisine|([Uu]rwagwa|banana)
+Which tiny lake fish are fried and eaten whole?|Sambaza|Isambaza|Tilapia|fo h|Lake Kivu|([Ss]ambaza|sardine|Limnothrissa)
+Which fermented milk is a traditional drink?|Ikivuguto|Kivuguto|Kefir;Lassi|fo h|Rwandan cuisine|([Ii]kivuguto|milk)
+What currency is used?|Franc|Rwandan franc|Shilling;Dollar|ev e|Rwandan franc|currency
+What gold shape shines on the flag?|Sun|The sun|Star;Moon|ev e|Flag of Rwanda|sun
+What are the flag's colours: blue, yellow and ...?|Green||Red;Black|ev e|Flag of Rwanda|green
+Which language does nearly everyone speak?|Kinyarwanda|Ikinyarwanda|Swahili;French|ev e|Kinyarwanda|Rwanda
+Which carrier item has been banned since 2008?|Plastic bags|Plastic bag;Plastic;Bags|Bottles;Umbrellas|ev m|Plastic bag ban|Rwanda
+What is the monthly community clean-up day called?|Umuganda||Ubuntu|ev m|Umuganda|(community|month)
+What flies medical supplies to clinics?|Drones|Drone;Zipline|Balloons;Pigeons|ev m|Zipline (drone delivery company)|Rwanda
+Parliament has the world's highest share of whom?|Women|Woman;Females|Youth;Farmers|ev m|Parliament of Rwanda|(women|female)
+What baby animals get names at a yearly ceremony?|Gorillas|Gorilla;Baby gorillas|Lions;Elephants|ev e|Kwita Izina|gorilla
+What is the gorilla naming ceremony called?|Kwita Izina||Umuganda;Umuganura|ev h|Kwita Izina|(nam|ceremony)
+Which warrior dance has long grass wigs?|Intore||Eskista|cu m|Intore|(danc|Intore)
+Which art of patterned cow dung paintings is local?|Imigongo||Batik;Tingatinga|cu m|Imigongo|(dung|art)
+What are "peace" goods woven from grass and sisal?|Baskets|Basket;Agaseke|Carpets;Hats|cu e|Culture of Rwanda|(basket|weav)
+Which trough-shaped zither is played with fingers?|Inanga||Kora|cu h|Inanga (instrument)|(zither|Rwanda)
+Which wrapped dress do women wear at weddings?|Mushanana|Umushanana|Sari;Gomesi|cu m|Mushanana|(dress|Rwanda)
+Which film was about Paul Rusesabagina's hotel?|Hotel Rwanda|Rwanda|Shooting Dogs|cu m|Hotel Rwanda|Rusesabagina
+Which singer moved from Belgium with Rwandan roots: "Papaoutai"?|Stromae||Angèle|cu m|Stromae|Rwanda
+Which wheeled sport has a big national tour?|Cycling|Bike racing;Cycle racing|Motor racing|sp e|Tour du Rwanda|cycl
+Which 2025 world championships came to the capital: road ...?|Cycling|Road cycling;Bike;UCI|Running|sp m|2025 UCI Road World Championships|Kigali
+What are the footballers called: Amavubi, or ...?|Wasps|The Wasps;Wasp|Lions;Eagles|sp m|Rwanda national football team|([Ww]asps)
+Which English club wore "Visit Rwanda" on its sleeve from 2018?|Arsenal||Chelsea;Liverpool|sp e|Arsenal F.C.|Rwanda
+Which bat and ball sport has its own stadium at Gahanga?|Cricket||Baseball|sp h|Gahanga International Cricket Stadium|[Cc]ricket
+Which arena hosts the Basketball Africa League finals?|BK Arena|Kigali Arena;BK|Amahoro|sp h|BK Arena|[Bb]asketball

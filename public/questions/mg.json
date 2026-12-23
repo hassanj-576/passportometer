@@ -1,0 +1,759 @@
+[
+  {
+    "id": "mg-001",
+    "text": "Which country ruled Madagascar until 1960?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-002",
+    "text": "In which year did Madagascar become independent?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1947",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-003",
+    "text": "Which queen was the last to rule?",
+    "answer": "Ranavalona III",
+    "accept": [
+      "Ranavalona"
+    ],
+    "reject": [
+      "Rasoherina"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ranavalona_III",
+    "checked": true
+  },
+  {
+    "id": "mg-004",
+    "text": "Which people from across the ocean settled here first?",
+    "answer": "Austronesians",
+    "accept": [
+      "Indonesians",
+      "Austronesian",
+      "From Borneo",
+      "Borneo"
+    ],
+    "reject": [
+      "Vikings",
+      "Arabs"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_peoples",
+    "checked": true
+  },
+  {
+    "id": "mg-005",
+    "text": "What was the 19th-century highland kingdom called?",
+    "answer": "Imerina",
+    "accept": [
+      "Merina",
+      "Madagascar"
+    ],
+    "reject": [
+      "Sakalava"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Imerina",
+    "checked": true
+  },
+  {
+    "id": "mg-006",
+    "text": "What is the capital?",
+    "answer": "Antananarivo",
+    "accept": [
+      "Tana",
+      "Tananarive"
+    ],
+    "reject": [
+      "Toamasina",
+      "Mahajanga"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antananarivo",
+    "checked": true
+  },
+  {
+    "id": "mg-007",
+    "text": "Which ocean is all around?",
+    "answer": "Indian Ocean",
+    "accept": [
+      "Indian"
+    ],
+    "reject": [
+      "Atlantic",
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-008",
+    "text": "Where does it rank among the world's largest islands: 2nd, 4th or 9th?",
+    "answer": "4th",
+    "accept": [
+      "Fourth",
+      "4"
+    ],
+    "reject": [
+      "2nd",
+      "9th"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/List_of_islands_by_area",
+    "checked": true
+  },
+  {
+    "id": "mg-009",
+    "text": "Which trees make a famous avenue near Morondava?",
+    "answer": "Baobabs",
+    "accept": [
+      "Baobab",
+      "Baobab trees",
+      "Baobab tree"
+    ],
+    "reject": [
+      "Palms",
+      "Oaks"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs",
+    "checked": true
+  },
+  {
+    "id": "mg-010",
+    "text": "Which stone forest of sharp needles is a UNESCO site?",
+    "answer": "Tsingy",
+    "accept": [
+      "Tsingy de Bemaraha",
+      "Bemaraha"
+    ],
+    "reject": [
+      "Isalo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve",
+    "checked": true
+  },
+  {
+    "id": "mg-011",
+    "text": "Which holiday island is off the north-west?",
+    "answer": "Nosy Be",
+    "accept": [
+      "Nosy Bé",
+      "Nossi Be"
+    ],
+    "reject": [
+      "Réunion",
+      "Sainte Marie"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nosy_Be",
+    "checked": true
+  },
+  {
+    "id": "mg-012",
+    "text": "Which island was a pirate hideout and has whales?",
+    "answer": "Sainte-Marie",
+    "accept": [
+      "Sainte Marie",
+      "Île Sainte-Marie",
+      "Nosy Boraha",
+      "Ile Sainte Marie"
+    ],
+    "reject": [
+      "Nosy Be"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nosy_Boraha",
+    "checked": true
+  },
+  {
+    "id": "mg-013",
+    "text": "Which highest mountain is in the north?",
+    "answer": "Maromokotro",
+    "accept": [],
+    "reject": [
+      "Boby",
+      "Ankaratra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maromokotro",
+    "checked": true
+  },
+  {
+    "id": "mg-014",
+    "text": "Which sandstone park has canyons and pools?",
+    "answer": "Isalo",
+    "accept": [
+      "Isalo National Park"
+    ],
+    "reject": [
+      "Ranomafana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Isalo_National_Park",
+    "checked": true
+  },
+  {
+    "id": "mg-015",
+    "text": "Which main port city is on the east coast?",
+    "answer": "Toamasina",
+    "accept": [
+      "Tamatave"
+    ],
+    "reject": [
+      "Mahajanga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toamasina",
+    "checked": true
+  },
+  {
+    "id": "mg-016",
+    "text": "What food is eaten three times a day?",
+    "answer": "Rice",
+    "accept": [
+      "Vary"
+    ],
+    "reject": [
+      "Bread",
+      "Pasta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mg-017",
+    "text": "Which beef and leafy greens stew is the national dish?",
+    "answer": "Romazava",
+    "accept": [],
+    "reject": [
+      "Ravitoto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Romazava",
+    "checked": true
+  },
+  {
+    "id": "mg-018",
+    "text": "Which pounded cassava leaves go with pork?",
+    "answer": "Ravitoto",
+    "accept": [],
+    "reject": [
+      "Romazava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ravitoto",
+    "checked": true
+  },
+  {
+    "id": "mg-019",
+    "text": "Which cattle with a hump give the meat?",
+    "answer": "Zebu",
+    "accept": [
+      "Omby"
+    ],
+    "reject": [
+      "Buffalo",
+      "Yak"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zebu",
+    "checked": true
+  },
+  {
+    "id": "mg-020",
+    "text": "Which sweet spice does the island grow most of?",
+    "answer": "Vanilla",
+    "accept": [],
+    "reject": [
+      "Cinnamon",
+      "Saffron"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vanilla",
+    "checked": true
+  },
+  {
+    "id": "mg-021",
+    "text": "What burnt rice water is drunk at meals?",
+    "answer": "Ranovola",
+    "accept": [
+      "Ranonapango",
+      "Ranon'apango",
+      "Ranovola water"
+    ],
+    "reject": [
+      "Sake"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mg-022",
+    "text": "Which three-letter beer is the national one?",
+    "answer": "THB",
+    "accept": [
+      "Three Horses Beer",
+      "Three Horses"
+    ],
+    "reject": [
+      "Gold"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Three_Horses_Beer",
+    "checked": true
+  },
+  {
+    "id": "mg-023",
+    "text": "Which peanut and rice cake log is sold in slices?",
+    "answer": "Koba",
+    "accept": [
+      "Kobandravina",
+      "Koba akondro"
+    ],
+    "reject": [
+      "Mofo gasy"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mg-024",
+    "text": "What are the little round rice breakfast cakes called?",
+    "answer": "Mofo gasy",
+    "accept": [
+      "Mofogasy",
+      "Mofo",
+      "Ramanonaka"
+    ],
+    "reject": [
+      "Koba"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mofo_gasy",
+    "checked": true
+  },
+  {
+    "id": "mg-025",
+    "text": "Which chilli condiment is on the table?",
+    "answer": "Sakay",
+    "accept": [],
+    "reject": [
+      "Harissa",
+      "Ajvar"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mg-026",
+    "text": "What currency is used?",
+    "answer": "Ariary",
+    "accept": [
+      "Malagasy ariary"
+    ],
+    "reject": [
+      "Franc",
+      "Rupee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_ariary",
+    "checked": true
+  },
+  {
+    "id": "mg-027",
+    "text": "What is odd about the money: one unit splits into how many?",
+    "answer": "5",
+    "accept": [
+      "Five",
+      "5 iraimbilanja"
+    ],
+    "reject": [
+      "10",
+      "100"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_ariary",
+    "checked": true
+  },
+  {
+    "id": "mg-028",
+    "text": "What are the flag's colours: white, red and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-029",
+    "text": "What language does everyone share?",
+    "answer": "Malagasy",
+    "accept": [],
+    "reject": [
+      "Swahili",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malagasy_language",
+    "checked": true
+  },
+  {
+    "id": "mg-030",
+    "text": "Which ring-tailed animal is the island's star?",
+    "answer": "Lemur",
+    "accept": [
+      "Lemurs",
+      "Ring-tailed lemur",
+      "Maki"
+    ],
+    "reject": [
+      "Monkey",
+      "Raccoon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lemur",
+    "checked": true
+  },
+  {
+    "id": "mg-031",
+    "text": "Which lemur is the biggest and sings?",
+    "answer": "Indri",
+    "accept": [
+      "Babakoto"
+    ],
+    "reject": [
+      "Aye-aye",
+      "Sifaka"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indri",
+    "checked": true
+  },
+  {
+    "id": "mg-032",
+    "text": "Which night lemur taps wood with a long finger?",
+    "answer": "Aye-aye",
+    "accept": [
+      "Aye aye",
+      "Ayeaye"
+    ],
+    "reject": [
+      "Indri"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aye-aye",
+    "checked": true
+  },
+  {
+    "id": "mg-033",
+    "text": "Which colour-changing lizards: half of all kinds live here?",
+    "answer": "Chameleons",
+    "accept": [
+      "Chameleon"
+    ],
+    "reject": [
+      "Geckos",
+      "Iguanas"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chameleon",
+    "checked": true
+  },
+  {
+    "id": "mg-034",
+    "text": "Which cat-like hunter eats lemurs?",
+    "answer": "Fossa",
+    "accept": [
+      "Fosa"
+    ],
+    "reject": [
+      "Ocelot",
+      "Lynx"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fossa_(animal)",
+    "checked": true
+  },
+  {
+    "id": "mg-035",
+    "text": "Which fan-shaped tree is on the airline logo?",
+    "answer": "Ravinala",
+    "accept": [
+      "Traveller's palm",
+      "Travellers palm",
+      "Ravenala",
+      "Traveler's palm",
+      "Traveller's tree",
+      "Travellers tree"
+    ],
+    "reject": [
+      "Coconut"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ravenala",
+    "checked": true
+  },
+  {
+    "id": "mg-036",
+    "text": "Which month has Independence Day?",
+    "answer": "June",
+    "accept": [],
+    "reject": [
+      "July",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-037",
+    "text": "Which DreamWorks lemur king likes to \"move it\"?",
+    "answer": "King Julien",
+    "accept": [
+      "Julien"
+    ],
+    "reject": [
+      "Mort",
+      "Maurice"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madagascar_(2005_film)",
+    "checked": true
+  },
+  {
+    "id": "mg-038",
+    "text": "What is the \"turning of the bones\" ceremony called?",
+    "answer": "Famadihana",
+    "accept": [],
+    "reject": [
+      "Umuganda"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Famadihana",
+    "checked": true
+  },
+  {
+    "id": "mg-039",
+    "text": "Which bamboo tube zither is the national instrument?",
+    "answer": "Valiha",
+    "accept": [],
+    "reject": [
+      "Kora",
+      "Oud"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Valiha",
+    "checked": true
+  },
+  {
+    "id": "mg-040",
+    "text": "Which word covers taboos about places and food?",
+    "answer": "Fady",
+    "accept": [
+      "Fadi"
+    ],
+    "reject": [
+      "Mora mora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fady_(taboo)",
+    "checked": true
+  },
+  {
+    "id": "mg-041",
+    "text": "What wrapped cloth is worn and used for burials?",
+    "answer": "Lamba",
+    "accept": [
+      "Lambahoany"
+    ],
+    "reject": [
+      "Sari",
+      "Kanga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lamba_(garment)",
+    "checked": true
+  },
+  {
+    "id": "mg-042",
+    "text": "Which style of open-air sung theatre has red coats?",
+    "answer": "Hiragasy",
+    "accept": [
+      "Hira gasy"
+    ],
+    "reject": [
+      "Opera"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hiragasy",
+    "checked": true
+  },
+  {
+    "id": "mg-043",
+    "text": "Which board game of lines and pebbles is the national one?",
+    "answer": "Fanorona",
+    "accept": [],
+    "reject": [
+      "Chess",
+      "Bao"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fanorona",
+    "checked": true
+  },
+  {
+    "id": "mg-044",
+    "text": "Which bull wrestling sport is done by young men?",
+    "answer": "Savika",
+    "accept": [
+      "Tolon-omby",
+      "Tolon'omby"
+    ],
+    "reject": [
+      "Rodeo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Savika",
+    "checked": true
+  },
+  {
+    "id": "mg-045",
+    "text": "Which oval ball sport draws huge crowds in the capital?",
+    "answer": "Rugby",
+    "accept": [
+      "Rugby union"
+    ],
+    "reject": [
+      "Football",
+      "Tennis"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rugby_union_in_Madagascar",
+    "checked": true
+  },
+  {
+    "id": "mg-046",
+    "text": "What are the footballers called?",
+    "answer": "Barea",
+    "accept": [
+      "The Barea",
+      "Barea de Madagascar"
+    ],
+    "reject": [
+      "Lemurs",
+      "Zebus"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madagascar_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mg-047",
+    "text": "What did the football team reach at its first Africa Cup, in 2019?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarterfinals",
+      "Quarter finals",
+      "Quarter-final",
+      "Quarterfinal"
+    ],
+    "reject": [
+      "Final",
+      "Semi-finals"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Madagascar_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mg-048",
+    "text": "What bare-handed boxing style from the west is popular?",
+    "answer": "Moraingy",
+    "accept": [
+      "Morengy"
+    ],
+    "reject": [
+      "Judo",
+      "Dambe"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moraingy",
+    "checked": true
+  }
+]

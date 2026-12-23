@@ -1,0 +1,717 @@
+[
+  {
+    "id": "km-001",
+    "text": "Which country ruled Comoros until 1975?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-002",
+    "text": "In which year did Comoros become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1968"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-003",
+    "text": "Which French soldier for hire staged several coups?",
+    "answer": "Bob Denard",
+    "accept": [
+      "Denard"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bob_Denard",
+    "checked": true
+  },
+  {
+    "id": "km-004",
+    "text": "Who was the first president, toppled within a month?",
+    "answer": "Ahmed Abdallah",
+    "accept": [
+      "Abdallah"
+    ],
+    "reject": [
+      "Ali Soilih"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmed_Abdallah",
+    "checked": true
+  },
+  {
+    "id": "km-005",
+    "text": "What title did the many old island rulers have?",
+    "answer": "Sultan",
+    "accept": [
+      "Sultans"
+    ],
+    "reject": [
+      "Emir",
+      "Mwami"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-006",
+    "text": "What is the capital?",
+    "answer": "Moroni",
+    "accept": [],
+    "reject": [
+      "Mutsamudu",
+      "Fomboni"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moroni%2C_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-007",
+    "text": "Which active volcano is on the biggest island?",
+    "answer": "Karthala",
+    "accept": [
+      "Mount Karthala"
+    ],
+    "reject": [
+      "Fuji",
+      "Etna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Karthala",
+    "checked": true
+  },
+  {
+    "id": "km-008",
+    "text": "Which island is the biggest?",
+    "answer": "Grande Comore",
+    "accept": [
+      "Ngazidja"
+    ],
+    "reject": [
+      "Anjouan",
+      "Mohéli"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grande_Comore",
+    "checked": true
+  },
+  {
+    "id": "km-009",
+    "text": "Which island is also called Nzwani?",
+    "answer": "Anjouan",
+    "accept": [
+      "Ndzuwani"
+    ],
+    "reject": [
+      "Mohéli",
+      "Mayotte"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anjouan",
+    "checked": true
+  },
+  {
+    "id": "km-010",
+    "text": "Which smallest island is the greenest, with turtles?",
+    "answer": "Mohéli",
+    "accept": [
+      "Moheli",
+      "Mwali"
+    ],
+    "reject": [
+      "Anjouan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moh%C3%A9li",
+    "checked": true
+  },
+  {
+    "id": "km-011",
+    "text": "Which channel are the islands in?",
+    "answer": "Mozambique",
+    "accept": [
+      "Mozambique Channel"
+    ],
+    "reject": [
+      "English",
+      "Suez"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-012",
+    "text": "Which big island country is to the east?",
+    "answer": "Madagascar",
+    "accept": [],
+    "reject": [
+      "Sri Lanka",
+      "Seychelles"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-013",
+    "text": "Which main town is on Anjouan, with an old medina?",
+    "answer": "Mutsamudu",
+    "accept": [],
+    "reject": [
+      "Moroni",
+      "Domoni"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mutsamudu",
+    "checked": true
+  },
+  {
+    "id": "km-014",
+    "text": "Which town is the main one on Mohéli?",
+    "answer": "Fomboni",
+    "accept": [],
+    "reject": [
+      "Domoni"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fomboni",
+    "checked": true
+  },
+  {
+    "id": "km-015",
+    "text": "What does the name of the islands come from: Arabic for ...?",
+    "answer": "Moon",
+    "accept": [
+      "The moon"
+    ],
+    "reject": [
+      "Sun",
+      "Star"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-016",
+    "text": "Which old white landmark stands at the capital's harbour?",
+    "answer": "Mosque",
+    "accept": [
+      "Old Friday Mosque",
+      "Friday Mosque",
+      "Ancienne Mosquée du Vendredi",
+      "Badjanani Mosque"
+    ],
+    "reject": [
+      "Lighthouse"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moroni%2C_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-017",
+    "text": "What nickname do the sweet-smelling islands have: the ... Islands?",
+    "answer": "Perfume",
+    "accept": [
+      "Perfumed"
+    ],
+    "reject": [
+      "Spice"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-018",
+    "text": "Which yellow flower's oil goes into French perfume?",
+    "answer": "Ylang-ylang",
+    "accept": [
+      "Ylang ylang",
+      "Ylangylang",
+      "Ylang"
+    ],
+    "reject": [
+      "Jasmine",
+      "Rose"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cananga_odorata",
+    "checked": true
+  },
+  {
+    "id": "km-019",
+    "text": "Which buds are a big spicy export?",
+    "answer": "Cloves",
+    "accept": [
+      "Clove"
+    ],
+    "reject": [
+      "Saffron",
+      "Capers"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-020",
+    "text": "Which sweet bean is a top export?",
+    "answer": "Vanilla",
+    "accept": [],
+    "reject": [
+      "Cocoa",
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-021",
+    "text": "Which staple grain is eaten with fish and meat?",
+    "answer": "Rice",
+    "accept": [],
+    "reject": [
+      "Wheat",
+      "Oats"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-022",
+    "text": "Which grilled seafood in vanilla sauce is a famous dish?",
+    "answer": "Lobster",
+    "accept": [
+      "Langouste"
+    ],
+    "reject": [
+      "Crab",
+      "Squid"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "km-023",
+    "text": "Which spiced rice and meat dish is for guests?",
+    "answer": "Pilaou",
+    "accept": [
+      "Pilau",
+      "Pilao",
+      "Pilaf"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comorian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "km-024",
+    "text": "Which starchy tree fruit is roasted or fried?",
+    "answer": "Breadfruit",
+    "accept": [],
+    "reject": [
+      "Mango",
+      "Papaya"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Breadfruit",
+    "checked": true
+  },
+  {
+    "id": "km-025",
+    "text": "Which root is cooked with coconut milk?",
+    "answer": "Cassava",
+    "accept": [
+      "Manioc"
+    ],
+    "reject": [
+      "Beetroot",
+      "Turnip"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-026",
+    "text": "Which nut's milk goes into most stews?",
+    "answer": "Coconut",
+    "accept": [],
+    "reject": [
+      "Almond",
+      "Cashew"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-027",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Comorian franc"
+    ],
+    "reject": [
+      "Rupee",
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comorian_franc",
+    "checked": true
+  },
+  {
+    "id": "km-028",
+    "text": "How many stars are on the flag?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-029",
+    "text": "Which curved shape is on the flag?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon"
+    ],
+    "reject": [
+      "Bow",
+      "Sickle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-030",
+    "text": "What colour is the flag's triangle?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-031",
+    "text": "Which language is related to Swahili?",
+    "answer": "Comorian",
+    "accept": [
+      "Shikomori",
+      "Shikomor",
+      "Shimasiwa"
+    ],
+    "reject": [
+      "Malagasy"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comorian_languages",
+    "checked": true
+  },
+  {
+    "id": "km-032",
+    "text": "Which \"living fossil\" fish was found in local waters?",
+    "answer": "Coelacanth",
+    "accept": [
+      "Gombessa"
+    ],
+    "reject": [
+      "Sturgeon",
+      "Shark"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coelacanth",
+    "checked": true
+  },
+  {
+    "id": "km-033",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-034",
+    "text": "Which bat is one of the biggest: Livingstone's ...?",
+    "answer": "Fruit bat",
+    "accept": [
+      "Flying fox",
+      "Bat"
+    ],
+    "reject": [
+      "Vampire"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Livingstone's_fruit_bat",
+    "checked": true
+  },
+  {
+    "id": "km-035",
+    "text": "Which religion do almost all people follow?",
+    "answer": "Islam",
+    "accept": [
+      "Sunni Islam",
+      "Muslim"
+    ],
+    "reject": [
+      "Hinduism",
+      "Christianity"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Religion_in_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-036",
+    "text": "What is the very big, costly traditional marriage called?",
+    "answer": "Grand Marriage",
+    "accept": [
+      "Grand mariage",
+      "Anda",
+      "Ada",
+      "Great Marriage",
+      "Grande mariage",
+      "Big wedding",
+      "Grand Wedding"
+    ],
+    "reject": [
+      "Umhlanga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-037",
+    "text": "Which bright cloth do women of Grande Comore wear?",
+    "answer": "Shiromani",
+    "accept": [
+      "Leso",
+      "Chiromani"
+    ],
+    "reject": [
+      "Sari"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-038",
+    "text": "Which yellow face mask of ground wood do women wear?",
+    "answer": "Sandalwood",
+    "accept": [
+      "Msindzano",
+      "Msinzano",
+      "Sandalwood paste",
+      "M'sindanu"
+    ],
+    "reject": [
+      "Clay"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-039",
+    "text": "Which taarab-like music style uses violin and oud: ...?",
+    "answer": "Twarab",
+    "accept": [
+      "Taarab"
+    ],
+    "reject": [
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Music_of_the_Comoros",
+    "checked": true
+  },
+  {
+    "id": "km-040",
+    "text": "Which R&B singer Imany born in France has roots here: hit \"Don't Be So ...\"?",
+    "answer": "Shy",
+    "accept": [],
+    "reject": [
+      "Sad"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Imany",
+    "checked": true
+  },
+  {
+    "id": "km-041",
+    "text": "Which novel \"The Kaffir of Karthala\" is by whom?",
+    "answer": "Toihiri",
+    "accept": [
+      "Mohamed Toihiri"
+    ],
+    "reject": [
+      "Waberi"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Toihiri",
+    "checked": true
+  },
+  {
+    "id": "km-042",
+    "text": "What are the footballers called?",
+    "answer": "Coelacanths",
+    "accept": [
+      "The Coelacanths",
+      "Coelacanth",
+      "Les Coelacanthes"
+    ],
+    "reject": [
+      "Sharks",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comoros_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "km-043",
+    "text": "Which team did Comoros stun 3–2 at the 2022 Africa Cup?",
+    "answer": "Ghana",
+    "accept": [],
+    "reject": [
+      "Egypt",
+      "Cameroon"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Comoros_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "km-044",
+    "text": "Which left-back played in goal against Cameroon?",
+    "answer": "Chaker Alhadhur",
+    "accept": [
+      "Alhadhur",
+      "Chaker"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chaker_Alhadhur",
+    "checked": true
+  },
+  {
+    "id": "km-045",
+    "text": "Which striker is the top scorer: El Fardou ...?",
+    "answer": "Ben Nabouhane",
+    "accept": [
+      "Ben",
+      "Nabouhane",
+      "Ben Mohamed"
+    ],
+    "reject": [
+      "Selemani"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/El_Fardou_Ben_Nabouhane",
+    "checked": true
+  },
+  {
+    "id": "km-046",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_the_Comoros",
+    "checked": true
+  }
+]

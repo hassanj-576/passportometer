@@ -1,0 +1,665 @@
+[
+  {
+    "id": "sz-001",
+    "text": "What was Eswatini called before 2018?",
+    "answer": "Swaziland",
+    "accept": [],
+    "reject": [
+      "Basutoland",
+      "Zululand"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-002",
+    "text": "Who has been king since 1986?",
+    "answer": "Mswati III",
+    "accept": [
+      "Mswati",
+      "King Mswati"
+    ],
+    "reject": [
+      "Sobhuza",
+      "Letsie"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mswati_III",
+    "checked": true
+  },
+  {
+    "id": "sz-003",
+    "text": "Which king reigned over 82 years?",
+    "answer": "Sobhuza II",
+    "accept": [
+      "Sobhuza"
+    ],
+    "reject": [
+      "Mswati"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sobhuza_II",
+    "checked": true
+  },
+  {
+    "id": "sz-004",
+    "text": "In which year did it become independent?",
+    "answer": "1968",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-005",
+    "text": "Which country was the last ruling power?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-006",
+    "text": "What title does the queen mother have?",
+    "answer": "Ndlovukati",
+    "accept": [
+      "Indlovukazi",
+      "She-elephant"
+    ],
+    "reject": [
+      "Ngwenyama"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Queen_Mother_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-007",
+    "text": "What does the king's title Ngwenyama mean?",
+    "answer": "Lion",
+    "accept": [
+      "The lion"
+    ],
+    "reject": [
+      "Elephant",
+      "Leopard"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-008",
+    "text": "What is the main capital?",
+    "answer": "Mbabane",
+    "accept": [],
+    "reject": [
+      "Manzini",
+      "Big Bend"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mbabane",
+    "checked": true
+  },
+  {
+    "id": "sz-009",
+    "text": "Which city is the biggest business hub?",
+    "answer": "Manzini",
+    "accept": [],
+    "reject": [
+      "Mbabane",
+      "Siteki"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manzini",
+    "checked": true
+  },
+  {
+    "id": "sz-010",
+    "text": "Which royal and parliament seat is the second capital?",
+    "answer": "Lobamba",
+    "accept": [],
+    "reject": [
+      "Manzini"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lobamba",
+    "checked": true
+  },
+  {
+    "id": "sz-011",
+    "text": "Which old iron mine is about 43,000 years old?",
+    "answer": "Ngwenya",
+    "accept": [
+      "Lion Cavern",
+      "Ngwenya Mine"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ngwenya_Mine",
+    "checked": true
+  },
+  {
+    "id": "sz-012",
+    "text": "Which park has the most lions?",
+    "answer": "Hlane",
+    "accept": [
+      "Hlane Royal National Park",
+      "Hlane Royal"
+    ],
+    "reject": [
+      "Mlilwane"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hlane_Royal_National_Park",
+    "checked": true
+  },
+  {
+    "id": "sz-013",
+    "text": "Which \"little fire\" sanctuary is in the Ezulwini Valley?",
+    "answer": "Mlilwane",
+    "accept": [
+      "Mlilwane Wildlife Sanctuary"
+    ],
+    "reject": [
+      "Hlane"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mlilwane_Wildlife_Sanctuary",
+    "checked": true
+  },
+  {
+    "id": "sz-014",
+    "text": "Which huge granite rock can you climb near the capital?",
+    "answer": "Sibebe",
+    "accept": [
+      "Sibebe Rock"
+    ],
+    "reject": [
+      "Uluru"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sibebe",
+    "checked": true
+  },
+  {
+    "id": "sz-015",
+    "text": "Which highest mountain is on the border?",
+    "answer": "Emlembe",
+    "accept": [],
+    "reject": [
+      "Sibebe"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emlembe",
+    "checked": true
+  },
+  {
+    "id": "sz-016",
+    "text": "What is the royal valley's name, \"place of heaven\"?",
+    "answer": "Ezulwini",
+    "accept": [
+      "Ezulwini Valley"
+    ],
+    "reject": [
+      "Malkerns"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ezulwini_Valley",
+    "checked": true
+  },
+  {
+    "id": "sz-017",
+    "text": "Which country is on the east side?",
+    "answer": "Mozambique",
+    "accept": [],
+    "reject": [
+      "Zimbabwe",
+      "Lesotho"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-018",
+    "text": "Which reserve is known for black rhinos?",
+    "answer": "Mkhaya",
+    "accept": [
+      "Mkhaya Game Reserve"
+    ],
+    "reject": [
+      "Hlane"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mkhaya_Game_Reserve",
+    "checked": true
+  },
+  {
+    "id": "sz-019",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Pap",
+    "accept": [
+      "Liphalishi",
+      "Lipalishi",
+      "Papa"
+    ],
+    "reject": [
+      "Ugali",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "sz-020",
+    "text": "Which sour milk is eaten with ground sorghum or maize?",
+    "answer": "Emasi",
+    "accept": [
+      "Amasi",
+      "Emasi etinkhobe",
+      "Sour milk"
+    ],
+    "reject": [
+      "Kefir",
+      "Yoghurt"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amasi",
+    "checked": true
+  },
+  {
+    "id": "sz-021",
+    "text": "Which home-made brew is drunk at ceremonies?",
+    "answer": "Umcombotsi",
+    "accept": [
+      "Umqombothi",
+      "Tjwala",
+      "Beer",
+      "Traditional beer"
+    ],
+    "reject": [
+      "Tej"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Umqombothi",
+    "checked": true
+  },
+  {
+    "id": "sz-022",
+    "text": "Which sweet crop is the main export?",
+    "answer": "Sugar",
+    "accept": [
+      "Sugarcane",
+      "Sugar cane"
+    ],
+    "reject": [
+      "Honey",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-023",
+    "text": "Which marula drink comes in late summer?",
+    "answer": "Buganu",
+    "accept": [
+      "Emaganu",
+      "Marula beer",
+      "Marula"
+    ],
+    "reject": [
+      "Amarula"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sclerocarya_birrea",
+    "checked": true
+  },
+  {
+    "id": "sz-024",
+    "text": "Which tropical canned fruit is packed at Malkerns?",
+    "answer": "Pineapple",
+    "accept": [
+      "Pineapples"
+    ],
+    "reject": [
+      "Mango",
+      "Peach"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malkerns",
+    "checked": true
+  },
+  {
+    "id": "sz-025",
+    "text": "What currency is used, besides the rand?",
+    "answer": "Lilangeni",
+    "accept": [
+      "Swazi lilangeni",
+      "Emalangeni"
+    ],
+    "reject": [
+      "Loti",
+      "Pula"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swazi_lilangeni",
+    "checked": true
+  },
+  {
+    "id": "sz-026",
+    "text": "What black and white object lies across the flag?",
+    "answer": "Shield",
+    "accept": [
+      "A shield"
+    ],
+    "reject": [
+      "Drum",
+      "Hat"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-027",
+    "text": "Which two animals hold the coat of arms: a lion and ...?",
+    "answer": "Elephant",
+    "accept": [
+      "An elephant"
+    ],
+    "reject": [
+      "Leopard",
+      "Rhino"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-028",
+    "text": "Which language is spoken with English?",
+    "answer": "Swazi",
+    "accept": [
+      "siSwati",
+      "Swati",
+      "Siswati"
+    ],
+    "reject": [
+      "Zulu",
+      "Sotho"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swazi_language",
+    "checked": true
+  },
+  {
+    "id": "sz-029",
+    "text": "How is the state ruled: absolute ...?",
+    "answer": "Monarchy",
+    "accept": [],
+    "reject": [
+      "Republic",
+      "Democracy"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-030",
+    "text": "Which bright-red-winged bird's feathers do royals wear?",
+    "answer": "Turaco",
+    "accept": [
+      "Lourie",
+      "Ligwalagwala",
+      "Purple-crested turaco"
+    ],
+    "reject": [
+      "Eagle",
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Purple-crested_turaco",
+    "checked": true
+  },
+  {
+    "id": "sz-031",
+    "text": "Which month has Independence Day, called Somhlolo?",
+    "answer": "September",
+    "accept": [],
+    "reject": [
+      "June",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-032",
+    "text": "Which festival has thousands of young women carrying reeds?",
+    "answer": "Umhlanga",
+    "accept": [
+      "Reed Dance",
+      "Umhlanga Reed Dance",
+      "The Reed Dance"
+    ],
+    "reject": [
+      "Incwala"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Umhlanga_(ceremony)",
+    "checked": true
+  },
+  {
+    "id": "sz-033",
+    "text": "Which sacred first-fruits kingship festival is in December?",
+    "answer": "Incwala",
+    "accept": [
+      "Ncwala"
+    ],
+    "reject": [
+      "Umhlanga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Incwala",
+    "checked": true
+  },
+  {
+    "id": "sz-034",
+    "text": "Which wrap cloth is tied over one shoulder?",
+    "answer": "Emahiya",
+    "accept": [
+      "Lihiya",
+      "Emahiya cloth"
+    ],
+    "reject": [
+      "Sari",
+      "Kilt"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-035",
+    "text": "Which music festival is held at House on Fire?",
+    "answer": "Bushfire",
+    "accept": [
+      "MTN Bushfire",
+      "Bush Fire"
+    ],
+    "reject": [
+      "Lake of Stars"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/MTN_Bushfire_Festival",
+    "checked": true
+  },
+  {
+    "id": "sz-036",
+    "text": "Which \"Withnail and I\" actor was born in Mbabane?",
+    "answer": "Richard Grant",
+    "accept": [
+      "Richard E. Grant",
+      "Richard E Grant",
+      "Grant"
+    ],
+    "reject": [
+      "Paul McGann"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Richard_E._Grant",
+    "checked": true
+  },
+  {
+    "id": "sz-037",
+    "text": "Which 2005 film did Richard E. Grant make about growing up here?",
+    "answer": "Wah-Wah",
+    "accept": [
+      "Wah Wah",
+      "Wahwah"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wah-Wah_(film)",
+    "checked": true
+  },
+  {
+    "id": "sz-038",
+    "text": "What are beehive-shaped homes made of?",
+    "answer": "Grass",
+    "accept": [
+      "Thatch",
+      "Straw",
+      "Reeds"
+    ],
+    "reject": [
+      "Stone",
+      "Brick"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-039",
+    "text": "What are the footballers called?",
+    "answer": "Sihlangu",
+    "accept": [
+      "Sihlangu Semnikati",
+      "King's Shield",
+      "The King's Shield"
+    ],
+    "reject": [
+      "Zebras"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eswatini_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sz-040",
+    "text": "Which sprinter Sibusiso ran the 200 m Olympic semi-finals?",
+    "answer": "Matsenjwa",
+    "accept": [
+      "Sibusiso Matsenjwa"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sibusiso_Matsenjwa",
+    "checked": true
+  },
+  {
+    "id": "sz-041",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Eswatini",
+    "checked": true
+  },
+  {
+    "id": "sz-042",
+    "text": "Which rowdy river sport is done on the Great Usutu?",
+    "answer": "Rafting",
+    "accept": [
+      "White water rafting",
+      "White-water rafting"
+    ],
+    "reject": [
+      "Surfing",
+      "Sailing"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maputo_River",
+    "checked": true
+  }
+]

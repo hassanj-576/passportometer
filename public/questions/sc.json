@@ -1,0 +1,724 @@
+[
+  {
+    "id": "sc-001",
+    "text": "Which country ruled Seychelles until 1976?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-002",
+    "text": "In which year did Seychelles become independent?",
+    "answer": "1976",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1968"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-003",
+    "text": "Which country settled the islands first?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Netherlands",
+      "India"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-004",
+    "text": "Which first president was toppled in 1977?",
+    "answer": "James Mancham",
+    "accept": [
+      "Mancham"
+    ],
+    "reject": [
+      "France-Albert René"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/James_Mancham",
+    "checked": true
+  },
+  {
+    "id": "sc-005",
+    "text": "Which pirate is said to have hidden treasure at Bel Ombre?",
+    "answer": "La Buse",
+    "accept": [
+      "Olivier Levasseur",
+      "Levasseur",
+      "The Buzzard",
+      "The Mouth"
+    ],
+    "reject": [
+      "Blackbeard"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Olivier_Levasseur",
+    "checked": true
+  },
+  {
+    "id": "sc-006",
+    "text": "What is the capital?",
+    "answer": "Victoria",
+    "accept": [],
+    "reject": [
+      "Port Louis",
+      "Anse Royale"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victoria%2C_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-007",
+    "text": "Which island is the biggest?",
+    "answer": "Mahé",
+    "accept": [
+      "Mahe"
+    ],
+    "reject": [
+      "Praslin",
+      "La Digue"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mah%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "sc-008",
+    "text": "Which second island has the famous palm valley?",
+    "answer": "Praslin",
+    "accept": [],
+    "reject": [
+      "Mahé",
+      "Silhouette"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Praslin",
+    "checked": true
+  },
+  {
+    "id": "sc-009",
+    "text": "Which UNESCO palm forest is on Praslin?",
+    "answer": "Vallée de Mai",
+    "accept": [
+      "Vallee de Mai"
+    ],
+    "reject": [
+      "Aldabra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vall%C3%A9e_de_Mai",
+    "checked": true
+  },
+  {
+    "id": "sc-010",
+    "text": "Which island has granite boulders and bicycles?",
+    "answer": "La Digue",
+    "accept": [
+      "Digue"
+    ],
+    "reject": [
+      "Mahé"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La_Digue",
+    "checked": true
+  },
+  {
+    "id": "sc-011",
+    "text": "Which beach is among the world's most photographed?",
+    "answer": "Source d'Argent",
+    "accept": [
+      "Anse Source d'Argent",
+      "Anse Source dArgent",
+      "Source dArgent"
+    ],
+    "reject": [
+      "Beau Vallon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anse_Source_d'Argent",
+    "checked": true
+  },
+  {
+    "id": "sc-012",
+    "text": "Which giant coral atoll is full of tortoises?",
+    "answer": "Aldabra",
+    "accept": [
+      "Aldabra Atoll"
+    ],
+    "reject": [
+      "Bikini",
+      "Cosmoledo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aldabra",
+    "checked": true
+  },
+  {
+    "id": "sc-013",
+    "text": "Complete the highest mountain's name: Morne ...",
+    "answer": "Seychellois",
+    "accept": [
+      "Morne Seychellois"
+    ],
+    "reject": [
+      "Copolia",
+      "Brabant"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Morne_Seychellois",
+    "checked": true
+  },
+  {
+    "id": "sc-014",
+    "text": "Which busy beach is near the capital?",
+    "answer": "Beau Vallon",
+    "accept": [],
+    "reject": [
+      "Anse Lazio"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Beau_Vallon%2C_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-015",
+    "text": "What small silver landmark stands in the capital?",
+    "answer": "Clock tower",
+    "accept": [
+      "Clock",
+      "Little Big Ben",
+      "Clocktower"
+    ],
+    "reject": [
+      "Lighthouse"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria%2C_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-016",
+    "text": "How many islands are there, about?",
+    "answer": "115",
+    "accept": [
+      "155",
+      "100"
+    ],
+    "reject": [
+      "12",
+      "500"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-017",
+    "text": "Which island is home to millions of noisy terns: ... Island?",
+    "answer": "Bird",
+    "accept": [
+      "Bird Island"
+    ],
+    "reject": [
+      "Fish",
+      "Cat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bird_Island%2C_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-018",
+    "text": "Which rocky material makes the main islands special?",
+    "answer": "Granite",
+    "accept": [],
+    "reject": [
+      "Marble",
+      "Coral"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-019",
+    "text": "Which spiced dish with coconut milk uses fish or octopus?",
+    "answer": "Curry",
+    "accept": [
+      "Coconut curry",
+      "Octopus curry",
+      "Kari"
+    ],
+    "reject": [
+      "Chowder"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sc-020",
+    "text": "Which eight-armed animal is a favourite food?",
+    "answer": "Octopus",
+    "accept": [
+      "Zourit",
+      "Ourite"
+    ],
+    "reject": [
+      "Squid",
+      "Crab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sc-021",
+    "text": "Which flying mammal is a local curry?",
+    "answer": "Bat",
+    "accept": [
+      "Fruit bat",
+      "Fruit bats",
+      "Bats"
+    ],
+    "reject": [
+      "Pigeon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sc-022",
+    "text": "Which grated fish chutney is a speciality?",
+    "answer": "Shark",
+    "accept": [
+      "Shark chutney",
+      "Satini",
+      "Satini reken",
+      "Satini rekin"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sc-023",
+    "text": "Which starchy fruit is turned into chips?",
+    "answer": "Breadfruit",
+    "accept": [
+      "Friyapen",
+      "Fruit à pain"
+    ],
+    "reject": [
+      "Papaya",
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sc-024",
+    "text": "Which banana or sweet potato dessert in coconut milk?",
+    "answer": "Ladob",
+    "accept": [
+      "Ladobe",
+      "Daube"
+    ],
+    "reject": [
+      "Custard"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ladob",
+    "checked": true
+  },
+  {
+    "id": "sc-025",
+    "text": "Which palm sap drink is called \"toddy\" or ...?",
+    "answer": "Kalou",
+    "accept": [
+      "Calou"
+    ],
+    "reject": [
+      "Bacca",
+      "Kvass"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palm_wine",
+    "checked": true
+  },
+  {
+    "id": "sc-026",
+    "text": "Which local rum is named after a beach tree?",
+    "answer": "Takamaka",
+    "accept": [
+      "Takamaka Bay",
+      "Taka maka"
+    ],
+    "reject": [
+      "Tiki"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Takamaka",
+    "checked": true
+  },
+  {
+    "id": "sc-027",
+    "text": "Which canned fish is a top export?",
+    "answer": "Tuna",
+    "accept": [],
+    "reject": [
+      "Salmon",
+      "Sardine"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-028",
+    "text": "What currency is used?",
+    "answer": "Rupee",
+    "accept": [
+      "Seychellois rupee"
+    ],
+    "reject": [
+      "Euro",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_rupee",
+    "checked": true
+  },
+  {
+    "id": "sc-029",
+    "text": "Which palm seed, the world's largest, looks like a bottom?",
+    "answer": "Coco de mer",
+    "accept": [
+      "Coco-de-mer",
+      "Cocodemer"
+    ],
+    "reject": [
+      "Coconut",
+      "Avocado"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lodoicea",
+    "checked": true
+  },
+  {
+    "id": "sc-030",
+    "text": "How many colours does the flag have?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "3",
+      "4"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-031",
+    "text": "Which language does everyone speak?",
+    "answer": "Creole",
+    "accept": [
+      "Seychellois Creole",
+      "Seselwa",
+      "Kreol",
+      "Kreol Seselwa"
+    ],
+    "reject": [
+      "Swahili",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seychellois_Creole",
+    "checked": true
+  },
+  {
+    "id": "sc-032",
+    "text": "Which slow giant is on the coat of arms?",
+    "answer": "Tortoise",
+    "accept": [
+      "Giant tortoise",
+      "Aldabra tortoise"
+    ],
+    "reject": [
+      "Elephant",
+      "Whale"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-033",
+    "text": "Which old giant called Jonathan was brought to St Helena from here?",
+    "answer": "Tortoise",
+    "accept": [
+      "A tortoise",
+      "Jonathan"
+    ],
+    "reject": [
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jonathan_(tortoise)",
+    "checked": true
+  },
+  {
+    "id": "sc-034",
+    "text": "Which black bird with a long tail lives on La Digue: paradise ...?",
+    "answer": "Flycatcher",
+    "accept": [
+      "Flycatchers"
+    ],
+    "reject": [
+      "Parrot"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seychelles_paradise_flycatcher",
+    "checked": true
+  },
+  {
+    "id": "sc-035",
+    "text": "Which record in Africa does its population hold?",
+    "answer": "Smallest",
+    "accept": [
+      "The smallest",
+      "Least"
+    ],
+    "reject": [
+      "Largest"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-036",
+    "text": "Which month has National Day, also Constitution or Independence Day?",
+    "answer": "June",
+    "accept": [],
+    "reject": [
+      "March",
+      "December"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-037",
+    "text": "Which October festival celebrates the language?",
+    "answer": "Festival Kreol",
+    "accept": [
+      "Kreol",
+      "Creole Festival",
+      "Creol Festival",
+      "Kreol Festival"
+    ],
+    "reject": [
+      "Carnival"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-038",
+    "text": "Which slave dance to drums is on UNESCO's list?",
+    "answer": "Moutya",
+    "accept": [
+      "Moutia"
+    ],
+    "reject": [
+      "Sega",
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Montea",
+    "checked": true
+  },
+  {
+    "id": "sc-039",
+    "text": "Which dance is shared with Mauritius?",
+    "answer": "Sega",
+    "accept": [
+      "Séga"
+    ],
+    "reject": [
+      "Samba"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sega_(genre)",
+    "checked": true
+  },
+  {
+    "id": "sc-040",
+    "text": "Which James Bond author wrote \"The Hildebrand Rarity\" here?",
+    "answer": "Ian Fleming",
+    "accept": [
+      "Fleming"
+    ],
+    "reject": [
+      "Le Carré"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(short_story_collection)",
+    "checked": true
+  },
+  {
+    "id": "sc-041",
+    "text": "Which British royal couple honeymooned here in 2011?",
+    "answer": "William & Kate",
+    "accept": [
+      "William and Kate",
+      "Kate and William",
+      "Will and Kate",
+      "William",
+      "Kate",
+      "Kate Middleton",
+      "Prince William"
+    ],
+    "reject": [
+      "Harry and Meghan"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wedding_of_Prince_William_and_Catherine_Middleton",
+    "checked": true
+  },
+  {
+    "id": "sc-042",
+    "text": "Which exiled Asante king lived here until 1924?",
+    "answer": "Prempeh",
+    "accept": [
+      "Prempeh I",
+      "King Prempeh"
+    ],
+    "reject": [
+      "Osei Tutu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prempeh_I",
+    "checked": true
+  },
+  {
+    "id": "sc-043",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket",
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Seychelles",
+    "checked": true
+  },
+  {
+    "id": "sc-044",
+    "text": "Which sand sport's World Cup came here in 2025?",
+    "answer": "Beach soccer",
+    "accept": [
+      "Beach football"
+    ],
+    "reject": [
+      "Beach volleyball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2025_FIFA_Beach_Soccer_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "sc-045",
+    "text": "What are the footballers called?",
+    "answer": "Pirates",
+    "accept": [
+      "The Pirates"
+    ],
+    "reject": [
+      "Tortoises",
+      "Sharks"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seychelles_national_football_team",
+    "checked": true
+  }
+]

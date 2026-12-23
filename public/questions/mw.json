@@ -1,0 +1,686 @@
+[
+  {
+    "id": "mw-001",
+    "text": "Which country ruled Malawi until 1964?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nyasaland",
+    "checked": true
+  },
+  {
+    "id": "mw-002",
+    "text": "What was Malawi called before independence?",
+    "answer": "Nyasaland",
+    "accept": [],
+    "reject": [
+      "Rhodesia",
+      "Bechuanaland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nyasaland",
+    "checked": true
+  },
+  {
+    "id": "mw-003",
+    "text": "Which leader ruled for 30 years with a fly whisk?",
+    "answer": "Hastings Banda",
+    "accept": [
+      "Banda",
+      "Kamuzu Banda",
+      "Kamuzu"
+    ],
+    "reject": [
+      "Muluzi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hastings_Banda",
+    "checked": true
+  },
+  {
+    "id": "mw-004",
+    "text": "In which year did Malawi become independent?",
+    "answer": "1964",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-005",
+    "text": "Which pastor led a 1915 uprising and is on banknotes?",
+    "answer": "John Chilembwe",
+    "accept": [
+      "Chilembwe"
+    ],
+    "reject": [
+      "Banda"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_Chilembwe",
+    "checked": true
+  },
+  {
+    "id": "mw-006",
+    "text": "Which missionary explorer reached the great lake in 1859?",
+    "answer": "Livingstone",
+    "accept": [
+      "David Livingstone"
+    ],
+    "reject": [
+      "Stanley",
+      "Burton"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-007",
+    "text": "What is the capital?",
+    "answer": "Lilongwe",
+    "accept": [],
+    "reject": [
+      "Blantyre",
+      "Zomba"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lilongwe",
+    "checked": true
+  },
+  {
+    "id": "mw-008",
+    "text": "Which business city is named after a Scottish town?",
+    "answer": "Blantyre",
+    "accept": [],
+    "reject": [
+      "Zomba",
+      "Mzuzu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blantyre",
+    "checked": true
+  },
+  {
+    "id": "mw-009",
+    "text": "Which great lake covers a fifth of the country?",
+    "answer": "Lake Malawi",
+    "accept": [
+      "Malawi",
+      "Nyasa",
+      "Lake Nyasa"
+    ],
+    "reject": [
+      "Victoria",
+      "Tanganyika"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-010",
+    "text": "Which old colonial capital is under a flat mountain?",
+    "answer": "Zomba",
+    "accept": [],
+    "reject": [
+      "Mzuzu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zomba%2C_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-011",
+    "text": "Which highest mountain is in the south?",
+    "answer": "Mulanje",
+    "accept": [
+      "Mount Mulanje",
+      "Sapitwa"
+    ],
+    "reject": [
+      "Zomba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mulanje_Massif",
+    "checked": true
+  },
+  {
+    "id": "mw-012",
+    "text": "Which northern grassland plateau is a national park?",
+    "answer": "Nyika",
+    "accept": [
+      "Nyika Plateau",
+      "Nyika National Park"
+    ],
+    "reject": [
+      "Zomba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nyika_National_Park",
+    "checked": true
+  },
+  {
+    "id": "mw-013",
+    "text": "Which southern reserve brought back lions and rhinos?",
+    "answer": "Majete",
+    "accept": [
+      "Majete Wildlife Reserve",
+      "Liwonde"
+    ],
+    "reject": [
+      "Nyika"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Majete_Wildlife_Reserve",
+    "checked": true
+  },
+  {
+    "id": "mw-014",
+    "text": "Which island in the lake has a huge cathedral?",
+    "answer": "Likoma",
+    "accept": [
+      "Likoma Island"
+    ],
+    "reject": [
+      "Chizumulu"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Likoma_Island",
+    "checked": true
+  },
+  {
+    "id": "mw-015",
+    "text": "Which river flows out of the great lake?",
+    "answer": "Shire",
+    "accept": [
+      "Shire River"
+    ],
+    "reject": [
+      "Zambezi",
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shire_River",
+    "checked": true
+  },
+  {
+    "id": "mw-016",
+    "text": "Which backpackers' beach bay is on the lake?",
+    "answer": "Cape Maclear",
+    "accept": [
+      "Nkhata Bay",
+      "Maclear",
+      "Monkey Bay"
+    ],
+    "reject": [
+      "Copacabana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cape_Maclear",
+    "checked": true
+  },
+  {
+    "id": "mw-017",
+    "text": "Which country lies to the west?",
+    "answer": "Zambia",
+    "accept": [],
+    "reject": [
+      "Kenya",
+      "Zimbabwe"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-018",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Nsima",
+    "accept": [
+      "Nshima"
+    ],
+    "reject": [
+      "Ugali",
+      "Sadza"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mw-019",
+    "text": "Which prized lake fish is a kind of tilapia?",
+    "answer": "Chambo",
+    "accept": [],
+    "reject": [
+      "Kapenta",
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chambo",
+    "checked": true
+  },
+  {
+    "id": "mw-020",
+    "text": "Which tiny dried lake fish is sold in heaps?",
+    "answer": "Usipa",
+    "accept": [
+      "Matemba",
+      "Kapenta"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mw-021",
+    "text": "What is the side dish eaten with nsima called?",
+    "answer": "Ndiwo",
+    "accept": [
+      "Relish"
+    ],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mw-022",
+    "text": "Which hot drink's bushes grow around Thyolo?",
+    "answer": "Tea",
+    "accept": [],
+    "reject": [
+      "Coffee",
+      "Cocoa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-023",
+    "text": "Which green-bottled Danish beer was long the national favourite?",
+    "answer": "Carlsberg",
+    "accept": [
+      "Carlsberg Green"
+    ],
+    "reject": [
+      "Heineken",
+      "Tuborg"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carlsberg_Group",
+    "checked": true
+  },
+  {
+    "id": "mw-024",
+    "text": "Which roasted rodents on sticks are sold by the road?",
+    "answer": "Mice",
+    "accept": [
+      "Mbewa",
+      "Mouse",
+      "Field mice"
+    ],
+    "reject": [
+      "Rats",
+      "Squirrels"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mw-025",
+    "text": "Which fried dough balls are for breakfast?",
+    "answer": "Mandasi",
+    "accept": [
+      "Mandazi"
+    ],
+    "reject": [
+      "Donuts",
+      "Samosa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandazi",
+    "checked": true
+  },
+  {
+    "id": "mw-026",
+    "text": "What currency is used?",
+    "answer": "Kwacha",
+    "accept": [
+      "Malawian kwacha"
+    ],
+    "reject": [
+      "Rand",
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malawian_kwacha",
+    "checked": true
+  },
+  {
+    "id": "mw-027",
+    "text": "What red shape rises on the flag's black stripe?",
+    "answer": "Sun",
+    "accept": [
+      "Rising sun",
+      "The sun",
+      "Half sun"
+    ],
+    "reject": [
+      "Moon",
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-028",
+    "text": "What is Malawi's nickname: the Warm ... of Africa?",
+    "answer": "Heart",
+    "accept": [],
+    "reject": [
+      "Sun",
+      "Soul"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-029",
+    "text": "Which smoking leaf is the top export?",
+    "answer": "Tobacco",
+    "accept": [],
+    "reject": [
+      "Tea",
+      "Cotton"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-030",
+    "text": "Which language is spoken most?",
+    "answer": "Chichewa",
+    "accept": [
+      "Chewa",
+      "Nyanja",
+      "Chinyanja"
+    ],
+    "reject": [
+      "Swahili",
+      "Bemba"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chewa_language",
+    "checked": true
+  },
+  {
+    "id": "mw-031",
+    "text": "Which colourful fish does the lake have more of than any other?",
+    "answer": "Cichlids",
+    "accept": [
+      "Cichlid",
+      "Mbuna"
+    ],
+    "reject": [
+      "Salmon",
+      "Carp"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-032",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Malawi",
+    "checked": true
+  },
+  {
+    "id": "mw-033",
+    "text": "What do women wear and carry babies in?",
+    "answer": "Chitenje",
+    "accept": [
+      "Chitenge",
+      "Kitenge"
+    ],
+    "reject": [
+      "Sari"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kitenge",
+    "checked": true
+  },
+  {
+    "id": "mw-034",
+    "text": "Which masked dance of secret society men is on UNESCO's list?",
+    "answer": "Gule Wamkulu",
+    "accept": [
+      "Gulewamkulu",
+      "Gule",
+      "Nyau"
+    ],
+    "reject": [
+      "Kuomboka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gulewamkulu",
+    "checked": true
+  },
+  {
+    "id": "mw-035",
+    "text": "Which boy built a windmill from scrap?",
+    "answer": "Kamkwamba",
+    "accept": [
+      "William Kamkwamba",
+      "William"
+    ],
+    "reject": [
+      "Chiwetel Ejiofor"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/William_Kamkwamba",
+    "checked": true
+  },
+  {
+    "id": "mw-036",
+    "text": "Complete the title of Kamkwamba's story: \"The Boy Who Harnessed the ...\"",
+    "answer": "Wind",
+    "accept": [],
+    "reject": [
+      "Sun",
+      "Rain"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Boy_Who_Harnessed_the_Wind",
+    "checked": true
+  },
+  {
+    "id": "mw-037",
+    "text": "Which pop queen adopted four children here?",
+    "answer": "Madonna",
+    "accept": [],
+    "reject": [
+      "Beyoncé",
+      "Rihanna"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madonna",
+    "checked": true
+  },
+  {
+    "id": "mw-038",
+    "text": "Which lakeside music festival was \"Lake of ...\"?",
+    "answer": "Stars",
+    "accept": [],
+    "reject": [
+      "Fire"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_of_Stars_Festival",
+    "checked": true
+  },
+  {
+    "id": "mw-039",
+    "text": "Which board game with seeds and holes is played?",
+    "answer": "Bawo",
+    "accept": [
+      "Bao",
+      "Bawo game",
+      "Mancala"
+    ],
+    "reject": [
+      "Chess",
+      "Ludo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bao_(game)",
+    "checked": true
+  },
+  {
+    "id": "mw-040",
+    "text": "Which female sport is Malawi among the world's best at?",
+    "answer": "Netball",
+    "accept": [],
+    "reject": [
+      "Hockey",
+      "Tennis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malawi_national_netball_team",
+    "checked": true
+  },
+  {
+    "id": "mw-041",
+    "text": "What is the netball team called?",
+    "answer": "Queens",
+    "accept": [
+      "The Queens",
+      "Malawi Queens"
+    ],
+    "reject": [
+      "Diamonds"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malawi_national_netball_team",
+    "checked": true
+  },
+  {
+    "id": "mw-042",
+    "text": "Which goal shooter Mwai starred in Melbourne?",
+    "answer": "Kumwenda",
+    "accept": [
+      "Mwai Kumwenda",
+      "Mwayi Kumwenda"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mwai_Kumwenda",
+    "checked": true
+  },
+  {
+    "id": "mw-043",
+    "text": "What are the footballers called?",
+    "answer": "Flames",
+    "accept": [
+      "The Flames"
+    ],
+    "reject": [
+      "Lions",
+      "Warriors"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malawi_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mw-044",
+    "text": "Which striker of the women's team Temwa plays in America?",
+    "answer": "Chawinga",
+    "accept": [
+      "Temwa Chawinga",
+      "Tabitha Chawinga"
+    ],
+    "reject": [
+      "Banda"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Temwa_Cha%C5%B5inga",
+    "checked": true
+  }
+]

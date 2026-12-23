@@ -1,0 +1,50 @@
+Which two lands joined in 1964: Tanganyika and ...?|Zanzibar||Uganda;Mombasa|hi e|Tanzania|Zanzibar
+Who was the first president?|Julius Nyerere|Nyerere;Mwalimu|Mwinyi;Karume|hi e|Julius Nyerere|(first|president)
+Which country ruled the mainland until 1961?|Britain|UK;United Kingdom;Great Britain;England|France;Belgium|hi m|Tanganyika (territory)|Brit
+Which country ruled the mainland before 1918?|Germany||France;Portugal|hi m|German East Africa|German
+Which 1905 rebellion used "magic" water?|Maji Maji|Maji Maji Rebellion;Maji-Maji|Mau Mau|hi h|Maji Maji Rebellion|1905
+Which war lasted under an hour in 1896: Anglo-... War?|Zanzibar||Boer;Zulu|hi m|Anglo-Zanzibar War|1896
+Which gorge gave very old human fossils?|Olduvai|Olduvai Gorge;Oldupai|Danakil|pl m|Olduvai Gorge|(fossil|homini)
+What is the official capital?|Dodoma||Dar es Salaam;Arusha|pl e|Dodoma|capital
+What is the biggest city?|Dar es Salaam|Dar|Dodoma;Mwanza|pl e|Dar es Salaam|largest
+Which mountain is the highest in Africa?|Kilimanjaro|Mount Kilimanjaro;Kili|Kenya;Meru|pl e|Mount Kilimanjaro|highest
+Which plains host the great wildebeest migration?|Serengeti|The Serengeti|Masai Mara|pl e|Serengeti|(migration|wildebeest)
+Which giant crater is full of wildlife?|Ngorongoro|Ngorongoro Crater|Olduvai|pl m|Ngorongoro Conservation Area|[Cc]rater
+Which old town on Zanzibar is a UNESCO site?|Stone Town||Kilwa|pl m|Stone Town|(UNESCO|World Heritage)
+Which island is north of Zanzibar's main one?|Pemba|Pemba Island|Mafia|pl m|Pemba Island|Zanzibar
+Which lakeshore park was Jane Goodall's base?|Gombe|Gombe Stream;Gombe Stream National Park|Mahale|pl m|Gombe Stream National Park|Goodall
+Which ruined island city was a gold-trade sultanate?|Kilwa|Kilwa Kisiwani|Bagamoyo|pl h|Kilwa Kisiwani|(sultan|Sultan|gold)
+Which red salty lake is full of flamingos?|Natron|Lake Natron|Eyasi|pl h|Lake Natron|flamingo
+Which safari city is near Mount Meru?|Arusha||Mbeya;Tanga|pl m|Arusha|(Meru|safari)
+Which active volcano erupts black lava?|Lengai|Ol Doinyo Lengai;Oldoinyo Lengai|Meru|pl h|Ol Doinyo Lengai|(lava|volcan)
+Which southern reserve is now partly Nyerere park?|Selous|Selous Game Reserve|Ruaha|pl h|Selous Game Reserve|Nyerere
+Which stiff maize porridge is the staple?|Ugali||Matoke;Couscous|fo e|Ugali|Tanzania
+Which grilled meat goes with cold beer?|Nyama choma|Nyama;Choma|Biltong|fo e|Nyama choma|(meat|Tanzania)
+Which omelette with chips is street food?|Chips mayai|Chipsi mayai;Zege;Chipsi mayayi|Rolex|fo m|Chipsi mayai|([Cc]hips|omelet)
+Which spice made Zanzibar rich?|Cloves|Clove|Pepper;Saffron|fo e|Zanzibar|clove
+Which spiced rice came with Indian Ocean trade?|Pilau|Pilaf;Biryani|Paella|fo m|Tanzanian cuisine|([Pp]ilau)
+Which fried dough is eaten with chai?|Mandazi|Maandazi;Andazi|Donut;Chapati|fo m|Mandazi|(Tanzania|Swahili|East Africa)
+Which purple-skinned nut is roasted at Mtwara?|Cashew|Cashews;Korosho;Cashew nut|Peanut;Almond|fo h|Cashew production in Tanzania|[Cc]ashew
+Which banana and meat soup is from Kilimanjaro?|Mtori||Urojo|fo h|Tanzanian cuisine|(banana|[Mm]tori)
+What currency is used?|Shilling|Tanzanian shilling|Franc;Rand|ev e|Tanzanian shilling|currency
+Which language does everyone share?|Swahili|Kiswahili|English;Maasai|ev e|Swahili language|Tanzania
+Which rare blue gem is only found here?|Tanzanite||Sapphire;Topaz|ev e|Tanzanite|Tanzania
+What are the motorbike taxis called?|Bodaboda|Boda boda;Boda-boda;Boda;Pikipiki|Matatu|ev m|Boda boda|(Tanzania|East Africa)
+What are the minibuses called?|Daladala|Dala dala;Dala-dala|Matatu|ev m|Dala dala|(minibus|Tanzania)
+Which tall animal is the national one?|Giraffe|Twiga|Lion;Elephant|ev m|Giraffe|(Tanzania)
+What are the flag's colours: green, yellow, black and ...?|Blue|Light blue|Red;White|ev e|Flag of Tanzania|blue
+Which August farmers' holiday is called "eight eight"?|Nane Nane|Nanenane;Farmers Day;Nane nane|Saba Saba|ev h|Nane Nane Day|([Nn]ane|[Ff]armer)
+Which red-cloaked cattle people live in the north?|Maasai|Masai;Maasai people|Zulu;Chagga|cu e|Maasai people|Tanzania
+Which rock star was born in Zanzibar as Farrokh?|Freddie Mercury|Mercury;Freddie|David Bowie|cu e|Freddie Mercury|Zanzibar
+Which bright enamel painting style is sold to visitors?|Tingatinga|Tinga tinga;Tinga Tinga|Makonde;Batik|cu m|Tingatinga (painting)|(paint)
+Which people carve tall "tree of life" blackwood figures?|Makonde|The Makonde|Maasai;Hehe|cu h|Makonde people|carv
+Which music style mixes Swahili and hip hop?|Bongo Flava|Bongo flava;Bongo|Taarab|cu m|Bongo Flava|(hip hop|hip-hop)
+Which star sang "Jeje" and "Waah!"?|Diamond|Diamond Platnumz;Platnumz|Harmonize;Ali Kiba|cu m|Diamond Platnumz|(sing|Tanzania)
+Which orchestral sung style comes from Zanzibar?|Taarab|Tarab|Rumba|cu h|Taarab|Zanzibar
+Which writer born in Zanzibar won the 2021 Nobel?|Gurnah|Abdulrazak Gurnah|Achebe|cu m|Abdulrazak Gurnah|2021
+Which "no worries" phrase was sung by Timon and Pumbaa?|Hakuna matata||Pole pole;Karibu|cu e|Hakuna matata|Swahili
+Which marathon runner said his country sent him "to finish"?|Akhwari|John Stephen Akhwari|Filbert Bayi|sp h|John Stephen Akhwari|finish
+Who broke the 1500 m world record in 1974?|Filbert Bayi|Bayi|Akhwari|sp m|Filbert Bayi|1974
+Which striker Mbwana played for Aston Villa?|Samatta|Mbwana Samatta|Msuva|sp m|Mbwana Samatta|Aston Villa
+What are the footballers called: Taifa ...?|Stars||Lions;Eagles|sp e|Tanzania national football team|Taifa Stars
+Who are Simba's great football rivals?|Yanga|Young Africans;Young Africans SC|Azam|sp e|Simba S.C.|(Young Africans|Yanga)

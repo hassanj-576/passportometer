@@ -1,0 +1,733 @@
+[
+  {
+    "id": "ao-001",
+    "text": "Which country ruled Angola until 1975?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-002",
+    "text": "In which year did Angola become independent?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-003",
+    "text": "Who was the first president?",
+    "answer": "Agostinho Neto",
+    "accept": [
+      "Neto"
+    ],
+    "reject": [
+      "Dos Santos",
+      "Savimbi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agostinho_Neto",
+    "checked": true
+  },
+  {
+    "id": "ao-004",
+    "text": "Which warrior queen fought the Portuguese?",
+    "answer": "Nzinga",
+    "accept": [
+      "Njinga",
+      "Queen Nzinga",
+      "Ginga",
+      "Njinga Mbande"
+    ],
+    "reject": [
+      "Cleopatra"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba",
+    "checked": true
+  },
+  {
+    "id": "ao-005",
+    "text": "Which great kingdom had its capital at Mbanza?",
+    "answer": "Kongo",
+    "accept": [
+      "Kingdom of Kongo",
+      "Congo"
+    ],
+    "reject": [
+      "Lunda",
+      "Zulu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo",
+    "checked": true
+  },
+  {
+    "id": "ao-006",
+    "text": "In which year did the civil war end?",
+    "answer": "2002",
+    "accept": [],
+    "reject": [
+      "1992",
+      "1975"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Angolan_Civil_War",
+    "checked": true
+  },
+  {
+    "id": "ao-007",
+    "text": "What is the capital?",
+    "answer": "Luanda",
+    "accept": [],
+    "reject": [
+      "Lobito",
+      "Huambo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luanda",
+    "checked": true
+  },
+  {
+    "id": "ao-008",
+    "text": "Which waterfall is among Africa's largest?",
+    "answer": "Kalandula",
+    "accept": [
+      "Calandula",
+      "Kalandula Falls"
+    ],
+    "reject": [
+      "Ruacana"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalandula_Falls",
+    "checked": true
+  },
+  {
+    "id": "ao-009",
+    "text": "Which small oil-rich part is cut off to the north?",
+    "answer": "Cabinda",
+    "accept": [],
+    "reject": [
+      "Zaire",
+      "Uíge"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cabinda_Province",
+    "checked": true
+  },
+  {
+    "id": "ao-010",
+    "text": "Which ocean is on the coast?",
+    "answer": "Atlantic",
+    "accept": [
+      "Atlantic Ocean",
+      "The Atlantic"
+    ],
+    "reject": [
+      "Indian",
+      "Pacific"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-011",
+    "text": "Which desert starts in the south-west?",
+    "answer": "Namib",
+    "accept": [
+      "Namib Desert",
+      "Moçâmedes"
+    ],
+    "reject": [
+      "Kalahari",
+      "Sahara"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namib",
+    "checked": true
+  },
+  {
+    "id": "ao-012",
+    "text": "Which snaking mountain road is near Lubango?",
+    "answer": "Serra da Leba",
+    "accept": [
+      "Leba"
+    ],
+    "reject": [
+      "Tundavala"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Serra_da_Leba",
+    "checked": true
+  },
+  {
+    "id": "ao-013",
+    "text": "Which huge gap in a cliff is near Lubango?",
+    "answer": "Tundavala",
+    "accept": [
+      "Tundavala Gap",
+      "Fenda da Tundavala"
+    ],
+    "reject": [
+      "Leba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tundavala_Gap",
+    "checked": true
+  },
+  {
+    "id": "ao-014",
+    "text": "Which highest mountain is in Huambo?",
+    "answer": "Moco",
+    "accept": [
+      "Mount Moco",
+      "Morro do Moco"
+    ],
+    "reject": [
+      "Namuli"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Moco",
+    "checked": true
+  },
+  {
+    "id": "ao-015",
+    "text": "Which river gave its name to the money?",
+    "answer": "Kwanza",
+    "accept": [
+      "Cuanza",
+      "Kwanza River"
+    ],
+    "reject": [
+      "Congo",
+      "Zambezi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuanza_River",
+    "checked": true
+  },
+  {
+    "id": "ao-016",
+    "text": "Which strip of beach bars is in the capital: the ...?",
+    "answer": "Ilha",
+    "accept": [
+      "Ilha de Luanda",
+      "Ilha do Cabo",
+      "Island"
+    ],
+    "reject": [
+      "Marginal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luanda",
+    "checked": true
+  },
+  {
+    "id": "ao-017",
+    "text": "Which country lies to the south?",
+    "answer": "Namibia",
+    "accept": [],
+    "reject": [
+      "Botswana",
+      "Gabon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-018",
+    "text": "Which stiff cassava dough is the staple?",
+    "answer": "Funge",
+    "accept": [
+      "Funje",
+      "Fuba",
+      "Pirão"
+    ],
+    "reject": [
+      "Ugali",
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ao-019",
+    "text": "Which palm oil chicken stew is the national dish?",
+    "answer": "Moamba",
+    "accept": [
+      "Muamba",
+      "Moamba de galinha",
+      "Muamba de galinha"
+    ],
+    "reject": [
+      "Feijoada"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moambe_chicken",
+    "checked": true
+  },
+  {
+    "id": "ao-020",
+    "text": "Which dried fish and leaves dish is layered?",
+    "answer": "Calulu",
+    "accept": [],
+    "reject": [
+      "Caldeirada"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Calulu",
+    "checked": true
+  },
+  {
+    "id": "ao-021",
+    "text": "Which fizzy pineapple-peel or corn drink is home-made?",
+    "answer": "Kissangua",
+    "accept": [
+      "Quissangua",
+      "Kisangua"
+    ],
+    "reject": [
+      "Fanta"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ao-022",
+    "text": "Which local lager shares its name with the place?",
+    "answer": "Cuca",
+    "accept": [
+      "Nocal",
+      "Eka"
+    ],
+    "reject": [
+      "Sagres"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuca_(beer)",
+    "checked": true
+  },
+  {
+    "id": "ao-023",
+    "text": "Which peanut and sugar street sweet is sold?",
+    "answer": "Paracuca",
+    "accept": [
+      "Ginguba"
+    ],
+    "reject": [
+      "Brittle",
+      "Fudge"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ao-024",
+    "text": "Which bean once made Angola a top-four exporter?",
+    "answer": "Coffee",
+    "accept": [],
+    "reject": [
+      "Cocoa",
+      "Soy"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-025",
+    "text": "What currency is used?",
+    "answer": "Kwanza",
+    "accept": [
+      "Angolan kwanza"
+    ],
+    "reject": [
+      "Escudo",
+      "Metical"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angolan_kwanza",
+    "checked": true
+  },
+  {
+    "id": "ao-026",
+    "text": "Which half-wheel is on the flag?",
+    "answer": "Cog",
+    "accept": [
+      "Cogwheel",
+      "Gear",
+      "Cog wheel"
+    ],
+    "reject": [
+      "Ship's wheel",
+      "Tyre"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-027",
+    "text": "Which blade is on the flag?",
+    "answer": "Machete",
+    "accept": [
+      "Catana"
+    ],
+    "reject": [
+      "Sword",
+      "Sickle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-028",
+    "text": "What are the flag's two stripes: red and ...?",
+    "answer": "Black",
+    "accept": [],
+    "reject": [
+      "Green",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-029",
+    "text": "What is the official language?",
+    "answer": "Portuguese",
+    "accept": [
+      "Português"
+    ],
+    "reject": [
+      "French",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-030",
+    "text": "Which black liquid is the top export?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Coffee",
+      "Ink"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-031",
+    "text": "Which sparkling stones are mined at Catoca?",
+    "answer": "Diamonds",
+    "accept": [
+      "Diamond"
+    ],
+    "reject": [
+      "Rubies",
+      "Emeralds"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Catoca_diamond_mine",
+    "checked": true
+  },
+  {
+    "id": "ao-032",
+    "text": "Which giant long-horned antelope is the symbol?",
+    "answer": "Palanca Negra",
+    "accept": [
+      "Giant sable",
+      "Sable",
+      "Sable antelope",
+      "Giant sable antelope",
+      "Palanca"
+    ],
+    "reject": [
+      "Kudu",
+      "Impala"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giant_sable_antelope",
+    "checked": true
+  },
+  {
+    "id": "ao-033",
+    "text": "Which strange desert plant with two leaves lives for centuries?",
+    "answer": "Welwitschia",
+    "accept": [
+      "Welwitschia mirabilis",
+      "Tumbo"
+    ],
+    "reject": [
+      "Cactus",
+      "Baobab"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Welwitschia",
+    "checked": true
+  },
+  {
+    "id": "ao-034",
+    "text": "Which month has Independence Day?",
+    "answer": "November",
+    "accept": [],
+    "reject": [
+      "June",
+      "April"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-035",
+    "text": "Which slow couples' dance conquered the world?",
+    "answer": "Kizomba",
+    "accept": [],
+    "reject": [
+      "Salsa",
+      "Tango"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kizomba",
+    "checked": true
+  },
+  {
+    "id": "ao-036",
+    "text": "Which older dance music may be samba's cousin?",
+    "answer": "Semba",
+    "accept": [],
+    "reject": [
+      "Marrabenta"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Semba",
+    "checked": true
+  },
+  {
+    "id": "ao-037",
+    "text": "Which fast electronic dance style came in the 1990s?",
+    "answer": "Kuduro",
+    "accept": [],
+    "reject": [
+      "Techno",
+      "Kizomba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuduro",
+    "checked": true
+  },
+  {
+    "id": "ao-038",
+    "text": "Which bent sitting figure of the Chokwe is a symbol?",
+    "answer": "Pensador",
+    "accept": [
+      "The Thinker",
+      "O Pensador",
+      "Thinker"
+    ],
+    "reject": [
+      "David"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Angola",
+    "checked": true
+  },
+  {
+    "id": "ao-039",
+    "text": "Which Lunda sand drawings are on UNESCO's list?",
+    "answer": "Sona",
+    "accept": [
+      "Lusona"
+    ],
+    "reject": [
+      "Mandala"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lusona",
+    "checked": true
+  },
+  {
+    "id": "ao-040",
+    "text": "Which singer of \"Muxima\" went into exile in 1972?",
+    "answer": "Bonga",
+    "accept": [
+      "Waldemar Bastos",
+      "Barceló de Carvalho"
+    ],
+    "reject": [
+      "Anselmo Ralph"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bonga_(musician)",
+    "checked": true
+  },
+  {
+    "id": "ao-041",
+    "text": "Which Angolan won Miss Universe 2011?",
+    "answer": "Leila Lopes",
+    "accept": [
+      "Lopes",
+      "Leila"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leila_Lopes",
+    "checked": true
+  },
+  {
+    "id": "ao-042",
+    "text": "Which sport won the men 11+ African titles?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Football",
+      "Tennis"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Angola_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "ao-043",
+    "text": "Which sport do the women dominate in Africa?",
+    "answer": "Handball",
+    "accept": [],
+    "reject": [
+      "Netball",
+      "Volleyball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angola_women's_national_handball_team",
+    "checked": true
+  },
+  {
+    "id": "ao-044",
+    "text": "What are the footballers called: Palancas ...?",
+    "answer": "Negras",
+    "accept": [],
+    "reject": [
+      "Brancas",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angola_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ao-045",
+    "text": "In which year did Angola play at the football World Cup?",
+    "answer": "2006",
+    "accept": [],
+    "reject": [
+      "2010",
+      "1998"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angola_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ao-046",
+    "text": "Which NBA forward Bruno came from Luanda?",
+    "answer": "Bruno Fernando",
+    "accept": [
+      "Fernando"
+    ],
+    "reject": [
+      "Lopes"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bruno_Fernando",
+    "checked": true
+  },
+  {
+    "id": "ao-047",
+    "text": "Which fighting dance is linked with capoeira?",
+    "answer": "Engolo",
+    "accept": [
+      "N'golo",
+      "Ngolo"
+    ],
+    "reject": [
+      "Judo",
+      "Karate"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Engolo",
+    "checked": true
+  }
+]

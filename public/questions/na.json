@@ -1,0 +1,775 @@
+[
+  {
+    "id": "na-001",
+    "text": "Which country ruled here before 1915?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/German_South_West_Africa",
+    "checked": true
+  },
+  {
+    "id": "na-002",
+    "text": "Which neighbour ruled Namibia until 1990?",
+    "answer": "South Africa",
+    "accept": [],
+    "reject": [
+      "Angola",
+      "Botswana"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_West_Africa",
+    "checked": true
+  },
+  {
+    "id": "na-003",
+    "text": "In which year did Namibia become independent?",
+    "answer": "1990",
+    "accept": [],
+    "reject": [
+      "1975",
+      "1994"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-004",
+    "text": "Who was the first president?",
+    "answer": "Sam Nujoma",
+    "accept": [
+      "Nujoma"
+    ],
+    "reject": [
+      "Pohamba",
+      "Geingob"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sam_Nujoma",
+    "checked": true
+  },
+  {
+    "id": "na-005",
+    "text": "Which woman became president in 2025?",
+    "answer": "Nandi-Ndaitwah",
+    "accept": [
+      "Netumbo Nandi-Ndaitwah",
+      "Netumbo",
+      "NNN"
+    ],
+    "reject": [
+      "Geingos"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Netumbo_Nandi-Ndaitwah",
+    "checked": true
+  },
+  {
+    "id": "na-006",
+    "text": "Which hero Hendrik was on the old banknotes?",
+    "answer": "Witbooi",
+    "accept": [
+      "Hendrik Witbooi"
+    ],
+    "reject": [
+      "Maharero"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hendrik_Witbooi_(Nama_chief)",
+    "checked": true
+  },
+  {
+    "id": "na-007",
+    "text": "What is the capital?",
+    "answer": "Windhoek",
+    "accept": [],
+    "reject": [
+      "Swakopmund",
+      "Walvis Bay"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Windhoek",
+    "checked": true
+  },
+  {
+    "id": "na-008",
+    "text": "Which desert gave the country its name?",
+    "answer": "Namib",
+    "accept": [
+      "Namib Desert",
+      "The Namib"
+    ],
+    "reject": [
+      "Kalahari",
+      "Sahara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namib",
+    "checked": true
+  },
+  {
+    "id": "na-009",
+    "text": "Which clay pan has dead trees and red dunes?",
+    "answer": "Sossusvlei",
+    "accept": [
+      "Deadvlei",
+      "Dead Vlei"
+    ],
+    "reject": [
+      "Etosha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Deadvlei",
+    "checked": true
+  },
+  {
+    "id": "na-010",
+    "text": "Which coast is full of whale bones and shipwrecks?",
+    "answer": "Skeleton Coast",
+    "accept": [
+      "Skeleton"
+    ],
+    "reject": [
+      "Gold Coast"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Skeleton_Coast",
+    "checked": true
+  },
+  {
+    "id": "na-011",
+    "text": "Which huge white salt pan is a wildlife park?",
+    "answer": "Etosha",
+    "accept": [
+      "Etosha National Park",
+      "Etosha pan"
+    ],
+    "reject": [
+      "Makgadikgadi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Etosha_National_Park",
+    "checked": true
+  },
+  {
+    "id": "na-012",
+    "text": "Which giant canyon is in the south?",
+    "answer": "Fish River",
+    "accept": [
+      "Fish River Canyon"
+    ],
+    "reject": [
+      "Grand Canyon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fish_River_Canyon",
+    "checked": true
+  },
+  {
+    "id": "na-013",
+    "text": "Which ghost town is filled with sand?",
+    "answer": "Kolmanskop",
+    "accept": [
+      "Kolmannskuppe"
+    ],
+    "reject": [
+      "Lüderitz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kolmanskop",
+    "checked": true
+  },
+  {
+    "id": "na-014",
+    "text": "Which seaside town looks German?",
+    "answer": "Swakopmund",
+    "accept": [
+      "Lüderitz",
+      "Luderitz"
+    ],
+    "reject": [
+      "Rundu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Swakopmund",
+    "checked": true
+  },
+  {
+    "id": "na-015",
+    "text": "Which main port has pelicans and flamingos?",
+    "answer": "Walvis Bay",
+    "accept": [
+      "Walvis",
+      "Walvisbaai"
+    ],
+    "reject": [
+      "Swakopmund"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Walvis_Bay",
+    "checked": true
+  },
+  {
+    "id": "na-016",
+    "text": "Which narrow strip points east to the Zambezi?",
+    "answer": "Caprivi",
+    "accept": [
+      "Caprivi Strip",
+      "Zambezi Region"
+    ],
+    "reject": [
+      "Cabinda"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Caprivi_Strip",
+    "checked": true
+  },
+  {
+    "id": "na-017",
+    "text": "Which rock valley has thousands of old engravings?",
+    "answer": "Twyfelfontein",
+    "accept": [],
+    "reject": [
+      "Spitzkoppe"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Twyfelfontein",
+    "checked": true
+  },
+  {
+    "id": "na-018",
+    "text": "Which highest mountain has the \"White Lady\" painting?",
+    "answer": "Brandberg",
+    "accept": [
+      "Brandberg Mountain"
+    ],
+    "reject": [
+      "Spitzkoppe"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Brandberg_Mountain",
+    "checked": true
+  },
+  {
+    "id": "na-019",
+    "text": "Which iron meteorite is the heaviest known?",
+    "answer": "Hoba",
+    "accept": [
+      "Hoba meteorite",
+      "Hoba West"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hoba_meteorite",
+    "checked": true
+  },
+  {
+    "id": "na-020",
+    "text": "Which dried spiced meat is a road trip snack?",
+    "answer": "Biltong",
+    "accept": [],
+    "reject": [
+      "Jerky",
+      "Salami"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biltong",
+    "checked": true
+  },
+  {
+    "id": "na-021",
+    "text": "Which sort of porridge is oshifima made from?",
+    "answer": "Pearl millet",
+    "accept": [
+      "Millet",
+      "Mahangu"
+    ],
+    "reject": [
+      "Rice",
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namibian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "na-022",
+    "text": "Which caterpillar is fried or dried as a snack?",
+    "answer": "Mopane",
+    "accept": [
+      "Mopane worm",
+      "Mopane worms",
+      "Omagungu"
+    ],
+    "reject": [
+      "Silkworm"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gonimbrasia_belina",
+    "checked": true
+  },
+  {
+    "id": "na-023",
+    "text": "Which three-legged iron pot names a stew?",
+    "answer": "Potjie",
+    "accept": [
+      "Potjiekos"
+    ],
+    "reject": [
+      "Wok",
+      "Tagine"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Potjiekos",
+    "checked": true
+  },
+  {
+    "id": "na-024",
+    "text": "Which Namibian lager follows the German purity rules?",
+    "answer": "Windhoek",
+    "accept": [
+      "Windhoek Lager",
+      "Tafel",
+      "Tafel Lager"
+    ],
+    "reject": [
+      "Castle"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namibia_Breweries_Limited",
+    "checked": true
+  },
+  {
+    "id": "na-025",
+    "text": "Which Atlantic shellfish are farmed at Walvis Bay?",
+    "answer": "Oysters",
+    "accept": [
+      "Oyster"
+    ],
+    "reject": [
+      "Mussels",
+      "Clams"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Walvis_Bay",
+    "checked": true
+  },
+  {
+    "id": "na-026",
+    "text": "What spiral sausage goes on the braai?",
+    "answer": "Boerewors",
+    "accept": [],
+    "reject": [
+      "Bratwurst",
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boerewors",
+    "checked": true
+  },
+  {
+    "id": "na-027",
+    "text": "Which straight-horned antelope is served as steak?",
+    "answer": "Oryx",
+    "accept": [
+      "Gemsbok"
+    ],
+    "reject": [
+      "Kudu",
+      "Springbok"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gemsbok",
+    "checked": true
+  },
+  {
+    "id": "na-028",
+    "text": "What currency is used, besides the rand?",
+    "answer": "Namibian dollar",
+    "accept": [
+      "Dollar"
+    ],
+    "reject": [
+      "Pula",
+      "Mark"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namibian_dollar",
+    "checked": true
+  },
+  {
+    "id": "na-029",
+    "text": "Which straight-horned antelope is on the coat of arms?",
+    "answer": "Oryx",
+    "accept": [
+      "Gemsbok"
+    ],
+    "reject": [
+      "Kudu",
+      "Impala"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-030",
+    "text": "What gold shape is on the flag's blue corner?",
+    "answer": "Sun",
+    "accept": [
+      "The sun"
+    ],
+    "reject": [
+      "Star",
+      "Diamond"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-031",
+    "text": "Which big cat does Namibia have the most of?",
+    "answer": "Cheetah",
+    "accept": [
+      "Cheetahs"
+    ],
+    "reject": [
+      "Lion",
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cheetah",
+    "checked": true
+  },
+  {
+    "id": "na-032",
+    "text": "Which desert plant with two leaves is on the coat of arms?",
+    "answer": "Welwitschia",
+    "accept": [
+      "Welwitschia mirabilis"
+    ],
+    "reject": [
+      "Aloe",
+      "Baobab"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Welwitschia",
+    "checked": true
+  },
+  {
+    "id": "na-033",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "German",
+      "Afrikaans"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-034",
+    "text": "Which mysterious bare rings are in the desert grass?",
+    "answer": "Fairy circles",
+    "accept": [
+      "Fairy circle",
+      "Fairy rings"
+    ],
+    "reject": [
+      "Crop circles"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)",
+    "checked": true
+  },
+  {
+    "id": "na-035",
+    "text": "Which gems are vacuumed from the sea bed?",
+    "answer": "Diamonds",
+    "accept": [
+      "Diamond"
+    ],
+    "reject": [
+      "Pearls",
+      "Rubies"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mining_in_Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-036",
+    "text": "Which month has Independence Day?",
+    "answer": "March",
+    "accept": [],
+    "reject": [
+      "July",
+      "September"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Namibia",
+    "checked": true
+  },
+  {
+    "id": "na-037",
+    "text": "Which women cover skin and hair in red ochre?",
+    "answer": "Himba",
+    "accept": [
+      "OvaHimba",
+      "The Himba"
+    ],
+    "reject": [
+      "Zulu",
+      "Maasai"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Himba_people",
+    "checked": true
+  },
+  {
+    "id": "na-038",
+    "text": "Which women wear huge horn-shaped hats?",
+    "answer": "Herero",
+    "accept": [
+      "OvaHerero",
+      "The Herero"
+    ],
+    "reject": [
+      "Himba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Herero_people",
+    "checked": true
+  },
+  {
+    "id": "na-039",
+    "text": "What is the Himba's red ochre butter called?",
+    "answer": "Otjize",
+    "accept": [],
+    "reject": [
+      "Henna"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Otjize",
+    "checked": true
+  },
+  {
+    "id": "na-040",
+    "text": "Which 2015 \"Mad Max\" film was shot here?",
+    "answer": "Fury Road",
+    "accept": [
+      "Mad Max: Fury Road",
+      "Mad Max Fury Road"
+    ],
+    "reject": [
+      "Thunderdome"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road",
+    "checked": true
+  },
+  {
+    "id": "na-041",
+    "text": "Which clicking language is written with ! and ǂ?",
+    "answer": "Khoekhoe",
+    "accept": [
+      "Khoekhoegowab",
+      "Nama",
+      "Damara",
+      "Khoisan"
+    ],
+    "reject": [
+      "Zulu",
+      "Herero"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khoekhoe_language",
+    "checked": true
+  },
+  {
+    "id": "na-042",
+    "text": "Which actress had her baby Shiloh here in 2006?",
+    "answer": "Angelina Jolie",
+    "accept": [
+      "Jolie"
+    ],
+    "reject": [
+      "Charlize Theron"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+    "checked": true
+  },
+  {
+    "id": "na-043",
+    "text": "In which 1980 comedy did N!xau meet a Coke bottle: \"The Gods Must Be ...\"?",
+    "answer": "Crazy",
+    "accept": [
+      "The Gods Must Be Crazy",
+      "Gods Must Be Crazy"
+    ],
+    "reject": [
+      "Black Panther"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/N%C7%83xau_%C7%82Toma",
+    "checked": true
+  },
+  {
+    "id": "na-044",
+    "text": "Which sprinter won four Olympic silvers?",
+    "answer": "Fredericks",
+    "accept": [
+      "Frankie Fredericks"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Frankie_Fredericks",
+    "checked": true
+  },
+  {
+    "id": "na-045",
+    "text": "Which sprinter took 200 m silver at 18 in Tokyo?",
+    "answer": "Christine Mboma",
+    "accept": [
+      "Mboma"
+    ],
+    "reject": [
+      "Masilingi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christine_Mboma",
+    "checked": true
+  },
+  {
+    "id": "na-046",
+    "text": "What are the rugby players called?",
+    "answer": "Welwitschias",
+    "accept": [
+      "Welwitschia"
+    ],
+    "reject": [
+      "Springboks",
+      "Biltongboere"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namibia_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "na-047",
+    "text": "What are the footballers called?",
+    "answer": "Brave Warriors",
+    "accept": [
+      "Warriors"
+    ],
+    "reject": [
+      "Eagles",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namibia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "na-048",
+    "text": "Which bat and ball team are the \"Eagles\"?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namibia_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "na-049",
+    "text": "Which board sport is done down the dunes?",
+    "answer": "Sandboarding",
+    "accept": [
+      "Sand boarding",
+      "Sandboard"
+    ],
+    "reject": [
+      "Surfing",
+      "Snowboarding"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sandboarding",
+    "checked": true
+  },
+  {
+    "id": "na-050",
+    "text": "Which boxer called \"The Hitman\" was world champion?",
+    "answer": "Paulus Moses",
+    "accept": [
+      "Moses"
+    ],
+    "reject": [
+      "Harry Simon",
+      "Indongo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paulus_Moses",
+    "checked": true
+  }
+]

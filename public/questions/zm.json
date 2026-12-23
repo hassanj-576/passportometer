@@ -1,0 +1,734 @@
+[
+  {
+    "id": "zm-001",
+    "text": "Which country ruled Zambia until 1964?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-002",
+    "text": "Before independence, Zambia was Northern ...?",
+    "answer": "Rhodesia",
+    "accept": [
+      "Northern Rhodesia"
+    ],
+    "reject": [
+      "Nyasaland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Northern_Rhodesia",
+    "checked": true
+  },
+  {
+    "id": "zm-003",
+    "text": "Who was the first president?",
+    "answer": "Kenneth Kaunda",
+    "accept": [
+      "Kaunda"
+    ],
+    "reject": [
+      "Chiluba",
+      "Lungu"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenneth_Kaunda",
+    "checked": true
+  },
+  {
+    "id": "zm-004",
+    "text": "In which year did Zambia become independent?",
+    "answer": "1964",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-005",
+    "text": "Which old skull was found in a mine in 1921: Broken Hill ...?",
+    "answer": "Man",
+    "accept": [
+      "Kabwe",
+      "Skull"
+    ],
+    "reject": [
+      "Lucy"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kabwe_1",
+    "checked": true
+  },
+  {
+    "id": "zm-006",
+    "text": "Which explorer died here in 1873?",
+    "answer": "Livingstone",
+    "accept": [
+      "David Livingstone"
+    ],
+    "reject": [
+      "Stanley",
+      "Burton"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_Livingstone",
+    "checked": true
+  },
+  {
+    "id": "zm-007",
+    "text": "What is the capital?",
+    "answer": "Lusaka",
+    "accept": [],
+    "reject": [
+      "Ndola",
+      "Livingstone"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lusaka",
+    "checked": true
+  },
+  {
+    "id": "zm-008",
+    "text": "Which giant waterfall is on the southern border?",
+    "answer": "Victoria Falls",
+    "accept": [
+      "Victoria",
+      "Mosi-oa-Tunya",
+      "Mosi oa Tunya"
+    ],
+    "reject": [
+      "Niagara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "checked": true
+  },
+  {
+    "id": "zm-009",
+    "text": "Mosi-oa-Tunya means the smoke that ...?",
+    "answer": "Thunders",
+    "accept": [],
+    "reject": [
+      "Sings",
+      "Flies"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "checked": true
+  },
+  {
+    "id": "zm-010",
+    "text": "Which great river gives the country its name?",
+    "answer": "Zambezi",
+    "accept": [
+      "The Zambezi"
+    ],
+    "reject": [
+      "Congo",
+      "Limpopo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zambezi",
+    "checked": true
+  },
+  {
+    "id": "zm-011",
+    "text": "Which giant man-made lake is on the southern border?",
+    "answer": "Kariba",
+    "accept": [
+      "Lake Kariba"
+    ],
+    "reject": [
+      "Tanganyika"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Kariba",
+    "checked": true
+  },
+  {
+    "id": "zm-012",
+    "text": "Which park is the home of the walking safari?",
+    "answer": "South Luangwa",
+    "accept": [
+      "Luangwa",
+      "South Luangwa National Park"
+    ],
+    "reject": [
+      "Kafue"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Luangwa_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zm-013",
+    "text": "Which park is the biggest?",
+    "answer": "Kafue",
+    "accept": [
+      "Kafue National Park"
+    ],
+    "reject": [
+      "South Luangwa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kafue_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zm-014",
+    "text": "Which park has millions of straw-coloured bats?",
+    "answer": "Kasanka",
+    "accept": [
+      "Kasanka National Park"
+    ],
+    "reject": [
+      "Kafue"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kasanka_National_Park",
+    "checked": true
+  },
+  {
+    "id": "zm-015",
+    "text": "Which mining region is in the north: the ...?",
+    "answer": "Copperbelt",
+    "accept": [
+      "Copper belt",
+      "Copperbelt Province",
+      "The Copperbelt"
+    ],
+    "reject": [
+      "Gold Coast"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Copperbelt_Province",
+    "checked": true
+  },
+  {
+    "id": "zm-016",
+    "text": "Which waterfall on the Tanzanian border is over 200 m high?",
+    "answer": "Kalambo",
+    "accept": [
+      "Kalambo Falls"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kalambo_Falls",
+    "checked": true
+  },
+  {
+    "id": "zm-017",
+    "text": "How many neighbours does the country have?",
+    "answer": "8",
+    "accept": [
+      "Eight"
+    ],
+    "reject": [
+      "5",
+      "10"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-018",
+    "text": "Which stiff maize porridge is eaten at every meal?",
+    "answer": "Nshima",
+    "accept": [
+      "Nsima"
+    ],
+    "reject": [
+      "Ugali",
+      "Sadza"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "zm-019",
+    "text": "What are the side dishes with nshima called?",
+    "answer": "Relish",
+    "accept": [
+      "Ndiwo",
+      "Umunani"
+    ],
+    "reject": [
+      "Mezze"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "zm-020",
+    "text": "Which tiny dried fish is a favourite?",
+    "answer": "Kapenta",
+    "accept": [
+      "Matemba"
+    ],
+    "reject": [
+      "Herring",
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kapenta",
+    "checked": true
+  },
+  {
+    "id": "zm-021",
+    "text": "Which caterpillars are eaten as a crunchy snack?",
+    "answer": "Ifinkubala",
+    "accept": [
+      "Finkubala",
+      "Vinkubala",
+      "Mopane",
+      "Mopane worms"
+    ],
+    "reject": [
+      "Crickets"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gonimbrasia_belina",
+    "checked": true
+  },
+  {
+    "id": "zm-022",
+    "text": "Which \"African polony\" is made from wild orchid tubers?",
+    "answer": "Chikanda",
+    "accept": [
+      "Kinaka"
+    ],
+    "reject": [
+      "Biltong"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chikanda",
+    "checked": true
+  },
+  {
+    "id": "zm-023",
+    "text": "Which sweet maize drink comes in cartons?",
+    "answer": "Maheu",
+    "accept": [
+      "Mahewu",
+      "Munkoyo",
+      "Mageu"
+    ],
+    "reject": [
+      "Fanta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mageu",
+    "checked": true
+  },
+  {
+    "id": "zm-024",
+    "text": "Which root-based fermented drink is made in villages?",
+    "answer": "Munkoyo",
+    "accept": [],
+    "reject": [
+      "Tej"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Munkoyo",
+    "checked": true
+  },
+  {
+    "id": "zm-025",
+    "text": "Which big mushrooms grow by termite mounds?",
+    "answer": "Termitomyces",
+    "accept": [
+      "Termite mushrooms",
+      "Termite",
+      "Bowa",
+      "Tente"
+    ],
+    "reject": [
+      "Truffle"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Termitomyces_titanicus",
+    "checked": true
+  },
+  {
+    "id": "zm-026",
+    "text": "Which fish from the lakes is fried or grilled whole?",
+    "answer": "Bream",
+    "accept": [
+      "Tilapia"
+    ],
+    "reject": [
+      "Salmon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "zm-027",
+    "text": "What currency is used?",
+    "answer": "Kwacha",
+    "accept": [
+      "Zambian kwacha"
+    ],
+    "reject": [
+      "Rand",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zambian_kwacha",
+    "checked": true
+  },
+  {
+    "id": "zm-028",
+    "text": "Which orange-brown bird flies on the flag?",
+    "answer": "Eagle",
+    "accept": [
+      "Fish eagle",
+      "African fish eagle"
+    ],
+    "reject": [
+      "Crane",
+      "Hornbill"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-029",
+    "text": "What is the main colour of the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-030",
+    "text": "Which metal is the top export?",
+    "answer": "Copper",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Iron"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-031",
+    "text": "Which two languages are most spoken in cities: Nyanja and ...?",
+    "answer": "Bemba",
+    "accept": [
+      "Icibemba",
+      "Chibemba"
+    ],
+    "reject": [
+      "Zulu",
+      "Shona"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-032",
+    "text": "Which deep green gem is mined here?",
+    "answer": "Emerald",
+    "accept": [
+      "Emeralds"
+    ],
+    "reject": [
+      "Ruby",
+      "Diamond"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mining_in_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-033",
+    "text": "How many official ethnic groups are counted: 7, 32 or 73?",
+    "answer": "73",
+    "accept": [
+      "72",
+      "Seventy-three",
+      "Seventy three"
+    ],
+    "reject": [
+      "7",
+      "32"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-034",
+    "text": "Which unusual \"space programme\" man trained Afronauts?",
+    "answer": "Nkoloso",
+    "accept": [
+      "Edward Makuka Nkoloso",
+      "Edward Nkoloso"
+    ],
+    "reject": [
+      "Kaunda"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Edward_Mukuka_Nkoloso",
+    "checked": true
+  },
+  {
+    "id": "zm-035",
+    "text": "Which month has Independence Day?",
+    "answer": "October",
+    "accept": [],
+    "reject": [
+      "July",
+      "May"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Zambia",
+    "checked": true
+  },
+  {
+    "id": "zm-036",
+    "text": "Which royal barge festival do the Lozi hold?",
+    "answer": "Kuomboka",
+    "accept": [],
+    "reject": [
+      "Ncwala"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuomboka",
+    "checked": true
+  },
+  {
+    "id": "zm-037",
+    "text": "Which 1970s rock style mixed psychedelia with local rhythm?",
+    "answer": "Zamrock",
+    "accept": [
+      "Zam-rock"
+    ],
+    "reject": [
+      "Afrobeat"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zamrock",
+    "checked": true
+  },
+  {
+    "id": "zm-038",
+    "text": "Which rapper went by \"Sampa the ...\"?",
+    "answer": "Great",
+    "accept": [],
+    "reject": [
+      "King"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sampa_the_Great",
+    "checked": true
+  },
+  {
+    "id": "zm-039",
+    "text": "Which colourful printed wrap cloth do women wear?",
+    "answer": "Chitenge",
+    "accept": [
+      "Kitenge"
+    ],
+    "reject": [
+      "Sari",
+      "Kimono"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kitenge",
+    "checked": true
+  },
+  {
+    "id": "zm-040",
+    "text": "Which football cup did Zambia win in 2012?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "AFCON",
+      "African Cup",
+      "African Cup of Nations",
+      "Afcon"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2012_Africa_Cup_of_Nations_final",
+    "checked": true
+  },
+  {
+    "id": "zm-041",
+    "text": "What are the footballers called: Chipolopolo, or Copper ...?",
+    "answer": "Bullets",
+    "accept": [
+      "Bullet"
+    ],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zambia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "zm-042",
+    "text": "Which striker scored 107 goals in 1972?",
+    "answer": "Godfrey Chitalu",
+    "accept": [
+      "Chitalu"
+    ],
+    "reject": [
+      "Kalusha Bwalya"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Godfrey_Chitalu",
+    "checked": true
+  },
+  {
+    "id": "zm-043",
+    "text": "Which star was African Footballer of the Year in 1988?",
+    "answer": "Kalusha Bwalya",
+    "accept": [
+      "Kalusha",
+      "Bwalya"
+    ],
+    "reject": [
+      "Chitalu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalusha_Bwalya",
+    "checked": true
+  },
+  {
+    "id": "zm-044",
+    "text": "Which women's captain hit two Olympic hat-tricks in Tokyo?",
+    "answer": "Barbra Banda",
+    "accept": [
+      "Banda",
+      "Barbara Banda"
+    ],
+    "reject": [
+      "Kundananji"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Barbra_Banda",
+    "checked": true
+  },
+  {
+    "id": "zm-045",
+    "text": "Which hurdler won world 400 m gold in 1991?",
+    "answer": "Samuel Matete",
+    "accept": [
+      "Matete"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Samuel_Matete",
+    "checked": true
+  },
+  {
+    "id": "zm-046",
+    "text": "Who won 400 m bronze in Paris?",
+    "answer": "Samukonga",
+    "accept": [
+      "Muzala Samukonga",
+      "Muzala"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muzala_Samukonga",
+    "checked": true
+  },
+  {
+    "id": "zm-047",
+    "text": "Which boxer was a many-belt women's champion?",
+    "answer": "Esther Phiri",
+    "accept": [
+      "Phiri",
+      "Catherine Phiri"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Esther_Phiri",
+    "checked": true
+  }
+]

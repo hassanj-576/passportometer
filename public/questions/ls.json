@@ -1,0 +1,650 @@
+[
+  {
+    "id": "ls-001",
+    "text": "What was Lesotho called under British rule?",
+    "answer": "Basutoland",
+    "accept": [],
+    "reject": [
+      "Bechuanaland",
+      "Swaziland"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Basutoland",
+    "checked": true
+  },
+  {
+    "id": "ls-002",
+    "text": "Which king founded the nation?",
+    "answer": "Moshoeshoe",
+    "accept": [
+      "Moshoeshoe I",
+      "King Moshoeshoe"
+    ],
+    "reject": [
+      "Letsie",
+      "Shaka"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moshoeshoe_I",
+    "checked": true
+  },
+  {
+    "id": "ls-003",
+    "text": "In which year did Lesotho become independent?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-004",
+    "text": "Which flat hill was Moshoeshoe's fortress?",
+    "answer": "Thaba Bosiu",
+    "accept": [
+      "Thaba-Bosiu"
+    ],
+    "reject": [
+      "Qiloane"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thaba_Bosiu",
+    "checked": true
+  },
+  {
+    "id": "ls-005",
+    "text": "Which queen did Moshoeshoe ask for protection?",
+    "answer": "Victoria",
+    "accept": [
+      "Queen Victoria"
+    ],
+    "reject": [
+      "Elizabeth"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basutoland",
+    "checked": true
+  },
+  {
+    "id": "ls-006",
+    "text": "Who is king since 1996?",
+    "answer": "Letsie III",
+    "accept": [
+      "Letsie",
+      "King Letsie"
+    ],
+    "reject": [
+      "Moshoeshoe II",
+      "Mswati"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Letsie_III",
+    "checked": true
+  },
+  {
+    "id": "ls-007",
+    "text": "What is the capital?",
+    "answer": "Maseru",
+    "accept": [],
+    "reject": [
+      "Teyateyaneng",
+      "Mafeteng"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maseru",
+    "checked": true
+  },
+  {
+    "id": "ls-008",
+    "text": "Which country is all around it?",
+    "answer": "South Africa",
+    "accept": [],
+    "reject": [
+      "Botswana",
+      "Eswatini"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-009",
+    "text": "What is the nickname: the Kingdom in the ...?",
+    "answer": "Sky",
+    "accept": [],
+    "reject": [
+      "Clouds",
+      "Sun"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-010",
+    "text": "Which steep pass climbs up from Natal?",
+    "answer": "Sani Pass",
+    "accept": [
+      "Sani"
+    ],
+    "reject": [
+      "Khyber"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sani_Pass",
+    "checked": true
+  },
+  {
+    "id": "ls-011",
+    "text": "Which waterfall drops 192 metres?",
+    "answer": "Maletsunyane",
+    "accept": [
+      "Maletsunyane Falls",
+      "Semonkong"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maletsunyane_Falls",
+    "checked": true
+  },
+  {
+    "id": "ls-012",
+    "text": "Which highest mountain is southern Africa's top?",
+    "answer": "Ntlenyana",
+    "accept": [
+      "Thabana Ntlenyana"
+    ],
+    "reject": [
+      "Kilimanjaro"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana",
+    "checked": true
+  },
+  {
+    "id": "ls-013",
+    "text": "Which giant dam looks like a curved wall?",
+    "answer": "Katse",
+    "accept": [
+      "Katse Dam"
+    ],
+    "reject": [
+      "Mohale",
+      "Kariba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katse_Dam",
+    "checked": true
+  },
+  {
+    "id": "ls-014",
+    "text": "Which river starts here and is called Senqu?",
+    "answer": "Orange",
+    "accept": [
+      "Orange River",
+      "Senqu"
+    ],
+    "reject": [
+      "Limpopo",
+      "Vaal"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orange_River",
+    "checked": true
+  },
+  {
+    "id": "ls-015",
+    "text": "Which ski resort is in the Maluti Mountains?",
+    "answer": "Afriski",
+    "accept": [],
+    "reject": [
+      "Tiffindell"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Afriski",
+    "checked": true
+  },
+  {
+    "id": "ls-016",
+    "text": "Which town's airstrip has a terrifying cliff drop?",
+    "answer": "Matekane",
+    "accept": [],
+    "reject": [
+      "Maseru"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Matekane_Air_Strip",
+    "checked": true
+  },
+  {
+    "id": "ls-017",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Papa",
+    "accept": [
+      "Pap"
+    ],
+    "reject": [
+      "Ugali",
+      "Sadza"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "ls-018",
+    "text": "Which greens are chopped and cooked with papa?",
+    "answer": "Moroho",
+    "accept": [
+      "Morogo",
+      "Spinach",
+      "Greens"
+    ],
+    "reject": [
+      "Lettuce"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-019",
+    "text": "Which sour sorghum porridge is for breakfast?",
+    "answer": "Motoho",
+    "accept": [],
+    "reject": [
+      "Oats"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-020",
+    "text": "Which home-made sorghum beer is sold where a flag flies?",
+    "answer": "Joala",
+    "accept": [
+      "Jwala"
+    ],
+    "reject": [
+      "Tej"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-021",
+    "text": "What currency is used, besides the rand?",
+    "answer": "Loti",
+    "accept": [
+      "Lesotho loti",
+      "Maloti"
+    ],
+    "reject": [
+      "Pula",
+      "Lilangeni"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho_loti",
+    "checked": true
+  },
+  {
+    "id": "ls-022",
+    "text": "What black object is on the flag?",
+    "answer": "Hat",
+    "accept": [
+      "Mokorotlo",
+      "Basotho hat"
+    ],
+    "reject": [
+      "Shield",
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-023",
+    "text": "What is the cone-shaped straw hat called?",
+    "answer": "Mokorotlo",
+    "accept": [
+      "Basotho hat"
+    ],
+    "reject": [
+      "Sombrero",
+      "Balaka"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mokorotlo",
+    "checked": true
+  },
+  {
+    "id": "ls-024",
+    "text": "What are the flag's colours: blue, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-025",
+    "text": "What do you call the people, in the plural?",
+    "answer": "Basotho",
+    "accept": [],
+    "reject": [
+      "Batswana",
+      "Mosotho"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sotho_people",
+    "checked": true
+  },
+  {
+    "id": "ls-026",
+    "text": "What do you call one person?",
+    "answer": "Mosotho",
+    "accept": [],
+    "reject": [
+      "Basotho",
+      "Motswana"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-027",
+    "text": "Which reptile is on the coat of arms?",
+    "answer": "Crocodile",
+    "accept": [],
+    "reject": [
+      "Snake",
+      "Lizard"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-028",
+    "text": "Which sure-footed small horse is a local breed?",
+    "answer": "Basotho Pony",
+    "accept": [
+      "Basuto pony",
+      "Pony"
+    ],
+    "reject": [
+      "Shetland",
+      "Arabian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Basuto_Pony",
+    "checked": true
+  },
+  {
+    "id": "ls-029",
+    "text": "What does the motto say: Peace, Rain and ...?",
+    "answer": "Prosperity",
+    "accept": [
+      "Nala"
+    ],
+    "reject": [
+      "Gold",
+      "Unity"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-030",
+    "text": "Which clear liquid is sold to South Africa?",
+    "answer": "Water",
+    "accept": [],
+    "reject": [
+      "Oil",
+      "Gin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho_Highlands_Water_Project",
+    "checked": true
+  },
+  {
+    "id": "ls-031",
+    "text": "Which mine gave some of the world's biggest white diamonds?",
+    "answer": "Letšeng",
+    "accept": [
+      "Letseng",
+      "Letseng la Terae"
+    ],
+    "reject": [
+      "Jwaneng"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Letseng_diamond_mine",
+    "checked": true
+  },
+  {
+    "id": "ls-032",
+    "text": "Which month has Independence Day?",
+    "answer": "October",
+    "accept": [],
+    "reject": [
+      "June",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Lesotho",
+    "checked": true
+  },
+  {
+    "id": "ls-033",
+    "text": "What is worn as a cloak every day?",
+    "answer": "Blanket",
+    "accept": [
+      "Basotho blanket",
+      "Blankets"
+    ],
+    "reject": [
+      "Poncho",
+      "Kilt"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Basotho_blanket",
+    "checked": true
+  },
+  {
+    "id": "ls-034",
+    "text": "Which prince's charity here is called Sentebale?",
+    "answer": "Harry",
+    "accept": [
+      "Prince Harry"
+    ],
+    "reject": [
+      "William"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sentebale",
+    "checked": true
+  },
+  {
+    "id": "ls-035",
+    "text": "Which accordion music did shepherds and miners make?",
+    "answer": "Famo",
+    "accept": [],
+    "reject": [
+      "Kwaito"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Famo",
+    "checked": true
+  },
+  {
+    "id": "ls-036",
+    "text": "Which one-string wind and bow instrument do herders play?",
+    "answer": "Lesiba",
+    "accept": [],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lesiba",
+    "checked": true
+  },
+  {
+    "id": "ls-037",
+    "text": "Complete the 2019 film title: \"This Is Not a ..., It's a Resurrection\"",
+    "answer": "Burial",
+    "accept": [
+      "A burial"
+    ],
+    "reject": [
+      "Funeral"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/This_Is_Not_a_Burial%2C_It's_a_Resurrection",
+    "checked": true
+  },
+  {
+    "id": "ls-038",
+    "text": "Which house paint patterns cover village homes?",
+    "answer": "Litema",
+    "accept": [],
+    "reject": [
+      "Imigongo"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Litema",
+    "checked": true
+  },
+  {
+    "id": "ls-039",
+    "text": "Which film kingdom wore Basotho-style blankets in 2018?",
+    "answer": "Wakanda",
+    "accept": [],
+    "reject": [
+      "Zamunda"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basotho_blanket",
+    "checked": true
+  },
+  {
+    "id": "ls-040",
+    "text": "What are the footballers called: Likuena, or ...?",
+    "answer": "Crocodiles",
+    "accept": [
+      "The Crocodiles",
+      "Crocodile"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lesotho_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ls-041",
+    "text": "Which marathon runner won Commonwealth gold in 1998?",
+    "answer": "Thabiso Moqhali",
+    "accept": [
+      "Moqhali"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Thabiso_Moqhali",
+    "checked": true
+  },
+  {
+    "id": "ls-042",
+    "text": "Which winter sport can you do in July?",
+    "answer": "Skiing",
+    "accept": [
+      "Ski",
+      "Snowboarding"
+    ],
+    "reject": [
+      "Ice hockey",
+      "Curling"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Afriski",
+    "checked": true
+  },
+  {
+    "id": "ls-043",
+    "text": "The \"Roof of Africa\" race is for which vehicles?",
+    "answer": "Motorbikes",
+    "accept": [
+      "Motorcycles",
+      "Motorbike",
+      "Enduro bikes",
+      "Bikes",
+      "Motorcycle"
+    ],
+    "reject": [
+      "Cars",
+      "Trucks"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Roof_of_Africa",
+    "checked": true
+  }
+]

@@ -1,0 +1,47 @@
+Which country ruled Angola until 1975?|Portugal||Spain;France|hi e|Portuguese Angola|Portug
+In which year did Angola become independent?|1975||1960;1992|hi e|Angola|1975
+Who was the first president?|Agostinho Neto|Neto|Dos Santos;Savimbi|hi m|Agostinho Neto|(first|[Pp]resident)
+Which warrior queen fought the Portuguese?|Nzinga|Njinga;Queen Nzinga;Ginga;Njinga Mbande|Cleopatra|hi e|Nzinga of Ndongo and Matamba|(queen|Queen)
+Which great kingdom had its capital at Mbanza?|Kongo|Kingdom of Kongo;Congo|Lunda;Zulu|hi m|Kingdom of Kongo|(M'banza|Mbanza)
+In which year did the civil war end?|2002||1992;1975|hi h|Angolan Civil War|2002
+What is the capital?|Luanda||Lobito;Huambo|pl e|Luanda|capital
+Which waterfall is among Africa's largest?|Kalandula|Calandula;Kalandula Falls|Ruacana|pl m|Kalandula Falls|(largest|waterfall)
+Which small oil-rich part is cut off to the north?|Cabinda||Zaire;Uíge|pl m|Cabinda Province|(exclave|oil)
+Which ocean is on the coast?|Atlantic|Atlantic Ocean;The Atlantic|Indian;Pacific|pl e|Angola|Atlantic
+Which desert starts in the south-west?|Namib|Namib Desert;Moçâmedes|Kalahari;Sahara|pl m|Namib|Angola
+Which snaking mountain road is near Lubango?|Serra da Leba|Leba|Tundavala|pl h|Serra da Leba|(road|pass)
+Which huge gap in a cliff is near Lubango?|Tundavala|Tundavala Gap;Fenda da Tundavala|Leba|pl h|Tundavala Gap|(Tundavala|cliff)
+Which highest mountain is in Huambo?|Moco|Mount Moco;Morro do Moco|Namuli|pl h|Mount Moco|highest
+Which river gave its name to the money?|Kwanza|Cuanza;Kwanza River|Congo;Zambezi|pl m|Cuanza River|(Kwanza|currency)
+Which strip of beach bars is in the capital: the ...?|Ilha|Ilha de Luanda;Ilha do Cabo;Island|Marginal|pl m|Luanda|(Ilha|island)
+Which country lies to the south?|Namibia||Botswana;Gabon|pl e|Angola|Namibia
+Which stiff cassava dough is the staple?|Funge|Funje;Fuba;Pirão|Ugali;Fufu|fo e|Angolan cuisine|[Ff]un[gj]e
+Which palm oil chicken stew is the national dish?|Moamba|Muamba;Moamba de galinha;Muamba de galinha|Feijoada|fo e|Moamba de galinha|(chicken|palm)
+Which dried fish and leaves dish is layered?|Calulu||Caldeirada|fo m|Calulu|([Cc]alulu|dried fish)
+Which fizzy pineapple-peel or corn drink is home-made?|Kissangua|Quissangua;Kisangua|Fanta|fo h|Angolan cuisine|([Kk]iss?[aâ]ngua|[Qq]uiss?[aâ]ngua)
+Which local lager shares its name with the place?|Cuca|Nocal;Eka|Sagres|fo m|Cuca (beer)|([Cc]uca)
+Which peanut and sugar street sweet is sold?|Paracuca|Ginguba|Brittle;Fudge|fo h|Angolan cuisine|([Gg]inguba|peanut|[Pp]aracuca)
+Which bean once made Angola a top-four exporter?|Coffee||Cocoa;Soy|fo m|Coffee production in Angola|[Cc]offee
+What currency is used?|Kwanza|Angolan kwanza|Escudo;Metical|ev e|Angolan kwanza|currency
+Which half-wheel is on the flag?|Cog|Cogwheel;Gear;Cog wheel|Ship's wheel;Tyre|ev m|Flag of Angola|(cog|gear)
+Which blade is on the flag?|Machete|Catana|Sword;Sickle|ev e|Flag of Angola|machete
+What are the flag's two stripes: red and ...?|Black||Green;White|ev e|Flag of Angola|black
+What is the official language?|Portuguese|Português|French;Spanish|ev e|Angola|Portuguese
+Which black liquid is the top export?|Oil|Petroleum;Crude oil|Coffee;Ink|ev e|Economy of Angola|(oil|petroleum)
+Which sparkling stones are mined at Catoca?|Diamonds|Diamond|Rubies;Emeralds|ev e|Catoca diamond mine|[Dd]iamond
+Which giant long-horned antelope is the symbol?|Palanca Negra|Giant sable;Sable;Sable antelope;Giant sable antelope;Palanca|Kudu;Impala|ev m|Giant sable antelope|Angola
+Which strange desert plant with two leaves lives for centuries?|Welwitschia|Welwitschia mirabilis;Tumbo|Cactus;Baobab|ev m|Welwitschia|Angola
+Which month has Independence Day?|November||June;April|ev h|Public holidays in Angola|November
+Which slow couples' dance conquered the world?|Kizomba||Salsa;Tango|cu e|Kizomba|(Angola|danc)
+Which older dance music may be samba's cousin?|Semba||Marrabenta|cu m|Semba|(danc|samba)
+Which fast electronic dance style came in the 1990s?|Kuduro||Techno;Kizomba|cu m|Kuduro|(danc|Angola)
+Which bent sitting figure of the Chokwe is a symbol?|Pensador|The Thinker;O Pensador;Thinker|David|cu h|Culture of Angola|([Tt]hinker|[Pp]ensador)
+Which Lunda sand drawings are on UNESCO's list?|Sona|Lusona|Mandala|cu h|Lusona|(sand|Chokwe)
+Which singer of "Muxima" went into exile in 1972?|Bonga|Waldemar Bastos;Barceló de Carvalho|Anselmo Ralph|cu h|Bonga (musician)|(sing|Angola)
+Which Angolan won Miss Universe 2011?|Leila Lopes|Lopes;Leila||cu m|Leila Lopes|2011
+Which sport won the men 11+ African titles?|Basketball||Football;Tennis|sp e|Angola men's national basketball team|(AfroBasket|African)
+Which sport do the women dominate in Africa?|Handball||Netball;Volleyball|sp m|Angola women's national handball team|([Hh]andball|African)
+What are the footballers called: Palancas ...?|Negras||Brancas;Lions|sp m|Angola national football team|Palancas
+In which year did Angola play at the football World Cup?|2006||2010;1998|sp m|Angola national football team|2006
+Which NBA forward Bruno came from Luanda?|Bruno Fernando|Fernando|Lopes|sp h|Bruno Fernando|(Luanda|Angola)
+Which fighting dance is linked with capoeira?|Engolo|N'golo;Ngolo|Judo;Karate|sp h|Engolo|capoeira

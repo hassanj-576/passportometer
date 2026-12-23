@@ -1,0 +1,46 @@
+Which country ruled Comoros until 1975?|France||Britain;Portugal|hi e|Comoros|(France|French)
+In which year did Comoros become independent?|1975||1960;1968|hi e|Comoros|1975
+Which French soldier for hire staged several coups?|Bob Denard|Denard||hi m|Bob Denard|(coup|mercenar)
+Who was the first president, toppled within a month?|Ahmed Abdallah|Abdallah|Ali Soilih|hi h|Ahmed Abdallah|(first|coup)
+What title did the many old island rulers have?|Sultan|Sultans|Emir;Mwami|hi m|History of the Comoros|[Ss]ultan
+What is the capital?|Moroni||Mutsamudu;Fomboni|pl e|Moroni, Comoros|capital
+Which active volcano is on the biggest island?|Karthala|Mount Karthala|Fuji;Etna|pl e|Mount Karthala|volcano
+Which island is the biggest?|Grande Comore|Ngazidja|Anjouan;Mohéli|pl e|Grande Comore|largest
+Which island is also called Nzwani?|Anjouan|Ndzuwani|Mohéli;Mayotte|pl m|Anjouan|(Ndzuwani|Nzwani)
+Which smallest island is the greenest, with turtles?|Mohéli|Moheli;Mwali|Anjouan|pl m|Mohéli|(smallest|turtle)
+Which channel are the islands in?|Mozambique|Mozambique Channel|English;Suez|pl m|Comoros|Mozambique Channel
+Which big island country is to the east?|Madagascar||Sri Lanka;Seychelles|pl e|Comoros|Madagascar
+Which main town is on Anjouan, with an old medina?|Mutsamudu||Moroni;Domoni|pl h|Mutsamudu|(Anjouan|medina|port)
+Which town is the main one on Mohéli?|Fomboni||Domoni|pl h|Fomboni|Mohéli
+What does the name of the islands come from: Arabic for ...?|Moon|The moon|Sun;Star|pl m|Comoros|moon
+Which old white landmark stands at the capital's harbour?|Mosque|Old Friday Mosque;Friday Mosque;Ancienne Mosquée du Vendredi;Badjanani Mosque|Lighthouse|pl m|Moroni, Comoros|[Mm]osque
+What nickname do the sweet-smelling islands have: the ... Islands?|Perfume|Perfumed|Spice|pl e|Economy of the Comoros|([Pp]erfume)
+Which yellow flower's oil goes into French perfume?|Ylang-ylang|Ylang ylang;Ylangylang;Ylang|Jasmine;Rose|fo e|Cananga odorata|Comoros
+Which buds are a big spicy export?|Cloves|Clove|Saffron;Capers|fo e|Economy of the Comoros|clove
+Which sweet bean is a top export?|Vanilla||Cocoa;Coffee|fo e|Economy of the Comoros|vanilla
+Which staple grain is eaten with fish and meat?|Rice||Wheat;Oats|fo e|Culture of the Comoros|rice
+Which grilled seafood in vanilla sauce is a famous dish?|Lobster|Langouste|Crab;Squid|fo m|Comorian cuisine|([Ll]angouste|[Ll]obster)
+Which spiced rice and meat dish is for guests?|Pilaou|Pilau;Pilao;Pilaf|Paella|fo m|Comorian cuisine|([Pp]ila)
+Which starchy tree fruit is roasted or fried?|Breadfruit||Mango;Papaya|fo m|Breadfruit|(Comoros|breadfruit)
+Which root is cooked with coconut milk?|Cassava|Manioc|Beetroot;Turnip|fo h|Agriculture in the Comoros|cassava
+Which nut's milk goes into most stews?|Coconut||Almond;Cashew|fo e|Economy of the Comoros|(coconut|copra)
+What currency is used?|Franc|Comorian franc|Rupee;Shilling|ev e|Comorian franc|currency
+How many stars are on the flag?|4|Four|3;5|ev e|Flag of the Comoros|(four|4)
+Which curved shape is on the flag?|Crescent|Moon;Crescent moon|Bow;Sickle|ev e|Flag of the Comoros|crescent
+What colour is the flag's triangle?|Green||Red;Black|ev m|Flag of the Comoros|green
+Which language is related to Swahili?|Comorian|Shikomori;Shikomor;Shimasiwa|Malagasy|ev m|Comorian languages|Swahili
+Which "living fossil" fish was found in local waters?|Coelacanth|Gombessa|Sturgeon;Shark|ev m|Coelacanth|Comoro
+Which month has Independence Day?|July||June;October|ev h|Public holidays in the Comoros|July
+Which bat is one of the biggest: Livingstone's ...?|Fruit bat|Flying fox;Bat|Vampire|ev h|Livingstone's fruit bat|(Comoro|bat)
+Which religion do almost all people follow?|Islam|Sunni Islam;Muslim|Hinduism;Christianity|ev e|Religion in the Comoros|(Islam|Muslim|Sunni)
+What is the very big, costly traditional marriage called?|Grand Marriage|Grand mariage;Anda;Ada;Great Marriage;Grande mariage;Big wedding;Grand Wedding|Umhlanga|cu m|Culture of the Comoros|([Gg]rand|ada|[Aa]nda)
+Which bright cloth do women of Grande Comore wear?|Shiromani|Leso;Chiromani|Sari|cu h|Culture of the Comoros|([Ss]hiromani|[Cc]hiromani|leso)
+Which yellow face mask of ground wood do women wear?|Sandalwood|Msindzano;Msinzano;Sandalwood paste;M'sindanu|Clay|cu h|Culture of the Comoros|([Ss]andal|[Mm]si|coral)
+Which taarab-like music style uses violin and oud: ...?|Twarab|Taarab|Reggae|cu m|Music of the Comoro Islands|([Tt]warab|[Tt]aarab)
+Which R&B singer Imany born in France has roots here: hit "Don't Be So ..."?|Shy||Sad|cu m|Imany|(Comor|Shy)
+Which novel "The Kaffir of Karthala" is by whom?|Toihiri|Mohamed Toihiri|Waberi|cu h|Mohamed Toihiri|(novel|Comor)
+What are the footballers called?|Coelacanths|The Coelacanths;Coelacanth;Les Coelacanthes|Sharks;Lions|sp e|Comoros national football team|[CcœŒ][oe]*lacant
+Which team did Comoros stun 3–2 at the 2022 Africa Cup?|Ghana||Egypt;Cameroon|sp m|Comoros national football team|Ghana
+Which left-back played in goal against Cameroon?|Chaker Alhadhur|Alhadhur;Chaker||sp h|Chaker Alhadhur|(goalkeep|Cameroon)
+Which striker is the top scorer: El Fardou ...?|Ben Nabouhane|Ben;Nabouhane;Ben Mohamed|Selemani|sp h|El Fardou Ben|(Comor|goal)
+Which sport is the most popular?|Football|Soccer|Cricket;Rugby|sp e|Football in the Comoros|[Ff]ootball

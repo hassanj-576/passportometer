@@ -1,0 +1,680 @@
+[
+  {
+    "id": "bi-001",
+    "text": "Which country ruled Burundi until 1962?",
+    "answer": "Belgium",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ruanda-Urundi",
+    "checked": true
+  },
+  {
+    "id": "bi-002",
+    "text": "In which year did Burundi become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1972"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-003",
+    "text": "Which prince is the independence hero?",
+    "answer": "Louis Rwagasore",
+    "accept": [
+      "Rwagasore",
+      "Prince Louis Rwagasore"
+    ],
+    "reject": [
+      "Ndadaye"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Louis_Rwagasore",
+    "checked": true
+  },
+  {
+    "id": "bi-004",
+    "text": "What title did the kings have?",
+    "answer": "Mwami",
+    "accept": [],
+    "reject": [
+      "Kabaka"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mwami",
+    "checked": true
+  },
+  {
+    "id": "bi-005",
+    "text": "What is the political capital since 2019?",
+    "answer": "Gitega",
+    "accept": [],
+    "reject": [
+      "Bujumbura",
+      "Ngozi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gitega",
+    "checked": true
+  },
+  {
+    "id": "bi-006",
+    "text": "What is the largest city?",
+    "answer": "Bujumbura",
+    "accept": [],
+    "reject": [
+      "Gitega",
+      "Ngozi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bujumbura",
+    "checked": true
+  },
+  {
+    "id": "bi-007",
+    "text": "Which very long deep lake is on the west?",
+    "answer": "Tanganyika",
+    "accept": [
+      "Lake Tanganyika"
+    ],
+    "reject": [
+      "Victoria",
+      "Kivu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+    "checked": true
+  },
+  {
+    "id": "bi-008",
+    "text": "Which great river has its southernmost source here?",
+    "answer": "Nile",
+    "accept": [
+      "The Nile"
+    ],
+    "reject": [
+      "Congo",
+      "Zambezi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rutovu",
+    "checked": true
+  },
+  {
+    "id": "bi-009",
+    "text": "What small building marks the Nile source at Rutovu?",
+    "answer": "Pyramid",
+    "accept": [
+      "A pyramid",
+      "Small pyramid"
+    ],
+    "reject": [
+      "Statue",
+      "Fountain"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rutovu",
+    "checked": true
+  },
+  {
+    "id": "bi-010",
+    "text": "Which river park near Bujumbura has hippos?",
+    "answer": "Rusizi",
+    "accept": [
+      "Rusizi National Park",
+      "Ruzizi"
+    ],
+    "reject": [
+      "Kibira"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rusizi_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bi-011",
+    "text": "Which mountain rainforest park has chimpanzees?",
+    "answer": "Kibira",
+    "accept": [
+      "Kibira National Park"
+    ],
+    "reject": [
+      "Rusizi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kibira_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bi-012",
+    "text": "Which highest mountain is 2,684 m?",
+    "answer": "Heha",
+    "accept": [
+      "Mount Heha"
+    ],
+    "reject": [
+      "Karisimbi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Heha",
+    "checked": true
+  },
+  {
+    "id": "bi-013",
+    "text": "Which waterfalls are in the south-east?",
+    "answer": "Karera",
+    "accept": [
+      "Karera Falls",
+      "Karera waterfalls"
+    ],
+    "reject": [
+      "Victoria"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karera_waterfalls",
+    "checked": true
+  },
+  {
+    "id": "bi-014",
+    "text": "A lakeside rock marks Stanley's stay with which explorer?",
+    "answer": "Livingstone",
+    "accept": [
+      "Livingstone-Stanley",
+      "Stanley",
+      "Livingstone Stanley",
+      "Livingstone and Stanley",
+      "Livingstone–Stanley Monument"
+    ],
+    "reject": [
+      "Burton",
+      "Speke"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Livingstone%E2%80%93Stanley_Monument",
+    "checked": true
+  },
+  {
+    "id": "bi-015",
+    "text": "Which country lies to the north?",
+    "answer": "Rwanda",
+    "accept": [],
+    "reject": [
+      "Uganda",
+      "Kenya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-016",
+    "text": "Which red or brown pulses are eaten almost daily?",
+    "answer": "Beans",
+    "accept": [
+      "Bean",
+      "Kidney beans",
+      "Red beans"
+    ],
+    "reject": [
+      "Lentils",
+      "Peas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bi-017",
+    "text": "Which stiff cassava dough is a staple?",
+    "answer": "Ugali",
+    "accept": [
+      "Ubugali",
+      "Bugali"
+    ],
+    "reject": [
+      "Injera",
+      "Rice"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bi-018",
+    "text": "Which drink is made from bananas?",
+    "answer": "Urwarwa",
+    "accept": [
+      "Banana beer",
+      "Beer",
+      "Banana wine",
+      "Wine"
+    ],
+    "reject": [
+      "Vodka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bi-019",
+    "text": "Which bean brings in the most export money?",
+    "answer": "Coffee",
+    "accept": [
+      "Coffee beans"
+    ],
+    "reject": [
+      "Cocoa",
+      "Vanilla"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-020",
+    "text": "Which grilled meat on sticks is street food?",
+    "answer": "Brochettes",
+    "accept": [
+      "Brochette",
+      "Kebabs"
+    ],
+    "reject": [
+      "Samosa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bi-021",
+    "text": "Which fried green fruit goes with goat?",
+    "answer": "Plantain",
+    "accept": [
+      "Plantains",
+      "Banana",
+      "Bananas"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bi-022",
+    "text": "Which leafy drink crop grows in Teza and Rwegura?",
+    "answer": "Tea",
+    "accept": [],
+    "reject": [
+      "Coffee",
+      "Mint"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-023",
+    "text": "What currency is used?",
+    "answer": "Franc",
+    "accept": [
+      "Burundian franc"
+    ],
+    "reject": [
+      "Shilling",
+      "Dollar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundian_franc",
+    "checked": true
+  },
+  {
+    "id": "bi-024",
+    "text": "How many stars are on the flag?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "1",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-025",
+    "text": "What are the flag's colours: red, white and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-026",
+    "text": "What shape does the white cross make on the flag?",
+    "answer": "Diagonal",
+    "accept": [
+      "Saltire",
+      "X",
+      "An X",
+      "Diagonal cross"
+    ],
+    "reject": [
+      "Circle",
+      "Square"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-027",
+    "text": "Which language does nearly everyone speak?",
+    "answer": "Kirundi",
+    "accept": [
+      "Rundi",
+      "Ikirundi"
+    ],
+    "reject": [
+      "Swahili",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kirundi",
+    "checked": true
+  },
+  {
+    "id": "bi-028",
+    "text": "Which animal's head is on the coat of arms?",
+    "answer": "Lion",
+    "accept": [],
+    "reject": [
+      "Leopard",
+      "Bull"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-029",
+    "text": "How many spears are on the coat of arms?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "2",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-030",
+    "text": "Which month has Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "June",
+      "October"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-031",
+    "text": "What is the big old crocodile of the lake called?",
+    "answer": "Gustave",
+    "accept": [],
+    "reject": [
+      "Lolong",
+      "Henri"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gustave_(crocodile)",
+    "checked": true
+  },
+  {
+    "id": "bi-032",
+    "text": "Which European language is official with Kirundi?",
+    "answer": "French",
+    "accept": [
+      "English"
+    ],
+    "reject": [
+      "German",
+      "Portuguese"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-033",
+    "text": "What are the famous royal performers beating?",
+    "answer": "Drums",
+    "accept": [
+      "Drum",
+      "Drumming",
+      "Ingoma"
+    ],
+    "reject": [
+      "Harp",
+      "Flute"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+    "checked": true
+  },
+  {
+    "id": "bi-034",
+    "text": "Where do the royal drummers carry their drums?",
+    "answer": "On their heads",
+    "accept": [
+      "Carry them on their heads",
+      "Balance them on their heads",
+      "Head",
+      "On the head"
+    ],
+    "reject": [
+      "On carts"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+    "checked": true
+  },
+  {
+    "id": "bi-035",
+    "text": "Which UN body listed the royal drum dance in 2014?",
+    "answer": "UNESCO",
+    "accept": [
+      "Unesco"
+    ],
+    "reject": [
+      "FIFA",
+      "WHO"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+    "checked": true
+  },
+  {
+    "id": "bi-036",
+    "text": "Which novel by Gaël Faye is set here: \"Small ...\"?",
+    "answer": "Country",
+    "accept": [],
+    "reject": [
+      "Island"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Small_Country",
+    "checked": true
+  },
+  {
+    "id": "bi-037",
+    "text": "Which long zither is sung with in a whisper?",
+    "answer": "Inanga",
+    "accept": [],
+    "reject": [
+      "Kora"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Inanga_(instrument)",
+    "checked": true
+  },
+  {
+    "id": "bi-038",
+    "text": "Who won 5,000 m gold at the 1996 Olympics?",
+    "answer": "Niyongabo",
+    "accept": [
+      "Vénuste Niyongabo",
+      "Venuste Niyongabo"
+    ],
+    "reject": [
+      "Francine Niyonsaba"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/V%C3%A9nuste_Niyongabo",
+    "checked": true
+  },
+  {
+    "id": "bi-039",
+    "text": "Which woman won 800 m silver in Rio?",
+    "answer": "Niyonsaba",
+    "accept": [
+      "Francine Niyonsaba"
+    ],
+    "reject": [
+      "Niyongabo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francine_Niyonsaba",
+    "checked": true
+  },
+  {
+    "id": "bi-040",
+    "text": "Which sport brought the Olympic medals?",
+    "answer": "Running",
+    "accept": [
+      "Athletics",
+      "Track"
+    ],
+    "reject": [
+      "Boxing",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burundi_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "bi-041",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Burundi",
+    "checked": true
+  },
+  {
+    "id": "bi-042",
+    "text": "What are the footballers called?",
+    "answer": "Swallows",
+    "accept": [
+      "The Swallows",
+      "Les Hirondelles",
+      "Hirondelles",
+      "Intamba"
+    ],
+    "reject": [
+      "Wasps",
+      "Cranes"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burundi_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bi-043",
+    "text": "Which striker born in Bujumbura captained the team and played for Stoke?",
+    "answer": "Berahino",
+    "accept": [
+      "Saido Berahino"
+    ],
+    "reject": [
+      "Amissi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saido_Berahino",
+    "checked": true
+  }
+]

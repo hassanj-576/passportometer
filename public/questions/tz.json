@@ -1,0 +1,782 @@
+[
+  {
+    "id": "tz-001",
+    "text": "Which two lands joined in 1964: Tanganyika and ...?",
+    "answer": "Zanzibar",
+    "accept": [],
+    "reject": [
+      "Uganda",
+      "Mombasa"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "checked": true
+  },
+  {
+    "id": "tz-002",
+    "text": "Who was the first president?",
+    "answer": "Julius Nyerere",
+    "accept": [
+      "Nyerere",
+      "Mwalimu"
+    ],
+    "reject": [
+      "Mwinyi",
+      "Karume"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+    "checked": true
+  },
+  {
+    "id": "tz-003",
+    "text": "Which country ruled the mainland until 1961?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France",
+      "Belgium"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tanganyika_Territory",
+    "checked": true
+  },
+  {
+    "id": "tz-004",
+    "text": "Which country ruled the mainland before 1918?",
+    "answer": "Germany",
+    "accept": [],
+    "reject": [
+      "France",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/German_East_Africa",
+    "checked": true
+  },
+  {
+    "id": "tz-005",
+    "text": "Which 1905 rebellion used \"magic\" water?",
+    "answer": "Maji Maji",
+    "accept": [
+      "Maji Maji Rebellion",
+      "Maji-Maji"
+    ],
+    "reject": [
+      "Mau Mau"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion",
+    "checked": true
+  },
+  {
+    "id": "tz-006",
+    "text": "Which war lasted under an hour in 1896: Anglo-... War?",
+    "answer": "Zanzibar",
+    "accept": [],
+    "reject": [
+      "Boer",
+      "Zulu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+    "checked": true
+  },
+  {
+    "id": "tz-007",
+    "text": "Which gorge gave very old human fossils?",
+    "answer": "Olduvai",
+    "accept": [
+      "Olduvai Gorge",
+      "Oldupai"
+    ],
+    "reject": [
+      "Danakil"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
+    "checked": true
+  },
+  {
+    "id": "tz-008",
+    "text": "What is the official capital?",
+    "answer": "Dodoma",
+    "accept": [],
+    "reject": [
+      "Dar es Salaam",
+      "Arusha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dodoma",
+    "checked": true
+  },
+  {
+    "id": "tz-009",
+    "text": "What is the biggest city?",
+    "answer": "Dar es Salaam",
+    "accept": [
+      "Dar"
+    ],
+    "reject": [
+      "Dodoma",
+      "Mwanza"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dar_es_Salaam",
+    "checked": true
+  },
+  {
+    "id": "tz-010",
+    "text": "Which mountain is the highest in Africa?",
+    "answer": "Kilimanjaro",
+    "accept": [
+      "Mount Kilimanjaro",
+      "Kili"
+    ],
+    "reject": [
+      "Kenya",
+      "Meru"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "checked": true
+  },
+  {
+    "id": "tz-011",
+    "text": "Which plains host the great wildebeest migration?",
+    "answer": "Serengeti",
+    "accept": [
+      "The Serengeti"
+    ],
+    "reject": [
+      "Masai Mara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Serengeti",
+    "checked": true
+  },
+  {
+    "id": "tz-012",
+    "text": "Which giant crater is full of wildlife?",
+    "answer": "Ngorongoro",
+    "accept": [
+      "Ngorongoro Crater"
+    ],
+    "reject": [
+      "Olduvai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+    "checked": true
+  },
+  {
+    "id": "tz-013",
+    "text": "Which old town on Zanzibar is a UNESCO site?",
+    "answer": "Stone Town",
+    "accept": [],
+    "reject": [
+      "Kilwa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stone_Town",
+    "checked": true
+  },
+  {
+    "id": "tz-014",
+    "text": "Which island is north of Zanzibar's main one?",
+    "answer": "Pemba",
+    "accept": [
+      "Pemba Island"
+    ],
+    "reject": [
+      "Mafia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pemba_Island",
+    "checked": true
+  },
+  {
+    "id": "tz-015",
+    "text": "Which lakeshore park was Jane Goodall's base?",
+    "answer": "Gombe",
+    "accept": [
+      "Gombe Stream",
+      "Gombe Stream National Park"
+    ],
+    "reject": [
+      "Mahale"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gombe_National_Park",
+    "checked": true
+  },
+  {
+    "id": "tz-016",
+    "text": "Which ruined island city was a gold-trade sultanate?",
+    "answer": "Kilwa",
+    "accept": [
+      "Kilwa Kisiwani"
+    ],
+    "reject": [
+      "Bagamoyo"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+    "checked": true
+  },
+  {
+    "id": "tz-017",
+    "text": "Which red salty lake is full of flamingos?",
+    "answer": "Natron",
+    "accept": [
+      "Lake Natron"
+    ],
+    "reject": [
+      "Eyasi"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Natron",
+    "checked": true
+  },
+  {
+    "id": "tz-018",
+    "text": "Which safari city is near Mount Meru?",
+    "answer": "Arusha",
+    "accept": [],
+    "reject": [
+      "Mbeya",
+      "Tanga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arusha",
+    "checked": true
+  },
+  {
+    "id": "tz-019",
+    "text": "Which active volcano erupts black lava?",
+    "answer": "Lengai",
+    "accept": [
+      "Ol Doinyo Lengai",
+      "Oldoinyo Lengai"
+    ],
+    "reject": [
+      "Meru"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ol_Doinyo_Lengai",
+    "checked": true
+  },
+  {
+    "id": "tz-020",
+    "text": "Which southern reserve is now partly Nyerere park?",
+    "answer": "Selous",
+    "accept": [
+      "Selous Game Reserve"
+    ],
+    "reject": [
+      "Ruaha"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Selous_Game_Reserve",
+    "checked": true
+  },
+  {
+    "id": "tz-021",
+    "text": "Which stiff maize porridge is the staple?",
+    "answer": "Ugali",
+    "accept": [],
+    "reject": [
+      "Matoke",
+      "Couscous"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "tz-022",
+    "text": "Which grilled meat goes with cold beer?",
+    "answer": "Nyama choma",
+    "accept": [
+      "Nyama",
+      "Choma"
+    ],
+    "reject": [
+      "Biltong"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nyama_choma",
+    "checked": true
+  },
+  {
+    "id": "tz-023",
+    "text": "Which omelette with chips is street food?",
+    "answer": "Chips mayai",
+    "accept": [
+      "Chipsi mayai",
+      "Zege",
+      "Chipsi mayayi"
+    ],
+    "reject": [
+      "Rolex"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chipsi_mayai",
+    "checked": true
+  },
+  {
+    "id": "tz-024",
+    "text": "Which spice made Zanzibar rich?",
+    "answer": "Cloves",
+    "accept": [
+      "Clove"
+    ],
+    "reject": [
+      "Pepper",
+      "Saffron"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zanzibar",
+    "checked": true
+  },
+  {
+    "id": "tz-025",
+    "text": "Which spiced rice came with Indian Ocean trade?",
+    "answer": "Pilau",
+    "accept": [
+      "Pilaf",
+      "Biryani"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Tanzania",
+    "checked": true
+  },
+  {
+    "id": "tz-026",
+    "text": "Which fried dough is eaten with chai?",
+    "answer": "Mandazi",
+    "accept": [
+      "Maandazi",
+      "Andazi"
+    ],
+    "reject": [
+      "Donut",
+      "Chapati"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandazi",
+    "checked": true
+  },
+  {
+    "id": "tz-027",
+    "text": "Which purple-skinned nut is roasted at Mtwara?",
+    "answer": "Cashew",
+    "accept": [
+      "Cashews",
+      "Korosho",
+      "Cashew nut"
+    ],
+    "reject": [
+      "Peanut",
+      "Almond"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cashew_production_in_Tanzania",
+    "checked": true
+  },
+  {
+    "id": "tz-028",
+    "text": "Which banana and meat soup is from Kilimanjaro?",
+    "answer": "Mtori",
+    "accept": [],
+    "reject": [
+      "Urojo"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Tanzania",
+    "checked": true
+  },
+  {
+    "id": "tz-029",
+    "text": "What currency is used?",
+    "answer": "Shilling",
+    "accept": [
+      "Tanzanian shilling"
+    ],
+    "reject": [
+      "Franc",
+      "Rand"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tanzanian_shilling",
+    "checked": true
+  },
+  {
+    "id": "tz-030",
+    "text": "Which language does everyone share?",
+    "answer": "Swahili",
+    "accept": [
+      "Kiswahili"
+    ],
+    "reject": [
+      "English",
+      "Maasai"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swahili",
+    "checked": true
+  },
+  {
+    "id": "tz-031",
+    "text": "Which rare blue gem is only found here?",
+    "answer": "Tanzanite",
+    "accept": [],
+    "reject": [
+      "Sapphire",
+      "Topaz"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tanzanite",
+    "checked": true
+  },
+  {
+    "id": "tz-032",
+    "text": "What are the motorbike taxis called?",
+    "answer": "Bodaboda",
+    "accept": [
+      "Boda boda",
+      "Boda-boda",
+      "Boda",
+      "Pikipiki"
+    ],
+    "reject": [
+      "Matatu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boda_boda",
+    "checked": true
+  },
+  {
+    "id": "tz-033",
+    "text": "What are the minibuses called?",
+    "answer": "Daladala",
+    "accept": [
+      "Dala dala",
+      "Dala-dala"
+    ],
+    "reject": [
+      "Matatu"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dala_dala",
+    "checked": true
+  },
+  {
+    "id": "tz-034",
+    "text": "Which tall animal is the national one?",
+    "answer": "Giraffe",
+    "accept": [
+      "Twiga"
+    ],
+    "reject": [
+      "Lion",
+      "Elephant"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Giraffe",
+    "checked": true
+  },
+  {
+    "id": "tz-035",
+    "text": "What are the flag's colours: green, yellow, black and ...?",
+    "answer": "Blue",
+    "accept": [
+      "Light blue"
+    ],
+    "reject": [
+      "Red",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tanzania",
+    "checked": true
+  },
+  {
+    "id": "tz-036",
+    "text": "Which August farmers' holiday is called \"eight eight\"?",
+    "answer": "Nane Nane",
+    "accept": [
+      "Nanenane",
+      "Farmers Day",
+      "Nane nane"
+    ],
+    "reject": [
+      "Saba Saba"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nane_Nane_Day",
+    "checked": true
+  },
+  {
+    "id": "tz-037",
+    "text": "Which red-cloaked cattle people live in the north?",
+    "answer": "Maasai",
+    "accept": [
+      "Masai",
+      "Maasai people"
+    ],
+    "reject": [
+      "Zulu",
+      "Chagga"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maasai_people",
+    "checked": true
+  },
+  {
+    "id": "tz-038",
+    "text": "Which rock star was born in Zanzibar as Farrokh?",
+    "answer": "Freddie Mercury",
+    "accept": [
+      "Mercury",
+      "Freddie"
+    ],
+    "reject": [
+      "David Bowie"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+    "checked": true
+  },
+  {
+    "id": "tz-039",
+    "text": "Which bright enamel painting style is sold to visitors?",
+    "answer": "Tingatinga",
+    "accept": [
+      "Tinga tinga",
+      "Tinga Tinga"
+    ],
+    "reject": [
+      "Makonde",
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tingatinga_(painting)",
+    "checked": true
+  },
+  {
+    "id": "tz-040",
+    "text": "Which people carve tall \"tree of life\" blackwood figures?",
+    "answer": "Makonde",
+    "accept": [
+      "The Makonde"
+    ],
+    "reject": [
+      "Maasai",
+      "Hehe"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Makonde_people",
+    "checked": true
+  },
+  {
+    "id": "tz-041",
+    "text": "Which music style mixes Swahili and hip hop?",
+    "answer": "Bongo Flava",
+    "accept": [
+      "Bongo flava",
+      "Bongo"
+    ],
+    "reject": [
+      "Taarab"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bongo_Flava",
+    "checked": true
+  },
+  {
+    "id": "tz-042",
+    "text": "Which star sang \"Jeje\" and \"Waah!\"?",
+    "answer": "Diamond",
+    "accept": [
+      "Diamond Platnumz",
+      "Platnumz"
+    ],
+    "reject": [
+      "Harmonize",
+      "Ali Kiba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diamond_Platnumz",
+    "checked": true
+  },
+  {
+    "id": "tz-043",
+    "text": "Which orchestral sung style comes from Zanzibar?",
+    "answer": "Taarab",
+    "accept": [
+      "Tarab"
+    ],
+    "reject": [
+      "Rumba"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taarab",
+    "checked": true
+  },
+  {
+    "id": "tz-044",
+    "text": "Which writer born in Zanzibar won the 2021 Nobel?",
+    "answer": "Gurnah",
+    "accept": [
+      "Abdulrazak Gurnah"
+    ],
+    "reject": [
+      "Achebe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+    "checked": true
+  },
+  {
+    "id": "tz-045",
+    "text": "Which \"no worries\" phrase was sung by Timon and Pumbaa?",
+    "answer": "Hakuna matata",
+    "accept": [],
+    "reject": [
+      "Pole pole",
+      "Karibu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hakuna_matata",
+    "checked": true
+  },
+  {
+    "id": "tz-046",
+    "text": "Which marathon runner said his country sent him \"to finish\"?",
+    "answer": "Akhwari",
+    "accept": [
+      "John Stephen Akhwari"
+    ],
+    "reject": [
+      "Filbert Bayi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_Stephen_Akhwari",
+    "checked": true
+  },
+  {
+    "id": "tz-047",
+    "text": "Who broke the 1500 m world record in 1974?",
+    "answer": "Filbert Bayi",
+    "accept": [
+      "Bayi"
+    ],
+    "reject": [
+      "Akhwari"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Filbert_Bayi",
+    "checked": true
+  },
+  {
+    "id": "tz-048",
+    "text": "Which striker Mbwana played for Aston Villa?",
+    "answer": "Samatta",
+    "accept": [
+      "Mbwana Samatta"
+    ],
+    "reject": [
+      "Msuva"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mbwana_Samatta",
+    "checked": true
+  },
+  {
+    "id": "tz-049",
+    "text": "What are the footballers called: Taifa ...?",
+    "answer": "Stars",
+    "accept": [],
+    "reject": [
+      "Lions",
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tanzania_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "tz-050",
+    "text": "Who are Simba's great football rivals?",
+    "answer": "Yanga",
+    "accept": [
+      "Young Africans",
+      "Young Africans SC"
+    ],
+    "reject": [
+      "Azam"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Simba_S.C.",
+    "checked": true
+  }
+]

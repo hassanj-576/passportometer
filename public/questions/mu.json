@@ -1,0 +1,695 @@
+[
+  {
+    "id": "mu-001",
+    "text": "Which bird was wiped out here in the 1600s?",
+    "answer": "Dodo",
+    "accept": [
+      "The dodo"
+    ],
+    "reject": [
+      "Emu",
+      "Moa"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dodo",
+    "checked": true
+  },
+  {
+    "id": "mu-002",
+    "text": "Which country ruled Mauritius until 1968?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Portugal",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/British_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-003",
+    "text": "In which year did Mauritius become independent?",
+    "answer": "1968",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-004",
+    "text": "Which people named the island after a prince?",
+    "answer": "Dutch",
+    "accept": [
+      "The Dutch",
+      "Dutch people",
+      "Netherlands"
+    ],
+    "reject": [
+      "French",
+      "English"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dutch_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-005",
+    "text": "What was it called under the French: Isle de ...?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Bourbon",
+      "Maurice"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Isle_de_France_(Mauritius)",
+    "checked": true
+  },
+  {
+    "id": "mu-006",
+    "text": "Who was the first prime minister, with an airport named after him?",
+    "answer": "Ramgoolam",
+    "accept": [
+      "Seewoosagur Ramgoolam",
+      "Sir Seewoosagur Ramgoolam",
+      "SSR"
+    ],
+    "reject": [
+      "Jugnauth",
+      "Bérenger"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Seewoosagur_Ramgoolam",
+    "checked": true
+  },
+  {
+    "id": "mu-007",
+    "text": "Which UNESCO steps welcomed Indian workers?",
+    "answer": "Aapravasi Ghat",
+    "accept": [
+      "Aapravasi"
+    ],
+    "reject": [
+      "Le Morne"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aapravasi_Ghat",
+    "checked": true
+  },
+  {
+    "id": "mu-008",
+    "text": "What is the capital?",
+    "answer": "Port Louis",
+    "accept": [],
+    "reject": [
+      "Curepipe",
+      "Vacoas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Port_Louis",
+    "checked": true
+  },
+  {
+    "id": "mu-009",
+    "text": "Which mountain by the lagoon hid runaway slaves?",
+    "answer": "Le Morne",
+    "accept": [
+      "Le Morne Brabant",
+      "Morne Brabant"
+    ],
+    "reject": [
+      "Pieter Both"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Le_Morne_Brabant",
+    "checked": true
+  },
+  {
+    "id": "mu-010",
+    "text": "Which coloured earth is a tourist sight: the ... Coloured Earths?",
+    "answer": "Seven",
+    "accept": [
+      "7"
+    ],
+    "reject": [
+      "Three",
+      "Ten"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seven_Coloured_Earths",
+    "checked": true
+  },
+  {
+    "id": "mu-011",
+    "text": "Which second island is a quiet part of the country?",
+    "answer": "Rodrigues",
+    "accept": [],
+    "reject": [
+      "Réunion",
+      "Agaléga"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rodrigues",
+    "checked": true
+  },
+  {
+    "id": "mu-012",
+    "text": "Which highest mountain is in the south-west?",
+    "answer": "Black River",
+    "accept": [
+      "Black River Peak",
+      "Piton de la Petite Rivière Noire",
+      "Piton de la Rivière Noire",
+      "Petite Rivière Noire",
+      "Piton"
+    ],
+    "reject": [
+      "Pieter Both"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Piton_de_la_Petite_Rivi%C3%A8re_Noire",
+    "checked": true
+  },
+  {
+    "id": "mu-013",
+    "text": "Which northern resort town is called \"Big Bay\"?",
+    "answer": "Grand Baie",
+    "accept": [
+      "Grand Bay",
+      "Grande Baie"
+    ],
+    "reject": [
+      "Flic en Flac"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grand_Baie",
+    "checked": true
+  },
+  {
+    "id": "mu-014",
+    "text": "Which sacred crater lake do Hindus walk to?",
+    "answer": "Ganga Talao",
+    "accept": [
+      "Grand Bassin"
+    ],
+    "reject": [
+      "Tamarin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ganga_Talao",
+    "checked": true
+  },
+  {
+    "id": "mu-015",
+    "text": "Which island is the French neighbour to the west?",
+    "answer": "Réunion",
+    "accept": [
+      "Reunion",
+      "La Réunion"
+    ],
+    "reject": [
+      "Seychelles",
+      "Mayotte"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-016",
+    "text": "Which beach has a name like a dance step: Flic en ...?",
+    "answer": "Flac",
+    "accept": [],
+    "reject": [
+      "Flip"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flic-en-Flac",
+    "checked": true
+  },
+  {
+    "id": "mu-017",
+    "text": "Which island nature reserve has giant tortoises and rare birds?",
+    "answer": "Aigrettes",
+    "accept": [
+      "Île aux Aigrettes",
+      "Ile aux Aigrettes"
+    ],
+    "reject": [
+      "Île aux Cerfs"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%8Ele_aux_Aigrettes",
+    "checked": true
+  },
+  {
+    "id": "mu-018",
+    "text": "Which split-pea pancake is sold on the street?",
+    "answer": "Dholl puri",
+    "accept": [
+      "Dhal puri",
+      "Dal puri",
+      "Dholl",
+      "Dholpuri",
+      "Dhollpuri"
+    ],
+    "reject": [
+      "Roti",
+      "Crêpe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mu-019",
+    "text": "Which chilli fritters are a snack?",
+    "answer": "Gateau piment",
+    "accept": [
+      "Gâteau piment",
+      "Gateaux piments",
+      "Gato pima",
+      "Chilli cakes",
+      "Gato piman"
+    ],
+    "reject": [
+      "Samosa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mu-020",
+    "text": "Which tomato sauce dish is the Creole classic?",
+    "answer": "Rougaille",
+    "accept": [],
+    "reject": [
+      "Vindaye",
+      "Ketchup"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rougaille",
+    "checked": true
+  },
+  {
+    "id": "mu-021",
+    "text": "Which pickled mustard and turmeric fish is served cold?",
+    "answer": "Vindaye",
+    "accept": [],
+    "reject": [
+      "Vindaloo",
+      "Ceviche"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mu-022",
+    "text": "Which milky, basil-seed drink is pink?",
+    "answer": "Alouda",
+    "accept": [
+      "Falooda"
+    ],
+    "reject": [
+      "Lassi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mu-023",
+    "text": "Which crop covers much of the island?",
+    "answer": "Sugar cane",
+    "accept": [
+      "Sugar",
+      "Sugarcane"
+    ],
+    "reject": [
+      "Tea",
+      "Rice"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Agriculture_in_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-024",
+    "text": "Which spirit is made from sugar cane?",
+    "answer": "Rum",
+    "accept": [
+      "Rhum"
+    ],
+    "reject": [
+      "Gin",
+      "Vodka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-025",
+    "text": "Which spiced rice dish with potatoes is for weddings?",
+    "answer": "Biryani",
+    "accept": [
+      "Briani",
+      "Briyani"
+    ],
+    "reject": [
+      "Paella",
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "mu-026",
+    "text": "Which mythical bird is the best-known local beer?",
+    "answer": "Phoenix",
+    "accept": [],
+    "reject": [
+      "Flying Fish",
+      "Tusker"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phoenix_Beverages",
+    "checked": true
+  },
+  {
+    "id": "mu-027",
+    "text": "What currency is used?",
+    "answer": "Rupee",
+    "accept": [
+      "Mauritian rupee"
+    ],
+    "reject": [
+      "Euro",
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_rupee",
+    "checked": true
+  },
+  {
+    "id": "mu-028",
+    "text": "How many stripes are on the flag?",
+    "answer": "4",
+    "accept": [
+      "Four"
+    ],
+    "reject": [
+      "3",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-029",
+    "text": "What are the flag's colours: red, blue, yellow and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "White",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-030",
+    "text": "Which language does everyone speak at home?",
+    "answer": "Creole",
+    "accept": [
+      "Mauritian Creole",
+      "Kreol",
+      "Kreol Morisien",
+      "Morisien"
+    ],
+    "reject": [
+      "Hindi",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mauritian_Creole",
+    "checked": true
+  },
+  {
+    "id": "mu-031",
+    "text": "Which rare pink bird was saved from only ten?",
+    "answer": "Pink pigeon",
+    "accept": [
+      "Pigeon"
+    ],
+    "reject": [
+      "Flamingo",
+      "Parakeet"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pink_pigeon",
+    "checked": true
+  },
+  {
+    "id": "mu-032",
+    "text": "Which 1847 misprinted stamps are worth millions: \"Post ...\"?",
+    "answer": "Office",
+    "accept": [],
+    "reject": [
+      "Paid"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritius_%22Post_Office%22_stamps",
+    "checked": true
+  },
+  {
+    "id": "mu-033",
+    "text": "Which month has Independence Day?",
+    "answer": "March",
+    "accept": [],
+    "reject": [
+      "July",
+      "June"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Mauritius",
+    "checked": true
+  },
+  {
+    "id": "mu-034",
+    "text": "Which music and dance came from the slaves?",
+    "answer": "Sega",
+    "accept": [
+      "Séga"
+    ],
+    "reject": [
+      "Samba",
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sega_(genre)",
+    "checked": true
+  },
+  {
+    "id": "mu-035",
+    "text": "What do you call sega mixed with reggae?",
+    "answer": "Seggae",
+    "accept": [],
+    "reject": [
+      "Soca"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Seggae",
+    "checked": true
+  },
+  {
+    "id": "mu-036",
+    "text": "Which goatskin hand drum gives the beat?",
+    "answer": "Ravanne",
+    "accept": [],
+    "reject": [
+      "Djembe",
+      "Bongo"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ravanne",
+    "checked": true
+  },
+  {
+    "id": "mu-037",
+    "text": "Which 1998 Bollywood hit filmed scenes here: \"Kuch Kuch ... Hai\"?",
+    "answer": "Hota",
+    "accept": [
+      "Kuch Kuch Hota Hai",
+      "Hota Hai"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+    "checked": true
+  },
+  {
+    "id": "mu-038",
+    "text": "Which writer won the Nobel and holds a Mauritian passport?",
+    "answer": "Le Clézio",
+    "accept": [
+      "Le Clezio",
+      "J. M. G. Le Clézio",
+      "JMG Le Clezio",
+      "Leclezio"
+    ],
+    "reject": [
+      "Naipaul"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/J._M._G._Le_Cl%C3%A9zio",
+    "checked": true
+  },
+  {
+    "id": "mu-039",
+    "text": "Which Hindu piercing festival walks with kavadis?",
+    "answer": "Thaipusam",
+    "accept": [
+      "Cavadee",
+      "Thaipoosam Cavadee",
+      "Thaipoosam",
+      "Kavadi"
+    ],
+    "reject": [
+      "Holi",
+      "Diwali"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thaipusam",
+    "checked": true
+  },
+  {
+    "id": "mu-040",
+    "text": "Which animal races at the Champ de Mars?",
+    "answer": "Horses",
+    "accept": [
+      "Horse"
+    ],
+    "reject": [
+      "Dogs",
+      "Camels"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Champ_de_Mars_Racecourse",
+    "checked": true
+  },
+  {
+    "id": "mu-041",
+    "text": "Which boxer won the first Olympic medal, in 2008?",
+    "answer": "Bruno Julie",
+    "accept": [
+      "Julie"
+    ],
+    "reject": [
+      "Colin"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bruno_Julie",
+    "checked": true
+  },
+  {
+    "id": "mu-042",
+    "text": "What are the footballers called: Club M, or Les ...?",
+    "answer": "Dodos",
+    "accept": [],
+    "reject": [
+      "Tigres",
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mauritius_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mu-043",
+    "text": "Which racket sport won many African titles here?",
+    "answer": "Badminton",
+    "accept": [],
+    "reject": [
+      "Squash",
+      "Padel"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Badminton_at_the_African_Games",
+    "checked": true
+  },
+  {
+    "id": "mu-044",
+    "text": "Which cyclist Kim won a 2025 women's Liège classic?",
+    "answer": "Kim Le Court",
+    "accept": [
+      "Le Court",
+      "Kimberley Le Court"
+    ],
+    "reject": [
+      "Vos"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kimberley_Le_Court",
+    "checked": true
+  }
+]

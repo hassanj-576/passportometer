@@ -1,0 +1,735 @@
+[
+  {
+    "id": "bw-001",
+    "text": "Which country protected Botswana until 1966?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "Germany",
+      "Portugal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate",
+    "checked": true
+  },
+  {
+    "id": "bw-002",
+    "text": "What was Botswana called before independence?",
+    "answer": "Bechuanaland",
+    "accept": [],
+    "reject": [
+      "Basutoland",
+      "Rhodesia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate",
+    "checked": true
+  },
+  {
+    "id": "bw-003",
+    "text": "Who was the first president?",
+    "answer": "Seretse Khama",
+    "accept": [
+      "Khama",
+      "Sir Seretse Khama"
+    ],
+    "reject": [
+      "Masire",
+      "Mogae"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seretse_Khama",
+    "checked": true
+  },
+  {
+    "id": "bw-004",
+    "text": "In which year did Botswana become independent?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1980"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-005",
+    "text": "How many chiefs went to London in 1895 to ask for protection?",
+    "answer": "3",
+    "accept": [
+      "Three"
+    ],
+    "reject": [
+      "1",
+      "12"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Three_Dikgosi_Monument",
+    "checked": true
+  },
+  {
+    "id": "bw-006",
+    "text": "What is the capital?",
+    "answer": "Gaborone",
+    "accept": [],
+    "reject": [
+      "Francistown",
+      "Maun"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gaborone",
+    "checked": true
+  },
+  {
+    "id": "bw-007",
+    "text": "Which inland river delta is full of wildlife?",
+    "answer": "Okavango",
+    "accept": [
+      "Okavango Delta",
+      "The Okavango"
+    ],
+    "reject": [
+      "Nile",
+      "Chobe"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "checked": true
+  },
+  {
+    "id": "bw-008",
+    "text": "Which desert covers most of the country?",
+    "answer": "Kalahari",
+    "accept": [
+      "The Kalahari",
+      "Kgalagadi"
+    ],
+    "reject": [
+      "Namib",
+      "Sahara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+    "checked": true
+  },
+  {
+    "id": "bw-009",
+    "text": "Which park has the greatest crowds of elephants?",
+    "answer": "Chobe",
+    "accept": [
+      "Chobe National Park"
+    ],
+    "reject": [
+      "Kruger"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chobe_National_Park",
+    "checked": true
+  },
+  {
+    "id": "bw-010",
+    "text": "Which huge salt pans are in the north-east?",
+    "answer": "Makgadikgadi",
+    "accept": [
+      "Makgadikgadi Pans",
+      "Makgadikgadi Pan",
+      "Sua"
+    ],
+    "reject": [
+      "Etosha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makgadikgadi_Pan",
+    "checked": true
+  },
+  {
+    "id": "bw-011",
+    "text": "Which hills have 4,500 rock paintings?",
+    "answer": "Tsodilo",
+    "accept": [
+      "Tsodilo Hills"
+    ],
+    "reject": [
+      "Matobo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsodilo",
+    "checked": true
+  },
+  {
+    "id": "bw-012",
+    "text": "Which town is the gateway to the delta?",
+    "answer": "Maun",
+    "accept": [],
+    "reject": [
+      "Kasane"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maun%2C_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-013",
+    "text": "Which granite \"island\" of baobabs is in the pans?",
+    "answer": "Kubu",
+    "accept": [
+      "Kubu Island",
+      "Lekhubu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kubu_Island",
+    "checked": true
+  },
+  {
+    "id": "bw-014",
+    "text": "Which game reserve inside the delta did local people set up?",
+    "answer": "Moremi",
+    "accept": [
+      "Moremi Game Reserve"
+    ],
+    "reject": [
+      "Chobe"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moremi_Game_Reserve",
+    "checked": true
+  },
+  {
+    "id": "bw-015",
+    "text": "Which long new bridge crosses the Zambezi to Zambia?",
+    "answer": "Kazungula",
+    "accept": [
+      "Kazungula Bridge"
+    ],
+    "reject": [
+      "Beitbridge"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kazungula_Bridge",
+    "checked": true
+  },
+  {
+    "id": "bw-016",
+    "text": "Which river forms the border with South Africa?",
+    "answer": "Limpopo",
+    "accept": [
+      "The Limpopo"
+    ],
+    "reject": [
+      "Orange",
+      "Zambezi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Limpopo_River",
+    "checked": true
+  },
+  {
+    "id": "bw-017",
+    "text": "Which pounded meat dish is for weddings?",
+    "answer": "Seswaa",
+    "accept": [
+      "Chotlho",
+      "Loswao"
+    ],
+    "reject": [
+      "Biltong",
+      "Morogo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Seswaa",
+    "checked": true
+  },
+  {
+    "id": "bw-018",
+    "text": "Which stiff maize porridge is a staple?",
+    "answer": "Pap",
+    "accept": [
+      "Phaletšhe",
+      "Phaleche",
+      "Phaletshe",
+      "Papa"
+    ],
+    "reject": [
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bw-019",
+    "text": "Which porridge is made of sorghum?",
+    "answer": "Bogobe",
+    "accept": [
+      "Ting",
+      "Mabele"
+    ],
+    "reject": [
+      "Oats",
+      "Polenta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bw-020",
+    "text": "Which caterpillars are called phane?",
+    "answer": "Mopane",
+    "accept": [
+      "Mopane worms",
+      "Mopane worm"
+    ],
+    "reject": [
+      "Silkworms"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gonimbrasia_belina",
+    "checked": true
+  },
+  {
+    "id": "bw-021",
+    "text": "Which wild spinach-like leaves are cooked?",
+    "answer": "Morogo",
+    "accept": [],
+    "reject": [
+      "Kale",
+      "Lettuce"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Morogo",
+    "checked": true
+  },
+  {
+    "id": "bw-022",
+    "text": "Which fried dough balls are called magwinya, or fat ...?",
+    "answer": "Cakes",
+    "accept": [
+      "Fatcakes",
+      "Cake"
+    ],
+    "reject": [
+      "Pies",
+      "Buns"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vetkoek",
+    "checked": true
+  },
+  {
+    "id": "bw-023",
+    "text": "Which desert melon did the San drink from?",
+    "answer": "Tsamma",
+    "accept": [
+      "Tsamma melon",
+      "Watermelon"
+    ],
+    "reject": [
+      "Papaya",
+      "Honeydew"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Watermelon",
+    "checked": true
+  },
+  {
+    "id": "bw-024",
+    "text": "Which carton sorghum beer is shaken first?",
+    "answer": "Chibuku",
+    "accept": [
+      "Shake Shake",
+      "Chibuku Shake Shake"
+    ],
+    "reject": [
+      "Castle"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chibuku",
+    "checked": true
+  },
+  {
+    "id": "bw-025",
+    "text": "Which meat is a proud export?",
+    "answer": "Beef",
+    "accept": [],
+    "reject": [
+      "Pork",
+      "Chicken"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-026",
+    "text": "What currency is used?",
+    "answer": "Pula",
+    "accept": [
+      "Botswana pula"
+    ],
+    "reject": [
+      "Rand",
+      "Kwacha"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Botswana_pula",
+    "checked": true
+  },
+  {
+    "id": "bw-027",
+    "text": "What does the word \"pula\" mean?",
+    "answer": "Rain",
+    "accept": [],
+    "reject": [
+      "Gold",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Botswana_pula",
+    "checked": true
+  },
+  {
+    "id": "bw-028",
+    "text": "Which striped animal is the national one?",
+    "answer": "Zebra",
+    "accept": [
+      "Zebras"
+    ],
+    "reject": [
+      "Giraffe",
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-029",
+    "text": "Which gems made the country rich?",
+    "answer": "Diamonds",
+    "accept": [
+      "Diamond"
+    ],
+    "reject": [
+      "Emeralds",
+      "Rubies"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-030",
+    "text": "Which mine is the richest in the world?",
+    "answer": "Jwaneng",
+    "accept": [],
+    "reject": [
+      "Orapa",
+      "Letlhakane"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jwaneng_diamond_mine",
+    "checked": true
+  },
+  {
+    "id": "bw-031",
+    "text": "Which language does nearly everyone speak?",
+    "answer": "Setswana",
+    "accept": [
+      "Tswana"
+    ],
+    "reject": [
+      "English",
+      "Zulu"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tswana_language",
+    "checked": true
+  },
+  {
+    "id": "bw-032",
+    "text": "What do you call one person from Botswana?",
+    "answer": "Motswana",
+    "accept": [],
+    "reject": [
+      "Batswana",
+      "Botswanan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-033",
+    "text": "What do you call the people, in the plural?",
+    "answer": "Batswana",
+    "accept": [],
+    "reject": [
+      "Motswana",
+      "Basotho"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-034",
+    "text": "What is a village meeting place called?",
+    "answer": "Kgotla",
+    "accept": [
+      "Lekgotla"
+    ],
+    "reject": [
+      "Kraal",
+      "Indaba"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kgotla",
+    "checked": true
+  },
+  {
+    "id": "bw-035",
+    "text": "What main colour is the flag?",
+    "answer": "Blue",
+    "accept": [
+      "Light blue"
+    ],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-036",
+    "text": "Which month has Independence Day?",
+    "answer": "September",
+    "accept": [],
+    "reject": [
+      "June",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-037",
+    "text": "Which detective of the No. 1 Ladies' agency is from here?",
+    "answer": "Ramotswe",
+    "accept": [
+      "Precious Ramotswe",
+      "Mma Ramotswe",
+      "Precious"
+    ],
+    "reject": [
+      "Miss Marple"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_No._1_Ladies'_Detective_Agency",
+    "checked": true
+  },
+  {
+    "id": "bw-038",
+    "text": "Who wrote \"The No. 1 Ladies' Detective Agency\"?",
+    "answer": "McCall Smith",
+    "accept": [
+      "Alexander McCall Smith"
+    ],
+    "reject": [
+      "Agatha Christie"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_No._1_Ladies'_Detective_Agency",
+    "checked": true
+  },
+  {
+    "id": "bw-039",
+    "text": "Which writer in Serowe wrote \"Maru\"?",
+    "answer": "Bessie Head",
+    "accept": [
+      "Head"
+    ],
+    "reject": [
+      "Unity Dow"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bessie_Head",
+    "checked": true
+  },
+  {
+    "id": "bw-040",
+    "text": "Which film tells of Seretse and Ruth: \"A United ...\"?",
+    "answer": "Kingdom",
+    "accept": [],
+    "reject": [
+      "Nation"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A_United_Kingdom",
+    "checked": true
+  },
+  {
+    "id": "bw-041",
+    "text": "Which first people of the Kalahari speak with clicks?",
+    "answer": "San",
+    "accept": [
+      "Bushmen",
+      "Basarwa",
+      "The San"
+    ],
+    "reject": [
+      "Himba",
+      "Zulu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/San_peoples",
+    "checked": true
+  },
+  {
+    "id": "bw-042",
+    "text": "Which woven craft comes from palm leaves in Etsha?",
+    "answer": "Baskets",
+    "accept": [
+      "Basket",
+      "Basketry"
+    ],
+    "reject": [
+      "Carpets"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Botswana",
+    "checked": true
+  },
+  {
+    "id": "bw-043",
+    "text": "Which sprinter won the first gold, 200 m in Paris?",
+    "answer": "Letsile Tebogo",
+    "accept": [
+      "Tebogo",
+      "Letsile"
+    ],
+    "reject": [
+      "Amos"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+    "checked": true
+  },
+  {
+    "id": "bw-044",
+    "text": "Which runner won 800 m silver at 18 in London?",
+    "answer": "Nijel Amos",
+    "accept": [
+      "Amos"
+    ],
+    "reject": [
+      "Tebogo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nijel_Amos",
+    "checked": true
+  },
+  {
+    "id": "bw-045",
+    "text": "Which woman was world 400 m champion in 2011?",
+    "answer": "Amantle Montsho",
+    "accept": [
+      "Montsho"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amantle_Montsho",
+    "checked": true
+  },
+  {
+    "id": "bw-046",
+    "text": "What are the footballers called?",
+    "answer": "Zebras",
+    "accept": [
+      "The Zebras"
+    ],
+    "reject": [
+      "Lions",
+      "Elephants"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Botswana_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bw-047",
+    "text": "Which relay did the men win at the 2025 world championships?",
+    "answer": "4x400 m",
+    "accept": [
+      "4x400",
+      "4 x 400",
+      "400",
+      "4 × 400 metres",
+      "4x400 metres"
+    ],
+    "reject": [
+      "4x100"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2025_World_Athletics_Championships_%E2%80%93_Men's_4_%C3%97_400_metres_relay",
+    "checked": true
+  }
+]
