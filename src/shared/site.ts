@@ -5,5 +5,6 @@ const fromNode = typeof process === "undefined" ? undefined : process.env.VITE_S
 export const SITE = {
   name: "Passportometer",
   tagline: "Are you passport worthy?",
+  maker: { handle: "@hj576", x: "https://x.com/hj576", linkedin: "https://www.linkedin.com/in/shjalil/" },
   url: (fromBuild ?? fromNode ?? "http://localhost:5173").replace(/\/$/, ""),
 };

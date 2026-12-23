@@ -1,3 +1,5 @@
+import { SITE } from "../shared/site.ts";
+
 type Child = Node | string | null | false;
 
 /** Makes an element. Keys starting with "on" are event listeners; the rest are attributes. */
@@ -17,6 +19,11 @@ export function h<K extends keyof HTMLElementTagNameMap>(
 }
 
 export const flag = (code: string) => h("img", { class: "flag", src: `/flags/${code}.svg`, alt: "" });
+
+export function credit(): HTMLElement {
+  const link = (href: string, label: string) => h("a", { href, target: "_blank", rel: "noopener" }, label);
+  return h("p", { class: "credit" }, "Made by ", link(SITE.maker.x, SITE.maker.handle), " · ", link(SITE.maker.linkedin, "LinkedIn"));
+}
 
 export const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 

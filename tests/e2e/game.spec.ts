@@ -13,6 +13,7 @@ test("skipping everything gives Traitor", async ({ page }) => {
   await visit(page, "pk");
   await play(page, () => null);
   await expect(page.getByRole("img", { name: "Traitor, 0 out of 10" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "@hj576" })).toBeVisible();
 });
 
 test("running out of time marks what was typed", async ({ page }) => {
@@ -268,3 +269,10 @@ test("the landing page shows the game's name", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Are you passport worthy?" })).toBeVisible();
   await expect(page).toHaveTitle("Passportometer");
 });
+
+for (const [name, path] of [["landing page", "/"], ["shared result", "/pk/3"]] as const)
+  test(`the ${name} links to the maker`, async ({ page }) => {
+    await visit(page, "pk", path);
+    await expect(page.getByRole("link", { name: "@hj576" })).toHaveAttribute("href", "https://x.com/hj576");
+    await expect(page.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/shjalil/");
+  });

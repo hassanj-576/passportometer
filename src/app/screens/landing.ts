@@ -2,7 +2,7 @@ import { COUNTRIES } from "../../shared/countries.ts";
 import { normalise } from "../../shared/marking.ts";
 import { SITE } from "../../shared/site.ts";
 import type { Country } from "../../shared/types.ts";
-import { flag, h } from "../dom.ts";
+import { credit, flag, h } from "../dom.ts";
 
 interface LandingProps {
   /** The visitor's country, or null if it isn't known. */
@@ -28,6 +28,7 @@ export function showLanding(root: HTMLElement, { country, missing, onPick, onSta
         h("p", {}, "10 questions, 15 seconds each. Spelling can be a bit off."),
         h("button", { class: "main", type: "button", onclick: () => onStart(c) }, "Start"),
         h("button", { class: "quiet", type: "button", onclick: () => showList("Pick your passport", true) }, "Not your country?"),
+        credit(),
       ),
     );
   }

@@ -29,6 +29,9 @@ button, a { cursor: pointer; touch-action: manipulation; }
 .flag { border-radius: 50%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 0 0 3px #fff; }
 .checking { margin: auto; font-size: 22px; }
 
+.credit { font-size: 16px; }
+.credit a { color: inherit; font-weight: 600; text-underline-offset: 3px; display: inline-block; padding: 6px 2px; }
+
 /* Landing */
 .brand { background: #fff; border-radius: 99px; padding: 5px 18px; font-weight: 600; }
 .landing { display: grid; justify-items: center; gap: 18px; text-align: center; }

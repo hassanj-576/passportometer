@@ -1,7 +1,7 @@
 import { stampSvg } from "../../shared/card.ts";
 import { RANKS } from "../../shared/ranks.ts";
 import type { Country } from "../../shared/types.ts";
-import { flag, h } from "../dom.ts";
+import { credit, flag, h } from "../dom.ts";
 import { showShare } from "../share.ts";
 
 /** The open passport with its big stamp. */
@@ -26,7 +26,7 @@ export function showVerdict(root: HTMLElement, { country, score, onAgain }: Verd
   root.replaceChildren(
     h("div", { class: "screen verdict" },
       passport(country, score),
-      h("div", { class: "after" }, share, h("button", { class: "quiet", type: "button", onclick: onAgain }, "Go again")),
+      h("div", { class: "after" }, share, h("button", { class: "quiet", type: "button", onclick: onAgain }, "Go again"), credit()),
     ),
   );
   void showShare(share, country, score);
