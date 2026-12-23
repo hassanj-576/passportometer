@@ -46,3 +46,11 @@ test("a long site address still fits the wide card", () => {
   const [, size, text] = /font-size="(\d+)"[^>]*>(Are you passport[^<]*)</.exec(svg)!;
   expect(Number(size) * text!.length * 0.56).toBeLessThanOrEqual(1100);
 });
+
+test("every published page carries the visitor statistics once", () => {
+  const index = "<html><head></head><body></body></html>";
+  for (const html of [homeHtml(index, "https://x.dev"), resultHtml(index, findCountry("pk")!, 3, "https://x.dev")]) {
+    expect(html.split("static.cloudflareinsights.com/beacon.min.js")).toHaveLength(2);
+    expect(html).toContain(`data-cf-beacon='{"token": "9674da16007244dc9f20cee4e3269352"}'`);
+  }
+});

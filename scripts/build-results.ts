@@ -7,6 +7,9 @@ import { RANKS } from "../src/shared/ranks.ts";
 import { SITE } from "../src/shared/site.ts";
 import type { Country } from "../src/shared/types.ts";
 
+// Added when building, so playing locally and running the tests are not counted.
+const STATISTICS = `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9674da16007244dc9f20cee4e3269352"}'></script>`;
+
 function withPreview(index: string, title: string, image: string, page: string): string {
   const text = title.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
   const tags = [
@@ -21,7 +24,9 @@ function withPreview(index: string, title: string, image: string, page: string):
     `<meta name="twitter:title" content="${text}" />`,
     `<meta name="twitter:image" content="${image}" />`,
   ];
-  return index.replace("</head>", () => `${tags.join("\n    ")}\n  </head>`);
+  return index
+    .replace("</head>", () => `${tags.join("\n    ")}\n  </head>`)
+    .replace("</body>", () => `  ${STATISTICS}\n  </body>`);
 }
 
 export function resultHtml(index: string, country: Country, score: number, siteUrl: string): string {
