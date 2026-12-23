@@ -1,0 +1,680 @@
+[
+  {
+    "id": "pk-001",
+    "text": "In which year did Pakistan become independent?",
+    "answer": "1947",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-002",
+    "text": "Who is known in Pakistan as Quaid-e-Azam, the Great Leader?",
+    "answer": "Jinnah",
+    "accept": [
+      "Muhammad Ali Jinnah",
+      "Mohammad Ali Jinnah",
+      "Mohammed Ali Jinnah",
+      "M. A. Jinnah"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+    "checked": true
+  },
+  {
+    "id": "pk-003",
+    "text": "Which ancient Indus city's name is often translated as \"Mound of the Dead\"?",
+    "answer": "Mohenjo-daro",
+    "accept": [
+      "Moenjodaro",
+      "Mohenjodaro",
+      "Moen jo Daro"
+    ],
+    "reject": [
+      "Harappa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+    "checked": true
+  },
+  {
+    "id": "pk-004",
+    "text": "Which Mughal emperor built Lahore's Badshahi Mosque?",
+    "answer": "Aurangzeb",
+    "accept": [
+      "Alamgir",
+      "Aurangzeb Alamgir"
+    ],
+    "reject": [
+      "Akbar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Badshahi_Mosque",
+    "checked": true
+  },
+  {
+    "id": "pk-005",
+    "text": "Who was Pakistan's first prime minister?",
+    "answer": "Liaquat Ali",
+    "accept": [
+      "Liaquat Ali Khan",
+      "Liaqat Ali Khan",
+      "Liaquat"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-006",
+    "text": "What was the city of Faisalabad formerly called?",
+    "answer": "Lyallpur",
+    "accept": [
+      "Lyalpur",
+      "Layallpur"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Faisalabad",
+    "checked": true
+  },
+  {
+    "id": "pk-007",
+    "text": "Who wrote \"Now or Never\", the 1933 pamphlet calling for Pakistan?",
+    "answer": "Rahmat Ali",
+    "accept": [
+      "Choudhry Rahmat Ali",
+      "Chaudhry Rahmat Ali",
+      "Chaudhary Rahmat Ali"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Choudhry_Rahmat_Ali",
+    "checked": true
+  },
+  {
+    "id": "pk-008",
+    "text": "Who captained Pakistan to the 1992 Cricket World Cup title?",
+    "answer": "Imran Khan",
+    "accept": [
+      "Imran"
+    ],
+    "reject": [
+      "Younis Khan"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "pk-009",
+    "text": "Which fast bowler was nicknamed the Rawalpindi Express?",
+    "answer": "Shoaib Akhtar",
+    "accept": [
+      "Shoaib",
+      "Akhtar"
+    ],
+    "reject": [
+      "Shoaib Malik"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar",
+    "checked": true
+  },
+  {
+    "id": "pk-010",
+    "text": "Which sport is widely called Pakistan's national sport?",
+    "answer": "Hockey",
+    "accept": [
+      "Field hockey"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-011",
+    "text": "Jahangir Khan was a world champion in which sport?",
+    "answer": "Squash",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jahangir_Khan",
+    "checked": true
+  },
+  {
+    "id": "pk-012",
+    "text": "Which athlete won javelin gold for Pakistan at Paris 2024?",
+    "answer": "Arshad Nadeem",
+    "accept": [
+      "Arshad",
+      "Nadeem"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arshad_Nadeem",
+    "checked": true
+  },
+  {
+    "id": "pk-013",
+    "text": "Which Punjabi city is famous for making the world's footballs?",
+    "answer": "Sialkot",
+    "accept": [],
+    "reject": [
+      "Sahiwal"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sialkot",
+    "checked": true
+  },
+  {
+    "id": "pk-014",
+    "text": "Which team did Pakistan beat in the 1992 Cricket World Cup final?",
+    "answer": "England",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "pk-015",
+    "text": "Who hit a last-ball six to beat India in Sharjah in 1986?",
+    "answer": "Javed Miandad",
+    "accept": [
+      "Miandad",
+      "Javed"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Javed_Miandad",
+    "checked": true
+  },
+  {
+    "id": "pk-016",
+    "text": "What is Pakistan's national fruit?",
+    "answer": "Mango",
+    "accept": [
+      "Mangoes",
+      "Aam"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mango",
+    "checked": true
+  },
+  {
+    "id": "pk-017",
+    "text": "What juice is Pakistan's national drink?",
+    "answer": "Sugarcane",
+    "accept": [
+      "Sugarcane juice",
+      "Sugar cane",
+      "Ganna",
+      "Ganne ka ras",
+      "Ganne ka juice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sugarcane_juice",
+    "checked": true
+  },
+  {
+    "id": "pk-018",
+    "text": "Which slow-cooked stew takes its name from the Arabic word for morning?",
+    "answer": "Nihari",
+    "accept": [
+      "Nehari"
+    ],
+    "reject": [
+      "Haleem"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nihari",
+    "checked": true
+  },
+  {
+    "id": "pk-019",
+    "text": "Which flat minced meat patty is a famous Peshawar speciality?",
+    "answer": "Chapli kebab",
+    "accept": [
+      "Chapli",
+      "Chapli kabab",
+      "Peshawari kebab"
+    ],
+    "reject": [
+      "Seekh kebab"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chapli_kebab",
+    "checked": true
+  },
+  {
+    "id": "pk-020",
+    "text": "Which red rose syrup is made by Hamdard?",
+    "answer": "Rooh Afza",
+    "accept": [
+      "Ruh Afza",
+      "Roohafza"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rooh_Afza",
+    "checked": true
+  },
+  {
+    "id": "pk-021",
+    "text": "Which Baloch dish is traditionally lamb, marinated in little more than salt?",
+    "answer": "Sajji",
+    "accept": [
+      "Saji"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sajji",
+    "checked": true
+  },
+  {
+    "id": "pk-022",
+    "text": "Which Pakistani music show, sponsored by a soft drink, launched in 2008?",
+    "answer": "Coke Studio",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Coke_Studio_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-023",
+    "text": "Which band sang \"Dil Dil Pakistan\"?",
+    "answer": "Vital Signs",
+    "accept": [
+      "Vital Sign"
+    ],
+    "reject": [
+      "Junoon"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dil_Dil_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-024",
+    "text": "Which Lahore band is known as a pioneer of Sufi rock?",
+    "answer": "Junoon",
+    "accept": [
+      "Junun"
+    ],
+    "reject": [
+      "Strings"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Junoon_(band)",
+    "checked": true
+  },
+  {
+    "id": "pk-025",
+    "text": "Who composed the music for Pakistan's national anthem?",
+    "answer": "Ahmed Chagla",
+    "accept": [
+      "Chagla",
+      "Ahmed G. Chagla",
+      "Ahmad G. Chagla",
+      "Ahmed Ghulamali Chagla"
+    ],
+    "reject": [
+      "Hafeez Jalandhari"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qaumi_Taranah",
+    "checked": true
+  },
+  {
+    "id": "pk-026",
+    "text": "Which Pakistani film won a Cannes Jury Prize in 2022?",
+    "answer": "Joyland",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Joyland_(film)",
+    "checked": true
+  },
+  {
+    "id": "pk-027",
+    "text": "Which Pakistani filmmaker has won two Oscars for documentaries?",
+    "answer": "Sharmeen Obaid",
+    "accept": [
+      "Sharmeen Obaid-Chinoy",
+      "Sharmeen",
+      "Obaid-Chinoy"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sharmeen_Obaid-Chinoy",
+    "checked": true
+  },
+  {
+    "id": "pk-028",
+    "text": "What is the capital of Pakistan?",
+    "answer": "Islamabad",
+    "accept": [],
+    "reject": [
+      "Faisalabad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Islamabad",
+    "checked": true
+  },
+  {
+    "id": "pk-029",
+    "text": "Which city is nicknamed the City of Lights?",
+    "answer": "Karachi",
+    "accept": [],
+    "reject": [
+      "Lahore"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Karachi",
+    "checked": true
+  },
+  {
+    "id": "pk-030",
+    "text": "Which mountain pass links Peshawar with Afghanistan?",
+    "answer": "Khyber",
+    "accept": [
+      "Khyber Pass",
+      "Khaibar"
+    ],
+    "reject": [
+      "Khunjerab",
+      "Bolan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khyber_Pass",
+    "checked": true
+  },
+  {
+    "id": "pk-031",
+    "text": "What is Pakistan's largest province by area?",
+    "answer": "Balochistan",
+    "accept": [
+      "Baluchistan"
+    ],
+    "reject": [
+      "Punjab"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Balochistan,_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "pk-032",
+    "text": "Which city is known as the City of Saints?",
+    "answer": "Multan",
+    "accept": [],
+    "reject": [
+      "Mardan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Multan",
+    "checked": true
+  },
+  {
+    "id": "pk-033",
+    "text": "Which Punjab salt mine is the second largest in the world?",
+    "answer": "Khewra",
+    "accept": [
+      "Khewra Salt Mine"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khewra_Salt_Mine",
+    "checked": true
+  },
+  {
+    "id": "pk-034",
+    "text": "Which port town did Pakistan buy from Oman in 1958?",
+    "answer": "Gwadar",
+    "accept": [
+      "Gwader"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gwadar",
+    "checked": true
+  },
+  {
+    "id": "pk-035",
+    "text": "Which Pakistani is the youngest Nobel Prize winner ever?",
+    "answer": "Malala",
+    "accept": [
+      "Malala Yousafzai",
+      "Yousafzai"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+    "checked": true
+  },
+  {
+    "id": "pk-036",
+    "text": "Which physicist was the first Pakistani to win a Nobel Prize?",
+    "answer": "Abdus Salam",
+    "accept": [
+      "Salam",
+      "Abdul Salam"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdus_Salam",
+    "checked": true
+  },
+  {
+    "id": "pk-037",
+    "text": "Who founded the world's largest volunteer ambulance network?",
+    "answer": "Edhi",
+    "accept": [
+      "Abdul Sattar Edhi",
+      "Sattar Edhi"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdul_Sattar_Edhi",
+    "checked": true
+  },
+  {
+    "id": "pk-038",
+    "text": "Who was the first woman elected to lead a Muslim-majority country?",
+    "answer": "Benazir Bhutto",
+    "accept": [
+      "Benazir",
+      "Bhutto"
+    ],
+    "reject": [
+      "Fatima Bhutto"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+    "checked": true
+  },
+  {
+    "id": "pk-039",
+    "text": "Which writer is known as Pakistan's national poet?",
+    "answer": "Allama Iqbal",
+    "accept": [
+      "Iqbal",
+      "Muhammad Iqbal"
+    ],
+    "reject": [
+      "Faiz"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Iqbal",
+    "checked": true
+  },
+  {
+    "id": "pk-040",
+    "text": "What is Pakistan's national flower?",
+    "answer": "Jasmine",
+    "accept": [
+      "Chambeli",
+      "Chameli",
+      "Yasmin",
+      "Poet's jasmine"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jasmine",
+    "checked": true
+  },
+  {
+    "id": "pk-041",
+    "text": "What is Pakistan's national animal?",
+    "answer": "Markhor",
+    "accept": [
+      "Markhoor"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Markhor",
+    "checked": true
+  },
+  {
+    "id": "pk-042",
+    "text": "What currency do people use in Pakistan?",
+    "answer": "Rupee",
+    "accept": [
+      "Rupees",
+      "Pakistani rupee",
+      "PKR"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pakistani_rupee",
+    "checked": true
+  },
+  {
+    "id": "pk-043",
+    "text": "Pakistan is famous for covering which vehicles in colourful painted art?",
+    "answer": "Trucks",
+    "accept": [
+      "Truck",
+      "Lorries",
+      "Lorry"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+    "checked": true
+  },
+  {
+    "id": "pk-044",
+    "text": "What is Pakistan's national outfit, a long shirt over loose trousers?",
+    "answer": "Shalwar kameez",
+    "accept": [
+      "Salwar kameez",
+      "Shalwar qameez",
+      "Shalwar"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shalwar_kameez",
+    "checked": true
+  },
+  {
+    "id": "pk-045",
+    "text": "What is Pakistan's national tree?",
+    "answer": "Deodar",
+    "accept": [
+      "Deodar cedar",
+      "Cedar",
+      "Himalayan cedar"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cedrus_deodara",
+    "checked": true
+  },
+  {
+    "id": "pk-046",
+    "text": "Which spring festival fills Lahore's sky with kites?",
+    "answer": "Basant",
+    "accept": [
+      "Basant Panchami",
+      "Jashn-e-Baharan"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Basant_(festival)",
+    "checked": true
+  },
+  {
+    "id": "pk-047",
+    "text": "What is Pakistan's international dialling code?",
+    "answer": "92",
+    "accept": [
+      "+92",
+      "0092"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Pakistan",
+    "checked": true
+  }
+]

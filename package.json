@@ -6,7 +6,8 @@
     "dev": "vite",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "check:questions": "tsx scripts/check-questions.ts"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
