@@ -2,10 +2,16 @@ import type { Country } from "./types.ts";
 
 export const COUNTRIES: Country[] = [
   { code: "ar", name: "Argentina", tint: "#cfe6fa", accent: "#a87100", ink: "#1f4468", ready: false },
+  { code: "au", name: "Australia", aliases: ["Aussie", "Oz"], tint: "#e3e9a0", accent: "#6b7312", ink: "#3c410a", ready: true },
+  { code: "bd", name: "Bangladesh", tint: "#c2ece6", accent: "#0e7a6e", ink: "#0d4a44", ready: true },
+  { code: "ca", name: "Canada", tint: "#f8d0dc", accent: "#b3264f", ink: "#66132d", ready: true },
   { code: "in", name: "India", aliases: ["Bharat"], tint: "#ffe0bf", accent: "#b8570f", ink: "#6a3208", ready: true },
+  { code: "id", name: "Indonesia", tint: "#f3d3c3", accent: "#b0452a", ink: "#5f2312", ready: true },
+  { code: "ke", name: "Kenya", tint: "#e6d5c3", accent: "#8a5a2b", ink: "#4a2e12", ready: true },
   { code: "ng", name: "Nigeria", aliases: ["Naija"], tint: "#d3efb5", accent: "#4c8020", ink: "#2b4a12", ready: true },
   { code: "pk", name: "Pakistan", tint: "#bfe8d2", accent: "#1d7a4c", ink: "#17543a", ready: true },
   { code: "ph", name: "Philippines", the: true, aliases: ["Pilipinas"], tint: "#ffeaa3", accent: "#9a7200", ink: "#5a4300", ready: true },
+  { code: "za", name: "South Africa", aliases: ["RSA", "Mzansi"], tint: "#f2cfee", accent: "#9a3d92", ink: "#571f52", ready: true },
   { code: "tr", name: "Türkiye", aliases: ["Turkey"], tint: "#ffd3d0", accent: "#c8323a", ink: "#6b1a20", ready: false },
   { code: "gb", name: "United Kingdom", the: true, aliases: ["UK", "Great Britain", "England", "Scotland", "Wales", "Northern Ireland"], tint: "#e4d6f7", accent: "#6b46a8", ink: "#3d2568", ready: true },
   { code: "us", name: "United States", the: true, aliases: ["USA", "America"], tint: "#d3dcfb", accent: "#3b55b5", ink: "#1f2f6b", ready: true },

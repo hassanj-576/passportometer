@@ -1,0 +1,121 @@
+In which year did Canada become a country?|1867|||hi e|Canadian Confederation|1867
+Who was Canada's first prime minister?|Macdonald|John A. Macdonald;Sir John A. Macdonald;John Macdonald;MacDonald|Laurier|hi e|John A. Macdonald|first prime minister
+Which French explorer founded Quebec City in 1608?|Champlain|Samuel de Champlain|Cartier|hi m|Samuel de Champlain|1608
+Which explorer claimed Canada for France in 1534?|Jacques Cartier|Cartier|Champlain|hi m|Jacques Cartier|1534
+The 1759 battle for Quebec was fought on the Plains of ...?|Abraham|Plains of Abraham;The Plains of Abraham||hi m|Battle of the Plains of Abraham|1759
+Which 1917 battle is a symbol of Canada at war?|Vimy Ridge|Vimy;Battle of Vimy Ridge|Passchendaele|hi m|Battle of Vimy Ridge|1917
+Which beach did Canadian troops storm on D-Day?|Juno|Juno Beach|Omaha;Gold;Sword|hi m|Juno Beach|Canad
+Which 1890s gold rush drew crowds to the Yukon?|Klondike|Klondike Gold Rush||hi e|Klondike Gold Rush|Yukon
+Which province joined last, in 1949?|Newfoundland|Newfoundland and Labrador;NL|Alberta|hi m|Newfoundland and Labrador|1949
+Which territory was created in 1999?|Nunavut||Yukon|hi m|Nunavut|1999
+Which company, founded in 1670, traded furs for blankets?|Hudson's Bay|Hudson's Bay Company;HBC;The Bay;Hudsons Bay Company||hi e|Hudson's Bay Company|1670
+Which Métis leader was hanged in 1885?|Louis Riel|Riel|Gabriel Dumont|hi h|Louis Riel|1885
+Who warned the British about an American attack in 1813?|Laura Secord|Secord||hi h|Laura Secord|1813
+Which city was wrecked by a ship explosion in 1917?|Halifax||St. John's|hi h|Halifax Explosion|Halifax
+Which Norse explorer named a land he called Vinland?|Leif Erikson|Leif Ericson;Leif Eriksson;Erikson;Leif|Erik the Red|hi h|Leif Erikson|Vinland
+In which year was the maple leaf flag adopted?|1965||1967|hi h|Flag of Canada|1965
+What is the capital of Canada?|Ottawa||Toronto;Montreal|pl e|Ottawa|capital
+What is Canada's largest city?|Toronto|T.O.;The Six|Montreal|pl e|Toronto|most populous
+What is the largest province by area?|Quebec|Québec|Ontario|pl m|Quebec|largest province
+What is the smallest province?|PEI|Prince Edward Island;P.E.I.|Nova Scotia|pl e|Prince Edward Island|smallest province
+Which waterfalls lie on the Ontario border?|Niagara|Niagara Falls||pl e|Niagara Falls|Ontario
+Which Alberta national park is Canada's oldest?|Banff|Banff National Park|Jasper|pl e|Banff National Park|oldest~first national park
+What is the capital of British Columbia?|Victoria||Vancouver|pl m|Victoria, British Columbia|capital
+What is the capital of Saskatchewan?|Regina||Saskatoon|pl m|Regina, Saskatchewan|capital
+What is the capital of Manitoba?|Winnipeg|||pl m|Winnipeg|capital
+What is the capital of Yukon?|Whitehorse||Yellowknife;Dawson City|pl h|Whitehorse|capital
+What is the capital of the Northwest Territories?|Yellowknife||Whitehorse|pl h|Yellowknife|capital
+What is the capital of Nunavut?|Iqaluit|||pl h|Iqaluit|capital
+What is the capital of New Brunswick?|Fredericton||Moncton;Saint John|pl h|Fredericton|capital
+What is Canada's highest mountain?|Mount Logan|Logan;Mt Logan|Robson;Mount Robson|pl m|Mount Logan|highest
+What is Canada's largest island?|Baffin|Baffin Island|Vancouver Island;Ellesmere|pl m|Baffin Island|largest island
+Which bay has the highest tides in the world?|Bay of Fundy|Fundy|Hudson Bay|pl m|Bay of Fundy|tid
+Which Manitoba town is the polar bear capital of the world?|Churchill|||pl m|Churchill, Manitoba|polar bear
+Which Toronto tower was once the world's tallest?|CN Tower|The CN Tower||pl e|CN Tower|tallest
+Which turquoise lake sits below a grand château in Banff?|Lake Louise|Louise|Moraine Lake|pl e|Lake Louise (Alberta)|Banff
+Which Alberta city hosts the Stampede?|Calgary||Edmonton|pl e|Calgary Stampede|Calgary
+Which city has the largest French-speaking population?|Montreal|Montréal|Quebec City|pl e|Montreal|French
+Which mall in Edmonton was once the world's largest?|West Edmonton|West Edmonton Mall;WEM||pl m|West Edmonton Mall|world's largest.{0,30}mall~largest (shopping )?mall in the world
+Which Vancouver park is bigger than Central Park and edged by a seawall?|Stanley Park|Stanley||pl m|Stanley Park|seawall
+Which Ottawa canal becomes a giant skating rink?|Rideau|Rideau Canal||pl m|Rideau Canal|skat
+Which long bridge links PEI to New Brunswick?|Confederation|Confederation Bridge||pl m|Confederation Bridge|Prince Edward Island
+Which Alberta badlands town is full of dinosaur fossils?|Drumheller|||pl h|Drumheller|dinosaur
+Which hockey player is called The Great One?|Wayne Gretzky|Gretzky|Mario Lemieux|sp e|Wayne Gretzky|The Great One
+What trophy do NHL teams play for?|Stanley Cup|The Stanley Cup;Lord Stanley's Cup|Grey Cup|sp e|Stanley Cup|NHL~National Hockey League
+What trophy do CFL teams play for?|Grey Cup|The Grey Cup|Stanley Cup|sp m|Grey Cup|Canadian Football League
+What is the national winter sport?|Hockey|Ice hockey|Lacrosse|sp e|National symbols of Canada|hockey
+What is the national summer sport?|Lacrosse||Hockey|sp m|National symbols of Canada|lacrosse
+Which NHL team has won the most Stanley Cups?|Canadiens|Montreal Canadiens;Montreal;Habs|Toronto Maple Leafs|sp e|Montreal Canadiens|Stanley Cup.{0,80}more~more.{0,80}Stanley Cup~most
+Who scored the golden goal at Vancouver 2010?|Sidney Crosby|Crosby;Sid the Kid|Connor McDavid|sp e|Sidney Crosby|golden goal~gold medal game
+Which Canadian invented basketball?|James Naismith|Naismith||sp m|James Naismith|basketball
+Which NBA team won the 2019 title?|Raptors|Toronto Raptors;Toronto||sp e|Toronto Raptors|2019
+Who won the 2019 US Open tennis title as a teenager?|Andreescu|Bianca Andreescu;Bianca|Leylah Fernandez|sp m|Bianca Andreescu|2019 US Open
+Which sprinter won 100m gold in Atlanta in 1996?|Donovan Bailey|Bailey|Ben Johnson;Andre De Grasse|sp m|Donovan Bailey|1996
+Who scored the goal that beat the Soviets in 1972?|Paul Henderson|Henderson|Phil Esposito|sp h|Paul Henderson|Summit Series~1972
+Which one-legged runner began the Marathon of Hope in 1980?|Terry Fox|Fox|Rick Hansen|sp e|Terry Fox|Marathon of Hope
+Which retired soccer star scored 190 international goals?|Sinclair|Christine Sinclair|Alphonso Davies|sp m|Christine Sinclair|international goals
+Which soccer star was born in a refugee camp in Ghana?|Alphonso Davies|Davies;Phonzie|Jonathan David|sp m|Alphonso Davies|refugee
+Which defenceman scored a flying goal in the 1970 final?|Bobby Orr|Orr|Gordie Howe|sp h|Bobby Orr|1970
+Which hockey legend was known as Mr. Hockey?|Gordie Howe|Howe|Bobby Orr|sp h|Gordie Howe|Mr\.$~Mr\. Hockey
+What is the Toronto baseball team?|Blue Jays|Toronto Blue Jays;Jays|Raptors|sp e|Toronto Blue Jays|baseball
+Which city hosted the 1976 Summer Olympics?|Montreal|Montréal|Calgary|sp m|1976 Summer Olympics|Montreal
+Which dish is fries, cheese curds and gravy?|Poutine|||fo e|Poutine|curd
+Which syrup is Canada's sweetest export?|Maple|Maple syrup||fo e|Maple syrup|Quebec
+Which three-layer dessert bar is named after a BC city?|Nanaimo bar|Nanaimo;Nanaimo bars||fo e|Nanaimo bar|British Columbia
+Which gooey little pastry has filling of butter, sugar and egg?|Butter tart|Butter tarts;Tart||fo e|Butter tart|sugar
+Which coffee chain was co-founded by a hockey player?|Tim Hortons|Tim Horton's;Tims;Timmies|Second Cup|fo e|Tim Hortons|hockey
+What does Tim Hortons call doughnut holes?|Timbits|Timbit||fo e|Timbits|dough?nut
+Which clam-and-tomato cocktail was invented in Calgary?|Caesar|Bloody Caesar;The Caesar|Bloody Mary|fo e|Caesar (cocktail)|Calgary
+Which fried dough pastry shares its name with an animal's tail?|BeaverTail|Beaver tail;Beavertails;Beaver tails||fo e|BeaverTails|pastry~dough
+Which pizza topping combo did an Ontario Greek immigrant invent?|Hawaiian|Hawaiian pizza;Pineapple;Ham and pineapple||fo m|Hawaiian pizza|Ontario
+What is the cornmeal-rolled back bacon called?|Peameal|Peameal bacon|Strips|fo m|Peameal bacon|cornmeal
+Which boxed pasta dinner do Canadians call KD?|Mac and cheese|Kraft Dinner;Macaroni and cheese;Kraft mac and cheese||fo e|Kraft Dinner|cheese
+Which French-Canadian meat pie is eaten at Christmas?|Tourtière|Tourtiere||fo m|Tourtière|pie
+Which wrapped meat does Halifax serve with sweet sauce?|Donair|Donairs;Halifax donair;Doner|Gyro;Shawarma|fo m|Doner kebab|Halifax
+Which coiled fern shoots are a spring vegetable in New Brunswick?|Fiddleheads|Fiddlehead;Fiddlehead ferns||fo h|Fiddlehead|New Brunswick
+Which sweet wine is made from frozen grapes in Niagara?|Ice wine|Icewine||fo m|Ice wine|frozen
+Which Quebec dessert's name means "pudding of the unemployed"?|Pouding chômeur|Pouding chomeur;Pudding chomeur||fo h|Pouding chômeur|unemployed
+Which dried meat and berry mix fuelled the fur trade?|Pemmican||Jerky|fo h|Pemmican|fur trade
+Which rapper started out as an actor in "Degrassi"?|Drake|Aubrey Graham|The Weeknd|cu e|Drake (musician)|Degrassi
+Which singer from Quebec sang "My Heart Will Go On"?|Celine Dion|Céline Dion;Celine;Dion|Shania Twain|cu e|Celine Dion|My Heart Will Go On
+Which singer was discovered on YouTube from Stratford, Ontario?|Justin Bieber|Bieber;Justin|Shawn Mendes|cu e|Justin Bieber|Stratford
+Who sang "Man! I Feel Like a Woman!"?|Shania Twain|Shania;Twain|Celine Dion|cu e|Shania Twain|Feel Like a Woman
+Who wrote "The Handmaid's Tale"?|Margaret Atwood|Atwood|Alice Munro|cu e|The Handmaid's Tale|Atwood
+Which red-haired orphan lives at Green Gables?|Anne|Anne Shirley;Anne of Green Gables||cu e|Anne of Green Gables|orphan
+Who wrote and sang "Hallelujah"?|Leonard Cohen|Cohen|Neil Young;Jeff Buckley|cu m|Hallelujah (Leonard Cohen song)|Cohen
+Which group of painters captured the northern wilderness?|Group of Seven|The Group of Seven;Group of 7||cu m|Group of Seven (artists)|landscape
+Which painter drowned in Algonquin Park in 1917?|Tom Thomson|Thomson;Tom Thompson|Emily Carr|cu h|Tom Thomson|1917
+Which BC artist painted forests and totem poles?|Emily Carr|Carr|Tom Thomson|cu h|Emily Carr|totem~Indigenous
+Which band from Kingston, Ontario was led by Gord Downie?|Tragically Hip|The Tragically Hip;The Hip;Hip|Rush|cu m|The Tragically Hip|Downie
+Which Toronto rock trio made "Tom Sawyer"?|Rush||Triumph|cu m|Tom Sawyer (song)|Rush
+Who sang "Heart of Gold" in 1972?|Neil Young|Young|Gordon Lightfoot|cu m|Heart of Gold (Neil Young song)|Neil Young
+Which songwriter sang about the Edmund Fitzgerald?|Lightfoot|Gordon Lightfoot|Stan Rogers|cu h|The Wreck of the Edmund Fitzgerald|Lightfoot
+Who sang "Summer of '69"?|Bryan Adams|Adams||cu e|Summer of '69|Bryan Adams
+Which circus began in Quebec in 1984: Cirque du ...?|Soleil|Cirque du Soleil||cu e|Cirque du Soleil|1984
+Which sitcom follows the Rose family in a small town?|Schitt's Creek|Schitts Creek||cu e|Schitt's Creek|Rose
+Which mockumentary is set in Sunnyvale, Nova Scotia?|Trailer Park|Trailer Park Boys;The Trailer Park Boys||cu m|Trailer Park Boys|Sunnyvale
+Which short-story writer won the 2013 Nobel Prize in Literature?|Alice Munro|Munro|Margaret Atwood|cu h|Alice Munro|2013
+Which actor played Deadpool and grew up in Vancouver?|Ryan Reynolds|Reynolds|Ryan Gosling|cu e|Ryan Reynolds|Vancouver
+Which doctor discovered insulin with Charles Best?|Banting|Frederick Banting;Fred Banting|Norman Bethune|pe m|Frederick Banting|insulin
+Which astronaut sang "Space Oddity" in orbit?|Chris Hadfield|Hadfield|Roberta Bondar;Marc Garneau|pe e|Chris Hadfield|Space Oddity
+Who was the first Canadian in space?|Marc Garneau|Garneau|Chris Hadfield|pe h|Marc Garneau|first Canadian (in|to|citizen)
+Who was the first Canadian woman in space?|Roberta Bondar|Bondar|Julie Payette|pe h|Roberta Bondar|first (female|woman|Canadian)
+Whose refusal to leave a cinema seat put her on the $10 bill?|Viola Desmond|Desmond|Laura Secord|pe m|Viola Desmond|theatre~cinema
+Which engineer proposed worldwide standard time zones?|Fleming|Sandford Fleming;Sir Sandford Fleming|Bell|pe h|Sandford Fleming|time zone~standard time
+Which medicare pioneer was voted Greatest Canadian?|Tommy Douglas|Douglas|Terry Fox|pe h|Tommy Douglas|Greatest Canadian
+Which telephone inventor had a summer home in Baddeck?|Graham Bell|Alexander Graham Bell;Bell||pe m|Alexander Graham Bell|Baddeck
+Which doctor wrote the poem "In Flanders Fields"?|John McCrae|McCrae;John McRae||pe m|John McCrae|In Flanders Fields
+What is the one-dollar coin called?|Loonie|Loony|Toonie|ev e|Loonie|dollar
+What is the two-dollar coin called?|Toonie|Twoonie;Toony|Loonie|ev e|Toonie|two.dollar
+Which leaf is on the flag?|Maple|Maple leaf||ev e|Flag of Canada|maple
+What are Canada's two official languages: English and ...?|French|Français||ev e|Official bilingualism in Canada|French
+Which bird is on the one-dollar coin?|Loon|Common loon|Goose|ev e|Loonie|loon
+Which animal is a national symbol known for building dams?|Beaver|Beavers|Moose|ev e|National symbols of Canada|beaver
+On which date is Canada Day?|1 July|July 1;July 1st;1st July|4 July|ev e|Canada Day|July 1
+What do Canadians call a knitted winter hat?|Toque|Tuque;Touque|Beanie|ev e|Knit cap|tuque~toque
+Which police force wears red serge and rides horses?|Mounties|RCMP;Royal Canadian Mounted Police;The Mounties||ev e|Royal Canadian Mounted Police|Mount
+Which coin did Canada stop making in 2012?|Penny|The penny;One cent;Cent|Nickel|ev m|Penny (Canadian coin)|2012
+What word politely ends a Canadian sentence?|Eh|||ev e|Eh|Canad
+What do Canadians call a case of 24 beers?|Two-four|Two four;Twofour|Six-pack|ev m|Canadian English|two-four
+Which May long weekend honours a British queen?|Victoria Day|Victoria;May Two-Four||ev m|Victoria Day|May
+Which warm wind melts Alberta's snow in winter?|Chinook|Chinook wind||ev h|Chinook wind|Alberta

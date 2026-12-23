@@ -1,0 +1,1710 @@
+[
+  {
+    "id": "bd-001",
+    "text": "In which year did Bangladesh become independent?",
+    "answer": "1971",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-002",
+    "text": "What was Bangladesh called before independence?",
+    "answer": "East Pakistan",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/East_Pakistan",
+    "checked": true
+  },
+  {
+    "id": "bd-003",
+    "text": "On which date is Victory Day?",
+    "answer": "16 December",
+    "accept": [
+      "December 16",
+      "16th December",
+      "December 16th",
+      "Dec 16"
+    ],
+    "reject": [
+      "26 March"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Victory_Day_(Bangladesh)",
+    "checked": true
+  },
+  {
+    "id": "bd-004",
+    "text": "On which date is Independence Day?",
+    "answer": "26 March",
+    "accept": [
+      "March 26",
+      "26th March",
+      "March 26th"
+    ],
+    "reject": [
+      "16 December"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Bangladesh)",
+    "checked": true
+  },
+  {
+    "id": "bd-005",
+    "text": "Which movement led to deaths in Dhaka on 21 February 1952?",
+    "answer": "Language",
+    "accept": [
+      "Language Movement",
+      "Bengali Language Movement",
+      "Bhasha Andolon"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bengali_language_movement",
+    "checked": true
+  },
+  {
+    "id": "bd-006",
+    "text": "What are the freedom fighters of 1971 called?",
+    "answer": "Mukti Bahini",
+    "accept": [
+      "Muktijoddha",
+      "Mukti Fauj",
+      "Muktibahini"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mukti_Bahini",
+    "checked": true
+  },
+  {
+    "id": "bd-007",
+    "text": "In which battle did the British defeat the Nawab of Bengal in 1757?",
+    "answer": "Plassey",
+    "accept": [
+      "Palashi",
+      "Battle of Plassey"
+    ],
+    "reject": [
+      "Buxar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+    "checked": true
+  },
+  {
+    "id": "bd-008",
+    "text": "Who was the last independent Nawab of Bengal?",
+    "answer": "Siraj ud-Daulah",
+    "accept": [
+      "Siraj",
+      "Sirajuddaula",
+      "Siraj ud Daulah",
+      "Siraj-ud-Daulah",
+      "Shiraj ud Daulah"
+    ],
+    "reject": [
+      "Mir Jafar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Siraj-ud-Daulah",
+    "checked": true
+  },
+  {
+    "id": "bd-009",
+    "text": "Whose betrayal at Plassey made his name mean \"traitor\"?",
+    "answer": "Mir Jafar",
+    "accept": [
+      "Mir Zafar",
+      "Mirjafar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mir_Jafar",
+    "checked": true
+  },
+  {
+    "id": "bd-010",
+    "text": "Which fine cloth made Dhaka famous in Mughal times?",
+    "answer": "Muslin",
+    "accept": [
+      "Dhaka muslin",
+      "Moslin"
+    ],
+    "reject": [
+      "Silk"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muslin",
+    "checked": true
+  },
+  {
+    "id": "bd-011",
+    "text": "Which dynasty built the great monastery at Paharpur?",
+    "answer": "Pala",
+    "accept": [
+      "Pala Empire",
+      "The Palas"
+    ],
+    "reject": [
+      "Sena"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Somapura_Mahavihara",
+    "checked": true
+  },
+  {
+    "id": "bd-012",
+    "text": "Who led the 1930 raid on the Chittagong armoury?",
+    "answer": "Surya Sen",
+    "accept": [
+      "Masterda",
+      "Masterda Surya Sen",
+      "Surjo Sen"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Surya_Sen",
+    "checked": true
+  },
+  {
+    "id": "bd-013",
+    "text": "Which revolutionary woman led the 1932 Pahartali club attack?",
+    "answer": "Pritilata",
+    "accept": [
+      "Pritilata Waddedar",
+      "Waddedar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pritilata_Waddedar",
+    "checked": true
+  },
+  {
+    "id": "bd-014",
+    "text": "Which ex-Beatle organised the 1971 Concert for Bangladesh?",
+    "answer": "George Harrison",
+    "accept": [
+      "Harrison"
+    ],
+    "reject": [
+      "John Lennon",
+      "Paul McCartney"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Concert_for_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-015",
+    "text": "What is the capital of Bangladesh?",
+    "answer": "Dhaka",
+    "accept": [
+      "Dacca"
+    ],
+    "reject": [
+      "Chittagong"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dhaka",
+    "checked": true
+  },
+  {
+    "id": "bd-016",
+    "text": "Which city is the country's main seaport?",
+    "answer": "Chittagong",
+    "accept": [
+      "Chattogram",
+      "Chottogram"
+    ],
+    "reject": [
+      "Mongla"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chittagong",
+    "checked": true
+  },
+  {
+    "id": "bd-017",
+    "text": "Which town has the world-famous long sandy beach?",
+    "answer": "Cox's Bazar",
+    "accept": [
+      "Coxs Bazar",
+      "Cox Bazar"
+    ],
+    "reject": [
+      "Kuakata"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cox's_Bazar",
+    "checked": true
+  },
+  {
+    "id": "bd-018",
+    "text": "Which mangrove forest is home to Bengal tigers?",
+    "answer": "Sundarbans",
+    "accept": [
+      "Sundarban",
+      "The Sundarbans",
+      "Shundorbon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sundarbans",
+    "checked": true
+  },
+  {
+    "id": "bd-019",
+    "text": "Which is the country's only coral island?",
+    "answer": "Saint Martin's",
+    "accept": [
+      "St Martin's",
+      "St Martin",
+      "Saint Martin",
+      "St. Martin's Island",
+      "St Martin's Island",
+      "Narikel Jinjira"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Martin's_Island",
+    "checked": true
+  },
+  {
+    "id": "bd-020",
+    "text": "What is the Ganges called once it enters Bangladesh?",
+    "answer": "Padma",
+    "accept": [
+      "The Padma",
+      "Podda",
+      "Padma River"
+    ],
+    "reject": [
+      "Jamuna",
+      "Meghna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Padma_River",
+    "checked": true
+  },
+  {
+    "id": "bd-021",
+    "text": "What is the Brahmaputra's main channel called in Bangladesh?",
+    "answer": "Jamuna",
+    "accept": [
+      "Jamuna River"
+    ],
+    "reject": [
+      "Padma",
+      "Meghna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jamuna_River_(Bangladesh)",
+    "checked": true
+  },
+  {
+    "id": "bd-022",
+    "text": "Which region in the northeast is famous for tea gardens?",
+    "answer": "Sylhet",
+    "accept": [
+      "Srimangal",
+      "Sreemangal"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sylhet",
+    "checked": true
+  },
+  {
+    "id": "bd-023",
+    "text": "Which town is called the tea capital of Bangladesh?",
+    "answer": "Srimangal",
+    "accept": [
+      "Sreemangal",
+      "Srimongol"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sreemangal_Upazila",
+    "checked": true
+  },
+  {
+    "id": "bd-024",
+    "text": "Which sea beach lets you watch both sunrise and sunset?",
+    "answer": "Kuakata",
+    "accept": [],
+    "reject": [
+      "Cox's Bazar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuakata",
+    "checked": true
+  },
+  {
+    "id": "bd-025",
+    "text": "Which Mughal fort in Old Dhaka was never finished?",
+    "answer": "Lalbagh",
+    "accept": [
+      "Lalbagh Fort",
+      "Lalbagh Kella"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lalbagh_Fort",
+    "checked": true
+  },
+  {
+    "id": "bd-026",
+    "text": "Which pink riverside palace belonged to the Nawabs of Dhaka?",
+    "answer": "Ahsan Manzil",
+    "accept": [
+      "Pink Palace"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahsan_Manzil",
+    "checked": true
+  },
+  {
+    "id": "bd-027",
+    "text": "Which city's mosque has sixty in its name, though more domes?",
+    "answer": "Bagerhat",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sixty_Dome_Mosque",
+    "checked": true
+  },
+  {
+    "id": "bd-028",
+    "text": "Which architect designed the National Parliament House?",
+    "answer": "Louis Kahn",
+    "accept": [
+      "Kahn",
+      "Louis I. Kahn"
+    ],
+    "reject": [
+      "Le Corbusier"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban",
+    "checked": true
+  },
+  {
+    "id": "bd-029",
+    "text": "Which river flows past old Dhaka?",
+    "answer": "Buriganga",
+    "accept": [
+      "Buriganga River",
+      "Buri Ganga"
+    ],
+    "reject": [
+      "Turag",
+      "Padma"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buriganga_River",
+    "checked": true
+  },
+  {
+    "id": "bd-030",
+    "text": "Which lake lies among the hills of Rangamati?",
+    "answer": "Kaptai",
+    "accept": [
+      "Kaptai Lake"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaptai_Lake",
+    "checked": true
+  },
+  {
+    "id": "bd-031",
+    "text": "Which freshwater swamp forest lies near Sylhet?",
+    "answer": "Ratargul",
+    "accept": [
+      "Ratargul Swamp Forest"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ratargul_Swamp_Forest",
+    "checked": true
+  },
+  {
+    "id": "bd-032",
+    "text": "Which city is known as Silk City and for its mangoes?",
+    "answer": "Rajshahi",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rajshahi",
+    "checked": true
+  },
+  {
+    "id": "bd-033",
+    "text": "Which ancient city's ruins lie near Bogura?",
+    "answer": "Mahasthangarh",
+    "accept": [
+      "Mahasthan",
+      "Pundranagar"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mahasthangarh",
+    "checked": true
+  },
+  {
+    "id": "bd-034",
+    "text": "Which picturesque abandoned merchant town lies in Sonargaon?",
+    "answer": "Panam Nagar",
+    "accept": [
+      "Panam",
+      "Panam City"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Panam_Nagar",
+    "checked": true
+  },
+  {
+    "id": "bd-035",
+    "text": "Which highland valley of clouds lies in Rangamati district?",
+    "answer": "Sajek",
+    "accept": [
+      "Sajek Valley"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sajek_Valley",
+    "checked": true
+  },
+  {
+    "id": "bd-036",
+    "text": "What is the national sport of Bangladesh?",
+    "answer": "Kabaddi",
+    "accept": [
+      "Ha-du-du",
+      "Hadudu",
+      "Kabadi"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabaddi",
+    "checked": true
+  },
+  {
+    "id": "bd-037",
+    "text": "What is the cricket team's nickname?",
+    "answer": "Tigers",
+    "accept": [
+      "The Tigers",
+      "Tiger"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "bd-038",
+    "text": "Which all-rounder is Bangladesh's most famous cricketer?",
+    "answer": "Shakib",
+    "accept": [
+      "Shakib Al Hasan",
+      "Shakib Hasan",
+      "Sakib",
+      "Sakib Al Hasan"
+    ],
+    "reject": [
+      "Tamim Iqbal"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan",
+    "checked": true
+  },
+  {
+    "id": "bd-039",
+    "text": "Which Chittagong opener was a Wisden Cricketer of the Year?",
+    "answer": "Tamim Iqbal",
+    "accept": [
+      "Tamim"
+    ],
+    "reject": [
+      "Shakib"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal",
+    "checked": true
+  },
+  {
+    "id": "bd-040",
+    "text": "Which bowler is known as The Fizz?",
+    "answer": "Mustafizur",
+    "accept": [
+      "Mustafizur Rahman",
+      "Mustafiz",
+      "Fizz"
+    ],
+    "reject": [
+      "Taskin Ahmed"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman",
+    "checked": true
+  },
+  {
+    "id": "bd-041",
+    "text": "Which captain is called the Narail Express?",
+    "answer": "Mashrafe",
+    "accept": [
+      "Mashrafe Mortaza",
+      "Mashrafe Bin Mortaza",
+      "Mashrafee"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mashrafe_Mortaza",
+    "checked": true
+  },
+  {
+    "id": "bd-042",
+    "text": "Which wicketkeeper made the country's first Test double century?",
+    "answer": "Mushfiqur",
+    "accept": [
+      "Mushfiqur Rahim",
+      "Mushfiq",
+      "Mushfique"
+    ],
+    "reject": [
+      "Litton Das"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mushfiqur_Rahim",
+    "checked": true
+  },
+  {
+    "id": "bd-043",
+    "text": "Who became the youngest Test centurion, in 2001?",
+    "answer": "Ashraful",
+    "accept": [
+      "Mohammad Ashraful"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohammad_Ashraful",
+    "checked": true
+  },
+  {
+    "id": "bd-044",
+    "text": "Which side did Bangladesh stun in Cardiff in 2005?",
+    "answer": "Australia",
+    "accept": [],
+    "reject": [
+      "England"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "bd-045",
+    "text": "In which year did Bangladesh play its first Test match?",
+    "answer": "2000",
+    "accept": [],
+    "reject": [
+      "1999"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "bd-046",
+    "text": "What is the Twenty20 league called for short?",
+    "answer": "BPL",
+    "accept": [
+      "Bangladesh Premier League"
+    ],
+    "reject": [
+      "IPL"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_Premier_League",
+    "checked": true
+  },
+  {
+    "id": "bd-047",
+    "text": "Which stadium in Dhaka is called the Home of Cricket?",
+    "answer": "Mirpur",
+    "accept": [
+      "Sher-e-Bangla",
+      "Sher e Bangla",
+      "Sher-e-Bangla National Stadium"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium",
+    "checked": true
+  },
+  {
+    "id": "bd-048",
+    "text": "Which chess player was South Asia's first grandmaster?",
+    "answer": "Niaz Murshed",
+    "accept": [
+      "Niaz",
+      "Murshed"
+    ],
+    "reject": [
+      "Viswanathan Anand"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Niaz_Murshed",
+    "checked": true
+  },
+  {
+    "id": "bd-049",
+    "text": "What trophy did the women's football team win in 2022?",
+    "answer": "SAFF",
+    "accept": [
+      "SAFF Championship",
+      "SAFF Women's Championship"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_women's_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bd-050",
+    "text": "Which fish is the national fish?",
+    "answer": "Hilsa",
+    "accept": [
+      "Ilish",
+      "Ilisha",
+      "Ilish fish",
+      "Hilsa fish",
+      "Hilsha"
+    ],
+    "reject": [
+      "Rui",
+      "Rohu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ilish",
+    "checked": true
+  },
+  {
+    "id": "bd-051",
+    "text": "What rice is soaked overnight and eaten at New Year?",
+    "answer": "Panta bhat",
+    "accept": [
+      "Panta",
+      "Pantha bhat",
+      "Panta ilish"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panta_bhat",
+    "checked": true
+  },
+  {
+    "id": "bd-052",
+    "text": "Which rice-and-lentil dish is perfect on a rainy day?",
+    "answer": "Khichuri",
+    "accept": [
+      "Khichdi",
+      "Bhuna khichuri"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khichdi",
+    "checked": true
+  },
+  {
+    "id": "bd-053",
+    "text": "Which round white sweet floats in syrup?",
+    "answer": "Roshogolla",
+    "accept": [
+      "Rasgulla",
+      "Rosogolla",
+      "Rasogolla"
+    ],
+    "reject": [
+      "Chomchom"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rasgulla",
+    "checked": true
+  },
+  {
+    "id": "bd-054",
+    "text": "Which town is famous for chomchom sweets?",
+    "answer": "Tangail",
+    "accept": [
+      "Porabari"
+    ],
+    "reject": [
+      "Bogura",
+      "Comilla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chomchom",
+    "checked": true
+  },
+  {
+    "id": "bd-055",
+    "text": "Which city is famous for its sweet yoghurt?",
+    "answer": "Bogura",
+    "accept": [
+      "Bogra"
+    ],
+    "reject": [
+      "Comilla"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mishti_doi",
+    "checked": true
+  },
+  {
+    "id": "bd-056",
+    "text": "Which city is known for rosho malai?",
+    "answer": "Comilla",
+    "accept": [
+      "Cumilla"
+    ],
+    "reject": [
+      "Bogura"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ras_malai",
+    "checked": true
+  },
+  {
+    "id": "bd-057",
+    "text": "What are winter rice cakes called?",
+    "answer": "Pitha",
+    "accept": [
+      "Pithas",
+      "Pithe"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pitha",
+    "checked": true
+  },
+  {
+    "id": "bd-058",
+    "text": "Which steamed rice cake has a molasses centre?",
+    "answer": "Bhapa pitha",
+    "accept": [
+      "Bhapa",
+      "Vapa pitha"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pitha",
+    "checked": true
+  },
+  {
+    "id": "bd-059",
+    "text": "Which spicy Chittagong beef feast feeds a whole crowd?",
+    "answer": "Mezban",
+    "accept": [
+      "Mejban",
+      "Mezbani",
+      "Mezban beef"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mezban",
+    "checked": true
+  },
+  {
+    "id": "bd-060",
+    "text": "What are mashed vegetables with mustard oil and chilli called?",
+    "answer": "Bhorta",
+    "accept": [
+      "Bharta",
+      "Vorta",
+      "Vhorta"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhurta_or_Vorta",
+    "checked": true
+  },
+  {
+    "id": "bd-061",
+    "text": "What is the hollow, crisp street snack with tamarind water called?",
+    "answer": "Fuchka",
+    "accept": [
+      "Phuchka",
+      "Panipuri",
+      "Pani puri",
+      "Fuska"
+    ],
+    "reject": [
+      "Chotpoti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Panipuri",
+    "checked": true
+  },
+  {
+    "id": "bd-062",
+    "text": "Which tangy street snack is made with chickpeas and potatoes?",
+    "answer": "Chotpoti",
+    "accept": [
+      "Chatpati",
+      "Chotpati",
+      "Chotpoti fuchka"
+    ],
+    "reject": [
+      "Fuchka"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chotpoti",
+    "checked": true
+  },
+  {
+    "id": "bd-063",
+    "text": "Which puffed rice snack is shaken with chilli and mustard oil?",
+    "answer": "Jhalmuri",
+    "accept": [
+      "Jhal muri",
+      "Muri"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jhalmuri",
+    "checked": true
+  },
+  {
+    "id": "bd-064",
+    "text": "Which flaky spiced flatbread do Old Dhaka's bakeries make?",
+    "answer": "Bakarkhani",
+    "accept": [
+      "Bakorkhani",
+      "Baqarkhani"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bakarkhani",
+    "checked": true
+  },
+  {
+    "id": "bd-065",
+    "text": "Which spiced yoghurt drink is served at weddings with biryani?",
+    "answer": "Borhani",
+    "accept": [
+      "Burhani"
+    ],
+    "reject": [
+      "Lassi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Borhani",
+    "checked": true
+  },
+  {
+    "id": "bd-066",
+    "text": "Which climbing pepper stem flavours Khulna's famous beef curry?",
+    "answer": "Chui jhal",
+    "accept": [
+      "Chui",
+      "Choi jhal",
+      "Chuijhal"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Piper_chaba",
+    "checked": true
+  },
+  {
+    "id": "bd-067",
+    "text": "What is the national fruit?",
+    "answer": "Jackfruit",
+    "accept": [
+      "Kathal",
+      "Jack fruit"
+    ],
+    "reject": [
+      "Mango"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jackfruit",
+    "checked": true
+  },
+  {
+    "id": "bd-068",
+    "text": "Who wrote the national anthem?",
+    "answer": "Tagore",
+    "accept": [
+      "Rabindranath Tagore",
+      "Rabindranath"
+    ],
+    "reject": [
+      "Nazrul"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+    "checked": true
+  },
+  {
+    "id": "bd-069",
+    "text": "What is the national anthem called?",
+    "answer": "Sonar Bangla",
+    "accept": [
+      "Amar Sonar Bangla",
+      "My Golden Bengal",
+      "Sonar Bangla",
+      "Amar Shonar Bangla"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+    "checked": true
+  },
+  {
+    "id": "bd-070",
+    "text": "Who is the national poet?",
+    "answer": "Nazrul",
+    "accept": [
+      "Kazi Nazrul Islam",
+      "Nazrul Islam",
+      "Kazi Nazrul"
+    ],
+    "reject": [
+      "Tagore",
+      "Jasimuddin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazi_Nazrul_Islam",
+    "checked": true
+  },
+  {
+    "id": "bd-071",
+    "text": "Which 1922 poem made Nazrul famous?",
+    "answer": "Bidrohi",
+    "accept": [
+      "The Rebel",
+      "Bidrohi The Rebel"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bidrohi_(poem)",
+    "checked": true
+  },
+  {
+    "id": "bd-072",
+    "text": "Who created the character Himu?",
+    "answer": "Humayun Ahmed",
+    "accept": [
+      "Humayun",
+      "Humayun Ahmad"
+    ],
+    "reject": [
+      "Zafar Iqbal"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Himu_(character)",
+    "checked": true
+  },
+  {
+    "id": "bd-073",
+    "text": "Which logical psychology professor did Humayun Ahmed create?",
+    "answer": "Misir Ali",
+    "accept": [
+      "Misir",
+      "Mishir Ali"
+    ],
+    "reject": [
+      "Himu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Misir_Ali",
+    "checked": true
+  },
+  {
+    "id": "bd-074",
+    "text": "Which mystic of Kushtia composed thousands of Baul songs?",
+    "answer": "Lalon",
+    "accept": [
+      "Lalon Shah",
+      "Lalon Fakir",
+      "Lalon Shai"
+    ],
+    "reject": [
+      "Hason Raja"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lalon",
+    "checked": true
+  },
+  {
+    "id": "bd-075",
+    "text": "Which mystic poet from Sunamganj was a wealthy landlord?",
+    "answer": "Hason Raja",
+    "accept": [
+      "Hasan Raja"
+    ],
+    "reject": [
+      "Lalon"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hason_Raja",
+    "checked": true
+  },
+  {
+    "id": "bd-076",
+    "text": "Which wandering folk minstrels play the ektara?",
+    "answer": "Bauls",
+    "accept": [
+      "Baul"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baul",
+    "checked": true
+  },
+  {
+    "id": "bd-077",
+    "text": "Which one-stringed instrument do Baul singers carry?",
+    "answer": "Ektara",
+    "accept": [
+      "Iktara"
+    ],
+    "reject": [
+      "Dotara"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ektara",
+    "checked": true
+  },
+  {
+    "id": "bd-078",
+    "text": "Which guitarist and singer founded the band LRB?",
+    "answer": "Ayub Bachchu",
+    "accept": [
+      "Bachchu",
+      "Ayub Bacchu",
+      "AB"
+    ],
+    "reject": [
+      "James"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ayub_Bachchu",
+    "checked": true
+  },
+  {
+    "id": "bd-079",
+    "text": "Which singer nicknamed Guru leads Nagar Baul?",
+    "answer": "James",
+    "accept": [
+      "Mahfuz Anam James",
+      "Nagar Baul James"
+    ],
+    "reject": [
+      "Ayub Bachchu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/James_(musician)",
+    "checked": true
+  },
+  {
+    "id": "bd-080",
+    "text": "Which painter is remembered for his 1943 famine sketches?",
+    "answer": "Zainul Abedin",
+    "accept": [
+      "Zainul",
+      "Shilpacharya Zainul Abedin"
+    ],
+    "reject": [
+      "Quamrul Hassan",
+      "S. M. Sultan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zainul_Abedin",
+    "checked": true
+  },
+  {
+    "id": "bd-081",
+    "text": "Which embroidered quilt inspired a Jasimuddin poem?",
+    "answer": "Nakshi kantha",
+    "accept": [
+      "Nakshi katha",
+      "Kantha",
+      "Nokshi kantha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nakshi_kantha",
+    "checked": true
+  },
+  {
+    "id": "bd-082",
+    "text": "Who directed \"Matir Moina\"?",
+    "answer": "Tareque Masud",
+    "accept": [
+      "Masud",
+      "Tareq Masud"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Matir_Moina",
+    "checked": true
+  },
+  {
+    "id": "bd-083",
+    "text": "What is the Dhaka film industry nicknamed?",
+    "answer": "Dhallywood",
+    "accept": [],
+    "reject": [
+      "Tollywood",
+      "Bollywood"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cinema_of_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-084",
+    "text": "Which monthly book fair fills Dhaka every February?",
+    "answer": "Ekushey",
+    "accept": [
+      "Ekushey Book Fair",
+      "Boi Mela",
+      "Boimela",
+      "Ekushey Boi Mela",
+      "Amar Ekushey"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ekushey_Book_Fair",
+    "checked": true
+  },
+  {
+    "id": "bd-085",
+    "text": "Which children's puppet show stars Tuktuki and Halum?",
+    "answer": "Sisimpur",
+    "accept": [],
+    "reject": [
+      "Meena"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sisimpur",
+    "checked": true
+  },
+  {
+    "id": "bd-086",
+    "text": "Which cartoon girl has a parrot called Mithu?",
+    "answer": "Meena",
+    "accept": [
+      "Mina"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Meena_(1993_TV_series)",
+    "checked": true
+  },
+  {
+    "id": "bd-087",
+    "text": "Which fine woven sari is on UNESCO's heritage list?",
+    "answer": "Jamdani",
+    "accept": [
+      "Dhakai jamdani"
+    ],
+    "reject": [
+      "Benarasi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jamdani",
+    "checked": true
+  },
+  {
+    "id": "bd-088",
+    "text": "Who won the 2006 Nobel Peace Prize?",
+    "answer": "Yunus",
+    "accept": [
+      "Muhammad Yunus",
+      "Dr Yunus",
+      "Mohammad Yunus"
+    ],
+    "reject": [
+      "Fazle Hasan Abed"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Yunus",
+    "checked": true
+  },
+  {
+    "id": "bd-089",
+    "text": "Which bank did Muhammad Yunus found for tiny loans?",
+    "answer": "Grameen",
+    "accept": [
+      "Grameen Bank"
+    ],
+    "reject": [
+      "BRAC"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grameen_Bank",
+    "checked": true
+  },
+  {
+    "id": "bd-090",
+    "text": "Who founded BRAC?",
+    "answer": "Fazle Abed",
+    "accept": [
+      "Fazle Hasan Abed",
+      "Abed",
+      "Sir Fazle Hasan Abed"
+    ],
+    "reject": [
+      "Yunus"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fazle_Hasan_Abed",
+    "checked": true
+  },
+  {
+    "id": "bd-091",
+    "text": "Which engineer designed Chicago's Sears Tower structure?",
+    "answer": "F. R. Khan",
+    "accept": [
+      "Fazlur Rahman Khan",
+      "FR Khan",
+      "Fazlur Khan",
+      "Khan"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan",
+    "checked": true
+  },
+  {
+    "id": "bd-092",
+    "text": "Which scientist decoded the jute genome?",
+    "answer": "Maqsudul Alam",
+    "accept": [
+      "Maqsudul"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maqsudul_Alam",
+    "checked": true
+  },
+  {
+    "id": "bd-093",
+    "text": "Which writer pioneered Muslim women's education in Bengal?",
+    "answer": "Begum Rokeya",
+    "accept": [
+      "Rokeya",
+      "Rokeya Sakhawat Hossain",
+      "Roquia"
+    ],
+    "reject": [
+      "Sufia Kamal"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Begum_Rokeya",
+    "checked": true
+  },
+  {
+    "id": "bd-094",
+    "text": "Which scientist showed that plants respond like living nerves?",
+    "answer": "J. C. Bose",
+    "accept": [
+      "Jagadish Chandra Bose",
+      "JC Bose",
+      "Jagadish Bose",
+      "Bose"
+    ],
+    "reject": [
+      "Satyendra Nath Bose"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+    "checked": true
+  },
+  {
+    "id": "bd-095",
+    "text": "Which poet wrote \"Nakshi Kanthar Math\"?",
+    "answer": "Jasimuddin",
+    "accept": [
+      "Jasim Uddin",
+      "Polli Kobi",
+      "Jasimuddin Mollah"
+    ],
+    "reject": [
+      "Nazrul"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jasimuddin",
+    "checked": true
+  },
+  {
+    "id": "bd-096",
+    "text": "Which politician was known as Sher-e-Bangla?",
+    "answer": "Fazlul Huq",
+    "accept": [
+      "A. K. Fazlul Huq",
+      "AK Fazlul Huq",
+      "Fazlul Haque"
+    ],
+    "reject": [
+      "Bhashani",
+      "Suhrawardy"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A._K._Fazlul_Huq",
+    "checked": true
+  },
+  {
+    "id": "bd-097",
+    "text": "What is the national flower?",
+    "answer": "Water lily",
+    "accept": [
+      "Shapla",
+      "Lily",
+      "White water lily"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nymphaea_nouchali",
+    "checked": true
+  },
+  {
+    "id": "bd-098",
+    "text": "What is the national bird?",
+    "answer": "Magpie robin",
+    "accept": [
+      "Doel",
+      "Doyel",
+      "Oriental magpie-robin",
+      "Magpie-robin"
+    ],
+    "reject": [
+      "Peacock"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oriental_magpie-robin",
+    "checked": true
+  },
+  {
+    "id": "bd-099",
+    "text": "What is the national animal?",
+    "answer": "Tiger",
+    "accept": [
+      "Bengal tiger",
+      "Royal Bengal tiger"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bengal_tiger",
+    "checked": true
+  },
+  {
+    "id": "bd-100",
+    "text": "What currency do people use in Bangladesh?",
+    "answer": "Taka",
+    "accept": [
+      "BDT",
+      "Bangladeshi taka",
+      "Tk"
+    ],
+    "reject": [
+      "Rupee"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bangladeshi_taka",
+    "checked": true
+  },
+  {
+    "id": "bd-101",
+    "text": "What colour is the circle on the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-102",
+    "text": "What colour surrounds the circle on the flag?",
+    "answer": "Green",
+    "accept": [
+      "Bottle green",
+      "Dark green"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-103",
+    "text": "What is the Bengali New Year's Day called?",
+    "answer": "Pohela Boishakh",
+    "accept": [
+      "Pahela Baishakh",
+      "Boishakh",
+      "Poila Boishakh",
+      "Pohela Baishakh"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pohela_Boishakh",
+    "checked": true
+  },
+  {
+    "id": "bd-104",
+    "text": "What three-wheeled pedal transport is painted with film stars?",
+    "answer": "Rickshaw",
+    "accept": [
+      "Riksha",
+      "Cycle rickshaw",
+      "Rickshaws"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rickshaw_painting_of_Bangladesh",
+    "checked": true
+  },
+  {
+    "id": "bd-105",
+    "text": "Which fibre is called the golden fibre?",
+    "answer": "Jute",
+    "accept": [
+      "Paat"
+    ],
+    "reject": [
+      "Cotton"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jute",
+    "checked": true
+  },
+  {
+    "id": "bd-106",
+    "text": "What wrapped garment do men wear at home?",
+    "answer": "Lungi",
+    "accept": [
+      "Lungee"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lungi",
+    "checked": true
+  },
+  {
+    "id": "bd-107",
+    "text": "What are green three-wheeled taxis called, after their fuel?",
+    "answer": "CNG",
+    "accept": [
+      "CNGs",
+      "CNG auto"
+    ],
+    "reject": [
+      "Tempo"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "bd-108",
+    "text": "Which mobile money service has a paper bird logo?",
+    "answer": "bKash",
+    "accept": [
+      "Bkash",
+      "Bikash"
+    ],
+    "reject": [
+      "Nagad"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/BKash",
+    "checked": true
+  },
+  {
+    "id": "bd-109",
+    "text": "What do people call International Mother Language Day at home?",
+    "answer": "Ekushey",
+    "accept": [
+      "21 February",
+      "Ekushey February",
+      "Shaheed Dibosh",
+      "Shohid Dibosh"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Language_Movement_Day",
+    "checked": true
+  },
+  {
+    "id": "bd-110",
+    "text": "Which monument honours the language martyrs?",
+    "answer": "Shaheed Minar",
+    "accept": [
+      "Shahid Minar",
+      "Shohid Minar"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shaheed_Minar%2C_Dhaka",
+    "checked": true
+  },
+  {
+    "id": "bd-111",
+    "text": "Which bridge opened in 2022 linking the southwest to Dhaka?",
+    "answer": "Padma Bridge",
+    "accept": [
+      "Padma",
+      "Padma Setu"
+    ],
+    "reject": [
+      "Jamuna Bridge"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Padma_Bridge",
+    "checked": true
+  },
+  {
+    "id": "bd-112",
+    "text": "What does \"bhai\" mean?",
+    "answer": "Brother",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bhai",
+    "checked": true
+  }
+]

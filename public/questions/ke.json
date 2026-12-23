@@ -1,0 +1,1683 @@
+[
+  {
+    "id": "ke-001",
+    "text": "In which year did Kenya become independent?",
+    "answer": "1963",
+    "accept": [],
+    "reject": [
+      "1964"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-002",
+    "text": "Who was Kenya's first president?",
+    "answer": "Jomo Kenyatta",
+    "accept": [
+      "Kenyatta",
+      "Mzee Jomo Kenyatta",
+      "Mzee Kenyatta"
+    ],
+    "reject": [
+      "Moi",
+      "Uhuru Kenyatta",
+      "Odinga"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+    "checked": true
+  },
+  {
+    "id": "ke-003",
+    "text": "Which country colonised Kenya?",
+    "answer": "Britain",
+    "accept": [
+      "United Kingdom",
+      "UK",
+      "England",
+      "Great Britain",
+      "The British"
+    ],
+    "reject": [
+      "Germany"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenya_Colony",
+    "checked": true
+  },
+  {
+    "id": "ke-004",
+    "text": "Which 1950s uprising fought British rule?",
+    "answer": "Mau Mau",
+    "accept": [
+      "Mau Mau rebellion",
+      "Mau Mau uprising",
+      "Maumau"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion",
+    "checked": true
+  },
+  {
+    "id": "ke-005",
+    "text": "Which field marshal led the Mau Mau in the forest?",
+    "answer": "Dedan Kimathi",
+    "accept": [
+      "Kimathi"
+    ],
+    "reject": [
+      "Jomo Kenyatta",
+      "Waruhiu Itote"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dedan_Kimathi",
+    "checked": true
+  },
+  {
+    "id": "ke-006",
+    "text": "On which date is Jamhuri Day?",
+    "answer": "12 December",
+    "accept": [
+      "December 12",
+      "12th December",
+      "December 12th"
+    ],
+    "reject": [
+      "1 June"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jamhuri_Day",
+    "checked": true
+  },
+  {
+    "id": "ke-007",
+    "text": "On which date is Madaraka Day?",
+    "answer": "1 June",
+    "accept": [
+      "June 1",
+      "1st June",
+      "June 1st"
+    ],
+    "reject": [
+      "12 December"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madaraka_Day",
+    "checked": true
+  },
+  {
+    "id": "ke-008",
+    "text": "Which British railway was nicknamed the Lunatic Express?",
+    "answer": "Uganda Railway",
+    "accept": [
+      "Uganda",
+      "The Uganda Railway",
+      "Mombasa railway"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uganda_Railway",
+    "checked": true
+  },
+  {
+    "id": "ke-009",
+    "text": "Which animals terrorised railway builders at Tsavo in 1898?",
+    "answer": "Lions",
+    "accept": [
+      "Lion",
+      "Man-eaters",
+      "Man eaters",
+      "Two lions"
+    ],
+    "reject": [
+      "Leopards",
+      "Elephants"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tsavo_Man-Eaters",
+    "checked": true
+  },
+  {
+    "id": "ke-010",
+    "text": "Which Portuguese stronghold guards Mombasa's old harbour?",
+    "answer": "Fort Jesus",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fort_Jesus",
+    "checked": true
+  },
+  {
+    "id": "ke-011",
+    "text": "Who was Kenya's first vice president?",
+    "answer": "Odinga",
+    "accept": [
+      "Oginga Odinga",
+      "Jaramogi Oginga Odinga",
+      "Jaramogi",
+      "Jaramogi Odinga"
+    ],
+    "reject": [
+      "Raila Odinga",
+      "Moi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+    "checked": true
+  },
+  {
+    "id": "ke-012",
+    "text": "Which Giriama woman led resistance to the British in 1913?",
+    "answer": "Mekatilili",
+    "accept": [
+      "Mekatilili wa Menza",
+      "Me Katilili"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mekatilili_Wa_Menza",
+    "checked": true
+  },
+  {
+    "id": "ke-013",
+    "text": "Which Nandi leader fought the railway for over a decade?",
+    "answer": "Samoei",
+    "accept": [
+      "Koitalel arap Samoei",
+      "Koitalel",
+      "Koitalel Samoei"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Koitalel_Arap_Samoei",
+    "checked": true
+  },
+  {
+    "id": "ke-014",
+    "text": "Which charismatic trade unionist organised student airlifts to America?",
+    "answer": "Tom Mboya",
+    "accept": [
+      "Mboya",
+      "T. J. Mboya"
+    ],
+    "reject": [
+      "Pio Gama Pinto"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tom_Mboya",
+    "checked": true
+  },
+  {
+    "id": "ke-015",
+    "text": "Which ruined Swahili town lies in the forest near Malindi?",
+    "answer": "Gedi",
+    "accept": [
+      "Gede",
+      "Ruins of Gedi"
+    ],
+    "reject": [
+      "Lamu"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ruins_of_Gedi",
+    "checked": true
+  },
+  {
+    "id": "ke-016",
+    "text": "Who published \"Facing Mount Kenya\" in 1938?",
+    "answer": "Jomo Kenyatta",
+    "accept": [
+      "Kenyatta"
+    ],
+    "reject": [
+      "Ngugi"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Facing_Mount_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-017",
+    "text": "What is the capital of Kenya?",
+    "answer": "Nairobi",
+    "accept": [],
+    "reject": [
+      "Mombasa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nairobi",
+    "checked": true
+  },
+  {
+    "id": "ke-018",
+    "text": "Which is Kenya's main port city?",
+    "answer": "Mombasa",
+    "accept": [
+      "Mombasa city"
+    ],
+    "reject": [
+      "Kisumu",
+      "Malindi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mombasa",
+    "checked": true
+  },
+  {
+    "id": "ke-019",
+    "text": "What is Kenya's highest mountain?",
+    "answer": "Mount Kenya",
+    "accept": [
+      "Mt Kenya",
+      "Kirinyaga",
+      "Batian"
+    ],
+    "reject": [
+      "Kilimanjaro",
+      "Elgon"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-020",
+    "text": "What is the highest peak of Mount Kenya called?",
+    "answer": "Batian",
+    "accept": [],
+    "reject": [
+      "Nelion",
+      "Lenana"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-021",
+    "text": "Which reserve hosts the great wildebeest migration?",
+    "answer": "Maasai Mara",
+    "accept": [
+      "Masai Mara",
+      "The Mara",
+      "Mara",
+      "Masai Mara National Reserve"
+    ],
+    "reject": [
+      "Serengeti",
+      "Amboseli"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maasai_Mara",
+    "checked": true
+  },
+  {
+    "id": "ke-022",
+    "text": "Which great valley runs through Kenya from north to south?",
+    "answer": "Rift Valley",
+    "accept": [
+      "Great Rift Valley",
+      "The Rift Valley",
+      "Rift"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Great_Rift_Valley%2C_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-023",
+    "text": "Which lake is shared with Uganda and Tanzania?",
+    "answer": "Lake Victoria",
+    "accept": [
+      "Victoria",
+      "Nyanza",
+      "Nam Lolwe"
+    ],
+    "reject": [
+      "Lake Turkana"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "checked": true
+  },
+  {
+    "id": "ke-024",
+    "text": "Which jade-coloured desert lake lies in the far north?",
+    "answer": "Lake Turkana",
+    "accept": [
+      "Turkana",
+      "Jade Sea"
+    ],
+    "reject": [
+      "Lake Baringo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Turkana",
+    "checked": true
+  },
+  {
+    "id": "ke-025",
+    "text": "Which lake is famous for pink flamingos and shares a city's name?",
+    "answer": "Lake Nakuru",
+    "accept": [
+      "Nakuru"
+    ],
+    "reject": [
+      "Naivasha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Nakuru",
+    "checked": true
+  },
+  {
+    "id": "ke-026",
+    "text": "Which city sits on the shore of Lake Victoria?",
+    "answer": "Kisumu",
+    "accept": [],
+    "reject": [
+      "Nakuru",
+      "Eldoret"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kisumu",
+    "checked": true
+  },
+  {
+    "id": "ke-027",
+    "text": "Which park has elephants posing in front of Kilimanjaro?",
+    "answer": "Amboseli",
+    "accept": [
+      "Amboseli National Park"
+    ],
+    "reject": [
+      "Tsavo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amboseli_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ke-028",
+    "text": "Which car-free island town is a World Heritage Site?",
+    "answer": "Lamu",
+    "accept": [
+      "Lamu Old Town",
+      "Lamu Town"
+    ],
+    "reject": [
+      "Malindi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lamu",
+    "checked": true
+  },
+  {
+    "id": "ke-029",
+    "text": "Which huge Kenyan park is split into East and West?",
+    "answer": "Tsavo",
+    "accept": [
+      "Tsavo East",
+      "Tsavo National Park"
+    ],
+    "reject": [
+      "Meru"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsavo_East_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ke-030",
+    "text": "Which gorge and cliffs near Naivasha inspired \"The Lion King\"?",
+    "answer": "Hell's Gate",
+    "accept": [
+      "Hells Gate",
+      "Hell's Gate National Park"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hell's_Gate_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ke-031",
+    "text": "Which town is the running capital, in Elgeyo-Marakwet?",
+    "answer": "Iten",
+    "accept": [],
+    "reject": [
+      "Eldoret"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iten",
+    "checked": true
+  },
+  {
+    "id": "ke-032",
+    "text": "Which waterfall gives Nyahururu its old name?",
+    "answer": "Thomson's Falls",
+    "accept": [
+      "Thomsons Falls",
+      "Thompson's Falls",
+      "Thompson Falls",
+      "Thomson Falls"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thomson's_Falls",
+    "checked": true
+  },
+  {
+    "id": "ke-033",
+    "text": "How many counties does Kenya have?",
+    "answer": "47",
+    "accept": [
+      "Forty-seven",
+      "Forty seven"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Counties_of_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-034",
+    "text": "What is Kenya's longest river?",
+    "answer": "Tana",
+    "accept": [
+      "Tana River"
+    ],
+    "reject": [
+      "Athi",
+      "Galana",
+      "Nile"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tana_River_(Kenya)",
+    "checked": true
+  },
+  {
+    "id": "ke-035",
+    "text": "Which town gives its name to Kenya's tropical rainforest?",
+    "answer": "Kakamega",
+    "accept": [
+      "Kakamega Forest"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kakamega_Forest",
+    "checked": true
+  },
+  {
+    "id": "ke-036",
+    "text": "Which round Nairobi tower is topped by a saucer?",
+    "answer": "KICC",
+    "accept": [
+      "Kenyatta International Convention Centre",
+      "Kenyatta International Conference Centre",
+      "KICC tower"
+    ],
+    "reject": [
+      "Times Tower"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kenyatta_International_Convention_Centre",
+    "checked": true
+  },
+  {
+    "id": "ke-037",
+    "text": "Which town is famous for tea and the Kipsigis people?",
+    "answer": "Kericho",
+    "accept": [],
+    "reject": [
+      "Limuru"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kericho",
+    "checked": true
+  },
+  {
+    "id": "ke-038",
+    "text": "Which spring with underwater hippo viewing lies in Tsavo West?",
+    "answer": "Mzima",
+    "accept": [
+      "Mzima Springs"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mzima_Springs",
+    "checked": true
+  },
+  {
+    "id": "ke-039",
+    "text": "Which desert lies east of Lake Turkana?",
+    "answer": "Chalbi",
+    "accept": [
+      "Chalbi Desert"
+    ],
+    "reject": [
+      "Sahara",
+      "Kaisut"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chalbi_Desert",
+    "checked": true
+  },
+  {
+    "id": "ke-040",
+    "text": "Which mountain on the Uganda border has elephant-mined salt caves?",
+    "answer": "Mount Elgon",
+    "accept": [
+      "Elgon",
+      "Mt Elgon"
+    ],
+    "reject": [
+      "Mount Kenya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Elgon",
+    "checked": true
+  },
+  {
+    "id": "ke-041",
+    "text": "Which soda lake is mined at a town of the same name?",
+    "answer": "Magadi",
+    "accept": [
+      "Lake Magadi"
+    ],
+    "reject": [
+      "Bogoria"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Magadi",
+    "checked": true
+  },
+  {
+    "id": "ke-042",
+    "text": "Which Kisii stone comes from Tabaka and is carved for souvenirs?",
+    "answer": "Soapstone",
+    "accept": [
+      "Soap stone",
+      "Kisii stone"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Soapstone",
+    "checked": true
+  },
+  {
+    "id": "ke-043",
+    "text": "Who first ran a marathon in under two hours, in Vienna?",
+    "answer": "Eliud Kipchoge",
+    "accept": [
+      "Kipchoge"
+    ],
+    "reject": [
+      "Kiptum",
+      "Bekele"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+    "checked": true
+  },
+  {
+    "id": "ke-044",
+    "text": "Who set the 800m world record at London 2012?",
+    "answer": "David Rudisha",
+    "accept": [
+      "Rudisha"
+    ],
+    "reject": [
+      "Kipketer"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/David_Rudisha",
+    "checked": true
+  },
+  {
+    "id": "ke-045",
+    "text": "Which runner set a marathon world record in Chicago in 2023?",
+    "answer": "Kelvin Kiptum",
+    "accept": [
+      "Kiptum"
+    ],
+    "reject": [
+      "Kipchoge"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kelvin_Kiptum",
+    "checked": true
+  },
+  {
+    "id": "ke-046",
+    "text": "Which woman won 1500m gold at three Olympics in a row?",
+    "answer": "Faith Kipyegon",
+    "accept": [
+      "Kipyegon",
+      "Faith"
+    ],
+    "reject": [
+      "Hellen Obiri"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+    "checked": true
+  },
+  {
+    "id": "ke-047",
+    "text": "Which pioneer won 1500m gold in Mexico in 1968?",
+    "answer": "Kip Keino",
+    "accept": [
+      "Kipchoge Keino",
+      "Keino"
+    ],
+    "reject": [
+      "Kipchoge"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kipchoge_Keino",
+    "checked": true
+  },
+  {
+    "id": "ke-048",
+    "text": "Which event have Kenyan men dominated at the Olympics since 1968?",
+    "answer": "Steeplechase",
+    "accept": [
+      "3000m steeplechase",
+      "3000 metres steeplechase"
+    ],
+    "reject": [
+      "Marathon"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kenya_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ke-049",
+    "text": "Which javelin thrower learned from YouTube videos?",
+    "answer": "Julius Yego",
+    "accept": [
+      "Yego"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Julius_Yego",
+    "checked": true
+  },
+  {
+    "id": "ke-050",
+    "text": "Which marathoner was called Catherine the Great?",
+    "answer": "Ndereba",
+    "accept": [
+      "Catherine Ndereba"
+    ],
+    "reject": [
+      "Tegla Loroupe"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Catherine_Ndereba",
+    "checked": true
+  },
+  {
+    "id": "ke-051",
+    "text": "Who was the first African woman to win the New York Marathon?",
+    "answer": "Tegla Loroupe",
+    "accept": [
+      "Loroupe",
+      "Tegla"
+    ],
+    "reject": [
+      "Ndereba"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tegla_Loroupe",
+    "checked": true
+  },
+  {
+    "id": "ke-052",
+    "text": "What is the national football team nicknamed?",
+    "answer": "Harambee Stars",
+    "accept": [
+      "Harambee",
+      "The Harambee Stars"
+    ],
+    "reject": [
+      "Gor Mahia"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenya_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ke-053",
+    "text": "Which football club is known as K'Ogalo?",
+    "answer": "Gor Mahia",
+    "accept": [
+      "Gor"
+    ],
+    "reject": [
+      "AFC Leopards"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gor_Mahia_F.C.",
+    "checked": true
+  },
+  {
+    "id": "ke-054",
+    "text": "Which club is Gor Mahia's great rival, known as Ingwe?",
+    "answer": "AFC Leopards",
+    "accept": [
+      "Leopards",
+      "AFC"
+    ],
+    "reject": [
+      "Tusker"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/A.F.C._Leopards",
+    "checked": true
+  },
+  {
+    "id": "ke-055",
+    "text": "Which Kenyan won the Champions League with Inter?",
+    "answer": "Mariga",
+    "accept": [
+      "McDonald Mariga",
+      "MacDonald Mariga"
+    ],
+    "reject": [
+      "Victor Wanyama"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/McDonald_Mariga",
+    "checked": true
+  },
+  {
+    "id": "ke-056",
+    "text": "Which midfielder captained Kenya and played for Tottenham?",
+    "answer": "Victor Wanyama",
+    "accept": [
+      "Wanyama"
+    ],
+    "reject": [
+      "Mariga",
+      "Michael Olunga"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victor_Wanyama",
+    "checked": true
+  },
+  {
+    "id": "ke-057",
+    "text": "Which short form of rugby is Kenya famous for?",
+    "answer": "Sevens",
+    "accept": [
+      "Rugby sevens",
+      "7s"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenya_national_rugby_sevens_team",
+    "checked": true
+  },
+  {
+    "id": "ke-058",
+    "text": "Which bumpy car race returned to the world championship in 2021?",
+    "answer": "Safari Rally",
+    "accept": [
+      "The Safari Rally",
+      "Safari"
+    ],
+    "reject": [
+      "Dakar"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Safari_Rally",
+    "checked": true
+  },
+  {
+    "id": "ke-059",
+    "text": "Which team stunned the world by reaching a 2003 World Cup semi-final?",
+    "answer": "Cricket",
+    "accept": [
+      "Cricket team",
+      "Kenya cricket team"
+    ],
+    "reject": [
+      "Rugby",
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kenya_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "ke-060",
+    "text": "Which stiff maize meal dish is eaten daily?",
+    "answer": "Ugali",
+    "accept": [
+      "Sima"
+    ],
+    "reject": [
+      "Githeri"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "ke-061",
+    "text": "What does \"nyama choma\" mean in English?",
+    "answer": "Roast meat",
+    "accept": [
+      "Grilled meat",
+      "Barbecued meat",
+      "Roasted meat",
+      "Burnt meat",
+      "Barbecue"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nyama_choma",
+    "checked": true
+  },
+  {
+    "id": "ke-062",
+    "text": "Which greens' name means \"stretch the week\"?",
+    "answer": "Sukuma wiki",
+    "accept": [
+      "Sukuma",
+      "Kale"
+    ],
+    "reject": [
+      "Mchicha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Collard_(plant)",
+    "checked": true
+  },
+  {
+    "id": "ke-063",
+    "text": "Which dish mixes boiled maize and beans?",
+    "answer": "Githeri",
+    "accept": [
+      "Muthere",
+      "Nyoyo"
+    ],
+    "reject": [
+      "Irio",
+      "Ugali"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Githeri",
+    "checked": true
+  },
+  {
+    "id": "ke-064",
+    "text": "Which mashed Kikuyu dish mixes potatoes, peas and maize?",
+    "answer": "Irio",
+    "accept": [
+      "Mukimo",
+      "Mokimo"
+    ],
+    "reject": [
+      "Githeri"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mukimo",
+    "checked": true
+  },
+  {
+    "id": "ke-065",
+    "text": "Which triangular fried dough goes well with tea?",
+    "answer": "Mandazi",
+    "accept": [
+      "Mahamri",
+      "Maandazi",
+      "Mahamri"
+    ],
+    "reject": [
+      "Chapati"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mandazi",
+    "checked": true
+  },
+  {
+    "id": "ke-066",
+    "text": "What is the grilled street sausage of meat and blood called?",
+    "answer": "Mutura",
+    "accept": [],
+    "reject": [
+      "Smokie"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mutura",
+    "checked": true
+  },
+  {
+    "id": "ke-067",
+    "text": "What do Kenyans call chopped tomato and onion salad?",
+    "answer": "Kachumbari",
+    "accept": [],
+    "reject": [
+      "Sukuma"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kachumbari",
+    "checked": true
+  },
+  {
+    "id": "ke-068",
+    "text": "Which spiced rice dish came to the coast with traders?",
+    "answer": "Pilau",
+    "accept": [
+      "Pilaf"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pilaf",
+    "checked": true
+  },
+  {
+    "id": "ke-069",
+    "text": "Which lager is named after the animal that killed a founder?",
+    "answer": "Tusker",
+    "accept": [
+      "Tusker lager"
+    ],
+    "reject": [
+      "White Cap"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/East_African_Breweries",
+    "checked": true
+  },
+  {
+    "id": "ke-070",
+    "text": "Which fermented milk is mixed with ash by the Kalenjin?",
+    "answer": "Mursik",
+    "accept": [],
+    "reject": [
+      "Maziwa lala"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mursik",
+    "checked": true
+  },
+  {
+    "id": "ke-071",
+    "text": "Which traditional Kikuyu brew is made from honey?",
+    "answer": "Muratina",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muratina",
+    "checked": true
+  },
+  {
+    "id": "ke-072",
+    "text": "Which leafy stimulant is a big crop in Meru?",
+    "answer": "Miraa",
+    "accept": [
+      "Khat",
+      "Muguka"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khat",
+    "checked": true
+  },
+  {
+    "id": "ke-073",
+    "text": "Which hot drink is a top export, grown around Kericho?",
+    "answer": "Tea",
+    "accept": [
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kericho",
+    "checked": true
+  },
+  {
+    "id": "ke-074",
+    "text": "What are the tiny silver fish from Lake Victoria called?",
+    "answer": "Omena",
+    "accept": [
+      "Dagaa",
+      "Mukene"
+    ],
+    "reject": [
+      "Tilapia"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Silver_cyprinid",
+    "checked": true
+  },
+  {
+    "id": "ke-075",
+    "text": "Who wrote \"Weep Not, Child\" and \"Petals of Blood\"?",
+    "answer": "Ngugi",
+    "accept": [
+      "Ngũgĩ wa Thiong'o",
+      "Ngugi wa Thiongo",
+      "Ngugi wa Thiong'o",
+      "Thiong'o"
+    ],
+    "reject": [
+      "Grace Ogot",
+      "Meja Mwangi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong'o",
+    "checked": true
+  },
+  {
+    "id": "ke-076",
+    "text": "Which Kenyan-born actress won an Oscar for \"12 Years a Slave\"?",
+    "answer": "Lupita Nyong'o",
+    "accept": [
+      "Lupita",
+      "Nyong'o",
+      "Lupita Nyongo"
+    ],
+    "reject": [
+      "Viola Davis"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+    "checked": true
+  },
+  {
+    "id": "ke-077",
+    "text": "Which afro-pop band sang \"Sura Yako\"?",
+    "answer": "Sauti Sol",
+    "accept": [],
+    "reject": [
+      "Elani"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sauti_Sol",
+    "checked": true
+  },
+  {
+    "id": "ke-078",
+    "text": "Which song says \"hakuna matata\" and welcomes visitors?",
+    "answer": "Jambo Bwana",
+    "accept": [
+      "Jambo"
+    ],
+    "reject": [
+      "Malaika"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jambo_Bwana",
+    "checked": true
+  },
+  {
+    "id": "ke-079",
+    "text": "Which film based on Karen Blixen's memoir won Best Picture?",
+    "answer": "Out of Africa",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Out_of_Africa_(film)",
+    "checked": true
+  },
+  {
+    "id": "ke-080",
+    "text": "Which guitar-driven Luo music style was born in the 1960s?",
+    "answer": "Benga",
+    "accept": [
+      "Benga music"
+    ],
+    "reject": [
+      "Ohangla"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Benga_music",
+    "checked": true
+  },
+  {
+    "id": "ke-081",
+    "text": "Which benga star sang with Shirati Jazz?",
+    "answer": "Owino Misiani",
+    "accept": [
+      "D. O. Misiani",
+      "Misiani",
+      "DO Misiani"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Daniel_Owino_Misiani",
+    "checked": true
+  },
+  {
+    "id": "ke-082",
+    "text": "Which gengetone group recorded \"Lamba Lolo\"?",
+    "answer": "Ethic",
+    "accept": [
+      "Ethic Entertainment"
+    ],
+    "reject": [
+      "Sailors"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Genge",
+    "checked": true
+  },
+  {
+    "id": "ke-083",
+    "text": "Which puppet satire mocked politicians on TV?",
+    "answer": "XYZ Show",
+    "accept": [
+      "The XYZ Show",
+      "XYZ"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_XYZ_Show",
+    "checked": true
+  },
+  {
+    "id": "ke-084",
+    "text": "Which slang mixes Swahili and English in Nairobi?",
+    "answer": "Sheng",
+    "accept": [],
+    "reject": [
+      "Pidgin"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sheng_slang",
+    "checked": true
+  },
+  {
+    "id": "ke-085",
+    "text": "Which beaded people are famous for jumping dances?",
+    "answer": "Maasai",
+    "accept": [
+      "Masai",
+      "The Maasai"
+    ],
+    "reject": [
+      "Samburu"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maasai_people",
+    "checked": true
+  },
+  {
+    "id": "ke-086",
+    "text": "What is the Maasai jumping dance called?",
+    "answer": "Adumu",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maasai_people",
+    "checked": true
+  },
+  {
+    "id": "ke-087",
+    "text": "Who was the first African woman to win the Nobel Peace Prize?",
+    "answer": "Wangari Maathai",
+    "accept": [
+      "Maathai",
+      "Wangari",
+      "Wangari Mathai"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wangar%C4%A9_Maathai",
+    "checked": true
+  },
+  {
+    "id": "ke-088",
+    "text": "Which movement did Wangari Maathai found to plant trees?",
+    "answer": "Green Belt",
+    "accept": [
+      "Green Belt Movement",
+      "The Green Belt Movement"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Green_Belt_Movement",
+    "checked": true
+  },
+  {
+    "id": "ke-089",
+    "text": "Which US president had a Kenyan father?",
+    "answer": "Obama",
+    "accept": [
+      "Barack Obama"
+    ],
+    "reject": [
+      "Bush",
+      "Clinton"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Barack_Obama_Sr.",
+    "checked": true
+  },
+  {
+    "id": "ke-090",
+    "text": "Which family found early human fossils at Koobi Fora and Olduvai?",
+    "answer": "Leakey",
+    "accept": [
+      "The Leakeys",
+      "Leakeys",
+      "Richard Leakey",
+      "Louis Leakey",
+      "Mary Leakey"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Louis_Leakey",
+    "checked": true
+  },
+  {
+    "id": "ke-091",
+    "text": "What was the nearly complete Homo erectus from Lake Turkana nicknamed?",
+    "answer": "Turkana Boy",
+    "accept": [
+      "Nariokotome Boy"
+    ],
+    "reject": [
+      "Lucy"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkana_Boy",
+    "checked": true
+  },
+  {
+    "id": "ke-092",
+    "text": "Which couple raised Elsa the lioness: George and Joy ...?",
+    "answer": "Adamson",
+    "accept": [
+      "Joy Adamson",
+      "George Adamson",
+      "The Adamsons"
+    ],
+    "reject": [
+      "Leakey"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elsa_the_lioness",
+    "checked": true
+  },
+  {
+    "id": "ke-093",
+    "text": "Which Danish baroness ran a coffee farm near the Ngong Hills?",
+    "answer": "Karen Blixen",
+    "accept": [
+      "Blixen",
+      "Isak Dinesen",
+      "Karen"
+    ],
+    "reject": [
+      "Denys Finch Hatton"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karen_Blixen",
+    "checked": true
+  },
+  {
+    "id": "ke-094",
+    "text": "Which writer won the 2002 Caine Prize and wrote \"How to Write About Africa\"?",
+    "answer": "Wainaina",
+    "accept": [
+      "Binyavanga Wainaina",
+      "Binyavanga"
+    ],
+    "reject": [
+      "Ngugi"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Binyavanga_Wainaina",
+    "checked": true
+  },
+  {
+    "id": "ke-095",
+    "text": "Which schoolboy invented lion lights to protect cattle?",
+    "answer": "Turere",
+    "accept": [
+      "Richard Turere"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lion_lights",
+    "checked": true
+  },
+  {
+    "id": "ke-096",
+    "text": "Which 84-year-old became the oldest primary school starter?",
+    "answer": "Maruge",
+    "accept": [
+      "Kimani Maruge",
+      "Kimani Ng'ang'a Maruge"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kimani_Maruge",
+    "checked": true
+  },
+  {
+    "id": "ke-097",
+    "text": "What currency do people use in Kenya?",
+    "answer": "Shilling",
+    "accept": [
+      "Kenyan shilling",
+      "Kenya shilling",
+      "KES",
+      "Shillings",
+      "Bob",
+      "Ksh"
+    ],
+    "reject": [
+      "Rand"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kenyan_shilling",
+    "checked": true
+  },
+  {
+    "id": "ke-098",
+    "text": "Which mobile money service launched in 2007?",
+    "answer": "M-Pesa",
+    "accept": [
+      "Mpesa",
+      "M Pesa"
+    ],
+    "reject": [
+      "Airtel Money"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M-PESA",
+    "checked": true
+  },
+  {
+    "id": "ke-099",
+    "text": "Which company runs M-Pesa?",
+    "answer": "Safaricom",
+    "accept": [
+      "Saf"
+    ],
+    "reject": [
+      "Airtel"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M-PESA",
+    "checked": true
+  },
+  {
+    "id": "ke-100",
+    "text": "What are the colourful, loud minibuses called?",
+    "answer": "Matatu",
+    "accept": [
+      "Matatus",
+      "Mat",
+      "Nganya"
+    ],
+    "reject": [
+      "Boda boda",
+      "Daladala"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Matatu",
+    "checked": true
+  },
+  {
+    "id": "ke-101",
+    "text": "What is a motorcycle taxi called?",
+    "answer": "Boda boda",
+    "accept": [
+      "Boda",
+      "Bodaboda",
+      "Boda-boda"
+    ],
+    "reject": [
+      "Matatu",
+      "Tuk tuk"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boda_boda",
+    "checked": true
+  },
+  {
+    "id": "ke-102",
+    "text": "What does the national motto \"Harambee\" mean?",
+    "answer": "Pull together",
+    "accept": [
+      "All pull together",
+      "Pulling together",
+      "Let us pull together",
+      "Let's pull together"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harambee",
+    "checked": true
+  },
+  {
+    "id": "ke-103",
+    "text": "What weapon stands behind the shield on the flag?",
+    "answer": "Spears",
+    "accept": [
+      "Spear",
+      "Two spears"
+    ],
+    "reject": [
+      "Arrows"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kenya",
+    "checked": true
+  },
+  {
+    "id": "ke-104",
+    "text": "Which bright patterned cloth carries a Swahili proverb?",
+    "answer": "Kanga",
+    "accept": [
+      "Khanga",
+      "Leso"
+    ],
+    "reject": [
+      "Kitenge",
+      "Kikoi"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kanga_(garment)",
+    "checked": true
+  },
+  {
+    "id": "ke-105",
+    "text": "Which red checked blanket do Maasai wear?",
+    "answer": "Shuka",
+    "accept": [
+      "Maasai shuka"
+    ],
+    "reject": [
+      "Kikoi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maasai_people",
+    "checked": true
+  },
+  {
+    "id": "ke-106",
+    "text": "Which striped coastal cloth is worn as a wrap by men?",
+    "answer": "Kikoi",
+    "accept": [
+      "Kikoy"
+    ],
+    "reject": [
+      "Kanga"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kikoi",
+    "checked": true
+  },
+  {
+    "id": "ke-107",
+    "text": "What did Kenya ban in 2017, with fines and prison?",
+    "answer": "Plastic bags",
+    "accept": [
+      "Plastic",
+      "Plastic bag",
+      "Polythene bags",
+      "Carrier bags"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Plastic_bag_ban",
+    "checked": true
+  },
+  {
+    "id": "ke-108",
+    "text": "What are second-hand clothes called?",
+    "answer": "Mitumba",
+    "accept": [
+      "Mtumba"
+    ],
+    "reject": [
+      "Kitenge"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mitumba_(clothing)",
+    "checked": true
+  },
+  {
+    "id": "ke-109",
+    "text": "Which animals hold the shield on the coat of arms?",
+    "answer": "Lions",
+    "accept": [
+      "Lion",
+      "Two lions"
+    ],
+    "reject": [
+      "Elephants"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Kenya",
+    "checked": true
+  }
+]

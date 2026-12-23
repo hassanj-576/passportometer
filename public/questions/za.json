@@ -1,0 +1,1897 @@
+[
+  {
+    "id": "za-001",
+    "text": "In which year were the first democratic elections held?",
+    "answer": "1994",
+    "accept": [],
+    "reject": [
+      "1990"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+    "checked": true
+  },
+  {
+    "id": "za-002",
+    "text": "Who became the first Black president in 1994?",
+    "answer": "Nelson Mandela",
+    "accept": [
+      "Mandela",
+      "Madiba"
+    ],
+    "reject": [
+      "Thabo Mbeki"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "checked": true
+  },
+  {
+    "id": "za-003",
+    "text": "On which island prison did Mandela spend 18 years?",
+    "answer": "Robben Island",
+    "accept": [
+      "Robben"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Robben_Island",
+    "checked": true
+  },
+  {
+    "id": "za-004",
+    "text": "What was the system of racial segregation called?",
+    "answer": "Apartheid",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Apartheid",
+    "checked": true
+  },
+  {
+    "id": "za-005",
+    "text": "Which township's students rose up on 16 June 1976?",
+    "answer": "Soweto",
+    "accept": [],
+    "reject": [
+      "Sharpeville",
+      "Alexandra"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Soweto_uprising",
+    "checked": true
+  },
+  {
+    "id": "za-006",
+    "text": "Which Zulu king built a mighty kingdom in the 1820s?",
+    "answer": "Shaka",
+    "accept": [
+      "Shaka Zulu",
+      "King Shaka"
+    ],
+    "reject": [
+      "Cetshwayo",
+      "Dingane"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shaka",
+    "checked": true
+  },
+  {
+    "id": "za-007",
+    "text": "At which 1879 battle did the Zulus defeat the British?",
+    "answer": "Isandlwana",
+    "accept": [
+      "Isandhlwana"
+    ],
+    "reject": [
+      "Rorke's Drift",
+      "Blood River"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana",
+    "checked": true
+  },
+  {
+    "id": "za-008",
+    "text": "Which Dutchman set up the Cape settlement in 1652?",
+    "answer": "Van Riebeeck",
+    "accept": [
+      "Jan van Riebeeck",
+      "Riebeeck"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jan_van_Riebeeck",
+    "checked": true
+  },
+  {
+    "id": "za-009",
+    "text": "What was the Boers' 1830s journey inland called?",
+    "answer": "Great Trek",
+    "accept": [
+      "The Great Trek",
+      "Trek"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Great_Trek",
+    "checked": true
+  },
+  {
+    "id": "za-010",
+    "text": "Which town was besieged for 217 days in the Boer War?",
+    "answer": "Mafeking",
+    "accept": [
+      "Mahikeng",
+      "Mafikeng"
+    ],
+    "reject": [
+      "Ladysmith",
+      "Kimberley"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Mafeking",
+    "checked": true
+  },
+  {
+    "id": "za-011",
+    "text": "Which Black Consciousness leader died in police custody in 1977?",
+    "answer": "Steve Biko",
+    "accept": [
+      "Biko"
+    ],
+    "reject": [
+      "Chris Hani"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Steve_Biko",
+    "checked": true
+  },
+  {
+    "id": "za-012",
+    "text": "Who shared the 1993 Nobel Peace Prize with Mandela?",
+    "answer": "De Klerk",
+    "accept": [
+      "F. W. de Klerk",
+      "FW de Klerk"
+    ],
+    "reject": [
+      "Desmond Tutu"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+    "checked": true
+  },
+  {
+    "id": "za-013",
+    "text": "Which 1963 trial sent Mandela to prison for life?",
+    "answer": "Rivonia",
+    "accept": [
+      "Rivonia Trial",
+      "The Rivonia Trial"
+    ],
+    "reject": [
+      "Treason Trial"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rivonia_Trial",
+    "checked": true
+  },
+  {
+    "id": "za-014",
+    "text": "Which 1955 document began \"The People Shall Govern\"?",
+    "answer": "Freedom Charter",
+    "accept": [
+      "The Freedom Charter"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Freedom_Charter",
+    "checked": true
+  },
+  {
+    "id": "za-015",
+    "text": "Which gold-rich kingdom flourished on a Limpopo hill around 1200?",
+    "answer": "Mapungubwe",
+    "accept": [
+      "Mapungubwe Hill"
+    ],
+    "reject": [
+      "Great Zimbabwe"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Mapungubwe",
+    "checked": true
+  },
+  {
+    "id": "za-016",
+    "text": "Which district of Cape Town was razed under apartheid?",
+    "answer": "District Six",
+    "accept": [
+      "District 6"
+    ],
+    "reject": [
+      "Sophiatown"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/District_Six",
+    "checked": true
+  },
+  {
+    "id": "za-017",
+    "text": "What is the administrative capital?",
+    "answer": "Pretoria",
+    "accept": [
+      "Tshwane"
+    ],
+    "reject": [
+      "Johannesburg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pretoria",
+    "checked": true
+  },
+  {
+    "id": "za-018",
+    "text": "What is the legislative capital, where Parliament sits?",
+    "answer": "Cape Town",
+    "accept": [],
+    "reject": [
+      "Pretoria"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cape_Town",
+    "checked": true
+  },
+  {
+    "id": "za-019",
+    "text": "What is the judicial capital?",
+    "answer": "Bloemfontein",
+    "accept": [
+      "Bloem"
+    ],
+    "reject": [
+      "Pretoria",
+      "Cape Town"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bloemfontein",
+    "checked": true
+  },
+  {
+    "id": "za-020",
+    "text": "What is the largest city?",
+    "answer": "Johannesburg",
+    "accept": [
+      "Joburg",
+      "Jozi",
+      "Jo'burg",
+      "Joberg",
+      "Egoli"
+    ],
+    "reject": [
+      "Cape Town",
+      "Durban"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Johannesburg",
+    "checked": true
+  },
+  {
+    "id": "za-021",
+    "text": "Which flat-topped mountain overlooks Cape Town?",
+    "answer": "Table Mountain",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain",
+    "checked": true
+  },
+  {
+    "id": "za-022",
+    "text": "Which famous national park is the place to see the Big Five?",
+    "answer": "Kruger",
+    "accept": [
+      "Kruger National Park",
+      "Kruger Park",
+      "The Kruger"
+    ],
+    "reject": [
+      "Addo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kruger_National_Park",
+    "checked": true
+  },
+  {
+    "id": "za-023",
+    "text": "Which city is famous for its Indian Ocean Golden Mile?",
+    "answer": "Durban",
+    "accept": [
+      "eThekwini",
+      "Durbs"
+    ],
+    "reject": [
+      "East London"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Golden_Mile%2C_Durban",
+    "checked": true
+  },
+  {
+    "id": "za-024",
+    "text": "Which Eastern Cape park is famous for elephants?",
+    "answer": "Addo",
+    "accept": [
+      "Addo Elephant Park",
+      "Addo Elephant National Park"
+    ],
+    "reject": [
+      "Kruger"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Addo_Elephant_National_Park",
+    "checked": true
+  },
+  {
+    "id": "za-025",
+    "text": "What is the longest river?",
+    "answer": "Orange",
+    "accept": [
+      "Orange River",
+      "Gariep"
+    ],
+    "reject": [
+      "Vaal",
+      "Limpopo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orange_River",
+    "checked": true
+  },
+  {
+    "id": "za-026",
+    "text": "Which mountain range borders Lesotho?",
+    "answer": "Drakensberg",
+    "accept": [
+      "The Drakensberg",
+      "uKhahlamba"
+    ],
+    "reject": [
+      "Cederberg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Drakensberg",
+    "checked": true
+  },
+  {
+    "id": "za-027",
+    "text": "Which small country lies completely inside South Africa?",
+    "answer": "Lesotho",
+    "accept": [],
+    "reject": [
+      "Eswatini",
+      "Swaziland"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lesotho",
+    "checked": true
+  },
+  {
+    "id": "za-028",
+    "text": "How many provinces does South Africa have?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "11"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_South_Africa",
+    "checked": true
+  },
+  {
+    "id": "za-029",
+    "text": "What is the smallest province?",
+    "answer": "Gauteng",
+    "accept": [
+      "GP"
+    ],
+    "reject": [
+      "Limpopo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gauteng",
+    "checked": true
+  },
+  {
+    "id": "za-030",
+    "text": "What is the largest province by area?",
+    "answer": "Northern Cape",
+    "accept": [],
+    "reject": [
+      "Eastern Cape"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Northern_Cape",
+    "checked": true
+  },
+  {
+    "id": "za-031",
+    "text": "Which diamond city has the Big Hole?",
+    "answer": "Kimberley",
+    "accept": [],
+    "reject": [
+      "Welkom"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kimberley%2C_South_Africa",
+    "checked": true
+  },
+  {
+    "id": "za-032",
+    "text": "Which is Africa's southernmost point?",
+    "answer": "Cape Agulhas",
+    "accept": [
+      "Agulhas",
+      "L'Agulhas"
+    ],
+    "reject": [
+      "Cape of Good Hope",
+      "Cape Point"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cape_Agulhas",
+    "checked": true
+  },
+  {
+    "id": "za-033",
+    "text": "Which coastal road runs between Mossel Bay and Storms River?",
+    "answer": "Garden Route",
+    "accept": [
+      "The Garden Route"
+    ],
+    "reject": [
+      "Wild Coast"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garden_Route",
+    "checked": true
+  },
+  {
+    "id": "za-034",
+    "text": "Which penguin beach is near Simon's Town?",
+    "answer": "Boulders",
+    "accept": [
+      "Boulders Beach"
+    ],
+    "reject": [
+      "Muizenberg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach",
+    "checked": true
+  },
+  {
+    "id": "za-035",
+    "text": "Which purple tree makes Pretoria famous each spring?",
+    "answer": "Jacaranda",
+    "accept": [
+      "Jacarandas"
+    ],
+    "reject": [
+      "Protea"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pretoria",
+    "checked": true
+  },
+  {
+    "id": "za-036",
+    "text": "Which casino resort is also home to the Lost City?",
+    "answer": "Sun City",
+    "accept": [],
+    "reject": [
+      "Gold Reef City"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sun_City_(South_Africa)",
+    "checked": true
+  },
+  {
+    "id": "za-037",
+    "text": "Which whale-watching town employs a whale crier?",
+    "answer": "Hermanus",
+    "accept": [],
+    "reject": [
+      "Knysna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hermanus",
+    "checked": true
+  },
+  {
+    "id": "za-038",
+    "text": "Which fossil site near Johannesburg is the Cradle of Humankind's star?",
+    "answer": "Sterkfontein",
+    "accept": [
+      "Sterkfontein Caves"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sterkfontein",
+    "checked": true
+  },
+  {
+    "id": "za-039",
+    "text": "Which waterfall in the Drakensberg is among the tallest on Earth?",
+    "answer": "Tugela",
+    "accept": [
+      "Tugela Falls",
+      "Thukela",
+      "Thukela Falls"
+    ],
+    "reject": [
+      "Augrabies",
+      "Howick"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tugela_Falls",
+    "checked": true
+  },
+  {
+    "id": "za-040",
+    "text": "Which asteroid crater in the Free State is the world's largest?",
+    "answer": "Vredefort",
+    "accept": [
+      "Vredefort Dome",
+      "Vredefort crater"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vredefort_impact_structure",
+    "checked": true
+  },
+  {
+    "id": "za-041",
+    "text": "Which Karoo valley of cliffs lies near Graaff-Reinet?",
+    "answer": "Desolation",
+    "accept": [
+      "Valley of Desolation",
+      "The Valley of Desolation"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Camdeboo_National_Park",
+    "checked": true
+  },
+  {
+    "id": "za-042",
+    "text": "Which rhino-saving Zululand park has a hyphenated name?",
+    "answer": "Hluhluwe",
+    "accept": [
+      "Hluhluwe-iMfolozi",
+      "Hluhluwe Imfolozi",
+      "Imfolozi",
+      "Umfolozi"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hluhluwe%E2%80%93Imfolozi_Park",
+    "checked": true
+  },
+  {
+    "id": "za-043",
+    "text": "What is the national rugby team called?",
+    "answer": "Springboks",
+    "accept": [
+      "The Springboks",
+      "Boks",
+      "Bokke",
+      "The Boks"
+    ],
+    "reject": [
+      "Proteas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Africa_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "za-044",
+    "text": "What is the national football team called?",
+    "answer": "Bafana Bafana",
+    "accept": [
+      "Bafana"
+    ],
+    "reject": [
+      "Banyana Banyana",
+      "Amabokoboko"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Africa_national_soccer_team",
+    "checked": true
+  },
+  {
+    "id": "za-045",
+    "text": "What is the women's football team called?",
+    "answer": "Banyana Banyana",
+    "accept": [
+      "Banyana"
+    ],
+    "reject": [
+      "Bafana Bafana"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Africa_women's_national_soccer_team",
+    "checked": true
+  },
+  {
+    "id": "za-046",
+    "text": "What is the cricket team called?",
+    "answer": "Proteas",
+    "accept": [
+      "The Proteas"
+    ],
+    "reject": [
+      "Springboks"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "za-047",
+    "text": "Which captain received the 1995 Rugby World Cup from Mandela?",
+    "answer": "Pienaar",
+    "accept": [
+      "Francois Pienaar",
+      "François Pienaar"
+    ],
+    "reject": [
+      "Joost van der Westhuizen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Francois_Pienaar",
+    "checked": true
+  },
+  {
+    "id": "za-048",
+    "text": "Who was the first Black captain to lift the Rugby World Cup?",
+    "answer": "Siya Kolisi",
+    "accept": [
+      "Kolisi",
+      "Siya"
+    ],
+    "reject": [
+      "Bryan Habana"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siya_Kolisi",
+    "checked": true
+  },
+  {
+    "id": "za-049",
+    "text": "Whose drop goal won the 1995 final?",
+    "answer": "Joel Stransky",
+    "accept": [
+      "Stransky"
+    ],
+    "reject": [
+      "Naas Botha"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Joel_Stransky",
+    "checked": true
+  },
+  {
+    "id": "za-050",
+    "text": "Which wing equalled the try record at one World Cup in 2007?",
+    "answer": "Bryan Habana",
+    "accept": [
+      "Habana"
+    ],
+    "reject": [
+      "Cheslin Kolbe"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bryan_Habana",
+    "checked": true
+  },
+  {
+    "id": "za-051",
+    "text": "Who scored the opening goal of the 2010 World Cup?",
+    "answer": "Tshabalala",
+    "accept": [
+      "Siphiwe Tshabalala",
+      "Shabba"
+    ],
+    "reject": [
+      "Steven Pienaar"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Siphiwe_Tshabalala",
+    "checked": true
+  },
+  {
+    "id": "za-052",
+    "text": "Which plastic horn buzzed through the 2010 World Cup?",
+    "answer": "Vuvuzela",
+    "accept": [
+      "Vuvuzelas"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vuvuzela",
+    "checked": true
+  },
+  {
+    "id": "za-053",
+    "text": "Which Soweto club wears gold and black and is called Amakhosi?",
+    "answer": "Kaizer Chiefs",
+    "accept": [
+      "Chiefs"
+    ],
+    "reject": [
+      "Orlando Pirates"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kaizer_Chiefs_F.C.",
+    "checked": true
+  },
+  {
+    "id": "za-054",
+    "text": "Which Soweto club are the Buccaneers?",
+    "answer": "Orlando Pirates",
+    "accept": [
+      "Pirates",
+      "Bucs"
+    ],
+    "reject": [
+      "Kaizer Chiefs"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C.",
+    "checked": true
+  },
+  {
+    "id": "za-055",
+    "text": "Which ultramarathon links Durban and Pietermaritzburg?",
+    "answer": "Comrades",
+    "accept": [
+      "Comrades Marathon",
+      "The Comrades"
+    ],
+    "reject": [
+      "Two Oceans"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comrades_Marathon",
+    "checked": true
+  },
+  {
+    "id": "za-056",
+    "text": "Which 400m runner broke the world record from lane eight?",
+    "answer": "Van Niekerk",
+    "accept": [
+      "Wayde van Niekerk",
+      "Wayde"
+    ],
+    "reject": [
+      "Akani Simbine"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wayde_van_Niekerk",
+    "checked": true
+  },
+  {
+    "id": "za-057",
+    "text": "Which 800m runner won Olympic gold in 2012 and 2016?",
+    "answer": "Caster Semenya",
+    "accept": [
+      "Semenya",
+      "Caster"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caster_Semenya",
+    "checked": true
+  },
+  {
+    "id": "za-058",
+    "text": "Which swimmer beat Michael Phelps in the 2012 200m butterfly?",
+    "answer": "Chad le Clos",
+    "accept": [
+      "Le Clos",
+      "Chad"
+    ],
+    "reject": [
+      "Cameron van der Burgh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chad_le_Clos",
+    "checked": true
+  },
+  {
+    "id": "za-059",
+    "text": "Which swimmer won two breaststroke golds in Atlanta?",
+    "answer": "Penny Heyns",
+    "accept": [
+      "Heyns"
+    ],
+    "reject": [
+      "Tatjana Schoenmaker"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Penelope_Heyns",
+    "checked": true
+  },
+  {
+    "id": "za-060",
+    "text": "Which golfer is nicknamed the Big Easy?",
+    "answer": "Ernie Els",
+    "accept": [
+      "Els"
+    ],
+    "reject": [
+      "Gary Player",
+      "Retief Goosen"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ernie_Els",
+    "checked": true
+  },
+  {
+    "id": "za-061",
+    "text": "Which golfer dressed in black won nine majors?",
+    "answer": "Gary Player",
+    "accept": [
+      "Player"
+    ],
+    "reject": [
+      "Ernie Els"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gary_Player",
+    "checked": true
+  },
+  {
+    "id": "za-062",
+    "text": "Which fielder ran out Inzamam with a flying dive in 1992?",
+    "answer": "Jonty Rhodes",
+    "accept": [
+      "Rhodes",
+      "Jonty"
+    ],
+    "reject": [
+      "Allan Donald"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jonty_Rhodes",
+    "checked": true
+  },
+  {
+    "id": "za-063",
+    "text": "Who was the only South African Formula One champion?",
+    "answer": "Scheckter",
+    "accept": [
+      "Jody Scheckter"
+    ],
+    "reject": [
+      "Kyalami"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jody_Scheckter",
+    "checked": true
+  },
+  {
+    "id": "za-064",
+    "text": "Which race circuit hosted the South African Grand Prix?",
+    "answer": "Kyalami",
+    "accept": [],
+    "reject": [
+      "Zwartkops"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kyalami",
+    "checked": true
+  },
+  {
+    "id": "za-065",
+    "text": "What is a barbecue called?",
+    "answer": "Braai",
+    "accept": [
+      "A braai",
+      "Shisa nyama"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Regional_variations_of_barbecue",
+    "checked": true
+  },
+  {
+    "id": "za-066",
+    "text": "Which dried, cured meat is the national snack?",
+    "answer": "Biltong",
+    "accept": [],
+    "reject": [
+      "Droëwors",
+      "Jerky"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biltong",
+    "checked": true
+  },
+  {
+    "id": "za-067",
+    "text": "Which Durban curry is served in a hollowed loaf?",
+    "answer": "Bunny chow",
+    "accept": [
+      "Bunny"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bunny_chow",
+    "checked": true
+  },
+  {
+    "id": "za-068",
+    "text": "Which spiced baked mince dish has an egg topping?",
+    "answer": "Bobotie",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bobotie",
+    "checked": true
+  },
+  {
+    "id": "za-069",
+    "text": "Which coiled farmer's sausage goes on the braai?",
+    "answer": "Boerewors",
+    "accept": [
+      "Wors"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Boerewors",
+    "checked": true
+  },
+  {
+    "id": "za-070",
+    "text": "What stiff maize porridge is a daily staple?",
+    "answer": "Pap",
+    "accept": [
+      "Mieliepap",
+      "Mielie pap",
+      "Ugali"
+    ],
+    "reject": [
+      "Samp"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ugali",
+    "checked": true
+  },
+  {
+    "id": "za-071",
+    "text": "Which spicy bean and vegetable relish goes with pap?",
+    "answer": "Chakalaka",
+    "accept": [],
+    "reject": [
+      "Atchar"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chakalaka",
+    "checked": true
+  },
+  {
+    "id": "za-072",
+    "text": "Which plaited doughnut drips with syrup?",
+    "answer": "Koeksister",
+    "accept": [
+      "Koeksisters",
+      "Koesister"
+    ],
+    "reject": [
+      "Vetkoek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Koeksister",
+    "checked": true
+  },
+  {
+    "id": "za-073",
+    "text": "Which fried dough ball is stuffed with mince?",
+    "answer": "Vetkoek",
+    "accept": [
+      "Magwinya",
+      "Amagwinya",
+      "Fat cake",
+      "Fat cakes"
+    ],
+    "reject": [
+      "Koeksister"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vetkoek",
+    "checked": true
+  },
+  {
+    "id": "za-074",
+    "text": "Which milk custard tart is dusted with cinnamon?",
+    "answer": "Melktert",
+    "accept": [
+      "Milk tart",
+      "Milktart"
+    ],
+    "reject": [
+      "Malva pudding"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Melktert",
+    "checked": true
+  },
+  {
+    "id": "za-075",
+    "text": "Which spongy apricot-jam pudding is served hot with custard?",
+    "answer": "Malva",
+    "accept": [
+      "Malva pudding"
+    ],
+    "reject": [
+      "Milk tart"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malva_pudding",
+    "checked": true
+  },
+  {
+    "id": "za-076",
+    "text": "Which Cape red grape crosses Pinot noir and Cinsaut?",
+    "answer": "Pinotage",
+    "accept": [],
+    "reject": [
+      "Shiraz"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pinotage",
+    "checked": true
+  },
+  {
+    "id": "za-077",
+    "text": "Which herbal red tea grows in the Cederberg?",
+    "answer": "Rooibos",
+    "accept": [
+      "Rooibos tea",
+      "Red bush",
+      "Redbush"
+    ],
+    "reject": [
+      "Honeybush"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rooibos",
+    "checked": true
+  },
+  {
+    "id": "za-078",
+    "text": "Which cream liqueur comes from an elephant-loved fruit?",
+    "answer": "Amarula",
+    "accept": [
+      "Marula"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amarula",
+    "checked": true
+  },
+  {
+    "id": "za-079",
+    "text": "Which three-legged pot gives its name to a slow stew?",
+    "answer": "Potjiekos",
+    "accept": [
+      "Potjie",
+      "Potjies"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Potjiekos",
+    "checked": true
+  },
+  {
+    "id": "za-080",
+    "text": "Which Cape Malay skewers combine lamb and apricot?",
+    "answer": "Sosaties",
+    "accept": [
+      "Sosatie"
+    ],
+    "reject": [
+      "Kebabs"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sosatie",
+    "checked": true
+  },
+  {
+    "id": "za-081",
+    "text": "Which giant Cape Town sandwich is filled with chips?",
+    "answer": "Gatsby",
+    "accept": [
+      "A gatsby"
+    ],
+    "reject": [
+      "Kota"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gatsby_(sandwich)",
+    "checked": true
+  },
+  {
+    "id": "za-082",
+    "text": "Which caterpillar is eaten as a protein-rich snack?",
+    "answer": "Mopane worm",
+    "accept": [
+      "Mopane worms",
+      "Mopane",
+      "Mopani worms",
+      "Mopani"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gonimbrasia_belina",
+    "checked": true
+  },
+  {
+    "id": "za-083",
+    "text": "Which fermented sour milk is loved with pap?",
+    "answer": "Amasi",
+    "accept": [
+      "Maas"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Amasi",
+    "checked": true
+  },
+  {
+    "id": "za-084",
+    "text": "Which oven-dried rusk brand is dunked in coffee?",
+    "answer": "Ouma",
+    "accept": [
+      "Ouma rusks"
+    ],
+    "reject": [
+      "Bakers"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rusk",
+    "checked": true
+  },
+  {
+    "id": "za-085",
+    "text": "Which singer was called Mama Africa?",
+    "answer": "Miriam Makeba",
+    "accept": [
+      "Makeba"
+    ],
+    "reject": [
+      "Brenda Fassie"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+    "checked": true
+  },
+  {
+    "id": "za-086",
+    "text": "Which trumpeter had a 1968 hit with \"Grazing in the Grass\"?",
+    "answer": "Hugh Masekela",
+    "accept": [
+      "Masekela",
+      "Bra Hugh"
+    ],
+    "reject": [
+      "Abdullah Ibrahim"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+    "checked": true
+  },
+  {
+    "id": "za-087",
+    "text": "Which singer of \"Vulindlela\" was the Queen of African Pop?",
+    "answer": "Brenda Fassie",
+    "accept": [
+      "Brenda",
+      "Fassie",
+      "MaBrrr"
+    ],
+    "reject": [
+      "Yvonne Chaka Chaka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Brenda_Fassie",
+    "checked": true
+  },
+  {
+    "id": "za-088",
+    "text": "Which a cappella group sang on Paul Simon's \"Graceland\"?",
+    "answer": "Ladysmith",
+    "accept": [
+      "Ladysmith Black Mambazo",
+      "Black Mambazo"
+    ],
+    "reject": [
+      "Mango Groove"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ladysmith_Black_Mambazo",
+    "checked": true
+  },
+  {
+    "id": "za-089",
+    "text": "Who wrote the melody of \"The Lion Sleeps Tonight\"?",
+    "answer": "Solomon Linda",
+    "accept": [
+      "Linda"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Lion_Sleeps_Tonight",
+    "checked": true
+  },
+  {
+    "id": "za-090",
+    "text": "Which singer, the White Zulu, founded Juluka?",
+    "answer": "Johnny Clegg",
+    "accept": [
+      "Clegg"
+    ],
+    "reject": [
+      "Sipho Mchunu"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Clegg",
+    "checked": true
+  },
+  {
+    "id": "za-091",
+    "text": "Which 2019 Master KG hit started a world dance craze?",
+    "answer": "Jerusalema",
+    "accept": [
+      "Jerusalem"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jerusalema",
+    "checked": true
+  },
+  {
+    "id": "za-092",
+    "text": "Which singer won a Grammy for \"Water\" in 2024?",
+    "answer": "Tyla",
+    "accept": [],
+    "reject": [
+      "Tems"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tyla",
+    "checked": true
+  },
+  {
+    "id": "za-093",
+    "text": "Which house music style has log drums and began in townships?",
+    "answer": "Amapiano",
+    "accept": [
+      "Piano",
+      "Yanos"
+    ],
+    "reject": [
+      "Gqom",
+      "Kwaito"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amapiano",
+    "checked": true
+  },
+  {
+    "id": "za-094",
+    "text": "Which 1990s township music style came before amapiano?",
+    "answer": "Kwaito",
+    "accept": [],
+    "reject": [
+      "Mbaqanga"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kwaito",
+    "checked": true
+  },
+  {
+    "id": "za-095",
+    "text": "Which actress from Benoni won an Oscar for \"Monster\"?",
+    "answer": "Theron",
+    "accept": [
+      "Charlize Theron",
+      "Charlize"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Charlize_Theron",
+    "checked": true
+  },
+  {
+    "id": "za-096",
+    "text": "Which Soweto-born comedian wrote \"Born a Crime\"?",
+    "answer": "Trevor Noah",
+    "accept": [
+      "Trevor",
+      "Noah"
+    ],
+    "reject": [
+      "Loyiso Gola"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Trevor_Noah",
+    "checked": true
+  },
+  {
+    "id": "za-097",
+    "text": "Which film about a township gangster won an Oscar in 2006?",
+    "answer": "Tsotsi",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tsotsi",
+    "checked": true
+  },
+  {
+    "id": "za-098",
+    "text": "Which Neill Blomkamp film has aliens stuck in Johannesburg?",
+    "answer": "District 9",
+    "accept": [
+      "District Nine"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/District_9",
+    "checked": true
+  },
+  {
+    "id": "za-099",
+    "text": "Which 1980 comedy starts with a falling Coke bottle?",
+    "answer": "Gods Must Be",
+    "accept": [
+      "The Gods Must Be Crazy",
+      "Gods Must Be Crazy"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Gods_Must_Be_Crazy",
+    "checked": true
+  },
+  {
+    "id": "za-100",
+    "text": "Who wrote \"Cry, the Beloved Country\"?",
+    "answer": "Alan Paton",
+    "accept": [
+      "Paton"
+    ],
+    "reject": [
+      "Nadine Gordimer"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cry%2C_the_Beloved_Country",
+    "checked": true
+  },
+  {
+    "id": "za-101",
+    "text": "Who won the 1991 Nobel Prize in Literature?",
+    "answer": "Gordimer",
+    "accept": [
+      "Nadine Gordimer"
+    ],
+    "reject": [
+      "J. M. Coetzee"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nadine_Gordimer",
+    "checked": true
+  },
+  {
+    "id": "za-102",
+    "text": "Who wrote \"Disgrace\", winner of the 1999 Booker?",
+    "answer": "Coetzee",
+    "accept": [
+      "J. M. Coetzee",
+      "JM Coetzee"
+    ],
+    "reject": [
+      "Nadine Gordimer"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Disgrace",
+    "checked": true
+  },
+  {
+    "id": "za-103",
+    "text": "Which people are famous for brightly painted houses?",
+    "answer": "Ndebele",
+    "accept": [
+      "Southern Ndebele"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ndebele_house_painting",
+    "checked": true
+  },
+  {
+    "id": "za-104",
+    "text": "Which archbishop won the 1984 Nobel Peace Prize?",
+    "answer": "Desmond Tutu",
+    "accept": [
+      "Tutu"
+    ],
+    "reject": [
+      "De Klerk"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+    "checked": true
+  },
+  {
+    "id": "za-105",
+    "text": "Which surgeon did the first human heart transplant?",
+    "answer": "Chris Barnard",
+    "accept": [
+      "Christiaan Barnard",
+      "Barnard",
+      "Christian Barnard"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+    "checked": true
+  },
+  {
+    "id": "za-106",
+    "text": "Which billionaire of Tesla was born in Pretoria?",
+    "answer": "Elon Musk",
+    "accept": [
+      "Musk",
+      "Elon"
+    ],
+    "reject": [
+      "Mark Shuttleworth"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Elon_Musk",
+    "checked": true
+  },
+  {
+    "id": "za-107",
+    "text": "Who was the first African in space, in 2002?",
+    "answer": "Shuttleworth",
+    "accept": [
+      "Mark Shuttleworth"
+    ],
+    "reject": [
+      "Elon Musk"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mark_Shuttleworth",
+    "checked": true
+  },
+  {
+    "id": "za-108",
+    "text": "Which author created hobbits and was born in Bloemfontein?",
+    "answer": "Tolkien",
+    "accept": [
+      "J. R. R. Tolkien",
+      "JRR Tolkien"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+    "checked": true
+  },
+  {
+    "id": "za-109",
+    "text": "Which chief won Africa's first Nobel Peace Prize, for 1960?",
+    "answer": "Albert Luthuli",
+    "accept": [
+      "Luthuli",
+      "Lutuli",
+      "Albert Lutuli"
+    ],
+    "reject": [
+      "Tutu"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Albert_Luthuli",
+    "checked": true
+  },
+  {
+    "id": "za-110",
+    "text": "Which Khoikhoi woman was cruelly exhibited in Europe?",
+    "answer": "Baartman",
+    "accept": [
+      "Sarah Baartman",
+      "Saartjie Baartman",
+      "Sara Baartman"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sarah_Baartman",
+    "checked": true
+  },
+  {
+    "id": "za-111",
+    "text": "Which future Indian leader was thrown off a train at Pietermaritzburg?",
+    "answer": "Gandhi",
+    "accept": [
+      "Mahatma Gandhi",
+      "Mohandas Gandhi",
+      "Ghandi"
+    ],
+    "reject": [
+      "Nehru"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "checked": true
+  },
+  {
+    "id": "za-112",
+    "text": "Which activist helped lead the 1956 march on Pretoria?",
+    "answer": "Lilian Ngoyi",
+    "accept": [
+      "Ngoyi",
+      "Helen Joseph",
+      "Rahima Moosa",
+      "Sophia Williams",
+      "Sophie Williams"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)",
+    "checked": true
+  },
+  {
+    "id": "za-113",
+    "text": "What currency is used in South Africa?",
+    "answer": "Rand",
+    "accept": [
+      "South African rand",
+      "ZAR",
+      "Rands"
+    ],
+    "reject": [
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_African_rand",
+    "checked": true
+  },
+  {
+    "id": "za-114",
+    "text": "What is the national flower?",
+    "answer": "Protea",
+    "accept": [
+      "King protea"
+    ],
+    "reject": [
+      "Jacaranda"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Protea_cynaroides",
+    "checked": true
+  },
+  {
+    "id": "za-115",
+    "text": "What is the national animal?",
+    "answer": "Springbok",
+    "accept": [],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Springbok",
+    "checked": true
+  },
+  {
+    "id": "za-116",
+    "text": "How many official languages are there, counting sign language?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "11"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_South_Africa",
+    "checked": true
+  },
+  {
+    "id": "za-117",
+    "text": "South Africa's nickname is the Rainbow ... what?",
+    "answer": "Nation",
+    "accept": [
+      "Rainbow nation"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rainbow_nation",
+    "checked": true
+  },
+  {
+    "id": "za-118",
+    "text": "What does \"lekker\" mean?",
+    "answer": "Nice",
+    "accept": [
+      "Good",
+      "Tasty",
+      "Great",
+      "Cool",
+      "Delicious",
+      "Awesome"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/List_of_South_African_slang_words",
+    "checked": true
+  },
+  {
+    "id": "za-119",
+    "text": "What do South Africans call traffic lights?",
+    "answer": "Robots",
+    "accept": [
+      "Robot"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Traffic_light",
+    "checked": true
+  },
+  {
+    "id": "za-120",
+    "text": "What is a pickup truck called?",
+    "answer": "Bakkie",
+    "accept": [
+      "A bakkie"
+    ],
+    "reject": [
+      "Kombi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/List_of_South_African_slang_words",
+    "checked": true
+  },
+  {
+    "id": "za-121",
+    "text": "What do South Africans call flip-flops?",
+    "answer": "Slops",
+    "accept": [
+      "Plakkies",
+      "Slip slops",
+      "Slip-slops"
+    ],
+    "reject": [
+      "Thongs"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flip-flops",
+    "checked": true
+  },
+  {
+    "id": "za-122",
+    "text": "What are planned power cuts called locally?",
+    "answer": "Load shedding",
+    "accept": [
+      "Loadshedding",
+      "Load-shedding"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_African_energy_crisis",
+    "checked": true
+  },
+  {
+    "id": "za-123",
+    "text": "Which miners' dance uses rubber boots?",
+    "answer": "Gumboot",
+    "accept": [
+      "Gumboot dance",
+      "Gumboot dancing",
+      "Isicathulo"
+    ],
+    "reject": [
+      "Pantsula"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gumboot_dance",
+    "checked": true
+  },
+  {
+    "id": "za-124",
+    "text": "What does \"ubuntu\" express: \"I am because ...\"?",
+    "answer": "We are",
+    "accept": [
+      "You are"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+    "checked": true
+  },
+  {
+    "id": "za-125",
+    "text": "On which date is Heritage Day, also known as Braai Day?",
+    "answer": "24 September",
+    "accept": [
+      "September 24",
+      "24th September",
+      "September 24th"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heritage_Day_(South_Africa)",
+    "checked": true
+  },
+  {
+    "id": "za-126",
+    "text": "On which date is Mandela Day?",
+    "answer": "18 July",
+    "accept": [
+      "July 18",
+      "18th July",
+      "July 18th"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mandela_Day",
+    "checked": true
+  },
+  {
+    "id": "za-127",
+    "text": "What do you call a shared minibus?",
+    "answer": "Taxi",
+    "accept": [
+      "Kombi",
+      "Minibus taxi",
+      "Combi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taxi_wars_in_South_Africa",
+    "checked": true
+  }
+]

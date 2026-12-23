@@ -1,0 +1,127 @@
+In which year were the first democratic elections held?|1994||1990|hi e|1994 South African general election|1994
+Who became the first Black president in 1994?|Nelson Mandela|Mandela;Madiba|Thabo Mbeki|hi e|Nelson Mandela|president
+On which island prison did Mandela spend 18 years?|Robben Island|Robben||hi e|Robben Island|Mandela
+What was the system of racial segregation called?|Apartheid|||hi e|Apartheid|segregation
+Which township's students rose up on 16 June 1976?|Soweto||Sharpeville;Alexandra|hi e|Soweto uprising|1976
+Which Zulu king built a mighty kingdom in the 1820s?|Shaka|Shaka Zulu;King Shaka|Cetshwayo;Dingane|hi e|Shaka|Zulu
+At which 1879 battle did the Zulus defeat the British?|Isandlwana|Isandhlwana|Rorke's Drift;Blood River|hi m|Battle of Isandlwana|1879
+Which Dutchman set up the Cape settlement in 1652?|Van Riebeeck|Jan van Riebeeck;Riebeeck||hi m|Jan van Riebeeck|1652
+What was the Boers' 1830s journey inland called?|Great Trek|The Great Trek;Trek||hi m|Great Trek|(Boer|Voortrekker|Dutch)
+Which town was besieged for 217 days in the Boer War?|Mafeking|Mahikeng;Mafikeng|Ladysmith;Kimberley|hi h|Siege of Mafeking|217
+Which Black Consciousness leader died in police custody in 1977?|Steve Biko|Biko|Chris Hani|hi m|Steve Biko|1977
+Who shared the 1993 Nobel Peace Prize with Mandela?|De Klerk|F. W. de Klerk;FW de Klerk|Desmond Tutu|hi m|F. W. de Klerk|Nobel Peace Prize
+Which 1963 trial sent Mandela to prison for life?|Rivonia|Rivonia Trial;The Rivonia Trial|Treason Trial|hi h|Rivonia Trial|1963
+Which 1955 document began "The People Shall Govern"?|Freedom Charter|The Freedom Charter||hi h|Freedom Charter|1955
+Which gold-rich kingdom flourished on a Limpopo hill around 1200?|Mapungubwe|Mapungubwe Hill|Great Zimbabwe|hi h|Kingdom of Mapungubwe|gold
+Which district of Cape Town was razed under apartheid?|District Six|District 6|Sophiatown|hi h|District Six|Cape Town
+What is the administrative capital?|Pretoria|Tshwane|Johannesburg|pl e|Pretoria|administrative
+What is the legislative capital, where Parliament sits?|Cape Town||Pretoria|pl e|Cape Town|legislative
+What is the judicial capital?|Bloemfontein|Bloem|Pretoria;Cape Town|pl m|Bloemfontein|judicial
+What is the largest city?|Johannesburg|Joburg;Jozi;Jo'burg;Joberg;Egoli|Cape Town;Durban|pl e|Johannesburg|largest city~most populous
+Which flat-topped mountain overlooks Cape Town?|Table Mountain|||pl e|Table Mountain|Cape Town
+Which famous national park is the place to see the Big Five?|Kruger|Kruger National Park;Kruger Park;The Kruger|Addo|pl e|Kruger National Park|park
+Which city is famous for its Indian Ocean Golden Mile?|Durban|eThekwini;Durbs|East London|pl e|Golden Mile (Durban)|Durban
+Which Eastern Cape park is famous for elephants?|Addo|Addo Elephant Park;Addo Elephant National Park|Kruger|pl m|Addo Elephant National Park|elephant
+What is the longest river?|Orange|Orange River;Gariep|Vaal;Limpopo|pl m|Orange River|longest
+Which mountain range borders Lesotho?|Drakensberg|The Drakensberg;uKhahlamba|Cederberg|pl e|Drakensberg|Lesotho
+Which small country lies completely inside South Africa?|Lesotho||Eswatini;Swaziland|pl e|Lesotho|landlocked~enclave
+How many provinces does South Africa have?|9|Nine|11|pl e|Provinces of South Africa|nine
+What is the smallest province?|Gauteng|GP|Limpopo|pl e|Gauteng|smallest province
+What is the largest province by area?|Northern Cape||Eastern Cape|pl m|Northern Cape|largest
+Which diamond city has the Big Hole?|Kimberley||Welkom|pl e|Kimberley, Northern Cape|Big Hole
+Which is Africa's southernmost point?|Cape Agulhas|Agulhas;L'Agulhas|Cape of Good Hope;Cape Point|pl m|Cape Agulhas|southern
+Which coastal road runs between Mossel Bay and Storms River?|Garden Route|The Garden Route|Wild Coast|pl e|Garden Route|Mossel Bay
+Which penguin beach is near Simon's Town?|Boulders|Boulders Beach|Muizenberg|pl m|Boulders Beach|penguin
+Which purple tree makes Pretoria famous each spring?|Jacaranda|Jacarandas|Protea|pl m|Pretoria|jacaranda
+Which casino resort is also home to the Lost City?|Sun City||Gold Reef City|pl m|Sun City, North West|Lost City
+Which whale-watching town employs a whale crier?|Hermanus||Knysna|pl m|Hermanus|whale
+Which fossil site near Johannesburg is the Cradle of Humankind's star?|Sterkfontein|Sterkfontein Caves||pl h|Sterkfontein|Cradle of Humankind
+Which waterfall in the Drakensberg is among the tallest on Earth?|Tugela|Tugela Falls;Thukela;Thukela Falls|Augrabies;Howick|pl h|Tugela Falls|tallest
+Which asteroid crater in the Free State is the world's largest?|Vredefort|Vredefort Dome;Vredefort crater||pl h|Vredefort impact structure|largest
+Which Karoo valley of cliffs lies near Graaff-Reinet?|Desolation|Valley of Desolation;The Valley of Desolation||pl h|Camdeboo National Park|Desolation
+Which rhino-saving Zululand park has a hyphenated name?|Hluhluwe|Hluhluwe-iMfolozi;Hluhluwe Imfolozi;Imfolozi;Umfolozi||pl h|Hluhluwe–Imfolozi Park|rhino
+What is the national rugby team called?|Springboks|The Springboks;Boks;Bokke;The Boks|Proteas|sp e|South Africa national rugby union team|Springbok
+What is the national football team called?|Bafana Bafana|Bafana|Banyana Banyana;Amabokoboko|sp e|South Africa national soccer team|Bafana
+What is the women's football team called?|Banyana Banyana|Banyana|Bafana Bafana|sp e|South Africa women's national soccer team|Banyana
+What is the cricket team called?|Proteas|The Proteas|Springboks|sp e|South Africa national cricket team|Proteas
+Which captain received the 1995 Rugby World Cup from Mandela?|Pienaar|Francois Pienaar;François Pienaar|Joost van der Westhuizen|sp e|Francois Pienaar|1995
+Who was the first Black captain to lift the Rugby World Cup?|Siya Kolisi|Kolisi;Siya|Bryan Habana|sp e|Siya Kolisi|first black
+Whose drop goal won the 1995 final?|Joel Stransky|Stransky|Naas Botha|sp m|Joel Stransky|drop goal
+Which wing equalled the try record at one World Cup in 2007?|Bryan Habana|Habana|Cheslin Kolbe|sp m|Bryan Habana|2007
+Who scored the opening goal of the 2010 World Cup?|Tshabalala|Siphiwe Tshabalala;Shabba|Steven Pienaar|sp e|Siphiwe Tshabalala|(first|opening) goal
+Which plastic horn buzzed through the 2010 World Cup?|Vuvuzela|Vuvuzelas||sp e|Vuvuzela|2010
+Which Soweto club wears gold and black and is called Amakhosi?|Kaizer Chiefs|Chiefs|Orlando Pirates|sp e|Kaizer Chiefs F.C.|Amakhosi
+Which Soweto club are the Buccaneers?|Orlando Pirates|Pirates;Bucs|Kaizer Chiefs|sp e|Orlando Pirates F.C.|Buccaneers
+Which ultramarathon links Durban and Pietermaritzburg?|Comrades|Comrades Marathon;The Comrades|Two Oceans|sp e|Comrades Marathon|Pietermaritzburg
+Which 400m runner broke the world record from lane eight?|Van Niekerk|Wayde van Niekerk;Wayde|Akani Simbine|sp m|Wayde van Niekerk|lane 8~lane eight~outside lane
+Which 800m runner won Olympic gold in 2012 and 2016?|Caster Semenya|Semenya;Caster||sp m|Caster Semenya|(gold|Olympic).{0,80}2016~2016.{0,80}(gold)
+Which swimmer beat Michael Phelps in the 2012 200m butterfly?|Chad le Clos|Le Clos;Chad|Cameron van der Burgh|sp m|Chad le Clos|Phelps
+Which swimmer won two breaststroke golds in Atlanta?|Penny Heyns|Heyns|Tatjana Schoenmaker|sp h|Penny Heyns|1996
+Which golfer is nicknamed the Big Easy?|Ernie Els|Els|Gary Player;Retief Goosen|sp m|Ernie Els|Big Easy
+Which golfer dressed in black won nine majors?|Gary Player|Player|Ernie Els|sp m|Gary Player|nine
+Which fielder ran out Inzamam with a flying dive in 1992?|Jonty Rhodes|Rhodes;Jonty|Allan Donald|sp h|Jonty Rhodes|Inzamam
+Who was the only South African Formula One champion?|Scheckter|Jody Scheckter|Kyalami|sp h|Jody Scheckter|only
+Which race circuit hosted the South African Grand Prix?|Kyalami||Zwartkops|sp h|Kyalami|Grand Prix
+What is a barbecue called?|Braai|A braai;Shisa nyama||fo e|Braai|barbecue~grill
+Which dried, cured meat is the national snack?|Biltong||Droëwors;Jerky|fo e|Biltong|dried
+Which Durban curry is served in a hollowed loaf?|Bunny chow|Bunny||fo e|Bunny chow|loaf
+Which spiced baked mince dish has an egg topping?|Bobotie|||fo e|Bobotie|egg
+Which coiled farmer's sausage goes on the braai?|Boerewors|Wors||fo e|Boerewors|sausage
+What stiff maize porridge is a daily staple?|Pap|Mieliepap;Mielie pap;Ugali|Samp|fo e|Pap (food)|maize
+Which spicy bean and vegetable relish goes with pap?|Chakalaka||Atchar|fo e|Chakalaka|relish
+Which plaited doughnut drips with syrup?|Koeksister|Koeksisters;Koesister|Vetkoek|fo e|Koeksister|syrup
+Which fried dough ball is stuffed with mince?|Vetkoek|Magwinya;Amagwinya;Fat cake;Fat cakes|Koeksister|fo m|Vetkoek|mince
+Which milk custard tart is dusted with cinnamon?|Melktert|Milk tart;Milktart|Malva pudding|fo e|Melktert|cinnamon
+Which spongy apricot-jam pudding is served hot with custard?|Malva|Malva pudding|Milk tart|fo m|Malva pudding|apricot
+Which Cape red grape crosses Pinot noir and Cinsaut?|Pinotage||Shiraz|fo m|Pinotage|Cinsa
+Which herbal red tea grows in the Cederberg?|Rooibos|Rooibos tea;Red bush;Redbush|Honeybush|fo e|Rooibos|Cederberg
+Which cream liqueur comes from an elephant-loved fruit?|Amarula|Marula||fo m|Amarula|marula
+Which three-legged pot gives its name to a slow stew?|Potjiekos|Potjie;Potjies||fo m|Potjiekos|stew
+Which Cape Malay skewers combine lamb and apricot?|Sosaties|Sosatie|Kebabs|fo h|Sosatie|(Malay|lamb)
+Which giant Cape Town sandwich is filled with chips?|Gatsby|A gatsby|Kota|fo m|Gatsby (sandwich)|chips~fries
+Which caterpillar is eaten as a protein-rich snack?|Mopane worm|Mopane worms;Mopane;Mopani worms;Mopani||fo m|Gonimbrasia belina|mopane
+Which fermented sour milk is loved with pap?|Amasi|Maas||fo m|Amasi|milk
+Which oven-dried rusk brand is dunked in coffee?|Ouma|Ouma rusks|Bakers|fo h|Rusk|Ouma
+Which singer was called Mama Africa?|Miriam Makeba|Makeba|Brenda Fassie|cu e|Miriam Makeba|Mama Africa
+Which trumpeter had a 1968 hit with "Grazing in the Grass"?|Hugh Masekela|Masekela;Bra Hugh|Abdullah Ibrahim|cu m|Hugh Masekela|Grazing in the Grass
+Which singer of "Vulindlela" was the Queen of African Pop?|Brenda Fassie|Brenda;Fassie;MaBrrr|Yvonne Chaka Chaka|cu m|Brenda Fassie|Queen of African Pop~Vulindlela
+Which a cappella group sang on Paul Simon's "Graceland"?|Ladysmith|Ladysmith Black Mambazo;Black Mambazo|Mango Groove|cu e|Ladysmith Black Mambazo|Graceland
+Who wrote the melody of "The Lion Sleeps Tonight"?|Solomon Linda|Linda||cu h|The Lion Sleeps Tonight|Solomon Linda
+Which singer, the White Zulu, founded Juluka?|Johnny Clegg|Clegg|Sipho Mchunu|cu m|Johnny Clegg|Juluka
+Which 2019 Master KG hit started a world dance craze?|Jerusalema|Jerusalem||cu e|Jerusalema (song)|Master KG
+Which singer won a Grammy for "Water" in 2024?|Tyla||Tems|cu e|Tyla|Grammy
+Which house music style has log drums and began in townships?|Amapiano|Piano;Yanos|Gqom;Kwaito|cu e|Amapiano|log drum
+Which 1990s township music style came before amapiano?|Kwaito||Mbaqanga|cu m|Kwaito|1990s
+Which actress from Benoni won an Oscar for "Monster"?|Theron|Charlize Theron;Charlize||cu e|Charlize Theron|Benoni
+Which Soweto-born comedian wrote "Born a Crime"?|Trevor Noah|Trevor;Noah|Loyiso Gola|cu e|Trevor Noah|Born a Crime
+Which film about a township gangster won an Oscar in 2006?|Tsotsi|||cu m|Tsotsi|Academy Award
+Which Neill Blomkamp film has aliens stuck in Johannesburg?|District 9|District Nine||cu m|District 9|Johannesburg
+Which 1980 comedy starts with a falling Coke bottle?|Gods Must Be|The Gods Must Be Crazy;Gods Must Be Crazy||cu m|The Gods Must Be Crazy|Coca-Cola~bottle
+Who wrote "Cry, the Beloved Country"?|Alan Paton|Paton|Nadine Gordimer|cu m|Cry, the Beloved Country|Paton
+Who won the 1991 Nobel Prize in Literature?|Gordimer|Nadine Gordimer|J. M. Coetzee|cu h|Nadine Gordimer|1991
+Who wrote "Disgrace", winner of the 1999 Booker?|Coetzee|J. M. Coetzee;JM Coetzee|Nadine Gordimer|cu h|Disgrace (novel)|Coetzee
+Which people are famous for brightly painted houses?|Ndebele|Southern Ndebele||cu m|Ndebele house painting|Ndebele
+Which archbishop won the 1984 Nobel Peace Prize?|Desmond Tutu|Tutu|De Klerk|pe e|Desmond Tutu|1984.{0,80}Nobel~Nobel.{0,80}1984
+Which surgeon did the first human heart transplant?|Chris Barnard|Christiaan Barnard;Barnard;Christian Barnard||pe e|Christiaan Barnard|heart transplant
+Which billionaire of Tesla was born in Pretoria?|Elon Musk|Musk;Elon|Mark Shuttleworth|pe e|Elon Musk|Pretoria
+Who was the first African in space, in 2002?|Shuttleworth|Mark Shuttleworth|Elon Musk|pe m|Mark Shuttleworth|first
+Which author created hobbits and was born in Bloemfontein?|Tolkien|J. R. R. Tolkien;JRR Tolkien||pe h|J. R. R. Tolkien|Bloemfontein
+Which chief won Africa's first Nobel Peace Prize, for 1960?|Albert Luthuli|Luthuli;Lutuli;Albert Lutuli|Tutu|pe h|Albert Luthuli|1960
+Which Khoikhoi woman was cruelly exhibited in Europe?|Baartman|Sarah Baartman;Saartjie Baartman;Sara Baartman||pe h|Sarah Baartman|exhibit
+Which future Indian leader was thrown off a train at Pietermaritzburg?|Gandhi|Mahatma Gandhi;Mohandas Gandhi;Ghandi|Nehru|pe m|Mahatma Gandhi|Pietermaritzburg
+Which activist helped lead the 1956 march on Pretoria?|Lilian Ngoyi|Ngoyi;Helen Joseph;Rahima Moosa;Sophia Williams;Sophie Williams||pe h|Women's March (South Africa)|Lilian Ngoyi
+What currency is used in South Africa?|Rand|South African rand;ZAR;Rands|Shilling|ev e|South African rand|currency
+What is the national flower?|Protea|King protea|Jacaranda|ev e|Protea cynaroides|national flower
+What is the national animal?|Springbok||Lion|ev e|Springbok|national animal
+How many official languages are there, counting sign language?|12|Twelve|11|ev m|Languages of South Africa|(12|twelve) official
+South Africa's nickname is the Rainbow ... what?|Nation|Rainbow nation||ev e|Rainbow nation|rainbow nation
+What does "lekker" mean?|Nice|Good;Tasty;Great;Cool;Delicious;Awesome||ev e|List of South African slang words|lekker
+What do South Africans call traffic lights?|Robots|Robot||ev e|Traffic light|robot
+What is a pickup truck called?|Bakkie|A bakkie|Kombi|ev e|List of South African slang words|bakkie
+What do South Africans call flip-flops?|Slops|Plakkies;Slip slops;Slip-slops|Thongs|ev m|Flip-flops|slops
+What are planned power cuts called locally?|Load shedding|Loadshedding;Load-shedding||ev e|South African energy crisis|load.?shedding
+Which miners' dance uses rubber boots?|Gumboot|Gumboot dance;Gumboot dancing;Isicathulo|Pantsula|ev m|Gumboot dance|boot
+What does "ubuntu" express: "I am because ..."?|We are|You are||ev m|Ubuntu philosophy|I am because (we|you) are
+On which date is Heritage Day, also known as Braai Day?|24 September|September 24;24th September;September 24th||ev m|Heritage Day (South Africa)|24 September
+On which date is Mandela Day?|18 July|July 18;18th July;July 18th||ev m|Mandela Day|18 July
+What do you call a shared minibus?|Taxi|Kombi;Minibus taxi;Combi||ev m|Taxi wars in South Africa|taxi

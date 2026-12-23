@@ -282,7 +282,7 @@ for (const [name, path] of [["landing page", "/"], ["shared result", "/pk/3"]] a
     await expect(page.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/shjalil/");
   });
 
-for (const [code, name] of [["in", "India"], ["us", "United States"], ["gb", "United Kingdom"], ["ng", "Nigeria"], ["ph", "Philippines"]] as const)
+for (const [code, name] of [["in", "India"], ["us", "United States"], ["gb", "United Kingdom"], ["ng", "Nigeria"], ["ph", "Philippines"], ["bd", "Bangladesh"], ["ca", "Canada"], ["au", "Australia"], ["id", "Indonesia"], ["ke", "Kenya"], ["za", "South Africa"]] as const)
   test(`${name} plays from start to stamp with its own questions`, async ({ page }) => {
     const own = JSON.parse(readFileSync(`public/questions/${code}.json`, "utf8")) as Question[];
     await visit(page, code);

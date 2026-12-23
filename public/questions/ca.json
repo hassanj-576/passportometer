@@ -1,0 +1,1765 @@
+[
+  {
+    "id": "ca-001",
+    "text": "In which year did Canada become a country?",
+    "answer": "1867",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Canadian_Confederation",
+    "checked": true
+  },
+  {
+    "id": "ca-002",
+    "text": "Who was Canada's first prime minister?",
+    "answer": "Macdonald",
+    "accept": [
+      "John A. Macdonald",
+      "Sir John A. Macdonald",
+      "John Macdonald",
+      "MacDonald"
+    ],
+    "reject": [
+      "Laurier"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/John_A._Macdonald",
+    "checked": true
+  },
+  {
+    "id": "ca-003",
+    "text": "Which French explorer founded Quebec City in 1608?",
+    "answer": "Champlain",
+    "accept": [
+      "Samuel de Champlain"
+    ],
+    "reject": [
+      "Cartier"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+    "checked": true
+  },
+  {
+    "id": "ca-004",
+    "text": "Which explorer claimed Canada for France in 1534?",
+    "answer": "Jacques Cartier",
+    "accept": [
+      "Cartier"
+    ],
+    "reject": [
+      "Champlain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jacques_Cartier",
+    "checked": true
+  },
+  {
+    "id": "ca-005",
+    "text": "The 1759 battle for Quebec was fought on the Plains of ...?",
+    "answer": "Abraham",
+    "accept": [
+      "Plains of Abraham",
+      "The Plains of Abraham"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham",
+    "checked": true
+  },
+  {
+    "id": "ca-006",
+    "text": "Which 1917 battle is a symbol of Canada at war?",
+    "answer": "Vimy Ridge",
+    "accept": [
+      "Vimy",
+      "Battle of Vimy Ridge"
+    ],
+    "reject": [
+      "Passchendaele"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vimy_Ridge",
+    "checked": true
+  },
+  {
+    "id": "ca-007",
+    "text": "Which beach did Canadian troops storm on D-Day?",
+    "answer": "Juno",
+    "accept": [
+      "Juno Beach"
+    ],
+    "reject": [
+      "Omaha",
+      "Gold",
+      "Sword"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Juno_Beach",
+    "checked": true
+  },
+  {
+    "id": "ca-008",
+    "text": "Which 1890s gold rush drew crowds to the Yukon?",
+    "answer": "Klondike",
+    "accept": [
+      "Klondike Gold Rush"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+    "checked": true
+  },
+  {
+    "id": "ca-009",
+    "text": "Which province joined last, in 1949?",
+    "answer": "Newfoundland",
+    "accept": [
+      "Newfoundland and Labrador",
+      "NL"
+    ],
+    "reject": [
+      "Alberta"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador",
+    "checked": true
+  },
+  {
+    "id": "ca-010",
+    "text": "Which territory was created in 1999?",
+    "answer": "Nunavut",
+    "accept": [],
+    "reject": [
+      "Yukon"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nunavut",
+    "checked": true
+  },
+  {
+    "id": "ca-011",
+    "text": "Which company, founded in 1670, traded furs for blankets?",
+    "answer": "Hudson's Bay",
+    "accept": [
+      "Hudson's Bay Company",
+      "HBC",
+      "The Bay",
+      "Hudsons Bay Company"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hudson's_Bay_Company",
+    "checked": true
+  },
+  {
+    "id": "ca-012",
+    "text": "Which Métis leader was hanged in 1885?",
+    "answer": "Louis Riel",
+    "accept": [
+      "Riel"
+    ],
+    "reject": [
+      "Gabriel Dumont"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Louis_Riel",
+    "checked": true
+  },
+  {
+    "id": "ca-013",
+    "text": "Who warned the British about an American attack in 1813?",
+    "answer": "Laura Secord",
+    "accept": [
+      "Secord"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Laura_Secord",
+    "checked": true
+  },
+  {
+    "id": "ca-014",
+    "text": "Which city was wrecked by a ship explosion in 1917?",
+    "answer": "Halifax",
+    "accept": [],
+    "reject": [
+      "St. John's"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+    "checked": true
+  },
+  {
+    "id": "ca-015",
+    "text": "Which Norse explorer named a land he called Vinland?",
+    "answer": "Leif Erikson",
+    "accept": [
+      "Leif Ericson",
+      "Leif Eriksson",
+      "Erikson",
+      "Leif"
+    ],
+    "reject": [
+      "Erik the Red"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Leif_Erikson",
+    "checked": true
+  },
+  {
+    "id": "ca-016",
+    "text": "In which year was the maple leaf flag adopted?",
+    "answer": "1965",
+    "accept": [],
+    "reject": [
+      "1967"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-017",
+    "text": "What is the capital of Canada?",
+    "answer": "Ottawa",
+    "accept": [],
+    "reject": [
+      "Toronto",
+      "Montreal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ottawa",
+    "checked": true
+  },
+  {
+    "id": "ca-018",
+    "text": "What is Canada's largest city?",
+    "answer": "Toronto",
+    "accept": [
+      "T.O.",
+      "The Six"
+    ],
+    "reject": [
+      "Montreal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toronto",
+    "checked": true
+  },
+  {
+    "id": "ca-019",
+    "text": "What is the largest province by area?",
+    "answer": "Quebec",
+    "accept": [
+      "Québec"
+    ],
+    "reject": [
+      "Ontario"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Quebec",
+    "checked": true
+  },
+  {
+    "id": "ca-020",
+    "text": "What is the smallest province?",
+    "answer": "PEI",
+    "accept": [
+      "Prince Edward Island",
+      "P.E.I."
+    ],
+    "reject": [
+      "Nova Scotia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prince_Edward_Island",
+    "checked": true
+  },
+  {
+    "id": "ca-021",
+    "text": "Which waterfalls lie on the Ontario border?",
+    "answer": "Niagara",
+    "accept": [
+      "Niagara Falls"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Niagara_Falls",
+    "checked": true
+  },
+  {
+    "id": "ca-022",
+    "text": "Which Alberta national park is Canada's oldest?",
+    "answer": "Banff",
+    "accept": [
+      "Banff National Park"
+    ],
+    "reject": [
+      "Jasper"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Banff_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ca-023",
+    "text": "What is the capital of British Columbia?",
+    "answer": "Victoria",
+    "accept": [],
+    "reject": [
+      "Vancouver"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria%2C_British_Columbia",
+    "checked": true
+  },
+  {
+    "id": "ca-024",
+    "text": "What is the capital of Saskatchewan?",
+    "answer": "Regina",
+    "accept": [],
+    "reject": [
+      "Saskatoon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Regina%2C_Saskatchewan",
+    "checked": true
+  },
+  {
+    "id": "ca-025",
+    "text": "What is the capital of Manitoba?",
+    "answer": "Winnipeg",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Winnipeg",
+    "checked": true
+  },
+  {
+    "id": "ca-026",
+    "text": "What is the capital of Yukon?",
+    "answer": "Whitehorse",
+    "accept": [],
+    "reject": [
+      "Yellowknife",
+      "Dawson City"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Whitehorse",
+    "checked": true
+  },
+  {
+    "id": "ca-027",
+    "text": "What is the capital of the Northwest Territories?",
+    "answer": "Yellowknife",
+    "accept": [],
+    "reject": [
+      "Whitehorse"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yellowknife",
+    "checked": true
+  },
+  {
+    "id": "ca-028",
+    "text": "What is the capital of Nunavut?",
+    "answer": "Iqaluit",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Iqaluit",
+    "checked": true
+  },
+  {
+    "id": "ca-029",
+    "text": "What is the capital of New Brunswick?",
+    "answer": "Fredericton",
+    "accept": [],
+    "reject": [
+      "Moncton",
+      "Saint John"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fredericton",
+    "checked": true
+  },
+  {
+    "id": "ca-030",
+    "text": "What is Canada's highest mountain?",
+    "answer": "Mount Logan",
+    "accept": [
+      "Logan",
+      "Mt Logan"
+    ],
+    "reject": [
+      "Robson",
+      "Mount Robson"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Logan",
+    "checked": true
+  },
+  {
+    "id": "ca-031",
+    "text": "What is Canada's largest island?",
+    "answer": "Baffin",
+    "accept": [
+      "Baffin Island"
+    ],
+    "reject": [
+      "Vancouver Island",
+      "Ellesmere"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baffin_Island",
+    "checked": true
+  },
+  {
+    "id": "ca-032",
+    "text": "Which bay has the highest tides in the world?",
+    "answer": "Bay of Fundy",
+    "accept": [
+      "Fundy"
+    ],
+    "reject": [
+      "Hudson Bay"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+    "checked": true
+  },
+  {
+    "id": "ca-033",
+    "text": "Which Manitoba town is the polar bear capital of the world?",
+    "answer": "Churchill",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Churchill%2C_Manitoba",
+    "checked": true
+  },
+  {
+    "id": "ca-034",
+    "text": "Which Toronto tower was once the world's tallest?",
+    "answer": "CN Tower",
+    "accept": [
+      "The CN Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/CN_Tower",
+    "checked": true
+  },
+  {
+    "id": "ca-035",
+    "text": "Which turquoise lake sits below a grand château in Banff?",
+    "answer": "Lake Louise",
+    "accept": [
+      "Louise"
+    ],
+    "reject": [
+      "Moraine Lake"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Louise_(Alberta)",
+    "checked": true
+  },
+  {
+    "id": "ca-036",
+    "text": "Which Alberta city hosts the Stampede?",
+    "answer": "Calgary",
+    "accept": [],
+    "reject": [
+      "Edmonton"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Calgary_Stampede",
+    "checked": true
+  },
+  {
+    "id": "ca-037",
+    "text": "Which city has the largest French-speaking population?",
+    "answer": "Montreal",
+    "accept": [
+      "Montréal"
+    ],
+    "reject": [
+      "Quebec City"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montreal",
+    "checked": true
+  },
+  {
+    "id": "ca-038",
+    "text": "Which mall in Edmonton was once the world's largest?",
+    "answer": "West Edmonton",
+    "accept": [
+      "West Edmonton Mall",
+      "WEM"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/West_Edmonton_Mall",
+    "checked": true
+  },
+  {
+    "id": "ca-039",
+    "text": "Which Vancouver park is bigger than Central Park and edged by a seawall?",
+    "answer": "Stanley Park",
+    "accept": [
+      "Stanley"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stanley_Park",
+    "checked": true
+  },
+  {
+    "id": "ca-040",
+    "text": "Which Ottawa canal becomes a giant skating rink?",
+    "answer": "Rideau",
+    "accept": [
+      "Rideau Canal"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rideau_Canal",
+    "checked": true
+  },
+  {
+    "id": "ca-041",
+    "text": "Which long bridge links PEI to New Brunswick?",
+    "answer": "Confederation",
+    "accept": [
+      "Confederation Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Confederation_Bridge",
+    "checked": true
+  },
+  {
+    "id": "ca-042",
+    "text": "Which Alberta badlands town is full of dinosaur fossils?",
+    "answer": "Drumheller",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Drumheller",
+    "checked": true
+  },
+  {
+    "id": "ca-043",
+    "text": "Which hockey player is called The Great One?",
+    "answer": "Wayne Gretzky",
+    "accept": [
+      "Gretzky"
+    ],
+    "reject": [
+      "Mario Lemieux"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+    "checked": true
+  },
+  {
+    "id": "ca-044",
+    "text": "What trophy do NHL teams play for?",
+    "answer": "Stanley Cup",
+    "accept": [
+      "The Stanley Cup",
+      "Lord Stanley's Cup"
+    ],
+    "reject": [
+      "Grey Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stanley_Cup",
+    "checked": true
+  },
+  {
+    "id": "ca-045",
+    "text": "What trophy do CFL teams play for?",
+    "answer": "Grey Cup",
+    "accept": [
+      "The Grey Cup"
+    ],
+    "reject": [
+      "Stanley Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grey_Cup",
+    "checked": true
+  },
+  {
+    "id": "ca-046",
+    "text": "What is the national winter sport?",
+    "answer": "Hockey",
+    "accept": [
+      "Ice hockey"
+    ],
+    "reject": [
+      "Lacrosse"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-047",
+    "text": "What is the national summer sport?",
+    "answer": "Lacrosse",
+    "accept": [],
+    "reject": [
+      "Hockey"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-048",
+    "text": "Which NHL team has won the most Stanley Cups?",
+    "answer": "Canadiens",
+    "accept": [
+      "Montreal Canadiens",
+      "Montreal",
+      "Habs"
+    ],
+    "reject": [
+      "Toronto Maple Leafs"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montreal_Canadiens",
+    "checked": true
+  },
+  {
+    "id": "ca-049",
+    "text": "Who scored the golden goal at Vancouver 2010?",
+    "answer": "Sidney Crosby",
+    "accept": [
+      "Crosby",
+      "Sid the Kid"
+    ],
+    "reject": [
+      "Connor McDavid"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sidney_Crosby",
+    "checked": true
+  },
+  {
+    "id": "ca-050",
+    "text": "Which Canadian invented basketball?",
+    "answer": "James Naismith",
+    "accept": [
+      "Naismith"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/James_Naismith",
+    "checked": true
+  },
+  {
+    "id": "ca-051",
+    "text": "Which NBA team won the 2019 title?",
+    "answer": "Raptors",
+    "accept": [
+      "Toronto Raptors",
+      "Toronto"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toronto_Raptors",
+    "checked": true
+  },
+  {
+    "id": "ca-052",
+    "text": "Who won the 2019 US Open tennis title as a teenager?",
+    "answer": "Andreescu",
+    "accept": [
+      "Bianca Andreescu",
+      "Bianca"
+    ],
+    "reject": [
+      "Leylah Fernandez"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bianca_Andreescu",
+    "checked": true
+  },
+  {
+    "id": "ca-053",
+    "text": "Which sprinter won 100m gold in Atlanta in 1996?",
+    "answer": "Donovan Bailey",
+    "accept": [
+      "Bailey"
+    ],
+    "reject": [
+      "Ben Johnson",
+      "Andre De Grasse"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Donovan_Bailey",
+    "checked": true
+  },
+  {
+    "id": "ca-054",
+    "text": "Who scored the goal that beat the Soviets in 1972?",
+    "answer": "Paul Henderson",
+    "accept": [
+      "Henderson"
+    ],
+    "reject": [
+      "Phil Esposito"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Paul_Henderson",
+    "checked": true
+  },
+  {
+    "id": "ca-055",
+    "text": "Which one-legged runner began the Marathon of Hope in 1980?",
+    "answer": "Terry Fox",
+    "accept": [
+      "Fox"
+    ],
+    "reject": [
+      "Rick Hansen"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Terry_Fox",
+    "checked": true
+  },
+  {
+    "id": "ca-056",
+    "text": "Which retired soccer star scored 190 international goals?",
+    "answer": "Sinclair",
+    "accept": [
+      "Christine Sinclair"
+    ],
+    "reject": [
+      "Alphonso Davies"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Christine_Sinclair",
+    "checked": true
+  },
+  {
+    "id": "ca-057",
+    "text": "Which soccer star was born in a refugee camp in Ghana?",
+    "answer": "Alphonso Davies",
+    "accept": [
+      "Davies",
+      "Phonzie"
+    ],
+    "reject": [
+      "Jonathan David"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alphonso_Davies",
+    "checked": true
+  },
+  {
+    "id": "ca-058",
+    "text": "Which defenceman scored a flying goal in the 1970 final?",
+    "answer": "Bobby Orr",
+    "accept": [
+      "Orr"
+    ],
+    "reject": [
+      "Gordie Howe"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bobby_Orr",
+    "checked": true
+  },
+  {
+    "id": "ca-059",
+    "text": "Which hockey legend was known as Mr. Hockey?",
+    "answer": "Gordie Howe",
+    "accept": [
+      "Howe"
+    ],
+    "reject": [
+      "Bobby Orr"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gordie_Howe",
+    "checked": true
+  },
+  {
+    "id": "ca-060",
+    "text": "What is the Toronto baseball team?",
+    "answer": "Blue Jays",
+    "accept": [
+      "Toronto Blue Jays",
+      "Jays"
+    ],
+    "reject": [
+      "Raptors"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toronto_Blue_Jays",
+    "checked": true
+  },
+  {
+    "id": "ca-061",
+    "text": "Which city hosted the 1976 Summer Olympics?",
+    "answer": "Montreal",
+    "accept": [
+      "Montréal"
+    ],
+    "reject": [
+      "Calgary"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1976_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ca-062",
+    "text": "Which dish is fries, cheese curds and gravy?",
+    "answer": "Poutine",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Poutine",
+    "checked": true
+  },
+  {
+    "id": "ca-063",
+    "text": "Which syrup is Canada's sweetest export?",
+    "answer": "Maple",
+    "accept": [
+      "Maple syrup"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "checked": true
+  },
+  {
+    "id": "ca-064",
+    "text": "Which three-layer dessert bar is named after a BC city?",
+    "answer": "Nanaimo bar",
+    "accept": [
+      "Nanaimo",
+      "Nanaimo bars"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nanaimo_bar",
+    "checked": true
+  },
+  {
+    "id": "ca-065",
+    "text": "Which gooey little pastry has filling of butter, sugar and egg?",
+    "answer": "Butter tart",
+    "accept": [
+      "Butter tarts",
+      "Tart"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Butter_tart",
+    "checked": true
+  },
+  {
+    "id": "ca-066",
+    "text": "Which coffee chain was co-founded by a hockey player?",
+    "answer": "Tim Hortons",
+    "accept": [
+      "Tim Horton's",
+      "Tims",
+      "Timmies"
+    ],
+    "reject": [
+      "Second Cup"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tim_Hortons",
+    "checked": true
+  },
+  {
+    "id": "ca-067",
+    "text": "What does Tim Hortons call doughnut holes?",
+    "answer": "Timbits",
+    "accept": [
+      "Timbit"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timbits",
+    "checked": true
+  },
+  {
+    "id": "ca-068",
+    "text": "Which clam-and-tomato cocktail was invented in Calgary?",
+    "answer": "Caesar",
+    "accept": [
+      "Bloody Caesar",
+      "The Caesar"
+    ],
+    "reject": [
+      "Bloody Mary"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caesar_(cocktail)",
+    "checked": true
+  },
+  {
+    "id": "ca-069",
+    "text": "Which fried dough pastry shares its name with an animal's tail?",
+    "answer": "BeaverTail",
+    "accept": [
+      "Beaver tail",
+      "Beavertails",
+      "Beaver tails"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/BeaverTails",
+    "checked": true
+  },
+  {
+    "id": "ca-070",
+    "text": "Which pizza topping combo did an Ontario Greek immigrant invent?",
+    "answer": "Hawaiian",
+    "accept": [
+      "Hawaiian pizza",
+      "Pineapple",
+      "Ham and pineapple"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hawaiian_pizza",
+    "checked": true
+  },
+  {
+    "id": "ca-071",
+    "text": "What is the cornmeal-rolled back bacon called?",
+    "answer": "Peameal",
+    "accept": [
+      "Peameal bacon"
+    ],
+    "reject": [
+      "Strips"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peameal_bacon",
+    "checked": true
+  },
+  {
+    "id": "ca-072",
+    "text": "Which boxed pasta dinner do Canadians call KD?",
+    "answer": "Mac and cheese",
+    "accept": [
+      "Kraft Dinner",
+      "Macaroni and cheese",
+      "Kraft mac and cheese"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kraft_Dinner",
+    "checked": true
+  },
+  {
+    "id": "ca-073",
+    "text": "Which French-Canadian meat pie is eaten at Christmas?",
+    "answer": "Tourtière",
+    "accept": [
+      "Tourtiere"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tourti%C3%A8re",
+    "checked": true
+  },
+  {
+    "id": "ca-074",
+    "text": "Which wrapped meat does Halifax serve with sweet sauce?",
+    "answer": "Donair",
+    "accept": [
+      "Donairs",
+      "Halifax donair",
+      "Doner"
+    ],
+    "reject": [
+      "Gyro",
+      "Shawarma"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doner_kebab",
+    "checked": true
+  },
+  {
+    "id": "ca-075",
+    "text": "Which coiled fern shoots are a spring vegetable in New Brunswick?",
+    "answer": "Fiddleheads",
+    "accept": [
+      "Fiddlehead",
+      "Fiddlehead ferns"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fiddlehead",
+    "checked": true
+  },
+  {
+    "id": "ca-076",
+    "text": "Which sweet wine is made from frozen grapes in Niagara?",
+    "answer": "Ice wine",
+    "accept": [
+      "Icewine"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ice_wine",
+    "checked": true
+  },
+  {
+    "id": "ca-077",
+    "text": "Which Quebec dessert's name means \"pudding of the unemployed\"?",
+    "answer": "Pouding chômeur",
+    "accept": [
+      "Pouding chomeur",
+      "Pudding chomeur"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pouding_ch%C3%B4meur",
+    "checked": true
+  },
+  {
+    "id": "ca-078",
+    "text": "Which dried meat and berry mix fuelled the fur trade?",
+    "answer": "Pemmican",
+    "accept": [],
+    "reject": [
+      "Jerky"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pemmican",
+    "checked": true
+  },
+  {
+    "id": "ca-079",
+    "text": "Which rapper started out as an actor in \"Degrassi\"?",
+    "answer": "Drake",
+    "accept": [
+      "Aubrey Graham"
+    ],
+    "reject": [
+      "The Weeknd"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Drake_(musician)",
+    "checked": true
+  },
+  {
+    "id": "ca-080",
+    "text": "Which singer from Quebec sang \"My Heart Will Go On\"?",
+    "answer": "Celine Dion",
+    "accept": [
+      "Céline Dion",
+      "Celine",
+      "Dion"
+    ],
+    "reject": [
+      "Shania Twain"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Celine_Dion",
+    "checked": true
+  },
+  {
+    "id": "ca-081",
+    "text": "Which singer was discovered on YouTube from Stratford, Ontario?",
+    "answer": "Justin Bieber",
+    "accept": [
+      "Bieber",
+      "Justin"
+    ],
+    "reject": [
+      "Shawn Mendes"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Justin_Bieber",
+    "checked": true
+  },
+  {
+    "id": "ca-082",
+    "text": "Who sang \"Man! I Feel Like a Woman!\"?",
+    "answer": "Shania Twain",
+    "accept": [
+      "Shania",
+      "Twain"
+    ],
+    "reject": [
+      "Celine Dion"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shania_Twain",
+    "checked": true
+  },
+  {
+    "id": "ca-083",
+    "text": "Who wrote \"The Handmaid's Tale\"?",
+    "answer": "Margaret Atwood",
+    "accept": [
+      "Atwood"
+    ],
+    "reject": [
+      "Alice Munro"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Handmaid's_Tale",
+    "checked": true
+  },
+  {
+    "id": "ca-084",
+    "text": "Which red-haired orphan lives at Green Gables?",
+    "answer": "Anne",
+    "accept": [
+      "Anne Shirley",
+      "Anne of Green Gables"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anne_of_Green_Gables",
+    "checked": true
+  },
+  {
+    "id": "ca-085",
+    "text": "Who wrote and sang \"Hallelujah\"?",
+    "answer": "Leonard Cohen",
+    "accept": [
+      "Cohen"
+    ],
+    "reject": [
+      "Neil Young",
+      "Jeff Buckley"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hallelujah_(Leonard_Cohen_song)",
+    "checked": true
+  },
+  {
+    "id": "ca-086",
+    "text": "Which group of painters captured the northern wilderness?",
+    "answer": "Group of Seven",
+    "accept": [
+      "The Group of Seven",
+      "Group of 7"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Group_of_Seven_(artists)",
+    "checked": true
+  },
+  {
+    "id": "ca-087",
+    "text": "Which painter drowned in Algonquin Park in 1917?",
+    "answer": "Tom Thomson",
+    "accept": [
+      "Thomson",
+      "Tom Thompson"
+    ],
+    "reject": [
+      "Emily Carr"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tom_Thomson",
+    "checked": true
+  },
+  {
+    "id": "ca-088",
+    "text": "Which BC artist painted forests and totem poles?",
+    "answer": "Emily Carr",
+    "accept": [
+      "Carr"
+    ],
+    "reject": [
+      "Tom Thomson"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emily_Carr",
+    "checked": true
+  },
+  {
+    "id": "ca-089",
+    "text": "Which band from Kingston, Ontario was led by Gord Downie?",
+    "answer": "Tragically Hip",
+    "accept": [
+      "The Tragically Hip",
+      "The Hip",
+      "Hip"
+    ],
+    "reject": [
+      "Rush"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Tragically_Hip",
+    "checked": true
+  },
+  {
+    "id": "ca-090",
+    "text": "Which Toronto rock trio made \"Tom Sawyer\"?",
+    "answer": "Rush",
+    "accept": [],
+    "reject": [
+      "Triumph"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tom_Sawyer_(song)",
+    "checked": true
+  },
+  {
+    "id": "ca-091",
+    "text": "Who sang \"Heart of Gold\" in 1972?",
+    "answer": "Neil Young",
+    "accept": [
+      "Young"
+    ],
+    "reject": [
+      "Gordon Lightfoot"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Heart_of_Gold_(Neil_Young_song)",
+    "checked": true
+  },
+  {
+    "id": "ca-092",
+    "text": "Which songwriter sang about the Edmund Fitzgerald?",
+    "answer": "Lightfoot",
+    "accept": [
+      "Gordon Lightfoot"
+    ],
+    "reject": [
+      "Stan Rogers"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Wreck_of_the_Edmund_Fitzgerald",
+    "checked": true
+  },
+  {
+    "id": "ca-093",
+    "text": "Who sang \"Summer of '69\"?",
+    "answer": "Bryan Adams",
+    "accept": [
+      "Adams"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Summer_of_'69",
+    "checked": true
+  },
+  {
+    "id": "ca-094",
+    "text": "Which circus began in Quebec in 1984: Cirque du ...?",
+    "answer": "Soleil",
+    "accept": [
+      "Cirque du Soleil"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+    "checked": true
+  },
+  {
+    "id": "ca-095",
+    "text": "Which sitcom follows the Rose family in a small town?",
+    "answer": "Schitt's Creek",
+    "accept": [
+      "Schitts Creek"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Schitt's_Creek",
+    "checked": true
+  },
+  {
+    "id": "ca-096",
+    "text": "Which mockumentary is set in Sunnyvale, Nova Scotia?",
+    "answer": "Trailer Park",
+    "accept": [
+      "Trailer Park Boys",
+      "The Trailer Park Boys"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trailer_Park_Boys",
+    "checked": true
+  },
+  {
+    "id": "ca-097",
+    "text": "Which short-story writer won the 2013 Nobel Prize in Literature?",
+    "answer": "Alice Munro",
+    "accept": [
+      "Munro"
+    ],
+    "reject": [
+      "Margaret Atwood"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alice_Munro",
+    "checked": true
+  },
+  {
+    "id": "ca-098",
+    "text": "Which actor played Deadpool and grew up in Vancouver?",
+    "answer": "Ryan Reynolds",
+    "accept": [
+      "Reynolds"
+    ],
+    "reject": [
+      "Ryan Gosling"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ryan_Reynolds",
+    "checked": true
+  },
+  {
+    "id": "ca-099",
+    "text": "Which doctor discovered insulin with Charles Best?",
+    "answer": "Banting",
+    "accept": [
+      "Frederick Banting",
+      "Fred Banting"
+    ],
+    "reject": [
+      "Norman Bethune"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Frederick_Banting",
+    "checked": true
+  },
+  {
+    "id": "ca-100",
+    "text": "Which astronaut sang \"Space Oddity\" in orbit?",
+    "answer": "Chris Hadfield",
+    "accept": [
+      "Hadfield"
+    ],
+    "reject": [
+      "Roberta Bondar",
+      "Marc Garneau"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chris_Hadfield",
+    "checked": true
+  },
+  {
+    "id": "ca-101",
+    "text": "Who was the first Canadian in space?",
+    "answer": "Marc Garneau",
+    "accept": [
+      "Garneau"
+    ],
+    "reject": [
+      "Chris Hadfield"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marc_Garneau",
+    "checked": true
+  },
+  {
+    "id": "ca-102",
+    "text": "Who was the first Canadian woman in space?",
+    "answer": "Roberta Bondar",
+    "accept": [
+      "Bondar"
+    ],
+    "reject": [
+      "Julie Payette"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Roberta_Bondar",
+    "checked": true
+  },
+  {
+    "id": "ca-103",
+    "text": "Whose refusal to leave a cinema seat put her on the $10 bill?",
+    "answer": "Viola Desmond",
+    "accept": [
+      "Desmond"
+    ],
+    "reject": [
+      "Laura Secord"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Viola_Desmond",
+    "checked": true
+  },
+  {
+    "id": "ca-104",
+    "text": "Which engineer proposed worldwide standard time zones?",
+    "answer": "Fleming",
+    "accept": [
+      "Sandford Fleming",
+      "Sir Sandford Fleming"
+    ],
+    "reject": [
+      "Bell"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sandford_Fleming",
+    "checked": true
+  },
+  {
+    "id": "ca-105",
+    "text": "Which medicare pioneer was voted Greatest Canadian?",
+    "answer": "Tommy Douglas",
+    "accept": [
+      "Douglas"
+    ],
+    "reject": [
+      "Terry Fox"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tommy_Douglas",
+    "checked": true
+  },
+  {
+    "id": "ca-106",
+    "text": "Which telephone inventor had a summer home in Baddeck?",
+    "answer": "Graham Bell",
+    "accept": [
+      "Alexander Graham Bell",
+      "Bell"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+    "checked": true
+  },
+  {
+    "id": "ca-107",
+    "text": "Which doctor wrote the poem \"In Flanders Fields\"?",
+    "answer": "John McCrae",
+    "accept": [
+      "McCrae",
+      "John McRae"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_McCrae",
+    "checked": true
+  },
+  {
+    "id": "ca-108",
+    "text": "What is the one-dollar coin called?",
+    "answer": "Loonie",
+    "accept": [
+      "Loony"
+    ],
+    "reject": [
+      "Toonie"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Loonie",
+    "checked": true
+  },
+  {
+    "id": "ca-109",
+    "text": "What is the two-dollar coin called?",
+    "answer": "Toonie",
+    "accept": [
+      "Twoonie",
+      "Toony"
+    ],
+    "reject": [
+      "Loonie"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Toonie",
+    "checked": true
+  },
+  {
+    "id": "ca-110",
+    "text": "Which leaf is on the flag?",
+    "answer": "Maple",
+    "accept": [
+      "Maple leaf"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-111",
+    "text": "What are Canada's two official languages: English and ...?",
+    "answer": "French",
+    "accept": [
+      "Français"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Official_bilingualism_in_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-112",
+    "text": "Which bird is on the one-dollar coin?",
+    "answer": "Loon",
+    "accept": [
+      "Common loon"
+    ],
+    "reject": [
+      "Goose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Loonie",
+    "checked": true
+  },
+  {
+    "id": "ca-113",
+    "text": "Which animal is a national symbol known for building dams?",
+    "answer": "Beaver",
+    "accept": [
+      "Beavers"
+    ],
+    "reject": [
+      "Moose"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Canada",
+    "checked": true
+  },
+  {
+    "id": "ca-114",
+    "text": "On which date is Canada Day?",
+    "answer": "1 July",
+    "accept": [
+      "July 1",
+      "July 1st",
+      "1st July"
+    ],
+    "reject": [
+      "4 July"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Canada_Day",
+    "checked": true
+  },
+  {
+    "id": "ca-115",
+    "text": "What do Canadians call a knitted winter hat?",
+    "answer": "Toque",
+    "accept": [
+      "Tuque",
+      "Touque"
+    ],
+    "reject": [
+      "Beanie"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Knit_cap",
+    "checked": true
+  },
+  {
+    "id": "ca-116",
+    "text": "Which police force wears red serge and rides horses?",
+    "answer": "Mounties",
+    "accept": [
+      "RCMP",
+      "Royal Canadian Mounted Police",
+      "The Mounties"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Royal_Canadian_Mounted_Police",
+    "checked": true
+  },
+  {
+    "id": "ca-117",
+    "text": "Which coin did Canada stop making in 2012?",
+    "answer": "Penny",
+    "accept": [
+      "The penny",
+      "One cent",
+      "Cent"
+    ],
+    "reject": [
+      "Nickel"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Penny_(Canadian_coin)",
+    "checked": true
+  },
+  {
+    "id": "ca-118",
+    "text": "What word politely ends a Canadian sentence?",
+    "answer": "Eh",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Eh",
+    "checked": true
+  },
+  {
+    "id": "ca-119",
+    "text": "What do Canadians call a case of 24 beers?",
+    "answer": "Two-four",
+    "accept": [
+      "Two four",
+      "Twofour"
+    ],
+    "reject": [
+      "Six-pack"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Canadian_English",
+    "checked": true
+  },
+  {
+    "id": "ca-120",
+    "text": "Which May long weekend honours a British queen?",
+    "answer": "Victoria Day",
+    "accept": [
+      "Victoria",
+      "May Two-Four"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Day",
+    "checked": true
+  },
+  {
+    "id": "ca-121",
+    "text": "Which warm wind melts Alberta's snow in winter?",
+    "answer": "Chinook",
+    "accept": [
+      "Chinook wind"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "checked": true
+  }
+]

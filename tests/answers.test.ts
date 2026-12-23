@@ -45,6 +45,24 @@ test.each([
   ["ph", "defeated Magellan", ["lapu lapu", "Lapulapu"]],
   ["ph", "national hero", ["Dr. José Rizal", "rizal"]],
   ["ph", "shaved-ice", ["halo halo", "halohalo"]],
+  ["bd", "national fish", ["ilish", "hilsha", "Ilish fish"]],
+  ["bd", "youngest Test centurion", ["Mohammad Ashraful", "ashraful"]],
+  ["bd", "tamarind water", ["phuchka", "pani puri", "fuchka"]],
+  ["ca", "cheese curds", ["poutine", "putine"]],
+  ["ca", "knitted winter hat", ["tuque", "touque", "a toque"]],
+  ["ca", "smallest province", ["Prince Edward Island", "pei", "P.E.I."]],
+  ["au", "99.94", ["Sir Donald Bradman", "the don", "bradman"]],
+  ["au", "breaded chicken", ["parmi", "chicken parma", "parmigiana"]],
+  ["au", "giant red rock", ["Ayers Rock", "uluru"]],
+  ["id", "slow-cooked spicy beef", ["rendang", "randang"]],
+  ["id", "first president", ["Soekarno", "bung karno"]],
+  ["id", "colours are on the flag", ["white and red", "merah putih", "red & white"]],
+  ["ke", "wildebeest migration", ["masai mara", "the mara", "Maasai Mara"]],
+  ["ke", "Petals of Blood", ["Ngugi wa Thiong'o", "ngugi"]],
+  ["ke", "launched in 2007", ["mpesa", "m pesa", "M-PESA"]],
+  ["za", "hollowed loaf", ["bunny chow", "bunnychow"]],
+  ["za", "first human heart", ["Christiaan Barnard", "barnard"]],
+  ["za", "traffic lights", ["robot", "robots"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });
@@ -60,6 +78,12 @@ test.each([
   ["ng", "first president", ["Balewa", "Awolowo"]],
   ["ph", "fiery general", ["Juan Luna"]],
   ["ph", "Spoliarium", ["Antonio Luna"]],
+  ["bd", "national poet", ["Tagore"]],
+  ["ca", "The Great One", ["Mario Lemieux"]],
+  ["au", "capital of Australia", ["Sydney", "Melbourne"]],
+  ["id", "exploded in 1883", ["Tambora"]],
+  ["ke", "first president", ["Uhuru Kenyatta", "Moi"]],
+  ["za", "national rugby team", ["Proteas"]],
 ])("%s: %s refuses look-alikes", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
 });
