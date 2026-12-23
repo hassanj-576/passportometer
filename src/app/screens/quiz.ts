@@ -1,7 +1,7 @@
 import type { Country, Question } from "../../shared/types.ts";
 import { reportQuestion } from "../api.ts";
 import { QUESTION_MS, startCountdown } from "../countdown.ts";
-import { flag, h, turnPage } from "../dom.ts";
+import { flag, h, reducedMotion, turnPage } from "../dom.ts";
 import { createGame } from "../game.ts";
 import { addSeen } from "../storage.ts";
 
@@ -14,7 +14,15 @@ interface QuizProps {
 /** After each change, taps are ignored this long, so a double tap can't hide the answer or skip a question. */
 const GUARD_MS = 600;
 const RIGHT_PAUSE_MS = 1500;
+const WRONG_PAUSE_MS = 5000;
+const HURRY_MS = 7000;
 const RING = 2 * Math.PI * 42;
+
+/** Green, through yellow and orange, to red. Reaches amber when the hurry starts. */
+function clockColour(left: number): string {
+  const hue = left > HURRY_MS ? 45 + ((left - HURRY_MS) / (QUESTION_MS - HURRY_MS)) * 107 : 4 + (left / HURRY_MS) * 41;
+  return `hsl(${Math.round(hue)} 88% 45%)`;
+}
 
 export function showQuiz(root: HTMLElement, { country, questions, onDone }: QuizProps): () => void {
   const game = createGame(questions);
@@ -22,6 +30,7 @@ export function showQuiz(root: HTMLElement, { country, questions, onDone }: Quiz
   let timers: number[] = [];
   let markedAt = 0;
   let typed = "";
+  let lastBeat = 0;
 
   const count = h("span", { class: "count" });
   const text = h("h1", {});
@@ -76,6 +85,8 @@ export function showQuiz(root: HTMLElement, { country, questions, onDone }: Quiz
     skip.disabled = true;
     later(() => (skip.disabled = false), GUARD_MS);
     go.textContent = "Stamp it";
+    go.classList.remove("filling");
+    lastBeat = 0;
     spot.className = "spot";
     page.classList.remove("right", "wrong");
     showDots();
@@ -95,8 +106,29 @@ export function showQuiz(root: HTMLElement, { country, questions, onDone }: Quiz
 
   function tick(left: number) {
     ring.style.strokeDashoffset = String(RING * (1 - left / QUESTION_MS));
-    seconds.textContent = String(Math.ceil(left / 1000));
-    spot.classList.toggle("hurry", left <= 5000);
+    const second = Math.ceil(left / 1000);
+    seconds.textContent = String(second);
+    for (const el of [spot, page]) el.style.setProperty("--clock", clockColour(left));
+    const hurry = left < HURRY_MS;
+    spot.classList.toggle("hurry", hurry);
+    if (hurry && second !== lastBeat) beat(second);
+    lastBeat = second;
+  }
+
+  /** One jolt per second in the last stretch, stronger as time runs out. */
+  function beat(second: number) {
+    if (reducedMotion() || second === 0) return;
+    const force = 8 - second;
+    const tilt = 1.5 * force;
+    seconds.animate([{ transform: `scale(${1.25 + force * 0.09})` }, { transform: "scale(1)" }], { duration: 420, easing: "ease-out" });
+    spot.animate(
+      [0, tilt, -tilt, tilt / 2, 0].map((deg, i) => ({ transform: `rotate(${deg}deg) scale(${i === 1 ? 1 + force * 0.025 : 1})` })),
+      { duration: 380, easing: "ease-out" },
+    );
+    page.animate(
+      [{ boxShadow: `0 0 0 ${2 + force}px color-mix(in srgb, ${clockColour(second * 1000)} 55%, transparent)` }, { boxShadow: `0 0 0 ${10 + force * 2}px transparent` }],
+      { duration: 700, easing: "ease-out" },
+    );
   }
 
   function submit(e: Event) {
@@ -123,7 +155,8 @@ export function showQuiz(root: HTMLElement, { country, questions, onDone }: Quiz
     report.hidden = false;
     skip.hidden = true;
     go.textContent = "Next";
-    if (right) later(next, RIGHT_PAUSE_MS);
+    if (!right) go.classList.add("filling");
+    later(next, right ? RIGHT_PAUSE_MS : WRONG_PAUSE_MS);
   }
 
   function next() {

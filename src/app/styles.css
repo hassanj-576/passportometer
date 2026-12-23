@@ -62,17 +62,21 @@ button, a { cursor: pointer; touch-action: manipulation; }
 .page > input::placeholder { color: color-mix(in srgb, var(--ink) 72%, #fff); }
 .spot { position: relative; width: 78px; aspect-ratio: 1; display: grid; place-items: center; font-weight: 600; font-size: 26px; font-variant-numeric: tabular-nums; border-radius: 50%; }
 .spot svg { position: absolute; inset: 0; transform: rotate(-90deg); fill: none; stroke: var(--soft); stroke-width: 9; }
-.spot .left { stroke: var(--accent); stroke-linecap: round; transition: stroke-dashoffset .1s linear, stroke .3s; }
-.spot.hurry { color: var(--wrong); animation: pulse 1s ease-in-out infinite; }
-.spot.hurry .left { stroke: var(--wrong); }
+.spot .left { stroke: var(--clock, var(--accent)); stroke-linecap: round; transition: stroke-dashoffset .1s linear, stroke-width .3s; }
+.spot.hurry { color: color-mix(in srgb, var(--clock) 72%, #3b1000); font-size: 31px; }
+.spot.hurry .left { stroke-width: 12; }
 .spot.stamped { animation: stamp .45s cubic-bezier(.3, 1.6, .5, 1) both; font-size: 38px; }
 .spot.stamped .left { stroke-dashoffset: 0 !important; transition: none; }
 .spot.yes { color: var(--right); } .spot.yes .left { stroke: var(--right); }
 .spot.no { color: var(--wrong); } .spot.no .left { stroke: var(--wrong); }
-@keyframes pulse { 50% { transform: scale(1.09); } }
 @keyframes stamp { from { transform: rotate(-30deg) scale(2.2); opacity: 0; } to { transform: rotate(-10deg) scale(1); opacity: 1; } }
 .feedback { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 40px; }
-.feedback [role="status"] { font-weight: 600; padding-left: 6px; }
+.feedback [role="status"] { font-weight: 600; font-size: 21px; line-height: 1.15; padding-left: 6px; }
+.wrong [role="status"] { animation: appear .35s both; }
+/* "Next" fills up while the right answer is showing. */
+.filling { position: relative; overflow: hidden; isolation: isolate; }
+.filling::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: #ffffff40; transform-origin: left; animation: fill 5s linear both; }
+@keyframes fill { from { transform: scaleX(0); } }
 .right [role="status"] { color: var(--right); } .wrong [role="status"] { color: #b5342c; }
 .report { font-size: 15px; padding: 8px; flex: none; }
 .dots { display: flex; justify-content: space-between; padding: 0 6px; }

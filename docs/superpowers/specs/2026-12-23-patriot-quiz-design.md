@@ -33,10 +33,10 @@ Small, funny nationality games are going viral on X. This is one of those: post 
 2. **Ten questions.** One per passport page. The player types an answer and presses "Stamp it". One try each, with a Skip link.
    - **15 seconds per question**, chosen by Hassan for the sense of urgency. It also leaves little time to look answers up.
    - The clock starts when the question is fully on screen, not during the page turn. **(call)**
-   - It's shown as a ring that drains around the passport stamp spot. In the last 5 seconds it turns coral and pulses. **(call)**
+   - It's shown as a ring that drains around the passport stamp spot. It shifts from green through yellow and orange to red. Below 7 seconds it jolts once a second, harder each time. (Hassan)
    - At zero, whatever has been typed is marked as the answer. An empty box counts as wrong. **(call)**
    - The clock keeps running if the player switches tabs or apps. It stops while the right answer is shown. **(call)**
-3. **Feedback.** A green tick or coral cross stamp lands on the page. A wrong answer shows the right one. Each answer has a small "This is wrong" link.
+3. **Feedback.** A green tick or coral cross stamp lands on the page. A wrong answer shows the right one for 5 seconds, then moves on. (Hassan) Each answer has a small "This is wrong" link.
 4. **Verdict.** The passport opens flat and a large round stamp slams down with the rank and score.
 5. **Share or go again.** A replay avoids questions already seen on that device until the pool runs out.
 

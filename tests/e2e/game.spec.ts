@@ -27,8 +27,8 @@ test("running out of time marks what was typed", async ({ page }) => {
   const second = await currentQuestion(page, 2);
   await page.clock.runFor(16_000);
   await expect(page.getByRole("status")).toHaveText(`It was ${second.answer}`);
-  await page.clock.runFor(60_000);
-  await expect(page.getByText("2 of 10", { exact: true })).toBeVisible();
+  await page.clock.runFor(6_000);
+  await expect(page.getByText("3 of 10", { exact: true })).toBeVisible();
 });
 
 test("a double Enter doesn't hide the right answer", async ({ page }) => {
@@ -228,4 +228,36 @@ test("slow questions show progress, then wait for a tap before the clock starts"
   release();
   await page.getByRole("button", { name: "I'm ready" }).click();
   await expect(page.getByRole("textbox")).toBeFocused();
+});
+
+test("a wrong answer is shown for 5 seconds, then the game moves on", async ({ page }) => {
+  await page.clock.install();
+  await visit(page, "pk");
+  await page.getByRole("button", { name: "Start" }).click();
+  const q = await currentQuestion(page, 1);
+  await page.getByRole("textbox").fill("nonsense");
+  await page.keyboard.press("Enter");
+  await page.clock.runFor(4_500);
+  await expect(page.getByRole("status")).toHaveText(`It was ${q.answer}`);
+  await expect(page.getByText("1 of 10", { exact: true })).toBeVisible();
+  await page.clock.runFor(600);
+  await expect(page.getByText("2 of 10", { exact: true })).toBeVisible();
+});
+
+test("the timer changes shade as it drains and gets urgent below 7 seconds", async ({ page }) => {
+  await page.clock.install();
+  await visit(page, "pk");
+  await page.getByRole("button", { name: "Start" }).click();
+  await currentQuestion(page, 1);
+  await page.clock.runFor(500);
+  const timer = page.getByRole("timer");
+  const shades = new Set<string>();
+  for (let second = 0; second < 14; second++) {
+    const left = Number(await timer.innerText());
+    shades.add(await timer.evaluate((t) => t.style.getPropertyValue("--clock")));
+    if (left > 7) await expect(timer).not.toHaveClass(/hurry/);
+    if (left < 7) await expect(timer).toHaveClass(/hurry/);
+    await page.clock.runFor(1000);
+  }
+  expect(shades.size).toBeGreaterThanOrEqual(12);
 });
