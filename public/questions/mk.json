@@ -1,0 +1,470 @@
+[
+  {
+    "id": "mk-001",
+    "text": "Which country did the republic leave in 1991?",
+    "answer": "Yugoslavia",
+    "accept": [
+      "Jugoslavija"
+    ],
+    "reject": [
+      "Bulgaria",
+      "Greece"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/North_Macedonia",
+    "checked": true
+  },
+  {
+    "id": "mk-002",
+    "text": "Which brothers created the first Slavic alphabet: Cyril and ...?",
+    "answer": "Methodius",
+    "accept": [
+      "Metodi",
+      "Metodij"
+    ],
+    "reject": [
+      "Clement"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+    "checked": true
+  },
+  {
+    "id": "mk-003",
+    "text": "Which 1903 uprising on St Elijah's Day is celebrated?",
+    "answer": "Ilinden",
+    "accept": [
+      "Ilinden Uprising"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ilinden%E2%80%93Preobrazhenie_Uprising",
+    "checked": true
+  },
+  {
+    "id": "mk-004",
+    "text": "What is the capital of North Macedonia?",
+    "answer": "Skopje",
+    "accept": [],
+    "reject": [
+      "Bitola",
+      "Pristina"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Skopje",
+    "checked": true
+  },
+  {
+    "id": "mk-005",
+    "text": "Which deep ancient lake is on UNESCO's list?",
+    "answer": "Ohrid",
+    "accept": [
+      "Lake Ohrid",
+      "Ohridsko"
+    ],
+    "reject": [
+      "Prespa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Ohrid",
+    "checked": true
+  },
+  {
+    "id": "mk-006",
+    "text": "What disaster destroyed much of Skopje in 1963?",
+    "answer": "Earthquake",
+    "accept": [
+      "An earthquake",
+      "Quake"
+    ],
+    "reject": [
+      "Flood",
+      "Fire"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1963_Skopje_earthquake",
+    "checked": true
+  },
+  {
+    "id": "mk-007",
+    "text": "Which river does the capital's Stone Bridge cross?",
+    "answer": "Vardar",
+    "accept": [],
+    "reject": [
+      "Danube",
+      "Drin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Stone_Bridge_(Skopje)",
+    "checked": true
+  },
+  {
+    "id": "mk-008",
+    "text": "Which canyon near Skopje has kayaks and monasteries?",
+    "answer": "Matka",
+    "accept": [
+      "Matka Canyon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Matka_Canyon",
+    "checked": true
+  },
+  {
+    "id": "mk-009",
+    "text": "Which southern \"city of consuls\" is near ancient Heraclea?",
+    "answer": "Bitola",
+    "accept": [],
+    "reject": [
+      "Prilep"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bitola",
+    "checked": true
+  },
+  {
+    "id": "mk-010",
+    "text": "Which wine region is around Kavadarci?",
+    "answer": "Tikveš",
+    "accept": [
+      "Tikves"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tikve%C5%A1_plain",
+    "checked": true
+  },
+  {
+    "id": "mk-011",
+    "text": "Which clifftop church is on every Ohrid postcard?",
+    "answer": "Saint John",
+    "accept": [
+      "St John",
+      "St. John",
+      "Kaneo",
+      "Church of St. John at Kaneo",
+      "Sveti Jovan Kaneo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Church_of_St._John_at_Kaneo",
+    "checked": true
+  },
+  {
+    "id": "mk-012",
+    "text": "Which is the highest mountain?",
+    "answer": "Korab",
+    "accept": [
+      "Mount Korab",
+      "Golem Korab"
+    ],
+    "reject": [
+      "Pelister"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Korab",
+    "checked": true
+  },
+  {
+    "id": "mk-013",
+    "text": "Which baked bean dish is the national favourite?",
+    "answer": "Tavče gravče",
+    "accept": [
+      "Tavce gravce",
+      "Tavche gravche",
+      "Gravče na tavče",
+      "Beans"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tav%C4%8De_grav%C4%8De",
+    "checked": true
+  },
+  {
+    "id": "mk-014",
+    "text": "Which red pepper spread is roasted at home in autumn?",
+    "answer": "Ajvar",
+    "accept": [],
+    "reject": [
+      "Pindjur"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ajvar",
+    "checked": true
+  },
+  {
+    "id": "mk-015",
+    "text": "Which grape spirit is served with salad?",
+    "answer": "Rakija",
+    "accept": [
+      "Rakia",
+      "Raki"
+    ],
+    "reject": [
+      "Mastika"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rakia",
+    "checked": true
+  },
+  {
+    "id": "mk-016",
+    "text": "Which salad has cucumber, tomato and grated white cheese?",
+    "answer": "Shopska",
+    "accept": [
+      "Šopska",
+      "Shopska salad",
+      "Sopska"
+    ],
+    "reject": [
+      "Greek"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shopska_salad",
+    "checked": true
+  },
+  {
+    "id": "mk-017",
+    "text": "Which boat-shaped pie is a breakfast treat?",
+    "answer": "Pastrmajlija",
+    "accept": [
+      "Pastrmalija"
+    ],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pastrmajlija",
+    "checked": true
+  },
+  {
+    "id": "mk-018",
+    "text": "Which smoky seedy pepper and aubergine spread is chunky?",
+    "answer": "Pindjur",
+    "accept": [
+      "Pinjur",
+      "Pinđur"
+    ],
+    "reject": [
+      "Ajvar"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pindjur",
+    "checked": true
+  },
+  {
+    "id": "mk-019",
+    "text": "Which trout lives only in one lake?",
+    "answer": "Ohrid trout",
+    "accept": [
+      "Ohrid",
+      "Koran"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ohrid_trout",
+    "checked": true
+  },
+  {
+    "id": "mk-020",
+    "text": "Which red wine grape is the local star?",
+    "answer": "Vranec",
+    "accept": [
+      "Vranac"
+    ],
+    "reject": [
+      "Merlot"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vranac",
+    "checked": true
+  },
+  {
+    "id": "mk-021",
+    "text": "What bright object with eight rays is on the flag?",
+    "answer": "Sun",
+    "accept": [
+      "The sun",
+      "A sun"
+    ],
+    "reject": [
+      "Star",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_North_Macedonia",
+    "checked": true
+  },
+  {
+    "id": "mk-022",
+    "text": "What currency is used?",
+    "answer": "Denar",
+    "accept": [
+      "Macedonian denar",
+      "Denari"
+    ],
+    "reject": [
+      "Dinar",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Macedonian_denar",
+    "checked": true
+  },
+  {
+    "id": "mk-023",
+    "text": "Which letters does Macedonian use?",
+    "answer": "Cyrillic",
+    "accept": [
+      "Cyrillic alphabet"
+    ],
+    "reject": [
+      "Latin",
+      "Greek"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Macedonian_alphabet",
+    "checked": true
+  },
+  {
+    "id": "mk-024",
+    "text": "Which nun was born in Skopje in 1910?",
+    "answer": "Mother Teresa",
+    "accept": [
+      "Teresa",
+      "Majka Tereza"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mother_Teresa",
+    "checked": true
+  },
+  {
+    "id": "mk-025",
+    "text": "Which 2019 film follows a wild beekeeper?",
+    "answer": "Honeyland",
+    "accept": [
+      "Medena zemja"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Honeyland",
+    "checked": true
+  },
+  {
+    "id": "mk-026",
+    "text": "Which 1994 film by Milčo Mančevski won in Venice?",
+    "answer": "Before the Rain",
+    "accept": [
+      "Pred doždot"
+    ],
+    "reject": [
+      "Dust"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Before_the_Rain_(1994_film)",
+    "checked": true
+  },
+  {
+    "id": "mk-027",
+    "text": "Which singer who died in 2007 sang at Eurovision 2004?",
+    "answer": "Toše Proeski",
+    "accept": [
+      "Tose Proeski",
+      "Proeski",
+      "Toše"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/To%C5%A1e_Proeski",
+    "checked": true
+  },
+  {
+    "id": "mk-028",
+    "text": "Which striker played for Inter and Napoli into his late thirties?",
+    "answer": "Pandev",
+    "accept": [
+      "Goran Pandev"
+    ],
+    "reject": [
+      "Elmas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Goran_Pandev",
+    "checked": true
+  },
+  {
+    "id": "mk-029",
+    "text": "Which team did Macedonia shock in Palermo in 2022?",
+    "answer": "Italy",
+    "accept": [
+      "Italia"
+    ],
+    "reject": [
+      "Germany",
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/North_Macedonia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "mk-030",
+    "text": "Which club won handball's Champions League twice?",
+    "answer": "Vardar",
+    "accept": [
+      "RK Vardar"
+    ],
+    "reject": [
+      "Pelister"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/RK_Vardar",
+    "checked": true
+  },
+  {
+    "id": "mk-031",
+    "text": "Which team did Macedonia beat 2–1 in Duisburg in 2021?",
+    "answer": "Germany",
+    "accept": [
+      "Deutschland"
+    ],
+    "reject": [
+      "Italy"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/North_Macedonia_national_football_team",
+    "checked": true
+  }
+]

@@ -1,0 +1,37 @@
+Which prince called the Great fought off the Ottomans?|Stephen|Stephen the Great;Ștefan;Stefan cel Mare;Stefan;Ștefan cel Mare|Vlad|hi e|Stephen the Great|Ottoman
+In which year did Moldova leave the Soviet Union?|1991||1989;1993|hi e|Declaration of Independence of the Republic of Moldova|1991
+Which old name covers land between the Prut and Dniester?|Bessarabia||Transylvania;Wallachia|hi m|Bessarabia|Prut
+Which animal did Prince Dragoș hunt in legend?|Aurochs|Bison;Ox;Zimbru;Bull|Bear;Wolf|hi m|Dragoș|(aurochs|bison)
+Which prince and scholar wrote about the Ottoman Empire?|Cantemir|Dimitrie Cantemir|Stephen|hi h|Dimitrie Cantemir|Ottoman
+What is the capital of Moldova?|Chișinău|Chisinau;Kishinev|Bucharest;Tiraspol|pl e|Chișinău|capital
+Which two countries border it: Romania and ...?|Ukraine||Russia;Hungary|pl e|Moldova|Ukraine
+Which wine cellar has the most bottles on Earth?|Mileștii Mici|Milestii Mici|Cricova|pl m|Mileștii Mici (winery)|(largest|bottle)
+Which wine cellar has streets named after grapes?|Cricova||Purcari|pl m|Cricova (winery)|(street|cellar|tunnel)
+Which cave monastery sits above a river bend?|Orheiul Vechi|Old Orhei|Saharna|pl m|Orheiul Vechi|(monaster|cave)
+Which round fortress town overlooks the Dniester?|Soroca|Soroca Fort;Soroca Fortress|Bender|pl h|Soroca Fort|(Dniester|Nistru)
+Which northern city is the second in importance?|Bălți|Balti|Cahul|pl m|Bălți|(second|north)
+Which river forms the border with Romania?|Prut||Dniester|pl m|Prut|border
+Which river runs down the east?|Dniester|Nistru|Prut;Danube|pl e|Dniester|Moldova
+Which tiny stretch of which river gives it a port?|Danube|Dunărea;The Danube|Prut|pl h|Port of Giurgiulești|Danube
+Which southern region is home to a Turkic Christian people?|Gagauzia|Gagauz Yeri||pl m|Gagauzia|(Turkic|Orthodox)
+Which cornmeal dish comes with cheese and sour cream?|Mămăligă|Mamaliga;Polenta|Plăcinte|fo e|Mămăligă|(corn|maize)
+Which stuffed pastries can hold cheese, potato or cherries?|Plăcinte|Placinta;Placinte;Plăcintă|Sarmale|fo e|Plăcintă|(cheese|potato)
+Which stuffed cabbage or vine leaves are for feasts?|Sarmale|Sarma|Plăcinte|fo e|Sarma (food)|(Moldov|sarmale)
+Which drink is the country famous for making?|Wine|Vin|Beer;Vodka|fo e|Moldovan wine|wine
+Which walnut-stuffed dried fruit is a treat?|Prunes|Prune;Plums|Apricots|fo h|Moldovan cuisine|(prune|walnut)
+Which sour liquid from bran flavours soups?|Borș|Bors;Borsch;Borscht|Vinegar|fo h|Borș (bran)|(sour|bran)
+Which kind of spirit is sold as "divin"?|Brandy|Cognac;Divin|Whisky|fo m|Moldovan wine|(divin|Divin|Moldov)
+Which red and white charm is worn from 1 March?|Mărțișor|Martisor||ev e|Mărțișor|Moldova
+What currency is used?|Leu|Lei;Moldovan leu;MDL|Lev;Euro|ev e|Moldovan leu|currency
+Which animal's head is on the flag's eagle shield?|Aurochs|Bull;Ox;Bison|Lion|ev m|Flag of Moldova|aurochs
+Which saint-like prince's portrait is on all the banknotes?|Stephen|Stephen the Great;Ștefan cel Mare;Stefan cel Mare||ev m|Moldovan leu|Stephen
+Which language's day is celebrated on 31 August?|Romanian|Limba Noastră;Limba Noastra;Moldovan|Russian|ev m|Limba noastră|(31 August|language)
+Which trio's saxophonist became Epic Sax Guy?|SunStroke|SunStroke Project;Sunstroke;Sunstroke Project|O-Zone|cu m|SunStroke Project|(Epic Sax|saxophon)
+Which band made "Dragostea Din Tei"?|O-Zone|Ozone;O Zone||cu e|O-Zone|Dragostea
+Which band brought a drumming grandmother to Eurovision 2005?|Zdob și Zdub|Zdob si Zdub;Grandma||cu h|Zdob și Zdub|(2005|[Gg]randm)
+Which soprano from Chișinău sang at the Met?|Maria Cebotari|Cebotari||cu h|Maria Cebotari|Chi[sș]in
+Which circle dance is danced at weddings?|Hora||Sârba|cu m|Hora (dance)|(circle|Moldova)
+Which team shocked Real Madrid in 2021?|Sheriff|Sheriff Tiraspol;FC Sheriff|Zimbru|sp e|FC Sheriff Tiraspol|Real Madrid
+Which wrestling style is the national sport?|Trântă|Tranta;Trânta|Sambo|sp m|Trântă|(wrestl|Moldov)
+Which tennis player won the 2019 Delray Beach title?|Albot|Radu Albot||sp h|Radu Albot|Chi[sș]in
+Which UFC light heavyweight is nicknamed the Hulk?|Cuțelaba|Cutelaba;Ion Cuțelaba;Ion Cutelaba||sp h|Ion Cuțelaba|(UFC|Moldov)

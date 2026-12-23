@@ -1,0 +1,525 @@
+[
+  {
+    "id": "al-001",
+    "text": "Which hero fought the Ottomans in the 1400s?",
+    "answer": "Skanderbeg",
+    "accept": [
+      "Skenderbeu",
+      "Skënderbeu",
+      "Gjergj Kastrioti",
+      "Kastrioti",
+      "Scanderbeg"
+    ],
+    "reject": [
+      "Enver Hoxha"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Skanderbeg",
+    "checked": true
+  },
+  {
+    "id": "al-002",
+    "text": "Which year did Albania declare independence?",
+    "answer": "1912",
+    "accept": [],
+    "reject": [
+      "1920",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Albanian_Declaration_of_Independence",
+    "checked": true
+  },
+  {
+    "id": "al-003",
+    "text": "Which king with one of the shortest names ruled from 1928?",
+    "answer": "Zog",
+    "accept": [
+      "King Zog",
+      "Zog I",
+      "Ahmet Zogu"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zog_I",
+    "checked": true
+  },
+  {
+    "id": "al-004",
+    "text": "Which communist leader ruled for forty years?",
+    "answer": "Hoxha",
+    "accept": [
+      "Enver Hoxha"
+    ],
+    "reject": [
+      "Berisha"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Enver_Hoxha",
+    "checked": true
+  },
+  {
+    "id": "al-005",
+    "text": "Which small concrete domes are left all over the country?",
+    "answer": "Bunkers",
+    "accept": [
+      "Bunker"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bunkers_in_Albania",
+    "checked": true
+  },
+  {
+    "id": "al-006",
+    "text": "Which ancient people were said to be ancestors?",
+    "answer": "Illyrians",
+    "accept": [
+      "Illyrian",
+      "The Illyrians"
+    ],
+    "reject": [
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Illyrians",
+    "checked": true
+  },
+  {
+    "id": "al-007",
+    "text": "What is the capital of Albania?",
+    "answer": "Tirana",
+    "accept": [
+      "Tiranë",
+      "Tirane"
+    ],
+    "reject": [
+      "Pristina",
+      "Durrës"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tirana",
+    "checked": true
+  },
+  {
+    "id": "al-008",
+    "text": "Which main port has a Roman amphitheatre?",
+    "answer": "Durrës",
+    "accept": [
+      "Durres"
+    ],
+    "reject": [
+      "Vlorë"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Durr%C3%ABs",
+    "checked": true
+  },
+  {
+    "id": "al-009",
+    "text": "Which \"city of a thousand windows\" is Ottoman?",
+    "answer": "Berat",
+    "accept": [],
+    "reject": [
+      "Gjirokastër"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Berat",
+    "checked": true
+  },
+  {
+    "id": "al-010",
+    "text": "Which stone city was Enver Hoxha's birthplace?",
+    "answer": "Gjirokastër",
+    "accept": [
+      "Gjirokaster",
+      "Gjirokastra"
+    ],
+    "reject": [
+      "Berat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gjirokast%C3%ABr",
+    "checked": true
+  },
+  {
+    "id": "al-011",
+    "text": "Which beach town faces Corfu?",
+    "answer": "Sarandë",
+    "accept": [
+      "Sarande",
+      "Saranda"
+    ],
+    "reject": [
+      "Vlorë"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarand%C3%AB",
+    "checked": true
+  },
+  {
+    "id": "al-012",
+    "text": "Which UNESCO ruins lie near Sarandë?",
+    "answer": "Butrint",
+    "accept": [
+      "Buthrotum"
+    ],
+    "reject": [
+      "Apollonia"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Butrint",
+    "checked": true
+  },
+  {
+    "id": "al-013",
+    "text": "Which deep blue spring looks like an eye?",
+    "answer": "Blue Eye",
+    "accept": [
+      "The Blue Eye",
+      "Syri i Kaltër"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Blue_Eye%2C_Albania",
+    "checked": true
+  },
+  {
+    "id": "al-014",
+    "text": "Which northern city lies on the Balkans' largest lake?",
+    "answer": "Shkodër",
+    "accept": [
+      "Shkoder",
+      "Shkodra"
+    ],
+    "reject": [
+      "Kukës"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shkod%C3%ABr",
+    "checked": true
+  },
+  {
+    "id": "al-015",
+    "text": "Which square is the heart of Tirana?",
+    "answer": "Skanderbeg",
+    "accept": [
+      "Skanderbeg Square"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Skanderbeg_Square",
+    "checked": true
+  },
+  {
+    "id": "al-016",
+    "text": "Which pie is filled with spinach, cheese or meat?",
+    "answer": "Byrek",
+    "accept": [
+      "Burek",
+      "Börek"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+    "checked": true
+  },
+  {
+    "id": "al-017",
+    "text": "Which baked lamb with yogurt dish is named after Elbasan?",
+    "answer": "Tavë kosi",
+    "accept": [
+      "Tave kosi",
+      "Tavë Elbasani"
+    ],
+    "reject": [
+      "Byrek"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tav%C3%AB_kosi",
+    "checked": true
+  },
+  {
+    "id": "al-018",
+    "text": "Which layered pancake dish is baked under a lid?",
+    "answer": "Fli",
+    "accept": [
+      "Flia",
+      "Flija"
+    ],
+    "reject": [
+      "Byrek"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flia",
+    "checked": true
+  },
+  {
+    "id": "al-019",
+    "text": "Which grape or plum spirit starts every visit?",
+    "answer": "Raki",
+    "accept": [
+      "Rakia",
+      "Rakija"
+    ],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rakia",
+    "checked": true
+  },
+  {
+    "id": "al-020",
+    "text": "Which pepper and cottage cheese dish is from Tirana?",
+    "answer": "Fërgesë",
+    "accept": [
+      "Fergese",
+      "Fergesë"
+    ],
+    "reject": [
+      "Tavë kosi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/F%C3%ABrges%C3%AB",
+    "checked": true
+  },
+  {
+    "id": "al-021",
+    "text": "Which small hot coffee do people drink all day?",
+    "answer": "Espresso",
+    "accept": [
+      "Turkish coffee",
+      "Coffee",
+      "Macchiato"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "al-022",
+    "text": "What creature is on the flag, with two heads?",
+    "answer": "Eagle",
+    "accept": [
+      "Double-headed eagle",
+      "Double eagle",
+      "Two-headed eagle"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Albania",
+    "checked": true
+  },
+  {
+    "id": "al-023",
+    "text": "Which code of customs guided the northern highlands?",
+    "answer": "Kanun",
+    "accept": [
+      "The Kanun"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kanun_(Albania)",
+    "checked": true
+  },
+  {
+    "id": "al-024",
+    "text": "What word means \"word of honour\" or promise?",
+    "answer": "Besa",
+    "accept": [],
+    "reject": [
+      "Kanun"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Besa_(Albanian_culture)",
+    "checked": true
+  },
+  {
+    "id": "al-025",
+    "text": "Which movement traditionally means \"yes\"?",
+    "answer": "Shaking",
+    "accept": [
+      "Shaking the head",
+      "Head shake",
+      "Shake",
+      "Side to side",
+      "Shake your head"
+    ],
+    "reject": [
+      "Nodding"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Head_shake",
+    "checked": true
+  },
+  {
+    "id": "al-026",
+    "text": "What currency is used?",
+    "answer": "Lek",
+    "accept": [
+      "Albanian lek",
+      "Lekë"
+    ],
+    "reject": [
+      "Euro",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Albanian_lek",
+    "checked": true
+  },
+  {
+    "id": "al-027",
+    "text": "What do Albanians call their own country?",
+    "answer": "Shqipëri",
+    "accept": [
+      "Shqiperi",
+      "Shqipëria",
+      "Shqiperia"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Albania",
+    "checked": true
+  },
+  {
+    "id": "al-028",
+    "text": "Which singer of \"New Rules\" has Albanian parents from Kosovo?",
+    "answer": "Dua Lipa",
+    "accept": [],
+    "reject": [
+      "Rita Ora"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dua_Lipa",
+    "checked": true
+  },
+  {
+    "id": "al-029",
+    "text": "Which writer wrote \"The General of the Dead Army\"?",
+    "answer": "Kadare",
+    "accept": [
+      "Ismail Kadare"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ismail_Kadare",
+    "checked": true
+  },
+  {
+    "id": "al-030",
+    "text": "Which singing in many voices is on UNESCO's list?",
+    "answer": "Iso-polyphony",
+    "accept": [
+      "Isopolyphony",
+      "Polyphony",
+      "Polyphonic"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Albanian_iso-polyphony",
+    "checked": true
+  },
+  {
+    "id": "al-031",
+    "text": "Which nun who won a Nobel had Albanian parents?",
+    "answer": "Mother Teresa",
+    "accept": [
+      "Teresa",
+      "Nënë Tereza"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mother_Teresa",
+    "checked": true
+  },
+  {
+    "id": "al-032",
+    "text": "Which Blues Brothers star's family came from Albania?",
+    "answer": "John Belushi",
+    "accept": [
+      "Belushi",
+      "Jim Belushi"
+    ],
+    "reject": [
+      "Dan Aykroyd"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_Belushi",
+    "checked": true
+  },
+  {
+    "id": "al-033",
+    "text": "Which first major tournament did the football team reach in 2016?",
+    "answer": "Euro",
+    "accept": [
+      "Euro 2016",
+      "European Championship",
+      "The Euros"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albania_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "al-034",
+    "text": "Which defender captained Albania at Euro 2024?",
+    "answer": "Djimsiti",
+    "accept": [
+      "Berat Djimsiti",
+      "Berat Gjimshiti",
+      "Gjimshiti"
+    ],
+    "reject": [
+      "Xhaka"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Berat_Djimsiti",
+    "checked": true
+  }
+]

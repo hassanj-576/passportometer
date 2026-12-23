@@ -1,0 +1,525 @@
+[
+  {
+    "id": "ge-001",
+    "text": "Which queen called \"King\" ruled a golden age?",
+    "answer": "Tamar",
+    "accept": [
+      "Queen Tamar",
+      "Thamar",
+      "Tamara"
+    ],
+    "reject": [
+      "Nino"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tamar_of_Georgia",
+    "checked": true
+  },
+  {
+    "id": "ge-002",
+    "text": "Which Soviet dictator was born in Gori?",
+    "answer": "Stalin",
+    "accept": [
+      "Joseph Stalin",
+      "Josef Stalin"
+    ],
+    "reject": [
+      "Lenin",
+      "Beria"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "checked": true
+  },
+  {
+    "id": "ge-003",
+    "text": "Which 2003 revolution was named after a flower?",
+    "answer": "Rose",
+    "accept": [
+      "Rose Revolution",
+      "Roses"
+    ],
+    "reject": [
+      "Orange",
+      "Tulip"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rose_Revolution",
+    "checked": true
+  },
+  {
+    "id": "ge-004",
+    "text": "Which saint brought Christianity with a grapevine cross?",
+    "answer": "Nino",
+    "accept": [
+      "Saint Nino",
+      "St Nino"
+    ],
+    "reject": [
+      "George"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saint_Nino",
+    "checked": true
+  },
+  {
+    "id": "ge-005",
+    "text": "Which king was called the Builder?",
+    "answer": "David",
+    "accept": [
+      "David IV",
+      "David the Builder"
+    ],
+    "reject": [
+      "Vakhtang"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/David_IV",
+    "checked": true
+  },
+  {
+    "id": "ge-006",
+    "text": "Which golden sheepskin did Jason seek in Colchis?",
+    "answer": "Golden Fleece",
+    "accept": [
+      "The Golden Fleece",
+      "Fleece"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Golden_Fleece",
+    "checked": true
+  },
+  {
+    "id": "ge-007",
+    "text": "What is the capital of Georgia?",
+    "answer": "Tbilisi",
+    "accept": [
+      "Tiflis"
+    ],
+    "reject": [
+      "Batumi",
+      "Yerevan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tbilisi",
+    "checked": true
+  },
+  {
+    "id": "ge-008",
+    "text": "Which Black Sea resort has odd modern towers?",
+    "answer": "Batumi",
+    "accept": [],
+    "reject": [
+      "Sukhumi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Batumi",
+    "checked": true
+  },
+  {
+    "id": "ge-009",
+    "text": "Which mountains form the northern border?",
+    "answer": "Caucasus",
+    "accept": [
+      "Greater Caucasus",
+      "The Caucasus",
+      "Caucasus Mountains"
+    ],
+    "reject": [
+      "Urals"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greater_Caucasus",
+    "checked": true
+  },
+  {
+    "id": "ge-010",
+    "text": "Which ancient capital is near Tbilisi?",
+    "answer": "Mtskheta",
+    "accept": [],
+    "reject": [
+      "Kutaisi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mtskheta",
+    "checked": true
+  },
+  {
+    "id": "ge-011",
+    "text": "Which region of stone towers has Ushguli?",
+    "answer": "Svaneti",
+    "accept": [],
+    "reject": [
+      "Kakheti"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Svaneti",
+    "checked": true
+  },
+  {
+    "id": "ge-012",
+    "text": "Which eastern region makes most of the wine?",
+    "answer": "Kakheti",
+    "accept": [],
+    "reject": [
+      "Imereti"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kakheti",
+    "checked": true
+  },
+  {
+    "id": "ge-013",
+    "text": "Which cave city was cut into a mountain by royals?",
+    "answer": "Vardzia",
+    "accept": [],
+    "reject": [
+      "Uplistsikhe"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vardzia",
+    "checked": true
+  },
+  {
+    "id": "ge-014",
+    "text": "Which hilltop church stands below Mount Kazbek?",
+    "answer": "Gergeti",
+    "accept": [
+      "Gergeti Trinity Church",
+      "Gergeti Trinity"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gergeti_Trinity_Church",
+    "checked": true
+  },
+  {
+    "id": "ge-015",
+    "text": "Which bottled salty water comes from a spa town?",
+    "answer": "Borjomi",
+    "accept": [],
+    "reject": [
+      "Nabeghlavi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Borjomi_(brand)",
+    "checked": true
+  },
+  {
+    "id": "ge-016",
+    "text": "Which is the highest mountain?",
+    "answer": "Shkhara",
+    "accept": [],
+    "reject": [
+      "Kazbek"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shkhara",
+    "checked": true
+  },
+  {
+    "id": "ge-017",
+    "text": "Which soup dumplings are held by a twisted knob?",
+    "answer": "Khinkali",
+    "accept": [],
+    "reject": [
+      "Khachapuri"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khinkali",
+    "checked": true
+  },
+  {
+    "id": "ge-018",
+    "text": "Which cheese bread may come with an egg?",
+    "answer": "Khachapuri",
+    "accept": [
+      "Hachapuri",
+      "Adjarian khachapuri"
+    ],
+    "reject": [
+      "Khinkali"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khachapuri",
+    "checked": true
+  },
+  {
+    "id": "ge-019",
+    "text": "Which walnut candle-shaped sweet is dipped in grape juice?",
+    "answer": "Churchkhela",
+    "accept": [],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Churchkhela",
+    "checked": true
+  },
+  {
+    "id": "ge-020",
+    "text": "Which buried clay jars are used to make wine?",
+    "answer": "Qvevri",
+    "accept": [
+      "Kvevri"
+    ],
+    "reject": [
+      "Amphora"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kvevri",
+    "checked": true
+  },
+  {
+    "id": "ge-021",
+    "text": "Which grape spirit is Georgia's fire water?",
+    "answer": "Chacha",
+    "accept": [],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chacha_(brandy)",
+    "checked": true
+  },
+  {
+    "id": "ge-022",
+    "text": "Which spicy red paste is on every table?",
+    "answer": "Adjika",
+    "accept": [
+      "Ajika"
+    ],
+    "reject": [
+      "Tkemali"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ajika",
+    "checked": true
+  },
+  {
+    "id": "ge-023",
+    "text": "Which sour plum sauce is eaten with meat?",
+    "answer": "Tkemali",
+    "accept": [],
+    "reject": [
+      "Adjika"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tkemali",
+    "checked": true
+  },
+  {
+    "id": "ge-024",
+    "text": "Who leads the toasts at a feast?",
+    "answer": "Tamada",
+    "accept": [
+      "The tamada"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamada",
+    "checked": true
+  },
+  {
+    "id": "ge-025",
+    "text": "What is a big Georgian feast called?",
+    "answer": "Supra",
+    "accept": [],
+    "reject": [
+      "Tamada"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Supra_(feast)",
+    "checked": true
+  },
+  {
+    "id": "ge-026",
+    "text": "Which epic did Shota Rustaveli write about a panther's skin?",
+    "answer": "Knight",
+    "accept": [
+      "The Knight in the Panther's Skin",
+      "Knight in the Panther's Skin"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_Knight_in_the_Panther's_Skin",
+    "checked": true
+  },
+  {
+    "id": "ge-027",
+    "text": "Which singer of \"Nine Million Bicycles\" was born in Kutaisi?",
+    "answer": "Katie Melua",
+    "accept": [
+      "Melua"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Katie_Melua",
+    "checked": true
+  },
+  {
+    "id": "ge-028",
+    "text": "Which choreographer founded New York City Ballet?",
+    "answer": "Balanchine",
+    "accept": [
+      "George Balanchine"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/George_Balanchine",
+    "checked": true
+  },
+  {
+    "id": "ge-029",
+    "text": "Which painter was poor and used black oilcloth?",
+    "answer": "Pirosmani",
+    "accept": [
+      "Niko Pirosmani"
+    ],
+    "reject": [
+      "Gudiashvili"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Niko_Pirosmani",
+    "checked": true
+  },
+  {
+    "id": "ge-030",
+    "text": "Which winger is nicknamed Kvaradona?",
+    "answer": "Kvaratskhelia",
+    "accept": [
+      "Khvicha Kvaratskhelia",
+      "Kvara",
+      "Khvicha"
+    ],
+    "reject": [
+      "Mamardashvili"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khvicha_Kvaratskhelia",
+    "checked": true
+  },
+  {
+    "id": "ge-031",
+    "text": "Which Georgian defender won two Champions Leagues with AC Milan?",
+    "answer": "Kakha Kaladze",
+    "accept": [
+      "Kaladze"
+    ],
+    "reject": [
+      "Kinkladze"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kakha_Kaladze",
+    "checked": true
+  },
+  {
+    "id": "ge-032",
+    "text": "Which collision sport do the Lelos play?",
+    "answer": "Rugby",
+    "accept": [
+      "Rugby union"
+    ],
+    "reject": [
+      "Football",
+      "Wrestling"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Georgia_national_rugby_union_team",
+    "checked": true
+  },
+  {
+    "id": "ge-033",
+    "text": "Which weightlifter lifts more than anyone in history?",
+    "answer": "Talakhadze",
+    "accept": [
+      "Lasha Talakhadze"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lasha_Talakhadze",
+    "checked": true
+  },
+  {
+    "id": "ge-034",
+    "text": "Which UFC featherweight champion knocked out Volkanovski?",
+    "answer": "Topuria",
+    "accept": [
+      "Ilia Topuria"
+    ],
+    "reject": [
+      "Dvalishvili"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ilia_Topuria",
+    "checked": true
+  },
+  {
+    "id": "ge-035",
+    "text": "What currency is used?",
+    "answer": "Lari",
+    "accept": [
+      "Georgian lari",
+      "GEL"
+    ],
+    "reject": [
+      "Ruble",
+      "Dram"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Georgian_lari",
+    "checked": true
+  },
+  {
+    "id": "ge-036",
+    "text": "How many crosses are on the flag?",
+    "answer": "Five",
+    "accept": [
+      "5"
+    ],
+    "reject": [
+      "Four",
+      "One"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Georgia_(country)",
+    "checked": true
+  }
+]

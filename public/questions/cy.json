@@ -1,0 +1,595 @@
+[
+  {
+    "id": "cy-001",
+    "text": "Which goddess was born from the foam near Paphos?",
+    "answer": "Aphrodite",
+    "accept": [
+      "Venus"
+    ],
+    "reject": [
+      "Athena"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aphrodite",
+    "checked": true
+  },
+  {
+    "id": "cy-002",
+    "text": "Which year did Cyprus become independent from Britain?",
+    "answer": "1960",
+    "accept": [],
+    "reject": [
+      "1974",
+      "1955"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/London_and_Z%C3%BCrich_Agreements",
+    "checked": true
+  },
+  {
+    "id": "cy-003",
+    "text": "Which archbishop became the first president?",
+    "answer": "Makarios",
+    "accept": [
+      "Makarios III",
+      "Archbishop Makarios"
+    ],
+    "reject": [
+      "Kyprianou"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Makarios_III",
+    "checked": true
+  },
+  {
+    "id": "cy-004",
+    "text": "Which English king conquered Cyprus on a crusade?",
+    "answer": "Richard",
+    "accept": [
+      "Richard I",
+      "Richard the Lionheart",
+      "Lionheart"
+    ],
+    "reject": [
+      "John"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+    "checked": true
+  },
+  {
+    "id": "cy-005",
+    "text": "Which French family ruled the medieval kingdom?",
+    "answer": "Lusignan",
+    "accept": [
+      "Lusignans",
+      "The Lusignans",
+      "House of Lusignan"
+    ],
+    "reject": [
+      "Bourbon"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Cyprus",
+    "checked": true
+  },
+  {
+    "id": "cy-006",
+    "text": "Which metal's Latin name comes from the island?",
+    "answer": "Copper",
+    "accept": [
+      "Chalkos"
+    ],
+    "reject": [
+      "Gold",
+      "Iron"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Copper",
+    "checked": true
+  },
+  {
+    "id": "cy-007",
+    "text": "What is the capital of Cyprus?",
+    "answer": "Nicosia",
+    "accept": [
+      "Lefkosia",
+      "Lefkoşa"
+    ],
+    "reject": [
+      "Limassol",
+      "Larnaca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nicosia",
+    "checked": true
+  },
+  {
+    "id": "cy-008",
+    "text": "Which southern port hosts the big carnival?",
+    "answer": "Limassol",
+    "accept": [
+      "Lemesos"
+    ],
+    "reject": [
+      "Larnaca"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Limassol",
+    "checked": true
+  },
+  {
+    "id": "cy-009",
+    "text": "Which party resort is near Cape Greco?",
+    "answer": "Ayia Napa",
+    "accept": [
+      "Agia Napa"
+    ],
+    "reject": [
+      "Protaras"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ayia_Napa",
+    "checked": true
+  },
+  {
+    "id": "cy-010",
+    "text": "Which city has a salt lake with flamingos?",
+    "answer": "Larnaca",
+    "accept": [
+      "Larnaka"
+    ],
+    "reject": [
+      "Paphos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake",
+    "checked": true
+  },
+  {
+    "id": "cy-011",
+    "text": "Which mountains have painted churches and ski slopes?",
+    "answer": "Troodos",
+    "accept": [
+      "Troödos"
+    ],
+    "reject": [
+      "Pentadaktylos"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Troodos_Mountains",
+    "checked": true
+  },
+  {
+    "id": "cy-012",
+    "text": "Which mountain, also called Chionistra, is the highest?",
+    "answer": "Olympus",
+    "accept": [
+      "Mount Olympus"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Olympus_(Cyprus)",
+    "checked": true
+  },
+  {
+    "id": "cy-013",
+    "text": "Which western city is full of Roman mosaics?",
+    "answer": "Paphos",
+    "accept": [
+      "Pafos"
+    ],
+    "reject": [
+      "Kyrenia"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)",
+    "checked": true
+  },
+  {
+    "id": "cy-014",
+    "text": "Whose rock stands in the sea near Paphos?",
+    "answer": "Aphrodite",
+    "accept": [
+      "Aphrodite's",
+      "Aphrodite's Rock",
+      "Venus",
+      "Petra tou Romiou"
+    ],
+    "reject": [
+      "Athena"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Petra_tou_Romiou",
+    "checked": true
+  },
+  {
+    "id": "cy-015",
+    "text": "Which ancient theatre overlooks the sea near Limassol?",
+    "answer": "Kourion",
+    "accept": [
+      "Curium"
+    ],
+    "reject": [
+      "Salamis"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kourion",
+    "checked": true
+  },
+  {
+    "id": "cy-016",
+    "text": "Which peninsula in the west has wild turtles' beaches?",
+    "answer": "Akamas",
+    "accept": [],
+    "reject": [
+      "Karpas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Akamas",
+    "checked": true
+  },
+  {
+    "id": "cy-017",
+    "text": "Which monastery is the richest and holds an icon by St Luke?",
+    "answer": "Kykkos",
+    "accept": [
+      "Kykkos Monastery"
+    ],
+    "reject": [
+      "Stavrovouni"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kykkos_Monastery",
+    "checked": true
+  },
+  {
+    "id": "cy-018",
+    "text": "Which squeaky grilling cheese is world famous?",
+    "answer": "Halloumi",
+    "accept": [
+      "Hellim",
+      "Haloumi"
+    ],
+    "reject": [
+      "Feta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Halloumi",
+    "checked": true
+  },
+  {
+    "id": "cy-019",
+    "text": "Which many-plate meal goes on for hours?",
+    "answer": "Meze",
+    "accept": [
+      "Mezze",
+      "Mezes"
+    ],
+    "reject": [
+      "Tapas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Meze",
+    "checked": true
+  },
+  {
+    "id": "cy-020",
+    "text": "Which sweet wine may be the world's oldest?",
+    "answer": "Commandaria",
+    "accept": [
+      "Koumandaria"
+    ],
+    "reject": [
+      "Retsina"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Commandaria",
+    "checked": true
+  },
+  {
+    "id": "cy-021",
+    "text": "Which grape spirit is like grappa?",
+    "answer": "Zivania",
+    "accept": [],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zivania",
+    "checked": true
+  },
+  {
+    "id": "cy-022",
+    "text": "Which caul-wrapped sausages are grilled?",
+    "answer": "Sheftalia",
+    "accept": [
+      "Seftali",
+      "Sheftalies"
+    ],
+    "reject": [
+      "Souvlaki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sheftalia",
+    "checked": true
+  },
+  {
+    "id": "cy-023",
+    "text": "Which starchy root is stewed with pork and tomato?",
+    "answer": "Kolokasi",
+    "accept": [
+      "Taro",
+      "Kolokassi"
+    ],
+    "reject": [
+      "Potato"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taro",
+    "checked": true
+  },
+  {
+    "id": "cy-024",
+    "text": "Which pork is cooked in red wine and coriander?",
+    "answer": "Afelia",
+    "accept": [],
+    "reject": [
+      "Kleftiko"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Afelia",
+    "checked": true
+  },
+  {
+    "id": "cy-025",
+    "text": "Which tree's pods were called black gold?",
+    "answer": "Carob",
+    "accept": [
+      "Carobs",
+      "Charoupi"
+    ],
+    "reject": [
+      "Olive"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Carob",
+    "checked": true
+  },
+  {
+    "id": "cy-026",
+    "text": "Which rose-scented jelly sweet comes from Geroskipou?",
+    "answer": "Loukoumi",
+    "accept": [
+      "Turkish delight",
+      "Delight",
+      "Loukoumia"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkish_delight",
+    "checked": true
+  },
+  {
+    "id": "cy-027",
+    "text": "What island shape appears on the flag in copper-orange?",
+    "answer": "Map",
+    "accept": [
+      "The island",
+      "Cyprus",
+      "Island",
+      "Its own map"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+    "checked": true
+  },
+  {
+    "id": "cy-028",
+    "text": "What branches are under the map on the flag?",
+    "answer": "Olive",
+    "accept": [
+      "Olive branches"
+    ],
+    "reject": [
+      "Laurel",
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+    "checked": true
+  },
+  {
+    "id": "cy-029",
+    "text": "Which side of the road do people drive on?",
+    "answer": "Left",
+    "accept": [
+      "The left"
+    ],
+    "reject": [
+      "Right"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+    "checked": true
+  },
+  {
+    "id": "cy-030",
+    "text": "Which currency came before the euro?",
+    "answer": "Pound",
+    "accept": [
+      "Cyprus pound",
+      "Cypriot pound",
+      "Lira"
+    ],
+    "reject": [
+      "Drachma"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cypriot_pound",
+    "checked": true
+  },
+  {
+    "id": "cy-031",
+    "text": "Which wild sheep is on the national airline's old logo?",
+    "answer": "Mouflon",
+    "accept": [
+      "Moufflon",
+      "Agrino"
+    ],
+    "reject": [
+      "Goat"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mouflon",
+    "checked": true
+  },
+  {
+    "id": "cy-032",
+    "text": "Which pet was buried beside a human 9,500 years ago?",
+    "answer": "Cat",
+    "accept": [
+      "Cats",
+      "A cat"
+    ],
+    "reject": [
+      "Dog"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cat",
+    "checked": true
+  },
+  {
+    "id": "cy-033",
+    "text": "Which Greek \"good day\" word is used every day?",
+    "answer": "Kalimera",
+    "accept": [],
+    "reject": [
+      "Yamas"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "checked": true
+  },
+  {
+    "id": "cy-034",
+    "text": "Which tennis player reached the 2006 Australian Open final?",
+    "answer": "Baghdatis",
+    "accept": [
+      "Marcos Baghdatis"
+    ],
+    "reject": [
+      "Tsitsipas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marcos_Baghdatis",
+    "checked": true
+  },
+  {
+    "id": "cy-035",
+    "text": "Which club reached the Champions League quarter-finals in 2012?",
+    "answer": "APOEL",
+    "accept": [
+      "Apoel Nicosia"
+    ],
+    "reject": [
+      "Omonia"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/APOEL_FC",
+    "checked": true
+  },
+  {
+    "id": "cy-036",
+    "text": "Which sailor won the first Olympic medal in 2012?",
+    "answer": "Kontides",
+    "accept": [
+      "Pavlos Kontides"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pavlos_Kontides",
+    "checked": true
+  },
+  {
+    "id": "cy-037",
+    "text": "Which singer of \"Fuego\" came second at Eurovision 2018?",
+    "answer": "Foureira",
+    "accept": [
+      "Eleni Foureira"
+    ],
+    "reject": [
+      "Paparizou"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Eleni_Foureira",
+    "checked": true
+  },
+  {
+    "id": "cy-038",
+    "text": "Who wrote about Cyprus in \"Bitter Lemons\"?",
+    "answer": "Durrell",
+    "accept": [
+      "Lawrence Durrell"
+    ],
+    "reject": [
+      "Byron"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bitter_Lemons",
+    "checked": true
+  },
+  {
+    "id": "cy-039",
+    "text": "Which Shakespeare tragedy is mostly set on the island?",
+    "answer": "Othello",
+    "accept": [],
+    "reject": [
+      "Hamlet",
+      "Macbeth"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Othello",
+    "checked": true
+  }
+]

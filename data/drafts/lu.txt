@@ -1,0 +1,37 @@
+Which city is a seat of the EU's Court of Justice?|Luxembourg|Luxembourg City|Brussels;Strasbourg|pl e|Court of Justice of the European Union|Luxembourg
+What is the ruler's title in Luxembourg?|Grand Duke|Grand duke;The Grand Duke|King;Prince|hi e|Grand Duke of Luxembourg|[Gg]rand [Dd]uke
+Which count bought a small castle in 963?|Siegfried|Sigefroy;Siegfried of Luxembourg;Sigfried|John|hi h|Siegfried, Count of the Ardennes|963
+Which mermaid did the founding count marry in legend?|Melusina|Melusine;Mélusine|Lorelei|cu m|Melusine|Luxembourg
+Which blind count died fighting at Crécy in 1346?|John|John the Blind;Jean l'Aveugle;John of Bohemia|Henry|hi h|John of Bohemia|(blind|Crécy)
+Which duchess led the country in exile during World War II?|Charlotte|Grand Duchess Charlotte|Marie-Adélaïde|hi m|Charlotte, Grand Duchess of Luxembourg|exile
+Which French-born minister proposed the coal and steel plan?|Robert Schuman|Schuman|Monnet;Juncker|hi m|Robert Schuman|Luxembourg
+Which American general is buried at Hamm?|Patton|George Patton;George S. Patton;General Patton|Eisenhower|hi m|Luxembourg American Cemetery and Memorial|Patton
+Which wine village gave its name to a border-free Europe?|Schengen||Remich|pl e|Schengen, Luxembourg|Schengen
+Which river valley is lined with vineyards?|Moselle|Mosel;Musel|Rhine;Sauer|pl e|Moselle|Luxembourg
+Which hilltop castle town did Victor Hugo stay in?|Vianden||Clervaux|pl m|Vianden|(Victor Hugo|Hugo)
+Which oldest town holds a dancing procession?|Echternach||Diekirch|pl m|Echternach|(oldest|dancing)
+Which rocky hiking region is called Little Switzerland?|Mullerthal|Müllerthal;Mëllerdall|Ösling|pl m|Little Switzerland (Luxembourg)|(Mullerthal|Müllerthal)
+Which tunnels were carved under the old fortress?|Casemates|Bock casemates;The casemates;Bock||pl m|Bock (Luxembourg)|casemate
+Which second city was built on steel?|Esch|Esch-sur-Alzette;Esch-Uelzecht|Differdange|pl m|Esch-sur-Alzette|(steel|second)
+Which northern castle shows "The Family of Man" photos?|Clervaux|Clervaux Castle|Vianden|pl h|Clervaux Castle|Family of Man
+Which EU quarter of the capital sits on a plateau?|Kirchberg||Limpertsberg|pl m|Kirchberg, Luxembourg|(plateau|Europe|EU)
+Which three countries border it: Belgium, France and ...?|Germany|Deutschland|Netherlands;Switzerland|pl e|Luxembourg|Germany
+Which smoked pork neck comes with broad beans?|Judd|Judd mat Gaardebounen;Judd mat Gardebounen||fo m|Judd mat Gaardebounen|(bean|pork)
+Which fried potato cakes are sold at fairs?|Kichelcher|Gromperekichelcher;Gromperekichelcher;Potato pancakes;Potato cakes;Potato pancake|Rösti|fo h|Potato pancake|(Luxemb|[Gg]romperekichelcher)
+Which sparkling wine comes from the Moselle?|Crémant|Cremant;Crémant de Luxembourg|Champagne;Prosecco|fo m|Luxembourg wine|Luxembourg
+Which plum tart is a September treat?|Quetschentaart|Quetscheflued;Plum tart;Quetsch||fo h|Luxembourgish cuisine|([Qq]uetsch|plum)
+Which sausage is grilled with mustard at every party?|Mettwurst|Thüringer;Thuringer;Lëtzebuerger Grillwurst;Grillwurscht|Chorizo|fo m|Luxembourgish cuisine|(Luxemb|sausage)
+What has been free for everyone nationwide since 2020?|Transport|Public transport;Buses;Trains;Public transit;Buses and trains;Trams|Beer;Wi-Fi|ev e|Transport in Luxembourg|(free|2020)
+What are the official languages: French, German and ...?|Luxembourgish|Lëtzebuergesch;Luxemburgish|Dutch|ev e|Luxembourgish|official
+What does "Moien" mean?|Hello|Good morning;Hi;Morning|Goodbye|ev e|Luxembourgish|(Moien|Luxemb)
+Which June date is the national day?|23 June|June 23;23;23rd June;June 23rd|14 July|ev m|Grand Duke's Official Birthday|23 June
+What currency came before the euro?|Franc|Luxembourg franc;Francs;Luxembourgish franc|Mark|ev e|Luxembourgish franc|euro
+Which saint brings children sweets on 6 December?|Nicholas|Saint Nicholas;St Nicholas;Kleeschen;Kleeschen|Martin|ev e|Saint Nicholas Day|Luxembourg
+Which cyclist was later awarded the 2010 Tour de France?|Andy Schleck|Schleck|Fränk Schleck|sp m|Andy Schleck|2010
+Which climber nicknamed Angel of the Mountains won the 1958 Tour?|Charly Gaul|Gaul|Bobet|sp h|Charly Gaul|1958
+Which tennis player beat Nadal at Wimbledon in 2017?|Gilles Müller|Müller;Muller;Gilles Muller||sp h|Gilles Müller|Nadal
+Which runner won a shock 1500m gold in 1952?|Barthel|Josy Barthel||sp h|Josy Barthel|1952
+Which skier won five overall World Cups for Luxembourg?|Girardelli|Marc Girardelli|Tomba|sp h|Marc Girardelli|five
+Which steel giant has its base in Luxembourg?|ArcelorMittal|Arbed;Arcelor;Arcelor Mittal|Tata|ev m|ArcelorMittal|Luxembourg
+How many Eurovision wins did it have by 1983?|Five|5|Two;Seven|cu h|Luxembourg in the Eurovision Song Contest|five
+Which photographer curated "The Family of Man"?|Steichen|Edward Steichen||pe h|Edward Steichen|Luxembourg

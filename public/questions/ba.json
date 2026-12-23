@@ -1,0 +1,521 @@
+[
+  {
+    "id": "ba-001",
+    "text": "Which assassination in Sarajevo started a chain to war in 1914?",
+    "answer": "Franz Ferdinand",
+    "accept": [
+      "Archduke Franz Ferdinand",
+      "Ferdinand"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "checked": true
+  },
+  {
+    "id": "ba-002",
+    "text": "Which first king was crowned in 1377?",
+    "answer": "Tvrtko",
+    "accept": [
+      "Tvrtko I",
+      "King Tvrtko"
+    ],
+    "reject": [
+      "Kulin"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tvrtko_I_of_Bosnia",
+    "checked": true
+  },
+  {
+    "id": "ba-003",
+    "text": "Which old bridge was rebuilt in 2004?",
+    "answer": "Mostar",
+    "accept": [
+      "Stari Most",
+      "Mostar Bridge",
+      "The Old Bridge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stari_Most",
+    "checked": true
+  },
+  {
+    "id": "ba-004",
+    "text": "Which empire brought Islam and baščaršijas in the 1400s?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottomans",
+      "Ottoman Empire",
+      "Turkish"
+    ],
+    "reject": [
+      "Austrian",
+      "Roman"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/History_of_Bosnia_and_Herzegovina",
+    "checked": true
+  },
+  {
+    "id": "ba-005",
+    "text": "Which medieval tombstones are on UNESCO's list?",
+    "answer": "Stećci",
+    "accept": [
+      "Stecci",
+      "Stećak",
+      "Stecak"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ste%C4%87ak",
+    "checked": true
+  },
+  {
+    "id": "ba-006",
+    "text": "Which Olympics did Sarajevo host in 1984?",
+    "answer": "Winter",
+    "accept": [
+      "Winter Olympics",
+      "Winter Games"
+    ],
+    "reject": [
+      "Summer"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1984_Winter_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ba-007",
+    "text": "What is the capital of Bosnia and Herzegovina?",
+    "answer": "Sarajevo",
+    "accept": [],
+    "reject": [
+      "Banja Luka",
+      "Mostar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sarajevo",
+    "checked": true
+  },
+  {
+    "id": "ba-008",
+    "text": "Which river flows under Mostar's bridge?",
+    "answer": "Neretva",
+    "accept": [],
+    "reject": [
+      "Drina",
+      "Bosna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Neretva",
+    "checked": true
+  },
+  {
+    "id": "ba-009",
+    "text": "Which old bazaar is the heart of Sarajevo?",
+    "answer": "Baščaršija",
+    "accept": [
+      "Bascarsija"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ba%C5%A1%C4%8Dar%C5%A1ija",
+    "checked": true
+  },
+  {
+    "id": "ba-010",
+    "text": "Which wooden fountain is on every Sarajevo postcard?",
+    "answer": "Sebilj",
+    "accept": [
+      "Sebil"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sebilj_in_Sarajevo",
+    "checked": true
+  },
+  {
+    "id": "ba-011",
+    "text": "Which waterfalls near Ljubuški are for swimming?",
+    "answer": "Kravica",
+    "accept": [
+      "Kravice"
+    ],
+    "reject": [
+      "Una"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kravica_(waterfall)",
+    "checked": true
+  },
+  {
+    "id": "ba-012",
+    "text": "Which town has a waterfall in its centre and was the royal seat?",
+    "answer": "Jajce",
+    "accept": [],
+    "reject": [
+      "Travnik"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jajce",
+    "checked": true
+  },
+  {
+    "id": "ba-013",
+    "text": "Which town has the only opening to the sea?",
+    "answer": "Neum",
+    "accept": [],
+    "reject": [
+      "Mostar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Neum",
+    "checked": true
+  },
+  {
+    "id": "ba-014",
+    "text": "Which hill near Visoko is said to be a pyramid?",
+    "answer": "Visočica",
+    "accept": [
+      "Visocica",
+      "Bosnian pyramid"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bosnian_pyramid_claims",
+    "checked": true
+  },
+  {
+    "id": "ba-015",
+    "text": "Which house of dervishes sits by a river spring?",
+    "answer": "Blagaj",
+    "accept": [
+      "Blagaj Tekke",
+      "Blagaj Tekija",
+      "Buna"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Blagaj%2C_Mostar",
+    "checked": true
+  },
+  {
+    "id": "ba-016",
+    "text": "Which is the highest peak?",
+    "answer": "Maglić",
+    "accept": [
+      "Maglic"
+    ],
+    "reject": [
+      "Bjelašnica"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+    "checked": true
+  },
+  {
+    "id": "ba-017",
+    "text": "Which small grilled sausages come in somun bread?",
+    "answer": "Ćevapi",
+    "accept": [
+      "Cevapi",
+      "Ćevapčići",
+      "Cevapcici"
+    ],
+    "reject": [
+      "Pljeskavica"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C4%86evapi",
+    "checked": true
+  },
+  {
+    "id": "ba-018",
+    "text": "Which filo pie must be meat to use this name?",
+    "answer": "Burek",
+    "accept": [
+      "Börek"
+    ],
+    "reject": [
+      "Sirnica"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+    "checked": true
+  },
+  {
+    "id": "ba-019",
+    "text": "Which cheese-filled version of the filo pie exists?",
+    "answer": "Sirnica",
+    "accept": [],
+    "reject": [
+      "Burek"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+    "checked": true
+  },
+  {
+    "id": "ba-020",
+    "text": "Which coffee is served in a džezva with sugar cubes?",
+    "answer": "Bosnian",
+    "accept": [
+      "Bosnian coffee",
+      "Bosanska kafa",
+      "Kafa"
+    ],
+    "reject": [
+      "Espresso"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkish_coffee",
+    "checked": true
+  },
+  {
+    "id": "ba-021",
+    "text": "Which walnut-stuffed apple is poached in syrup?",
+    "answer": "Tufahija",
+    "accept": [
+      "Tufahije"
+    ],
+    "reject": [
+      "Hurmašica"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tufahije",
+    "checked": true
+  },
+  {
+    "id": "ba-022",
+    "text": "Which clear soup with okra and veal is from Sarajevo?",
+    "answer": "Begova čorba",
+    "accept": [
+      "Begova corba",
+      "Bey's soup",
+      "Begova"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bey's_soup",
+    "checked": true
+  },
+  {
+    "id": "ba-023",
+    "text": "Which slow stew is cooked in a tall clay pot?",
+    "answer": "Bosnian pot",
+    "accept": [
+      "Bosanski lonac",
+      "Lonac"
+    ],
+    "reject": [
+      "Goulash"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bosnian_pot",
+    "checked": true
+  },
+  {
+    "id": "ba-024",
+    "text": "Which stuffed onions are a Mostar speciality?",
+    "answer": "Sogan-dolma",
+    "accept": [
+      "Sogan dolma",
+      "Dolma"
+    ],
+    "reject": [
+      "Sarma"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dolma",
+    "checked": true
+  },
+  {
+    "id": "ba-025",
+    "text": "Which love songs are the soul of the country?",
+    "answer": "Sevdah",
+    "accept": [
+      "Sevdalinka",
+      "Sevdalinke"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sevdalinka",
+    "checked": true
+  },
+  {
+    "id": "ba-026",
+    "text": "Which director made \"No Man's Land\", an Oscar winner?",
+    "answer": "Danis Tanović",
+    "accept": [
+      "Tanović",
+      "Tanovic",
+      "Danis Tanovic"
+    ],
+    "reject": [
+      "Kusturica"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Danis_Tanovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "ba-027",
+    "text": "Which director made \"Grbavica\"?",
+    "answer": "Jasmila Žbanić",
+    "accept": [
+      "Žbanić",
+      "Zbanic",
+      "Jasmila Zbanic"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jasmila_%C5%BDbani%C4%87",
+    "checked": true
+  },
+  {
+    "id": "ba-028",
+    "text": "Which novelist wrote \"Death and the Dervish\"?",
+    "answer": "Meša Selimović",
+    "accept": [
+      "Selimović",
+      "Selimovic",
+      "Mesa Selimovic"
+    ],
+    "reject": [
+      "Ivo Andrić"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Me%C5%A1a_Selimovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "ba-029",
+    "text": "Which band sang \"Đurđevdan\"?",
+    "answer": "Bijelo Dugme",
+    "accept": [
+      "White Button"
+    ],
+    "reject": [
+      "Zabranjeno Pušenje"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bijelo_Dugme",
+    "checked": true
+  },
+  {
+    "id": "ba-030",
+    "text": "Which striker is called the Bosnian Diamond?",
+    "answer": "Džeko",
+    "accept": [
+      "Dzeko",
+      "Edin Džeko",
+      "Edin Dzeko"
+    ],
+    "reject": [
+      "Pjanić"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edin_D%C5%BEeko",
+    "checked": true
+  },
+  {
+    "id": "ba-031",
+    "text": "Which midfielder was a free-kick king at Roma and Juventus?",
+    "answer": "Pjanić",
+    "accept": [
+      "Pjanic",
+      "Miralem Pjanić",
+      "Miralem Pjanic"
+    ],
+    "reject": [
+      "Džeko"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miralem_Pjani%C4%87",
+    "checked": true
+  },
+  {
+    "id": "ba-032",
+    "text": "Which currency is used, called \"convertible\"?",
+    "answer": "Mark",
+    "accept": [
+      "Convertible mark",
+      "Marka",
+      "KM",
+      "Bosnian mark",
+      "BAM"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_convertible_mark",
+    "checked": true
+  },
+  {
+    "id": "ba-033",
+    "text": "Which wolf cub was the 1984 mascot?",
+    "answer": "Vučko",
+    "accept": [
+      "Vucko"
+    ],
+    "reject": [
+      "Misha"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vu%C4%8Dko",
+    "checked": true
+  },
+  {
+    "id": "ba-034",
+    "text": "What shape on the flag is yellow?",
+    "answer": "Triangle",
+    "accept": [
+      "A triangle"
+    ],
+    "reject": [
+      "Circle",
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bosnia_and_Herzegovina",
+    "checked": true
+  }
+]

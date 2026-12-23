@@ -1,0 +1,480 @@
+[
+  {
+    "id": "me-001",
+    "text": "What does the country's name mean: \"Black ...?\"",
+    "answer": "Mountain",
+    "accept": [
+      "Mountains",
+      "Mount"
+    ],
+    "reject": [
+      "Sea",
+      "Forest"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montenegro",
+    "checked": true
+  },
+  {
+    "id": "me-002",
+    "text": "In which year did Montenegro vote to be independent?",
+    "answer": "2006",
+    "accept": [],
+    "reject": [
+      "1991",
+      "1999"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2006_Montenegrin_independence_referendum",
+    "checked": true
+  },
+  {
+    "id": "me-003",
+    "text": "Which prince-bishop wrote \"The Mountain Wreath\"?",
+    "answer": "Njegoš",
+    "accept": [
+      "Njegos",
+      "Petar II Petrović-Njegoš",
+      "Petar Njegoš"
+    ],
+    "reject": [
+      "Nikola"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Petar_II_Petrovi%C4%87-Njego%C5%A1",
+    "checked": true
+  },
+  {
+    "id": "me-004",
+    "text": "Which only king ruled until 1918?",
+    "answer": "Nikola",
+    "accept": [
+      "Nicholas",
+      "Nikola I",
+      "King Nikola",
+      "Nicholas I"
+    ],
+    "reject": [
+      "Petar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nicholas_I_of_Montenegro",
+    "checked": true
+  },
+  {
+    "id": "me-005",
+    "text": "What was the capital called when named after Yugoslavia's leader?",
+    "answer": "Titograd",
+    "accept": [],
+    "reject": [
+      "Leningrad"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Podgorica",
+    "checked": true
+  },
+  {
+    "id": "me-006",
+    "text": "What is the capital of Montenegro?",
+    "answer": "Podgorica",
+    "accept": [],
+    "reject": [
+      "Cetinje",
+      "Budva"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Podgorica",
+    "checked": true
+  },
+  {
+    "id": "me-007",
+    "text": "Which old royal capital is below Lovćen?",
+    "answer": "Cetinje",
+    "accept": [],
+    "reject": [
+      "Nikšić"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cetinje",
+    "checked": true
+  },
+  {
+    "id": "me-008",
+    "text": "Which walled town lies at the end of a dramatic bay?",
+    "answer": "Kotor",
+    "accept": [
+      "Cattaro"
+    ],
+    "reject": [
+      "Budva"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kotor",
+    "checked": true
+  },
+  {
+    "id": "me-009",
+    "text": "Which party beach town has an old walled centre?",
+    "answer": "Budva",
+    "accept": [],
+    "reject": [
+      "Bar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Budva",
+    "checked": true
+  },
+  {
+    "id": "me-010",
+    "text": "Which hotel islet is linked by a narrow strip?",
+    "answer": "Sveti Stefan",
+    "accept": [
+      "Saint Stephen"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sveti_Stefan",
+    "checked": true
+  },
+  {
+    "id": "me-011",
+    "text": "Which river canyon in Durmitor is 1,300 metres deep?",
+    "answer": "Tara",
+    "accept": [
+      "Tara River Canyon",
+      "Tara Canyon"
+    ],
+    "reject": [
+      "Morača"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tara_River_Canyon",
+    "checked": true
+  },
+  {
+    "id": "me-012",
+    "text": "Which national park has Black Lake and ski slopes?",
+    "answer": "Durmitor",
+    "accept": [],
+    "reject": [
+      "Biogradska Gora"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Durmitor",
+    "checked": true
+  },
+  {
+    "id": "me-013",
+    "text": "Which white monastery is built into a cliff?",
+    "answer": "Ostrog",
+    "accept": [
+      "Ostrog Monastery"
+    ],
+    "reject": [
+      "Morača"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ostrog_Monastery",
+    "checked": true
+  },
+  {
+    "id": "me-014",
+    "text": "Which small church island did sailors build from rocks?",
+    "answer": "Our Lady",
+    "accept": [
+      "Our Lady of the Rocks",
+      "Lady of the Rocks",
+      "Gospa od Škrpjela",
+      "Gospa od Skrpjela"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rocks",
+    "checked": true
+  },
+  {
+    "id": "me-015",
+    "text": "Which lake shared with Albania has pelicans?",
+    "answer": "Skadar",
+    "accept": [
+      "Lake Skadar",
+      "Shkodra",
+      "Skadarsko"
+    ],
+    "reject": [
+      "Ohrid"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Skadar",
+    "checked": true
+  },
+  {
+    "id": "me-016",
+    "text": "Which port has an olive tree over 2,000 years old?",
+    "answer": "Bar",
+    "accept": [
+      "Stari Bar"
+    ],
+    "reject": [
+      "Ulcinj"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bar%2C_Montenegro",
+    "checked": true
+  },
+  {
+    "id": "me-017",
+    "text": "Which long sandy beach is near Ulcinj?",
+    "answer": "Velika Plaža",
+    "accept": [
+      "Velika Plaza",
+      "Long Beach",
+      "Great Beach",
+      "Big Beach"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Velika_Pla%C5%BEa",
+    "checked": true
+  },
+  {
+    "id": "me-018",
+    "text": "Which smoked ham comes from a mountain village?",
+    "answer": "Njeguši",
+    "accept": [
+      "Njeguški pršut",
+      "Njeguska",
+      "Njegusi",
+      "Pršut",
+      "Prsut"
+    ],
+    "reject": [
+      "Kulen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Njegu%C5%A1i",
+    "checked": true
+  },
+  {
+    "id": "me-019",
+    "text": "Which cornmeal and cheese dish keeps shepherds full?",
+    "answer": "Kačamak",
+    "accept": [
+      "Kacamak"
+    ],
+    "reject": [
+      "Popara"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ka%C4%8Damak",
+    "checked": true
+  },
+  {
+    "id": "me-020",
+    "text": "Which red wine grape is the national star?",
+    "answer": "Vranac",
+    "accept": [
+      "Vranec"
+    ],
+    "reject": [
+      "Merlot"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vranac",
+    "checked": true
+  },
+  {
+    "id": "me-021",
+    "text": "Which beer is brewed in its namesake town?",
+    "answer": "Nikšićko",
+    "accept": [
+      "Niksicko",
+      "Nikšić"
+    ],
+    "reject": [
+      "Jelen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trebjesa_brewery",
+    "checked": true
+  },
+  {
+    "id": "me-022",
+    "text": "Which lamb is slow-cooked in milk?",
+    "answer": "Lamb in milk",
+    "accept": [
+      "Jagnjetina u mlijeku",
+      "Brav u mlijeku",
+      "Lamb"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Montenegrin_cuisine",
+    "checked": true
+  },
+  {
+    "id": "me-023",
+    "text": "Which grape or plum spirit is offered to guests?",
+    "answer": "Rakija",
+    "accept": [
+      "Loza",
+      "Lozovača",
+      "Rakia"
+    ],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rakia",
+    "checked": true
+  },
+  {
+    "id": "me-024",
+    "text": "What currency is used, though not in the EU?",
+    "answer": "Euro",
+    "accept": [
+      "Euros"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montenegro_and_the_euro",
+    "checked": true
+  },
+  {
+    "id": "me-025",
+    "text": "What creature is on the red flag?",
+    "answer": "Eagle",
+    "accept": [
+      "Double-headed eagle",
+      "Two-headed eagle"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Montenegro",
+    "checked": true
+  },
+  {
+    "id": "me-026",
+    "text": "Which James Bond film was set at a casino there?",
+    "answer": "Casino Royale",
+    "accept": [],
+    "reject": [
+      "Skyfall"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)",
+    "checked": true
+  },
+  {
+    "id": "me-027",
+    "text": "Which Real Madrid striker scored the 1998 final winner?",
+    "answer": "Mijatović",
+    "accept": [
+      "Mijatovic",
+      "Predrag Mijatović",
+      "Predrag Mijatovic"
+    ],
+    "reject": [
+      "Savićević"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Predrag_Mijatovi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "me-028",
+    "text": "Which \"Genius\" lit up AC Milan in 1994?",
+    "answer": "Savićević",
+    "accept": [
+      "Savicevic",
+      "Dejan Savićević",
+      "Dejan Savicevic"
+    ],
+    "reject": [
+      "Mijatović"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dejan_Savi%C4%87evi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "me-029",
+    "text": "Which women's team won Olympic silver in 2012?",
+    "answer": "Handball",
+    "accept": [
+      "Rukomet"
+    ],
+    "reject": [
+      "Basketball"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Montenegro_women's_national_handball_team",
+    "checked": true
+  },
+  {
+    "id": "me-030",
+    "text": "Which centre won NBA games for Orlando and Chicago?",
+    "answer": "Vučević",
+    "accept": [
+      "Vucevic",
+      "Nikola Vučević",
+      "Nikola Vucevic"
+    ],
+    "reject": [
+      "Peković"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nikola_Vu%C4%8Devi%C4%87",
+    "checked": true
+  },
+  {
+    "id": "me-031",
+    "text": "Which pool sport is the men's great pride?",
+    "answer": "Water polo",
+    "accept": [
+      "Vaterpolo",
+      "Waterpolo"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Montenegro_men's_national_water_polo_team",
+    "checked": true
+  }
+]

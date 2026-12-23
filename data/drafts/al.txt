@@ -1,0 +1,34 @@
+Which hero fought the Ottomans in the 1400s?|Skanderbeg|Skenderbeu;Skënderbeu;Gjergj Kastrioti;Kastrioti;Scanderbeg|Enver Hoxha|hi e|Skanderbeg|Ottoman
+Which year did Albania declare independence?|1912||1920;1945|hi e|Albanian Declaration of Independence|1912
+Which king with one of the shortest names ruled from 1928?|Zog|King Zog;Zog I;Ahmet Zogu||hi m|Zog I|1928
+Which communist leader ruled for forty years?|Hoxha|Enver Hoxha|Berisha|hi m|Enver Hoxha|1985
+Which small concrete domes are left all over the country?|Bunkers|Bunker||hi e|Bunkers in Albania|bunker
+Which ancient people were said to be ancestors?|Illyrians|Illyrian;The Illyrians|Romans|hi h|Illyrians|Albania
+What is the capital of Albania?|Tirana|Tiranë;Tirane|Pristina;Durrës|pl e|Tirana|capital
+Which main port has a Roman amphitheatre?|Durrës|Durres|Vlorë|pl m|Durrës|(port|amphitheatre)
+Which "city of a thousand windows" is Ottoman?|Berat||Gjirokastër|pl m|Berat|[Tt]housand
+Which stone city was Enver Hoxha's birthplace?|Gjirokastër|Gjirokaster;Gjirokastra|Berat|pl h|Gjirokastër|Hoxha
+Which beach town faces Corfu?|Sarandë|Sarande;Saranda|Vlorë|pl m|Sarandë|Corfu
+Which UNESCO ruins lie near Sarandë?|Butrint|Buthrotum|Apollonia|pl h|Butrint|(UNESCO|World Heritage)
+Which deep blue spring looks like an eye?|Blue Eye|The Blue Eye;Syri i Kaltër||pl m|Blue Eye, Albania|(spring|eye)
+Which northern city lies on the Balkans' largest lake?|Shkodër|Shkoder;Shkodra|Kukës|pl h|Shkodër|[Ll]ake
+Which square is the heart of Tirana?|Skanderbeg|Skanderbeg Square||pl m|Skanderbeg Square|Tirana
+Which pie is filled with spinach, cheese or meat?|Byrek|Burek;Börek|Baklava|fo e|Börek|byrek
+Which baked lamb with yogurt dish is named after Elbasan?|Tavë kosi|Tave kosi;Tavë Elbasani|Byrek|fo m|Tavë kosi|yogh?urt
+Which layered pancake dish is baked under a lid?|Fli|Flia;Flija|Byrek|fo m|Flia|(layer|crêpe)
+Which grape or plum spirit starts every visit?|Raki|Rakia;Rakija|Ouzo|fo e|Rakia|Albania
+Which pepper and cottage cheese dish is from Tirana?|Fërgesë|Fergese;Fergesë|Tavë kosi|fo h|Fërgesë|(pepper|cheese)
+Which small hot coffee do people drink all day?|Espresso|Turkish coffee;Coffee;Macchiato|Tea|fo m|Albanian cuisine|coffee
+What creature is on the flag, with two heads?|Eagle|Double-headed eagle;Double eagle;Two-headed eagle|Lion|ev e|Flag of Albania|eagle
+Which code of customs guided the northern highlands?|Kanun|The Kanun||ev h|Kanun (Albania)|(custom|law)
+What word means "word of honour" or promise?|Besa||Kanun|ev m|Besa (Albanian culture)|(promise|honou?r)
+Which movement traditionally means "yes"?|Shaking|Shaking the head;Head shake;Shake;Side to side;Shake your head|Nodding|ev m|Head shake|Albania
+What currency is used?|Lek|Albanian lek;Lekë|Euro;Dinar|ev e|Albanian lek|currency
+What do Albanians call their own country?|Shqipëri|Shqiperi;Shqipëria;Shqiperia||ev h|Albania|Shqip
+Which singer of "New Rules" has Albanian parents from Kosovo?|Dua Lipa||Rita Ora|cu e|Dua Lipa|(Alban|Kosov)
+Which writer wrote "The General of the Dead Army"?|Kadare|Ismail Kadare||cu m|Ismail Kadare|Dead Army
+Which singing in many voices is on UNESCO's list?|Iso-polyphony|Isopolyphony;Polyphony;Polyphonic||cu h|Albanian iso-polyphony|UNESCO
+Which nun who won a Nobel had Albanian parents?|Mother Teresa|Teresa;Nënë Tereza||pe e|Mother Teresa|Alban
+Which Blues Brothers star's family came from Albania?|John Belushi|Belushi;Jim Belushi|Dan Aykroyd|pe h|John Belushi|Alban
+Which first major tournament did the football team reach in 2016?|Euro|Euro 2016;European Championship;The Euros|World Cup|sp m|Albania national football team|2016
+Which defender captained Albania at Euro 2024?|Djimsiti|Berat Djimsiti;Berat Gjimshiti;Gjimshiti|Xhaka|sp h|Berat Djimsiti|(captain|2024)

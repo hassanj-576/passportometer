@@ -1,0 +1,602 @@
+[
+  {
+    "id": "am-001",
+    "text": "Which snowy mountain is the national symbol?",
+    "answer": "Ararat",
+    "accept": [
+      "Mount Ararat",
+      "Masis"
+    ],
+    "reject": [
+      "Aragats"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+    "checked": true
+  },
+  {
+    "id": "am-002",
+    "text": "Which religion did Armenia adopt as a state first, in 301?",
+    "answer": "Christianity",
+    "accept": [
+      "Christian"
+    ],
+    "reject": [
+      "Islam"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Religion_in_Armenia",
+    "checked": true
+  },
+  {
+    "id": "am-003",
+    "text": "Who created the Armenian alphabet in 405?",
+    "answer": "Mashtots",
+    "accept": [
+      "Mesrop Mashtots",
+      "Mesrop"
+    ],
+    "reject": [
+      "Gregory"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mesrop_Mashtots",
+    "checked": true
+  },
+  {
+    "id": "am-004",
+    "text": "Which saint called the Illuminator converted the king?",
+    "answer": "Gregory",
+    "accept": [
+      "Saint Gregory",
+      "Grigor",
+      "Gregory the Illuminator"
+    ],
+    "reject": [
+      "Mesrop"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gregory_the_Illuminator",
+    "checked": true
+  },
+  {
+    "id": "am-005",
+    "text": "Which king called the Great built an empire in the 1st century BC?",
+    "answer": "Tigranes",
+    "accept": [
+      "Tigran",
+      "Tigranes the Great",
+      "Tigran the Great"
+    ],
+    "reject": [
+      "Trdat"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tigranes_the_Great",
+    "checked": true
+  },
+  {
+    "id": "am-006",
+    "text": "Which city was hit hard by the 1988 earthquake?",
+    "answer": "Gyumri",
+    "accept": [
+      "Leninakan",
+      "Spitak"
+    ],
+    "reject": [
+      "Yerevan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/1988_Armenian_earthquake",
+    "checked": true
+  },
+  {
+    "id": "am-007",
+    "text": "What is the capital of Armenia?",
+    "answer": "Yerevan",
+    "accept": [
+      "Erevan"
+    ],
+    "reject": [
+      "Gyumri",
+      "Tbilisi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yerevan",
+    "checked": true
+  },
+  {
+    "id": "am-008",
+    "text": "Which huge high lake is called the \"Armenian sea\"?",
+    "answer": "Sevan",
+    "accept": [
+      "Lake Sevan"
+    ],
+    "reject": [
+      "Van"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lake_Sevan",
+    "checked": true
+  },
+  {
+    "id": "am-009",
+    "text": "Which pagan temple looks Greek?",
+    "answer": "Garni",
+    "accept": [
+      "Temple of Garni"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Garni_Temple",
+    "checked": true
+  },
+  {
+    "id": "am-010",
+    "text": "Which monastery is partly carved from rock?",
+    "answer": "Geghard",
+    "accept": [
+      "Geghard Monastery"
+    ],
+    "reject": [
+      "Tatev"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geghard",
+    "checked": true
+  },
+  {
+    "id": "am-011",
+    "text": "Which monastery is reached by a record-long cable car?",
+    "answer": "Tatev",
+    "accept": [
+      "Tatev Monastery"
+    ],
+    "reject": [
+      "Geghard"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wings_of_Tatev",
+    "checked": true
+  },
+  {
+    "id": "am-012",
+    "text": "Which monastery has the best view of the holy mountain?",
+    "answer": "Khor Virap",
+    "accept": [],
+    "reject": [
+      "Noravank"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khor_Virap",
+    "checked": true
+  },
+  {
+    "id": "am-013",
+    "text": "Which is the highest peak inside the country?",
+    "answer": "Aragats",
+    "accept": [
+      "Mount Aragats"
+    ],
+    "reject": [
+      "Ararat"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Aragats",
+    "checked": true
+  },
+  {
+    "id": "am-014",
+    "text": "Which giant stairway of fountains is in Yerevan?",
+    "answer": "Cascade",
+    "accept": [
+      "The Cascade",
+      "Yerevan Cascade"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yerevan_Cascade",
+    "checked": true
+  },
+  {
+    "id": "am-015",
+    "text": "Which holy city is the seat of the church?",
+    "answer": "Etchmiadzin",
+    "accept": [
+      "Vagharshapat",
+      "Ejmiatsin",
+      "Echmiadzin"
+    ],
+    "reject": [
+      "Gyumri"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral",
+    "checked": true
+  },
+  {
+    "id": "am-016",
+    "text": "Which green forest town is called little Switzerland?",
+    "answer": "Dilijan",
+    "accept": [],
+    "reject": [
+      "Ijevan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dilijan",
+    "checked": true
+  },
+  {
+    "id": "am-017",
+    "text": "Which soft thin bread is baked in a tonir?",
+    "answer": "Lavash",
+    "accept": [],
+    "reject": [
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lavash",
+    "checked": true
+  },
+  {
+    "id": "am-018",
+    "text": "Which orange fruit has the country in its Latin name?",
+    "answer": "Apricot",
+    "accept": [
+      "Apricots",
+      "Tsiran"
+    ],
+    "reject": [
+      "Peach",
+      "Orange"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Apricot",
+    "checked": true
+  },
+  {
+    "id": "am-019",
+    "text": "Which grilled meat is made at every gathering?",
+    "answer": "Khorovats",
+    "accept": [
+      "Barbecue",
+      "Khorovadz",
+      "BBQ",
+      "Shashlik"
+    ],
+    "reject": [
+      "Dolma"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khorovats",
+    "checked": true
+  },
+  {
+    "id": "am-020",
+    "text": "Which vine or cabbage leaves are stuffed with meat?",
+    "answer": "Dolma",
+    "accept": [
+      "Tolma"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dolma",
+    "checked": true
+  },
+  {
+    "id": "am-021",
+    "text": "Which cow's foot soup is eaten early in winter?",
+    "answer": "Khash",
+    "accept": [],
+    "reject": [
+      "Harissa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khash_(dish)",
+    "checked": true
+  },
+  {
+    "id": "am-022",
+    "text": "Which wheat and chicken porridge is stirred for hours?",
+    "answer": "Harissa",
+    "accept": [
+      "Keshkek",
+      "Harisa"
+    ],
+    "reject": [
+      "Khash"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ke%C5%9Fkek",
+    "checked": true
+  },
+  {
+    "id": "am-023",
+    "text": "Which drink from Ararat did Churchill like?",
+    "answer": "Brandy",
+    "accept": [
+      "Cognac",
+      "Armenian brandy",
+      "Ararat"
+    ],
+    "reject": [
+      "Whisky"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ararat_(brandy)",
+    "checked": true
+  },
+  {
+    "id": "am-024",
+    "text": "Which layered sweet pastry bread comes in rounds?",
+    "answer": "Gata",
+    "accept": [
+      "Nazook"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gata_(food)",
+    "checked": true
+  },
+  {
+    "id": "am-025",
+    "text": "Which flatbread is stuffed with a dozen or more herbs?",
+    "answer": "Zhingyalov hats",
+    "accept": [
+      "Jingalov hats",
+      "Zhengyalov hats",
+      "Jengyalov hats"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zhingyalov_hats",
+    "checked": true
+  },
+  {
+    "id": "am-026",
+    "text": "Which carved cross-stones stand at churches?",
+    "answer": "Khachkars",
+    "accept": [
+      "Khachkar"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khachkar",
+    "checked": true
+  },
+  {
+    "id": "am-027",
+    "text": "Which reed instrument is made from apricot wood?",
+    "answer": "Duduk",
+    "accept": [],
+    "reject": [
+      "Zurna"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Duduk",
+    "checked": true
+  },
+  {
+    "id": "am-028",
+    "text": "Which composer wrote the \"Sabre Dance\"?",
+    "answer": "Khachaturian",
+    "accept": [
+      "Aram Khachaturian"
+    ],
+    "reject": [
+      "Komitas"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aram_Khachaturian",
+    "checked": true
+  },
+  {
+    "id": "am-029",
+    "text": "Which band with Serj Tankian made \"Chop Suey!\"?",
+    "answer": "SOAD",
+    "accept": [
+      "System of a Down"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/System_of_a_Down",
+    "checked": true
+  },
+  {
+    "id": "am-030",
+    "text": "Which singer of \"She\" had Armenian parents?",
+    "answer": "Aznavour",
+    "accept": [
+      "Charles Aznavour"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charles_Aznavour",
+    "checked": true
+  },
+  {
+    "id": "am-031",
+    "text": "Which priest saved thousands of folk songs?",
+    "answer": "Komitas",
+    "accept": [
+      "Komitas Vardapet"
+    ],
+    "reject": [
+      "Khachaturian"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Komitas",
+    "checked": true
+  },
+  {
+    "id": "am-032",
+    "text": "Which filmmaker made \"The Color of Pomegranates\"?",
+    "answer": "Parajanov",
+    "accept": [
+      "Sergei Parajanov",
+      "Paradjanov"
+    ],
+    "reject": [
+      "Egoyan"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sergei_Parajanov",
+    "checked": true
+  },
+  {
+    "id": "am-033",
+    "text": "Which board game is taught in schools?",
+    "answer": "Chess",
+    "accept": [
+      "Shakhmat"
+    ],
+    "reject": [
+      "Backgammon"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chess_in_Armenia",
+    "checked": true
+  },
+  {
+    "id": "am-034",
+    "text": "Which midfielder starred for Dortmund, United and Arsenal?",
+    "answer": "Mkhitaryan",
+    "accept": [
+      "Henrikh Mkhitaryan",
+      "Micki"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Henrikh_Mkhitaryan",
+    "checked": true
+  },
+  {
+    "id": "am-035",
+    "text": "Which chess player long ranked in the world top three?",
+    "answer": "Aronian",
+    "accept": [
+      "Levon Aronian",
+      "Lev Aronian"
+    ],
+    "reject": [
+      "Petrosian"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Levon_Aronian",
+    "checked": true
+  },
+  {
+    "id": "am-036",
+    "text": "Which defensive chess champion was called Iron Tigran?",
+    "answer": "Petrosian",
+    "accept": [
+      "Tigran Petrosian"
+    ],
+    "reject": [
+      "Aronian"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tigran_Petrosian",
+    "checked": true
+  },
+  {
+    "id": "am-037",
+    "text": "Which water day has everyone soaking each other?",
+    "answer": "Vardavar",
+    "accept": [],
+    "reject": [
+      "Trndez"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vardavar",
+    "checked": true
+  },
+  {
+    "id": "am-038",
+    "text": "What currency is used?",
+    "answer": "Dram",
+    "accept": [
+      "Armenian dram"
+    ],
+    "reject": [
+      "Lari"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Armenian_dram",
+    "checked": true
+  },
+  {
+    "id": "am-039",
+    "text": "What fruit on wedding tables is a symbol of luck?",
+    "answer": "Pomegranate",
+    "accept": [
+      "Pomegranates",
+      "Nur"
+    ],
+    "reject": [
+      "Apple"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pomegranate",
+    "checked": true
+  },
+  {
+    "id": "am-040",
+    "text": "What do most Armenian surnames end in?",
+    "answer": "Ian",
+    "accept": [
+      "-ian",
+      "Yan",
+      "-yan",
+      "-ian or -yan"
+    ],
+    "reject": [
+      "Ov"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Armenian_name",
+    "checked": true
+  }
+]

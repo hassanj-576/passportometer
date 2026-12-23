@@ -1,0 +1,602 @@
+[
+  {
+    "id": "by-001",
+    "text": "In which year did Belarus leave the Soviet Union?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1989",
+      "1993"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belarus",
+    "checked": true
+  },
+  {
+    "id": "by-002",
+    "text": "Which brick fortress held out in June 1941?",
+    "answer": "Brest",
+    "accept": [
+      "Brest Fortress",
+      "Hero Fortress"
+    ],
+    "reject": [
+      "Minsk"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brest_Fortress",
+    "checked": true
+  },
+  {
+    "id": "by-003",
+    "text": "Which printer made the first Belarusian book in 1517?",
+    "answer": "Skaryna",
+    "accept": [
+      "Francysk Skaryna",
+      "Francisk Skorina",
+      "Skorina"
+    ],
+    "reject": [
+      "Fedorov"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Francysk_Skaryna",
+    "checked": true
+  },
+  {
+    "id": "by-004",
+    "text": "Which reclusive princely family owned Nesvizh?",
+    "answer": "Radziwiłł",
+    "accept": [
+      "Radziwill",
+      "Radzivil"
+    ],
+    "reject": [
+      "Sapieha"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nesvizh_Castle",
+    "checked": true
+  },
+  {
+    "id": "by-005",
+    "text": "Which forest treaty ended the Soviet Union in December 1991?",
+    "answer": "Belovezha",
+    "accept": [
+      "Belovezha Accords",
+      "Belavezha",
+      "Belavezha Accords"
+    ],
+    "reject": [
+      "Minsk"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Belovezha_Accords",
+    "checked": true
+  },
+  {
+    "id": "by-006",
+    "text": "Which saint from Polotsk had a famous jewelled cross?",
+    "answer": "Euphrosyne",
+    "accept": [
+      "Euphrosyne of Polotsk",
+      "Efrosinya"
+    ],
+    "reject": [
+      "Olga"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Euphrosyne_of_Polotsk",
+    "checked": true
+  },
+  {
+    "id": "by-007",
+    "text": "What is the capital of Belarus?",
+    "answer": "Minsk",
+    "accept": [],
+    "reject": [
+      "Brest",
+      "Gomel"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Minsk",
+    "checked": true
+  },
+  {
+    "id": "by-008",
+    "text": "Which western border city faces Poland?",
+    "answer": "Brest",
+    "accept": [],
+    "reject": [
+      "Grodno",
+      "Vitebsk"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Brest%2C_Belarus",
+    "checked": true
+  },
+  {
+    "id": "by-009",
+    "text": "Which ancient forest is shared with Poland?",
+    "answer": "Białowieża",
+    "accept": [
+      "Belovezhskaya Pushcha",
+      "Belovezha",
+      "Bialowieza",
+      "Białowieża Forest"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+    "checked": true
+  },
+  {
+    "id": "by-010",
+    "text": "Which castle of red brick and towers is on UNESCO's list?",
+    "answer": "Mir",
+    "accept": [
+      "Mir Castle"
+    ],
+    "reject": [
+      "Nesvizh"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mir_Castle_Complex",
+    "checked": true
+  },
+  {
+    "id": "by-011",
+    "text": "Which public building in Minsk is shaped like a diamond?",
+    "answer": "Library",
+    "accept": [
+      "National Library",
+      "The library",
+      "The National Library",
+      "National library of Belarus"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Library_of_Belarus",
+    "checked": true
+  },
+  {
+    "id": "by-012",
+    "text": "Which northern city was Marc Chagall's home?",
+    "answer": "Vitebsk",
+    "accept": [
+      "Vitsyebsk",
+      "Viciebsk"
+    ],
+    "reject": [
+      "Grodno"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marc_Chagall",
+    "checked": true
+  },
+  {
+    "id": "by-013",
+    "text": "Which vast wetlands lie in the south?",
+    "answer": "Pripet",
+    "accept": [
+      "Pinsk",
+      "Pripyat",
+      "Pinsk Marshes",
+      "Polesia",
+      "Pripet Marshes"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pripet_Marshes",
+    "checked": true
+  },
+  {
+    "id": "by-014",
+    "text": "Which lake is the largest?",
+    "answer": "Narach",
+    "accept": [
+      "Naroch",
+      "Narač",
+      "Lake Narach"
+    ],
+    "reject": [
+      "Braslav"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Narach_(lake)",
+    "checked": true
+  },
+  {
+    "id": "by-015",
+    "text": "Which second-largest city is in the southeast?",
+    "answer": "Gomel",
+    "accept": [
+      "Homyel",
+      "Homel",
+      "Homiel"
+    ],
+    "reject": [
+      "Mogilev"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gomel",
+    "checked": true
+  },
+  {
+    "id": "by-016",
+    "text": "Which hard-to-spot animal of the forest is a national symbol?",
+    "answer": "Bison",
+    "accept": [
+      "European bison",
+      "Zubr",
+      "Wisent"
+    ],
+    "reject": [
+      "Bear",
+      "Wolf"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/European_bison",
+    "checked": true
+  },
+  {
+    "id": "by-017",
+    "text": "Which root vegetable are Belarusians famous for eating?",
+    "answer": "Potato",
+    "accept": [
+      "Potatoes",
+      "Bulba"
+    ],
+    "reject": [
+      "Carrot",
+      "Beetroot"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "by-018",
+    "text": "Which potato pancakes come with sour cream?",
+    "answer": "Draniki",
+    "accept": [
+      "Dranik",
+      "Dranniki",
+      "Deruny"
+    ],
+    "reject": [
+      "Blini"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Potato_pancake",
+    "checked": true
+  },
+  {
+    "id": "by-019",
+    "text": "Which thick pork gravy is for dipping pancakes?",
+    "answer": "Machanka",
+    "accept": [
+      "Mačanka",
+      "Machanka with blini"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "by-020",
+    "text": "Which potato dumplings are stuffed with meat?",
+    "answer": "Kolduny",
+    "accept": [
+      "Kalduny",
+      "Koldūnai"
+    ],
+    "reject": [
+      "Draniki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kalduny",
+    "checked": true
+  },
+  {
+    "id": "by-021",
+    "text": "Which bread drink is sold from barrels in summer?",
+    "answer": "Kvass",
+    "accept": [
+      "Kvas"
+    ],
+    "reject": [
+      "Beer"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kvass",
+    "checked": true
+  },
+  {
+    "id": "by-022",
+    "text": "Which tree's sap is sold in jars?",
+    "answer": "Birch",
+    "accept": [
+      "Biaroza",
+      "Birch sap"
+    ],
+    "reject": [
+      "Maple"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Birch_sap",
+    "checked": true
+  },
+  {
+    "id": "by-023",
+    "text": "What currency is used?",
+    "answer": "Ruble",
+    "accept": [
+      "Rouble",
+      "Belarusian ruble",
+      "Belarusian rouble"
+    ],
+    "reject": [
+      "Hryvnia",
+      "Zloty"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Belarusian_ruble",
+    "checked": true
+  },
+  {
+    "id": "by-024",
+    "text": "Which animal's name was given to the old banknotes?",
+    "answer": "Hare",
+    "accept": [
+      "Rabbit",
+      "Bunny",
+      "Zaichik",
+      "Zaychik"
+    ],
+    "reject": [
+      "Bear"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Belarusian_ruble",
+    "checked": true
+  },
+  {
+    "id": "by-025",
+    "text": "Which linen plant with a blue flower is a symbol?",
+    "answer": "Flax",
+    "accept": [
+      "Linseed"
+    ],
+    "reject": [
+      "Cotton"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flax",
+    "checked": true
+  },
+  {
+    "id": "by-026",
+    "text": "Which giant tractors are made in the capital?",
+    "answer": "Belarus",
+    "accept": [
+      "MTZ",
+      "Minsk",
+      "Belarus tractors"
+    ],
+    "reject": [
+      "John Deere"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Minsk_Tractor_Works",
+    "checked": true
+  },
+  {
+    "id": "by-027",
+    "text": "Which monster mining trucks come from Zhodino?",
+    "answer": "BelAZ",
+    "accept": [],
+    "reject": [
+      "KamAZ",
+      "MAZ"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/BelAZ",
+    "checked": true
+  },
+  {
+    "id": "by-028",
+    "text": "Which tank game was made by Wargaming in Minsk?",
+    "answer": "World of Tanks",
+    "accept": [
+      "WoT"
+    ],
+    "reject": [
+      "War Thunder"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/World_of_Tanks",
+    "checked": true
+  },
+  {
+    "id": "by-029",
+    "text": "Which writer won the 2015 Nobel Prize?",
+    "answer": "Alexievich",
+    "accept": [
+      "Svetlana Alexievich",
+      "Aleksievich"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Svetlana_Alexievich",
+    "checked": true
+  },
+  {
+    "id": "by-030",
+    "text": "Which painter put floating lovers over his home town?",
+    "answer": "Chagall",
+    "accept": [
+      "Marc Chagall"
+    ],
+    "reject": [
+      "Malevich"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Marc_Chagall",
+    "checked": true
+  },
+  {
+    "id": "by-031",
+    "text": "Which midsummer night has bonfires and flower wreaths?",
+    "answer": "Kupala",
+    "accept": [
+      "Kupala Night",
+      "Kupalle",
+      "Ivan Kupala"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kupala_Night",
+    "checked": true
+  },
+  {
+    "id": "by-032",
+    "text": "Which craft turns dried rye stalks into dolls and decorations?",
+    "answer": "Straw weaving",
+    "accept": [
+      "Straw",
+      "Straw plaiting"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Straw_plaiting",
+    "checked": true
+  },
+  {
+    "id": "by-033",
+    "text": "Which tennis player won the 2023 Australian Open?",
+    "answer": "Sabalenka",
+    "accept": [
+      "Aryna Sabalenka"
+    ],
+    "reject": [
+      "Azarenka"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aryna_Sabalenka",
+    "checked": true
+  },
+  {
+    "id": "by-034",
+    "text": "Which tennis player won in Melbourne in 2012 and 2013?",
+    "answer": "Azarenka",
+    "accept": [
+      "Victoria Azarenka",
+      "Vika"
+    ],
+    "reject": [
+      "Sabalenka"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Azarenka",
+    "checked": true
+  },
+  {
+    "id": "by-035",
+    "text": "Which gymnast won six golds in 1992?",
+    "answer": "Scherbo",
+    "accept": [
+      "Vitaly Scherbo",
+      "Vitali Scherbo"
+    ],
+    "reject": [
+      "Nemov"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo",
+    "checked": true
+  },
+  {
+    "id": "by-036",
+    "text": "Which biathlete won three golds in Sochi?",
+    "answer": "Domracheva",
+    "accept": [
+      "Darya Domracheva"
+    ],
+    "reject": [
+      "Kuzmina"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Darya_Domracheva",
+    "checked": true
+  },
+  {
+    "id": "by-037",
+    "text": "Which midfielder played for Arsenal and Barcelona?",
+    "answer": "Hleb",
+    "accept": [
+      "Alexander Hleb",
+      "Aliaksandr Hleb"
+    ],
+    "reject": [
+      "Kutuzov"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Hleb",
+    "checked": true
+  },
+  {
+    "id": "by-038",
+    "text": "Which club from Barysaw beat Bayern Munich in 2012?",
+    "answer": "BATE",
+    "accept": [
+      "BATE Borisov",
+      "Bate Borisov"
+    ],
+    "reject": [
+      "Dinamo Minsk"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/FC_BATE_Borisov",
+    "checked": true
+  }
+]

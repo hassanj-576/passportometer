@@ -1,0 +1,36 @@
+Which queen called "King" ruled a golden age?|Tamar|Queen Tamar;Thamar;Tamara|Nino|hi e|Tamar of Georgia|(golden age|king|zenith)
+Which Soviet dictator was born in Gori?|Stalin|Joseph Stalin;Josef Stalin|Lenin;Beria|hi e|Joseph Stalin|Gori
+Which 2003 revolution was named after a flower?|Rose|Rose Revolution;Roses|Orange;Tulip|hi m|Rose Revolution|2003
+Which saint brought Christianity with a grapevine cross?|Nino|Saint Nino;St Nino|George|hi m|Saint Nino|(grapevine|Christian)
+Which king was called the Builder?|David|David IV;David the Builder|Vakhtang|hi m|David IV of Georgia|Builder
+Which golden sheepskin did Jason seek in Colchis?|Golden Fleece|The Golden Fleece;Fleece||hi e|Golden Fleece|Colchis
+What is the capital of Georgia?|Tbilisi|Tiflis|Batumi;Yerevan|pl e|Tbilisi|capital
+Which Black Sea resort has odd modern towers?|Batumi||Sukhumi|pl e|Batumi|Black Sea
+Which mountains form the northern border?|Caucasus|Greater Caucasus;The Caucasus;Caucasus Mountains|Urals|pl e|Greater Caucasus|Georgia
+Which ancient capital is near Tbilisi?|Mtskheta||Kutaisi|pl m|Mtskheta|(capital|ancient)
+Which region of stone towers has Ushguli?|Svaneti||Kakheti|pl m|Svaneti|(tower|Ushguli)
+Which eastern region makes most of the wine?|Kakheti||Imereti|pl m|Kakheti|wine
+Which cave city was cut into a mountain by royals?|Vardzia||Uplistsikhe|pl h|Vardzia|cave
+Which hilltop church stands below Mount Kazbek?|Gergeti|Gergeti Trinity Church;Gergeti Trinity||pl h|Gergeti Trinity Church|Kazbe
+Which bottled salty water comes from a spa town?|Borjomi||Nabeghlavi|fo e|Borjomi (water)|(spring|mineral)
+Which is the highest mountain?|Shkhara||Kazbek|pl h|Shkhara|highest
+Which soup dumplings are held by a twisted knob?|Khinkali||Khachapuri|fo e|Khinkali|dumpling
+Which cheese bread may come with an egg?|Khachapuri|Hachapuri;Adjarian khachapuri|Khinkali|fo e|Khachapuri|egg
+Which walnut candle-shaped sweet is dipped in grape juice?|Churchkhela||Baklava|fo m|Churchkhela|(walnut|grape)
+Which buried clay jars are used to make wine?|Qvevri|Kvevri|Amphora|fo m|Kvevri|(clay|wine)
+Which grape spirit is Georgia's fire water?|Chacha||Ouzo|fo m|Chacha (brandy)|grape
+Which spicy red paste is on every table?|Adjika|Ajika|Tkemali|fo h|Adjika|(pepper|spic)
+Which sour plum sauce is eaten with meat?|Tkemali||Adjika|fo h|Tkemali|plum
+Who leads the toasts at a feast?|Tamada|The tamada||cu m|Tamada|toast
+What is a big Georgian feast called?|Supra||Tamada|cu h|Supra (feast)|feast
+Which epic did Shota Rustaveli write about a panther's skin?|Knight|The Knight in the Panther's Skin;Knight in the Panther's Skin||cu h|The Knight in the Panther's Skin|Rustaveli
+Which singer of "Nine Million Bicycles" was born in Kutaisi?|Katie Melua|Melua||cu m|Katie Melua|Kutaisi
+Which choreographer founded New York City Ballet?|Balanchine|George Balanchine||cu h|George Balanchine|New York City Ballet
+Which painter was poor and used black oilcloth?|Pirosmani|Niko Pirosmani|Gudiashvili|cu h|Niko Pirosmani|(oilcloth|poor|poverty)
+Which winger is nicknamed Kvaradona?|Kvaratskhelia|Khvicha Kvaratskhelia;Kvara;Khvicha|Mamardashvili|sp e|Khvicha Kvaratskhelia|Kvaradona
+Which Georgian defender won two Champions Leagues with AC Milan?|Kakha Kaladze|Kaladze|Kinkladze|sp m|Kakha Kaladze|Milan
+Which collision sport do the Lelos play?|Rugby|Rugby union|Football;Wrestling|sp m|Georgia national rugby union team|Lelos
+Which weightlifter lifts more than anyone in history?|Talakhadze|Lasha Talakhadze||sp m|Lasha Talakhadze|(record|all time)
+Which UFC featherweight champion knocked out Volkanovski?|Topuria|Ilia Topuria|Dvalishvili|sp m|Ilia Topuria|Volkanovski
+What currency is used?|Lari|Georgian lari;GEL|Ruble;Dram|ev e|Georgian lari|currency
+How many crosses are on the flag?|Five|5|Four;One|ev m|Flag of Georgia (country)|(five|four)

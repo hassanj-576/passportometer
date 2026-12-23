@@ -1,0 +1,31 @@
+What does the country's name mean: "Black ...?"|Mountain|Mountains;Mount|Sea;Forest|hi e|Montenegro|[Bb]lack [Mm]ountain
+In which year did Montenegro vote to be independent?|2006||1991;1999|hi e|2006 Montenegrin independence referendum|2006
+Which prince-bishop wrote "The Mountain Wreath"?|Njegoš|Njegos;Petar II Petrović-Njegoš;Petar Njegoš|Nikola|hi m|Petar II Petrović-Njegoš|Mountain Wreath
+Which only king ruled until 1918?|Nikola|Nicholas;Nikola I;King Nikola;Nicholas I|Petar|hi h|Nicholas I of Montenegro|1918
+What was the capital called when named after Yugoslavia's leader?|Titograd||Leningrad|hi m|Podgorica|Titograd
+What is the capital of Montenegro?|Podgorica||Cetinje;Budva|pl e|Podgorica|capital
+Which old royal capital is below Lovćen?|Cetinje||Nikšić|pl m|Cetinje|(royal|capital)
+Which walled town lies at the end of a dramatic bay?|Kotor|Cattaro|Budva|pl e|Kotor|(bay|Bay)
+Which party beach town has an old walled centre?|Budva||Bar|pl e|Budva|(beach|tourism)
+Which hotel islet is linked by a narrow strip?|Sveti Stefan|Saint Stephen||pl h|Sveti Stefan|(islet|hotel)
+Which river canyon in Durmitor is 1,300 metres deep?|Tara|Tara River Canyon;Tara Canyon|Morača|pl m|Tara River Canyon|1,?300
+Which national park has Black Lake and ski slopes?|Durmitor||Biogradska Gora|pl m|Durmitor|(ski|Black Lake)
+Which white monastery is built into a cliff?|Ostrog|Ostrog Monastery|Morača|pl m|Ostrog Monastery|(cliff|rock)
+Which small church island did sailors build from rocks?|Our Lady|Our Lady of the Rocks;Lady of the Rocks;Gospa od Škrpjela;Gospa od Skrpjela||pl h|Our Lady of the Rocks|(rocks|island)
+Which lake shared with Albania has pelicans?|Skadar|Lake Skadar;Shkodra;Skadarsko|Ohrid|pl m|Lake Skadar|pelican
+Which port has an olive tree over 2,000 years old?|Bar|Stari Bar|Ulcinj|pl h|Bar, Montenegro|olive
+Which long sandy beach is near Ulcinj?|Velika Plaža|Velika Plaza;Long Beach;Great Beach;Big Beach||pl h|Velika Plaža|(beach|Ulcinj)
+Which smoked ham comes from a mountain village?|Njeguši|Njeguški pršut;Njeguska;Njegusi;Pršut;Prsut|Kulen|fo m|Njeguši|(ham|pr[sš]ut)
+Which cornmeal and cheese dish keeps shepherds full?|Kačamak|Kacamak|Popara|fo m|Kačamak|(corn|maize)
+Which red wine grape is the national star?|Vranac|Vranec|Merlot|fo h|Vranac|Montenegr
+Which beer is brewed in its namesake town?|Nikšićko|Niksicko;Nikšić|Jelen|fo m|Trebjesa Brewery|Nik[sš]i[cć]ko
+Which lamb is slow-cooked in milk?|Lamb in milk|Jagnjetina u mlijeku;Brav u mlijeku;Lamb||fo h|Montenegrin cuisine|(lamb|milk)
+Which grape or plum spirit is offered to guests?|Rakija|Loza;Lozovača;Rakia|Ouzo|fo e|Rakia|Montenegro
+What currency is used, though not in the EU?|Euro|Euros|Dinar|ev e|Montenegro and the euro|euro
+What creature is on the red flag?|Eagle|Double-headed eagle;Two-headed eagle|Lion|ev e|Flag of Montenegro|eagle
+Which James Bond film was set at a casino there?|Casino Royale||Skyfall|cu e|Casino Royale (2006 film)|Montenegro
+Which Real Madrid striker scored the 1998 final winner?|Mijatović|Mijatovic;Predrag Mijatović;Predrag Mijatovic|Savićević|sp m|Predrag Mijatović|1998
+Which "Genius" lit up AC Milan in 1994?|Savićević|Savicevic;Dejan Savićević;Dejan Savicevic|Mijatović|sp h|Dejan Savićević|(Genio|Genius|1994)
+Which women's team won Olympic silver in 2012?|Handball|Rukomet|Basketball|sp h|Montenegro women's national handball team|2012
+Which centre won NBA games for Orlando and Chicago?|Vučević|Vucevic;Nikola Vučević;Nikola Vucevic|Peković|sp m|Nikola Vučević|Orlando
+Which pool sport is the men's great pride?|Water polo|Vaterpolo;Waterpolo|Swimming|sp e|Montenegro men's national water polo team|water polo

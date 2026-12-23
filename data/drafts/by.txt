@@ -1,0 +1,38 @@
+In which year did Belarus leave the Soviet Union?|1991||1989;1993|hi e|Belarus|1991
+Which brick fortress held out in June 1941?|Brest|Brest Fortress;Hero Fortress|Minsk|hi e|Brest Fortress|1941
+Which printer made the first Belarusian book in 1517?|Skaryna|Francysk Skaryna;Francisk Skorina;Skorina|Fedorov|hi m|Francysk Skaryna|1517
+Which reclusive princely family owned Nesvizh?|Radziwiłł|Radziwill;Radzivil|Sapieha|hi h|Nesvizh Castle|Radziwi
+Which forest treaty ended the Soviet Union in December 1991?|Belovezha|Belovezha Accords;Belavezha;Belavezha Accords|Minsk|hi h|Belovezha Accords|1991
+Which saint from Polotsk had a famous jewelled cross?|Euphrosyne|Euphrosyne of Polotsk;Efrosinya|Olga|hi h|Euphrosyne of Polotsk|cross
+What is the capital of Belarus?|Minsk||Brest;Gomel|pl e|Minsk|capital
+Which western border city faces Poland?|Brest||Grodno;Vitebsk|pl e|Brest, Belarus|Poland
+Which ancient forest is shared with Poland?|Białowieża|Belovezhskaya Pushcha;Belovezha;Bialowieza;Białowieża Forest||pl m|Białowieża Forest|Belarus
+Which castle of red brick and towers is on UNESCO's list?|Mir|Mir Castle|Nesvizh|pl m|Mir Castle Complex|(UNESCO|World Heritage)
+Which public building in Minsk is shaped like a diamond?|Library|National Library;The library;The National Library;National library of Belarus||pl m|National Library of Belarus|(Minsk|rhombicuboctahedron)
+Which northern city was Marc Chagall's home?|Vitebsk|Vitsyebsk;Viciebsk|Grodno|pl m|Marc Chagall|Vitebsk
+Which vast wetlands lie in the south?|Pripet|Pinsk;Pripyat;Pinsk Marshes;Polesia;Pripet Marshes||pl h|Pinsk Marshes|(Pripet|Belarus)
+Which lake is the largest?|Narach|Naroch;Narač;Lake Narach|Braslav|pl h|Lake Narach|largest
+Which second-largest city is in the southeast?|Gomel|Homyel;Homel;Homiel|Mogilev|pl m|Gomel|second
+Which hard-to-spot animal of the forest is a national symbol?|Bison|European bison;Zubr;Wisent|Bear;Wolf|ev e|European bison|Belarus
+Which root vegetable are Belarusians famous for eating?|Potato|Potatoes;Bulba|Carrot;Beetroot|fo e|Belarusian cuisine|potato
+Which potato pancakes come with sour cream?|Draniki|Dranik;Dranniki;Deruny|Blini|fo e|Potato pancake|(draniki|Belarus)
+Which thick pork gravy is for dipping pancakes?|Machanka|Mačanka;Machanka with blini||fo m|Belarusian cuisine|([Mm]a[cč]hanka|gravy)
+Which potato dumplings are stuffed with meat?|Kolduny|Kalduny;Koldūnai|Draniki|fo m|Kalduny|(potato|dumpling|stuffed)
+Which bread drink is sold from barrels in summer?|Kvass|Kvas|Beer|fo e|Kvass|Belarus
+Which tree's sap is sold in jars?|Birch|Biaroza;Birch sap|Maple|fo m|Birch sap|Belarus
+What currency is used?|Ruble|Rouble;Belarusian ruble;Belarusian rouble|Hryvnia;Zloty|ev e|Belarusian ruble|currency
+Which animal's name was given to the old banknotes?|Hare|Rabbit;Bunny;Zaichik;Zaychik|Bear|ev h|Belarusian ruble|(hare|zaichik|rabbit)
+Which linen plant with a blue flower is a symbol?|Flax|Linseed|Cotton|ev m|Flax|Belarus
+Which giant tractors are made in the capital?|Belarus|MTZ;Minsk;Belarus tractors|John Deere|ev m|Minsk Tractor Works|(tractor|Belarus)
+Which monster mining trucks come from Zhodino?|BelAZ||KamAZ;MAZ|ev h|BelAZ|(truck|Zhodzina|Zhodino)
+Which tank game was made by Wargaming in Minsk?|World of Tanks|WoT|War Thunder|cu e|World of Tanks|(tank|Wargaming)
+Which writer won the 2015 Nobel Prize?|Alexievich|Svetlana Alexievich;Aleksievich||cu m|Svetlana Alexievich|2015
+Which painter put floating lovers over his home town?|Chagall|Marc Chagall|Malevich|cu e|Marc Chagall|Vitebsk
+Which midsummer night has bonfires and flower wreaths?|Kupala|Kupala Night;Kupalle;Ivan Kupala||cu m|Kupala Night|(bonfire|wreath)
+Which craft turns dried rye stalks into dolls and decorations?|Straw weaving|Straw;Straw plaiting||cu h|Straw plaiting|(straw|UNESCO)
+Which tennis player won the 2023 Australian Open?|Sabalenka|Aryna Sabalenka|Azarenka|sp e|Aryna Sabalenka|2023
+Which tennis player won in Melbourne in 2012 and 2013?|Azarenka|Victoria Azarenka;Vika|Sabalenka|sp m|Victoria Azarenka|2013
+Which gymnast won six golds in 1992?|Scherbo|Vitaly Scherbo;Vitali Scherbo|Nemov|sp h|Vitaly Scherbo|six
+Which biathlete won three golds in Sochi?|Domracheva|Darya Domracheva|Kuzmina|sp m|Darya Domracheva|2014
+Which midfielder played for Arsenal and Barcelona?|Hleb|Alexander Hleb;Aliaksandr Hleb|Kutuzov|sp m|Alexander Hleb|Barcelona
+Which club from Barysaw beat Bayern Munich in 2012?|BATE|BATE Borisov;Bate Borisov|Dinamo Minsk|sp h|FC BATE Borisov|Bayern

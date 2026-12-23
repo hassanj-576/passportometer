@@ -1,0 +1,660 @@
+[
+  {
+    "id": "az-001",
+    "text": "What gives Azerbaijan the nickname \"Land of ...\"?",
+    "answer": "Fire",
+    "accept": [
+      "Flames",
+      "Eternal fire"
+    ],
+    "reject": [
+      "Ice",
+      "Oil"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijan",
+    "checked": true
+  },
+  {
+    "id": "az-002",
+    "text": "In which year did Azerbaijan leave the Soviet Union?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1989",
+      "1993"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijan",
+    "checked": true
+  },
+  {
+    "id": "az-003",
+    "text": "Which 1918 republic gave women the vote before the US?",
+    "answer": "Azerbaijan",
+    "accept": [
+      "Azerbaijan Democratic Republic",
+      "ADR"
+    ],
+    "reject": [
+      "Turkey"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijan_Democratic_Republic",
+    "checked": true
+  },
+  {
+    "id": "az-004",
+    "text": "Which industry made Baku boom around 1900?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Neft"
+    ],
+    "reject": [
+      "Gold",
+      "Silk"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Petroleum_industry_in_Azerbaijan",
+    "checked": true
+  },
+  {
+    "id": "az-005",
+    "text": "Which Swedish family drilled there: the ... brothers?",
+    "answer": "Nobel",
+    "accept": [
+      "Nobels"
+    ],
+    "reject": [
+      "Rothschild"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Branobel",
+    "checked": true
+  },
+  {
+    "id": "az-006",
+    "text": "Which shah founded the Safavid dynasty?",
+    "answer": "Ismail",
+    "accept": [
+      "Ismail I",
+      "Shah Ismail",
+      "Khatai"
+    ],
+    "reject": [
+      "Abbas"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ismail_I",
+    "checked": true
+  },
+  {
+    "id": "az-007",
+    "text": "What is the capital of Azerbaijan?",
+    "answer": "Baku",
+    "accept": [
+      "Bakı",
+      "Baki"
+    ],
+    "reject": [
+      "Ganja"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baku",
+    "checked": true
+  },
+  {
+    "id": "az-008",
+    "text": "Which sea lies to the east?",
+    "answer": "Caspian",
+    "accept": [
+      "Caspian Sea",
+      "Xəzər"
+    ],
+    "reject": [
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "checked": true
+  },
+  {
+    "id": "az-009",
+    "text": "Which trio of skyscrapers looks like fire?",
+    "answer": "Flame Towers",
+    "accept": [
+      "The Flame Towers",
+      "Alov qüllələri"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flame_Towers",
+    "checked": true
+  },
+  {
+    "id": "az-010",
+    "text": "Which mysterious old tower stands in Baku's walled city?",
+    "answer": "Maiden Tower",
+    "accept": [
+      "Qız Qalası",
+      "Qiz Qalasi",
+      "The Maiden Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maiden_Tower_(Baku)",
+    "checked": true
+  },
+  {
+    "id": "az-011",
+    "text": "Which hill near Baku burns day and night?",
+    "answer": "Yanar Dag",
+    "accept": [
+      "Yanar Dağ"
+    ],
+    "reject": [
+      "Beşbarmaq"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yanar_Dagh",
+    "checked": true
+  },
+  {
+    "id": "az-012",
+    "text": "Which site has ancient rock carvings and mud volcanoes?",
+    "answer": "Gobustan",
+    "accept": [
+      "Qobustan"
+    ],
+    "reject": [
+      "Lahij"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gobustan_State_Historical_and_Cultural_Reserve",
+    "checked": true
+  },
+  {
+    "id": "az-013",
+    "text": "Which temple of flames is in Surakhani?",
+    "answer": "Ateshgah",
+    "accept": [
+      "Ateshgah of Baku",
+      "Atəşgah",
+      "Fire Temple"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ateshgah_of_Baku",
+    "checked": true
+  },
+  {
+    "id": "az-014",
+    "text": "Which silk road town has a khan's stained-glass palace?",
+    "answer": "Shaki",
+    "accept": [
+      "Sheki",
+      "Şəki"
+    ],
+    "reject": [
+      "Ganja"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Shaki_Khans",
+    "checked": true
+  },
+  {
+    "id": "az-015",
+    "text": "Which second city was Nizami's home?",
+    "answer": "Ganja",
+    "accept": [
+      "Gəncə",
+      "Gence"
+    ],
+    "reject": [
+      "Sumqayit"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ganja%2C_Azerbaijan",
+    "checked": true
+  },
+  {
+    "id": "az-016",
+    "text": "Which exclave borders Turkey and Iran?",
+    "answer": "Nakhchivan",
+    "accept": [
+      "Naxçıvan",
+      "Nakhichevan"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic",
+    "checked": true
+  },
+  {
+    "id": "az-017",
+    "text": "Which architect designed the curvy Heydar Aliyev Center?",
+    "answer": "Zaha Hadid",
+    "accept": [
+      "Hadid"
+    ],
+    "reject": [
+      "Norman Foster"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Heydar_Aliyev_Center",
+    "checked": true
+  },
+  {
+    "id": "az-018",
+    "text": "Which is the highest mountain?",
+    "answer": "Bazardüzü",
+    "accept": [
+      "Bazarduzu",
+      "Mount Bazardüzü"
+    ],
+    "reject": [
+      "Shahdagh"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bazard%C3%BCz%C3%BC",
+    "checked": true
+  },
+  {
+    "id": "az-019",
+    "text": "Which rice dish with saffron and dried fruit is king?",
+    "answer": "Plov",
+    "accept": [
+      "Pilaf",
+      "Shah plov",
+      "Aş"
+    ],
+    "reject": [
+      "Dolma"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pilaf",
+    "checked": true
+  },
+  {
+    "id": "az-020",
+    "text": "Which stuffed vine leaves are on UNESCO's list?",
+    "answer": "Dolma",
+    "accept": [],
+    "reject": [
+      "Qutab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dolma",
+    "checked": true
+  },
+  {
+    "id": "az-021",
+    "text": "Which thin folded flatbread has herbs or meat?",
+    "answer": "Qutab",
+    "accept": [
+      "Gutab",
+      "Kutab"
+    ],
+    "reject": [
+      "Lavash"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qutab",
+    "checked": true
+  },
+  {
+    "id": "az-022",
+    "text": "Which lamb and chickpea stew is cooked in single pots?",
+    "answer": "Piti",
+    "accept": [],
+    "reject": [
+      "Dushbara"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Piti_(food)",
+    "checked": true
+  },
+  {
+    "id": "az-023",
+    "text": "Which tiny dumplings float in broth?",
+    "answer": "Dushbara",
+    "accept": [
+      "Düşbərə",
+      "Dushpara"
+    ],
+    "reject": [
+      "Khinkali"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Joshpara",
+    "checked": true
+  },
+  {
+    "id": "az-024",
+    "text": "Which diamond-shaped nut pastry is for Novruz?",
+    "answer": "Pakhlava",
+    "accept": [
+      "Baklava",
+      "Paxlava"
+    ],
+    "reject": [
+      "Shekerbura"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baklava",
+    "checked": true
+  },
+  {
+    "id": "az-025",
+    "text": "Which crescent nut pastry has patterns pinched on top?",
+    "answer": "Shekerbura",
+    "accept": [
+      "Şəkərbura",
+      "Shakarbura"
+    ],
+    "reject": [
+      "Pakhlava"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shekerbura",
+    "checked": true
+  },
+  {
+    "id": "az-026",
+    "text": "What does the pear-shaped glass \"armudu\" hold?",
+    "answer": "Tea",
+    "accept": [
+      "Çay",
+      "Chai"
+    ],
+    "reject": [
+      "Coffee",
+      "Wine"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijani_tea_culture",
+    "checked": true
+  },
+  {
+    "id": "az-027",
+    "text": "Which fish eggs from the Caspian are a luxury?",
+    "answer": "Caviar",
+    "accept": [
+      "Black caviar",
+      "Kürü"
+    ],
+    "reject": [
+      "Roe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caviar",
+    "checked": true
+  },
+  {
+    "id": "az-028",
+    "text": "Which spring new year has bonfires and sprouting wheat?",
+    "answer": "Novruz",
+    "accept": [
+      "Nowruz",
+      "Nauryz"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "az-029",
+    "text": "Which woven item from here is on UNESCO's list?",
+    "answer": "Carpet",
+    "accept": [
+      "Carpets",
+      "Xalça",
+      "Rug",
+      "Rugs"
+    ],
+    "reject": [
+      "Scarf"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijani_carpet",
+    "checked": true
+  },
+  {
+    "id": "az-030",
+    "text": "What fruit has its own festival in Goychay?",
+    "answer": "Pomegranate",
+    "accept": [
+      "Nar",
+      "Pomegranates"
+    ],
+    "reject": [
+      "Apricot"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Goychay_Pomegranate_Festival",
+    "checked": true
+  },
+  {
+    "id": "az-031",
+    "text": "What currency is used?",
+    "answer": "Manat",
+    "accept": [
+      "Azerbaijani manat"
+    ],
+    "reject": [
+      "Lira",
+      "Lari"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijani_manat",
+    "checked": true
+  },
+  {
+    "id": "az-032",
+    "text": "What are the flag's colours: blue, red and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Azerbaijan",
+    "checked": true
+  },
+  {
+    "id": "az-033",
+    "text": "Which improvised singing style is a UNESCO treasure?",
+    "answer": "Mugham",
+    "accept": [
+      "Muğam",
+      "Mugam"
+    ],
+    "reject": [
+      "Ashik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mugham",
+    "checked": true
+  },
+  {
+    "id": "az-034",
+    "text": "Which poet wrote \"Layla and Majnun\" in Ganja?",
+    "answer": "Nizami",
+    "accept": [
+      "Nizami Ganjavi"
+    ],
+    "reject": [
+      "Fuzuli"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nizami_Ganjavi",
+    "checked": true
+  },
+  {
+    "id": "az-035",
+    "text": "Which composer wrote the first Muslim-world opera?",
+    "answer": "Hajibeyov",
+    "accept": [
+      "Uzeyir Hajibeyov",
+      "Hajibeyli",
+      "Uzeyir Hajibeyli"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Uzeyir_Hajibeyov",
+    "checked": true
+  },
+  {
+    "id": "az-036",
+    "text": "Which cellist from Baku played at the Berlin Wall?",
+    "answer": "Rostropovich",
+    "accept": [
+      "Mstislav Rostropovich"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mstislav_Rostropovich",
+    "checked": true
+  },
+  {
+    "id": "az-037",
+    "text": "Who won Eurovision 2011 with \"Running Scared\"?",
+    "answer": "Ell & Nikki",
+    "accept": [
+      "Ell and Nikki",
+      "Ell Nikki",
+      "Ell/Nikki",
+      "Eldar and Nigar"
+    ],
+    "reject": [
+      "Safura"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijan_in_the_Eurovision_Song_Contest_2011",
+    "checked": true
+  },
+  {
+    "id": "az-038",
+    "text": "Which chess champion of the world was born in Baku?",
+    "answer": "Kasparov",
+    "accept": [
+      "Garry Kasparov",
+      "Gary Kasparov"
+    ],
+    "reject": [
+      "Karpov"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+    "checked": true
+  },
+  {
+    "id": "az-039",
+    "text": "Which club reached the Champions League groups in 2017?",
+    "answer": "Qarabağ",
+    "accept": [
+      "Qarabag",
+      "Qarabağ FK",
+      "Karabakh"
+    ],
+    "reject": [
+      "Neftçi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK",
+    "checked": true
+  },
+  {
+    "id": "az-040",
+    "text": "Which motor race runs past Baku's old city?",
+    "answer": "Formula One",
+    "accept": [
+      "F1",
+      "Grand Prix",
+      "Formula 1",
+      "Azerbaijan Grand Prix"
+    ],
+    "reject": [
+      "Rally"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baku_City_Circuit",
+    "checked": true
+  },
+  {
+    "id": "az-041",
+    "text": "Which horseback ball game is on UNESCO's list?",
+    "answer": "Chovgan",
+    "accept": [
+      "Chovqan",
+      "Çövkən",
+      "Polo"
+    ],
+    "reject": [
+      "Buzkashi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chovgan",
+    "checked": true
+  },
+  {
+    "id": "az-042",
+    "text": "Which linesman was wrongly called \"the Russian\" in 1966?",
+    "answer": "Bakhramov",
+    "accept": [
+      "Tofiq Bahramov",
+      "Bahramov",
+      "Tofik Bakhramov"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tofiq_Bahramov",
+    "checked": true
+  }
+]

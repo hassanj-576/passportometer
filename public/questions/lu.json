@@ -1,0 +1,589 @@
+[
+  {
+    "id": "lu-001",
+    "text": "Which city is a seat of the EU's Court of Justice?",
+    "answer": "Luxembourg",
+    "accept": [
+      "Luxembourg City"
+    ],
+    "reject": [
+      "Brussels",
+      "Strasbourg"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Court_of_Justice_of_the_European_Union",
+    "checked": true
+  },
+  {
+    "id": "lu-002",
+    "text": "What is the ruler's title in Luxembourg?",
+    "answer": "Grand Duke",
+    "accept": [
+      "Grand duke",
+      "The Grand Duke"
+    ],
+    "reject": [
+      "King",
+      "Prince"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Monarchy_of_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-003",
+    "text": "Which count bought a small castle in 963?",
+    "answer": "Siegfried",
+    "accept": [
+      "Sigefroy",
+      "Siegfried of Luxembourg",
+      "Sigfried"
+    ],
+    "reject": [
+      "John"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Siegfried%2C_Count_of_the_Ardennes",
+    "checked": true
+  },
+  {
+    "id": "lu-004",
+    "text": "Which mermaid did the founding count marry in legend?",
+    "answer": "Melusina",
+    "accept": [
+      "Melusine",
+      "Mélusine"
+    ],
+    "reject": [
+      "Lorelei"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Melusine",
+    "checked": true
+  },
+  {
+    "id": "lu-005",
+    "text": "Which blind count died fighting at Crécy in 1346?",
+    "answer": "John",
+    "accept": [
+      "John the Blind",
+      "Jean l'Aveugle",
+      "John of Bohemia"
+    ],
+    "reject": [
+      "Henry"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/John_of_Bohemia",
+    "checked": true
+  },
+  {
+    "id": "lu-006",
+    "text": "Which duchess led the country in exile during World War II?",
+    "answer": "Charlotte",
+    "accept": [
+      "Grand Duchess Charlotte"
+    ],
+    "reject": [
+      "Marie-Adélaïde"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charlotte%2C_Grand_Duchess_of_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-007",
+    "text": "Which French-born minister proposed the coal and steel plan?",
+    "answer": "Robert Schuman",
+    "accept": [
+      "Schuman"
+    ],
+    "reject": [
+      "Monnet",
+      "Juncker"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Robert_Schuman",
+    "checked": true
+  },
+  {
+    "id": "lu-008",
+    "text": "Which American general is buried at Hamm?",
+    "answer": "Patton",
+    "accept": [
+      "George Patton",
+      "George S. Patton",
+      "General Patton"
+    ],
+    "reject": [
+      "Eisenhower"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luxembourg_American_Cemetery_and_Memorial",
+    "checked": true
+  },
+  {
+    "id": "lu-009",
+    "text": "Which wine village gave its name to a border-free Europe?",
+    "answer": "Schengen",
+    "accept": [],
+    "reject": [
+      "Remich"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Schengen%2C_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-010",
+    "text": "Which river valley is lined with vineyards?",
+    "answer": "Moselle",
+    "accept": [
+      "Mosel",
+      "Musel"
+    ],
+    "reject": [
+      "Rhine",
+      "Sauer"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moselle",
+    "checked": true
+  },
+  {
+    "id": "lu-011",
+    "text": "Which hilltop castle town did Victor Hugo stay in?",
+    "answer": "Vianden",
+    "accept": [],
+    "reject": [
+      "Clervaux"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vianden",
+    "checked": true
+  },
+  {
+    "id": "lu-012",
+    "text": "Which oldest town holds a dancing procession?",
+    "answer": "Echternach",
+    "accept": [],
+    "reject": [
+      "Diekirch"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Echternach",
+    "checked": true
+  },
+  {
+    "id": "lu-013",
+    "text": "Which rocky hiking region is called Little Switzerland?",
+    "answer": "Mullerthal",
+    "accept": [
+      "Müllerthal",
+      "Mëllerdall"
+    ],
+    "reject": [
+      "Ösling"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Little_Switzerland_(Luxembourg)",
+    "checked": true
+  },
+  {
+    "id": "lu-014",
+    "text": "Which tunnels were carved under the old fortress?",
+    "answer": "Casemates",
+    "accept": [
+      "Bock casemates",
+      "The casemates",
+      "Bock"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bock_(Luxembourg)",
+    "checked": true
+  },
+  {
+    "id": "lu-015",
+    "text": "Which second city was built on steel?",
+    "answer": "Esch",
+    "accept": [
+      "Esch-sur-Alzette",
+      "Esch-Uelzecht"
+    ],
+    "reject": [
+      "Differdange"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Esch-sur-Alzette",
+    "checked": true
+  },
+  {
+    "id": "lu-016",
+    "text": "Which northern castle shows \"The Family of Man\" photos?",
+    "answer": "Clervaux",
+    "accept": [
+      "Clervaux Castle"
+    ],
+    "reject": [
+      "Vianden"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Clervaux_Castle",
+    "checked": true
+  },
+  {
+    "id": "lu-017",
+    "text": "Which EU quarter of the capital sits on a plateau?",
+    "answer": "Kirchberg",
+    "accept": [],
+    "reject": [
+      "Limpertsberg"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kirchberg%2C_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-018",
+    "text": "Which three countries border it: Belgium, France and ...?",
+    "answer": "Germany",
+    "accept": [
+      "Deutschland"
+    ],
+    "reject": [
+      "Netherlands",
+      "Switzerland"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-019",
+    "text": "Which smoked pork neck comes with broad beans?",
+    "answer": "Judd",
+    "accept": [
+      "Judd mat Gaardebounen",
+      "Judd mat Gardebounen"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen",
+    "checked": true
+  },
+  {
+    "id": "lu-020",
+    "text": "Which fried potato cakes are sold at fairs?",
+    "answer": "Kichelcher",
+    "accept": [
+      "Gromperekichelcher",
+      "Gromperekichelcher",
+      "Potato pancakes",
+      "Potato cakes",
+      "Potato pancake"
+    ],
+    "reject": [
+      "Rösti"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Potato_pancake",
+    "checked": true
+  },
+  {
+    "id": "lu-021",
+    "text": "Which sparkling wine comes from the Moselle?",
+    "answer": "Crémant",
+    "accept": [
+      "Cremant",
+      "Crémant de Luxembourg"
+    ],
+    "reject": [
+      "Champagne",
+      "Prosecco"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luxembourgish_wine",
+    "checked": true
+  },
+  {
+    "id": "lu-022",
+    "text": "Which plum tart is a September treat?",
+    "answer": "Quetschentaart",
+    "accept": [
+      "Quetscheflued",
+      "Plum tart",
+      "Quetsch"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-023",
+    "text": "Which sausage is grilled with mustard at every party?",
+    "answer": "Mettwurst",
+    "accept": [
+      "Thüringer",
+      "Thuringer",
+      "Lëtzebuerger Grillwurst",
+      "Grillwurscht"
+    ],
+    "reject": [
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cuisine_of_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-024",
+    "text": "What has been free for everyone nationwide since 2020?",
+    "answer": "Transport",
+    "accept": [
+      "Public transport",
+      "Buses",
+      "Trains",
+      "Public transit",
+      "Buses and trains",
+      "Trams"
+    ],
+    "reject": [
+      "Beer",
+      "Wi-Fi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Luxembourg",
+    "checked": true
+  },
+  {
+    "id": "lu-025",
+    "text": "What are the official languages: French, German and ...?",
+    "answer": "Luxembourgish",
+    "accept": [
+      "Lëtzebuergesch",
+      "Luxemburgish"
+    ],
+    "reject": [
+      "Dutch"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luxembourgish",
+    "checked": true
+  },
+  {
+    "id": "lu-026",
+    "text": "What does \"Moien\" mean?",
+    "answer": "Hello",
+    "accept": [
+      "Good morning",
+      "Hi",
+      "Morning"
+    ],
+    "reject": [
+      "Goodbye"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luxembourgish",
+    "checked": true
+  },
+  {
+    "id": "lu-027",
+    "text": "Which June date is the national day?",
+    "answer": "23 June",
+    "accept": [
+      "June 23",
+      "23",
+      "23rd June",
+      "June 23rd"
+    ],
+    "reject": [
+      "14 July"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Grand_Duke's_Official_Birthday",
+    "checked": true
+  },
+  {
+    "id": "lu-028",
+    "text": "What currency came before the euro?",
+    "answer": "Franc",
+    "accept": [
+      "Luxembourg franc",
+      "Francs",
+      "Luxembourgish franc"
+    ],
+    "reject": [
+      "Mark"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Luxembourg_franc",
+    "checked": true
+  },
+  {
+    "id": "lu-029",
+    "text": "Which saint brings children sweets on 6 December?",
+    "answer": "Nicholas",
+    "accept": [
+      "Saint Nicholas",
+      "St Nicholas",
+      "Kleeschen",
+      "Kleeschen"
+    ],
+    "reject": [
+      "Martin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
+    "checked": true
+  },
+  {
+    "id": "lu-030",
+    "text": "Which cyclist was later awarded the 2010 Tour de France?",
+    "answer": "Andy Schleck",
+    "accept": [
+      "Schleck"
+    ],
+    "reject": [
+      "Fränk Schleck"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Andy_Schleck",
+    "checked": true
+  },
+  {
+    "id": "lu-031",
+    "text": "Which climber nicknamed Angel of the Mountains won the 1958 Tour?",
+    "answer": "Charly Gaul",
+    "accept": [
+      "Gaul"
+    ],
+    "reject": [
+      "Bobet"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Charly_Gaul",
+    "checked": true
+  },
+  {
+    "id": "lu-032",
+    "text": "Which tennis player beat Nadal at Wimbledon in 2017?",
+    "answer": "Gilles Müller",
+    "accept": [
+      "Müller",
+      "Muller",
+      "Gilles Muller"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gilles_M%C3%BCller",
+    "checked": true
+  },
+  {
+    "id": "lu-033",
+    "text": "Which runner won a shock 1500m gold in 1952?",
+    "answer": "Barthel",
+    "accept": [
+      "Josy Barthel"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Josy_Barthel",
+    "checked": true
+  },
+  {
+    "id": "lu-034",
+    "text": "Which skier won five overall World Cups for Luxembourg?",
+    "answer": "Girardelli",
+    "accept": [
+      "Marc Girardelli"
+    ],
+    "reject": [
+      "Tomba"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marc_Girardelli",
+    "checked": true
+  },
+  {
+    "id": "lu-035",
+    "text": "Which steel giant has its base in Luxembourg?",
+    "answer": "ArcelorMittal",
+    "accept": [
+      "Arbed",
+      "Arcelor",
+      "Arcelor Mittal"
+    ],
+    "reject": [
+      "Tata"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/ArcelorMittal",
+    "checked": true
+  },
+  {
+    "id": "lu-036",
+    "text": "How many Eurovision wins did it have by 1983?",
+    "answer": "Five",
+    "accept": [
+      "5"
+    ],
+    "reject": [
+      "Two",
+      "Seven"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest",
+    "checked": true
+  },
+  {
+    "id": "lu-037",
+    "text": "Which photographer curated \"The Family of Man\"?",
+    "answer": "Steichen",
+    "accept": [
+      "Edward Steichen"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Edward_Steichen",
+    "checked": true
+  }
+]

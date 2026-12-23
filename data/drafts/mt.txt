@@ -1,0 +1,39 @@
+Which knights ruled Malta from 1530?|Hospitaller|Knights of St John;Knights Hospitaller;Knights of Malta;St John;Order of St John;Hospitallers|Templars|hi e|Hospitaller Malta|1530
+Which empire attacked in the Great Siege of 1565?|Ottoman|Ottomans;Turkish;Ottoman Empire;Turks|French;Spanish|hi m|Great Siege of Malta|Ottoman
+Which grand master gave the capital its name?|Valette|La Valette;Jean de Valette;de Valette;Jean Parisot de Valette||hi m|Jean Parisot de Valette|Valletta
+Which medal did the whole island receive in 1942?|George Cross|The George Cross;GC|Victoria Cross|hi m|Award of the George Cross to Malta|1942
+Which apostle was shipwrecked on Malta?|Paul|Saint Paul;St Paul|Peter|hi e|Paul the Apostle|Malta
+In which year did Malta become independent from Britain?|1964||1974;1979|hi m|Independence Day (Malta)|1964
+What is the capital of Malta?|Valletta|Il-Belt|Sliema;Mdina|pl e|Valletta|capital
+Which "Silent City" is walled and hilltop?|Mdina||Rabat|pl e|Mdina|(silent|Silent)
+Which second island is reached by ferry?|Gozo|Għawdex;Ghawdex|Comino|pl e|Gozo|island
+Which tiny island has the Blue Lagoon?|Comino|Kemmuna|Gozo|pl e|Comino|Blue Lagoon
+Which rock arch collapsed into the sea in 2017?|Azure Window|The Azure Window;Tieqa tad-Dwejra||pl m|Azure Window|2017
+Which underground burial chamber limits its visitors?|Hypogeum|Ħal Saflieni;Hal Saflieni;Ħal Saflieni Hypogeum|Ġgantija|pl m|Ħal Saflieni Hypogeum|underground
+Which Gozo temples are older than the pyramids?|Ġgantija|Ggantija|Tarxien|pl m|Ġgantija|older
+Which fishing village has colourful boats and a Sunday market?|Marsaxlokk||Marsaskala|pl m|Marsaxlokk|(fishing|market)
+Which nightlife town is near St Julian's?|Paceville||Mosta|pl m|Paceville|(night|St. Julian)
+Which domed church was hit by a bomb that didn't explode?|Mosta|Rotunda of Mosta;Mosta Dome;Mosta Rotunda|St John's|pl h|Rotunda of Mosta|bomb
+Which film set village was built for Robin Williams in 1980?|Popeye|Popeye Village;Sweethaven||pl m|Popeye Village|1980
+Which southern cliffs drop straight into the sea?|Dingli|Dingli Cliffs|Dover|pl h|Dingli|cliff
+Which cheese or pea pastry is the classic snack?|Pastizzi|Pastizz|Ftira|fo e|Pastizz|(ricotta|pea)
+Which stewed animal is the national dish?|Rabbit|Fenek;Stuffat tal-fenek;Rabbit stew|Lamb|fo e|Stuffat tal-Fenek|rabbit
+Which bitter orange fizzy drink is a favourite?|Kinnie||Fanta|fo e|Kinnie|orange
+Which ring-shaped bread is on UNESCO's list?|Ftira|Il-Ftira|Pastizzi|fo m|Ftira|UNESCO
+Which local lager has been brewed since 1928?|Cisk|Cisk Lager|Hopleaf|fo m|Cisk|192
+Which small round cheese comes from Gozo?|Ġbejna|Gbejna;Gbejniet;Ġbejniet|Ricotta|fo m|Ġbejna|(Gozo|cheese)
+Which date-filled pastries are deep-fried?|Imqaret|Mqaret;Maqrut|Qagħaq|fo h|Makroudh|(date|Malt)
+Which golden autumn fish is caught under palm leaves?|Lampuki|Mahi-mahi;Dorado;Lampuka|Tuna|fo h|Mahi-mahi|lampuk
+Which eyes are painted on fishing boats?|Osiris|Eye of Osiris;Eyes of Osiris;Horus||ev h|Luzzu|(eye|Osiris)
+What are the colourful fishing boats called?|Luzzu|Luzzus;Luzzijiet|Dgħajsa|ev m|Luzzu|boat
+Which language, besides Maltese, is official?|English|Ingliż|Italian;Arabic|ev e|Languages of Malta|English
+Which language is Maltese most closely related to?|Arabic|Sicilian Arabic|Italian;Latin|ev e|Maltese language|Arabic
+What two colours make up the flag: white and ...?|Red||Blue|ev e|Flag of Malta|red
+Which summer village parties have bands and fireworks?|Festa|Festas;Festi||ev m|Culture of Malta|festa
+Which painter's "Beheading of St John" hangs in Valletta?|Caravaggio||Preti|cu m|The Beheading of Saint John the Baptist (Caravaggio)|Valletta
+Which prop bird stars in a 1941 film?|Maltese Falcon|Falcon;The Maltese Falcon||cu m|The Maltese Falcon (1941 film)|Falcon
+Which tenor from Malta sang at La Scala and in Tosca?|Joseph Calleja|Calleja||cu h|Joseph Calleja|(tenor|Tosca)
+Which singer finished second at Eurovision in 2002?|Ira Losco|Losco|Chiara|cu h|Ira Losco|2002
+Which gondola-like boat crosses the Grand Harbour?|Dgħajsa|Dghajsa|Luzzu|ev h|Dgħajsa|(harbour|Harbour|water taxi)
+Which waterborne ball sport fills summer evenings?|Water polo|Waterpolo|Swimming|sp m|Malta men's national water polo team|water polo
+Which striker is Malta's record goalscorer?|Mifsud|Michael Mifsud|Busuttil|sp h|Michael Mifsud|(top|scorer|most)

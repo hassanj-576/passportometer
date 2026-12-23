@@ -1,0 +1,596 @@
+[
+  {
+    "id": "mt-001",
+    "text": "Which knights ruled Malta from 1530?",
+    "answer": "Hospitaller",
+    "accept": [
+      "Knights of St John",
+      "Knights Hospitaller",
+      "Knights of Malta",
+      "St John",
+      "Order of St John",
+      "Hospitallers"
+    ],
+    "reject": [
+      "Templars"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hospitaller_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-002",
+    "text": "Which empire attacked in the Great Siege of 1565?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottomans",
+      "Turkish",
+      "Ottoman Empire",
+      "Turks"
+    ],
+    "reject": [
+      "French",
+      "Spanish"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-003",
+    "text": "Which grand master gave the capital its name?",
+    "answer": "Valette",
+    "accept": [
+      "La Valette",
+      "Jean de Valette",
+      "de Valette",
+      "Jean Parisot de Valette"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jean_Parisot_de_Valette",
+    "checked": true
+  },
+  {
+    "id": "mt-004",
+    "text": "Which medal did the whole island receive in 1942?",
+    "answer": "George Cross",
+    "accept": [
+      "The George Cross",
+      "GC"
+    ],
+    "reject": [
+      "Victoria Cross"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Award_of_the_George_Cross_to_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-005",
+    "text": "Which apostle was shipwrecked on Malta?",
+    "answer": "Paul",
+    "accept": [
+      "Saint Paul",
+      "St Paul"
+    ],
+    "reject": [
+      "Peter"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+    "checked": true
+  },
+  {
+    "id": "mt-006",
+    "text": "In which year did Malta become independent from Britain?",
+    "answer": "1964",
+    "accept": [],
+    "reject": [
+      "1974",
+      "1979"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Malta)",
+    "checked": true
+  },
+  {
+    "id": "mt-007",
+    "text": "What is the capital of Malta?",
+    "answer": "Valletta",
+    "accept": [
+      "Il-Belt"
+    ],
+    "reject": [
+      "Sliema",
+      "Mdina"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Valletta",
+    "checked": true
+  },
+  {
+    "id": "mt-008",
+    "text": "Which \"Silent City\" is walled and hilltop?",
+    "answer": "Mdina",
+    "accept": [],
+    "reject": [
+      "Rabat"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mdina",
+    "checked": true
+  },
+  {
+    "id": "mt-009",
+    "text": "Which second island is reached by ferry?",
+    "answer": "Gozo",
+    "accept": [
+      "Għawdex",
+      "Ghawdex"
+    ],
+    "reject": [
+      "Comino"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gozo",
+    "checked": true
+  },
+  {
+    "id": "mt-010",
+    "text": "Which tiny island has the Blue Lagoon?",
+    "answer": "Comino",
+    "accept": [
+      "Kemmuna"
+    ],
+    "reject": [
+      "Gozo"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Comino",
+    "checked": true
+  },
+  {
+    "id": "mt-011",
+    "text": "Which rock arch collapsed into the sea in 2017?",
+    "answer": "Azure Window",
+    "accept": [
+      "The Azure Window",
+      "Tieqa tad-Dwejra"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Azure_Window",
+    "checked": true
+  },
+  {
+    "id": "mt-012",
+    "text": "Which underground burial chamber limits its visitors?",
+    "answer": "Hypogeum",
+    "accept": [
+      "Ħal Saflieni",
+      "Hal Saflieni",
+      "Ħal Saflieni Hypogeum"
+    ],
+    "reject": [
+      "Ġgantija"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+    "checked": true
+  },
+  {
+    "id": "mt-013",
+    "text": "Which Gozo temples are older than the pyramids?",
+    "answer": "Ġgantija",
+    "accept": [
+      "Ggantija"
+    ],
+    "reject": [
+      "Tarxien"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+    "checked": true
+  },
+  {
+    "id": "mt-014",
+    "text": "Which fishing village has colourful boats and a Sunday market?",
+    "answer": "Marsaxlokk",
+    "accept": [],
+    "reject": [
+      "Marsaskala"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Marsaxlokk",
+    "checked": true
+  },
+  {
+    "id": "mt-015",
+    "text": "Which nightlife town is near St Julian's?",
+    "answer": "Paceville",
+    "accept": [],
+    "reject": [
+      "Mosta"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paceville",
+    "checked": true
+  },
+  {
+    "id": "mt-016",
+    "text": "Which domed church was hit by a bomb that didn't explode?",
+    "answer": "Mosta",
+    "accept": [
+      "Rotunda of Mosta",
+      "Mosta Dome",
+      "Mosta Rotunda"
+    ],
+    "reject": [
+      "St John's"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rotunda_of_Mosta",
+    "checked": true
+  },
+  {
+    "id": "mt-017",
+    "text": "Which film set village was built for Robin Williams in 1980?",
+    "answer": "Popeye",
+    "accept": [
+      "Popeye Village",
+      "Sweethaven"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Popeye_Village",
+    "checked": true
+  },
+  {
+    "id": "mt-018",
+    "text": "Which southern cliffs drop straight into the sea?",
+    "answer": "Dingli",
+    "accept": [
+      "Dingli Cliffs"
+    ],
+    "reject": [
+      "Dover"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dingli",
+    "checked": true
+  },
+  {
+    "id": "mt-019",
+    "text": "Which cheese or pea pastry is the classic snack?",
+    "answer": "Pastizzi",
+    "accept": [
+      "Pastizz"
+    ],
+    "reject": [
+      "Ftira"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pastizz",
+    "checked": true
+  },
+  {
+    "id": "mt-020",
+    "text": "Which stewed animal is the national dish?",
+    "answer": "Rabbit",
+    "accept": [
+      "Fenek",
+      "Stuffat tal-fenek",
+      "Rabbit stew"
+    ],
+    "reject": [
+      "Lamb"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stuffat_tal-Fenek",
+    "checked": true
+  },
+  {
+    "id": "mt-021",
+    "text": "Which bitter orange fizzy drink is a favourite?",
+    "answer": "Kinnie",
+    "accept": [],
+    "reject": [
+      "Fanta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kinnie",
+    "checked": true
+  },
+  {
+    "id": "mt-022",
+    "text": "Which ring-shaped bread is on UNESCO's list?",
+    "answer": "Ftira",
+    "accept": [
+      "Il-Ftira"
+    ],
+    "reject": [
+      "Pastizzi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ftira",
+    "checked": true
+  },
+  {
+    "id": "mt-023",
+    "text": "Which local lager has been brewed since 1928?",
+    "answer": "Cisk",
+    "accept": [
+      "Cisk Lager"
+    ],
+    "reject": [
+      "Hopleaf"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Simonds_Farsons_Cisk",
+    "checked": true
+  },
+  {
+    "id": "mt-024",
+    "text": "Which small round cheese comes from Gozo?",
+    "answer": "Ġbejna",
+    "accept": [
+      "Gbejna",
+      "Gbejniet",
+      "Ġbejniet"
+    ],
+    "reject": [
+      "Ricotta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C4%A0bejna",
+    "checked": true
+  },
+  {
+    "id": "mt-025",
+    "text": "Which date-filled pastries are deep-fried?",
+    "answer": "Imqaret",
+    "accept": [
+      "Mqaret",
+      "Maqrut"
+    ],
+    "reject": [
+      "Qagħaq"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Makroudh",
+    "checked": true
+  },
+  {
+    "id": "mt-026",
+    "text": "Which golden autumn fish is caught under palm leaves?",
+    "answer": "Lampuki",
+    "accept": [
+      "Mahi-mahi",
+      "Dorado",
+      "Lampuka"
+    ],
+    "reject": [
+      "Tuna"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mahi-mahi",
+    "checked": true
+  },
+  {
+    "id": "mt-027",
+    "text": "Which eyes are painted on fishing boats?",
+    "answer": "Osiris",
+    "accept": [
+      "Eye of Osiris",
+      "Eyes of Osiris",
+      "Horus"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Luzzu",
+    "checked": true
+  },
+  {
+    "id": "mt-028",
+    "text": "What are the colourful fishing boats called?",
+    "answer": "Luzzu",
+    "accept": [
+      "Luzzus",
+      "Luzzijiet"
+    ],
+    "reject": [
+      "Dgħajsa"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luzzu",
+    "checked": true
+  },
+  {
+    "id": "mt-029",
+    "text": "Which language, besides Maltese, is official?",
+    "answer": "English",
+    "accept": [
+      "Ingliż"
+    ],
+    "reject": [
+      "Italian",
+      "Arabic"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-030",
+    "text": "Which language is Maltese most closely related to?",
+    "answer": "Arabic",
+    "accept": [
+      "Sicilian Arabic"
+    ],
+    "reject": [
+      "Italian",
+      "Latin"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Maltese_language",
+    "checked": true
+  },
+  {
+    "id": "mt-031",
+    "text": "What two colours make up the flag: white and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-032",
+    "text": "Which summer village parties have bands and fireworks?",
+    "answer": "Festa",
+    "accept": [
+      "Festas",
+      "Festi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Culture_of_Malta",
+    "checked": true
+  },
+  {
+    "id": "mt-033",
+    "text": "Which painter's \"Beheading of St John\" hangs in Valletta?",
+    "answer": "Caravaggio",
+    "accept": [],
+    "reject": [
+      "Preti"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Beheading_of_Saint_John_the_Baptist_(Caravaggio)",
+    "checked": true
+  },
+  {
+    "id": "mt-034",
+    "text": "Which prop bird stars in a 1941 film?",
+    "answer": "Maltese Falcon",
+    "accept": [
+      "Falcon",
+      "The Maltese Falcon"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+    "checked": true
+  },
+  {
+    "id": "mt-035",
+    "text": "Which tenor from Malta sang at La Scala and in Tosca?",
+    "answer": "Joseph Calleja",
+    "accept": [
+      "Calleja"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Calleja",
+    "checked": true
+  },
+  {
+    "id": "mt-036",
+    "text": "Which singer finished second at Eurovision in 2002?",
+    "answer": "Ira Losco",
+    "accept": [
+      "Losco"
+    ],
+    "reject": [
+      "Chiara"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ira_Losco",
+    "checked": true
+  },
+  {
+    "id": "mt-037",
+    "text": "Which gondola-like boat crosses the Grand Harbour?",
+    "answer": "Dgħajsa",
+    "accept": [
+      "Dghajsa"
+    ],
+    "reject": [
+      "Luzzu"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dg%C4%A7ajsa",
+    "checked": true
+  },
+  {
+    "id": "mt-038",
+    "text": "Which waterborne ball sport fills summer evenings?",
+    "answer": "Water polo",
+    "accept": [
+      "Waterpolo"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malta_men's_national_water_polo_team",
+    "checked": true
+  },
+  {
+    "id": "mt-039",
+    "text": "Which striker is Malta's record goalscorer?",
+    "answer": "Mifsud",
+    "accept": [
+      "Michael Mifsud"
+    ],
+    "reject": [
+      "Busuttil"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Michael_Mifsud",
+    "checked": true
+  }
+]

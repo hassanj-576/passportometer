@@ -1,0 +1,570 @@
+[
+  {
+    "id": "md-001",
+    "text": "Which prince called the Great fought off the Ottomans?",
+    "answer": "Stephen",
+    "accept": [
+      "Stephen the Great",
+      "Ștefan",
+      "Stefan cel Mare",
+      "Stefan",
+      "Ștefan cel Mare"
+    ],
+    "reject": [
+      "Vlad"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stephen_the_Great",
+    "checked": true
+  },
+  {
+    "id": "md-002",
+    "text": "In which year did Moldova leave the Soviet Union?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1989",
+      "1993"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_of_Moldova",
+    "checked": true
+  },
+  {
+    "id": "md-003",
+    "text": "Which old name covers land between the Prut and Dniester?",
+    "answer": "Bessarabia",
+    "accept": [],
+    "reject": [
+      "Transylvania",
+      "Wallachia"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bessarabia",
+    "checked": true
+  },
+  {
+    "id": "md-004",
+    "text": "Which animal did Prince Dragoș hunt in legend?",
+    "answer": "Aurochs",
+    "accept": [
+      "Bison",
+      "Ox",
+      "Zimbru",
+      "Bull"
+    ],
+    "reject": [
+      "Bear",
+      "Wolf"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Drago%C8%99%2C_Voivode_of_Moldavia",
+    "checked": true
+  },
+  {
+    "id": "md-005",
+    "text": "Which prince and scholar wrote about the Ottoman Empire?",
+    "answer": "Cantemir",
+    "accept": [
+      "Dimitrie Cantemir"
+    ],
+    "reject": [
+      "Stephen"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dimitrie_Cantemir",
+    "checked": true
+  },
+  {
+    "id": "md-006",
+    "text": "What is the capital of Moldova?",
+    "answer": "Chișinău",
+    "accept": [
+      "Chisinau",
+      "Kishinev"
+    ],
+    "reject": [
+      "Bucharest",
+      "Tiraspol"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+    "checked": true
+  },
+  {
+    "id": "md-007",
+    "text": "Which two countries border it: Romania and ...?",
+    "answer": "Ukraine",
+    "accept": [],
+    "reject": [
+      "Russia",
+      "Hungary"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moldova",
+    "checked": true
+  },
+  {
+    "id": "md-008",
+    "text": "Which wine cellar has the most bottles on Earth?",
+    "answer": "Mileștii Mici",
+    "accept": [
+      "Milestii Mici"
+    ],
+    "reject": [
+      "Cricova"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mile%C8%99tii_Mici_(winery)",
+    "checked": true
+  },
+  {
+    "id": "md-009",
+    "text": "Which wine cellar has streets named after grapes?",
+    "answer": "Cricova",
+    "accept": [],
+    "reject": [
+      "Purcari"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cricova_(winery)",
+    "checked": true
+  },
+  {
+    "id": "md-010",
+    "text": "Which cave monastery sits above a river bend?",
+    "answer": "Orheiul Vechi",
+    "accept": [
+      "Old Orhei"
+    ],
+    "reject": [
+      "Saharna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Old_Orhei",
+    "checked": true
+  },
+  {
+    "id": "md-011",
+    "text": "Which round fortress town overlooks the Dniester?",
+    "answer": "Soroca",
+    "accept": [
+      "Soroca Fort",
+      "Soroca Fortress"
+    ],
+    "reject": [
+      "Bender"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Soroca_Fort",
+    "checked": true
+  },
+  {
+    "id": "md-012",
+    "text": "Which northern city is the second in importance?",
+    "answer": "Bălți",
+    "accept": [
+      "Balti"
+    ],
+    "reject": [
+      "Cahul"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/B%C4%83l%C8%9Bi",
+    "checked": true
+  },
+  {
+    "id": "md-013",
+    "text": "Which river forms the border with Romania?",
+    "answer": "Prut",
+    "accept": [],
+    "reject": [
+      "Dniester"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prut",
+    "checked": true
+  },
+  {
+    "id": "md-014",
+    "text": "Which river runs down the east?",
+    "answer": "Dniester",
+    "accept": [
+      "Nistru"
+    ],
+    "reject": [
+      "Prut",
+      "Danube"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dniester",
+    "checked": true
+  },
+  {
+    "id": "md-015",
+    "text": "Which tiny stretch of which river gives it a port?",
+    "answer": "Danube",
+    "accept": [
+      "Dunărea",
+      "The Danube"
+    ],
+    "reject": [
+      "Prut"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Port_of_Giurgiule%C8%99ti",
+    "checked": true
+  },
+  {
+    "id": "md-016",
+    "text": "Which southern region is home to a Turkic Christian people?",
+    "answer": "Gagauzia",
+    "accept": [
+      "Gagauz Yeri"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gagauzia",
+    "checked": true
+  },
+  {
+    "id": "md-017",
+    "text": "Which cornmeal dish comes with cheese and sour cream?",
+    "answer": "Mămăligă",
+    "accept": [
+      "Mamaliga",
+      "Polenta"
+    ],
+    "reject": [
+      "Plăcinte"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M%C4%83m%C4%83lig%C4%83",
+    "checked": true
+  },
+  {
+    "id": "md-018",
+    "text": "Which stuffed pastries can hold cheese, potato or cherries?",
+    "answer": "Plăcinte",
+    "accept": [
+      "Placinta",
+      "Placinte",
+      "Plăcintă"
+    ],
+    "reject": [
+      "Sarmale"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pl%C4%83cint%C4%83",
+    "checked": true
+  },
+  {
+    "id": "md-019",
+    "text": "Which stuffed cabbage or vine leaves are for feasts?",
+    "answer": "Sarmale",
+    "accept": [
+      "Sarma"
+    ],
+    "reject": [
+      "Plăcinte"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Stuffed_leaves",
+    "checked": true
+  },
+  {
+    "id": "md-020",
+    "text": "Which drink is the country famous for making?",
+    "answer": "Wine",
+    "accept": [
+      "Vin"
+    ],
+    "reject": [
+      "Beer",
+      "Vodka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moldovan_wine",
+    "checked": true
+  },
+  {
+    "id": "md-021",
+    "text": "Which walnut-stuffed dried fruit is a treat?",
+    "answer": "Prunes",
+    "accept": [
+      "Prune",
+      "Plums"
+    ],
+    "reject": [
+      "Apricots"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Moldovan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "md-022",
+    "text": "Which sour liquid from bran flavours soups?",
+    "answer": "Borș",
+    "accept": [
+      "Bors",
+      "Borsch",
+      "Borscht"
+    ],
+    "reject": [
+      "Vinegar"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bor%C8%99_(bran)",
+    "checked": true
+  },
+  {
+    "id": "md-023",
+    "text": "Which kind of spirit is sold as \"divin\"?",
+    "answer": "Brandy",
+    "accept": [
+      "Cognac",
+      "Divin"
+    ],
+    "reject": [
+      "Whisky"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moldovan_wine",
+    "checked": true
+  },
+  {
+    "id": "md-024",
+    "text": "Which red and white charm is worn from 1 March?",
+    "answer": "Mărțișor",
+    "accept": [
+      "Martisor"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or",
+    "checked": true
+  },
+  {
+    "id": "md-025",
+    "text": "What currency is used?",
+    "answer": "Leu",
+    "accept": [
+      "Lei",
+      "Moldovan leu",
+      "MDL"
+    ],
+    "reject": [
+      "Lev",
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Moldovan_leu",
+    "checked": true
+  },
+  {
+    "id": "md-026",
+    "text": "Which animal's head is on the flag's eagle shield?",
+    "answer": "Aurochs",
+    "accept": [
+      "Bull",
+      "Ox",
+      "Bison"
+    ],
+    "reject": [
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Moldova",
+    "checked": true
+  },
+  {
+    "id": "md-027",
+    "text": "Which saint-like prince's portrait is on all the banknotes?",
+    "answer": "Stephen",
+    "accept": [
+      "Stephen the Great",
+      "Ștefan cel Mare",
+      "Stefan cel Mare"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moldovan_leu",
+    "checked": true
+  },
+  {
+    "id": "md-028",
+    "text": "Which language's day is celebrated on 31 August?",
+    "answer": "Romanian",
+    "accept": [
+      "Limba Noastră",
+      "Limba Noastra",
+      "Moldovan"
+    ],
+    "reject": [
+      "Russian"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_anthem_of_Moldova",
+    "checked": true
+  },
+  {
+    "id": "md-029",
+    "text": "Which trio's saxophonist became Epic Sax Guy?",
+    "answer": "SunStroke",
+    "accept": [
+      "SunStroke Project",
+      "Sunstroke",
+      "Sunstroke Project"
+    ],
+    "reject": [
+      "O-Zone"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/SunStroke_Project",
+    "checked": true
+  },
+  {
+    "id": "md-030",
+    "text": "Which band made \"Dragostea Din Tei\"?",
+    "answer": "O-Zone",
+    "accept": [
+      "Ozone",
+      "O Zone"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/O-Zone",
+    "checked": true
+  },
+  {
+    "id": "md-031",
+    "text": "Which band brought a drumming grandmother to Eurovision 2005?",
+    "answer": "Zdob și Zdub",
+    "accept": [
+      "Zdob si Zdub",
+      "Grandma"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zdob_%C8%99i_Zdub",
+    "checked": true
+  },
+  {
+    "id": "md-032",
+    "text": "Which soprano from Chișinău sang at the Met?",
+    "answer": "Maria Cebotari",
+    "accept": [
+      "Cebotari"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Maria_Cebotari",
+    "checked": true
+  },
+  {
+    "id": "md-033",
+    "text": "Which circle dance is danced at weddings?",
+    "answer": "Hora",
+    "accept": [],
+    "reject": [
+      "Sârba"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)",
+    "checked": true
+  },
+  {
+    "id": "md-034",
+    "text": "Which team shocked Real Madrid in 2021?",
+    "answer": "Sheriff",
+    "accept": [
+      "Sheriff Tiraspol",
+      "FC Sheriff"
+    ],
+    "reject": [
+      "Zimbru"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/FC_Sheriff_Tiraspol",
+    "checked": true
+  },
+  {
+    "id": "md-035",
+    "text": "Which wrestling style is the national sport?",
+    "answer": "Trântă",
+    "accept": [
+      "Tranta",
+      "Trânta"
+    ],
+    "reject": [
+      "Sambo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Folk_wrestling",
+    "checked": true
+  },
+  {
+    "id": "md-036",
+    "text": "Which tennis player won the 2019 Delray Beach title?",
+    "answer": "Albot",
+    "accept": [
+      "Radu Albot"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Radu_Albot",
+    "checked": true
+  },
+  {
+    "id": "md-037",
+    "text": "Which UFC light heavyweight is nicknamed the Hulk?",
+    "answer": "Cuțelaba",
+    "accept": [
+      "Cutelaba",
+      "Ion Cuțelaba",
+      "Ion Cutelaba"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ion_Cutelaba",
+    "checked": true
+  }
+]
