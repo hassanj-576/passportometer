@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import { COUNTRIES } from "../../src/shared/countries.ts";
 import { JOKES } from "../../src/shared/jokes.ts";
 import type { Question } from "../../src/shared/types.ts";
 import { currentQuestion, play, visit } from "./helpers.ts";
@@ -85,8 +86,8 @@ test("the country list appears when the lookup fails", async ({ page }) => {
 });
 
 test("a country that isn't ready offers the list", async ({ page }) => {
-  await visit(page, "tr");
-  await expect(page.getByText("The Türkiye officer isn't on duty yet. Pick another passport.")).toBeVisible();
+  await visit(page, "ar");
+  await expect(page.getByText("The Argentina officer isn't on duty yet. Pick another passport.")).toBeVisible();
   await expect(page.getByRole("searchbox")).toBeVisible();
 });
 
@@ -108,7 +109,7 @@ test("a shared result leads to the visitor's own game", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Start" })).toBeVisible();
 });
 
-for (const path of ["/pk/99", "/zz/3", "/tr/3", "/pk/3/extra"])
+for (const path of ["/pk/99", "/zz/3", "/ar/3", "/pk/3/extra"])
   test(`bad result link ${path} shows the landing page`, async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
@@ -282,7 +283,7 @@ for (const [name, path] of [["landing page", "/"], ["shared result", "/pk/3"]] a
     await expect(page.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/shjalil/");
   });
 
-for (const [code, name] of [["in", "India"], ["us", "United States"], ["gb", "United Kingdom"], ["ng", "Nigeria"], ["ph", "Philippines"], ["bd", "Bangladesh"], ["ca", "Canada"], ["au", "Australia"], ["id", "Indonesia"], ["ke", "Kenya"], ["za", "South Africa"]] as const)
+for (const { code, name } of COUNTRIES.filter((c) => c.ready && c.code !== "pk"))
   test(`${name} plays from start to stamp with its own questions`, async ({ page }) => {
     const own = JSON.parse(readFileSync(`public/questions/${code}.json`, "utf8")) as Question[];
     await visit(page, code);

@@ -12,7 +12,9 @@ import type { Difficulty, Question, Subject } from "../src/shared/types.ts";
 
 const SUBJECTS: Record<string, Subject> = { hi: "history", fo: "food", sp: "sport", cu: "culture", pl: "places", pe: "people", ev: "everyday" };
 const LEVELS: Record<string, Difficulty> = { e: "easy", m: "medium", h: "hard" };
-const CACHE = ".cache/wiki.json";
+const SHARED = ".cache/wiki.json";
+/** Each country saves its own pages, so several can be checked side by side. */
+const cacheFile = (code: string) => `.cache/wiki-${code}.json`;
 
 interface Draft { text: string; answer: string; accept: string[]; reject: string[]; subject: Subject; difficulty: Difficulty; page: string; evidence: RegExp }
 type Pages = Record<string, { title: string; text: string }>;
@@ -40,8 +42,10 @@ function clean(wikitext: string): string {
     .replace(/&nbsp;/g, " ");
 }
 
-async function loadPages(titles: string[]): Promise<Pages> {
-  const cache: Pages = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, "utf8")) : {};
+async function loadPages(code: string, titles: string[]): Promise<Pages> {
+  const read = (file: string): Pages => (existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {});
+  const own = read(cacheFile(code));
+  const cache: Pages = { ...read(SHARED), ...own };
   const missing = [...new Set(titles)].filter((t) => !cache[t]);
   for (let i = 0; i < missing.length; i += 25) {
     const batch = missing.slice(i, i + 25);
@@ -60,7 +64,7 @@ async function loadPages(titles: string[]): Promise<Pages> {
         let title = asked;
         for (let hop = 0; hop < 3 && alias.has(title); hop++) title = alias.get(title)!;
         const content = data.query.pages.find((p: any) => p.title === title)?.revisions?.[0]?.slots?.main?.content;
-        if (content) cache[asked] = { title, text: clean(content) };
+        if (content) cache[asked] = own[asked] = { title, text: clean(content) };
       }
       more = data.continue ?? {};
       await new Promise((r) => setTimeout(r, 1500));
@@ -68,7 +72,7 @@ async function loadPages(titles: string[]): Promise<Pages> {
   }
   if (!missing.length) return cache;
   mkdirSync(".cache", { recursive: true });
-  writeFileSync(CACHE, JSON.stringify(cache));
+  writeFileSync(cacheFile(code), JSON.stringify(own));
   return cache;
 }
 
@@ -86,7 +90,7 @@ function findEvidence(d: Draft, text: string): { sentence: string; strong: boole
 const [, , command, code] = process.argv;
 if (!code || !["check", "build"].includes(command ?? "")) throw new Error("Use: check <code> or build <code>");
 const drafts = readDrafts(code);
-const pages = await loadPages(drafts.map((d) => d.page));
+const pages = await loadPages(code, drafts.map((d) => d.page));
 
 if (command === "check") {
   for (const [i, d] of drafts.entries()) {

@@ -1,0 +1,1781 @@
+[
+  {
+    "id": "sa-001",
+    "text": "In which year was the Kingdom of Saudi Arabia founded?",
+    "answer": "1932",
+    "accept": [],
+    "reject": [
+      "1727"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-002",
+    "text": "Who founded modern Saudi Arabia?",
+    "answer": "Ibn Saud",
+    "accept": [
+      "King Abdulaziz",
+      "Abdulaziz",
+      "Abdul Aziz",
+      "Abdulaziz Al Saud",
+      "Abdulaziz ibn Saud"
+    ],
+    "reject": [
+      "Faisal"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Saud",
+    "checked": true
+  },
+  {
+    "id": "sa-003",
+    "text": "On which date is National Day?",
+    "answer": "23 September",
+    "accept": [
+      "September 23",
+      "23rd September",
+      "September 23rd"
+    ],
+    "reject": [
+      "22 February"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudi_National_Day",
+    "checked": true
+  },
+  {
+    "id": "sa-004",
+    "text": "On which date is Founding Day?",
+    "answer": "22 February",
+    "accept": [
+      "February 22",
+      "22nd February",
+      "February 22nd"
+    ],
+    "reject": [
+      "23 September"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Founding_Day",
+    "checked": true
+  },
+  {
+    "id": "sa-005",
+    "text": "In which year was oil first struck in Dammam?",
+    "answer": "1938",
+    "accept": [],
+    "reject": [
+      "1932"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dammam_No._7",
+    "checked": true
+  },
+  {
+    "id": "sa-006",
+    "text": "What was the lucky oil well number at Dammam?",
+    "answer": "7",
+    "accept": [
+      "Seven",
+      "No. 7",
+      "Dammam No. 7"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dammam_No._7",
+    "checked": true
+  },
+  {
+    "id": "sa-007",
+    "text": "Which fort in Riyadh did Ibn Saud capture in 1902?",
+    "answer": "Masmak",
+    "accept": [
+      "Al Masmak",
+      "Masmak Fort",
+      "Masmak Fortress",
+      "Al-Masmak"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al_Masmak_Palace",
+    "checked": true
+  },
+  {
+    "id": "sa-008",
+    "text": "Which mudbrick district was the first Saudi capital?",
+    "answer": "Diriyah",
+    "accept": [
+      "Ad-Diriyah",
+      "At-Turaif",
+      "Turaif",
+      "Dariya"
+    ],
+    "reject": [
+      "Riyadh"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Diriyah",
+    "checked": true
+  },
+  {
+    "id": "sa-009",
+    "text": "Who founded the first Saudi state in 1727?",
+    "answer": "Muhammad",
+    "accept": [
+      "Muhammad bin Saud",
+      "Mohammed bin Saud",
+      "Imam Muhammad",
+      "Muhammad ibn Saud Al Muqrin",
+      "Mohammad bin Saud"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/First_Saudi_state",
+    "checked": true
+  },
+  {
+    "id": "sa-010",
+    "text": "Which king led the 1973 oil embargo?",
+    "answer": "Faisal",
+    "accept": [
+      "King Faisal"
+    ],
+    "reject": [
+      "Fahd",
+      "Khalid"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-011",
+    "text": "Which king was first titled Custodian of the Two Holy Mosques?",
+    "answer": "Fahd",
+    "accept": [
+      "King Fahd"
+    ],
+    "reject": [
+      "Khalid",
+      "Faisal"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Custodian_of_the_Two_Holy_Mosques",
+    "checked": true
+  },
+  {
+    "id": "sa-012",
+    "text": "Which ancient people carved the tombs at Hegra?",
+    "answer": "Nabataeans",
+    "accept": [
+      "Nabataean",
+      "Nabateans",
+      "Nabatean",
+      "The Nabataeans"
+    ],
+    "reject": [
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hegra",
+    "checked": true
+  },
+  {
+    "id": "sa-013",
+    "text": "Which British officer joined the Arab Revolt in the Hejaz?",
+    "answer": "Lawrence",
+    "accept": [
+      "T. E. Lawrence",
+      "Lawrence of Arabia",
+      "TE Lawrence"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+    "checked": true
+  },
+  {
+    "id": "sa-014",
+    "text": "Which Ottoman railway once ran from Damascus to Medina?",
+    "answer": "Hejaz Railway",
+    "accept": [
+      "Hejaz",
+      "Hijaz",
+      "Hijaz Railway",
+      "Hedjaz"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+    "checked": true
+  },
+  {
+    "id": "sa-015",
+    "text": "Which ancient caravan trade carried a fragrant tree resin?",
+    "answer": "Frankincense",
+    "accept": [
+      "Incense",
+      "Incense route",
+      "Myrrh"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Incense_trade_route",
+    "checked": true
+  },
+  {
+    "id": "sa-016",
+    "text": "What is the capital of Saudi Arabia?",
+    "answer": "Riyadh",
+    "accept": [],
+    "reject": [
+      "Jeddah",
+      "Mecca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riyadh",
+    "checked": true
+  },
+  {
+    "id": "sa-017",
+    "text": "Which Red Sea port is called the Bride of the Red Sea?",
+    "answer": "Jeddah",
+    "accept": [
+      "Jidda",
+      "Jiddah"
+    ],
+    "reject": [
+      "Yanbu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jeddah",
+    "checked": true
+  },
+  {
+    "id": "sa-018",
+    "text": "Which is Islam's holiest city?",
+    "answer": "Mecca",
+    "accept": [
+      "Makkah"
+    ],
+    "reject": [
+      "Medina"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "checked": true
+  },
+  {
+    "id": "sa-019",
+    "text": "In which city is the Prophet's Mosque?",
+    "answer": "Medina",
+    "accept": [
+      "Madinah",
+      "Al Madinah"
+    ],
+    "reject": [
+      "Mecca"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prophet's_Mosque",
+    "checked": true
+  },
+  {
+    "id": "sa-020",
+    "text": "What is the black-draped cube in Mecca called?",
+    "answer": "Kaaba",
+    "accept": [
+      "The Kaaba",
+      "Ka'bah",
+      "Kaba",
+      "Kaabah"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kaaba",
+    "checked": true
+  },
+  {
+    "id": "sa-021",
+    "text": "What is the vast southern desert called?",
+    "answer": "Empty Quarter",
+    "accept": [
+      "Rub al Khali",
+      "Rub' al Khali",
+      "The Empty Quarter"
+    ],
+    "reject": [
+      "Nafud"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rub'_al_Khali",
+    "checked": true
+  },
+  {
+    "id": "sa-022",
+    "text": "Which giant futuristic project is planned in Tabuk Province?",
+    "answer": "Neom",
+    "accept": [
+      "NEOM",
+      "The Line"
+    ],
+    "reject": [
+      "Qiddiya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Neom",
+    "checked": true
+  },
+  {
+    "id": "sa-023",
+    "text": "What is the planned 170-kilometre mirrored city in Neom called?",
+    "answer": "The Line",
+    "accept": [
+      "Line"
+    ],
+    "reject": [
+      "Neom"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Line%2C_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-024",
+    "text": "Which oasis town holds the Hegra tombs?",
+    "answer": "AlUla",
+    "accept": [
+      "Al Ula",
+      "Al-Ula",
+      "Ula"
+    ],
+    "reject": [
+      "Tabuk"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Al-Ula",
+    "checked": true
+  },
+  {
+    "id": "sa-025",
+    "text": "Which mirrored concert hall stands in the desert at AlUla?",
+    "answer": "Maraya",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Ula",
+    "checked": true
+  },
+  {
+    "id": "sa-026",
+    "text": "Which rock near AlUla looks like a drinking animal?",
+    "answer": "Elephant Rock",
+    "accept": [
+      "Elephant",
+      "Jabal AlFil",
+      "Jabal Al-Fil"
+    ],
+    "reject": [
+      "Camel Rock"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Ula",
+    "checked": true
+  },
+  {
+    "id": "sa-027",
+    "text": "Which eastern oasis is the world's largest?",
+    "answer": "Al-Ahsa",
+    "accept": [
+      "Al Ahsa",
+      "Ahsa",
+      "Hofuf",
+      "Al Hasa",
+      "Al-Hasa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Ahsa_Oasis",
+    "checked": true
+  },
+  {
+    "id": "sa-028",
+    "text": "Which city is known for roses and cool summers?",
+    "answer": "Taif",
+    "accept": [
+      "Ta'if",
+      "At Taif"
+    ],
+    "reject": [
+      "Abha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Taif",
+    "checked": true
+  },
+  {
+    "id": "sa-029",
+    "text": "Which southwestern mountain city is the capital of Asir?",
+    "answer": "Abha",
+    "accept": [],
+    "reject": [
+      "Taif",
+      "Jizan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abha",
+    "checked": true
+  },
+  {
+    "id": "sa-030",
+    "text": "Which skyscraper has a sky bridge like a bottle opener?",
+    "answer": "Kingdom Centre",
+    "accept": [
+      "Kingdom Tower",
+      "Kingdom Center",
+      "Al Mamlaka"
+    ],
+    "reject": [
+      "Al Faisaliah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_Centre",
+    "checked": true
+  },
+  {
+    "id": "sa-031",
+    "text": "Which huge clock tower overlooks the Grand Mosque?",
+    "answer": "Abraj Al Bait",
+    "accept": [
+      "Makkah Clock Tower",
+      "Clock Towers",
+      "Mecca Clock Tower",
+      "Clock Tower",
+      "Abraj Al-Bait"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Clock_Towers",
+    "checked": true
+  },
+  {
+    "id": "sa-032",
+    "text": "Which historic Jeddah district has coral houses with wooden balconies?",
+    "answer": "Al-Balad",
+    "accept": [
+      "Al Balad",
+      "Balad",
+      "Albalad"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Balad%2C_Jeddah",
+    "checked": true
+  },
+  {
+    "id": "sa-033",
+    "text": "Which causeway links the kingdom to Bahrain?",
+    "answer": "King Fahd",
+    "accept": [
+      "King Fahd Causeway"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_Fahd_Causeway",
+    "checked": true
+  },
+  {
+    "id": "sa-034",
+    "text": "Which eastern city sits beside Khobar and Dhahran?",
+    "answer": "Dammam",
+    "accept": [
+      "Ad Dammam"
+    ],
+    "reject": [
+      "Jubail"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dammam",
+    "checked": true
+  },
+  {
+    "id": "sa-035",
+    "text": "Which archipelago in the Red Sea has old pearl merchants' houses?",
+    "answer": "Farasan",
+    "accept": [
+      "Farasan Islands"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Farasan_Islands",
+    "checked": true
+  },
+  {
+    "id": "sa-036",
+    "text": "Which mountain range runs along Arabia's Red Sea side?",
+    "answer": "Sarawat",
+    "accept": [
+      "Sarawat Mountains",
+      "Asir Mountains"
+    ],
+    "reject": [
+      "Tuwaiq"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sarawat_Mountains",
+    "checked": true
+  },
+  {
+    "id": "sa-037",
+    "text": "A clifftop near Riyadh is called the Edge of what?",
+    "answer": "The World",
+    "accept": [
+      "World",
+      "Edge of the World",
+      "The Edge of the World",
+      "Earth",
+      "The Earth"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuwaiq",
+    "checked": true
+  },
+  {
+    "id": "sa-038",
+    "text": "Which fountain is the tallest of its kind in the world?",
+    "answer": "King Fahd",
+    "accept": [
+      "King Fahd's Fountain",
+      "Jeddah Fountain",
+      "King Fahd Fountain",
+      "Jeddah"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_Fahd's_Fountain",
+    "checked": true
+  },
+  {
+    "id": "sa-039",
+    "text": "Which rock art region near Hail is a World Heritage Site?",
+    "answer": "Jubbah",
+    "accept": [
+      "Hail",
+      "Ha'il",
+      "Shuwaymis"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rock_Art_of_Hail_Province",
+    "checked": true
+  },
+  {
+    "id": "sa-040",
+    "text": "Which volcanic crater with a white salt floor lies near Taif?",
+    "answer": "Al Wahbah",
+    "accept": [
+      "Wahbah",
+      "Al Wa'bah",
+      "Wabah",
+      "Wahba",
+      "Al Wahbah Crater"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Wahbah_crater",
+    "checked": true
+  },
+  {
+    "id": "sa-041",
+    "text": "How many regions is Saudi Arabia divided into?",
+    "answer": "13",
+    "accept": [
+      "Thirteen"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-042",
+    "text": "Which island country is joined to Saudi Arabia by a causeway?",
+    "answer": "Bahrain",
+    "accept": [],
+    "reject": [
+      "Qatar",
+      "Kuwait"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/King_Fahd_Causeway",
+    "checked": true
+  },
+  {
+    "id": "sa-043",
+    "text": "What is the football team nicknamed?",
+    "answer": "Green Falcons",
+    "accept": [
+      "The Green Falcons",
+      "Falcons",
+      "Al-Suqour"
+    ],
+    "reject": [
+      "Eagles"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sa-044",
+    "text": "Which champions did Saudi Arabia beat at the 2022 World Cup?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C",
+    "checked": true
+  },
+  {
+    "id": "sa-045",
+    "text": "Who scored the winner against Argentina and somersaulted?",
+    "answer": "Al-Dawsari",
+    "accept": [
+      "Salem Al-Dawsari",
+      "Salem Al Dawsari",
+      "Al Dawsari",
+      "Dawsari",
+      "Salem"
+    ],
+    "reject": [
+      "Al-Shehri"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salem_Al-Dawsari",
+    "checked": true
+  },
+  {
+    "id": "sa-046",
+    "text": "Which club did Cristiano Ronaldo join in 2023?",
+    "answer": "Al-Nassr",
+    "accept": [
+      "Al Nassr",
+      "Nassr",
+      "Al Nasr"
+    ],
+    "reject": [
+      "Al-Hilal"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "checked": true
+  },
+  {
+    "id": "sa-047",
+    "text": "Which Riyadh club plays in blue?",
+    "answer": "Al-Hilal",
+    "accept": [
+      "Al Hilal",
+      "Hilal"
+    ],
+    "reject": [
+      "Al-Nassr"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC",
+    "checked": true
+  },
+  {
+    "id": "sa-048",
+    "text": "Which Jeddah club wears yellow and black?",
+    "answer": "Al-Ittihad",
+    "accept": [
+      "Al Ittihad",
+      "Ittihad"
+    ],
+    "reject": [
+      "Al-Ahli"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)",
+    "checked": true
+  },
+  {
+    "id": "sa-049",
+    "text": "Which Jeddah club plays in green?",
+    "answer": "Al-Ahli",
+    "accept": [
+      "Al Ahli",
+      "Ahli"
+    ],
+    "reject": [
+      "Al-Ittihad"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC",
+    "checked": true
+  },
+  {
+    "id": "sa-050",
+    "text": "Which keeper starred against Argentina in 2022?",
+    "answer": "Al-Owais",
+    "accept": [
+      "Mohammed Al-Owais",
+      "Al Owais",
+      "Owais"
+    ],
+    "reject": [
+      "Al-Deayea"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Al-Owais",
+    "checked": true
+  },
+  {
+    "id": "sa-051",
+    "text": "Whose solo run beat Belgium at the 1994 World Cup?",
+    "answer": "Al-Owairan",
+    "accept": [
+      "Saeed Al-Owairan",
+      "Al Owairan",
+      "Owairan",
+      "Saeed Al Owairan"
+    ],
+    "reject": [
+      "Al-Jaber"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saeed_Al-Owairan",
+    "checked": true
+  },
+  {
+    "id": "sa-052",
+    "text": "Which striker played at four World Cups?",
+    "answer": "Al-Jaber",
+    "accept": [
+      "Sami Al-Jaber",
+      "Sami Al Jaber",
+      "Al Jaber",
+      "Sami"
+    ],
+    "reject": [
+      "Majed Abdullah"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sami_Al-Jaber",
+    "checked": true
+  },
+  {
+    "id": "sa-053",
+    "text": "Which goalkeeper won over 170 caps?",
+    "answer": "Al-Deayea",
+    "accept": [
+      "Mohamed Al-Deayea",
+      "Mohammed Al-Deayea",
+      "Al Deayea",
+      "Deayea"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Al-Deayea",
+    "checked": true
+  },
+  {
+    "id": "sa-054",
+    "text": "Which striker was called the Arabian Pelé?",
+    "answer": "Majed Abdullah",
+    "accept": [
+      "Majed"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Majed_Abdullah",
+    "checked": true
+  },
+  {
+    "id": "sa-055",
+    "text": "Which year's men's World Cup will Saudi Arabia host?",
+    "answer": "2034",
+    "accept": [],
+    "reject": [
+      "2030"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "sa-056",
+    "text": "Which hurdler won the first Saudi Olympic medal?",
+    "answer": "Somayli",
+    "accept": [
+      "Hadi Souan Somayli",
+      "Al-Somaily",
+      "Hadi Al-Somaily",
+      "Hadi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hadi_Soua'an_Al-Somaily",
+    "checked": true
+  },
+  {
+    "id": "sa-057",
+    "text": "Which desert rally moved to Saudi Arabia in 2020?",
+    "answer": "Dakar",
+    "accept": [
+      "Dakar Rally",
+      "The Dakar",
+      "Paris-Dakar"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dakar_Rally",
+    "checked": true
+  },
+  {
+    "id": "sa-058",
+    "text": "Which city hosts the Saudi Formula One Grand Prix?",
+    "answer": "Jeddah",
+    "accept": [],
+    "reject": [
+      "Riyadh"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabian_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "sa-059",
+    "text": "Which animals race with robot jockeys?",
+    "answer": "Camels",
+    "accept": [
+      "Camel"
+    ],
+    "reject": [
+      "Horses"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camel_racing",
+    "checked": true
+  },
+  {
+    "id": "sa-060",
+    "text": "Which hunting bird is a national passion?",
+    "answer": "Falcon",
+    "accept": [
+      "Falcons",
+      "Saker falcon",
+      "The falcon"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Falconry",
+    "checked": true
+  },
+  {
+    "id": "sa-061",
+    "text": "Which boxer beat Tyson Fury in Riyadh in 2024?",
+    "answer": "Usyk",
+    "accept": [
+      "Oleksandr Usyk"
+    ],
+    "reject": [
+      "Anthony Joshua"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Oleksandr_Usyk",
+    "checked": true
+  },
+  {
+    "id": "sa-062",
+    "text": "Which horse race in Riyadh is the world's richest?",
+    "answer": "Saudi Cup",
+    "accept": [
+      "The Saudi Cup"
+    ],
+    "reject": [
+      "Dubai World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Cup",
+    "checked": true
+  },
+  {
+    "id": "sa-063",
+    "text": "Which rice and meat dish is the national dish?",
+    "answer": "Kabsa",
+    "accept": [
+      "Machboos",
+      "Kabsah"
+    ],
+    "reject": [
+      "Mandi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabsa",
+    "checked": true
+  },
+  {
+    "id": "sa-064",
+    "text": "Which fruit is served with Arabic coffee?",
+    "answer": "Dates",
+    "accept": [
+      "Date",
+      "Tamr"
+    ],
+    "reject": [
+      "Figs"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arabic_coffee",
+    "checked": true
+  },
+  {
+    "id": "sa-065",
+    "text": "Which spice flavours Saudi coffee?",
+    "answer": "Cardamom",
+    "accept": [
+      "Hel",
+      "Hail"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arabic_coffee",
+    "checked": true
+  },
+  {
+    "id": "sa-066",
+    "text": "What is the Arabic coffee pot called?",
+    "answer": "Dallah",
+    "accept": [
+      "Dalla"
+    ],
+    "reject": [
+      "Finjan"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dallah_(coffee_pot)",
+    "checked": true
+  },
+  {
+    "id": "sa-067",
+    "text": "Which pit-cooked meat and rice came from Yemen?",
+    "answer": "Mandi",
+    "accept": [],
+    "reject": [
+      "Kabsa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mandi_(food)",
+    "checked": true
+  },
+  {
+    "id": "sa-068",
+    "text": "Which chicken and garlic wrap from Jeddah has a cult following?",
+    "answer": "Al Baik",
+    "accept": [
+      "Albaik",
+      "AlBaik",
+      "Broast"
+    ],
+    "reject": [
+      "KFC"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Albaik",
+    "checked": true
+  },
+  {
+    "id": "sa-069",
+    "text": "Which stuffed folded pastry is a Hejazi Ramadan favourite?",
+    "answer": "Mutabbaq",
+    "accept": [
+      "Mutabbak",
+      "Motabbag",
+      "Mtabbaq",
+      "Murtabak"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Murtabak",
+    "checked": true
+  },
+  {
+    "id": "sa-070",
+    "text": "Which wheat and meat porridge is a Ramadan staple?",
+    "answer": "Harees",
+    "accept": [
+      "Hareesa",
+      "Jareesh",
+      "Jarish"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harees",
+    "checked": true
+  },
+  {
+    "id": "sa-071",
+    "text": "Which date-filled biscuits are baked for Eid?",
+    "answer": "Maamoul",
+    "accept": [
+      "Ma'amoul",
+      "Mamoul",
+      "Kleija",
+      "Kleicha"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ma'amoul",
+    "checked": true
+  },
+  {
+    "id": "sa-072",
+    "text": "Which bread soaked in meat stew was praised by the Prophet?",
+    "answer": "Tharid",
+    "accept": [
+      "Thareed",
+      "Tharida",
+      "Thurid"
+    ],
+    "reject": [
+      "Saleeg"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tharid",
+    "checked": true
+  },
+  {
+    "id": "sa-073",
+    "text": "Which creamy white rice dish comes from Taif?",
+    "answer": "Saleeg",
+    "accept": [
+      "Saleek",
+      "Salig"
+    ],
+    "reject": [
+      "Kabsa"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saleeg",
+    "checked": true
+  },
+  {
+    "id": "sa-074",
+    "text": "Which fried dough balls are drizzled with syrup?",
+    "answer": "Luqaimat",
+    "accept": [
+      "Luqaymat",
+      "Awama",
+      "Lugaimat",
+      "Loukoumades"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lokma",
+    "checked": true
+  },
+  {
+    "id": "sa-075",
+    "text": "Which mashed fava beans are eaten for breakfast?",
+    "answer": "Ful",
+    "accept": [
+      "Foul",
+      "Ful medames",
+      "Fool",
+      "Foul medames"
+    ],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ful_medames",
+    "checked": true
+  },
+  {
+    "id": "sa-076",
+    "text": "What pastry triangles fill every iftar table?",
+    "answer": "Sambusa",
+    "accept": [
+      "Samosa",
+      "Sambousek",
+      "Sambosa",
+      "Samboosa"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Samosa",
+    "checked": true
+  },
+  {
+    "id": "sa-077",
+    "text": "Which water from a well in Mecca do pilgrims bring home?",
+    "answer": "Zamzam",
+    "accept": [
+      "Zam zam",
+      "Zamzam water"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zamzam_Well",
+    "checked": true
+  },
+  {
+    "id": "sa-078",
+    "text": "What is the sword dance of Najd called?",
+    "answer": "Ardah",
+    "accept": [
+      "Al Ardah",
+      "Ardha",
+      "Saudi ardah",
+      "Arda"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ardah",
+    "checked": true
+  },
+  {
+    "id": "sa-079",
+    "text": "What is the men's long white robe called?",
+    "answer": "Thobe",
+    "accept": [
+      "Thawb",
+      "Thob",
+      "Dishdasha"
+    ],
+    "reject": [
+      "Bisht"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thawb",
+    "checked": true
+  },
+  {
+    "id": "sa-080",
+    "text": "What red-and-white checked headscarf do men wear?",
+    "answer": "Shemagh",
+    "accept": [
+      "Ghutra",
+      "Keffiyeh",
+      "Shmagh"
+    ],
+    "reject": [
+      "Agal"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Keffiyeh",
+    "checked": true
+  },
+  {
+    "id": "sa-081",
+    "text": "What black cord holds the headscarf in place?",
+    "answer": "Agal",
+    "accept": [
+      "Egal",
+      "Iqal",
+      "Igal"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Agal_(accessory)",
+    "checked": true
+  },
+  {
+    "id": "sa-082",
+    "text": "What cloak with gold trim is worn at weddings?",
+    "answer": "Bisht",
+    "accept": [
+      "Mishlah"
+    ],
+    "reject": [
+      "Thobe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bisht_(clothing)",
+    "checked": true
+  },
+  {
+    "id": "sa-083",
+    "text": "What black outer robe do women wear?",
+    "answer": "Abaya",
+    "accept": [
+      "Abayah"
+    ],
+    "reject": [
+      "Thobe"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abaya",
+    "checked": true
+  },
+  {
+    "id": "sa-084",
+    "text": "Which women's wall painting art comes from Asir?",
+    "answer": "Qatt",
+    "accept": [
+      "Al-Qatt Al-Asiri",
+      "Al Qatt",
+      "Al-Qatt",
+      "Qatt Asiri"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al-Qatt_Al-Asiri",
+    "checked": true
+  },
+  {
+    "id": "sa-085",
+    "text": "What is geometric Bedouin weaving called?",
+    "answer": "Al Sadu",
+    "accept": [
+      "Sadu",
+      "Al-Sadu"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Sadu",
+    "checked": true
+  },
+  {
+    "id": "sa-086",
+    "text": "Which singer is called the Artist of the Arabs?",
+    "answer": "Mohammed Abdu",
+    "accept": [
+      "Mohammed Abdo",
+      "Mohamed Abdu",
+      "Abdu",
+      "Mohammed Abdou"
+    ],
+    "reject": [
+      "Talal Maddah"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Abdu",
+    "checked": true
+  },
+  {
+    "id": "sa-087",
+    "text": "Which singer was known as the Earth's Voice?",
+    "answer": "Talal Maddah",
+    "accept": [
+      "Maddah",
+      "Talal"
+    ],
+    "reject": [
+      "Mohammed Abdu"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Talal_Maddah",
+    "checked": true
+  },
+  {
+    "id": "sa-088",
+    "text": "Which film about a girl and a bicycle came out in 2012?",
+    "answer": "Wadjda",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Wadjda",
+    "checked": true
+  },
+  {
+    "id": "sa-089",
+    "text": "Who directed \"Wadjda\"?",
+    "answer": "Al-Mansour",
+    "accept": [
+      "Haifaa al-Mansour",
+      "Haifaa Al Mansour",
+      "Haifa Al Mansour",
+      "Al Mansour",
+      "Mansour"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Haifaa_al-Mansour",
+    "checked": true
+  },
+  {
+    "id": "sa-090",
+    "text": "Which author wrote the \"Cities of Salt\" novels?",
+    "answer": "Munif",
+    "accept": [
+      "Abdul Rahman Munif",
+      "Abdelrahman Munif"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Abdul_Rahman_Munif",
+    "checked": true
+  },
+  {
+    "id": "sa-091",
+    "text": "Which 2005 novel by Rajaa Alsanea follows four young women?",
+    "answer": "Girls of Riyadh",
+    "accept": [
+      "Banat al-Riyadh",
+      "Banat Al Riyadh"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Girls_of_Riyadh",
+    "checked": true
+  },
+  {
+    "id": "sa-092",
+    "text": "Which autumn entertainment festival lights up the capital?",
+    "answer": "Riyadh Season",
+    "accept": [
+      "Riyadh"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Riyadh_Season",
+    "checked": true
+  },
+  {
+    "id": "sa-093",
+    "text": "In which year could cinemas open again after 35 years?",
+    "answer": "2018",
+    "accept": [],
+    "reject": [
+      "2017"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cinema_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-094",
+    "text": "Who was the first Arab and Muslim in space?",
+    "answer": "Prince Sultan",
+    "accept": [
+      "Sultan bin Salman",
+      "Sultan bin Salman Al Saud"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sultan_bin_Salman_Al_Saud",
+    "checked": true
+  },
+  {
+    "id": "sa-095",
+    "text": "Who was the first Saudi woman in space?",
+    "answer": "Barnawi",
+    "accept": [
+      "Rayyanah Barnawi",
+      "Rayana Barnawi",
+      "Rayyanah"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rayyanah_Barnawi",
+    "checked": true
+  },
+  {
+    "id": "sa-096",
+    "text": "Who was the first Saudi woman to climb Everest?",
+    "answer": "Raha Moharrak",
+    "accept": [
+      "Moharrak",
+      "Raha"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Raha_Moharrak",
+    "checked": true
+  },
+  {
+    "id": "sa-097",
+    "text": "Which Saudi-born engineer founded Kingdom Holding?",
+    "answer": "Alwaleed",
+    "accept": [
+      "Prince Alwaleed",
+      "Al-Waleed bin Talal",
+      "Alwaleed bin Talal",
+      "Al Waleed"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al_Waleed_bin_Talal_Al_Saud",
+    "checked": true
+  },
+  {
+    "id": "sa-098",
+    "text": "Which Saudi geologist served as oil minister under King Faisal?",
+    "answer": "Yamani",
+    "accept": [
+      "Ahmed Zaki Yamani",
+      "Zaki Yamani",
+      "Sheikh Yamani"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmed_Zaki_Yamani",
+    "checked": true
+  },
+  {
+    "id": "sa-099",
+    "text": "Which oil company is the kingdom's giant?",
+    "answer": "Aramco",
+    "accept": [
+      "Saudi Aramco"
+    ],
+    "reject": [
+      "SABIC"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Aramco",
+    "checked": true
+  },
+  {
+    "id": "sa-100",
+    "text": "What colour is the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-101",
+    "text": "What weapon is on the flag?",
+    "answer": "Sword",
+    "accept": [
+      "A sword",
+      "Saif"
+    ],
+    "reject": [
+      "Dagger"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-102",
+    "text": "What tree sits above crossed swords on the emblem?",
+    "answer": "Palm",
+    "accept": [
+      "Palm tree",
+      "Date palm",
+      "A palm"
+    ],
+    "reject": [
+      "Olive"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Saudi_Arabia",
+    "checked": true
+  },
+  {
+    "id": "sa-103",
+    "text": "What currency do people use?",
+    "answer": "Riyal",
+    "accept": [
+      "Saudi riyal",
+      "SAR",
+      "Riyals"
+    ],
+    "reject": [
+      "Dinar",
+      "Dirham"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudi_riyal",
+    "checked": true
+  },
+  {
+    "id": "sa-104",
+    "text": "Which animal is called the ship of the desert?",
+    "answer": "Camel",
+    "accept": [
+      "Camels",
+      "The camel"
+    ],
+    "reject": [
+      "Horse"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camel",
+    "checked": true
+  },
+  {
+    "id": "sa-105",
+    "text": "Which white antelope was saved from extinction?",
+    "answer": "Arabian oryx",
+    "accept": [
+      "Oryx"
+    ],
+    "reject": [
+      "Gazelle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arabian_oryx",
+    "checked": true
+  },
+  {
+    "id": "sa-106",
+    "text": "In which year were women allowed to start driving?",
+    "answer": "2018",
+    "accept": [],
+    "reject": [
+      "2015"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Women_to_drive_movement",
+    "checked": true
+  },
+  {
+    "id": "sa-107",
+    "text": "What is the reform plan named after a year called?",
+    "answer": "Vision 2030",
+    "accept": [
+      "2030"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Vision_2030",
+    "checked": true
+  },
+  {
+    "id": "sa-108",
+    "text": "What five-daily call sounds from every minaret?",
+    "answer": "Adhan",
+    "accept": [
+      "Azan",
+      "Call to prayer",
+      "The call to prayer"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adhan",
+    "checked": true
+  },
+  {
+    "id": "sa-109",
+    "text": "What is the yearly pilgrimage called?",
+    "answer": "Hajj",
+    "accept": [
+      "Haj",
+      "The Hajj"
+    ],
+    "reject": [
+      "Umrah"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hajj",
+    "checked": true
+  },
+  {
+    "id": "sa-110",
+    "text": "What is the lesser pilgrimage, any time of year, called?",
+    "answer": "Umrah",
+    "accept": [
+      "Umra"
+    ],
+    "reject": [
+      "Hajj"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Umrah",
+    "checked": true
+  },
+  {
+    "id": "sa-111",
+    "text": "What do people light to perfume the house?",
+    "answer": "Bakhoor",
+    "accept": [
+      "Bukhoor",
+      "Oud",
+      "Oudh",
+      "Incense",
+      "Bakhour"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Incense",
+    "checked": true
+  },
+  {
+    "id": "sa-112",
+    "text": "Which chewing-stick twig cleans teeth?",
+    "answer": "Miswak",
+    "accept": [
+      "Siwak",
+      "Sewak"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Miswak",
+    "checked": true
+  },
+  {
+    "id": "sa-113",
+    "text": "Which two days make the weekend: Friday and ...?",
+    "answer": "Saturday",
+    "accept": [],
+    "reject": [
+      "Thursday",
+      "Sunday"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Workweek_and_weekend",
+    "checked": true
+  },
+  {
+    "id": "sa-114",
+    "text": "What are fast trains between Mecca and Medina called?",
+    "answer": "Haramain",
+    "accept": [
+      "Haramain train",
+      "Haramain High Speed Railway",
+      "Haramain Express"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Haramain_High_Speed_Railway",
+    "checked": true
+  },
+  {
+    "id": "sa-115",
+    "text": "Which hello means \"peace be upon you\"?",
+    "answer": "Salam alaikum",
+    "accept": [
+      "As-salamu alaykum",
+      "Salam",
+      "Assalamu alaikum",
+      "Salaam",
+      "Assalam alaikum",
+      "Assalamualaikum"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/As-salamu_alaykum",
+    "checked": true
+  }
+]

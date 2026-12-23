@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "lk-001",
+    "text": "In which year did Sri Lanka become independent?",
+    "answer": "1948",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Sri_Lanka)",
+    "checked": true
+  },
+  {
+    "id": "lk-002",
+    "text": "What was Sri Lanka called until 1972?",
+    "answer": "Ceylon",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dominion_of_Ceylon",
+    "checked": true
+  },
+  {
+    "id": "lk-003",
+    "text": "On which date is Independence Day?",
+    "answer": "4 February",
+    "accept": [
+      "February 4",
+      "4th February",
+      "February 4th"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Independence_Day_(Sri_Lanka)",
+    "checked": true
+  },
+  {
+    "id": "lk-004",
+    "text": "Who was the first prime minister?",
+    "answer": "Senanayake",
+    "accept": [
+      "D. S. Senanayake",
+      "DS Senanayake",
+      "Don Stephen Senanayake"
+    ],
+    "reject": [
+      "Bandaranaike"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/D._S._Senanayake",
+    "checked": true
+  },
+  {
+    "id": "lk-005",
+    "text": "Who was the world's first woman prime minister?",
+    "answer": "Bandaranaike",
+    "accept": [
+      "Sirimavo Bandaranaike",
+      "Sirimavo"
+    ],
+    "reject": [
+      "Indira Gandhi"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sirimavo_Bandaranaike",
+    "checked": true
+  },
+  {
+    "id": "lk-006",
+    "text": "Which Europeans arrived first, in 1505?",
+    "answer": "Portuguese",
+    "accept": [
+      "Portugal",
+      "The Portuguese"
+    ],
+    "reject": [
+      "Dutch",
+      "British"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Ceylon",
+    "checked": true
+  },
+  {
+    "id": "lk-007",
+    "text": "Which European power ruled the coast before the British?",
+    "answer": "Dutch",
+    "accept": [
+      "The Dutch",
+      "Netherlands",
+      "Holland"
+    ],
+    "reject": [
+      "Portuguese"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dutch_Ceylon",
+    "checked": true
+  },
+  {
+    "id": "lk-008",
+    "text": "Which inland kingdom held out until 1815?",
+    "answer": "Kandy",
+    "accept": [
+      "Kingdom of Kandy",
+      "Kandyan Kingdom"
+    ],
+    "reject": [
+      "Jaffna"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kandy",
+    "checked": true
+  },
+  {
+    "id": "lk-009",
+    "text": "Which king built a palace on top of Sigiriya?",
+    "answer": "Kashyapa",
+    "accept": [
+      "Kasyapa",
+      "King Kashyapa",
+      "Kashyapa I"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sigiriya",
+    "checked": true
+  },
+  {
+    "id": "lk-010",
+    "text": "Which ancient city was the first great capital?",
+    "answer": "Anuradhapura",
+    "accept": [],
+    "reject": [
+      "Polonnaruwa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Anuradhapura",
+    "checked": true
+  },
+  {
+    "id": "lk-011",
+    "text": "Which medieval capital followed Anuradhapura?",
+    "answer": "Polonnaruwa",
+    "accept": [],
+    "reject": [
+      "Kandy"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Polonnaruwa",
+    "checked": true
+  },
+  {
+    "id": "lk-012",
+    "text": "Which king said no drop of rain should be wasted?",
+    "answer": "Parakramabahu",
+    "accept": [
+      "Parakramabahu I",
+      "Parakramabahu the Great"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Parakramabahu_I",
+    "checked": true
+  },
+  {
+    "id": "lk-013",
+    "text": "Which ancient chronicle tells the island's early history?",
+    "answer": "Mahavamsa",
+    "accept": [
+      "Mahawamsa",
+      "The Mahavamsa"
+    ],
+    "reject": [
+      "Ramayana"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mah%C4%81va%E1%B9%83sa",
+    "checked": true
+  },
+  {
+    "id": "lk-014",
+    "text": "Who was the last king of Kandy?",
+    "answer": "Vikrama",
+    "accept": [
+      "Vikrama Rajasinha",
+      "Sri Vikrama Rajasinha",
+      "Sri Wickrama Rajasinghe",
+      "Wickrama Rajasinghe",
+      "Wickrama",
+      "Rajasinha"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sri_Vikrama_Rajasinha",
+    "checked": true
+  },
+  {
+    "id": "lk-015",
+    "text": "What is the largest city and commercial capital?",
+    "answer": "Colombo",
+    "accept": [],
+    "reject": [
+      "Kandy"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Colombo",
+    "checked": true
+  },
+  {
+    "id": "lk-016",
+    "text": "What is the official capital, next to Colombo?",
+    "answer": "Kotte",
+    "accept": [
+      "Sri Jayawardenepura Kotte",
+      "Sri Jayewardenepura Kotte",
+      "Jayawardenepura"
+    ],
+    "reject": [
+      "Colombo",
+      "Kandy"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte",
+    "checked": true
+  },
+  {
+    "id": "lk-017",
+    "text": "Which rock fortress rises from the central plains?",
+    "answer": "Sigiriya",
+    "accept": [
+      "Lion Rock"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sigiriya",
+    "checked": true
+  },
+  {
+    "id": "lk-018",
+    "text": "Which hill city holds the Temple of the Tooth?",
+    "answer": "Kandy",
+    "accept": [],
+    "reject": [
+      "Nuwara Eliya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Temple_of_the_Tooth",
+    "checked": true
+  },
+  {
+    "id": "lk-019",
+    "text": "Which southern city has a walled Dutch fort?",
+    "answer": "Galle",
+    "accept": [
+      "Galle Fort"
+    ],
+    "reject": [
+      "Matara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Galle_Fort",
+    "checked": true
+  },
+  {
+    "id": "lk-020",
+    "text": "Which city is the heart of the Northern Province?",
+    "answer": "Jaffna",
+    "accept": [],
+    "reject": [
+      "Trincomalee"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jaffna",
+    "checked": true
+  },
+  {
+    "id": "lk-021",
+    "text": "Which cool hill town is called Little England?",
+    "answer": "Nuwara Eliya",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+    "checked": true
+  },
+  {
+    "id": "lk-022",
+    "text": "Which hill village has the Nine Arch Bridge?",
+    "answer": "Ella",
+    "accept": [],
+    "reject": [
+      "Haputale"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nine_Arch_Bridge",
+    "checked": true
+  },
+  {
+    "id": "lk-023",
+    "text": "Which holy mountain has a famous footprint on top?",
+    "answer": "Adam's Peak",
+    "accept": [
+      "Sri Pada",
+      "Adams Peak",
+      "Samanala Kanda"
+    ],
+    "reject": [
+      "Pidurutalagala"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adam's_Peak",
+    "checked": true
+  },
+  {
+    "id": "lk-024",
+    "text": "What is the highest mountain?",
+    "answer": "Pidurutalagala",
+    "accept": [
+      "Mount Pedro",
+      "Piduruthalagala"
+    ],
+    "reject": [
+      "Adam's Peak"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pidurutalagala",
+    "checked": true
+  },
+  {
+    "id": "lk-025",
+    "text": "What is the longest river?",
+    "answer": "Mahaweli",
+    "accept": [
+      "Mahaweli Ganga",
+      "Mahaweli River"
+    ],
+    "reject": [
+      "Kelani"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mahaweli_River",
+    "checked": true
+  },
+  {
+    "id": "lk-026",
+    "text": "Which national park is best known for leopards?",
+    "answer": "Yala",
+    "accept": [
+      "Yala National Park"
+    ],
+    "reject": [
+      "Udawalawe"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yala_National_Park",
+    "checked": true
+  },
+  {
+    "id": "lk-027",
+    "text": "Which national park hosts the great elephant gathering?",
+    "answer": "Minneriya",
+    "accept": [
+      "Minneriya National Park"
+    ],
+    "reject": [
+      "Yala"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Minneriya_National_Park",
+    "checked": true
+  },
+  {
+    "id": "lk-028",
+    "text": "Which rainforest is a World Heritage Site?",
+    "answer": "Sinharaja",
+    "accept": [
+      "Sinharaja Forest",
+      "Sinharaja Forest Reserve"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sinharaja_Forest_Reserve",
+    "checked": true
+  },
+  {
+    "id": "lk-029",
+    "text": "Which eastern bay is loved by surfers?",
+    "answer": "Arugam Bay",
+    "accept": [
+      "Arugam"
+    ],
+    "reject": [
+      "Unawatuna"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arugam_Bay",
+    "checked": true
+  },
+  {
+    "id": "lk-030",
+    "text": "Which eastern port has one of the finest natural harbours?",
+    "answer": "Trincomalee",
+    "accept": [
+      "Trinco"
+    ],
+    "reject": [
+      "Hambantota"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trincomalee",
+    "checked": true
+  },
+  {
+    "id": "lk-031",
+    "text": "Which plateau ends in a cliff called World's End?",
+    "answer": "Horton Plains",
+    "accept": [
+      "Horton Plains National Park"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Horton_Plains_National_Park",
+    "checked": true
+  },
+  {
+    "id": "lk-032",
+    "text": "Which cave temple is covered in Buddha paintings?",
+    "answer": "Dambulla",
+    "accept": [
+      "Dambulla Cave Temple"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dambulla_cave_temple",
+    "checked": true
+  },
+  {
+    "id": "lk-033",
+    "text": "Which town has a famous elephant orphanage?",
+    "answer": "Pinnawala",
+    "accept": [
+      "Pinnawela"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pinnawala_Elephant_Orphanage",
+    "checked": true
+  },
+  {
+    "id": "lk-034",
+    "text": "Which narrow sea separates Sri Lanka from India?",
+    "answer": "Palk Strait",
+    "accept": [
+      "Palk"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Palk_Strait",
+    "checked": true
+  },
+  {
+    "id": "lk-035",
+    "text": "What chain of shoals links Mannar to India?",
+    "answer": "Adam's Bridge",
+    "accept": [
+      "Ram Setu",
+      "Rama's Bridge",
+      "Adams Bridge",
+      "Rama Setu"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Adam's_Bridge",
+    "checked": true
+  },
+  {
+    "id": "lk-036",
+    "text": "How many provinces does Sri Lanka have?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "25"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-037",
+    "text": "Which waterfall is the country's tallest?",
+    "answer": "Bambarakanda",
+    "accept": [
+      "Bambarakanda Falls"
+    ],
+    "reject": [
+      "Diyaluma"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bambarakanda_Falls",
+    "checked": true
+  },
+  {
+    "id": "lk-038",
+    "text": "Which gem town's name means \"city of gems\"?",
+    "answer": "Ratnapura",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ratnapura",
+    "checked": true
+  },
+  {
+    "id": "lk-039",
+    "text": "Which twisting Colombo tower looks like a lotus?",
+    "answer": "Lotus Tower",
+    "accept": [
+      "The Lotus Tower",
+      "Colombo Lotus Tower",
+      "Nelum Kuluna"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lotus_Tower",
+    "checked": true
+  },
+  {
+    "id": "lk-040",
+    "text": "Which seafront green in Colombo is loved for kites and snacks?",
+    "answer": "Galle Face",
+    "accept": [
+      "Galle Face Green"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Galle_Face_Green",
+    "checked": true
+  },
+  {
+    "id": "lk-041",
+    "text": "Which southern beach town is famous for whale watching?",
+    "answer": "Mirissa",
+    "accept": [],
+    "reject": [
+      "Hikkaduwa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mirissa",
+    "checked": true
+  },
+  {
+    "id": "lk-042",
+    "text": "Which sport are most Sri Lankans mad about?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-043",
+    "text": "In which year did Sri Lanka win the Cricket World Cup?",
+    "answer": "1996",
+    "accept": [],
+    "reject": [
+      "2011"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "lk-044",
+    "text": "Who captained the 1996 World Cup winners?",
+    "answer": "Ranatunga",
+    "accept": [
+      "Arjuna Ranatunga",
+      "Arjuna"
+    ],
+    "reject": [
+      "Aravinda de Silva"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arjuna_Ranatunga",
+    "checked": true
+  },
+  {
+    "id": "lk-045",
+    "text": "Which bowler took 800 Test wickets?",
+    "answer": "Muralitharan",
+    "accept": [
+      "Muttiah Muralitharan",
+      "Murali",
+      "Muralidaran"
+    ],
+    "reject": [
+      "Shane Warne"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan",
+    "checked": true
+  },
+  {
+    "id": "lk-046",
+    "text": "Who scored 107 not out in the 1996 final?",
+    "answer": "Aravinda",
+    "accept": [
+      "Aravinda de Silva",
+      "De Silva"
+    ],
+    "reject": [
+      "Jayasuriya"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aravinda_de_Silva",
+    "checked": true
+  },
+  {
+    "id": "lk-047",
+    "text": "Which left-hander was the explosive opener of 1996?",
+    "answer": "Jayasuriya",
+    "accept": [
+      "Sanath Jayasuriya",
+      "Sanath"
+    ],
+    "reject": [
+      "Marvan Atapattu"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sanath_Jayasuriya",
+    "checked": true
+  },
+  {
+    "id": "lk-048",
+    "text": "Which wicketkeeper hit four straight World Cup hundreds in 2015?",
+    "answer": "Sangakkara",
+    "accept": [
+      "Kumar Sangakkara",
+      "Sanga"
+    ],
+    "reject": [
+      "Jayawardene"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara",
+    "checked": true
+  },
+  {
+    "id": "lk-049",
+    "text": "Who made 374, the country's highest Test score?",
+    "answer": "Jayawardene",
+    "accept": [
+      "Mahela Jayawardene",
+      "Mahela"
+    ],
+    "reject": [
+      "Sangakkara"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mahela_Jayawardene",
+    "checked": true
+  },
+  {
+    "id": "lk-050",
+    "text": "Which slinging bowler took four wickets in four balls twice?",
+    "answer": "Malinga",
+    "accept": [
+      "Lasith Malinga"
+    ],
+    "reject": [
+      "Chaminda Vaas"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lasith_Malinga",
+    "checked": true
+  },
+  {
+    "id": "lk-051",
+    "text": "Which left-arm quick took eight for 19 in an ODI?",
+    "answer": "Chaminda Vaas",
+    "accept": [
+      "Vaas"
+    ],
+    "reject": [
+      "Malinga"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chaminda_Vaas",
+    "checked": true
+  },
+  {
+    "id": "lk-052",
+    "text": "Which sprinter won Olympic 200m silver in Sydney?",
+    "answer": "Jayasinghe",
+    "accept": [
+      "Susanthika Jayasinghe",
+      "Susanthika"
+    ],
+    "reject": [
+      "Damayanthi Dharsha"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Susanthika_Jayasinghe",
+    "checked": true
+  },
+  {
+    "id": "lk-053",
+    "text": "Who won Ceylon's first Olympic medal, in 1948?",
+    "answer": "Duncan White",
+    "accept": [
+      "White"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Duncan_White",
+    "checked": true
+  },
+  {
+    "id": "lk-054",
+    "text": "Which woman batter made 195 not out in an ODI chase?",
+    "answer": "Athapaththu",
+    "accept": [
+      "Chamari Athapaththu",
+      "Chamari",
+      "Atapattu",
+      "Chamari Atapattu"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chamari_Athapaththu",
+    "checked": true
+  },
+  {
+    "id": "lk-055",
+    "text": "What is the cricket team nicknamed?",
+    "answer": "Lions",
+    "accept": [
+      "The Lions"
+    ],
+    "reject": [
+      "Tigers"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team",
+    "checked": true
+  },
+  {
+    "id": "lk-056",
+    "text": "What traditional bat-and-ball game is played at New Year?",
+    "answer": "Elle",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Elle_(sport)",
+    "checked": true
+  },
+  {
+    "id": "lk-057",
+    "text": "Which bowl-shaped pancake is eaten at breakfast?",
+    "answer": "Hoppers",
+    "accept": [
+      "Hopper",
+      "Appa",
+      "Aappa",
+      "Appam",
+      "Egg hopper"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Appam",
+    "checked": true
+  },
+  {
+    "id": "lk-058",
+    "text": "What are steamed rice-noodle nests called?",
+    "answer": "String hoppers",
+    "accept": [
+      "String hopper",
+      "Indi appa",
+      "Idiyappam"
+    ],
+    "reject": [
+      "Hoppers"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Idiyappam",
+    "checked": true
+  },
+  {
+    "id": "lk-059",
+    "text": "Which chopped roti dish is noisy to make?",
+    "answer": "Kottu",
+    "accept": [
+      "Kottu roti",
+      "Koththu",
+      "Kothu roti",
+      "Kothu"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kottu",
+    "checked": true
+  },
+  {
+    "id": "lk-060",
+    "text": "Which coconut, chilli and onion relish goes with everything?",
+    "answer": "Pol sambol",
+    "accept": [
+      "Sambol",
+      "Pol sambal",
+      "Coconut sambol"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sambal",
+    "checked": true
+  },
+  {
+    "id": "lk-061",
+    "text": "Which rice cooked in coconut milk is made for New Year?",
+    "answer": "Kiribath",
+    "accept": [
+      "Milk rice",
+      "Kiri bath"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kiribath",
+    "checked": true
+  },
+  {
+    "id": "lk-062",
+    "text": "Which export made the hill country famous?",
+    "answer": "Tea",
+    "accept": [
+      "Ceylon tea"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tea_production_in_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-063",
+    "text": "Who started the first tea plantation in 1867?",
+    "answer": "James Taylor",
+    "accept": [
+      "Taylor"
+    ],
+    "reject": [
+      "Thomas Lipton"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/James_Taylor_(tea_planter)",
+    "checked": true
+  },
+  {
+    "id": "lk-064",
+    "text": "Which spice, native to the island, drew European traders?",
+    "answer": "Cinnamon",
+    "accept": [
+      "Ceylon cinnamon"
+    ],
+    "reject": [
+      "Pepper"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cinnamomum_verum",
+    "checked": true
+  },
+  {
+    "id": "lk-065",
+    "text": "What rice meal is baked in a banana leaf?",
+    "answer": "Lamprais",
+    "accept": [
+      "Lump rice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lamprais",
+    "checked": true
+  },
+  {
+    "id": "lk-066",
+    "text": "Which toffee-like oil cake is a New Year sweet?",
+    "answer": "Kavum",
+    "accept": [
+      "Kevum",
+      "Konda kavum"
+    ],
+    "reject": [
+      "Kokis"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kevum",
+    "checked": true
+  },
+  {
+    "id": "lk-067",
+    "text": "Which crisp flower-shaped snack came from the Dutch?",
+    "answer": "Kokis",
+    "accept": [],
+    "reject": [
+      "Kavum"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kokis",
+    "checked": true
+  },
+  {
+    "id": "lk-068",
+    "text": "Which coconut custard pudding has jaggery and cardamom?",
+    "answer": "Watalappan",
+    "accept": [
+      "Wattalapam",
+      "Watalappam",
+      "Vattalappam"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Watalappam",
+    "checked": true
+  },
+  {
+    "id": "lk-069",
+    "text": "Which strong spirit is distilled from coconut flowers?",
+    "answer": "Arrack",
+    "accept": [
+      "Coconut arrack"
+    ],
+    "reject": [
+      "Toddy"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arrack",
+    "checked": true
+  },
+  {
+    "id": "lk-070",
+    "text": "What sweet syrup is poured over buffalo curd?",
+    "answer": "Treacle",
+    "accept": [
+      "Kithul treacle",
+      "Kithul",
+      "Honey"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caryota_urens",
+    "checked": true
+  },
+  {
+    "id": "lk-071",
+    "text": "Which lentil curry is on every table?",
+    "answer": "Parippu",
+    "accept": [
+      "Dhal",
+      "Dal",
+      "Dhal curry"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dal",
+    "checked": true
+  },
+  {
+    "id": "lk-072",
+    "text": "What flatbread is made with grated coconut?",
+    "answer": "Pol roti",
+    "accept": [
+      "Roti",
+      "Coconut roti"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "lk-073",
+    "text": "What soft sweet is made from condensed milk, sugar and cashews?",
+    "answer": "Milk toffee",
+    "accept": [
+      "Kiri toffee",
+      "Toffee"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kiri_aluwa",
+    "checked": true
+  },
+  {
+    "id": "lk-074",
+    "text": "What bright orange coconut is sold for drinking?",
+    "answer": "King coconut",
+    "accept": [
+      "Thambili"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/King_coconut",
+    "checked": true
+  },
+  {
+    "id": "lk-075",
+    "text": "Who wrote and composed the national anthem?",
+    "answer": "Samarakoon",
+    "accept": [
+      "Ananda Samarakoon"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ananda_Samarakoon",
+    "checked": true
+  },
+  {
+    "id": "lk-076",
+    "text": "What is the national anthem called?",
+    "answer": "Sri Lanka Matha",
+    "accept": [
+      "Namo Namo Matha",
+      "Namo Matha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lanka_Matha",
+    "checked": true
+  },
+  {
+    "id": "lk-077",
+    "text": "Who sang the 2021 viral hit \"Manike Mage Hithe\"?",
+    "answer": "Yohani",
+    "accept": [
+      "Yohani de Silva"
+    ],
+    "reject": [
+      "M.I.A."
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yohani",
+    "checked": true
+  },
+  {
+    "id": "lk-078",
+    "text": "Which British rapper with Tamil roots sang \"Paper Planes\"?",
+    "answer": "M.I.A.",
+    "accept": [
+      "MIA",
+      "Mathangi Arulpragasam"
+    ],
+    "reject": [
+      "Yohani"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/M.I.A._(rapper)",
+    "checked": true
+  },
+  {
+    "id": "lk-079",
+    "text": "Which author won the 2022 Booker Prize?",
+    "answer": "Karunatilaka",
+    "accept": [
+      "Shehan Karunatilaka",
+      "Shehan"
+    ],
+    "reject": [
+      "Michael Ondaatje"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Shehan_Karunatilaka",
+    "checked": true
+  },
+  {
+    "id": "lk-080",
+    "text": "Which Colombo-born author wrote \"The English Patient\"?",
+    "answer": "Ondaatje",
+    "accept": [
+      "Michael Ondaatje"
+    ],
+    "reject": [
+      "Karunatilaka"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michael_Ondaatje",
+    "checked": true
+  },
+  {
+    "id": "lk-081",
+    "text": "Which science fiction writer lived in Colombo for decades?",
+    "answer": "Clarke",
+    "accept": [
+      "Arthur C. Clarke",
+      "Arthur Clarke"
+    ],
+    "reject": [
+      "Isaac Asimov"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
+    "checked": true
+  },
+  {
+    "id": "lk-082",
+    "text": "Which architect founded \"tropical modernism\"?",
+    "answer": "Geoffrey Bawa",
+    "accept": [
+      "Bawa"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Geoffrey_Bawa",
+    "checked": true
+  },
+  {
+    "id": "lk-083",
+    "text": "Which film director made \"Gamperaliya\"?",
+    "answer": "Peries",
+    "accept": [
+      "Lester James Peries",
+      "Lester James Pieris"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lester_James_Peries",
+    "checked": true
+  },
+  {
+    "id": "lk-084",
+    "text": "Which film star was called the Queen of Sri Lankan Cinema?",
+    "answer": "Malini Fonseka",
+    "accept": [
+      "Malini"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Malini_Fonseka",
+    "checked": true
+  },
+  {
+    "id": "lk-085",
+    "text": "Which singer is hailed as the maestro of Sinhala music?",
+    "answer": "Amaradeva",
+    "accept": [
+      "W. D. Amaradeva",
+      "Pandit Amaradeva",
+      "WD Amaradeva"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/W._D._Amaradeva",
+    "checked": true
+  },
+  {
+    "id": "lk-086",
+    "text": "Which party music arrived with the Portuguese?",
+    "answer": "Baila",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-087",
+    "text": "Which spinning dance with drums comes from the hills?",
+    "answer": "Kandyan",
+    "accept": [
+      "Kandyan dance",
+      "Kandyan dancing"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kandyan_dance",
+    "checked": true
+  },
+  {
+    "id": "lk-088",
+    "text": "Which August procession in Kandy has decorated elephants?",
+    "answer": "Esala Perahera",
+    "accept": [
+      "Perahera",
+      "Kandy Perahera",
+      "Kandy Esala Perahera"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kandy_Esala_Perahera",
+    "checked": true
+  },
+  {
+    "id": "lk-089",
+    "text": "Which festival lights up lanterns in May?",
+    "answer": "Vesak",
+    "accept": [
+      "Wesak"
+    ],
+    "reject": [
+      "Poson"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Vesak",
+    "checked": true
+  },
+  {
+    "id": "lk-090",
+    "text": "Which carved wooden items are a craft of Ambalangoda?",
+    "answer": "Masks",
+    "accept": [
+      "Mask",
+      "Devil masks"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ambalangoda",
+    "checked": true
+  },
+  {
+    "id": "lk-091",
+    "text": "Which singer and film star was the Nightingale of Sri Lanka?",
+    "answer": "Rukmani Devi",
+    "accept": [
+      "Rukmani"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rukmani_Devi",
+    "checked": true
+  },
+  {
+    "id": "lk-092",
+    "text": "Which blue gem is Ratnapura famous for?",
+    "answer": "Sapphire",
+    "accept": [
+      "Blue sapphire",
+      "Sapphires"
+    ],
+    "reject": [
+      "Ruby"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sapphire",
+    "checked": true
+  },
+  {
+    "id": "lk-093",
+    "text": "Who revived Buddhism and founded the Maha Bodhi Society?",
+    "answer": "Dharmapala",
+    "accept": [
+      "Anagarika Dharmapala"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anagarika_Dharmapala",
+    "checked": true
+  },
+  {
+    "id": "lk-094",
+    "text": "Which American colonel helped start Buddhist schools?",
+    "answer": "Olcott",
+    "accept": [
+      "Henry Steel Olcott",
+      "Henry Olcott",
+      "Colonel Olcott"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Henry_Steel_Olcott",
+    "checked": true
+  },
+  {
+    "id": "lk-095",
+    "text": "Who gave the country free education?",
+    "answer": "Kannangara",
+    "accept": [
+      "C. W. W. Kannangara",
+      "CWW Kannangara"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/C._W._W._Kannangara",
+    "checked": true
+  },
+  {
+    "id": "lk-096",
+    "text": "Which judge became vice-president of the World Court?",
+    "answer": "Weeramantry",
+    "accept": [
+      "Christopher Weeramantry"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Weeramantry",
+    "checked": true
+  },
+  {
+    "id": "lk-097",
+    "text": "Which NASA scientist from Sri Lanka studied Moon rocks?",
+    "answer": "Ponnamperuma",
+    "accept": [
+      "Cyril Ponnamperuma"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cyril_Ponnamperuma",
+    "checked": true
+  },
+  {
+    "id": "lk-098",
+    "text": "What animal holds a sword on the flag?",
+    "answer": "Lion",
+    "accept": [
+      "A lion"
+    ],
+    "reject": [
+      "Tiger"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-099",
+    "text": "Which leaves sit in the corners of the flag?",
+    "answer": "Bo leaves",
+    "accept": [
+      "Bo",
+      "Bo leaf",
+      "Bodhi leaves",
+      "Peepal",
+      "Bodhi",
+      "Fig"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-100",
+    "text": "What currency do people use?",
+    "answer": "Rupee",
+    "accept": [
+      "Sri Lankan rupee",
+      "LKR",
+      "Rupees"
+    ],
+    "reject": [
+      "Taka"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lankan_rupee",
+    "checked": true
+  },
+  {
+    "id": "lk-101",
+    "text": "Which purple-blue flower is the national flower?",
+    "answer": "Water lily",
+    "accept": [
+      "Blue water lily",
+      "Nil manel",
+      "Lily"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nymphaea_nouchali",
+    "checked": true
+  },
+  {
+    "id": "lk-102",
+    "text": "What is the national bird?",
+    "answer": "Junglefowl",
+    "accept": [
+      "Sri Lankan junglefowl",
+      "Jungle fowl",
+      "Wali kukula"
+    ],
+    "reject": [
+      "Peacock"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lankan_junglefowl",
+    "checked": true
+  },
+  {
+    "id": "lk-103",
+    "text": "What is the national tree?",
+    "answer": "Ironwood",
+    "accept": [
+      "Na",
+      "Na tree",
+      "Mesua ferrea",
+      "Ceylon ironwood"
+    ],
+    "reject": [
+      "Bo tree"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mesua_ferrea",
+    "checked": true
+  },
+  {
+    "id": "lk-104",
+    "text": "What are the two official languages: Sinhala and ...?",
+    "answer": "Tamil",
+    "accept": [],
+    "reject": [
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Sri_Lanka",
+    "checked": true
+  },
+  {
+    "id": "lk-105",
+    "text": "What do you call a full moon public holiday?",
+    "answer": "Poya",
+    "accept": [
+      "Poya day"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Poya",
+    "checked": true
+  },
+  {
+    "id": "lk-106",
+    "text": "What are three-wheeled taxis called?",
+    "answer": "Tuk-tuk",
+    "accept": [
+      "Tuk tuk",
+      "Tuktuk",
+      "Three-wheeler",
+      "Threewheeler",
+      "Trishaw"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
+    "checked": true
+  },
+  {
+    "id": "lk-107",
+    "text": "In which month is Sinhala and Tamil New Year?",
+    "answer": "April",
+    "accept": [],
+    "reject": [
+      "January"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sinhalese_New_Year",
+    "checked": true
+  },
+  {
+    "id": "lk-108",
+    "text": "Which holy fig tree in Anuradhapura is over 2,000 years old?",
+    "answer": "Sri Maha Bodhi",
+    "accept": [
+      "Jaya Sri Maha Bodhi",
+      "Bodhi tree",
+      "Bo tree",
+      "Maha Bodhi"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi",
+    "checked": true
+  },
+  {
+    "id": "lk-109",
+    "text": "What wrapped garment do men wear?",
+    "answer": "Sarong",
+    "accept": [
+      "Sarama"
+    ],
+    "reject": [
+      "Lungi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sarong",
+    "checked": true
+  },
+  {
+    "id": "lk-110",
+    "text": "Which town near Negombo has the main international airport?",
+    "answer": "Katunayake",
+    "accept": [],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Katunayake",
+    "checked": true
+  },
+  {
+    "id": "lk-111",
+    "text": "Which big cat hunts at the top of the food chain here?",
+    "answer": "Leopard",
+    "accept": [
+      "Sri Lankan leopard"
+    ],
+    "reject": [
+      "Tiger",
+      "Lion"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sri_Lankan_leopard",
+    "checked": true
+  }
+]

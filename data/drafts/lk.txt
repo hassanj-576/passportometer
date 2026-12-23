@@ -1,0 +1,112 @@
+# text|answer|accept|reject|subject level|page|evidence
+In which year did Sri Lanka become independent?|1948|||hi e|Independence Day (Sri Lanka)|1948
+What was Sri Lanka called until 1972?|Ceylon|||hi e|Dominion of Ceylon|Ceylon
+On which date is Independence Day?|4 February|February 4;4th February;February 4th||hi e|Independence Day (Sri Lanka)|4 February~February 4
+Who was the first prime minister?|Senanayake|D. S. Senanayake;DS Senanayake;Don Stephen Senanayake|Bandaranaike|hi m|D. S. Senanayake|first prime minister
+Who was the world's first woman prime minister?|Bandaranaike|Sirimavo Bandaranaike;Sirimavo|Indira Gandhi|hi e|Sirimavo Bandaranaike|world's first
+Which Europeans arrived first, in 1505?|Portuguese|Portugal;The Portuguese|Dutch;British|hi m|Portuguese Ceylon|1505
+Which European power ruled the coast before the British?|Dutch|The Dutch;Netherlands;Holland|Portuguese|hi m|Dutch Ceylon|Dutch
+Which inland kingdom held out until 1815?|Kandy|Kingdom of Kandy;Kandyan Kingdom|Jaffna|hi m|Kingdom of Kandy|1815
+Which king built a palace on top of Sigiriya?|Kashyapa|Kasyapa;King Kashyapa;Kashyapa I||hi h|Sigiriya|Kashyapa
+Which ancient city was the first great capital?|Anuradhapura||Polonnaruwa|hi m|Anuradhapura|capital
+Which medieval capital followed Anuradhapura?|Polonnaruwa||Kandy|hi h|Polonnaruwa|capital
+Which king said no drop of rain should be wasted?|Parakramabahu|Parakramabahu I;Parakramabahu the Great||hi h|Parakramabahu I|water
+Which ancient chronicle tells the island's early history?|Mahavamsa|Mahawamsa;The Mahavamsa|Ramayana|hi h|Mahavamsa|chronicle
+Who was the last king of Kandy?|Vikrama|Vikrama Rajasinha;Sri Vikrama Rajasinha;Sri Wickrama Rajasinghe;Wickrama Rajasinghe;Wickrama;Rajasinha||hi h|Sri Vikrama Rajasinha of Kandy|last
+What is the largest city and commercial capital?|Colombo||Kandy|pl e|Colombo|commercial capital~largest city
+What is the official capital, next to Colombo?|Kotte|Sri Jayawardenepura Kotte;Sri Jayewardenepura Kotte;Jayawardenepura|Colombo;Kandy|pl h|Sri Jayawardenepura Kotte|capital
+Which rock fortress rises from the central plains?|Sigiriya|Lion Rock||pl e|Sigiriya|rock
+Which hill city holds the Temple of the Tooth?|Kandy||Nuwara Eliya|pl e|Temple of the Tooth|Kandy
+Which southern city has a walled Dutch fort?|Galle|Galle Fort|Matara|pl e|Galle Fort|Dutch
+Which city is the heart of the Northern Province?|Jaffna||Trincomalee|pl e|Jaffna|Northern Province
+Which cool hill town is called Little England?|Nuwara Eliya|||pl e|Nuwara Eliya|Little England
+Which hill village has the Nine Arch Bridge?|Ella||Haputale|pl e|Nine Arch Bridge|Ella
+Which holy mountain has a famous footprint on top?|Adam's Peak|Sri Pada;Adams Peak;Samanala Kanda|Pidurutalagala|pl e|Adam's Peak|footprint
+What is the highest mountain?|Pidurutalagala|Mount Pedro;Piduruthalagala|Adam's Peak|pl h|Pidurutalagala|highest~tallest
+What is the longest river?|Mahaweli|Mahaweli Ganga;Mahaweli River|Kelani|pl m|Mahaweli River|longest
+Which national park is best known for leopards?|Yala|Yala National Park|Udawalawe|pl e|Yala National Park|leopard.{0,60}densit~densit.{0,60}leopard
+Which national park hosts the great elephant gathering?|Minneriya|Minneriya National Park|Yala|pl m|Minneriya National Park|gathering~elephant
+Which rainforest is a World Heritage Site?|Sinharaja|Sinharaja Forest;Sinharaja Forest Reserve||pl m|Sinharaja Forest Reserve|World Heritage
+Which eastern bay is loved by surfers?|Arugam Bay|Arugam|Unawatuna|pl m|Arugam Bay|surf
+Which eastern port has one of the finest natural harbours?|Trincomalee|Trinco|Hambantota|pl m|Trincomalee|harbour
+Which plateau ends in a cliff called World's End?|Horton Plains|Horton Plains National Park||pl m|Horton Plains National Park|World's End
+Which cave temple is covered in Buddha paintings?|Dambulla|Dambulla Cave Temple||pl m|Dambulla cave temple|Dambulla
+Which town has a famous elephant orphanage?|Pinnawala|Pinnawela||pl m|Pinnawala Elephant Orphanage|orphanage
+Which narrow sea separates Sri Lanka from India?|Palk Strait|Palk||pl m|Palk Strait|Sri Lanka
+What chain of shoals links Mannar to India?|Adam's Bridge|Ram Setu;Rama's Bridge;Adams Bridge;Rama Setu||pl h|Adam's Bridge|shoals
+How many provinces does Sri Lanka have?|9|Nine|25|pl m|Provinces of Sri Lanka|nine
+Which waterfall is the country's tallest?|Bambarakanda|Bambarakanda Falls|Diyaluma|pl h|Bambarakanda Falls|tallest
+Which gem town's name means "city of gems"?|Ratnapura|||pl m|Ratnapura|gems
+Which twisting Colombo tower looks like a lotus?|Lotus Tower|The Lotus Tower;Colombo Lotus Tower;Nelum Kuluna||pl e|Lotus Tower|lotus
+Which seafront green in Colombo is loved for kites and snacks?|Galle Face|Galle Face Green||pl e|Galle Face Green|Colombo
+Which southern beach town is famous for whale watching?|Mirissa||Hikkaduwa|pl m|Mirissa|whale
+Which sport are most Sri Lankans mad about?|Cricket||Football|sp e|Sport in Sri Lanka|cricket
+In which year did Sri Lanka win the Cricket World Cup?|1996||2011|sp e|1996 Cricket World Cup|1996
+Who captained the 1996 World Cup winners?|Ranatunga|Arjuna Ranatunga;Arjuna|Aravinda de Silva|sp e|Arjuna Ranatunga|1996
+Which bowler took 800 Test wickets?|Muralitharan|Muttiah Muralitharan;Murali;Muralidaran|Shane Warne|sp e|Muttiah Muralitharan|800
+Who scored 107 not out in the 1996 final?|Aravinda|Aravinda de Silva;De Silva|Jayasuriya|sp m|Aravinda de Silva|107
+Which left-hander was the explosive opener of 1996?|Jayasuriya|Sanath Jayasuriya;Sanath|Marvan Atapattu|sp e|Sanath Jayasuriya|1996
+Which wicketkeeper hit four straight World Cup hundreds in 2015?|Sangakkara|Kumar Sangakkara;Sanga|Jayawardene|sp m|Kumar Sangakkara|four.{0,40}(centur|hundred)
+Who made 374, the country's highest Test score?|Jayawardene|Mahela Jayawardene;Mahela|Sangakkara|sp m|Mahela Jayawardene|374
+Which slinging bowler took four wickets in four balls twice?|Malinga|Lasith Malinga|Chaminda Vaas|sp e|Lasith Malinga|four (consecutive|wickets)
+Which left-arm quick took eight for 19 in an ODI?|Chaminda Vaas|Vaas|Malinga|sp h|Chaminda Vaas|8/19~eight wickets~8 wickets
+Which sprinter won Olympic 200m silver in Sydney?|Jayasinghe|Susanthika Jayasinghe;Susanthika|Damayanthi Dharsha|sp m|Susanthika Jayasinghe|2000
+Who won Ceylon's first Olympic medal, in 1948?|Duncan White|White||sp h|Duncan White|1948
+Which woman batter made 195 not out in an ODI chase?|Athapaththu|Chamari Athapaththu;Chamari;Atapattu;Chamari Atapattu||sp h|Chamari Athapaththu|195
+What is the cricket team nicknamed?|Lions|The Lions|Tigers|sp e|Sri Lanka national cricket team|Lions
+What traditional bat-and-ball game is played at New Year?|Elle|||sp h|Elle (sport)|bat
+Which bowl-shaped pancake is eaten at breakfast?|Hoppers|Hopper;Appa;Aappa;Appam;Egg hopper||fo e|Appam|bowl~hopper
+What are steamed rice-noodle nests called?|String hoppers|String hopper;Indi appa;Idiyappam|Hoppers|fo e|Idiyappam|string hopper
+Which chopped roti dish is noisy to make?|Kottu|Kottu roti;Koththu;Kothu roti;Kothu||fo e|Kottu|roti
+Which coconut, chilli and onion relish goes with everything?|Pol sambol|Sambol;Pol sambal;Coconut sambol||fo e|Sambal|pol sambol
+Which rice cooked in coconut milk is made for New Year?|Kiribath|Milk rice;Kiri bath||fo e|Kiribath|coconut milk
+Which export made the hill country famous?|Tea|Ceylon tea|Coffee|fo e|Tea production in Sri Lanka|tea
+Who started the first tea plantation in 1867?|James Taylor|Taylor|Thomas Lipton|fo h|James Taylor (tea planter)|1867
+Which spice, native to the island, drew European traders?|Cinnamon|Ceylon cinnamon|Pepper|fo e|Cinnamomum verum|Sri Lanka
+What rice meal is baked in a banana leaf?|Lamprais|Lump rice||fo m|Lamprais|lamprais~lomprijst
+Which toffee-like oil cake is a New Year sweet?|Kavum|Kevum;Konda kavum|Kokis|fo m|Kavum|oil
+Which crisp flower-shaped snack came from the Dutch?|Kokis||Kavum|fo h|Kokis|Dutch
+Which coconut custard pudding has jaggery and cardamom?|Watalappan|Wattalapam;Watalappam;Vattalappam||fo m|Watalappam|jaggery
+Which strong spirit is distilled from coconut flowers?|Arrack|Coconut arrack|Toddy|fo m|Arrack|coconut
+What sweet syrup is poured over buffalo curd?|Treacle|Kithul treacle;Kithul;Honey||fo m|Caryota urens|treacle
+Which lentil curry is on every table?|Parippu|Dhal;Dal;Dhal curry||fo e|Dal|parippu
+What flatbread is made with grated coconut?|Pol roti|Roti;Coconut roti||fo e|Sri Lankan cuisine|pol roti~coconut roti
+What soft sweet is made from condensed milk, sugar and cashews?|Milk toffee|Kiri toffee;Toffee||fo m|Milk toffee|Sri Lanka
+What bright orange coconut is sold for drinking?|King coconut|Thambili||fo m|King coconut|orange
+Who wrote and composed the national anthem?|Samarakoon|Ananda Samarakoon||cu m|Ananda Samarakoon|national anthem
+What is the national anthem called?|Sri Lanka Matha|Namo Namo Matha;Namo Matha||cu m|Sri Lanka Matha|anthem
+Who sang the 2021 viral hit "Manike Mage Hithe"?|Yohani|Yohani de Silva|M.I.A.|cu e|Yohani|Manike
+Which British rapper with Tamil roots sang "Paper Planes"?|M.I.A.|MIA;Mathangi Arulpragasam|Yohani|cu e|M.I.A. (rapper)|Paper Planes
+Which author won the 2022 Booker Prize?|Karunatilaka|Shehan Karunatilaka;Shehan|Michael Ondaatje|cu m|Shehan Karunatilaka|2022 Booker
+Which Colombo-born author wrote "The English Patient"?|Ondaatje|Michael Ondaatje|Karunatilaka|cu m|Michael Ondaatje|The English Patient
+Which science fiction writer lived in Colombo for decades?|Clarke|Arthur C. Clarke;Arthur Clarke|Isaac Asimov|cu m|Arthur C. Clarke|Colombo
+Which architect founded "tropical modernism"?|Geoffrey Bawa|Bawa||cu h|Geoffrey Bawa|tropical modernism
+Which film director made "Gamperaliya"?|Peries|Lester James Peries;Lester James Pieris||cu h|Lester James Peries|Gamperaliya
+Which film star was called the Queen of Sri Lankan Cinema?|Malini Fonseka|Malini||cu h|Malini Fonseka|queen of
+Which singer is hailed as the maestro of Sinhala music?|Amaradeva|W. D. Amaradeva;Pandit Amaradeva;WD Amaradeva||cu h|W. D. Amaradeva|Sinhala
+Which party music arrived with the Portuguese?|Baila|||cu e|Music of Sri Lanka|baila
+Which spinning dance with drums comes from the hills?|Kandyan|Kandyan dance;Kandyan dancing||cu m|Kandyan dance|dance
+Which August procession in Kandy has decorated elephants?|Esala Perahera|Perahera;Kandy Perahera;Kandy Esala Perahera||cu e|Kandy Esala Perahera|elephants
+Which festival lights up lanterns in May?|Vesak|Wesak|Poson|cu e|Vesak|lantern
+Which carved wooden items are a craft of Ambalangoda?|Masks|Mask;Devil masks||cu h|Ambalangoda|mask
+Which singer and film star was the Nightingale of Sri Lanka?|Rukmani Devi|Rukmani||cu h|Rukmani Devi|Nightingale
+Which blue gem is Ratnapura famous for?|Sapphire|Blue sapphire;Sapphires|Ruby|cu m|Sapphire|Sri Lanka
+Who revived Buddhism and founded the Maha Bodhi Society?|Dharmapala|Anagarika Dharmapala||pe h|Anagarika Dharmapala|found.{0,60}Maha Bodhi~Maha Bodhi.{0,60}found
+Which American colonel helped start Buddhist schools?|Olcott|Henry Steel Olcott;Henry Olcott;Colonel Olcott||pe h|Henry Steel Olcott|Buddhist
+Who gave the country free education?|Kannangara|C. W. W. Kannangara;CWW Kannangara||pe h|C. W. W. Kannangara|free education
+Which judge became vice-president of the World Court?|Weeramantry|Christopher Weeramantry||pe h|Christopher Weeramantry|International Court
+Which NASA scientist from Sri Lanka studied Moon rocks?|Ponnamperuma|Cyril Ponnamperuma||pe h|Cyril Ponnamperuma|NASA
+What animal holds a sword on the flag?|Lion|A lion|Tiger|ev e|Flag of Sri Lanka|lion
+Which leaves sit in the corners of the flag?|Bo leaves|Bo;Bo leaf;Bodhi leaves;Peepal;Bodhi;Fig||ev m|Flag of Sri Lanka|bo leaves~bodhi~peepal
+What currency do people use?|Rupee|Sri Lankan rupee;LKR;Rupees|Taka|ev e|Sri Lankan rupee|currency
+Which purple-blue flower is the national flower?|Water lily|Blue water lily;Nil manel;Lily|Lotus|ev m|Nymphaea nouchali|national flower
+What is the national bird?|Junglefowl|Sri Lankan junglefowl;Jungle fowl;Wali kukula|Peacock|ev m|Sri Lankan junglefowl|national bird
+What is the national tree?|Ironwood|Na;Na tree;Mesua ferrea;Ceylon ironwood|Bo tree|ev h|Mesua ferrea|national tree
+What are the two official languages: Sinhala and ...?|Tamil||English|ev e|Languages of Sri Lanka|Tamil
+What do you call a full moon public holiday?|Poya|Poya day||ev e|Poya|full moon
+What are three-wheeled taxis called?|Tuk-tuk|Tuk tuk;Tuktuk;Three-wheeler;Threewheeler;Trishaw||ev e|Auto rickshaw|Sri Lanka
+In which month is Sinhala and Tamil New Year?|April||January|ev e|Sinhalese New Year|April
+Which holy fig tree in Anuradhapura is over 2,000 years old?|Sri Maha Bodhi|Jaya Sri Maha Bodhi;Bodhi tree;Bo tree;Maha Bodhi||ev m|Jaya Sri Maha Bodhi|Anuradhapura
+What wrapped garment do men wear?|Sarong|Sarama|Lungi|ev e|Sarong|Sri Lanka
+Which town near Negombo has the main international airport?|Katunayake|||ev h|Katunayake|airport
+Which big cat hunts at the top of the food chain here?|Leopard|Sri Lankan leopard|Tiger;Lion|ev e|Sri Lankan leopard|apex~top predator

@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "np-001",
+    "text": "Which king unified Nepal in the 18th century?",
+    "answer": "Prithvi Narayan",
+    "accept": [
+      "Prithvi Narayan Shah",
+      "Prithvi Narayan Shah Dev"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+    "checked": true
+  },
+  {
+    "id": "np-002",
+    "text": "In which year did Nepal become a republic?",
+    "answer": "2008",
+    "accept": [],
+    "reject": [
+      "1990"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-003",
+    "text": "Which prince born in Lumbini became the Buddha?",
+    "answer": "Siddhartha",
+    "accept": [
+      "Siddhartha Gautama",
+      "Gautama",
+      "Gautam Buddha",
+      "Siddhartha Gautam"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lumbini",
+    "checked": true
+  },
+  {
+    "id": "np-004",
+    "text": "Which family of prime ministers ruled for 104 years?",
+    "answer": "Rana",
+    "accept": [
+      "Ranas",
+      "The Ranas"
+    ],
+    "reject": [
+      "Shah",
+      "Malla"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rana_dynasty",
+    "checked": true
+  },
+  {
+    "id": "np-005",
+    "text": "Who founded the Rana dynasty?",
+    "answer": "Jung Bahadur",
+    "accept": [
+      "Jung Bahadur Rana",
+      "Jang Bahadur",
+      "Jang Bahadur Rana"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jung_Bahadur_Rana",
+    "checked": true
+  },
+  {
+    "id": "np-006",
+    "text": "Which 1816 treaty ended the war with the British?",
+    "answer": "Sugauli",
+    "accept": [
+      "Treaty of Sugauli",
+      "Sugauli Treaty"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli",
+    "checked": true
+  },
+  {
+    "id": "np-007",
+    "text": "Which dynasty built the valley's great durbar squares?",
+    "answer": "Malla",
+    "accept": [
+      "Mallas",
+      "Malla dynasty"
+    ],
+    "reject": [
+      "Rana",
+      "Licchavi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Malla_dynasty_(Nepal)",
+    "checked": true
+  },
+  {
+    "id": "np-008",
+    "text": "Which Nepali princess married the Tibetan king Songtsen Gampo?",
+    "answer": "Bhrikuti",
+    "accept": [
+      "Bhrikuti Devi"
+    ],
+    "reject": [
+      "Sita"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bhrikuti",
+    "checked": true
+  },
+  {
+    "id": "np-009",
+    "text": "Who was the last king of Nepal?",
+    "answer": "Gyanendra",
+    "accept": [
+      "King Gyanendra",
+      "Gyanendra Shah"
+    ],
+    "reject": [
+      "Birendra"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gyanendra_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-010",
+    "text": "From which hill kingdom did Prithvi Narayan Shah come?",
+    "answer": "Gorkha",
+    "accept": [
+      "Gorkha Kingdom"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gorkha_kingdom",
+    "checked": true
+  },
+  {
+    "id": "np-011",
+    "text": "Which general defended Nalapani against the British?",
+    "answer": "Balbhadra",
+    "accept": [
+      "Balbhadra Kunwar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Balbhadra_Kunwar",
+    "checked": true
+  },
+  {
+    "id": "np-012",
+    "text": "Who was the first elected prime minister?",
+    "answer": "B. P. Koirala",
+    "accept": [
+      "BP Koirala",
+      "Koirala",
+      "Bishweshwar Prasad Koirala"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B._P._Koirala",
+    "checked": true
+  },
+  {
+    "id": "np-013",
+    "text": "What is the capital of Nepal?",
+    "answer": "Kathmandu",
+    "accept": [
+      "Katmandu"
+    ],
+    "reject": [
+      "Pokhara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kathmandu",
+    "checked": true
+  },
+  {
+    "id": "np-014",
+    "text": "What is the world's highest mountain?",
+    "answer": "Everest",
+    "accept": [
+      "Mount Everest",
+      "Sagarmatha",
+      "Mt Everest"
+    ],
+    "reject": [
+      "K2",
+      "Annapurna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "checked": true
+  },
+  {
+    "id": "np-015",
+    "text": "What do Nepalis call Mount Everest?",
+    "answer": "Sagarmatha",
+    "accept": [
+      "Sagar Matha"
+    ],
+    "reject": [
+      "Chomolungma",
+      "Everest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "checked": true
+  },
+  {
+    "id": "np-016",
+    "text": "Which lake city sits beneath the Annapurnas?",
+    "answer": "Pokhara",
+    "accept": [],
+    "reject": [
+      "Kathmandu"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pokhara",
+    "checked": true
+  },
+  {
+    "id": "np-017",
+    "text": "Which lake is Pokhara's most famous?",
+    "answer": "Phewa",
+    "accept": [
+      "Phewa Lake",
+      "Fewa",
+      "Phewa Tal",
+      "Fewa Lake"
+    ],
+    "reject": [
+      "Rara",
+      "Begnas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Phewa_Lake",
+    "checked": true
+  },
+  {
+    "id": "np-018",
+    "text": "Which peak is shaped like a fish's tail?",
+    "answer": "Machapuchare",
+    "accept": [
+      "Machhapuchhre",
+      "Machhapuchchhre",
+      "Fishtail",
+      "Fish Tail"
+    ],
+    "reject": [
+      "Ama Dablam"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Machapuchare",
+    "checked": true
+  },
+  {
+    "id": "np-019",
+    "text": "Which was the first 8,000-metre peak ever climbed?",
+    "answer": "Annapurna",
+    "accept": [
+      "Annapurna I",
+      "Annapurna 1"
+    ],
+    "reject": [
+      "Everest"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Annapurna",
+    "checked": true
+  },
+  {
+    "id": "np-020",
+    "text": "Which mountain on the Indian border is the third highest?",
+    "answer": "Kangchenjunga",
+    "accept": [
+      "Kanchenjunga",
+      "Khangchendzonga"
+    ],
+    "reject": [
+      "Lhotse",
+      "Makalu"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kangchenjunga",
+    "checked": true
+  },
+  {
+    "id": "np-021",
+    "text": "Which park in the Terai is famous for rhinos?",
+    "answer": "Chitwan",
+    "accept": [
+      "Chitwan National Park"
+    ],
+    "reject": [
+      "Bardiya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Chitwan_National_Park",
+    "checked": true
+  },
+  {
+    "id": "np-022",
+    "text": "What are the southern lowland plains called?",
+    "answer": "Terai",
+    "accept": [
+      "The Terai",
+      "Tarai",
+      "Madhesh"
+    ],
+    "reject": [
+      "Pahad"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Terai",
+    "checked": true
+  },
+  {
+    "id": "np-023",
+    "text": "Where was the Buddha born?",
+    "answer": "Lumbini",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lumbini",
+    "checked": true
+  },
+  {
+    "id": "np-024",
+    "text": "Which medieval city is known for juju dhau?",
+    "answer": "Bhaktapur",
+    "accept": [
+      "Bhadgaon"
+    ],
+    "reject": [
+      "Patan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhaktapur",
+    "checked": true
+  },
+  {
+    "id": "np-025",
+    "text": "Which city is also called Lalitpur?",
+    "answer": "Patan",
+    "accept": [],
+    "reject": [
+      "Bhaktapur"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lalitpur%2C_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-026",
+    "text": "Which stupa has the Buddha's eyes and many monkeys?",
+    "answer": "Swayambhunath",
+    "accept": [
+      "Swayambhu",
+      "Monkey Temple"
+    ],
+    "reject": [
+      "Boudhanath"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Swayambhunath",
+    "checked": true
+  },
+  {
+    "id": "np-027",
+    "text": "Which huge round stupa is a centre of Tibetan Buddhism?",
+    "answer": "Boudhanath",
+    "accept": [
+      "Boudha",
+      "Bouddha",
+      "Baudhanath"
+    ],
+    "reject": [
+      "Swayambhunath"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boudha_Stupa",
+    "checked": true
+  },
+  {
+    "id": "np-028",
+    "text": "Which Shiva temple stands on the Bagmati?",
+    "answer": "Pashupatinath",
+    "accept": [
+      "Pashupati"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pashupatinath_Temple",
+    "checked": true
+  },
+  {
+    "id": "np-029",
+    "text": "Which river flows through Kathmandu?",
+    "answer": "Bagmati",
+    "accept": [
+      "Bagmati River"
+    ],
+    "reject": [
+      "Koshi"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bagmati_River",
+    "checked": true
+  },
+  {
+    "id": "np-030",
+    "text": "Which town is the gateway airport for Everest?",
+    "answer": "Lukla",
+    "accept": [],
+    "reject": [
+      "Jomsom"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tenzing-Hillary_Airport",
+    "checked": true
+  },
+  {
+    "id": "np-031",
+    "text": "Which Sherpa town is the Khumbu's market hub?",
+    "answer": "Namche",
+    "accept": [
+      "Namche Bazaar",
+      "Namche Bazar"
+    ],
+    "reject": [
+      "Lukla"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Namche_Bazaar",
+    "checked": true
+  },
+  {
+    "id": "np-032",
+    "text": "Which walled former kingdom lies near Tibet?",
+    "answer": "Mustang",
+    "accept": [
+      "Upper Mustang",
+      "Lo Manthang",
+      "Lo"
+    ],
+    "reject": [
+      "Dolpo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Upper_Mustang",
+    "checked": true
+  },
+  {
+    "id": "np-033",
+    "text": "What is Nepal's largest lake?",
+    "answer": "Rara",
+    "accept": [
+      "Rara Lake",
+      "Mahendra Tal"
+    ],
+    "reject": [
+      "Phewa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rara_Lake",
+    "checked": true
+  },
+  {
+    "id": "np-034",
+    "text": "Which very deep turquoise lake lies in Dolpa?",
+    "answer": "Phoksundo",
+    "accept": [
+      "Phoksundo Lake",
+      "Shey Phoksundo"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Phoksundo_Lake",
+    "checked": true
+  },
+  {
+    "id": "np-035",
+    "text": "Which gorge between Dhaulagiri and Annapurna is among the deepest?",
+    "answer": "Kali Gandaki",
+    "accept": [
+      "Kaligandaki",
+      "Kali Gandaki Gorge"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kali_Gandaki_Gorge",
+    "checked": true
+  },
+  {
+    "id": "np-036",
+    "text": "Which town is home to Janaki Mandir?",
+    "answer": "Janakpur",
+    "accept": [
+      "Janakpurdham"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Janaki_Mandir",
+    "checked": true
+  },
+  {
+    "id": "np-037",
+    "text": "Which eastern district grows famous tea?",
+    "answer": "Ilam",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ilam_District",
+    "checked": true
+  },
+  {
+    "id": "np-038",
+    "text": "Which wish-granting temple is reached by cable car in Gorkha?",
+    "answer": "Manakamana",
+    "accept": [
+      "Manakamana Temple"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manakamana_Temple",
+    "checked": true
+  },
+  {
+    "id": "np-039",
+    "text": "Which white tower fell in the 2015 earthquake?",
+    "answer": "Dharahara",
+    "accept": [
+      "Bhimsen Tower",
+      "Dharahara Tower"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dharahara",
+    "checked": true
+  },
+  {
+    "id": "np-040",
+    "text": "How many of the ten highest mountains are in Nepal?",
+    "answer": "8",
+    "accept": [
+      "Eight"
+    ],
+    "reject": [
+      "7",
+      "10"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-041",
+    "text": "How many provinces does Nepal have?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "77"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-042",
+    "text": "Which temple in Mustang is holy to Hindus and Buddhists?",
+    "answer": "Muktinath",
+    "accept": [
+      "Muktinath Temple"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Muktinath",
+    "checked": true
+  },
+  {
+    "id": "np-043",
+    "text": "Which hill-top village is famous for sunrise over the Himalaya?",
+    "answer": "Nagarkot",
+    "accept": [],
+    "reject": [
+      "Sarangkot"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nagarkot",
+    "checked": true
+  },
+  {
+    "id": "np-044",
+    "text": "Which tourist quarter of Kathmandu sells trekking gear?",
+    "answer": "Thamel",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thamel",
+    "checked": true
+  },
+  {
+    "id": "np-045",
+    "text": "What is the national sport?",
+    "answer": "Volleyball",
+    "accept": [],
+    "reject": [
+      "Football",
+      "Cricket",
+      "Dandi biyo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dandi_biyo",
+    "checked": true
+  },
+  {
+    "id": "np-046",
+    "text": "Which Sherpa first climbed Everest in 1953?",
+    "answer": "Tenzing Norgay",
+    "accept": [
+      "Tenzing",
+      "Norgay",
+      "Tenzing Norgay Sherpa"
+    ],
+    "reject": [
+      "Edmund Hillary"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+    "checked": true
+  },
+  {
+    "id": "np-047",
+    "text": "Which New Zealander climbed Everest with Tenzing?",
+    "answer": "Edmund Hillary",
+    "accept": [
+      "Hillary",
+      "Sir Edmund Hillary"
+    ],
+    "reject": [
+      "George Mallory"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+    "checked": true
+  },
+  {
+    "id": "np-048",
+    "text": "Who was the first Nepali woman to climb Everest?",
+    "answer": "Pasang Lhamu",
+    "accept": [
+      "Pasang Lhamu Sherpa",
+      "Pasang Lhamu Sherpa"
+    ],
+    "reject": [
+      "Lhakpa Sherpa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Pasang_Lhamu_Sherpa",
+    "checked": true
+  },
+  {
+    "id": "np-049",
+    "text": "Who captained Nepal at its first T20 World Cup?",
+    "answer": "Paras Khadka",
+    "accept": [
+      "Khadka",
+      "Paras"
+    ],
+    "reject": [
+      "Gyanendra Malla"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Paras_Khadka",
+    "checked": true
+  },
+  {
+    "id": "np-050",
+    "text": "Which climber summited all 14 giants in under seven months?",
+    "answer": "Nirmal Purja",
+    "accept": [
+      "Purja",
+      "Nims",
+      "Nimsdai",
+      "Nims Purja"
+    ],
+    "reject": [
+      "Reinhold Messner"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nirmal_Purja",
+    "checked": true
+  },
+  {
+    "id": "np-051",
+    "text": "Who holds the record for most Everest climbs?",
+    "answer": "Kami Rita",
+    "accept": [
+      "Kami Rita Sherpa"
+    ],
+    "reject": [
+      "Apa Sherpa"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kami_Rita",
+    "checked": true
+  },
+  {
+    "id": "np-052",
+    "text": "Which batter hit an international T20 hundred off 34 balls?",
+    "answer": "Kushal Malla",
+    "accept": [
+      "Malla"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kushal_Malla",
+    "checked": true
+  },
+  {
+    "id": "np-053",
+    "text": "What is the main cricket ground, near Kirtipur?",
+    "answer": "TU ground",
+    "accept": [
+      "TU",
+      "Tribhuvan University",
+      "Tribhuvan University Ground",
+      "TU Cricket Ground"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+    "checked": true
+  },
+  {
+    "id": "np-054",
+    "text": "What is the football stadium in Tripureshwor called?",
+    "answer": "Dasharath",
+    "accept": [
+      "Dasharath Rangasala",
+      "Dashrath Stadium",
+      "Dasarath"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dasharath_Rangasala",
+    "checked": true
+  },
+  {
+    "id": "np-055",
+    "text": "Which stick game was long seen as the national sport?",
+    "answer": "Dandi biyo",
+    "accept": [
+      "Dandi-biyo",
+      "Gulli danda"
+    ],
+    "reject": [
+      "Kabaddi"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dandi_biyo",
+    "checked": true
+  },
+  {
+    "id": "np-056",
+    "text": "Which filled dumplings does everybody love?",
+    "answer": "Momo",
+    "accept": [
+      "Momos",
+      "Mo:mo"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Momo_(food)",
+    "checked": true
+  },
+  {
+    "id": "np-057",
+    "text": "What is the everyday lentils-and-rice meal called?",
+    "answer": "Dal bhat",
+    "accept": [
+      "Daal bhat",
+      "Dal bhaat",
+      "Dal bhat tarkari"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dal_bhat",
+    "checked": true
+  },
+  {
+    "id": "np-058",
+    "text": "Which ring-shaped rice bread is made at Tihar?",
+    "answer": "Sel roti",
+    "accept": [
+      "Sel",
+      "Selroti"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sel_roti",
+    "checked": true
+  },
+  {
+    "id": "np-059",
+    "text": "What fermented dried greens are a national favourite?",
+    "answer": "Gundruk",
+    "accept": [],
+    "reject": [
+      "Sinki"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gundruk",
+    "checked": true
+  },
+  {
+    "id": "np-060",
+    "text": "Which thick flour porridge replaces rice in the hills?",
+    "answer": "Dhindo",
+    "accept": [
+      "Dhido",
+      "Dhedo"
+    ],
+    "reject": [
+      "Dal bhat"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dhindo",
+    "checked": true
+  },
+  {
+    "id": "np-061",
+    "text": "What is the king of yoghurts from Bhaktapur?",
+    "answer": "Juju dhau",
+    "accept": [
+      "Juju dhou",
+      "King curd"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhaktapur",
+    "checked": true
+  },
+  {
+    "id": "np-062",
+    "text": "Which Newari rice pancake is called Nepali pizza?",
+    "answer": "Chatamari",
+    "accept": [],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chataamari",
+    "checked": true
+  },
+  {
+    "id": "np-063",
+    "text": "Which sweet steamed dumpling is made for full moon in Mangsir?",
+    "answer": "Yomari",
+    "accept": [
+      "Yo mari"
+    ],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yomari",
+    "checked": true
+  },
+  {
+    "id": "np-064",
+    "text": "Which spiced grilled buffalo meat is a Newari snack?",
+    "answer": "Choila",
+    "accept": [
+      "Chhoila",
+      "Chhwela",
+      "Chhoela"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Choila",
+    "checked": true
+  },
+  {
+    "id": "np-065",
+    "text": "Which flattened rice is eaten as a snack?",
+    "answer": "Chiura",
+    "accept": [
+      "Beaten rice",
+      "Baji",
+      "Chiuraa"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flattened_rice",
+    "checked": true
+  },
+  {
+    "id": "np-066",
+    "text": "Which hot millet beer is sipped through a straw?",
+    "answer": "Tongba",
+    "accept": [
+      "Thongba"
+    ],
+    "reject": [
+      "Raksi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tongba",
+    "checked": true
+  },
+  {
+    "id": "np-067",
+    "text": "Which strong home-distilled spirit is poured from high up?",
+    "answer": "Raksi",
+    "accept": [
+      "Rakshi",
+      "Aila"
+    ],
+    "reject": [
+      "Tongba"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Raksi",
+    "checked": true
+  },
+  {
+    "id": "np-068",
+    "text": "Which cloudy rice beer is common in the hills?",
+    "answer": "Chhaang",
+    "accept": [
+      "Chang",
+      "Jaad",
+      "Jand",
+      "Chhyang"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chhaang",
+    "checked": true
+  },
+  {
+    "id": "np-069",
+    "text": "Which noodle soup came down from the Himalaya?",
+    "answer": "Thukpa",
+    "accept": [],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thukpa",
+    "checked": true
+  },
+  {
+    "id": "np-070",
+    "text": "Which instant noodles are munched dry from the pack?",
+    "answer": "Wai Wai",
+    "accept": [
+      "Waiwai"
+    ],
+    "reject": [
+      "Maggi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wai_Wai_(food_brand)",
+    "checked": true
+  },
+  {
+    "id": "np-071",
+    "text": "What hard cheese do people chew for hours?",
+    "answer": "Chhurpi",
+    "accept": [
+      "Churpi",
+      "Durkha"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chhurpi",
+    "checked": true
+  },
+  {
+    "id": "np-072",
+    "text": "Which lentil patty is a Newari street food?",
+    "answer": "Bara",
+    "accept": [
+      "Wo",
+      "Woh"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Newar_cuisine",
+    "checked": true
+  },
+  {
+    "id": "np-073",
+    "text": "Which Nepali-made pickles accompany every meal?",
+    "answer": "Achar",
+    "accept": [
+      "Achaar",
+      "Pickle"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Asian_pickle",
+    "checked": true
+  },
+  {
+    "id": "np-074",
+    "text": "Who is called the Adikavi, or first poet?",
+    "answer": "Bhanubhakta",
+    "accept": [
+      "Bhanubhakta Acharya"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhanubhakta_Acharya",
+    "checked": true
+  },
+  {
+    "id": "np-075",
+    "text": "Which epic did Bhanubhakta translate into Nepali?",
+    "answer": "Ramayana",
+    "accept": [
+      "The Ramayana",
+      "Ramayan"
+    ],
+    "reject": [
+      "Mahabharata"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bhanubhakta_Acharya",
+    "checked": true
+  },
+  {
+    "id": "np-076",
+    "text": "Who wrote \"Muna Madan\"?",
+    "answer": "Devkota",
+    "accept": [
+      "Laxmi Prasad Devkota",
+      "Lakshmi Prasad Devkota"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muna_Madan",
+    "checked": true
+  },
+  {
+    "id": "np-077",
+    "text": "Which singer-king is known as Nepal's Swar Samrat?",
+    "answer": "Narayan Gopal",
+    "accept": [
+      "Narayan Gopal Gurubacharya"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Narayan_Gopal",
+    "checked": true
+  },
+  {
+    "id": "np-078",
+    "text": "Which novelist wrote \"Palpasa Cafe\"?",
+    "answer": "Narayan Wagle",
+    "accept": [
+      "Wagle"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Palpasa_Caf%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "np-079",
+    "text": "Which woman novelist wrote \"Shirish Ko Phool\"?",
+    "answer": "Parijat",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Parijat_(writer)",
+    "checked": true
+  },
+  {
+    "id": "np-080",
+    "text": "Which small bowed instrument do Gandharba singers play?",
+    "answer": "Sarangi",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sarangi",
+    "checked": true
+  },
+  {
+    "id": "np-081",
+    "text": "Which two-headed drum drives folk songs?",
+    "answer": "Madal",
+    "accept": [
+      "Maadal"
+    ],
+    "reject": [
+      "Tabla"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Madal",
+    "checked": true
+  },
+  {
+    "id": "np-082",
+    "text": "Which love song do trekkers all learn?",
+    "answer": "Resham Firiri",
+    "accept": [
+      "Resham Phiriri",
+      "Resham Filili"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Resham_Firiri",
+    "checked": true
+  },
+  {
+    "id": "np-083",
+    "text": "What is the national anthem's first line about hundreds of flowers?",
+    "answer": "Sayaun Thunga",
+    "accept": [
+      "Sayaun Thunga Phulka",
+      "Sayau Thunga"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sayaun_Thunga_Phulka",
+    "checked": true
+  },
+  {
+    "id": "np-084",
+    "text": "Which living goddess is a young girl?",
+    "answer": "Kumari",
+    "accept": [
+      "The Kumari",
+      "Kumari Devi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kumari_(goddess)",
+    "checked": true
+  },
+  {
+    "id": "np-085",
+    "text": "Which Nepal-born actress starred in the Bollywood film \"Dil Se..\"?",
+    "answer": "Manisha Koirala",
+    "accept": [
+      "Manisha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manisha_Koirala",
+    "checked": true
+  },
+  {
+    "id": "np-086",
+    "text": "What is the Nepali film industry nicknamed?",
+    "answer": "Kollywood",
+    "accept": [],
+    "reject": [
+      "Dhallywood",
+      "Bollywood"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Cinema_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-087",
+    "text": "Which bent knife do Gurkhas carry?",
+    "answer": "Khukuri",
+    "accept": [
+      "Kukri",
+      "Khukri"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kukri",
+    "checked": true
+  },
+  {
+    "id": "np-088",
+    "text": "What painted scrolls show Buddhist deities?",
+    "answer": "Thangka",
+    "accept": [
+      "Thanka",
+      "Paubha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Thangka",
+    "checked": true
+  },
+  {
+    "id": "np-089",
+    "text": "Which soldiers from Nepal serve in the British Army?",
+    "answer": "Gurkhas",
+    "accept": [
+      "Gurkha",
+      "Gorkhas",
+      "Gorkha"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gurkha",
+    "checked": true
+  },
+  {
+    "id": "np-090",
+    "text": "Which legendary snowman roams the Himalaya?",
+    "answer": "Yeti",
+    "accept": [
+      "The yeti",
+      "Abominable snowman"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yeti",
+    "checked": true
+  },
+  {
+    "id": "np-091",
+    "text": "Which nun and singer built hospitals with her music?",
+    "answer": "Ani Choying",
+    "accept": [
+      "Ani Choying Drolma",
+      "Choying Drolma"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ani_Choying_Drolma",
+    "checked": true
+  },
+  {
+    "id": "np-092",
+    "text": "Which architect took the pagoda style to Beijing?",
+    "answer": "Araniko",
+    "accept": [
+      "Arniko"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Araniko",
+    "checked": true
+  },
+  {
+    "id": "np-093",
+    "text": "Who founded Maiti Nepal and was a CNN Hero?",
+    "answer": "Koirala",
+    "accept": [
+      "Anuradha Koirala",
+      "Anuradha"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Anuradha_Koirala",
+    "checked": true
+  },
+  {
+    "id": "np-094",
+    "text": "Which eye doctor made cheap cataract lenses?",
+    "answer": "Sanduk Ruit",
+    "accept": [
+      "Ruit",
+      "Dr Sanduk Ruit"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sanduk_Ruit",
+    "checked": true
+  },
+  {
+    "id": "np-095",
+    "text": "Which computer teacher took Wi-Fi to mountain villages?",
+    "answer": "Mahabir Pun",
+    "accept": [
+      "Pun",
+      "Mahabir"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mahabir_Pun",
+    "checked": true
+  },
+  {
+    "id": "np-096",
+    "text": "Who won a CNN Hero award for raising prisoners' children?",
+    "answer": "Pushpa Basnet",
+    "accept": [
+      "Basnet",
+      "Pushpa"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pushpa_Basnet",
+    "checked": true
+  },
+  {
+    "id": "np-097",
+    "text": "Which Everest climber has made ten climbs, a women's record?",
+    "answer": "Lhakpa Sherpa",
+    "accept": [
+      "Lhakpa"
+    ],
+    "reject": [
+      "Pasang Lhamu"
+    ],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lhakpa_Sherpa",
+    "checked": true
+  },
+  {
+    "id": "np-098",
+    "text": "Which people are famed as mountain guides?",
+    "answer": "Sherpa",
+    "accept": [
+      "Sherpas",
+      "The Sherpa"
+    ],
+    "reject": [
+      "Tamang"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sherpa_people",
+    "checked": true
+  },
+  {
+    "id": "np-099",
+    "text": "What makes the flag's shape unique?",
+    "answer": "Two triangles",
+    "accept": [
+      "Triangles",
+      "Not rectangular",
+      "Two pennants",
+      "Triangle",
+      "Not a rectangle"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-100",
+    "text": "What two heavenly bodies are on the flag?",
+    "answer": "Sun and moon",
+    "accept": [
+      "Moon and sun",
+      "Sun moon",
+      "The sun and moon"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "checked": true
+  },
+  {
+    "id": "np-101",
+    "text": "What is the national flower?",
+    "answer": "Rhododendron",
+    "accept": [
+      "Lali gurans",
+      "Laliguras",
+      "Lali Guras",
+      "Gurans"
+    ],
+    "reject": [
+      "Lotus"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rhododendron_arboreum",
+    "checked": true
+  },
+  {
+    "id": "np-102",
+    "text": "What is the national animal?",
+    "answer": "Cow",
+    "accept": [
+      "The cow"
+    ],
+    "reject": [
+      "Yak",
+      "Rhino"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_animals",
+    "checked": true
+  },
+  {
+    "id": "np-103",
+    "text": "What is the national bird?",
+    "answer": "Danphe",
+    "accept": [
+      "Danfe",
+      "Himalayan monal",
+      "Monal",
+      "Impeyan pheasant"
+    ],
+    "reject": [
+      "Peacock"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Himalayan_monal",
+    "checked": true
+  },
+  {
+    "id": "np-104",
+    "text": "What currency do people use?",
+    "answer": "Rupee",
+    "accept": [
+      "Nepali rupee",
+      "Nepalese rupee",
+      "NPR",
+      "Rupees"
+    ],
+    "reject": [
+      "Taka"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nepalese_rupee",
+    "checked": true
+  },
+  {
+    "id": "np-105",
+    "text": "Which 15-day festival is the biggest of the year?",
+    "answer": "Dashain",
+    "accept": [
+      "Bada Dashain",
+      "Vijaya Dashami"
+    ],
+    "reject": [
+      "Tihar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dashain",
+    "checked": true
+  },
+  {
+    "id": "np-106",
+    "text": "Which festival of lights honours crows and dogs?",
+    "answer": "Tihar",
+    "accept": [
+      "Deepawali",
+      "Diwali",
+      "Swanti"
+    ],
+    "reject": [
+      "Dashain"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tihar_(festival)",
+    "checked": true
+  },
+  {
+    "id": "np-107",
+    "text": "What red mark do elders put on your forehead?",
+    "answer": "Tika",
+    "accept": [
+      "Tilak",
+      "Teeka"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dashain",
+    "checked": true
+  },
+  {
+    "id": "np-108",
+    "text": "What greeting is said with palms together?",
+    "answer": "Namaste",
+    "accept": [
+      "Namaskar"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Namaste",
+    "checked": true
+  },
+  {
+    "id": "np-109",
+    "text": "Which patterned cap do men wear?",
+    "answer": "Dhaka topi",
+    "accept": [
+      "Topi",
+      "Nepali topi",
+      "Dhaka"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dhaka_topi",
+    "checked": true
+  },
+  {
+    "id": "np-110",
+    "text": "Which calendar runs about 57 years ahead?",
+    "answer": "Bikram Sambat",
+    "accept": [
+      "Vikram Samvat",
+      "Bikram Samvat",
+      "BS",
+      "B.S."
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vikram_Samvat",
+    "checked": true
+  },
+  {
+    "id": "np-111",
+    "text": "How many minutes past the hour is Nepal's odd time offset?",
+    "answer": "45",
+    "accept": [
+      "Forty-five",
+      "Forty five",
+      "5:45"
+    ],
+    "reject": [
+      "30"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+    "checked": true
+  },
+  {
+    "id": "np-112",
+    "text": "Which colour powder festival arrives in spring?",
+    "answer": "Holi",
+    "accept": [
+      "Fagu",
+      "Fagu Purnima"
+    ],
+    "reject": [
+      "Tihar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Holi",
+    "checked": true
+  },
+  {
+    "id": "np-113",
+    "text": "What language is spoken most?",
+    "answer": "Nepali",
+    "accept": [],
+    "reject": [
+      "Hindi",
+      "Maithili"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nepali_language",
+    "checked": true
+  },
+  {
+    "id": "np-114",
+    "text": "Which women's red-sari fasting festival has dancing?",
+    "answer": "Teej",
+    "accept": [
+      "Haritalika Teej",
+      "Hartalika"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Teej",
+    "checked": true
+  },
+  {
+    "id": "np-115",
+    "text": "Which rain god's chariot is pulled through Patan?",
+    "answer": "Machindranath",
+    "accept": [
+      "Rato Machindranath",
+      "Machhindranath",
+      "Rato Machhindranath",
+      "Bunga Dyah"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Rato_Machindranath_Jatra",
+    "checked": true
+  }
+]

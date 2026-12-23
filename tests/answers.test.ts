@@ -63,6 +63,12 @@ test.each([
   ["za", "hollowed loaf", ["bunny chow", "bunnychow"]],
   ["za", "first human heart", ["Christiaan Barnard", "barnard"]],
   ["za", "traffic lights", ["robot", "robots"]],
+  ["lk", "800 Test wickets", ["Murali", "Muttiah Muralitharan", "muralidharan"]],
+  ["np", "fish's tail", ["machhapuchhre", "Fishtail"]],
+  ["tr", "first president", ["Ataturk", "Mustafa Kemal", "atatürk"]],
+  ["ae", "ski slope", ["Mall of the Emirates", "emirates mall"]],
+  ["eg", "world champion at 20", ["Nour El Sherbini", "el sherbiny"]],
+  ["sa", "peace be upon you", ["assalamu alaikum", "salam", "As-salamu alaykum"]],
 ])("%s: %s accepts natural answers", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(true);
 });
@@ -84,6 +90,9 @@ test.each([
   ["id", "exploded in 1883", ["Tambora"]],
   ["ke", "first president", ["Uhuru Kenyatta", "Moi"]],
   ["za", "national rugby team", ["Proteas"]],
+  ["tr", "capital of Türkiye", ["Istanbul"]],
+  ["ae", "ski slope", ["Dubai Mall"]],
+  ["sa", "170-kilometre", ["Neom"]],
 ])("%s: %s refuses look-alikes", (code, words, typed) => {
   for (const t of typed) expect(isCorrect(ask(code, words), t), t).toBe(false);
 });

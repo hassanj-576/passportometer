@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "ae-001",
+    "text": "In which year was the United Arab Emirates formed?",
+    "answer": "1971",
+    "accept": [],
+    "reject": [
+      "1961"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-002",
+    "text": "Who was the founding father and first president?",
+    "answer": "Sheikh Zayed",
+    "accept": [
+      "Zayed",
+      "Zayed bin Sultan Al Nahyan",
+      "Zayed bin Sultan",
+      "Sheikh Zayed bin Sultan Al Nahyan"
+    ],
+    "reject": [
+      "Sheikh Rashid"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Zayed_bin_Sultan_Al_Nahyan",
+    "checked": true
+  },
+  {
+    "id": "ae-003",
+    "text": "On which date is National Day?",
+    "answer": "2 December",
+    "accept": [
+      "December 2",
+      "2nd December",
+      "December 2nd"
+    ],
+    "reject": [
+      "1 December"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/National_Day_(United_Arab_Emirates)",
+    "checked": true
+  },
+  {
+    "id": "ae-004",
+    "text": "How many emirates joined at first, before Ras Al Khaimah?",
+    "answer": "6",
+    "accept": [
+      "Six"
+    ],
+    "reject": [
+      "7"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-005",
+    "text": "Which emirate joined last, in 1972?",
+    "answer": "Ras Al Khaimah",
+    "accept": [
+      "RAK",
+      "Ras al-Khaimah",
+      "Ras Al-Khaimah"
+    ],
+    "reject": [
+      "Fujairah"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ras_Al_Khaimah",
+    "checked": true
+  },
+  {
+    "id": "ae-006",
+    "text": "What was the region called under British protection?",
+    "answer": "Trucial States",
+    "accept": [
+      "Trucial Coast",
+      "Trucial Oman",
+      "The Trucial States"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Trucial_States",
+    "checked": true
+  },
+  {
+    "id": "ae-007",
+    "text": "What did divers search for before oil?",
+    "answer": "Pearls",
+    "accept": [
+      "Pearl"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pearl_hunting",
+    "checked": true
+  },
+  {
+    "id": "ae-008",
+    "text": "Which emirate did Sheikh Rashid rule while expanding its creek and port?",
+    "answer": "Dubai",
+    "accept": [],
+    "reject": [
+      "Sharjah"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rashid_bin_Saeed_Al_Maktoum",
+    "checked": true
+  },
+  {
+    "id": "ae-009",
+    "text": "In which year did Dubai strike oil?",
+    "answer": "1966",
+    "accept": [],
+    "reject": [
+      "1958"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/History_of_Dubai",
+    "checked": true
+  },
+  {
+    "id": "ae-010",
+    "text": "Which British desert explorer crossed the Empty Quarter and wrote \"Arabian Sands\"?",
+    "answer": "Thesiger",
+    "accept": [
+      "Wilfred Thesiger"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+    "checked": true
+  },
+  {
+    "id": "ae-011",
+    "text": "Which Bedouin confederation from Liwa came to rule Abu Dhabi?",
+    "answer": "Bani Yas",
+    "accept": [
+      "Baniyas",
+      "Beni Yas"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bani_Yas",
+    "checked": true
+  },
+  {
+    "id": "ae-012",
+    "text": "Which jet-black gold fuelled growth from the 1960s?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Gas"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-013",
+    "text": "Which Bronze Age culture is named after an island by Abu Dhabi?",
+    "answer": "Umm Al Nar",
+    "accept": [
+      "Umm an-Nar",
+      "Umm Al-Nar",
+      "Umm an Nar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Umm_Al_Nar_culture",
+    "checked": true
+  },
+  {
+    "id": "ae-014",
+    "text": "What is the capital of the UAE?",
+    "answer": "Abu Dhabi",
+    "accept": [],
+    "reject": [
+      "Dubai"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+    "checked": true
+  },
+  {
+    "id": "ae-015",
+    "text": "What is the biggest city by population?",
+    "answer": "Dubai",
+    "accept": [],
+    "reject": [
+      "Abu Dhabi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubai",
+    "checked": true
+  },
+  {
+    "id": "ae-016",
+    "text": "What is the world's tallest building?",
+    "answer": "Burj Khalifa",
+    "accept": [
+      "The Burj Khalifa",
+      "Burj Dubai"
+    ],
+    "reject": [
+      "Burj Al Arab"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "checked": true
+  },
+  {
+    "id": "ae-017",
+    "text": "Which sail-shaped hotel stands on its own island?",
+    "answer": "Burj Al Arab",
+    "accept": [
+      "Burj al-Arab",
+      "The Burj Al Arab"
+    ],
+    "reject": [
+      "Burj Khalifa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+    "checked": true
+  },
+  {
+    "id": "ae-018",
+    "text": "Which man-made island is shaped like a tree?",
+    "answer": "Palm Jumeirah",
+    "accept": [
+      "The Palm",
+      "The Palm Jumeirah",
+      "Palm",
+      "Palm Island"
+    ],
+    "reject": [
+      "The World"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+    "checked": true
+  },
+  {
+    "id": "ae-019",
+    "text": "How many emirates are there?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "6"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emirates_of_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-020",
+    "text": "Which great white mosque in the capital has 82 domes?",
+    "answer": "Sheikh Zayed",
+    "accept": [
+      "Sheikh Zayed Mosque",
+      "Sheikh Zayed Grand Mosque",
+      "Grand Mosque"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque",
+    "checked": true
+  },
+  {
+    "id": "ae-021",
+    "text": "Which Abu Dhabi museum shares its name with one in Paris?",
+    "answer": "Louvre",
+    "accept": [
+      "The Louvre",
+      "Louvre Abu Dhabi"
+    ],
+    "reject": [
+      "Guggenheim"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Louvre_Abu_Dhabi",
+    "checked": true
+  },
+  {
+    "id": "ae-022",
+    "text": "Who designed the Louvre Abu Dhabi's dome?",
+    "answer": "Jean Nouvel",
+    "accept": [
+      "Nouvel"
+    ],
+    "reject": [
+      "Frank Gehry"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Louvre_Abu_Dhabi",
+    "checked": true
+  },
+  {
+    "id": "ae-023",
+    "text": "Which emirate is the smallest?",
+    "answer": "Ajman",
+    "accept": [],
+    "reject": [
+      "Umm Al Quwain"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emirate_of_Ajman",
+    "checked": true
+  },
+  {
+    "id": "ae-024",
+    "text": "Which emirate is called the cultural capital?",
+    "answer": "Sharjah",
+    "accept": [],
+    "reject": [
+      "Ajman"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sharjah",
+    "checked": true
+  },
+  {
+    "id": "ae-025",
+    "text": "Which emirate lies entirely on the Gulf of Oman?",
+    "answer": "Fujairah",
+    "accept": [
+      "Al Fujairah"
+    ],
+    "reject": [
+      "Ras Al Khaimah"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emirate_of_Fujairah",
+    "checked": true
+  },
+  {
+    "id": "ae-026",
+    "text": "Which emirate has the fewest people?",
+    "answer": "Umm Al Quwain",
+    "accept": [
+      "UAQ",
+      "Umm al-Quwain",
+      "Umm Al Quwein"
+    ],
+    "reject": [
+      "Ajman"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emirate_of_Umm_Al_Quwain",
+    "checked": true
+  },
+  {
+    "id": "ae-027",
+    "text": "What is the country's highest mountain?",
+    "answer": "Jebel Jais",
+    "accept": [
+      "Jebal Jais",
+      "Jabal Jais",
+      "Jais"
+    ],
+    "reject": [
+      "Jebel Hafeet"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Jais",
+    "checked": true
+  },
+  {
+    "id": "ae-028",
+    "text": "Which garden city is Abu Dhabi's inland oasis?",
+    "answer": "Al Ain",
+    "accept": [
+      "Al-Ain"
+    ],
+    "reject": [
+      "Liwa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Al_Ain",
+    "checked": true
+  },
+  {
+    "id": "ae-029",
+    "text": "Which mountain rises beside Al Ain?",
+    "answer": "Jebel Hafeet",
+    "accept": [
+      "Jabal Hafeet",
+      "Jebel Hafit",
+      "Hafeet"
+    ],
+    "reject": [
+      "Jebel Jais"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Hafeet",
+    "checked": true
+  },
+  {
+    "id": "ae-030",
+    "text": "Which saltwater inlet splits old Dubai into Deira and Bur Dubai?",
+    "answer": "Dubai Creek",
+    "accept": [
+      "Creek",
+      "The Creek",
+      "Khor Dubai"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubai_Creek",
+    "checked": true
+  },
+  {
+    "id": "ae-031",
+    "text": "Which Dubai shopping centre holds a huge aquarium?",
+    "answer": "Dubai Mall",
+    "accept": [
+      "The Dubai Mall"
+    ],
+    "reject": [
+      "Mall of the Emirates"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubai_Mall",
+    "checked": true
+  },
+  {
+    "id": "ae-032",
+    "text": "Which shopping mall has an indoor ski slope?",
+    "answer": "The Emirates",
+    "accept": [
+      "Mall of the Emirates",
+      "Mall of Emirates",
+      "Emirates",
+      "Emirates Mall",
+      "MOE"
+    ],
+    "reject": [
+      "Dubai Mall"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ski_Dubai",
+    "checked": true
+  },
+  {
+    "id": "ae-033",
+    "text": "Which giant golden picture-shaped landmark opened in 2018?",
+    "answer": "Dubai Frame",
+    "accept": [
+      "The Frame",
+      "The Dubai Frame",
+      "Frame"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dubai_Frame",
+    "checked": true
+  },
+  {
+    "id": "ae-034",
+    "text": "Which Dubai attraction fills the desert with millions of flowers?",
+    "answer": "Miracle Garden",
+    "accept": [
+      "Dubai Miracle Garden",
+      "The Miracle Garden"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dubai_Miracle_Garden",
+    "checked": true
+  },
+  {
+    "id": "ae-035",
+    "text": "Dubai's ring-shaped museum is the Museum of the ...?",
+    "answer": "Future",
+    "accept": [
+      "The Future",
+      "Museum of the Future",
+      "The Museum of the Future"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Museum_of_the_Future",
+    "checked": true
+  },
+  {
+    "id": "ae-036",
+    "text": "Which island group is shaped like a map of the planet?",
+    "answer": "The World",
+    "accept": [
+      "World",
+      "World Islands",
+      "The World Islands"
+    ],
+    "reject": [
+      "Palm Jumeirah"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_World_(archipelago)",
+    "checked": true
+  },
+  {
+    "id": "ae-037",
+    "text": "Which oasis has towering dunes at the edge of the Empty Quarter?",
+    "answer": "Liwa",
+    "accept": [
+      "Liwa Oasis"
+    ],
+    "reject": [
+      "Al Ain"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Liwa_Oasis",
+    "checked": true
+  },
+  {
+    "id": "ae-038",
+    "text": "Which mountain enclave in Dubai is known for its dam and kayaks?",
+    "answer": "Hatta",
+    "accept": [],
+    "reject": [
+      "Masfout"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hatta%2C_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-039",
+    "text": "Which island near Abu Dhabi has Ferrari World and a race track?",
+    "answer": "Yas Island",
+    "accept": [
+      "Yas"
+    ],
+    "reject": [
+      "Saadiyat"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Yas_Island",
+    "checked": true
+  },
+  {
+    "id": "ae-040",
+    "text": "Which island holds the capital's museum district?",
+    "answer": "Saadiyat",
+    "accept": [
+      "Saadiyat Island"
+    ],
+    "reject": [
+      "Yas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saadiyat_Island",
+    "checked": true
+  },
+  {
+    "id": "ae-041",
+    "text": "Which abandoned pearling village lies in Ras Al Khaimah?",
+    "answer": "Al Jazirah",
+    "accept": [
+      "Al Jazirah Al Hamra",
+      "Jazirat Al Hamra",
+      "Al Jazeera Al Hamra",
+      "Jazirah Al Hamra"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Jazirah_Al_Hamra",
+    "checked": true
+  },
+  {
+    "id": "ae-042",
+    "text": "Which mosque in Fujairah is the country's oldest?",
+    "answer": "Al Bidya",
+    "accept": [
+      "Al Badiyah",
+      "Al Badiyah Mosque",
+      "Al-Bidya",
+      "Bidya",
+      "Al Bidyah"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Bidya_Mosque",
+    "checked": true
+  },
+  {
+    "id": "ae-043",
+    "text": "Which eco-city was built near Abu Dhabi airport?",
+    "answer": "Masdar",
+    "accept": [
+      "Masdar City"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Masdar_City",
+    "checked": true
+  },
+  {
+    "id": "ae-044",
+    "text": "Which world fair did Dubai host in 2021?",
+    "answer": "Expo 2020",
+    "accept": [
+      "Expo",
+      "World Expo",
+      "Expo 2020 Dubai"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Expo_2020",
+    "checked": true
+  },
+  {
+    "id": "ae-045",
+    "text": "What is Dubai's driverless train system called?",
+    "answer": "Dubai Metro",
+    "accept": [
+      "Metro",
+      "The Metro"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubai_Metro",
+    "checked": true
+  },
+  {
+    "id": "ae-046",
+    "text": "Which giant port in Dubai has a hill in its name?",
+    "answer": "Jebel Ali",
+    "accept": [
+      "Jebel Ali Port",
+      "Jabal Ali"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Port_of_Jebel_Ali",
+    "checked": true
+  },
+  {
+    "id": "ae-047",
+    "text": "Which wheel on Bluewaters Island is the world's tallest?",
+    "answer": "Ain Dubai",
+    "accept": [
+      "Dubai Eye",
+      "Ain"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ain_Dubai",
+    "checked": true
+  },
+  {
+    "id": "ae-048",
+    "text": "What is the football team nicknamed?",
+    "answer": "Al Abyad",
+    "accept": [
+      "The Whites",
+      "Al-Abyad",
+      "Eyal Zayed",
+      "Sons of Zayed",
+      "Whites"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ae-049",
+    "text": "In which year did the UAE first play at a World Cup?",
+    "answer": "1990",
+    "accept": [],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ae-050",
+    "text": "Which afro-haired playmaker was Asia's best player in 2016?",
+    "answer": "Omar",
+    "accept": [
+      "Omar Abdulrahman",
+      "Omoory",
+      "Omar Abdulrahman Al Amoudi"
+    ],
+    "reject": [
+      "Ali Mabkhout"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omar_Abdulrahman",
+    "checked": true
+  },
+  {
+    "id": "ae-051",
+    "text": "Who is the national team's record goalscorer?",
+    "answer": "Ali Mabkhout",
+    "accept": [
+      "Mabkhout"
+    ],
+    "reject": [
+      "Omar Abdulrahman"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ali_Mabkhout",
+    "checked": true
+  },
+  {
+    "id": "ae-052",
+    "text": "Which club reached the 2018 Club World Cup final?",
+    "answer": "Al Ain",
+    "accept": [
+      "Al-Ain",
+      "Al Ain FC"
+    ],
+    "reject": [
+      "Al Ahli"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2018_FIFA_Club_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ae-053",
+    "text": "Which English club did Sheikh Mansour buy in 2008?",
+    "answer": "Manchester City",
+    "accept": [
+      "Man City",
+      "City"
+    ],
+    "reject": [
+      "Manchester United"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mansour_bin_Zayed_Al_Nahyan",
+    "checked": true
+  },
+  {
+    "id": "ae-054",
+    "text": "Which circuit hosts the Abu Dhabi Grand Prix?",
+    "answer": "Yas Marina",
+    "accept": [
+      "Yas Marina Circuit",
+      "Yas"
+    ],
+    "reject": [
+      "Jeddah"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
+    "checked": true
+  },
+  {
+    "id": "ae-055",
+    "text": "Which sport's world headquarters moved to Dubai in 2005?",
+    "answer": "Cricket",
+    "accept": [],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/International_Cricket_Council",
+    "checked": true
+  },
+  {
+    "id": "ae-056",
+    "text": "Which emirate's cricket stadium has hosted the most one-day internationals?",
+    "answer": "Sharjah",
+    "accept": [
+      "Sharjah Stadium",
+      "Sharjah Cricket Stadium"
+    ],
+    "reject": [
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sharjah_Cricket_Stadium",
+    "checked": true
+  },
+  {
+    "id": "ae-057",
+    "text": "Who won the UAE's first Olympic medal, in shooting?",
+    "answer": "Al Maktoum",
+    "accept": [
+      "Ahmed Al Maktoum",
+      "Ahmad Al Maktoum",
+      "Ahmed bin Hasher",
+      "Sheikh Ahmed",
+      "Ahmad"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_at_the_Olympics",
+    "checked": true
+  },
+  {
+    "id": "ae-058",
+    "text": "Which richest race night takes place at Meydan?",
+    "answer": "Dubai World Cup",
+    "accept": [
+      "The Dubai World Cup",
+      "World Cup"
+    ],
+    "reject": [
+      "Saudi Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dubai_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "ae-059",
+    "text": "What blue-silk horse racing stable did Sheikh Mohammed found?",
+    "answer": "Godolphin",
+    "accept": [],
+    "reject": [
+      "Coolmore"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Godolphin_(racing)",
+    "checked": true
+  },
+  {
+    "id": "ae-060",
+    "text": "Which long-legged animals race with robot jockeys?",
+    "answer": "Camels",
+    "accept": [
+      "Camel"
+    ],
+    "reject": [
+      "Horses"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camel_racing",
+    "checked": true
+  },
+  {
+    "id": "ae-061",
+    "text": "Which cyclist wins Tours de France for UAE Team Emirates?",
+    "answer": "Pogačar",
+    "accept": [
+      "Tadej Pogačar",
+      "Pogacar",
+      "Tadej Pogacar"
+    ],
+    "reject": [
+      "Jonas Vingegaard"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar",
+    "checked": true
+  },
+  {
+    "id": "ae-062",
+    "text": "What bird of prey is a symbol of the nation?",
+    "answer": "Falcon",
+    "accept": [
+      "Falcons",
+      "The falcon",
+      "Saker falcon"
+    ],
+    "reject": [
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-063",
+    "text": "Which martial art is taught in Abu Dhabi schools?",
+    "answer": "Jiu-jitsu",
+    "accept": [
+      "Jiu jitsu",
+      "Jiujitsu",
+      "Jujitsu",
+      "BJJ",
+      "Brazilian jiu-jitsu"
+    ],
+    "reject": [
+      "Karate"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sport_in_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-064",
+    "text": "Which spiced rice dish with meat or fish is a national favourite?",
+    "answer": "Machboos",
+    "accept": [
+      "Majboos",
+      "Machbous",
+      "Kabsa",
+      "Fogga"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ae-065",
+    "text": "Which wheat and meat porridge is served in Ramadan?",
+    "answer": "Harees",
+    "accept": [
+      "Hareesa",
+      "Harissa"
+    ],
+    "reject": [
+      "Jareesh"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Harees",
+    "checked": true
+  },
+  {
+    "id": "ae-066",
+    "text": "What fried dough balls are soaked in date syrup?",
+    "answer": "Luqaimat",
+    "accept": [
+      "Lugaimat",
+      "Luqaymat",
+      "Legaimat",
+      "Loukoumades"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lokma",
+    "checked": true
+  },
+  {
+    "id": "ae-067",
+    "text": "Which flat, crisp bread is spread with cheese or egg?",
+    "answer": "Regag",
+    "accept": [
+      "Rigag",
+      "Khubz regag",
+      "Raqaq",
+      "Khubz ragag",
+      "Ragag"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ae-068",
+    "text": "Which saffron pancake is eaten with date syrup?",
+    "answer": "Chebab",
+    "accept": [
+      "Chabab",
+      "Chbab",
+      "Khameer"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ae-069",
+    "text": "Which sweet noodles with egg are a breakfast dish?",
+    "answer": "Balaleet",
+    "accept": [
+      "Balalit",
+      "Balaleet noodles"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Balaleet",
+    "checked": true
+  },
+  {
+    "id": "ae-070",
+    "text": "Which milky sweet tea is sold at every cafeteria?",
+    "answer": "Karak",
+    "accept": [
+      "Karak chai",
+      "Chai karak",
+      "Karak tea"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Masala_chai",
+    "checked": true
+  },
+  {
+    "id": "ae-071",
+    "text": "Which grilled meat wrap is the late-night favourite?",
+    "answer": "Shawarma",
+    "accept": [
+      "Shawerma"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shawarma",
+    "checked": true
+  },
+  {
+    "id": "ae-072",
+    "text": "Which fruit is stuffed, dried and served with coffee?",
+    "answer": "Dates",
+    "accept": [
+      "Date"
+    ],
+    "reject": [
+      "Figs"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ae-073",
+    "text": "Which pistachio kunafa bar went viral from Dubai?",
+    "answer": "Dubai chocolate",
+    "accept": [
+      "Dubai bar",
+      "Fix",
+      "Can't Get Knafeh of It",
+      "Dubai chocolate bar"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dubai_chocolate",
+    "checked": true
+  },
+  {
+    "id": "ae-074",
+    "text": "Which popular reef fish is called hamour?",
+    "answer": "Grouper",
+    "accept": [
+      "Hammour",
+      "Orange-spotted grouper"
+    ],
+    "reject": [
+      "Kingfish"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Orange-spotted_grouper",
+    "checked": true
+  },
+  {
+    "id": "ae-075",
+    "text": "Which bread soaked in meat stew is a Ramadan dish?",
+    "answer": "Thareed",
+    "accept": [
+      "Tharid",
+      "Fareed",
+      "Threed"
+    ],
+    "reject": [
+      "Harees"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tharid",
+    "checked": true
+  },
+  {
+    "id": "ae-076",
+    "text": "Which spice gives Arabic coffee its green-gold flavour?",
+    "answer": "Cardamom",
+    "accept": [
+      "Hail",
+      "Hel"
+    ],
+    "reject": [
+      "Cinnamon"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arabic_coffee",
+    "checked": true
+  },
+  {
+    "id": "ae-077",
+    "text": "Which sweet ghee-and-flour dessert is thick and brown?",
+    "answer": "Khabees",
+    "accept": [
+      "Khabisa",
+      "Khabeesa",
+      "Aseeda",
+      "Asida"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ae-078",
+    "text": "Which layered chicken and rice dish is turned upside-down?",
+    "answer": "Maqluba",
+    "accept": [
+      "Makloubeh",
+      "Maqlouba",
+      "Makbous"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maqluba",
+    "checked": true
+  },
+  {
+    "id": "ae-079",
+    "text": "Which Indian-style rice came with traders and stayed?",
+    "answer": "Biryani",
+    "accept": [
+      "Biriyani"
+    ],
+    "reject": [
+      "Machboos"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Biryani",
+    "checked": true
+  },
+  {
+    "id": "ae-080",
+    "text": "What is the national anthem called?",
+    "answer": "Ishy Bilady",
+    "accept": [
+      "Ishi Biladi",
+      "Eishi Bilady",
+      "Eishy Biladi",
+      "Ishy Biladi",
+      "Aishi Biladi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ishi_Biladi",
+    "checked": true
+  },
+  {
+    "id": "ae-081",
+    "text": "Which desert poetry do millions watch on \"Million's Poet\"?",
+    "answer": "Nabati",
+    "accept": [
+      "Nabati poetry"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Million's_Poet",
+    "checked": true
+  },
+  {
+    "id": "ae-082",
+    "text": "Which animated show follows four Dubai grandmothers?",
+    "answer": "Freej",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Freej",
+    "checked": true
+  },
+  {
+    "id": "ae-083",
+    "text": "Which Emirati singer was a judge on \"Arab Idol\"?",
+    "answer": "Ahlam",
+    "accept": [
+      "Ahlam Al Shamsi"
+    ],
+    "reject": [
+      "Balqees"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahlam_(singer)",
+    "checked": true
+  },
+  {
+    "id": "ae-084",
+    "text": "Who sang \"Boshret Kheir\"?",
+    "answer": "Al Jassmi",
+    "accept": [
+      "Hussain Al Jassmi",
+      "Hussain Al Jasmi",
+      "Hussein Al Jassmi",
+      "Al Jasmi",
+      "Jassmi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hussain_Al_Jassmi",
+    "checked": true
+  },
+  {
+    "id": "ae-085",
+    "text": "Which 2015-style Fast film jumped a car between Abu Dhabi towers?",
+    "answer": "Furious 7",
+    "accept": [
+      "Fast and Furious 7",
+      "Fast & Furious 7",
+      "Fast 7"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Furious_7",
+    "checked": true
+  },
+  {
+    "id": "ae-086",
+    "text": "In which \"Mission: Impossible\" film did Tom Cruise climb Burj Khalifa?",
+    "answer": "Ghost Protocol",
+    "accept": [
+      "Mission: Impossible Ghost Protocol",
+      "4",
+      "Mission Impossible 4"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_%E2%80%93_Ghost_Protocol",
+    "checked": true
+  },
+  {
+    "id": "ae-087",
+    "text": "What is the men's long white robe called in the Emirates?",
+    "answer": "Kandura",
+    "accept": [
+      "Kandora",
+      "Dishdasha",
+      "Thobe"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thawb",
+    "checked": true
+  },
+  {
+    "id": "ae-088",
+    "text": "What long black robe do women wear?",
+    "answer": "Abaya",
+    "accept": [
+      "Abayah"
+    ],
+    "reject": [
+      "Kandura"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Abaya",
+    "checked": true
+  },
+  {
+    "id": "ae-089",
+    "text": "What is henna painted on for Eid?",
+    "answer": "Hands",
+    "accept": [
+      "Hand",
+      "The hands",
+      "Hands and feet"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mehndi",
+    "checked": true
+  },
+  {
+    "id": "ae-090",
+    "text": "What traditional wooden boat sails the Gulf?",
+    "answer": "Dhow",
+    "accept": [
+      "Dhows",
+      "Abra"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dhow",
+    "checked": true
+  },
+  {
+    "id": "ae-091",
+    "text": "What small wooden ferry crosses the Creek for one dirham?",
+    "answer": "Abra",
+    "accept": [
+      "Abras"
+    ],
+    "reject": [
+      "Dhow"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abra_(boat)",
+    "checked": true
+  },
+  {
+    "id": "ae-092",
+    "text": "Which woven craft with stripes do Bedouin women make?",
+    "answer": "Al Sadu",
+    "accept": [
+      "Sadu",
+      "Al-Sadu"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Sadu",
+    "checked": true
+  },
+  {
+    "id": "ae-093",
+    "text": "Which literary prize for Arabic novels is based in Abu Dhabi?",
+    "answer": "Arabic Booker",
+    "accept": [
+      "International Prize for Arabic Fiction",
+      "IPAF",
+      "The Arabic Booker"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/International_Prize_for_Arabic_Fiction",
+    "checked": true
+  },
+  {
+    "id": "ae-094",
+    "text": "Who was the first Emirati in space?",
+    "answer": "Al Mansouri",
+    "accept": [
+      "Hazza Al Mansouri",
+      "Hazza al-Mansouri",
+      "Hazzaa Al Mansoori",
+      "Hazza",
+      "Al Mansoori"
+    ],
+    "reject": [
+      "Al Neyadi"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hazza_Al_Mansouri",
+    "checked": true
+  },
+  {
+    "id": "ae-095",
+    "text": "Who made the first Arab spacewalk?",
+    "answer": "Al Neyadi",
+    "accept": [
+      "Sultan Al Neyadi",
+      "Sultan al-Neyadi",
+      "Sultan Alneyadi",
+      "Neyadi"
+    ],
+    "reject": [
+      "Al Mansouri"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sultan_Al_Neyadi",
+    "checked": true
+  },
+  {
+    "id": "ae-096",
+    "text": "Which astronaut was the first Arab woman picked for training?",
+    "answer": "Al Matrooshi",
+    "accept": [
+      "Nora Al Matrooshi",
+      "Nora AlMatrooshi",
+      "Noura Al Matrooshi",
+      "AlMatrooshi"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nora_Al_Matrooshi",
+    "checked": true
+  },
+  {
+    "id": "ae-097",
+    "text": "Which poet-ruler of Dubai wrote \"My Vision\"?",
+    "answer": "Sheikh Mohammed",
+    "accept": [
+      "Mohammed bin Rashid",
+      "Mohammed bin Rashid Al Maktoum",
+      "Mohammed bin Rashid al Maktoum"
+    ],
+    "reject": [
+      "Sheikh Zayed"
+    ],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_bin_Rashid_Al_Maktoum",
+    "checked": true
+  },
+  {
+    "id": "ae-098",
+    "text": "Who is called the Mother of the Nation?",
+    "answer": "Sheikha Fatima",
+    "accept": [
+      "Fatima bint Mubarak",
+      "Sheikha Fatima bint Mubarak",
+      "Fatima"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fatima_bint_Mubarak_Al_Ketbi",
+    "checked": true
+  },
+  {
+    "id": "ae-099",
+    "text": "Which currency is used in the UAE?",
+    "answer": "Dirham",
+    "accept": [
+      "Emirati dirham",
+      "UAE dirham",
+      "AED",
+      "Dirhams"
+    ],
+    "reject": [
+      "Riyal",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_dirham",
+    "checked": true
+  },
+  {
+    "id": "ae-100",
+    "text": "Which colour is the vertical stripe on the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-101",
+    "text": "What three colours form the horizontal stripes: green, white and ...?",
+    "answer": "Black",
+    "accept": [],
+    "reject": [
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates",
+    "checked": true
+  },
+  {
+    "id": "ae-102",
+    "text": "Which airline is based in Dubai?",
+    "answer": "Emirates",
+    "accept": [
+      "Emirates Airline",
+      "Flydubai"
+    ],
+    "reject": [
+      "Etihad"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Emirates_(airline)",
+    "checked": true
+  },
+  {
+    "id": "ae-103",
+    "text": "Which airline is based in the capital?",
+    "answer": "Etihad",
+    "accept": [
+      "Etihad Airways"
+    ],
+    "reject": [
+      "Emirates"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Etihad_Airways",
+    "checked": true
+  },
+  {
+    "id": "ae-104",
+    "text": "What do you call the UAE's Mars probe?",
+    "answer": "Hope",
+    "accept": [
+      "Al Amal",
+      "Hope Probe",
+      "Al-Amal",
+      "The Hope Probe"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission",
+    "checked": true
+  },
+  {
+    "id": "ae-105",
+    "text": "Which national tree survives in the desert?",
+    "answer": "Ghaf",
+    "accept": [
+      "Ghaf tree"
+    ],
+    "reject": [
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Prosopis_cineraria",
+    "checked": true
+  },
+  {
+    "id": "ae-106",
+    "text": "Which two days form the weekend since 2022: Saturday and ...?",
+    "answer": "Sunday",
+    "accept": [],
+    "reject": [
+      "Friday",
+      "Thursday"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Workweek_and_weekend",
+    "checked": true
+  },
+  {
+    "id": "ae-107",
+    "text": "What cooling towers did old houses use before air conditioning?",
+    "answer": "Wind towers",
+    "accept": [
+      "Wind tower",
+      "Barjeel",
+      "Windcatchers",
+      "Windcatcher"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Windcatcher",
+    "checked": true
+  },
+  {
+    "id": "ae-108",
+    "text": "What is the reception room for guests called?",
+    "answer": "Majlis",
+    "accept": [
+      "The majlis",
+      "Majles"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Majlis",
+    "checked": true
+  },
+  {
+    "id": "ae-109",
+    "text": "What does \"habibi\" mean?",
+    "answer": "My love",
+    "accept": [
+      "My dear",
+      "Darling",
+      "Love",
+      "My beloved",
+      "Beloved",
+      "Dear"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Habibi",
+    "checked": true
+  },
+  {
+    "id": "ae-110",
+    "text": "What day honours soldiers on 30 November?",
+    "answer": "Commemoration",
+    "accept": [
+      "Commemoration Day",
+      "Martyrs' Day",
+      "Martyrs Day"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Commemoration_Day",
+    "checked": true
+  },
+  {
+    "id": "ae-111",
+    "text": "What automatic road toll gates does Dubai use?",
+    "answer": "Salik",
+    "accept": [],
+    "reject": [
+      "Darb"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salik_(road_toll)",
+    "checked": true
+  }
+]

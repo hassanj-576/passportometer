@@ -1,0 +1,1857 @@
+[
+  {
+    "id": "tr-001",
+    "text": "In which year was the Republic of Türkiye founded?",
+    "answer": "1923",
+    "accept": [],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "checked": true
+  },
+  {
+    "id": "tr-002",
+    "text": "Who founded the republic and was its first president?",
+    "answer": "Atatürk",
+    "accept": [
+      "Ataturk",
+      "Mustafa Kemal Atatürk",
+      "Mustafa Kemal",
+      "Mustafa Kemal Ataturk",
+      "Kemal Atatürk"
+    ],
+    "reject": [
+      "İnönü"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+    "checked": true
+  },
+  {
+    "id": "tr-003",
+    "text": "Which empire fell before the republic was born?",
+    "answer": "Ottoman",
+    "accept": [
+      "Ottoman Empire",
+      "Ottomans",
+      "Osmanlı"
+    ],
+    "reject": [
+      "Byzantine"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "checked": true
+  },
+  {
+    "id": "tr-004",
+    "text": "In which year did Mehmed II conquer Constantinople?",
+    "answer": "1453",
+    "accept": [],
+    "reject": [
+      "1071"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "checked": true
+  },
+  {
+    "id": "tr-005",
+    "text": "Which sultan was called the Magnificent?",
+    "answer": "Suleiman",
+    "accept": [
+      "Süleyman",
+      "Suleyman",
+      "Suleiman I",
+      "Kanuni"
+    ],
+    "reject": [
+      "Selim"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "checked": true
+  },
+  {
+    "id": "tr-006",
+    "text": "At which 1071 battle did the Seljuks beat the Byzantines?",
+    "answer": "Manzikert",
+    "accept": [
+      "Malazgirt",
+      "Battle of Manzikert"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+    "checked": true
+  },
+  {
+    "id": "tr-007",
+    "text": "Which 1915 campaign made Mustafa Kemal famous?",
+    "answer": "Gallipoli",
+    "accept": [
+      "Çanakkale",
+      "Canakkale",
+      "Gallipoli campaign",
+      "Gelibolu"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+    "checked": true
+  },
+  {
+    "id": "tr-008",
+    "text": "Which 1923 treaty recognised the new state's borders?",
+    "answer": "Lausanne",
+    "accept": [
+      "Treaty of Lausanne",
+      "Lozan"
+    ],
+    "reject": [
+      "Sèvres"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne",
+    "checked": true
+  },
+  {
+    "id": "tr-009",
+    "text": "Which ancient city fell to a wooden horse?",
+    "answer": "Troy",
+    "accept": [
+      "Truva"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Troy",
+    "checked": true
+  },
+  {
+    "id": "tr-010",
+    "text": "Which people had their capital at Hattusa?",
+    "answer": "Hittites",
+    "accept": [
+      "Hittite",
+      "Hitit",
+      "The Hittites"
+    ],
+    "reject": [
+      "Lydians"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hattusa",
+    "checked": true
+  },
+  {
+    "id": "tr-011",
+    "text": "Who founded the Ottoman dynasty?",
+    "answer": "Osman",
+    "accept": [
+      "Osman I",
+      "Osman Gazi"
+    ],
+    "reject": [
+      "Orhan"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Osman_I",
+    "checked": true
+  },
+  {
+    "id": "tr-012",
+    "text": "Who was Atatürk's successor as president?",
+    "answer": "İnönü",
+    "accept": [
+      "Inonu",
+      "İsmet İnönü",
+      "Ismet Inonu"
+    ],
+    "reject": [
+      "Bayar"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC",
+    "checked": true
+  },
+  {
+    "id": "tr-013",
+    "text": "Which rich king of Lydia ruled from Sardis?",
+    "answer": "Croesus",
+    "accept": [
+      "Karun",
+      "Kroisos"
+    ],
+    "reject": [
+      "Midas"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Croesus",
+    "checked": true
+  },
+  {
+    "id": "tr-014",
+    "text": "Which Neolithic town near Konya is 9,000 years old?",
+    "answer": "Çatalhöyük",
+    "accept": [
+      "Catalhoyuk",
+      "Catal Huyuk",
+      "Çatal Höyük"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+    "checked": true
+  },
+  {
+    "id": "tr-015",
+    "text": "Which alphabet replaced Arabic script in 1928?",
+    "answer": "Latin",
+    "accept": [
+      "Latin alphabet",
+      "Roman"
+    ],
+    "reject": [
+      "Cyrillic"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkish_alphabet",
+    "checked": true
+  },
+  {
+    "id": "tr-016",
+    "text": "What is the capital of Türkiye?",
+    "answer": "Ankara",
+    "accept": [],
+    "reject": [
+      "Istanbul"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ankara",
+    "checked": true
+  },
+  {
+    "id": "tr-017",
+    "text": "What is the largest city?",
+    "answer": "Istanbul",
+    "accept": [
+      "İstanbul"
+    ],
+    "reject": [
+      "Ankara",
+      "Izmir"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Istanbul",
+    "checked": true
+  },
+  {
+    "id": "tr-018",
+    "text": "Which strait divides Istanbul?",
+    "answer": "Bosphorus",
+    "accept": [
+      "Bosporus",
+      "Boğaz",
+      "Bogaz",
+      "The Bosphorus"
+    ],
+    "reject": [
+      "Dardanelles"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bosporus",
+    "checked": true
+  },
+  {
+    "id": "tr-019",
+    "text": "Which domed building was church, mosque, museum and mosque again?",
+    "answer": "Hagia Sophia",
+    "accept": [
+      "Ayasofya",
+      "Aya Sofya",
+      "Haghia Sophia"
+    ],
+    "reject": [
+      "Blue Mosque"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "checked": true
+  },
+  {
+    "id": "tr-020",
+    "text": "Which Istanbul mosque is known for blue tiles?",
+    "answer": "Blue Mosque",
+    "accept": [
+      "Sultan Ahmed Mosque",
+      "Sultanahmet",
+      "The Blue Mosque",
+      "Sultan Ahmet"
+    ],
+    "reject": [
+      "Hagia Sophia"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Blue_Mosque%2C_Istanbul",
+    "checked": true
+  },
+  {
+    "id": "tr-021",
+    "text": "Which palace was home to the Ottoman sultans and harem?",
+    "answer": "Topkapı",
+    "accept": [
+      "Topkapi",
+      "Topkapi Palace",
+      "Topkapı Palace"
+    ],
+    "reject": [
+      "Dolmabahçe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace",
+    "checked": true
+  },
+  {
+    "id": "tr-022",
+    "text": "Which region has fairy chimneys and hot-air balloons?",
+    "answer": "Cappadocia",
+    "accept": [
+      "Kapadokya"
+    ],
+    "reject": [
+      "Pamukkale"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cappadocia",
+    "checked": true
+  },
+  {
+    "id": "tr-023",
+    "text": "Which white terraces' name means \"cotton castle\"?",
+    "answer": "Pamukkale",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pamukkale",
+    "checked": true
+  },
+  {
+    "id": "tr-024",
+    "text": "What is the highest mountain?",
+    "answer": "Mount Ararat",
+    "accept": [
+      "Ararat",
+      "Ağrı Dağı",
+      "Agri Dagi",
+      "Ağrı"
+    ],
+    "reject": [
+      "Erciyes"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+    "checked": true
+  },
+  {
+    "id": "tr-025",
+    "text": "What is the largest lake?",
+    "answer": "Lake Van",
+    "accept": [
+      "Van",
+      "Van Gölü"
+    ],
+    "reject": [
+      "Tuz"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Van",
+    "checked": true
+  },
+  {
+    "id": "tr-026",
+    "text": "Which third-largest city lies on the Aegean?",
+    "answer": "Izmir",
+    "accept": [
+      "İzmir",
+      "Smyrna"
+    ],
+    "reject": [
+      "Antalya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C4%B0zmir",
+    "checked": true
+  },
+  {
+    "id": "tr-027",
+    "text": "Which city is the capital of the Turkish Riviera?",
+    "answer": "Antalya",
+    "accept": [],
+    "reject": [
+      "Bodrum"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Antalya",
+    "checked": true
+  },
+  {
+    "id": "tr-028",
+    "text": "Which ancient city has the Library of Celsus?",
+    "answer": "Ephesus",
+    "accept": [
+      "Efes"
+    ],
+    "reject": [
+      "Troy"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+    "checked": true
+  },
+  {
+    "id": "tr-029",
+    "text": "Which mountain has giant stone heads on its summit?",
+    "answer": "Nemrut",
+    "accept": [
+      "Mount Nemrut",
+      "Nemrut Dağı",
+      "Nemrut Dagi"
+    ],
+    "reject": [
+      "Ararat"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Nemrut",
+    "checked": true
+  },
+  {
+    "id": "tr-030",
+    "text": "Which site near Şanlıurfa has the world's oldest known megaliths?",
+    "answer": "Göbekli Tepe",
+    "accept": [
+      "Gobekli Tepe",
+      "Gobeklitepe",
+      "Göbeklitepe"
+    ],
+    "reject": [
+      "Çatalhöyük"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+    "checked": true
+  },
+  {
+    "id": "tr-031",
+    "text": "Which city is home to Rumi's tomb?",
+    "answer": "Konya",
+    "accept": [],
+    "reject": [
+      "Bursa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mevl%C3%A2na_Museum",
+    "checked": true
+  },
+  {
+    "id": "tr-032",
+    "text": "Which first Ottoman capital lies below Uludağ?",
+    "answer": "Bursa",
+    "accept": [],
+    "reject": [
+      "Edirne"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bursa",
+    "checked": true
+  },
+  {
+    "id": "tr-033",
+    "text": "Which strait lies between Gallipoli and Asia?",
+    "answer": "Dardanelles",
+    "accept": [
+      "Çanakkale",
+      "Çanakkale Boğazı",
+      "The Dardanelles",
+      "Canakkale"
+    ],
+    "reject": [
+      "Bosphorus"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dardanelles",
+    "checked": true
+  },
+  {
+    "id": "tr-034",
+    "text": "Which sea lies entirely inside Türkiye?",
+    "answer": "Marmara",
+    "accept": [
+      "Sea of Marmara",
+      "Marmara Sea"
+    ],
+    "reject": [
+      "Aegean"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sea_of_Marmara",
+    "checked": true
+  },
+  {
+    "id": "tr-035",
+    "text": "Which sea lies along the north coast?",
+    "answer": "Black Sea",
+    "accept": [
+      "Karadeniz",
+      "The Black Sea"
+    ],
+    "reject": [
+      "Mediterranean"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Black_Sea_region",
+    "checked": true
+  },
+  {
+    "id": "tr-036",
+    "text": "What is the longest river entirely inside the country?",
+    "answer": "Kızılırmak",
+    "accept": [
+      "Kizilirmak",
+      "Red River",
+      "Halys"
+    ],
+    "reject": [
+      "Euphrates",
+      "Sakarya"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C4%B1rmak_River",
+    "checked": true
+  },
+  {
+    "id": "tr-037",
+    "text": "Which cliffside monastery stands near Trabzon?",
+    "answer": "Sümela",
+    "accept": [
+      "Sumela",
+      "Sumela Monastery",
+      "Sümela Monastery"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sumela_Monastery",
+    "checked": true
+  },
+  {
+    "id": "tr-038",
+    "text": "Which ruined medieval Armenian city is near Kars?",
+    "answer": "Ani",
+    "accept": [
+      "Ani ruins"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ani",
+    "checked": true
+  },
+  {
+    "id": "tr-039",
+    "text": "Which tower near Karaköy watches over the Golden Horn?",
+    "answer": "Galata",
+    "accept": [
+      "Galata Tower",
+      "Galata Kulesi"
+    ],
+    "reject": [
+      "Maiden's Tower"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Galata_Tower",
+    "checked": true
+  },
+  {
+    "id": "tr-040",
+    "text": "Which covered market in Istanbul has thousands of shops?",
+    "answer": "Grand Bazaar",
+    "accept": [
+      "Kapalıçarşı",
+      "Kapalicarsi",
+      "The Grand Bazaar"
+    ],
+    "reject": [
+      "Spice Bazaar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Grand_Bazaar%2C_Istanbul",
+    "checked": true
+  },
+  {
+    "id": "tr-041",
+    "text": "Which underground reservoir has Medusa heads?",
+    "answer": "Basilica",
+    "accept": [
+      "Basilica Cistern",
+      "Yerebatan",
+      "Yerebatan Sarnıcı"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Basilica_Cistern",
+    "checked": true
+  },
+  {
+    "id": "tr-042",
+    "text": "Which lagoon beach near Fethiye is a paragliding hotspot?",
+    "answer": "Ölüdeniz",
+    "accept": [
+      "Oludeniz",
+      "Blue Lagoon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%96l%C3%BCdeniz",
+    "checked": true
+  },
+  {
+    "id": "tr-043",
+    "text": "Which town of old Ottoman houses is named after a spice?",
+    "answer": "Safranbolu",
+    "accept": [],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Safranbolu",
+    "checked": true
+  },
+  {
+    "id": "tr-044",
+    "text": "Which resort city was ancient Halicarnassus?",
+    "answer": "Bodrum",
+    "accept": [],
+    "reject": [
+      "Marmaris",
+      "Fethiye"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bodrum",
+    "checked": true
+  },
+  {
+    "id": "tr-045",
+    "text": "How many provinces does Türkiye have?",
+    "answer": "81",
+    "accept": [
+      "Eighty-one",
+      "Eighty one"
+    ],
+    "reject": [
+      "80"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Turkey",
+    "checked": true
+  },
+  {
+    "id": "tr-046",
+    "text": "Which Istanbul club plays in yellow and red?",
+    "answer": "Galatasaray",
+    "accept": [
+      "Gala",
+      "Cimbom"
+    ],
+    "reject": [
+      "Fenerbahçe"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)",
+    "checked": true
+  },
+  {
+    "id": "tr-047",
+    "text": "Which club is known as the Yellow Canaries?",
+    "answer": "Fenerbahçe",
+    "accept": [
+      "Fenerbahce",
+      "Fener"
+    ],
+    "reject": [
+      "Galatasaray"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)",
+    "checked": true
+  },
+  {
+    "id": "tr-048",
+    "text": "Which Istanbul club are the Black Eagles?",
+    "answer": "Beşiktaş",
+    "accept": [
+      "Besiktas",
+      "Beşiktas",
+      "BJK"
+    ],
+    "reject": [
+      "Fenerbahçe"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K.",
+    "checked": true
+  },
+  {
+    "id": "tr-049",
+    "text": "Which European trophy did Galatasaray win in 2000?",
+    "answer": "UEFA Cup",
+    "accept": [
+      "The UEFA Cup",
+      "Europa League"
+    ],
+    "reject": [
+      "Champions League"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "tr-050",
+    "text": "Who scored the fastest World Cup goal, in 2002?",
+    "answer": "Hakan Şükür",
+    "accept": [
+      "Hakan Sukur",
+      "Şükür",
+      "Sukur",
+      "Hakan"
+    ],
+    "reject": [
+      "İlhan Mansız"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
+    "checked": true
+  },
+  {
+    "id": "tr-051",
+    "text": "What place did the football team take at the 2002 World Cup?",
+    "answer": "Third",
+    "accept": [
+      "3rd",
+      "3",
+      "Third place"
+    ],
+    "reject": [
+      "Second",
+      "Fourth"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkey_at_the_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "tr-052",
+    "text": "Which oiled sport is held yearly at Kırkpınar?",
+    "answer": "Wrestling",
+    "accept": [
+      "Oil wrestling",
+      "Yağlı güreş",
+      "Yagli gures"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Oil_wrestling",
+    "checked": true
+  },
+  {
+    "id": "tr-053",
+    "text": "Which weightlifter was called Pocket Hercules?",
+    "answer": "Süleymanoğlu",
+    "accept": [
+      "Naim Süleymanoğlu",
+      "Naim Suleymanoglu",
+      "Suleymanoglu",
+      "Naim"
+    ],
+    "reject": [
+      "Halil Mutlu"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "checked": true
+  },
+  {
+    "id": "tr-054",
+    "text": "What is the women's volleyball team called?",
+    "answer": "Sultans",
+    "accept": [
+      "Sultans of the Net",
+      "Filenin Sultanları"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkey_women's_national_volleyball_team",
+    "checked": true
+  },
+  {
+    "id": "tr-055",
+    "text": "Which young playmaker joined Real Madrid from Fenerbahçe in 2023?",
+    "answer": "Arda Güler",
+    "accept": [
+      "Arda Guler",
+      "Güler",
+      "Guler",
+      "Arda"
+    ],
+    "reject": [
+      "Kenan Yıldız"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arda_G%C3%BCler",
+    "checked": true
+  },
+  {
+    "id": "tr-056",
+    "text": "Which relaxed Olympic shooter went viral in Paris 2024?",
+    "answer": "Yusuf Dikeç",
+    "accept": [
+      "Yusuf Dikec",
+      "Dikeç",
+      "Dikec"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yusuf_Dike%C3%A7",
+    "checked": true
+  },
+  {
+    "id": "tr-057",
+    "text": "Which NBA player was nicknamed Hedo?",
+    "answer": "Türkoğlu",
+    "accept": [
+      "Hedo Türkoğlu",
+      "Hidayet Türkoğlu",
+      "Hedo Turkoglu",
+      "Turkoglu"
+    ],
+    "reject": [
+      "Mehmet Okur"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hedo_T%C3%BCrko%C4%9Flu",
+    "checked": true
+  },
+  {
+    "id": "tr-058",
+    "text": "Which horseback javelin game is a traditional sport?",
+    "answer": "Cirit",
+    "accept": [
+      "Jereed",
+      "Jerid",
+      "Djerid"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jereed",
+    "checked": true
+  },
+  {
+    "id": "tr-059",
+    "text": "Which Istanbul circuit hosted Formula One?",
+    "answer": "Istanbul Park",
+    "accept": [
+      "Intercity Istanbul Park",
+      "İstanbul Park"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Istanbul_Park",
+    "checked": true
+  },
+  {
+    "id": "tr-060",
+    "text": "Which boxer won Türkiye's first Olympic women's gold in boxing?",
+    "answer": "Sürmeneli",
+    "accept": [
+      "Busenaz Sürmeneli",
+      "Busenaz Surmeneli",
+      "Surmeneli",
+      "Busenaz"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Busenaz_S%C3%BCrmeneli",
+    "checked": true
+  },
+  {
+    "id": "tr-061",
+    "text": "Which layered nut pastry drips with syrup?",
+    "answer": "Baklava",
+    "accept": [],
+    "reject": [
+      "Künefe"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baklava",
+    "checked": true
+  },
+  {
+    "id": "tr-062",
+    "text": "What spit-roasted meat's name means \"rotating\"?",
+    "answer": "Döner",
+    "accept": [
+      "Doner",
+      "Döner kebab",
+      "Doner kebab"
+    ],
+    "reject": [
+      "Shish kebab"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doner_kebab",
+    "checked": true
+  },
+  {
+    "id": "tr-063",
+    "text": "Which chewy cubes are dusted with icing sugar?",
+    "answer": "Turkish delight",
+    "accept": [
+      "Lokum"
+    ],
+    "reject": [
+      "Helva"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkish_delight",
+    "checked": true
+  },
+  {
+    "id": "tr-064",
+    "text": "Which sesame bread ring is sold in the street?",
+    "answer": "Simit",
+    "accept": [],
+    "reject": [
+      "Pide"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Simit",
+    "checked": true
+  },
+  {
+    "id": "tr-065",
+    "text": "Which salty yoghurt drink goes with kebab?",
+    "answer": "Ayran",
+    "accept": [],
+    "reject": [
+      "Kefir"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ayran",
+    "checked": true
+  },
+  {
+    "id": "tr-066",
+    "text": "Which aniseed spirit is called lion's milk?",
+    "answer": "Rakı",
+    "accept": [
+      "Raki"
+    ],
+    "reject": [
+      "Ouzo"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rak%C4%B1",
+    "checked": true
+  },
+  {
+    "id": "tr-067",
+    "text": "What hot drink comes in tulip-shaped glasses?",
+    "answer": "Tea",
+    "accept": [
+      "Çay",
+      "Cay",
+      "Turkish tea"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tea_in_Turkey",
+    "checked": true
+  },
+  {
+    "id": "tr-068",
+    "text": "What is read from the grounds of a coffee cup?",
+    "answer": "Fortune",
+    "accept": [
+      "Fortunes",
+      "The future",
+      "Your fortune",
+      "Future",
+      "Fal"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkish_coffee",
+    "checked": true
+  },
+  {
+    "id": "tr-069",
+    "text": "Which thin round flatbread is topped with minced meat?",
+    "answer": "Lahmacun",
+    "accept": [
+      "Turkish pizza"
+    ],
+    "reject": [
+      "Pide",
+      "Gözleme"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lahmacun",
+    "checked": true
+  },
+  {
+    "id": "tr-070",
+    "text": "Which boat-shaped bread is topped with cheese or meat?",
+    "answer": "Pide",
+    "accept": [],
+    "reject": [
+      "Lahmacun"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tr-071",
+    "text": "Which tiny dumplings are covered with garlic yoghurt?",
+    "answer": "Mantı",
+    "accept": [
+      "Manti"
+    ],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manti_(food)",
+    "checked": true
+  },
+  {
+    "id": "tr-072",
+    "text": "Which tomato, pepper and egg dish is a breakfast classic?",
+    "answer": "Menemen",
+    "accept": [],
+    "reject": [
+      "Shakshuka"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Menemen_(food)",
+    "checked": true
+  },
+  {
+    "id": "tr-073",
+    "text": "Which kebab with yoghurt and butter comes from Bursa?",
+    "answer": "İskender",
+    "accept": [
+      "Iskender",
+      "İskender kebap",
+      "Iskender kebab"
+    ],
+    "reject": [
+      "Adana"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C4%B0skender_kebap",
+    "checked": true
+  },
+  {
+    "id": "tr-074",
+    "text": "Which southern city gives its name to a spicy minced kebab?",
+    "answer": "Adana",
+    "accept": [],
+    "reject": [
+      "Urfa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Adana_kebab%C4%B1",
+    "checked": true
+  },
+  {
+    "id": "tr-075",
+    "text": "Which shredded pastry with hot cheese comes from Hatay?",
+    "answer": "Künefe",
+    "accept": [
+      "Kunefe",
+      "Kanafeh",
+      "Künafa"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Knafeh",
+    "checked": true
+  },
+  {
+    "id": "tr-076",
+    "text": "Which stuffed aubergine's name means \"the imam fainted\"?",
+    "answer": "İmam bayıldı",
+    "accept": [
+      "Imam bayildi"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C4%B0mam_bay%C4%B1ld%C4%B1",
+    "checked": true
+  },
+  {
+    "id": "tr-077",
+    "text": "Which raw spicy bulgur patties are wrapped in lettuce?",
+    "answer": "Çiğ köfte",
+    "accept": [
+      "Cig kofte",
+      "Çiğköfte",
+      "Cigkofte"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/%C3%87i%C4%9F_k%C3%B6fte",
+    "checked": true
+  },
+  {
+    "id": "tr-078",
+    "text": "What are stuffed vine leaves called?",
+    "answer": "Dolma",
+    "accept": [
+      "Sarma",
+      "Yaprak sarma"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dolma",
+    "checked": true
+  },
+  {
+    "id": "tr-079",
+    "text": "Which stretchy ice cream comes from Maraş?",
+    "answer": "Dondurma",
+    "accept": [
+      "Maraş dondurması",
+      "Maras"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dondurma",
+    "checked": true
+  },
+  {
+    "id": "tr-080",
+    "text": "Which purple fermented carrot drink comes from Adana?",
+    "answer": "Şalgam",
+    "accept": [
+      "Salgam",
+      "Şalgam suyu",
+      "Turnip juice"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C5%9Ealgam",
+    "checked": true
+  },
+  {
+    "id": "tr-081",
+    "text": "Which thick winter drink of fermented grain is dusted with cinnamon?",
+    "answer": "Boza",
+    "accept": [],
+    "reject": [
+      "Salep"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Boza",
+    "checked": true
+  },
+  {
+    "id": "tr-082",
+    "text": "Which hot milky drink is made from orchid tubers?",
+    "answer": "Salep",
+    "accept": [
+      "Sahlep"
+    ],
+    "reject": [
+      "Boza"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Salep",
+    "checked": true
+  },
+  {
+    "id": "tr-083",
+    "text": "Which pudding is linked with Noah's Ark?",
+    "answer": "Aşure",
+    "accept": [
+      "Asure",
+      "Ashure",
+      "Noah's pudding"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ashure",
+    "checked": true
+  },
+  {
+    "id": "tr-084",
+    "text": "Which city is Türkiye's baklava and pistachio capital?",
+    "answer": "Gaziantep",
+    "accept": [
+      "Antep"
+    ],
+    "reject": [
+      "Adana"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gaziantep",
+    "checked": true
+  },
+  {
+    "id": "tr-085",
+    "text": "Which spicy cured beef is coated in çemen paste?",
+    "answer": "Pastırma",
+    "accept": [
+      "Pastirma",
+      "Pastrami"
+    ],
+    "reject": [
+      "Sucuk"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Pastirma",
+    "checked": true
+  },
+  {
+    "id": "tr-086",
+    "text": "Which tripe soup do people eat after a night out?",
+    "answer": "İşkembe",
+    "accept": [
+      "Iskembe",
+      "İşkembe çorbası",
+      "Tripe"
+    ],
+    "reject": [
+      "Mercimek"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tripe_soup",
+    "checked": true
+  },
+  {
+    "id": "tr-087",
+    "text": "Which author won the 2006 Nobel Prize in Literature?",
+    "answer": "Orhan Pamuk",
+    "accept": [
+      "Pamuk"
+    ],
+    "reject": [
+      "Elif Şafak"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+    "checked": true
+  },
+  {
+    "id": "tr-088",
+    "text": "Who wrote \"The Bastard of Istanbul\"?",
+    "answer": "Elif Shafak",
+    "accept": [
+      "Elif Şafak",
+      "Shafak",
+      "Şafak",
+      "Safak"
+    ],
+    "reject": [
+      "Orhan Pamuk"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elif_Shafak",
+    "checked": true
+  },
+  {
+    "id": "tr-089",
+    "text": "Which novelist wrote \"Memed, My Hawk\"?",
+    "answer": "Yaşar Kemal",
+    "accept": [
+      "Yasar Kemal"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ya%C5%9Far_Kemal",
+    "checked": true
+  },
+  {
+    "id": "tr-090",
+    "text": "Which poet wrote \"Human Landscapes from My Country\"?",
+    "answer": "Nâzım Hikmet",
+    "accept": [
+      "Nazim Hikmet",
+      "Hikmet",
+      "Nazım"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/N%C3%A2z%C4%B1m_Hikmet",
+    "checked": true
+  },
+  {
+    "id": "tr-091",
+    "text": "Which mystic poet inspired the whirling dervishes?",
+    "answer": "Rumi",
+    "accept": [
+      "Mevlana",
+      "Mevlâna",
+      "Jalal al-Din Rumi"
+    ],
+    "reject": [
+      "Yunus Emre"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Rumi",
+    "checked": true
+  },
+  {
+    "id": "tr-092",
+    "text": "Which TV drama follows Suleiman and Hürrem?",
+    "answer": "Muhteşem Yüzyıl",
+    "accept": [
+      "Magnificent Century",
+      "The Magnificent Century",
+      "Muhtesem Yuzyil"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muhte%C5%9Fem_Y%C3%BCzy%C4%B1l",
+    "checked": true
+  },
+  {
+    "id": "tr-093",
+    "text": "Which TV hit follows Osman's warrior father?",
+    "answer": "Ertuğrul",
+    "accept": [
+      "Ertugrul",
+      "Diriliş: Ertuğrul",
+      "Resurrection: Ertuğrul",
+      "Dirilis Ertugrul"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dirili%C5%9F%3A_Ertu%C4%9Frul",
+    "checked": true
+  },
+  {
+    "id": "tr-094",
+    "text": "Which singer had a world hit with \"Şımarık\", the kiss song?",
+    "answer": "Tarkan",
+    "accept": [],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tarkan_(singer)",
+    "checked": true
+  },
+  {
+    "id": "tr-095",
+    "text": "Who won Eurovision for Türkiye in 2003?",
+    "answer": "Sertab Erener",
+    "accept": [
+      "Sertab"
+    ],
+    "reject": [
+      "Tarkan",
+      "Ajda Pekkan"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sertab_Erener",
+    "checked": true
+  },
+  {
+    "id": "tr-096",
+    "text": "Which singer was known as the Sun of Art?",
+    "answer": "Zeki Müren",
+    "accept": [
+      "Zeki Muren",
+      "Müren"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Zeki_M%C3%BCren",
+    "checked": true
+  },
+  {
+    "id": "tr-097",
+    "text": "Which Anatolian rock star with a moustache travelled the world on TV?",
+    "answer": "Barış Manço",
+    "accept": [
+      "Baris Manco",
+      "Manço",
+      "Manco"
+    ],
+    "reject": [
+      "Cem Karaca"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Man%C3%A7o",
+    "checked": true
+  },
+  {
+    "id": "tr-098",
+    "text": "Which director won the Palme d'Or for \"Winter Sleep\"?",
+    "answer": "Ceylan",
+    "accept": [
+      "Nuri Bilge Ceylan"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan",
+    "checked": true
+  },
+  {
+    "id": "tr-099",
+    "text": "Which wise fool rode his donkey backwards?",
+    "answer": "Nasreddin",
+    "accept": [
+      "Nasreddin Hodja",
+      "Nasreddin Hoca",
+      "Nasrettin Hoca",
+      "Hodja"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nasreddin",
+    "checked": true
+  },
+  {
+    "id": "tr-100",
+    "text": "Who are the two shadow puppets, Karagöz and ...?",
+    "answer": "Hacivat",
+    "accept": [
+      "Hacivad"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karag%C3%B6z_and_Hacivat",
+    "checked": true
+  },
+  {
+    "id": "tr-101",
+    "text": "Which long-necked lute do folk poets play?",
+    "answer": "Bağlama",
+    "accept": [
+      "Baglama",
+      "Saz"
+    ],
+    "reject": [
+      "Ud"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ba%C4%9Flama",
+    "checked": true
+  },
+  {
+    "id": "tr-102",
+    "text": "What is the national anthem called?",
+    "answer": "İstiklal Marşı",
+    "accept": [
+      "Istiklal Marsi",
+      "Independence March",
+      "İstiklâl Marşı"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Mar%C5%9F%C4%B1",
+    "checked": true
+  },
+  {
+    "id": "tr-103",
+    "text": "Who wrote the words of the national anthem?",
+    "answer": "Ersoy",
+    "accept": [
+      "Mehmet Akif Ersoy",
+      "Mehmet Akif",
+      "Mehmet Âkif Ersoy"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mehmet_Akif_Ersoy",
+    "checked": true
+  },
+  {
+    "id": "tr-104",
+    "text": "Who designed the Süleymaniye and Selimiye mosques?",
+    "answer": "Sinan",
+    "accept": [
+      "Mimar Sinan"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mimar_Sinan",
+    "checked": true
+  },
+  {
+    "id": "tr-105",
+    "text": "Who was the world's first woman fighter pilot?",
+    "answer": "Sabiha Gökçen",
+    "accept": [
+      "Sabiha Gokcen",
+      "Gökçen",
+      "Gokcen"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sabiha_G%C3%B6k%C3%A7en",
+    "checked": true
+  },
+  {
+    "id": "tr-106",
+    "text": "Which chemist won a Nobel Prize for work on DNA repair?",
+    "answer": "Aziz Sancar",
+    "accept": [
+      "Sancar"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aziz_Sancar",
+    "checked": true
+  },
+  {
+    "id": "tr-107",
+    "text": "Which couple founded BioNTech, Uğur Şahin and ...?",
+    "answer": "Özlem Türeci",
+    "accept": [
+      "Ozlem Tureci",
+      "Türeci",
+      "Tureci",
+      "Özlem"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/%C3%96zlem_T%C3%BCreci",
+    "checked": true
+  },
+  {
+    "id": "tr-108",
+    "text": "Saint Nicholas of Myra became which gift-giver?",
+    "answer": "Santa Claus",
+    "accept": [
+      "Santa",
+      "Father Christmas",
+      "Noel Baba"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Saint_Nicholas",
+    "checked": true
+  },
+  {
+    "id": "tr-109",
+    "text": "Which admiral was called Barbarossa?",
+    "answer": "Hayreddin",
+    "accept": [
+      "Hayreddin Barbarossa",
+      "Barbaros Hayreddin",
+      "Hayrettin",
+      "Khair ad-Din",
+      "Barbaros"
+    ],
+    "reject": [
+      "Piri Reis"
+    ],
+    "subject": "people",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa",
+    "checked": true
+  },
+  {
+    "id": "tr-110",
+    "text": "Which Ottoman admiral drew a famous 1513 world map?",
+    "answer": "Piri Reis",
+    "accept": [
+      "Piri"
+    ],
+    "reject": [],
+    "subject": "people",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Piri_Reis_map",
+    "checked": true
+  },
+  {
+    "id": "tr-111",
+    "text": "What symbols are on the flag: a star and a ...?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon",
+      "Half moon"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Turkey",
+    "checked": true
+  },
+  {
+    "id": "tr-112",
+    "text": "What currency do people use?",
+    "answer": "Lira",
+    "accept": [
+      "Turkish lira",
+      "TRY",
+      "TL"
+    ],
+    "reject": [
+      "Euro"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkish_lira",
+    "checked": true
+  },
+  {
+    "id": "tr-113",
+    "text": "What blue charm keeps away the evil eye?",
+    "answer": "Nazar",
+    "accept": [
+      "Nazar boncuğu",
+      "Nazar boncugu",
+      "Evil eye bead",
+      "Evil eye"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nazar_(amulet)",
+    "checked": true
+  },
+  {
+    "id": "tr-114",
+    "text": "What is a steamy public bath called?",
+    "answer": "Hamam",
+    "accept": [
+      "Hammam",
+      "Turkish bath"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hammam",
+    "checked": true
+  },
+  {
+    "id": "tr-115",
+    "text": "Which flower gave the Ottoman 1720s its era name?",
+    "answer": "Tulip",
+    "accept": [
+      "Lale"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tulip_Period",
+    "checked": true
+  },
+  {
+    "id": "tr-116",
+    "text": "What shared minibus stops anywhere you ask?",
+    "answer": "Dolmuş",
+    "accept": [
+      "Dolmus"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dolmu%C5%9F",
+    "checked": true
+  },
+  {
+    "id": "tr-117",
+    "text": "On which April date is Children's Day?",
+    "answer": "23 April",
+    "accept": [
+      "April 23",
+      "23rd April",
+      "April 23rd",
+      "23"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Sovereignty_and_Children's_Day",
+    "checked": true
+  },
+  {
+    "id": "tr-118",
+    "text": "On which date is Republic Day?",
+    "answer": "29 October",
+    "accept": [
+      "October 29",
+      "29th October",
+      "October 29th"
+    ],
+    "reject": [
+      "30 August"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Republic_Day_(Turkey)",
+    "checked": true
+  },
+  {
+    "id": "tr-119",
+    "text": "What fluffy white cat has odd-coloured eyes and swims?",
+    "answer": "Van cat",
+    "accept": [
+      "Van",
+      "Van kedisi",
+      "Turkish Van"
+    ],
+    "reject": [
+      "Angora"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Van_cat",
+    "checked": true
+  },
+  {
+    "id": "tr-120",
+    "text": "Which board game do men play in teahouses with dice?",
+    "answer": "Backgammon",
+    "accept": [
+      "Tavla"
+    ],
+    "reject": [
+      "Chess",
+      "Okey"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Backgammon",
+    "checked": true
+  },
+  {
+    "id": "tr-121",
+    "text": "Which lemony hand scent is offered to guests?",
+    "answer": "Kolonya",
+    "accept": [
+      "Cologne",
+      "Eau de cologne"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kolonya",
+    "checked": true
+  }
+]

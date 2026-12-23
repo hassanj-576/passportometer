@@ -1,0 +1,116 @@
+# text|answer|accept|reject|subject level|page|evidence
+Which king unified Nepal in the 18th century?|Prithvi Narayan|Prithvi Narayan Shah;Prithvi Narayan Shah Dev||hi e|Prithvi Narayan Shah|unif
+In which year did Nepal become a republic?|2008||1990|hi e|Kingdom of Nepal|2008
+Which prince born in Lumbini became the Buddha?|Siddhartha|Siddhartha Gautama;Gautama;Gautam Buddha;Siddhartha Gautam||hi e|Lumbini|Siddhartha
+Which family of prime ministers ruled for 104 years?|Rana|Ranas;The Ranas|Shah;Malla|hi m|Rana dynasty|1951
+Who founded the Rana dynasty?|Jung Bahadur|Jung Bahadur Rana;Jang Bahadur;Jang Bahadur Rana||hi h|Jung Bahadur Rana|founder~founded
+Which 1816 treaty ended the war with the British?|Sugauli|Treaty of Sugauli;Sugauli Treaty||hi h|Treaty of Sugauli|1816
+Which dynasty built the valley's great durbar squares?|Malla|Mallas;Malla dynasty|Rana;Licchavi|hi m|Malla dynasty (Nepal)|Malla
+Which Nepali princess married the Tibetan king Songtsen Gampo?|Bhrikuti|Bhrikuti Devi|Sita|hi h|Bhrikuti|Songtsen
+Who was the last king of Nepal?|Gyanendra|King Gyanendra;Gyanendra Shah|Birendra|hi m|Gyanendra of Nepal|last
+From which hill kingdom did Prithvi Narayan Shah come?|Gorkha|Gorkha Kingdom||hi m|Gorkha Kingdom|Prithvi
+Which general defended Nalapani against the British?|Balbhadra|Balbhadra Kunwar||hi h|Balbhadra Kunwar|Nalapani
+Who was the first elected prime minister?|B. P. Koirala|BP Koirala;Koirala;Bishweshwar Prasad Koirala||hi h|Bishweshwar Prasad Koirala|first
+What is the capital of Nepal?|Kathmandu|Katmandu|Pokhara|pl e|Kathmandu|capital
+What is the world's highest mountain?|Everest|Mount Everest;Sagarmatha;Mt Everest|K2;Annapurna|pl e|Mount Everest|highest
+What do Nepalis call Mount Everest?|Sagarmatha|Sagar Matha|Chomolungma;Everest|pl e|Mount Everest|Sagarmatha
+Which lake city sits beneath the Annapurnas?|Pokhara||Kathmandu|pl e|Pokhara|Annapurna
+Which lake is Pokhara's most famous?|Phewa|Phewa Lake;Fewa;Phewa Tal;Fewa Lake|Rara;Begnas|pl m|Phewa Lake|Pokhara
+Which peak is shaped like a fish's tail?|Machapuchare|Machhapuchhre;Machhapuchchhre;Fishtail;Fish Tail|Ama Dablam|pl e|Machapuchare|fish.?tail~fish's tail
+Which was the first 8,000-metre peak ever climbed?|Annapurna|Annapurna I;Annapurna 1|Everest|pl h|Annapurna|first.{0,40}(8,?000|eight-thousander)
+Which mountain on the Indian border is the third highest?|Kangchenjunga|Kanchenjunga;Khangchendzonga|Lhotse;Makalu|pl m|Kangchenjunga|third
+Which park in the Terai is famous for rhinos?|Chitwan|Chitwan National Park|Bardiya|pl e|Chitwan National Park|rhinoceros
+What are the southern lowland plains called?|Terai|The Terai;Tarai;Madhesh|Pahad|pl e|Terai|lowland
+Where was the Buddha born?|Lumbini|||pl e|Lumbini|birthplace~born
+Which medieval city is known for juju dhau?|Bhaktapur|Bhadgaon|Patan|pl m|Bhaktapur|juju
+Which city is also called Lalitpur?|Patan||Bhaktapur|pl m|Lalitpur, Nepal|Patan
+Which stupa has the Buddha's eyes and many monkeys?|Swayambhunath|Swayambhu;Monkey Temple|Boudhanath|pl e|Swayambhunath|monkey
+Which huge round stupa is a centre of Tibetan Buddhism?|Boudhanath|Boudha;Bouddha;Baudhanath|Swayambhunath|pl m|Boudhanath|stupa
+Which Shiva temple stands on the Bagmati?|Pashupatinath|Pashupati||pl e|Pashupatinath Temple|Bagmati
+Which river flows through Kathmandu?|Bagmati|Bagmati River|Koshi|pl m|Bagmati River|Kathmandu
+Which town is the gateway airport for Everest?|Lukla||Jomsom|pl m|Tenzing–Hillary Airport|Lukla
+Which Sherpa town is the Khumbu's market hub?|Namche|Namche Bazaar;Namche Bazar|Lukla|pl m|Namche Bazaar|Khumbu
+Which walled former kingdom lies near Tibet?|Mustang|Upper Mustang;Lo Manthang;Lo|Dolpo|pl m|Upper Mustang|kingdom
+What is Nepal's largest lake?|Rara|Rara Lake;Mahendra Tal|Phewa|pl h|Rara Lake|biggest~largest
+Which very deep turquoise lake lies in Dolpa?|Phoksundo|Phoksundo Lake;Shey Phoksundo||pl h|Phoksundo Lake|Dolp
+Which gorge between Dhaulagiri and Annapurna is among the deepest?|Kali Gandaki|Kaligandaki;Kali Gandaki Gorge||pl h|Kali Gandaki Gorge|deep
+Which town is home to Janaki Mandir?|Janakpur|Janakpurdham||pl m|Janaki Mandir|Janakpur
+Which eastern district grows famous tea?|Ilam|||pl m|Ilam District|tea
+Which wish-granting temple is reached by cable car in Gorkha?|Manakamana|Manakamana Temple||pl m|Manakamana Temple|cable car
+Which white tower fell in the 2015 earthquake?|Dharahara|Bhimsen Tower;Dharahara Tower||pl e|Dharahara|2015
+How many of the ten highest mountains are in Nepal?|8|Eight|7;10|pl m|Nepal|eight of
+How many provinces does Nepal have?|7|Seven|77|pl e|Provinces of Nepal|seven
+Which temple in Mustang is holy to Hindus and Buddhists?|Muktinath|Muktinath Temple||pl h|Muktinath|Mustang
+Which hill-top village is famous for sunrise over the Himalaya?|Nagarkot||Sarangkot|pl h|Nagarkot|sunrise
+Which tourist quarter of Kathmandu sells trekking gear?|Thamel|||pl e|Thamel|touris
+What is the national sport?|Volleyball||Football;Cricket;Dandi biyo|sp m|Dandi biyo|volleyball
+Which Sherpa first climbed Everest in 1953?|Tenzing Norgay|Tenzing;Norgay;Tenzing Norgay Sherpa|Edmund Hillary|sp e|Tenzing Norgay|1953
+Which New Zealander climbed Everest with Tenzing?|Edmund Hillary|Hillary;Sir Edmund Hillary|George Mallory|sp e|Edmund Hillary|Everest
+Who was the first Nepali woman to climb Everest?|Pasang Lhamu|Pasang Lhamu Sherpa;Pasang Lhamu Sherpa|Lhakpa Sherpa|sp m|Pasang Lhamu Sherpa|first
+Who captained Nepal at its first T20 World Cup?|Paras Khadka|Khadka;Paras|Gyanendra Malla|sp m|Paras Khadka|2014
+Which climber summited all 14 giants in under seven months?|Nirmal Purja|Purja;Nims;Nimsdai;Nims Purja|Reinhold Messner|sp m|Nirmal Purja|14
+Who holds the record for most Everest climbs?|Kami Rita|Kami Rita Sherpa|Apa Sherpa|sp m|Kami Rita Sherpa|record
+Which batter hit an international T20 hundred off 34 balls?|Kushal Malla|Malla||sp h|Kushal Malla|34.ball~34 ball~fastest
+What is the main cricket ground, near Kirtipur?|TU ground|TU;Tribhuvan University;Tribhuvan University Ground;TU Cricket Ground||sp h|Tribhuvan University International Cricket Ground|Kirtipur
+What is the football stadium in Tripureshwor called?|Dasharath|Dasharath Rangasala;Dashrath Stadium;Dasarath||sp h|Dasharath Rangasala|Tripureshwor~Kathmandu
+Which stick game was long seen as the national sport?|Dandi biyo|Dandi-biyo;Gulli danda|Kabaddi|sp m|Dandi biyo|national
+Which filled dumplings does everybody love?|Momo|Momos;Mo:mo||fo e|Momo (food)|dumpling
+What is the everyday lentils-and-rice meal called?|Dal bhat|Daal bhat;Dal bhaat;Dal bhat tarkari||fo e|Dal bhat|lentil
+Which ring-shaped rice bread is made at Tihar?|Sel roti|Sel;Selroti||fo e|Sel roti|ring
+What fermented dried greens are a national favourite?|Gundruk||Sinki|fo e|Gundruk|ferment
+Which thick flour porridge replaces rice in the hills?|Dhindo|Dhido;Dhedo|Dal bhat|fo m|Dhindo|flour
+What is the king of yoghurts from Bhaktapur?|Juju dhau|Juju dhou;King curd||fo m|Bhaktapur|juju
+Which Newari rice pancake is called Nepali pizza?|Chatamari|||fo m|Chataamari|pizza~pancake
+Which sweet steamed dumpling is made for full moon in Mangsir?|Yomari|Yo mari|Momo|fo m|Yomari|newar
+Which spiced grilled buffalo meat is a Newari snack?|Choila|Chhoila;Chhwela;Chhoela||fo m|Choila|buffalo
+Which flattened rice is eaten as a snack?|Chiura|Beaten rice;Baji;Chiuraa||fo e|Flattened rice|chiura
+Which hot millet beer is sipped through a straw?|Tongba|Thongba|Raksi|fo m|Tongba|millet
+Which strong home-distilled spirit is poured from high up?|Raksi|Rakshi;Aila|Tongba|fo m|Raksi|distil
+Which cloudy rice beer is common in the hills?|Chhaang|Chang;Jaad;Jand;Chhyang||fo h|Chhaang|beer
+Which noodle soup came down from the Himalaya?|Thukpa||Momo|fo e|Thukpa|noodle
+Which instant noodles are munched dry from the pack?|Wai Wai|Waiwai|Maggi|fo e|Wai Wai (food)|Nepal
+What hard cheese do people chew for hours?|Chhurpi|Churpi;Durkha||fo m|Chhurpi|cheese
+Which lentil patty is a Newari street food?|Bara|Wo;Woh||fo h|Newa cuisine|\bwo\b~bara
+Which Nepali-made pickles accompany every meal?|Achar|Achaar;Pickle||fo e|South Asian pickle|nepal
+Who is called the Adikavi, or first poet?|Bhanubhakta|Bhanubhakta Acharya||cu m|Bhanubhakta Acharya|first poet~aadikavi~adikavi
+Which epic did Bhanubhakta translate into Nepali?|Ramayana|The Ramayana;Ramayan|Mahabharata|cu m|Bhanubhakta Acharya|Ramayana
+Who wrote "Muna Madan"?|Devkota|Laxmi Prasad Devkota;Lakshmi Prasad Devkota||cu e|Muna Madan|Devkota
+Which singer-king is known as Nepal's Swar Samrat?|Narayan Gopal|Narayan Gopal Gurubacharya||cu m|Narayan Gopal|emperor~samrat
+Which novelist wrote "Palpasa Cafe"?|Narayan Wagle|Wagle||cu h|Palpasa Café|Wagle
+Which woman novelist wrote "Shirish Ko Phool"?|Parijat|||cu h|Parijat (writer)|shirish~blue mimosa
+Which small bowed instrument do Gandharba singers play?|Sarangi|||cu m|Sarangi|sarangi
+Which two-headed drum drives folk songs?|Madal|Maadal|Tabla|cu e|Madal|drum
+Which love song do trekkers all learn?|Resham Firiri|Resham Phiriri;Resham Filili||cu e|Resham Firiri|song
+What is the national anthem's first line about hundreds of flowers?|Sayaun Thunga|Sayaun Thunga Phulka;Sayau Thunga||cu m|Sayaun Thunga Phulka|flowers
+Which living goddess is a young girl?|Kumari|The Kumari;Kumari Devi||cu e|Kumari (goddess)|living goddess~young
+Which Nepal-born actress starred in the Bollywood film "Dil Se.."?|Manisha Koirala|Manisha||cu e|Manisha Koirala|Dil Se
+What is the Nepali film industry nicknamed?|Kollywood||Dhallywood;Bollywood|cu m|Cinema of Nepal|Kollywood
+Which bent knife do Gurkhas carry?|Khukuri|Kukri;Khukri||cu e|Kukri|gurkha
+What painted scrolls show Buddhist deities?|Thangka|Thanka;Paubha||cu m|Thangka|Buddhis
+Which soldiers from Nepal serve in the British Army?|Gurkhas|Gurkha;Gorkhas;Gorkha||cu e|Gurkha|British Army
+Which legendary snowman roams the Himalaya?|Yeti|The yeti;Abominable snowman||cu e|Yeti|Himalaya
+Which nun and singer built hospitals with her music?|Ani Choying|Ani Choying Drolma;Choying Drolma||cu h|Ani Choying Drolma|nun
+Which architect took the pagoda style to Beijing?|Araniko|Arniko||pe m|Araniko|pagoda~stupa
+Who founded Maiti Nepal and was a CNN Hero?|Koirala|Anuradha Koirala;Anuradha||pe h|Anuradha Koirala|Maiti
+Which eye doctor made cheap cataract lenses?|Sanduk Ruit|Ruit;Dr Sanduk Ruit||pe m|Sanduk Ruit|cataract
+Which computer teacher took Wi-Fi to mountain villages?|Mahabir Pun|Pun;Mahabir||pe h|Mahabir Pun|wireless
+Who won a CNN Hero award for raising prisoners' children?|Pushpa Basnet|Basnet;Pushpa||pe h|Pushpa Basnet|CNN
+Which Everest climber has made ten climbs, a women's record?|Lhakpa Sherpa|Lhakpa|Pasang Lhamu|pe h|Lhakpa Sherpa|women~woman
+Which people are famed as mountain guides?|Sherpa|Sherpas;The Sherpa|Tamang|pe e|Sherpa people|mountain
+What makes the flag's shape unique?|Two triangles|Triangles;Not rectangular;Two pennants;Triangle;Not a rectangle||ev e|Flag of Nepal|non-rectangular~pennon
+What two heavenly bodies are on the flag?|Sun and moon|Moon and sun;Sun moon;The sun and moon||ev e|Flag of Nepal|sun
+What is the national flower?|Rhododendron|Lali gurans;Laliguras;Lali Guras;Gurans|Lotus|ev e|Rhododendron arboreum|national flower
+What is the national animal?|Cow|The cow|Yak;Rhino|ev e|List of national animals|Nepal
+What is the national bird?|Danphe|Danfe;Himalayan monal;Monal;Impeyan pheasant|Peacock|ev m|Himalayan monal|national bird
+What currency do people use?|Rupee|Nepali rupee;Nepalese rupee;NPR;Rupees|Taka|ev e|Nepalese rupee|currency
+Which 15-day festival is the biggest of the year?|Dashain|Bada Dashain;Vijaya Dashami|Tihar|ev e|Dashain|longest~fifteen~15
+Which festival of lights honours crows and dogs?|Tihar|Deepawali;Diwali;Swanti|Dashain|ev e|Tihar (festival)|dog
+What red mark do elders put on your forehead?|Tika|Tilak;Teeka||ev e|Dashain|\btika\b
+What greeting is said with palms together?|Namaste|Namaskar||ev e|Namaste|palms
+Which patterned cap do men wear?|Dhaka topi|Topi;Nepali topi;Dhaka||ev e|Dhaka topi|hat~cap
+Which calendar runs about 57 years ahead?|Bikram Sambat|Vikram Samvat;Bikram Samvat;BS;B.S.||ev m|Vikram Samvat|nepal
+How many minutes past the hour is Nepal's odd time offset?|45|Forty-five;Forty five;5:45|30|ev h|Nepal Standard Time|5:45
+Which colour powder festival arrives in spring?|Holi|Fagu;Fagu Purnima|Tihar|ev e|Holi|Nepal
+What language is spoken most?|Nepali||Hindi;Maithili|ev e|Nepali language|official
+Which women's red-sari fasting festival has dancing?|Teej|Haritalika Teej;Hartalika||ev m|Teej|Nepal
+Which rain god's chariot is pulled through Patan?|Machindranath|Rato Machindranath;Machhindranath;Rato Machhindranath;Bunga Dyah||ev h|Rato Machindranath Jatra|chariot
