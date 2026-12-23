@@ -1,0 +1,9 @@
+.superpowers/
+.venv/
+.idea/
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+.env*
+.dev.vars
