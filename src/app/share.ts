@@ -68,13 +68,16 @@ export async function showShare(area: HTMLElement, country: Country, score: numb
 
   const usesMenu = canShareImage(new File([""], name, { type: "image/png" }));
   const waiting = h("button", { class: "main", type: "button", disabled: true }, "Getting your card ready…");
-  if (usesMenu) area.replaceChildren(waiting);
+  // Next to the phone's own Share button, posting on X comes second.
+  post.classList.toggle("second", usesMenu);
+  if (usesMenu) area.replaceChildren(waiting, post);
   else area.replaceChildren(post, h("div", { class: "row" }, copyLink));
 
   let file: File;
   try {
     file = new File([await tallCardBlob(country, score)], name, { type: "image/png" });
   } catch {
+    post.classList.remove("second");
     area.replaceChildren(post, h("div", { class: "row" }, copyLink));
     return;
   }
@@ -89,7 +92,7 @@ export async function showShare(area: HTMLElement, country: Country, score: numb
     const text = `${shareText(country, score)} ${resultUrl(country, score)}`;
     // Closing the menu rejects with an AbortError, which is fine to ignore.
     const share = h("button", { class: "main", type: "button", onclick: () => void navigator.share({ files: [file], text }).catch(() => {}) }, "Share");
-    area.replaceChildren(share, h("div", { class: "row" }, save));
+    area.replaceChildren(share, post, h("div", { class: "row" }, save));
   } else {
     const copyImage = action("Copy image", async () => {
       await navigator.clipboard.write([new ClipboardItem({ "image/png": file })]);

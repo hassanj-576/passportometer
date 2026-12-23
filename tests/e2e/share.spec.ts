@@ -33,7 +33,10 @@ test("a phone shares the image through its own menu", async ({ page, isMobile })
     { text: expect.stringMatching(/^I got 0\/10 on Pakistan\. Official status: Traitor\..*\/pk\/0$/), files: [["pakistan-0-out-of-10.png", "image/png"]] },
   ]);
   await expect(page.getByRole("button", { name: "Save image" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Post on X" })).toBeHidden();
+  const post = page.getByRole("link", { name: "Post on X" });
+  await expect(post).toHaveAttribute("href", /^https:\/\/x\.com\/intent\/post\?.*%2Fpk%2F0$/);
+  const [shareBox, postBox] = [await page.getByRole("button", { name: "Share", exact: true }).boundingBox(), await post.boundingBox()];
+  expect(postBox!.y).toBeGreaterThan(shareBox!.y);
 });
 
 test("closing the share menu is not an error", async ({ page, isMobile }) => {

@@ -103,6 +103,7 @@ button, a { cursor: pointer; touch-action: manipulation; }
 .after { display: grid; gap: 8px; justify-items: center; animation: appear .4s 1.05s both; }
 .share { width: 100%; max-width: 460px; }
 .main:disabled { opacity: .7; cursor: default; transform: none; }
+.main.second { margin-top: 10px; background: #fff; color: var(--ink); }
 .row { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
 @keyframes appear { from { opacity: 0; transform: translateY(10px); } }
 
