@@ -1,0 +1,641 @@
+[
+  {
+    "id": "sd-001",
+    "text": "Which ancient kingdom built pyramids at Meroë?",
+    "answer": "Kush",
+    "accept": [
+      "Kushite",
+      "Nubia",
+      "Meroe"
+    ],
+    "reject": [
+      "Egypt",
+      "Aksum"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+    "checked": true
+  },
+  {
+    "id": "sd-002",
+    "text": "Which two countries ran Sudan together until 1956: Egypt and ...?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "England",
+      "Great Britain"
+    ],
+    "reject": [
+      "France",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Anglo-Egyptian_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-003",
+    "text": "In which year did Sudan become independent?",
+    "answer": "1956",
+    "accept": [],
+    "reject": [
+      "1960",
+      "1951"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-004",
+    "text": "Which religious leader's army took Khartoum in 1885?",
+    "answer": "Mahdi",
+    "accept": [
+      "The Mahdi",
+      "Muhammad Ahmad"
+    ],
+    "reject": [
+      "Kitchener"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muhammad_Ahmad",
+    "checked": true
+  },
+  {
+    "id": "sd-005",
+    "text": "Which British general died in the siege of Khartoum?",
+    "answer": "Gordon",
+    "accept": [
+      "Charles Gordon",
+      "General Gordon",
+      "Gordon of Khartoum"
+    ],
+    "reject": [
+      "Kitchener"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charles_George_Gordon",
+    "checked": true
+  },
+  {
+    "id": "sd-006",
+    "text": "Which black pharaoh ruled Egypt and is in the Bible?",
+    "answer": "Taharqa",
+    "accept": [
+      "Taharka",
+      "Tirhakah"
+    ],
+    "reject": [
+      "Ramses"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taharqa",
+    "checked": true
+  },
+  {
+    "id": "sd-007",
+    "text": "What is the capital?",
+    "answer": "Khartoum",
+    "accept": [],
+    "reject": [
+      "Omdurman",
+      "Port Sudan"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khartoum",
+    "checked": true
+  },
+  {
+    "id": "sd-008",
+    "text": "Which two rivers meet at the capital: Blue and White ...?",
+    "answer": "Nile",
+    "accept": [
+      "The Nile",
+      "Niles"
+    ],
+    "reject": [
+      "Volta"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khartoum",
+    "checked": true
+  },
+  {
+    "id": "sd-009",
+    "text": "Which twin city lies across the river from the capital?",
+    "answer": "Omdurman",
+    "accept": [],
+    "reject": [
+      "Kassala"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omdurman",
+    "checked": true
+  },
+  {
+    "id": "sd-010",
+    "text": "Which main seaport is on the Red Sea?",
+    "answer": "Port Sudan",
+    "accept": [],
+    "reject": [
+      "Suakin"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Port_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-011",
+    "text": "Which old coral-built port lies in ruins?",
+    "answer": "Suakin",
+    "accept": [
+      "Sawakin"
+    ],
+    "reject": [
+      "Port Sudan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Suakin",
+    "checked": true
+  },
+  {
+    "id": "sd-012",
+    "text": "Which holy table mountain is by the ancient city of Napata?",
+    "answer": "Jebel Barkal",
+    "accept": [
+      "Barkal",
+      "Gebel Barkal"
+    ],
+    "reject": [
+      "Jebel Marra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+    "checked": true
+  },
+  {
+    "id": "sd-013",
+    "text": "Which volcanic range is the highest in the west?",
+    "answer": "Marra",
+    "accept": [
+      "Jebel Marra",
+      "Marrah Mountains",
+      "Marra Mountains",
+      "Jebel Marrah"
+    ],
+    "reject": [
+      "Nuba"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Marra",
+    "checked": true
+  },
+  {
+    "id": "sd-014",
+    "text": "Which country left Sudan in 2011?",
+    "answer": "South Sudan",
+    "accept": [],
+    "reject": [
+      "Chad",
+      "Eritrea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-015",
+    "text": "Which mashed bean dish is for breakfast?",
+    "answer": "Ful",
+    "accept": [
+      "Ful medames",
+      "Foul",
+      "Fuul"
+    ],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ful_medames",
+    "checked": true
+  },
+  {
+    "id": "sd-016",
+    "text": "Which thin sour sorghum bread is eaten with stew?",
+    "answer": "Kisra",
+    "accept": [
+      "Kissra"
+    ],
+    "reject": [
+      "Injera",
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kisra",
+    "checked": true
+  },
+  {
+    "id": "sd-017",
+    "text": "Which stiff porridge is served with sauce?",
+    "answer": "Asida",
+    "accept": [
+      "Aseeda",
+      "Asseeda",
+      "Assida"
+    ],
+    "reject": [
+      "Ugali"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asida",
+    "checked": true
+  },
+  {
+    "id": "sd-018",
+    "text": "Which deep red flower drink is served cold or hot?",
+    "answer": "Hibiscus",
+    "accept": [
+      "Karkadeh",
+      "Karkade",
+      "Karkadé"
+    ],
+    "reject": [
+      "Rooibos"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+    "checked": true
+  },
+  {
+    "id": "sd-019",
+    "text": "Which spiced coffee is poured from a clay pot?",
+    "answer": "Jabana",
+    "accept": [
+      "Jebena",
+      "Jebana"
+    ],
+    "reject": [
+      "Espresso"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jebena",
+    "checked": true
+  },
+  {
+    "id": "sd-020",
+    "text": "Which tree gum from here is in many soft drinks?",
+    "answer": "Gum arabic",
+    "accept": [
+      "Acacia gum",
+      "Arabic gum",
+      "Gum Arabic"
+    ],
+    "reject": [
+      "Latex"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gum_arabic",
+    "checked": true
+  },
+  {
+    "id": "sd-021",
+    "text": "Which chopped fresh liver and stomach dish is eaten raw?",
+    "answer": "Marara",
+    "accept": [
+      "Umfitit",
+      "Elmaraara",
+      "Om fitfit"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sudanese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "sd-022",
+    "text": "What currency is used?",
+    "answer": "Pound",
+    "accept": [
+      "Sudanese pound"
+    ],
+    "reject": [
+      "Dinar",
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sudanese_pound",
+    "checked": true
+  },
+  {
+    "id": "sd-023",
+    "text": "What colour is the triangle on the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-024",
+    "text": "What are the flag's stripe colours: red, white and ...?",
+    "answer": "Black",
+    "accept": [],
+    "reject": [
+      "Yellow",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-025",
+    "text": "Which bird is on the emblem?",
+    "answer": "Secretary bird",
+    "accept": [
+      "Secretarybird"
+    ],
+    "reject": [
+      "Eagle",
+      "Falcon"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-026",
+    "text": "What long white robe do men wear?",
+    "answer": "Jalabiya",
+    "accept": [
+      "Jellabiya",
+      "Galabeya",
+      "Jalabiyya",
+      "Jalabia"
+    ],
+    "reject": [
+      "Kilt"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jellabiya",
+    "checked": true
+  },
+  {
+    "id": "sd-027",
+    "text": "What long colourful cloth do women wrap around?",
+    "answer": "Toub",
+    "accept": [
+      "Tobe",
+      "Thobe",
+      "Thoub",
+      "Toob"
+    ],
+    "reject": [
+      "Sari"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-028",
+    "text": "Which big language do most people speak?",
+    "answer": "Arabic",
+    "accept": [
+      "Sudanese Arabic"
+    ],
+    "reject": [
+      "Swahili",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-029",
+    "text": "Which metal is the top export?",
+    "answer": "Gold",
+    "accept": [],
+    "reject": [
+      "Copper",
+      "Silver"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-030",
+    "text": "Which white rhino, the last male, came from here and died in 2018?",
+    "answer": "Sudan",
+    "accept": [],
+    "reject": [
+      "Fatu"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sudan_(rhinoceros)",
+    "checked": true
+  },
+  {
+    "id": "sd-031",
+    "text": "Which dancing Sufis gather on Fridays in Omdurman?",
+    "answer": "Dervishes",
+    "accept": [
+      "Dervish",
+      "Whirling dervishes",
+      "Sufi dervishes"
+    ],
+    "reject": [
+      "Monks"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Islam_in_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-032",
+    "text": "Which great novel by Tayeb Salih is about a \"Season of ... to the North\"?",
+    "answer": "Migration",
+    "accept": [],
+    "reject": [
+      "Rain"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North",
+    "checked": true
+  },
+  {
+    "id": "sd-033",
+    "text": "Which 2023 film was the first Sudanese one at Cannes: \"Goodbye ...\"?",
+    "answer": "Julia",
+    "accept": [],
+    "reject": [
+      "Lenin"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Goodbye_Julia",
+    "checked": true
+  },
+  {
+    "id": "sd-034",
+    "text": "What skin decoration do brides wear?",
+    "answer": "Henna",
+    "accept": [],
+    "reject": [
+      "Tattoo"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Henna",
+    "checked": true
+  },
+  {
+    "id": "sd-035",
+    "text": "Which singer was called the \"Golden Throat\" or \"Fannan Africa\"?",
+    "answer": "Mohammed Wardi",
+    "accept": [
+      "Wardi",
+      "Mohamed Wardi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mohammed_Wardi",
+    "checked": true
+  },
+  {
+    "id": "sd-036",
+    "text": "What is the national sport?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Sudan",
+    "checked": true
+  },
+  {
+    "id": "sd-037",
+    "text": "What are the footballers called: Falcons of ...?",
+    "answer": "Jediane",
+    "accept": [
+      "Jediane Falcons"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sudan_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "sd-038",
+    "text": "Which rival of Al-Hilal is in Omdurman?",
+    "answer": "Al-Merrikh",
+    "accept": [
+      "Merrikh",
+      "Al Merrikh",
+      "Al-Merreikh",
+      "El Merreikh",
+      "Merreikh"
+    ],
+    "reject": [
+      "Al-Ahly"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al_Merrikh_SC",
+    "checked": true
+  },
+  {
+    "id": "sd-039",
+    "text": "Which cup did Sudan win at home in 1970?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "African Cup of Nations",
+      "AFCON"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations",
+    "checked": true
+  },
+  {
+    "id": "sd-040",
+    "text": "Which runner won 800 m silver in Beijing, the first medal?",
+    "answer": "Ismail Ahmed",
+    "accept": [
+      "Ismail Ahmed Ismail",
+      "Ismail"
+    ],
+    "reject": [
+      "Kaki"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ismail_Ahmed_Ismail",
+    "checked": true
+  },
+  {
+    "id": "sd-041",
+    "text": "Which wrestling people of the hills are famous?",
+    "answer": "Nuba",
+    "accept": [
+      "The Nuba"
+    ],
+    "reject": [
+      "Dinka",
+      "Beja"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nuba_wrestling",
+    "checked": true
+  }
+]

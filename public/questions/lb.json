@@ -1,0 +1,720 @@
+[
+  {
+    "id": "lb-001",
+    "text": "Which ancient sea traders lived here?",
+    "answer": "Phoenicians",
+    "accept": [
+      "Phoenician",
+      "The Phoenicians"
+    ],
+    "reject": [
+      "Romans",
+      "Vikings"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Phoenicia",
+    "checked": true
+  },
+  {
+    "id": "lb-002",
+    "text": "Which European country ran Lebanon until 1943?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Greater_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-003",
+    "text": "In which year did Lebanon become independent?",
+    "answer": "1943",
+    "accept": [],
+    "reject": [
+      "1946",
+      "1920"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-004",
+    "text": "What did ancient seafarers here give the world for writing?",
+    "answer": "Alphabet",
+    "accept": [
+      "The alphabet",
+      "Letters"
+    ],
+    "reject": [
+      "Paper",
+      "Ink"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Phoenician_alphabet",
+    "checked": true
+  },
+  {
+    "id": "lb-005",
+    "text": "Which colour dye made Tyre famous?",
+    "answer": "Purple",
+    "accept": [
+      "Tyrian purple"
+    ],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tyrian_purple",
+    "checked": true
+  },
+  {
+    "id": "lb-006",
+    "text": "Which queen from Tyre founded Carthage in legend?",
+    "answer": "Dido",
+    "accept": [
+      "Elissa"
+    ],
+    "reject": [
+      "Cleopatra"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dido",
+    "checked": true
+  },
+  {
+    "id": "lb-007",
+    "text": "In which year did the civil war start?",
+    "answer": "1975",
+    "accept": [],
+    "reject": [
+      "1982",
+      "1990"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lebanese_Civil_War",
+    "checked": true
+  },
+  {
+    "id": "lb-008",
+    "text": "What is the capital?",
+    "answer": "Beirut",
+    "accept": [],
+    "reject": [
+      "Tripoli",
+      "Byblos"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beirut",
+    "checked": true
+  },
+  {
+    "id": "lb-009",
+    "text": "Which ancient town gave its name to the Bible?",
+    "answer": "Byblos",
+    "accept": [
+      "Jbeil"
+    ],
+    "reject": [
+      "Tyre",
+      "Sidon"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Byblos",
+    "checked": true
+  },
+  {
+    "id": "lb-010",
+    "text": "Which giant Roman temples stand in the Bekaa?",
+    "answer": "Baalbek",
+    "accept": [
+      "Heliopolis"
+    ],
+    "reject": [
+      "Anjar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baalbek",
+    "checked": true
+  },
+  {
+    "id": "lb-011",
+    "text": "Which cave system has two huge limestone levels?",
+    "answer": "Jeita",
+    "accept": [
+      "Jeita Grotto"
+    ],
+    "reject": [
+      "Harissa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jeita_Grotto",
+    "checked": true
+  },
+  {
+    "id": "lb-012",
+    "text": "What are the capital's sea stacks called?",
+    "answer": "Pigeon Rocks",
+    "accept": [
+      "Raouche",
+      "Pigeons' Rock",
+      "Raouché",
+      "Raouche Rocks",
+      "Pigeon Rock"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Raouch%C3%A9",
+    "checked": true
+  },
+  {
+    "id": "lb-013",
+    "text": "Which hill has a giant white Lady of Lebanon?",
+    "answer": "Harissa",
+    "accept": [],
+    "reject": [
+      "Jounieh"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-014",
+    "text": "Which northern city is the second largest?",
+    "answer": "Tripoli",
+    "accept": [],
+    "reject": [
+      "Sidon",
+      "Zahle"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tripoli%2C_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-015",
+    "text": "Which southern city has a sea castle and soap?",
+    "answer": "Sidon",
+    "accept": [
+      "Saida"
+    ],
+    "reject": [
+      "Tyre"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sidon",
+    "checked": true
+  },
+  {
+    "id": "lb-016",
+    "text": "Which valley makes most of the wine?",
+    "answer": "Bekaa",
+    "accept": [
+      "Beqaa",
+      "Bekaa Valley",
+      "Beqaa Valley"
+    ],
+    "reject": [
+      "Qadisha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Beqaa_Valley",
+    "checked": true
+  },
+  {
+    "id": "lb-017",
+    "text": "Which holy valley hides old monasteries?",
+    "answer": "Qadisha",
+    "accept": [
+      "Kadisha",
+      "Kadisha Valley",
+      "Qadisha Valley"
+    ],
+    "reject": [
+      "Bekaa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kadisha_Valley",
+    "checked": true
+  },
+  {
+    "id": "lb-018",
+    "text": "Which highest peak is snowy in winter?",
+    "answer": "Qurnat as Sawda",
+    "accept": [
+      "Qurnat as Sawda'",
+      "Qornet el Sawda",
+      "Kornet el Sawda"
+    ],
+    "reject": [
+      "Hermon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qurnat_as_Sawda'",
+    "checked": true
+  },
+  {
+    "id": "lb-019",
+    "text": "Which parsley and bulgur salad is the national one?",
+    "answer": "Tabbouleh",
+    "accept": [
+      "Tabouli",
+      "Tabouleh",
+      "Tabbouli"
+    ],
+    "reject": [
+      "Fattoush"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tabbouleh",
+    "checked": true
+  },
+  {
+    "id": "lb-020",
+    "text": "Which salad has pieces of fried bread?",
+    "answer": "Fattoush",
+    "accept": [
+      "Fatoush",
+      "Fattoosh"
+    ],
+    "reject": [
+      "Tabbouleh"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fattoush",
+    "checked": true
+  },
+  {
+    "id": "lb-021",
+    "text": "Which chickpea and sesame dip is argued over?",
+    "answer": "Hummus",
+    "accept": [
+      "Houmous",
+      "Humus"
+    ],
+    "reject": [
+      "Baba ganoush"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hummus",
+    "checked": true
+  },
+  {
+    "id": "lb-022",
+    "text": "Which meat and bulgur mix is the national dish?",
+    "answer": "Kibbeh",
+    "accept": [
+      "Kibbe",
+      "Kebbeh"
+    ],
+    "reject": [
+      "Falafel"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kibbeh",
+    "checked": true
+  },
+  {
+    "id": "lb-023",
+    "text": "Which flatbread with za'atar is for breakfast?",
+    "answer": "Manakish",
+    "accept": [
+      "Man'oushe",
+      "Manoushe",
+      "Manaeesh",
+      "Manousheh",
+      "Mana'ish"
+    ],
+    "reject": [
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manakish",
+    "checked": true
+  },
+  {
+    "id": "lb-024",
+    "text": "Which aniseed spirit turns white with water?",
+    "answer": "Arak",
+    "accept": [],
+    "reject": [
+      "Ouzo",
+      "Raki"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arak_(drink)",
+    "checked": true
+  },
+  {
+    "id": "lb-025",
+    "text": "Which garlic sauce goes with chicken?",
+    "answer": "Toum",
+    "accept": [
+      "Garlic"
+    ],
+    "reject": [
+      "Tahini"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Toum",
+    "checked": true
+  },
+  {
+    "id": "lb-026",
+    "text": "What are the many small shared starters called?",
+    "answer": "Mezze",
+    "accept": [
+      "Meze",
+      "Mezza"
+    ],
+    "reject": [
+      "Tapas"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Meze",
+    "checked": true
+  },
+  {
+    "id": "lb-027",
+    "text": "Which famous wine house is Château ...?",
+    "answer": "Musar",
+    "accept": [
+      "Ksara",
+      "Kefraya"
+    ],
+    "reject": [
+      "Margaux"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chateau_Musar",
+    "checked": true
+  },
+  {
+    "id": "lb-028",
+    "text": "Which tree is on the flag?",
+    "answer": "Cedar",
+    "accept": [
+      "Cedar tree",
+      "Lebanon cedar",
+      "Cedar of Lebanon"
+    ],
+    "reject": [
+      "Olive",
+      "Palm"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-029",
+    "text": "What currency is used?",
+    "answer": "Pound",
+    "accept": [
+      "Lebanese pound",
+      "Lira",
+      "Lebanese lira"
+    ],
+    "reject": [
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lebanese_pound",
+    "checked": true
+  },
+  {
+    "id": "lb-030",
+    "text": "Which European language do many Lebanese also speak?",
+    "answer": "French",
+    "accept": [],
+    "reject": [
+      "German",
+      "Spanish"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-031",
+    "text": "What greeting mixes three languages: \"Hi, kifak, ...\"?",
+    "answer": "Ça va",
+    "accept": [
+      "Ca va",
+      "Sava",
+      "Cava"
+    ],
+    "reject": [
+      "Bonjour"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lebanese_Arabic",
+    "checked": true
+  },
+  {
+    "id": "lb-032",
+    "text": "Which two colours are on the flag beside the green tree: red and ...?",
+    "answer": "White",
+    "accept": [],
+    "reject": [
+      "Black",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+    "checked": true
+  },
+  {
+    "id": "lb-033",
+    "text": "What sport can you do in the mountains, an hour from the beach?",
+    "answer": "Skiing",
+    "accept": [
+      "Ski",
+      "Snowboarding"
+    ],
+    "reject": [
+      "Surfing"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mzaar_Kfardebian",
+    "checked": true
+  },
+  {
+    "id": "lb-034",
+    "text": "Which month has Independence Day?",
+    "answer": "November",
+    "accept": [],
+    "reject": [
+      "May",
+      "July"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lebanese_Independence_Day",
+    "checked": true
+  },
+  {
+    "id": "lb-035",
+    "text": "Which singer is the country's voice at breakfast radio?",
+    "answer": "Fairuz",
+    "accept": [
+      "Fayrouz",
+      "Fairouz"
+    ],
+    "reject": [
+      "Nancy Ajram"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fairuz",
+    "checked": true
+  },
+  {
+    "id": "lb-036",
+    "text": "Who wrote \"The Prophet\"?",
+    "answer": "Khalil Gibran",
+    "accept": [
+      "Gibran",
+      "Kahlil Gibran"
+    ],
+    "reject": [
+      "Rumi"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Prophet_(book)",
+    "checked": true
+  },
+  {
+    "id": "lb-037",
+    "text": "Which pop star sang \"Ah W Noss\"?",
+    "answer": "Nancy Ajram",
+    "accept": [
+      "Ajram",
+      "Nancy"
+    ],
+    "reject": [
+      "Haifa Wehbe",
+      "Elissa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nancy_Ajram",
+    "checked": true
+  },
+  {
+    "id": "lb-038",
+    "text": "Which Nadine Labaki film won the jury prize at Cannes?",
+    "answer": "Capernaum",
+    "accept": [
+      "Capharnaüm",
+      "Capharnaum"
+    ],
+    "reject": [
+      "Caramel"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Capernaum_(film)",
+    "checked": true
+  },
+  {
+    "id": "lb-039",
+    "text": "In which city was pop star Mika born?",
+    "answer": "Beirut",
+    "accept": [],
+    "reject": [
+      "Paris",
+      "London"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mika_(singer)",
+    "checked": true
+  },
+  {
+    "id": "lb-040",
+    "text": "Which designer dresses stars in glittering gowns?",
+    "answer": "Elie Saab",
+    "accept": [
+      "Saab",
+      "Zuhair Murad",
+      "Murad"
+    ],
+    "reject": [
+      "Versace"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Elie_Saab",
+    "checked": true
+  },
+  {
+    "id": "lb-041",
+    "text": "Which Lebanese-born essayist wrote \"The Black Swan\"?",
+    "answer": "Taleb",
+    "accept": [
+      "Nassim Nicholas Taleb",
+      "Nassim Taleb"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb",
+    "checked": true
+  },
+  {
+    "id": "lb-042",
+    "text": "Which line dance is done at weddings?",
+    "answer": "Dabke",
+    "accept": [
+      "Dabkeh"
+    ],
+    "reject": [
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dabke",
+    "checked": true
+  },
+  {
+    "id": "lb-043",
+    "text": "Which hoop sport is hugely popular?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Volleyball"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Lebanon_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "lb-044",
+    "text": "Which basketball star is called the \"Lebanese Tiger\"?",
+    "answer": "Fadi El Khatib",
+    "accept": [
+      "El Khatib",
+      "Fadi Khatib",
+      "Khatib"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fadi_El_Khatib",
+    "checked": true
+  },
+  {
+    "id": "lb-045",
+    "text": "Which Beirut club won the AFC Cup in 2019?",
+    "answer": "Al Ahed",
+    "accept": [
+      "Ahed",
+      "Al-Ahed"
+    ],
+    "reject": [
+      "Nejmeh",
+      "Ansar"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Ahed_FC",
+    "checked": true
+  },
+  {
+    "id": "lb-046",
+    "text": "Which Olympic sport has brought most of Lebanon's medals?",
+    "answer": "Wrestling",
+    "accept": [
+      "Greco-Roman wrestling"
+    ],
+    "reject": [
+      "Swimming",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lebanon_at_the_Olympics",
+    "checked": true
+  }
+]

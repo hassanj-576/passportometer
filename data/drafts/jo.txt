@@ -1,0 +1,45 @@
+Which ancient people carved Petra?|Nabataeans|Nabateans;The Nabataeans;Nabataean;Nabatean|Romans;Egyptians|hi e|Petra|Nabat
+Which British officer was "of Arabia"?|Lawrence|T. E. Lawrence;Lawrence of Arabia;TE Lawrence|Allenby|hi e|T. E. Lawrence|Arab
+Which king ruled from 1952 to 1999?|Hussein|King Hussein;Hussein of Jordan|Abdullah|hi e|Hussein of Jordan|1952
+In which year did Jordan become independent?|1946||1948;1967|hi m|Jordan|1946
+Which revolt against the Ottomans began in 1916?|Arab Revolt|The Arab Revolt;Great Arab Revolt|Arab Spring|hi m|Arab Revolt|1916
+Which royal family rules Jordan?|Hashemite|Hashemites;Hashim|Saud;Alawi|hi m|Hashemites|Jordan
+Which explorer brought Petra to Europe's notice in 1812?|Burckhardt|Johann Ludwig Burckhardt;Johann Burckhardt|Livingstone|hi h|Johann Ludwig Burckhardt|Petra
+Which Greek-Roman name did Amman have?|Philadelphia||Alexandria|hi h|Amman|Philadelphia
+What is the capital?|Amman||Aqaba;Irbid|pl e|Amman|capital
+Which rose-red city is carved in rock?|Petra||Jerash|pl e|Petra|(rock|Rose)
+What is Petra's most famous building called?|Treasury|The Treasury;Al-Khazneh;Khazneh;Al Khazneh|Monastery|pl m|Al-Khazneh|(Treasury|Petra)
+What narrow gorge leads into Petra?|Siq|The Siq|Wadi Mujib|pl m|Siq|(gorge|Petra)
+Which salty lake is the lowest place on land?|Dead Sea|The Dead Sea|Red Sea|pl e|Dead Sea|(lowest|salt)
+Which red desert played Mars in films?|Wadi Rum|Rum|Wadi Mujib|pl e|Wadi Rum|(Mars|Martian)
+Which is the only seaport?|Aqaba||Jerash|pl m|Aqaba|(port|coastal)
+Which northern Roman city has an oval plaza?|Jerash|Gerasa|Petra|pl m|Jerash|(Roman|oval)
+Which town has an ancient mosaic map?|Madaba||Kerak|pl m|Madaba Map|(mosaic|map)
+From which mountain did Moses see the Promised Land?|Mount Nebo|Nebo|Mount Sinai|pl m|Mount Nebo|Moses
+Which crusader castle town lies south of the capital?|Kerak|Al-Karak;Karak|Ajloun|pl h|Kerak Castle|([Cc]rusader|castle)
+Which nature reserve and village is known for hiking and hyenas?|Dana|Dana Biosphere Reserve|Azraq|pl h|Dana Biosphere Reserve|(reserve|Reserve)
+Which lamb, rice and dried yoghurt dish is the national one?|Mansaf||Maqluba;Kabsa|fo e|Mansaf|(lamb|Jordan)
+Which hard dried yoghurt is used in cooking lamb?|Jameed|Jamid|Labneh|fo m|Jameed|(Jordan|dried)
+Which upside-down rice pot is turned over?|Maqluba|Makloubeh;Maqlooba;Maqlouba|Mansaf|fo m|Maqluba|([Uu]pside|Jordan)
+Which Bedouin barbecue is cooked under the sand?|Zarb|Zerb|Shuwa|fo m|Jordanian cuisine|[Zz]arb
+Which cheese pastry with syrup is orange on top?|Knafeh|Kunafa;Knafe;Kanafeh;Kunafeh|Baklava|fo e|Knafeh|(cheese|Jordan)
+Which fried chickpea balls are for breakfast?|Falafel||Kibbeh|fo e|Falafel|(Jordan|chickpea)
+Which hot drink is served three times in a tent?|Coffee|Arabic coffee;Qahwa;Bitter coffee|Tea|fo e|Jordanian cuisine|coffee
+Which herb is mixed with sesame and sumac?|Za'atar|Zaatar;Thyme|Basil|fo h|Za'atar|(Jordan|sesame)
+What currency is used?|Dinar|Jordanian dinar|Riyal;Pound|ev e|Jordanian dinar|currency
+What is on the flag's red triangle?|Star|A star;White star;7-pointed star|Crescent;Moon|ev e|Flag of Jordan|star
+How many points does the flag's star have?|7|Seven|5;6|ev m|Flag of Jordan|seven
+Which black flower is the national one?|Black iris|Iris|Rose;Tulip|ev m|Iris nigricans|(national|Jordan)
+What pattern is the men's headscarf: white and ...?|Red|Red checks|Green;Blue|ev e|Keffiyeh|(Jordan|red)
+Which queen has a huge following online?|Rania|Queen Rania|Noor|ev e|Queen Rania|(Queen|social)
+Which month has Independence Day?|May||December;March|ev h|Public holidays in Jordan|May
+Which Indiana Jones film ended at Petra: "... Crusade"?|Last|The Last;The Last Crusade|First|cu m|Indiana Jones and the Last Crusade|Petra
+Which 2015 Matt Damon film was shot in the red desert?|The Martian|Martian|Interstellar|cu m|The Martian (film)|(Wadi Rum|Jordan)
+Which 2014 Oscar-nominated Jordanian film is about a Bedouin boy?|Theeb|Wolf|Capernaum|cu h|Theeb|(Bedouin|Jordan)
+Which summer arts festival is held in Roman ruins?|Jerash Festival|Jerash|Coachella|cu h|Jerash|[Ff]estival
+Which line dance is done at weddings?|Dabke|Dabkeh|Haka;Salsa|cu e|Dabke|(dance|Jordan)
+Which 2026 football tournament did they reach for the first time?|World Cup|FIFA World Cup;The World Cup|Asian Cup|sp e|Jordan national football team|2026
+Which martial art brought the first Olympic gold, in 2016?|Taekwondo||Judo;Karate|sp m|Ahmad Abughaush|[Tt]aekwondo
+Who won Jordan's first Olympic gold medal?|Ahmad Abughaush|Abughaush;Abu Ghaush||sp h|Ahmad Abughaush|gold
+Which winger played for Montpellier in France?|Al-Taamari|Musa Al-Taamari;Al-Tamari;Mousa Al-Tamari;Tamari||sp m|Musa Al-Taamari|Montpellier
+What place did Jordan take at the 2023 Asian Cup?|Second|2nd;Runners-up;Runner-up;Runners up|First;Third|sp m|Jordan national football team|([Rr]unners|second)

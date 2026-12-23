@@ -1,0 +1,740 @@
+[
+  {
+    "id": "uz-001",
+    "text": "Which conqueror built his capital at Samarkand?",
+    "answer": "Timur",
+    "accept": [
+      "Tamerlane",
+      "Amir Timur"
+    ],
+    "reject": [
+      "Genghis Khan",
+      "Babur"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "checked": true
+  },
+  {
+    "id": "uz-002",
+    "text": "In which year did Uzbekistan become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uzbekistan",
+    "checked": true
+  },
+  {
+    "id": "uz-003",
+    "text": "Which great trade route ran through its cities?",
+    "answer": "Silk Road",
+    "accept": [
+      "The Silk Road"
+    ],
+    "reject": [
+      "Spice Route"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "checked": true
+  },
+  {
+    "id": "uz-004",
+    "text": "Which scholar-ruler built a giant observatory?",
+    "answer": "Ulugh Beg",
+    "accept": [
+      "Ulugbek",
+      "Ulugh Bek"
+    ],
+    "reject": [
+      "Timur"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ulugh_Beg",
+    "checked": true
+  },
+  {
+    "id": "uz-005",
+    "text": "Which founder of the Mughal Empire was born in Andijan?",
+    "answer": "Babur",
+    "accept": [],
+    "reject": [
+      "Akbar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Babur",
+    "checked": true
+  },
+  {
+    "id": "uz-006",
+    "text": "Which medieval doctor was born near Bukhara?",
+    "answer": "Avicenna",
+    "accept": [
+      "Ibn Sina",
+      "Ibn Sīnā"
+    ],
+    "reject": [
+      "Al-Khwarizmi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Avicenna",
+    "checked": true
+  },
+  {
+    "id": "uz-007",
+    "text": "Which mathematician from Khwarazm gave us the word algorithm?",
+    "answer": "Al-Khwarizmi",
+    "accept": [
+      "Khwarizmi",
+      "Al Khwarizmi"
+    ],
+    "reject": [
+      "Avicenna"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "checked": true
+  },
+  {
+    "id": "uz-008",
+    "text": "Who was the first president?",
+    "answer": "Karimov",
+    "accept": [
+      "Islam Karimov"
+    ],
+    "reject": [
+      "Mirziyoyev"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Islam_Karimov",
+    "checked": true
+  },
+  {
+    "id": "uz-009",
+    "text": "What is the capital?",
+    "answer": "Tashkent",
+    "accept": [],
+    "reject": [
+      "Samarkand",
+      "Bukhara"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tashkent",
+    "checked": true
+  },
+  {
+    "id": "uz-010",
+    "text": "Which square in Samarkand has three huge madrasas?",
+    "answer": "Registan",
+    "accept": [
+      "The Registan"
+    ],
+    "reject": [
+      "Red Square"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Registan",
+    "checked": true
+  },
+  {
+    "id": "uz-011",
+    "text": "Which walled desert city is an open-air museum?",
+    "answer": "Khiva",
+    "accept": [
+      "Itchan Kala"
+    ],
+    "reject": [
+      "Nukus"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khiva",
+    "checked": true
+  },
+  {
+    "id": "uz-012",
+    "text": "What is Khiva's short unfinished tower called?",
+    "answer": "Kalta Minor",
+    "accept": [
+      "Kalta Minor Minaret"
+    ],
+    "reject": [
+      "Kalyan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khiva",
+    "checked": true
+  },
+  {
+    "id": "uz-013",
+    "text": "Which old city has the tall Kalyan minaret?",
+    "answer": "Bukhara",
+    "accept": [],
+    "reject": [
+      "Khiva"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bukhara",
+    "checked": true
+  },
+  {
+    "id": "uz-014",
+    "text": "Which sea has almost dried up here?",
+    "answer": "Aral",
+    "accept": [
+      "Aral Sea"
+    ],
+    "reject": [
+      "Caspian"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+    "checked": true
+  },
+  {
+    "id": "uz-015",
+    "text": "Which desert town is full of stranded ships?",
+    "answer": "Moynaq",
+    "accept": [
+      "Muynak",
+      "Moynoq"
+    ],
+    "reject": [
+      "Nukus"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Moynaq",
+    "checked": true
+  },
+  {
+    "id": "uz-016",
+    "text": "Which north-western republic is self-governing?",
+    "answer": "Karakalpakstan",
+    "accept": [],
+    "reject": [
+      "Dagestan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karakalpakstan",
+    "checked": true
+  },
+  {
+    "id": "uz-017",
+    "text": "Which desert covers much of the country?",
+    "answer": "Kyzylkum",
+    "accept": [
+      "Kyzyl Kum",
+      "Qizilqum",
+      "Red Sand"
+    ],
+    "reject": [
+      "Gobi",
+      "Karakum"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyzylkum_Desert",
+    "checked": true
+  },
+  {
+    "id": "uz-018",
+    "text": "Which fertile eastern valley is crowded with people?",
+    "answer": "Fergana",
+    "accept": [
+      "Fergana Valley",
+      "Ferghana"
+    ],
+    "reject": [
+      "Hunza"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Fergana_Valley",
+    "checked": true
+  },
+  {
+    "id": "uz-019",
+    "text": "Which avenue of tombs in Samarkand is blue-tiled?",
+    "answer": "Shah-i-Zinda",
+    "accept": [
+      "Shahi Zinda",
+      "Shah i Zinda",
+      "Shohizinda"
+    ],
+    "reject": [
+      "Gur-e-Amir"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shah-i-Zinda",
+    "checked": true
+  },
+  {
+    "id": "uz-020",
+    "text": "What rice, carrot and meat dish is the national one?",
+    "answer": "Plov",
+    "accept": [
+      "Pilaf",
+      "Osh",
+      "Palov",
+      "Palav"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pilaf",
+    "checked": true
+  },
+  {
+    "id": "uz-021",
+    "text": "Which round stamped bread is baked in clay ovens?",
+    "answer": "Non",
+    "accept": [
+      "Naan",
+      "Lepyoshka",
+      "Obi non",
+      "Nan"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tandyr_nan",
+    "checked": true
+  },
+  {
+    "id": "uz-022",
+    "text": "Which meat pastry is baked stuck to the oven wall?",
+    "answer": "Samsa",
+    "accept": [
+      "Somsa",
+      "Samosa"
+    ],
+    "reject": [
+      "Manti"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samosa",
+    "checked": true
+  },
+  {
+    "id": "uz-023",
+    "text": "Which big steamed dumplings are eaten?",
+    "answer": "Manti",
+    "accept": [
+      "Manty"
+    ],
+    "reject": [
+      "Pelmeni",
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manti_(food)",
+    "checked": true
+  },
+  {
+    "id": "uz-024",
+    "text": "Which pulled noodle soup came from the Uyghurs?",
+    "answer": "Lagman",
+    "accept": [
+      "Laghman"
+    ],
+    "reject": [
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Laghman",
+    "checked": true
+  },
+  {
+    "id": "uz-025",
+    "text": "Which grilled meat sticks are on every corner?",
+    "answer": "Shashlik",
+    "accept": [
+      "Kebab",
+      "Kebabs",
+      "Shashlyk"
+    ],
+    "reject": [
+      "Satay"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shashlik",
+    "checked": true
+  },
+  {
+    "id": "uz-026",
+    "text": "Which hot drink is poured three times first?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea",
+      "Choy"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uzbek_cuisine",
+    "checked": true
+  },
+  {
+    "id": "uz-027",
+    "text": "Which meat and vegetable soup is a home favourite?",
+    "answer": "Shurpa",
+    "accept": [
+      "Shorpa",
+      "Chorba",
+      "Shurva"
+    ],
+    "reject": [
+      "Borscht"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chorba",
+    "checked": true
+  },
+  {
+    "id": "uz-028",
+    "text": "What currency is used?",
+    "answer": "Som",
+    "accept": [
+      "Sum",
+      "Soum",
+      "So'm"
+    ],
+    "reject": [
+      "Tenge",
+      "Ruble"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uzbekistani_sum",
+    "checked": true
+  },
+  {
+    "id": "uz-029",
+    "text": "Which fluffy white crop was called white gold?",
+    "answer": "Cotton",
+    "accept": [],
+    "reject": [
+      "Wool",
+      "Rice"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Cotton_production_in_Uzbekistan",
+    "checked": true
+  },
+  {
+    "id": "uz-030",
+    "text": "How many stars are on the flag?",
+    "answer": "12",
+    "accept": [
+      "Twelve"
+    ],
+    "reject": [
+      "5",
+      "8"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Uzbekistan",
+    "checked": true
+  },
+  {
+    "id": "uz-031",
+    "text": "What shape sits next to the stars on the flag?",
+    "answer": "Crescent",
+    "accept": [
+      "Crescent moon",
+      "Moon",
+      "New moon"
+    ],
+    "reject": [
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Uzbekistan",
+    "checked": true
+  },
+  {
+    "id": "uz-032",
+    "text": "Which spring new year is on 21 March?",
+    "answer": "Navruz",
+    "accept": [
+      "Nowruz",
+      "Navro'z"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "uz-033",
+    "text": "Which ending says \"land of\" in the country's name?",
+    "answer": "Stan",
+    "accept": [
+      "-stan"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/-stan",
+    "checked": true
+  },
+  {
+    "id": "uz-034",
+    "text": "How many countries must Uzbeks cross to reach an ocean, at least?",
+    "answer": "2",
+    "accept": [
+      "Two"
+    ],
+    "reject": [
+      "1",
+      "3"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uzbekistan",
+    "checked": true
+  },
+  {
+    "id": "uz-035",
+    "text": "What is the square embroidered cap called?",
+    "answer": "Doppa",
+    "accept": [
+      "Do'ppi",
+      "Duppi",
+      "Tubeteika",
+      "Doppi"
+    ],
+    "reject": [
+      "Fez"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doppa",
+    "checked": true
+  },
+  {
+    "id": "uz-036",
+    "text": "Which bright, blurry-patterned woven silk is famous?",
+    "answer": "Ikat",
+    "accept": [
+      "Adras",
+      "Atlas",
+      "Khan atlas"
+    ],
+    "reject": [
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ikat",
+    "checked": true
+  },
+  {
+    "id": "uz-037",
+    "text": "Which embroidered wall cloth has round flowers?",
+    "answer": "Suzani",
+    "accept": [
+      "Suzanis"
+    ],
+    "reject": [
+      "Kilim"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Suzani",
+    "checked": true
+  },
+  {
+    "id": "uz-038",
+    "text": "Which remote city museum hides banned Russian art?",
+    "answer": "Nukus",
+    "accept": [
+      "Nukus Museum",
+      "Savitsky Museum",
+      "Savitsky"
+    ],
+    "reject": [
+      "Khiva"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nukus_Museum_of_Art",
+    "checked": true
+  },
+  {
+    "id": "uz-039",
+    "text": "Which wise donkey-riding joker has a statue in Bukhara?",
+    "answer": "Nasreddin",
+    "accept": [
+      "Hoja Nasreddin",
+      "Nasriddin",
+      "Khodja Nasreddin",
+      "Hodja"
+    ],
+    "reject": [
+      "Aladdin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nasreddin",
+    "checked": true
+  },
+  {
+    "id": "uz-040",
+    "text": "Which poet Alisher is the father of Uzbek literature?",
+    "answer": "Navoi",
+    "accept": [
+      "Alisher Navoi",
+      "Nava'i",
+      "Navoiy"
+    ],
+    "reject": [
+      "Rumi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ali-Shir_Nava'i",
+    "checked": true
+  },
+  {
+    "id": "uz-041",
+    "text": "Which metro has stations like palaces?",
+    "answer": "Tashkent",
+    "accept": [
+      "Tashkent Metro"
+    ],
+    "reject": [
+      "Samarkand"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tashkent_Metro",
+    "checked": true
+  },
+  {
+    "id": "uz-042",
+    "text": "Which belt wrestling style is Uzbek?",
+    "answer": "Kurash",
+    "accept": [],
+    "reject": [
+      "Sumo",
+      "Judo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kurash",
+    "checked": true
+  },
+  {
+    "id": "uz-043",
+    "text": "Which 2026 football tournament did they reach for the first time?",
+    "answer": "World Cup",
+    "accept": [
+      "FIFA World Cup",
+      "The World Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Uzbekistan_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "uz-044",
+    "text": "Which young defender joined Manchester City in 2025?",
+    "answer": "Khusanov",
+    "accept": [
+      "Abdukodir Khusanov"
+    ],
+    "reject": [
+      "Shomurodov"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abdukodir_Khusanov",
+    "checked": true
+  },
+  {
+    "id": "uz-045",
+    "text": "Which gymnast went to eight Olympic Games?",
+    "answer": "Chusovitina",
+    "accept": [
+      "Oksana Chusovitina"
+    ],
+    "reject": [
+      "Simone Biles"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oksana_Chusovitina",
+    "checked": true
+  },
+  {
+    "id": "uz-046",
+    "text": "Which super-heavyweight boxer won gold in Tokyo and Paris?",
+    "answer": "Jalolov",
+    "accept": [
+      "Bakhodir Jalolov"
+    ],
+    "reject": [
+      "Usyk"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bakhodir_Jalolov",
+    "checked": true
+  },
+  {
+    "id": "uz-047",
+    "text": "Which team mind sport did they win at the 2022 Olympiad?",
+    "answer": "Chess",
+    "accept": [],
+    "reject": [
+      "Go",
+      "Bridge"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/44th_Chess_Olympiad",
+    "checked": true
+  }
+]

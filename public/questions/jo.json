@@ -1,0 +1,699 @@
+[
+  {
+    "id": "jo-001",
+    "text": "Which ancient people carved Petra?",
+    "answer": "Nabataeans",
+    "accept": [
+      "Nabateans",
+      "The Nabataeans",
+      "Nabataean",
+      "Nabatean"
+    ],
+    "reject": [
+      "Romans",
+      "Egyptians"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Petra",
+    "checked": true
+  },
+  {
+    "id": "jo-002",
+    "text": "Which British officer was \"of Arabia\"?",
+    "answer": "Lawrence",
+    "accept": [
+      "T. E. Lawrence",
+      "Lawrence of Arabia",
+      "TE Lawrence"
+    ],
+    "reject": [
+      "Allenby"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+    "checked": true
+  },
+  {
+    "id": "jo-003",
+    "text": "Which king ruled from 1952 to 1999?",
+    "answer": "Hussein",
+    "accept": [
+      "King Hussein",
+      "Hussein of Jordan"
+    ],
+    "reject": [
+      "Abdullah"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hussein_of_Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-004",
+    "text": "In which year did Jordan become independent?",
+    "answer": "1946",
+    "accept": [],
+    "reject": [
+      "1948",
+      "1967"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-005",
+    "text": "Which revolt against the Ottomans began in 1916?",
+    "answer": "Arab Revolt",
+    "accept": [
+      "The Arab Revolt",
+      "Great Arab Revolt"
+    ],
+    "reject": [
+      "Arab Spring"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arab_Revolt",
+    "checked": true
+  },
+  {
+    "id": "jo-006",
+    "text": "Which royal family rules Jordan?",
+    "answer": "Hashemite",
+    "accept": [
+      "Hashemites",
+      "Hashim"
+    ],
+    "reject": [
+      "Saud",
+      "Alawi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hashemites",
+    "checked": true
+  },
+  {
+    "id": "jo-007",
+    "text": "Which explorer brought Petra to Europe's notice in 1812?",
+    "answer": "Burckhardt",
+    "accept": [
+      "Johann Ludwig Burckhardt",
+      "Johann Burckhardt"
+    ],
+    "reject": [
+      "Livingstone"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Johann_Ludwig_Burckhardt",
+    "checked": true
+  },
+  {
+    "id": "jo-008",
+    "text": "Which Greek-Roman name did Amman have?",
+    "answer": "Philadelphia",
+    "accept": [],
+    "reject": [
+      "Alexandria"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amman",
+    "checked": true
+  },
+  {
+    "id": "jo-009",
+    "text": "What is the capital?",
+    "answer": "Amman",
+    "accept": [],
+    "reject": [
+      "Aqaba",
+      "Irbid"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Amman",
+    "checked": true
+  },
+  {
+    "id": "jo-010",
+    "text": "Which rose-red city is carved in rock?",
+    "answer": "Petra",
+    "accept": [],
+    "reject": [
+      "Jerash"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Petra",
+    "checked": true
+  },
+  {
+    "id": "jo-011",
+    "text": "What is Petra's most famous building called?",
+    "answer": "Treasury",
+    "accept": [
+      "The Treasury",
+      "Al-Khazneh",
+      "Khazneh",
+      "Al Khazneh"
+    ],
+    "reject": [
+      "Monastery"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Al-Khazneh",
+    "checked": true
+  },
+  {
+    "id": "jo-012",
+    "text": "What narrow gorge leads into Petra?",
+    "answer": "Siq",
+    "accept": [
+      "The Siq"
+    ],
+    "reject": [
+      "Wadi Mujib"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Siq",
+    "checked": true
+  },
+  {
+    "id": "jo-013",
+    "text": "Which salty lake is the lowest place on land?",
+    "answer": "Dead Sea",
+    "accept": [
+      "The Dead Sea"
+    ],
+    "reject": [
+      "Red Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "checked": true
+  },
+  {
+    "id": "jo-014",
+    "text": "Which red desert played Mars in films?",
+    "answer": "Wadi Rum",
+    "accept": [
+      "Rum"
+    ],
+    "reject": [
+      "Wadi Mujib"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Wadi_Rum",
+    "checked": true
+  },
+  {
+    "id": "jo-015",
+    "text": "Which is the only seaport?",
+    "answer": "Aqaba",
+    "accept": [],
+    "reject": [
+      "Jerash"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aqaba",
+    "checked": true
+  },
+  {
+    "id": "jo-016",
+    "text": "Which northern Roman city has an oval plaza?",
+    "answer": "Jerash",
+    "accept": [
+      "Gerasa"
+    ],
+    "reject": [
+      "Petra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jerash",
+    "checked": true
+  },
+  {
+    "id": "jo-017",
+    "text": "Which town has an ancient mosaic map?",
+    "answer": "Madaba",
+    "accept": [],
+    "reject": [
+      "Kerak"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Madaba_Map",
+    "checked": true
+  },
+  {
+    "id": "jo-018",
+    "text": "From which mountain did Moses see the Promised Land?",
+    "answer": "Mount Nebo",
+    "accept": [
+      "Nebo"
+    ],
+    "reject": [
+      "Mount Sinai"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Mount_Nebo",
+    "checked": true
+  },
+  {
+    "id": "jo-019",
+    "text": "Which crusader castle town lies south of the capital?",
+    "answer": "Kerak",
+    "accept": [
+      "Al-Karak",
+      "Karak"
+    ],
+    "reject": [
+      "Ajloun"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kerak_Castle",
+    "checked": true
+  },
+  {
+    "id": "jo-020",
+    "text": "Which nature reserve and village is known for hiking and hyenas?",
+    "answer": "Dana",
+    "accept": [
+      "Dana Biosphere Reserve"
+    ],
+    "reject": [
+      "Azraq"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dana_Biosphere_Reserve",
+    "checked": true
+  },
+  {
+    "id": "jo-021",
+    "text": "Which lamb, rice and dried yoghurt dish is the national one?",
+    "answer": "Mansaf",
+    "accept": [],
+    "reject": [
+      "Maqluba",
+      "Kabsa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mansaf",
+    "checked": true
+  },
+  {
+    "id": "jo-022",
+    "text": "Which hard dried yoghurt is used in cooking lamb?",
+    "answer": "Jameed",
+    "accept": [
+      "Jamid"
+    ],
+    "reject": [
+      "Labneh"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kashk",
+    "checked": true
+  },
+  {
+    "id": "jo-023",
+    "text": "Which upside-down rice pot is turned over?",
+    "answer": "Maqluba",
+    "accept": [
+      "Makloubeh",
+      "Maqlooba",
+      "Maqlouba"
+    ],
+    "reject": [
+      "Mansaf"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Maqluba",
+    "checked": true
+  },
+  {
+    "id": "jo-024",
+    "text": "Which Bedouin barbecue is cooked under the sand?",
+    "answer": "Zarb",
+    "accept": [
+      "Zerb"
+    ],
+    "reject": [
+      "Shuwa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "jo-025",
+    "text": "Which cheese pastry with syrup is orange on top?",
+    "answer": "Knafeh",
+    "accept": [
+      "Kunafa",
+      "Knafe",
+      "Kanafeh",
+      "Kunafeh"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Knafeh",
+    "checked": true
+  },
+  {
+    "id": "jo-026",
+    "text": "Which fried chickpea balls are for breakfast?",
+    "answer": "Falafel",
+    "accept": [],
+    "reject": [
+      "Kibbeh"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Falafel",
+    "checked": true
+  },
+  {
+    "id": "jo-027",
+    "text": "Which hot drink is served three times in a tent?",
+    "answer": "Coffee",
+    "accept": [
+      "Arabic coffee",
+      "Qahwa",
+      "Bitter coffee"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "jo-028",
+    "text": "Which herb is mixed with sesame and sumac?",
+    "answer": "Za'atar",
+    "accept": [
+      "Zaatar",
+      "Thyme"
+    ],
+    "reject": [
+      "Basil"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Za'atar",
+    "checked": true
+  },
+  {
+    "id": "jo-029",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Jordanian dinar"
+    ],
+    "reject": [
+      "Riyal",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jordanian_dinar",
+    "checked": true
+  },
+  {
+    "id": "jo-030",
+    "text": "What is on the flag's red triangle?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "White star",
+      "7-pointed star"
+    ],
+    "reject": [
+      "Crescent",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-031",
+    "text": "How many points does the flag's star have?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "5",
+      "6"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-032",
+    "text": "Which black flower is the national one?",
+    "answer": "Black iris",
+    "accept": [
+      "Iris"
+    ],
+    "reject": [
+      "Rose",
+      "Tulip"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iris_nigricans",
+    "checked": true
+  },
+  {
+    "id": "jo-033",
+    "text": "What pattern is the men's headscarf: white and ...?",
+    "answer": "Red",
+    "accept": [
+      "Red checks"
+    ],
+    "reject": [
+      "Green",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Keffiyeh",
+    "checked": true
+  },
+  {
+    "id": "jo-034",
+    "text": "Which queen has a huge following online?",
+    "answer": "Rania",
+    "accept": [
+      "Queen Rania"
+    ],
+    "reject": [
+      "Noor"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Queen_Rania_of_Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-035",
+    "text": "Which month has Independence Day?",
+    "answer": "May",
+    "accept": [],
+    "reject": [
+      "December",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Jordan",
+    "checked": true
+  },
+  {
+    "id": "jo-036",
+    "text": "Which Indiana Jones film ended at Petra: \"... Crusade\"?",
+    "answer": "Last",
+    "accept": [
+      "The Last",
+      "The Last Crusade"
+    ],
+    "reject": [
+      "First"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade",
+    "checked": true
+  },
+  {
+    "id": "jo-037",
+    "text": "Which 2015 Matt Damon film was shot in the red desert?",
+    "answer": "The Martian",
+    "accept": [
+      "Martian"
+    ],
+    "reject": [
+      "Interstellar"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Martian_(film)",
+    "checked": true
+  },
+  {
+    "id": "jo-038",
+    "text": "Which 2014 Oscar-nominated Jordanian film is about a Bedouin boy?",
+    "answer": "Theeb",
+    "accept": [
+      "Wolf"
+    ],
+    "reject": [
+      "Capernaum"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Theeb",
+    "checked": true
+  },
+  {
+    "id": "jo-039",
+    "text": "Which summer arts festival is held in Roman ruins?",
+    "answer": "Jerash Festival",
+    "accept": [
+      "Jerash"
+    ],
+    "reject": [
+      "Coachella"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jerash",
+    "checked": true
+  },
+  {
+    "id": "jo-040",
+    "text": "Which line dance is done at weddings?",
+    "answer": "Dabke",
+    "accept": [
+      "Dabkeh"
+    ],
+    "reject": [
+      "Haka",
+      "Salsa"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dabke",
+    "checked": true
+  },
+  {
+    "id": "jo-041",
+    "text": "Which 2026 football tournament did they reach for the first time?",
+    "answer": "World Cup",
+    "accept": [
+      "FIFA World Cup",
+      "The World Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Jordan_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "jo-042",
+    "text": "Which martial art brought the first Olympic gold, in 2016?",
+    "answer": "Taekwondo",
+    "accept": [],
+    "reject": [
+      "Judo",
+      "Karate"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ahmad_Abughaush",
+    "checked": true
+  },
+  {
+    "id": "jo-043",
+    "text": "Who won Jordan's first Olympic gold medal?",
+    "answer": "Ahmad Abughaush",
+    "accept": [
+      "Abughaush",
+      "Abu Ghaush"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmad_Abughaush",
+    "checked": true
+  },
+  {
+    "id": "jo-044",
+    "text": "Which winger played for Montpellier in France?",
+    "answer": "Al-Taamari",
+    "accept": [
+      "Musa Al-Taamari",
+      "Al-Tamari",
+      "Mousa Al-Tamari",
+      "Tamari"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Musa_Al-Taamari",
+    "checked": true
+  },
+  {
+    "id": "jo-045",
+    "text": "What place did Jordan take at the 2023 Asian Cup?",
+    "answer": "Second",
+    "accept": [
+      "2nd",
+      "Runners-up",
+      "Runner-up",
+      "Runners up"
+    ],
+    "reject": [
+      "First",
+      "Third"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jordan_national_football_team",
+    "checked": true
+  }
+]

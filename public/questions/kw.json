@@ -1,0 +1,614 @@
+[
+  {
+    "id": "kw-001",
+    "text": "Which country invaded Kuwait in 1990?",
+    "answer": "Iraq",
+    "accept": [],
+    "reject": [
+      "Iran",
+      "Saudi Arabia"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-002",
+    "text": "Which war freed Kuwait in 1991?",
+    "answer": "Gulf War",
+    "accept": [
+      "The Gulf War",
+      "Desert Storm",
+      "First Gulf War"
+    ],
+    "reject": [
+      "Iraq War"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gulf_War",
+    "checked": true
+  },
+  {
+    "id": "kw-003",
+    "text": "Which country protected Kuwait until 1961?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-004",
+    "text": "In which year did Kuwait become independent?",
+    "answer": "1961",
+    "accept": [],
+    "reject": [
+      "1971",
+      "1951"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-005",
+    "text": "Which family rules Kuwait?",
+    "answer": "Al Sabah",
+    "accept": [
+      "Sabah",
+      "Al-Sabah"
+    ],
+    "reject": [
+      "Al Thani",
+      "Al Khalifa"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/House_of_Sabah",
+    "checked": true
+  },
+  {
+    "id": "kw-006",
+    "text": "What did retreating soldiers set on fire in 1991?",
+    "answer": "Oil wells",
+    "accept": [
+      "Oil",
+      "Oil fields"
+    ],
+    "reject": [
+      "Forests",
+      "Boats"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuwaiti_oil_fires",
+    "checked": true
+  },
+  {
+    "id": "kw-007",
+    "text": "Which emir's reign ended in 2020, \"leader of humanitarian action\"?",
+    "answer": "Sabah",
+    "accept": [
+      "Sabah Al-Ahmad",
+      "Sabah Al-Ahmad Al-Jaber Al-Sabah",
+      "Sheikh Sabah"
+    ],
+    "reject": [
+      "Jaber"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sabah_Al-Ahmad_Al-Jaber_Al-Sabah",
+    "checked": true
+  },
+  {
+    "id": "kw-008",
+    "text": "What is the capital?",
+    "answer": "Kuwait City",
+    "accept": [
+      "Kuwait"
+    ],
+    "reject": [
+      "Doha",
+      "Salmiya"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait_City",
+    "checked": true
+  },
+  {
+    "id": "kw-009",
+    "text": "Which three seaside landmarks have blue sequined balls?",
+    "answer": "Kuwait Towers",
+    "accept": [
+      "The Kuwait Towers",
+      "Towers",
+      "Water towers"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait_Towers",
+    "checked": true
+  },
+  {
+    "id": "kw-010",
+    "text": "Which country lies to the south?",
+    "answer": "Saudi Arabia",
+    "accept": [
+      "KSA",
+      "Saudi"
+    ],
+    "reject": [
+      "Iran",
+      "Qatar"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-011",
+    "text": "Which sea arm is Kuwait at the tip of?",
+    "answer": "Persian Gulf",
+    "accept": [
+      "Gulf",
+      "The Gulf",
+      "Arabian Gulf"
+    ],
+    "reject": [
+      "Red Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-012",
+    "text": "Which island has ruins from Alexander the Great's time?",
+    "answer": "Failaka",
+    "accept": [
+      "Failaka Island"
+    ],
+    "reject": [
+      "Bubiyan"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Failaka_Island",
+    "checked": true
+  },
+  {
+    "id": "kw-013",
+    "text": "Which is the largest island?",
+    "answer": "Bubiyan",
+    "accept": [],
+    "reject": [
+      "Failaka"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bubiyan_Island",
+    "checked": true
+  },
+  {
+    "id": "kw-014",
+    "text": "Which causeway across the bay opened in 2019?",
+    "answer": "Sheikh Jaber",
+    "accept": [
+      "Jaber",
+      "Jaber Al-Ahmad",
+      "Sheikh Jaber Causeway"
+    ],
+    "reject": [
+      "King Fahd"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Jaber_Al-Ahmad_Al-Sabah_Causeway",
+    "checked": true
+  },
+  {
+    "id": "kw-015",
+    "text": "Which natural feature does the country completely lack?",
+    "answer": "Rivers",
+    "accept": [
+      "River",
+      "Permanent rivers"
+    ],
+    "reject": [
+      "Desert",
+      "Beaches"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-016",
+    "text": "Which huge oil field is one of the world's largest?",
+    "answer": "Burgan",
+    "accept": [],
+    "reject": [
+      "Ghawar"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burgan_field",
+    "checked": true
+  },
+  {
+    "id": "kw-017",
+    "text": "Which tallest skyscraper has a twisted robe-like look?",
+    "answer": "Al Hamra",
+    "accept": [
+      "Al Hamra Tower",
+      "Alhamra",
+      "Al-Hamra"
+    ],
+    "reject": [
+      "Burj Khalifa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Al_Hamra_Tower",
+    "checked": true
+  },
+  {
+    "id": "kw-018",
+    "text": "What spiced rice and meat dish is the national one?",
+    "answer": "Machboos",
+    "accept": [
+      "Majboos",
+      "Kabsa",
+      "Makbous"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kw-019",
+    "text": "Which grape-juice-like drink is bought in Ramadan?",
+    "answer": "Vimto",
+    "accept": [],
+    "reject": [
+      "Coca-Cola"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Vimto",
+    "checked": true
+  },
+  {
+    "id": "kw-020",
+    "text": "Which hot spiced drink is offered to guests?",
+    "answer": "Coffee",
+    "accept": [
+      "Gahwa",
+      "Qahwa",
+      "Arabic coffee"
+    ],
+    "reject": [
+      "Soup"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arabic_coffee",
+    "checked": true
+  },
+  {
+    "id": "kw-021",
+    "text": "Which sweet cardamom and saffron cake goes with tea?",
+    "answer": "Gers ogaily",
+    "accept": [
+      "Gers ogaily cake",
+      "Qors ogaily"
+    ],
+    "reject": [
+      "Cheesecake"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kw-022",
+    "text": "What currency is used, the world's most valuable?",
+    "answer": "Dinar",
+    "accept": [
+      "Kuwaiti dinar"
+    ],
+    "reject": [
+      "Riyal",
+      "Pound"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwaiti_dinar",
+    "checked": true
+  },
+  {
+    "id": "kw-023",
+    "text": "Which month has National and Liberation Day?",
+    "answer": "February",
+    "accept": [],
+    "reject": [
+      "December",
+      "May"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-024",
+    "text": "What four-sided shape on the flag is black?",
+    "answer": "Trapezium",
+    "accept": [
+      "Trapezoid"
+    ],
+    "reject": [
+      "Triangle",
+      "Circle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-025",
+    "text": "What fuel gives most of the income?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum"
+    ],
+    "reject": [
+      "Coal",
+      "Solar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-026",
+    "text": "What is an evening men's gathering room called?",
+    "answer": "Diwaniya",
+    "accept": [
+      "Diwaniyah",
+      "Diwan",
+      "Dewaniya"
+    ],
+    "reject": [
+      "Majlis",
+      "Souq"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dewaniya",
+    "checked": true
+  },
+  {
+    "id": "kw-027",
+    "text": "What wooden ship is on the coat of arms?",
+    "answer": "Dhow",
+    "accept": [
+      "Boom",
+      "Baghlah"
+    ],
+    "reject": [
+      "Galleon"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-028",
+    "text": "What long white robe do men wear?",
+    "answer": "Dishdasha",
+    "accept": [
+      "Dishdashah",
+      "Thobe",
+      "Thawb"
+    ],
+    "reject": [
+      "Kilt",
+      "Toga"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thawb",
+    "checked": true
+  },
+  {
+    "id": "kw-029",
+    "text": "Which bird is on the coat of arms?",
+    "answer": "Falcon",
+    "accept": [
+      "Hawk",
+      "Hawk of Quraish"
+    ],
+    "reject": [
+      "Eagle",
+      "Dove"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emblem_of_Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-030",
+    "text": "Which TV genre is Kuwait famous for in Ramadan?",
+    "answer": "Soap operas",
+    "accept": [
+      "Soap opera",
+      "Drama",
+      "Dramas",
+      "Series",
+      "Soaps"
+    ],
+    "reject": [
+      "News"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait",
+    "checked": true
+  },
+  {
+    "id": "kw-031",
+    "text": "Which comic heroes with 99 powers came from Kuwait?",
+    "answer": "The 99",
+    "accept": [
+      "99"
+    ],
+    "reject": [
+      "The Avengers"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/The_99",
+    "checked": true
+  },
+  {
+    "id": "kw-032",
+    "text": "Which weaving of Bedouin tents is kept alive?",
+    "answer": "Sadu",
+    "accept": [
+      "Al Sadu",
+      "Al-Sadu",
+      "Sadu weaving"
+    ],
+    "reject": [
+      "Batik"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sadu_House",
+    "checked": true
+  },
+  {
+    "id": "kw-033",
+    "text": "Which animals race with small robots as riders?",
+    "answer": "Camels",
+    "accept": [
+      "Camel"
+    ],
+    "reject": [
+      "Horses",
+      "Dogs"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camel_racing",
+    "checked": true
+  },
+  {
+    "id": "kw-034",
+    "text": "In which year did Kuwait first play at the football World Cup?",
+    "answer": "1982",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1978"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kuwait_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "kw-035",
+    "text": "Which regional football cup has Kuwait won ten times?",
+    "answer": "Gulf Cup",
+    "accept": [
+      "Arabian Gulf Cup",
+      "The Gulf Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kuwait_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "kw-036",
+    "text": "Which continental cup did Kuwait win at home in 1980?",
+    "answer": "Asian Cup",
+    "accept": [
+      "AFC Asian Cup",
+      "The Asian Cup"
+    ],
+    "reject": [
+      "Gulf Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1980_AFC_Asian_Cup",
+    "checked": true
+  },
+  {
+    "id": "kw-037",
+    "text": "Which sport did Fehaid Al-Deehani win Olympic medals in?",
+    "answer": "Shooting",
+    "accept": [
+      "Trap",
+      "Double trap",
+      "Trap shooting"
+    ],
+    "reject": [
+      "Swimming"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fehaid_Al-Deehani",
+    "checked": true
+  },
+  {
+    "id": "kw-038",
+    "text": "Which striker scored over 75 goals for the country?",
+    "answer": "Bashar Abdullah",
+    "accept": [
+      "Bashar",
+      "Abdullah"
+    ],
+    "reject": [
+      "Al-Mutawa",
+      "Bader Al-Mutawa"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bashar_Abdullah",
+    "checked": true
+  }
+]

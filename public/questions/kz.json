@@ -1,0 +1,737 @@
+[
+  {
+    "id": "kz-001",
+    "text": "What is the famous open grassland of the Kazakhs called?",
+    "answer": "Steppe",
+    "accept": [
+      "The steppe",
+      "Steppes"
+    ],
+    "reject": [
+      "Prairie",
+      "Savanna"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazakh_Steppe",
+    "checked": true
+  },
+  {
+    "id": "kz-002",
+    "text": "In which year did Kazakhstan become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
+    "checked": true
+  },
+  {
+    "id": "kz-003",
+    "text": "Which state of Genghis Khan's heirs ruled the steppe?",
+    "answer": "Golden Horde",
+    "accept": [
+      "The Golden Horde"
+    ],
+    "reject": [
+      "Ottoman Empire"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Golden_Horde",
+    "checked": true
+  },
+  {
+    "id": "kz-004",
+    "text": "Who was the first president?",
+    "answer": "Nazarbayev",
+    "accept": [
+      "Nursultan Nazarbayev"
+    ],
+    "reject": [
+      "Tokayev",
+      "Putin"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+    "checked": true
+  },
+  {
+    "id": "kz-005",
+    "text": "Which khan stood up to the Dzungars in the 1700s?",
+    "answer": "Ablai Khan",
+    "accept": [
+      "Ablai",
+      "Abylai Khan",
+      "Abylai"
+    ],
+    "reject": [
+      "Genghis Khan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ablai_Khan",
+    "checked": true
+  },
+  {
+    "id": "kz-006",
+    "text": "Which animal was first tamed at Botai?",
+    "answer": "Horse",
+    "accept": [
+      "Horses",
+      "The horse"
+    ],
+    "reject": [
+      "Dog",
+      "Camel"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Botai_culture",
+    "checked": true
+  },
+  {
+    "id": "kz-007",
+    "text": "What weapon type was given up after independence?",
+    "answer": "Nuclear",
+    "accept": [
+      "Nuclear weapons",
+      "Nukes",
+      "Nuclear bombs"
+    ],
+    "reject": [
+      "Chemical"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kazakhstan_and_weapons_of_mass_destruction",
+    "checked": true
+  },
+  {
+    "id": "kz-008",
+    "text": "What is the capital?",
+    "answer": "Astana",
+    "accept": [
+      "Nur-Sultan",
+      "Nursultan"
+    ],
+    "reject": [
+      "Almaty"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Astana",
+    "checked": true
+  },
+  {
+    "id": "kz-009",
+    "text": "Which is the largest city?",
+    "answer": "Almaty",
+    "accept": [
+      "Alma-Ata",
+      "Alma Ata"
+    ],
+    "reject": [
+      "Astana",
+      "Shymkent"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Almaty",
+    "checked": true
+  },
+  {
+    "id": "kz-010",
+    "text": "Which record does it hold among countries without an ocean coast?",
+    "answer": "Largest",
+    "accept": [
+      "The largest",
+      "Biggest",
+      "The biggest"
+    ],
+    "reject": [
+      "Smallest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
+    "checked": true
+  },
+  {
+    "id": "kz-011",
+    "text": "Which shrinking sea lies in the south?",
+    "answer": "Aral",
+    "accept": [
+      "Aral Sea"
+    ],
+    "reject": [
+      "Caspian",
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+    "checked": true
+  },
+  {
+    "id": "kz-012",
+    "text": "Which big sea has Kazakhstan's oil?",
+    "answer": "Caspian",
+    "accept": [
+      "Caspian Sea"
+    ],
+    "reject": [
+      "Aral",
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "checked": true
+  },
+  {
+    "id": "kz-013",
+    "text": "Which canyon is the country's little Grand Canyon?",
+    "answer": "Charyn",
+    "accept": [
+      "Charyn Canyon"
+    ],
+    "reject": [
+      "Colca"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Charyn_Canyon",
+    "checked": true
+  },
+  {
+    "id": "kz-014",
+    "text": "Which lake is half fresh, half salty?",
+    "answer": "Balkhash",
+    "accept": [
+      "Lake Balkhash"
+    ],
+    "reject": [
+      "Aral",
+      "Kaindy"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lake_Balkhash",
+    "checked": true
+  },
+  {
+    "id": "kz-015",
+    "text": "Which lake has tree trunks standing in it?",
+    "answer": "Kaindy",
+    "accept": [
+      "Lake Kaindy"
+    ],
+    "reject": [
+      "Balkhash"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Lake_Kaindy",
+    "checked": true
+  },
+  {
+    "id": "kz-016",
+    "text": "Which rocket launch site is here?",
+    "answer": "Baikonur",
+    "accept": [
+      "Baikonur Cosmodrome",
+      "Baykonur"
+    ],
+    "reject": [
+      "Cape Canaveral",
+      "Vostochny"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome",
+    "checked": true
+  },
+  {
+    "id": "kz-017",
+    "text": "Which capital tower holds a golden egg?",
+    "answer": "Bayterek",
+    "accept": [
+      "Baiterek",
+      "Bayterek Tower"
+    ],
+    "reject": [
+      "Kok Tobe"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Baiterek_(monument)",
+    "checked": true
+  },
+  {
+    "id": "kz-018",
+    "text": "Which giant tent is a shopping mall in Astana?",
+    "answer": "Khan Shatyr",
+    "accept": [
+      "Khan Shatyr Entertainment Center"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khan_Shatyr_Entertainment_Center",
+    "checked": true
+  },
+  {
+    "id": "kz-019",
+    "text": "Which mountains rise south of Almaty?",
+    "answer": "Tian Shan",
+    "accept": [
+      "Tien Shan",
+      "Trans-Ili Alatau",
+      "Ile Alatau",
+      "Alatau"
+    ],
+    "reject": [
+      "Altai",
+      "Pamir"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Almaty",
+    "checked": true
+  },
+  {
+    "id": "kz-020",
+    "text": "Which big round shrine stands in Turkistan?",
+    "answer": "Yasawi",
+    "accept": [
+      "Khoja Ahmed Yasawi",
+      "Mausoleum of Khoja Ahmed Yasawi",
+      "Ahmed Yasawi"
+    ],
+    "reject": [
+      "Registan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi",
+    "checked": true
+  },
+  {
+    "id": "kz-021",
+    "text": "What is the \"five fingers\" dish of meat and noodles?",
+    "answer": "Beshbarmak",
+    "accept": [
+      "Besbarmak",
+      "Beshparmak"
+    ],
+    "reject": [
+      "Plov",
+      "Lagman"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beshbarmak",
+    "checked": true
+  },
+  {
+    "id": "kz-022",
+    "text": "Which fermented horse milk is drunk?",
+    "answer": "Kumis",
+    "accept": [
+      "Kymyz",
+      "Qymyz",
+      "Koumiss"
+    ],
+    "reject": [
+      "Shubat",
+      "Ayran"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kumis",
+    "checked": true
+  },
+  {
+    "id": "kz-023",
+    "text": "Which fermented camel milk is drunk?",
+    "answer": "Shubat",
+    "accept": [
+      "Chal"
+    ],
+    "reject": [
+      "Kumis"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chal",
+    "checked": true
+  },
+  {
+    "id": "kz-024",
+    "text": "Which fried dough puffs are on every festive table?",
+    "answer": "Baursak",
+    "accept": [
+      "Baursaki",
+      "Bauyrsak",
+      "Boortsog"
+    ],
+    "reject": [
+      "Samsa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boortsog",
+    "checked": true
+  },
+  {
+    "id": "kz-025",
+    "text": "Which horse-meat sausage is a treat?",
+    "answer": "Kazy",
+    "accept": [
+      "Qazı",
+      "Kazi",
+      "Qazy"
+    ],
+    "reject": [
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qaz%C4%B1",
+    "checked": true
+  },
+  {
+    "id": "kz-026",
+    "text": "Which fruit was born near Almaty?",
+    "answer": "Apple",
+    "accept": [
+      "Apples"
+    ],
+    "reject": [
+      "Pear",
+      "Peach"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Malus_sieversii",
+    "checked": true
+  },
+  {
+    "id": "kz-027",
+    "text": "Which dried salty curd balls are a snack?",
+    "answer": "Kurt",
+    "accept": [
+      "Qurt",
+      "Kurut"
+    ],
+    "reject": [
+      "Halloumi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kashk",
+    "checked": true
+  },
+  {
+    "id": "kz-028",
+    "text": "Which hot drink is served with milk in small bowls?",
+    "answer": "Tea",
+    "accept": [
+      "Black tea",
+      "Shai",
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kz-029",
+    "text": "What is the round felt tent called?",
+    "answer": "Yurt",
+    "accept": [
+      "Kiyiz uy",
+      "Ger"
+    ],
+    "reject": [
+      "Igloo",
+      "Tipi"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Yurt",
+    "checked": true
+  },
+  {
+    "id": "kz-030",
+    "text": "Which bird flies under the sun on the flag?",
+    "answer": "Eagle",
+    "accept": [
+      "Steppe eagle",
+      "Golden eagle"
+    ],
+    "reject": [
+      "Falcon",
+      "Dove"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan",
+    "checked": true
+  },
+  {
+    "id": "kz-031",
+    "text": "What currency is used?",
+    "answer": "Tenge",
+    "accept": [],
+    "reject": [
+      "Som",
+      "Ruble"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kazakhstani_tenge",
+    "checked": true
+  },
+  {
+    "id": "kz-032",
+    "text": "Which spring new year is on 21 March?",
+    "answer": "Nauryz",
+    "accept": [
+      "Nowruz",
+      "Navruz",
+      "Nauryz Meyrami"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "kz-033",
+    "text": "Which language is official along with Kazakh?",
+    "answer": "Russian",
+    "accept": [],
+    "reject": [
+      "Uzbek",
+      "English"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
+    "checked": true
+  },
+  {
+    "id": "kz-034",
+    "text": "Which wild antelope has a trunk-like nose?",
+    "answer": "Saiga",
+    "accept": [
+      "Saiga antelope",
+      "Saigas"
+    ],
+    "reject": [
+      "Gazelle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saiga_antelope",
+    "checked": true
+  },
+  {
+    "id": "kz-035",
+    "text": "Of which metal for power plants is it the top producer?",
+    "answer": "Uranium",
+    "accept": [],
+    "reject": [
+      "Lithium",
+      "Plutonium"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Uranium_mining_in_Kazakhstan",
+    "checked": true
+  },
+  {
+    "id": "kz-036",
+    "text": "Which two-stringed instrument is the national one?",
+    "answer": "Dombra",
+    "accept": [
+      "Dombyra"
+    ],
+    "reject": [
+      "Balalaika",
+      "Kobyz"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dombra",
+    "checked": true
+  },
+  {
+    "id": "kz-037",
+    "text": "Which hunting art uses birds?",
+    "answer": "Eagle hunting",
+    "accept": [
+      "Falconry",
+      "Eagles",
+      "Berkutchi"
+    ],
+    "reject": [
+      "Archery"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hunting_with_eagles",
+    "checked": true
+  },
+  {
+    "id": "kz-038",
+    "text": "Which poet is the father of Kazakh literature?",
+    "answer": "Abai",
+    "accept": [
+      "Abai Qunanbaiuly",
+      "Abay",
+      "Abai Kunanbayev"
+    ],
+    "reject": [
+      "Pushkin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+    "checked": true
+  },
+  {
+    "id": "kz-039",
+    "text": "Which singer with a six-octave range won fame in China?",
+    "answer": "Dimash",
+    "accept": [
+      "Dimash Qudaibergen",
+      "Dimash Kudaibergen"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dimash_Qudaibergen",
+    "checked": true
+  },
+  {
+    "id": "kz-040",
+    "text": "Which snow leopard city hosted the 2011 Winter Asian Games with Astana?",
+    "answer": "Almaty",
+    "accept": [],
+    "reject": [
+      "Shymkent"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2011_Asian_Winter_Games",
+    "checked": true
+  },
+  {
+    "id": "kz-041",
+    "text": "Which boxer is known as \"GGG\"?",
+    "answer": "Golovkin",
+    "accept": [
+      "Gennady Golovkin",
+      "Gennadiy Golovkin"
+    ],
+    "reject": [
+      "Canelo"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Gennady_Golovkin",
+    "checked": true
+  },
+  {
+    "id": "kz-042",
+    "text": "Which horseback game uses a goat carcass?",
+    "answer": "Kokpar",
+    "accept": [
+      "Kokpar tartu",
+      "Buzkashi"
+    ],
+    "reject": [
+      "Polo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buzkashi",
+    "checked": true
+  },
+  {
+    "id": "kz-043",
+    "text": "Which tennis player won Wimbledon in 2022?",
+    "answer": "Rybakina",
+    "accept": [
+      "Elena Rybakina"
+    ],
+    "reject": [
+      "Swiatek"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Elena_Rybakina",
+    "checked": true
+  },
+  {
+    "id": "kz-044",
+    "text": "Which figure skater won Olympic bronze in 2014?",
+    "answer": "Denis Ten",
+    "accept": [
+      "Ten"
+    ],
+    "reject": [
+      "Yuzuru Hanyu"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Denis_Ten",
+    "checked": true
+  },
+  {
+    "id": "kz-045",
+    "text": "Which cyclist won Olympic road gold in 2012?",
+    "answer": "Vinokourov",
+    "accept": [
+      "Alexander Vinokourov",
+      "Alexandre Vinokourov"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Vinokourov",
+    "checked": true
+  },
+  {
+    "id": "kz-046",
+    "text": "Which horseback chase is called \"catch the girl\"?",
+    "answer": "Kyz kuu",
+    "accept": [
+      "Kyz kuu race",
+      "Qyz quu",
+      "Kiz kuu"
+    ],
+    "reject": [
+      "Kokpar"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kyz_kuu",
+    "checked": true
+  }
+]

@@ -1,0 +1,678 @@
+[
+  {
+    "id": "ly-001",
+    "text": "Which country ruled Libya from 1911?",
+    "answer": "Italy",
+    "accept": [],
+    "reject": [
+      "France",
+      "Britain"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Italian_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-002",
+    "text": "Which teacher led the fight against the Italians?",
+    "answer": "Omar Mukhtar",
+    "accept": [
+      "Mukhtar",
+      "Omar al-Mukhtar"
+    ],
+    "reject": [
+      "Gaddafi"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Omar_al-Mukhtar",
+    "checked": true
+  },
+  {
+    "id": "ly-003",
+    "text": "In which year did Libya become independent?",
+    "answer": "1951",
+    "accept": [],
+    "reject": [
+      "1962",
+      "1969"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-004",
+    "text": "Which king was overthrown in 1969?",
+    "answer": "Idris",
+    "accept": [
+      "King Idris",
+      "Idris I"
+    ],
+    "reject": [
+      "Farouk"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Idris_of_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-005",
+    "text": "Which colonel ruled for 42 years?",
+    "answer": "Gaddafi",
+    "accept": [
+      "Muammar Gaddafi",
+      "Qaddafi",
+      "Gadhafi",
+      "Gadaffi",
+      "Kadhafi",
+      "Khadafi"
+    ],
+    "reject": [
+      "Haftar"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+    "checked": true
+  },
+  {
+    "id": "ly-006",
+    "text": "Which Roman emperor was born at Leptis Magna?",
+    "answer": "Severus",
+    "accept": [
+      "Septimius Severus"
+    ],
+    "reject": [
+      "Trajan",
+      "Nero"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Septimius_Severus",
+    "checked": true
+  },
+  {
+    "id": "ly-007",
+    "text": "What is the capital?",
+    "answer": "Tripoli",
+    "accept": [],
+    "reject": [
+      "Benghazi",
+      "Misrata"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tripoli%2C_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-008",
+    "text": "Which eastern city is the second largest?",
+    "answer": "Benghazi",
+    "accept": [],
+    "reject": [
+      "Sirte"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Benghazi",
+    "checked": true
+  },
+  {
+    "id": "ly-009",
+    "text": "Which desert covers most of the country?",
+    "answer": "Sahara",
+    "accept": [
+      "The Sahara",
+      "Libyan Desert",
+      "Sahara Desert"
+    ],
+    "reject": [
+      "Gobi"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-010",
+    "text": "Which sea lies to the north?",
+    "answer": "Mediterranean",
+    "accept": [
+      "Mediterranean Sea"
+    ],
+    "reject": [
+      "Red Sea"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-011",
+    "text": "Which great Roman city stands by the sea near Khoms?",
+    "answer": "Leptis Magna",
+    "accept": [
+      "Lepcis Magna",
+      "Leptis"
+    ],
+    "reject": [
+      "Petra"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Leptis_Magna",
+    "checked": true
+  },
+  {
+    "id": "ly-012",
+    "text": "Which Roman ruin has a three-storey theatre?",
+    "answer": "Sabratha",
+    "accept": [],
+    "reject": [
+      "Cyrene"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sabratha",
+    "checked": true
+  },
+  {
+    "id": "ly-013",
+    "text": "Which ancient Greek city is in the green east?",
+    "answer": "Cyrene",
+    "accept": [],
+    "reject": [
+      "Sabratha"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cyrene%2C_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-014",
+    "text": "Which white-walled oasis is the \"pearl of the desert\"?",
+    "answer": "Ghadames",
+    "accept": [
+      "Ghadamis"
+    ],
+    "reject": [
+      "Sabha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ghadames",
+    "checked": true
+  },
+  {
+    "id": "ly-015",
+    "text": "Which mountains have prehistoric rock art in the south-west?",
+    "answer": "Acacus",
+    "accept": [
+      "Tadrart Acacus",
+      "Akakus"
+    ],
+    "reject": [
+      "Atlas"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Acacus_Mountains",
+    "checked": true
+  },
+  {
+    "id": "ly-016",
+    "text": "Which historic eastern region has Benghazi?",
+    "answer": "Cyrenaica",
+    "accept": [
+      "Barqa"
+    ],
+    "reject": [
+      "Fezzan",
+      "Tripolitania"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Cyrenaica",
+    "checked": true
+  },
+  {
+    "id": "ly-017",
+    "text": "Which south-western desert region has Sabha?",
+    "answer": "Fezzan",
+    "accept": [
+      "Fazzan"
+    ],
+    "reject": [
+      "Cyrenaica"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fezzan",
+    "checked": true
+  },
+  {
+    "id": "ly-018",
+    "text": "Which arch in the capital honours a Roman philosopher emperor?",
+    "answer": "Marcus Aurelius",
+    "accept": [
+      "Arch of Marcus Aurelius",
+      "Aurelius"
+    ],
+    "reject": [
+      "Trajan"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arch_of_Marcus_Aurelius",
+    "checked": true
+  },
+  {
+    "id": "ly-019",
+    "text": "Which town's 1942 desert battle fell to Rommel?",
+    "answer": "Tobruk",
+    "accept": [],
+    "reject": [
+      "El Alamein"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tobruk",
+    "checked": true
+  },
+  {
+    "id": "ly-020",
+    "text": "Which steamed grain dish is eaten on Fridays?",
+    "answer": "Couscous",
+    "accept": [],
+    "reject": [
+      "Rice"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ly-021",
+    "text": "Which barley dough ball is eaten by hand with sauce?",
+    "answer": "Bazin",
+    "accept": [
+      "Bazeen"
+    ],
+    "reject": [
+      "Fufu"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bazin_(bread)",
+    "checked": true
+  },
+  {
+    "id": "ly-022",
+    "text": "Which spicy tomato and lamb soup starts Ramadan meals?",
+    "answer": "Shorba",
+    "accept": [
+      "Sharba",
+      "Chorba",
+      "Sharba libiya"
+    ],
+    "reject": [
+      "Borscht"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ly-023",
+    "text": "Which soft dough with syrup is for the Prophet's birthday?",
+    "answer": "Asida",
+    "accept": [
+      "Aseeda",
+      "Asseeda",
+      "Asidah"
+    ],
+    "reject": [
+      "Crepe"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asida",
+    "checked": true
+  },
+  {
+    "id": "ly-024",
+    "text": "Which pasta habit came from the colonisers?",
+    "answer": "Macaroni",
+    "accept": [
+      "Makaruna",
+      "Pasta",
+      "Spaghetti",
+      "Mbakbaka",
+      "Imbakbaka"
+    ],
+    "reject": [
+      "Pizza"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ly-025",
+    "text": "Which strong hot drink is poured with foam and peanuts?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea",
+      "Shahi"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ly-026",
+    "text": "Which fruit grows in every oasis?",
+    "answer": "Dates",
+    "accept": [
+      "Date"
+    ],
+    "reject": [
+      "Mango",
+      "Banana"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ly-027",
+    "text": "Which wild herb honey comes from the Green Mountain?",
+    "answer": "Arbutus",
+    "accept": [
+      "Hannon",
+      "Strawberry tree",
+      "Hanoon"
+    ],
+    "reject": [
+      "Manuka"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Akhdar_(Libya)",
+    "checked": true
+  },
+  {
+    "id": "ly-028",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Libyan dinar"
+    ],
+    "reject": [
+      "Dirham",
+      "Lira"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Libyan_dinar",
+    "checked": true
+  },
+  {
+    "id": "ly-029",
+    "text": "What are the flag's three stripe colours: red, black and ...?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Yellow"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-030",
+    "text": "From 1977 to 2011 the flag was which single colour?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Red",
+      "White"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-031",
+    "text": "What shape is beside the star on the flag?",
+    "answer": "Crescent",
+    "accept": [
+      "Moon",
+      "Crescent moon"
+    ],
+    "reject": [
+      "Sun",
+      "Eagle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-032",
+    "text": "What liquid brings almost all export money?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Water",
+      "Wine"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-033",
+    "text": "What does the Great Man-Made River carry?",
+    "answer": "Water",
+    "accept": [
+      "Fresh water",
+      "Groundwater"
+    ],
+    "reject": [
+      "Oil",
+      "Gas"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+    "checked": true
+  },
+  {
+    "id": "ly-034",
+    "text": "Which desert people live in the south-west with blue veils?",
+    "answer": "Tuareg",
+    "accept": [
+      "Touareg",
+      "The Tuareg"
+    ],
+    "reject": [
+      "Maasai"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tuareg_people",
+    "checked": true
+  },
+  {
+    "id": "ly-035",
+    "text": "On which December day is Independence Day?",
+    "answer": "24",
+    "accept": [
+      "24 December",
+      "24th",
+      "December 24"
+    ],
+    "reject": [
+      "1",
+      "17"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-036",
+    "text": "Which coloured book held the colonel's ideas?",
+    "answer": "Green",
+    "accept": [
+      "Green Book",
+      "The Green Book"
+    ],
+    "reject": [
+      "Red"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Green_Book_(Gaddafi)",
+    "checked": true
+  },
+  {
+    "id": "ly-037",
+    "text": "\"Lion of the ...\": which 1980 film starred Anthony Quinn here?",
+    "answer": "Desert",
+    "accept": [
+      "Lion of the Desert",
+      "The Desert"
+    ],
+    "reject": [
+      "Lawrence of Arabia"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lion_of_the_Desert",
+    "checked": true
+  },
+  {
+    "id": "ly-038",
+    "text": "Which novelist wrote \"In the Country of Men\"?",
+    "answer": "Hisham Matar",
+    "accept": [
+      "Matar"
+    ],
+    "reject": [
+      "Ibrahim al-Koni"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hisham_Matar",
+    "checked": true
+  },
+  {
+    "id": "ly-039",
+    "text": "Which Tuareg novelist writes about the desert?",
+    "answer": "Ibrahim al-Koni",
+    "accept": [
+      "Al-Koni",
+      "Koni",
+      "Ibrahim Al-Koni"
+    ],
+    "reject": [
+      "Hisham Matar"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ibrahim_al-Koni",
+    "checked": true
+  },
+  {
+    "id": "ly-040",
+    "text": "What wind from the desert brings hot dust?",
+    "answer": "Ghibli",
+    "accept": [
+      "Gibli",
+      "Qibli",
+      "Sirocco"
+    ],
+    "reject": [
+      "Mistral"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sirocco",
+    "checked": true
+  },
+  {
+    "id": "ly-041",
+    "text": "Which big sport is the national passion?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Libya",
+    "checked": true
+  },
+  {
+    "id": "ly-042",
+    "text": "What are the footballers called: Mediterranean ...?",
+    "answer": "Knights",
+    "accept": [
+      "The Knights"
+    ],
+    "reject": [
+      "Lions",
+      "Sharks"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Libya_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "ly-043",
+    "text": "Which cup did they win on penalties in 2014 for home-based players?",
+    "answer": "CHAN",
+    "accept": [
+      "African Nations Championship",
+      "African Nations Cup",
+      "Nations Championship"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Libya_national_football_team",
+    "checked": true
+  }
+]

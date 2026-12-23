@@ -1,0 +1,675 @@
+[
+  {
+    "id": "bh-001",
+    "text": "Which ancient trading civilisation was based here?",
+    "answer": "Dilmun",
+    "accept": [],
+    "reject": [
+      "Sumer",
+      "Babylon"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dilmun",
+    "checked": true
+  },
+  {
+    "id": "bh-002",
+    "text": "What did divers look for in the sea for centuries?",
+    "answer": "Pearls",
+    "accept": [
+      "Pearl"
+    ],
+    "reject": [
+      "Coral",
+      "Gold"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-003",
+    "text": "Which country protected Bahrain until 1971?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-004",
+    "text": "In which year did Bahrain become independent?",
+    "answer": "1971",
+    "accept": [],
+    "reject": [
+      "1961",
+      "1981"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-005",
+    "text": "Which family rules Bahrain?",
+    "answer": "Al Khalifa",
+    "accept": [
+      "Khalifa",
+      "Al-Khalifa"
+    ],
+    "reject": [
+      "Al Thani",
+      "Al Sabah"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/House_of_Khalifa",
+    "checked": true
+  },
+  {
+    "id": "bh-006",
+    "text": "What was found here in 1932, first on the Arab side of the Gulf?",
+    "answer": "Oil",
+    "accept": [],
+    "reject": [
+      "Gas",
+      "Gold"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/First_Oil_Well%2C_Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-007",
+    "text": "What is the capital?",
+    "answer": "Manama",
+    "accept": [],
+    "reject": [
+      "Muharraq",
+      "Doha"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Manama",
+    "checked": true
+  },
+  {
+    "id": "bh-008",
+    "text": "Which bridge links Bahrain with Saudi Arabia?",
+    "answer": "King Fahd",
+    "accept": [
+      "King Fahd Causeway",
+      "Causeway"
+    ],
+    "reject": [
+      "Bosphorus"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/King_Fahd_Causeway",
+    "checked": true
+  },
+  {
+    "id": "bh-009",
+    "text": "What do the words in the name mean: two ...?",
+    "answer": "Seas",
+    "accept": [],
+    "reject": [
+      "Rivers",
+      "Islands"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-010",
+    "text": "Which lone old plant stands in the desert?",
+    "answer": "Tree of Life",
+    "accept": [
+      "The Tree of Life"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)",
+    "checked": true
+  },
+  {
+    "id": "bh-011",
+    "text": "Which old fort is on UNESCO's list?",
+    "answer": "Bahrain Fort",
+    "accept": [
+      "Qal'at al-Bahrain",
+      "Qalat al-Bahrain",
+      "Qalat al Bahrain",
+      "Portuguese Fort"
+    ],
+    "reject": [
+      "Riffa Fort"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qal'at_al-Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-012",
+    "text": "Which old capital is on the airport island?",
+    "answer": "Muharraq",
+    "accept": [],
+    "reject": [
+      "Riffa"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muharraq",
+    "checked": true
+  },
+  {
+    "id": "bh-013",
+    "text": "Which highest hill's name means \"mountain of smoke\"?",
+    "answer": "Jebel ad Dukhan",
+    "accept": [
+      "Mountain of Smoke",
+      "Jabal ad Dukhan",
+      "Jabal al Dukhan",
+      "Dukhan"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mountain_of_Smoke",
+    "checked": true
+  },
+  {
+    "id": "bh-014",
+    "text": "Which twin towers have wind turbines between them?",
+    "answer": "World Trade",
+    "accept": [
+      "World Trade Center",
+      "Bahrain World Trade Center",
+      "Trade Center"
+    ],
+    "reject": [
+      "Petronas"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain_World_Trade_Center",
+    "checked": true
+  },
+  {
+    "id": "bh-015",
+    "text": "Which southern islands were claimed by Qatar until 2001?",
+    "answer": "Hawar",
+    "accept": [
+      "Hawar Islands"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Hawar_Islands",
+    "checked": true
+  },
+  {
+    "id": "bh-016",
+    "text": "What ancient mounds are found in their thousands?",
+    "answer": "Burial mounds",
+    "accept": [
+      "Burial",
+      "Graves",
+      "Tombs",
+      "Dilmun Burial Mounds"
+    ],
+    "reject": [
+      "Temples"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds",
+    "checked": true
+  },
+  {
+    "id": "bh-017",
+    "text": "What is the country made of: about 30 natural ...?",
+    "answer": "Islands",
+    "accept": [
+      "Island"
+    ],
+    "reject": [
+      "Lakes",
+      "Valleys"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-018",
+    "text": "What spiced rice and meat or fish dish is the national one?",
+    "answer": "Machboos",
+    "accept": [
+      "Majboos",
+      "Kabsa",
+      "Makbous"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabsa",
+    "checked": true
+  },
+  {
+    "id": "bh-019",
+    "text": "Which sticky saffron and nut sweet is given in bowls?",
+    "answer": "Halwa",
+    "accept": [
+      "Halwa Showaiter",
+      "Bahraini halwa",
+      "Halva"
+    ],
+    "reject": [
+      "Baklava"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bh-020",
+    "text": "Which sweet brown rice goes with fried fish?",
+    "answer": "Muhammar",
+    "accept": [
+      "Mohammar"
+    ],
+    "reject": [
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bh-021",
+    "text": "Which hot drink is poured for guests?",
+    "answer": "Coffee",
+    "accept": [
+      "Gahwa",
+      "Qahwa",
+      "Arabic coffee"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bh-022",
+    "text": "Which fruit of a palm was the main crop?",
+    "answer": "Dates",
+    "accept": [
+      "Date"
+    ],
+    "reject": [
+      "Coconut"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "checked": true
+  },
+  {
+    "id": "bh-023",
+    "text": "Which chickpea snack has a special large Bahraini kind?",
+    "answer": "Falafel",
+    "accept": [],
+    "reject": [
+      "Hummus"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Falafel",
+    "checked": true
+  },
+  {
+    "id": "bh-024",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Bahraini dinar"
+    ],
+    "reject": [
+      "Riyal",
+      "Dirham"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahraini_dinar",
+    "checked": true
+  },
+  {
+    "id": "bh-025",
+    "text": "Which two colours are on the flag: white and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Maroon",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-026",
+    "text": "How many white points are on the flag's edge?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "9",
+      "7"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-027",
+    "text": "How many pillars of Islam do the flag's points stand for?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "4",
+      "6"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-028",
+    "text": "Which title does the ruler hold since 2002?",
+    "answer": "King",
+    "accept": [],
+    "reject": [
+      "Emir",
+      "Sultan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hamad_bin_Isa_Al_Khalifa",
+    "checked": true
+  },
+  {
+    "id": "bh-029",
+    "text": "Which country's navy has its Fifth Fleet here?",
+    "answer": "USA",
+    "accept": [
+      "United States",
+      "America",
+      "US"
+    ],
+    "reject": [
+      "Britain",
+      "France"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/United_States_Fifth_Fleet",
+    "checked": true
+  },
+  {
+    "id": "bh-030",
+    "text": "What is the airline called?",
+    "answer": "Gulf Air",
+    "accept": [],
+    "reject": [
+      "Etihad",
+      "Emirates"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Gulf_Air",
+    "checked": true
+  },
+  {
+    "id": "bh-031",
+    "text": "Which metal does the giant Alba plant make?",
+    "answer": "Aluminium",
+    "accept": [
+      "Aluminum"
+    ],
+    "reject": [
+      "Steel",
+      "Copper"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aluminium_Bahrain",
+    "checked": true
+  },
+  {
+    "id": "bh-032",
+    "text": "On what day in December is National Day?",
+    "answer": "16",
+    "accept": [
+      "16 December",
+      "16th",
+      "December 16",
+      "The 16th"
+    ],
+    "reject": [
+      "18",
+      "2"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/National_day",
+    "checked": true
+  },
+  {
+    "id": "bh-033",
+    "text": "Which pearl divers' music is on UNESCO's list?",
+    "answer": "Fijiri",
+    "accept": [
+      "Fidjeri",
+      "Fidjeri music"
+    ],
+    "reject": [
+      "Jazz"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fijiri",
+    "checked": true
+  },
+  {
+    "id": "bh-034",
+    "text": "Which pop superstar had a home here in 2005?",
+    "answer": "Michael Jackson",
+    "accept": [
+      "Jackson"
+    ],
+    "reject": [
+      "Prince"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "checked": true
+  },
+  {
+    "id": "bh-035",
+    "text": "Which pottery village is known for its clay?",
+    "answer": "A'ali",
+    "accept": [
+      "Aali",
+      "A'Ali"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/A'ali",
+    "checked": true
+  },
+  {
+    "id": "bh-036",
+    "text": "Which traditional wooden boat is raced and built?",
+    "answer": "Dhow",
+    "accept": [
+      "Dhows"
+    ],
+    "reject": [
+      "Gondola",
+      "Canoe"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dhow",
+    "checked": true
+  },
+  {
+    "id": "bh-037",
+    "text": "Which motor race is held at Sakhir?",
+    "answer": "Grand Prix",
+    "accept": [
+      "Bahrain Grand Prix",
+      "Formula One",
+      "Formula 1",
+      "F1"
+    ],
+    "reject": [
+      "Le Mans"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bahrain_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "bh-038",
+    "text": "What was special about the 2014 race's time of day?",
+    "answer": "Night",
+    "accept": [
+      "At night",
+      "Night race",
+      "Floodlights"
+    ],
+    "reject": [
+      "Morning"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "bh-039",
+    "text": "Which driver escaped a huge fire here in 2020?",
+    "answer": "Grosjean",
+    "accept": [
+      "Romain Grosjean"
+    ],
+    "reject": [
+      "Hamilton",
+      "Leclerc"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2020_Bahrain_Grand_Prix",
+    "checked": true
+  },
+  {
+    "id": "bh-040",
+    "text": "Which runner won steeplechase gold in Rio?",
+    "answer": "Ruth Jebet",
+    "accept": [
+      "Jebet"
+    ],
+    "reject": [
+      "Yavi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ruth_Jebet",
+    "checked": true
+  },
+  {
+    "id": "bh-041",
+    "text": "Which runner won steeplechase gold in Paris?",
+    "answer": "Winfred Yavi",
+    "accept": [
+      "Yavi"
+    ],
+    "reject": [
+      "Jebet"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Winfred_Yavi",
+    "checked": true
+  },
+  {
+    "id": "bh-042",
+    "text": "Which regional football cup did Bahrain win in 2019?",
+    "answer": "Gulf Cup",
+    "accept": [
+      "Arabian Gulf Cup",
+      "The Gulf Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Bahrain_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "bh-043",
+    "text": "Which cycling team carries the country's name?",
+    "answer": "Victorious",
+    "accept": [
+      "Bahrain Victorious",
+      "Bahrain-Merida",
+      "Bahrain McLaren"
+    ],
+    "reject": [
+      "Astana"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Team_Bahrain_Victorious",
+    "checked": true
+  }
+]

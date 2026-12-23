@@ -1,0 +1,42 @@
+Which ancient people of Bukhara and Samarkand traded silk here?|Sogdians|Sogdian;The Sogdians|Romans|hi m|Sogdia|Tajik
+Which dynasty is honoured in the currency's name?|Samanid|Samanids;Samanid Empire|Ottoman;Mughal|hi m|Samanid Empire|Tajik
+In which year did Tajikistan become independent?|1991||1990;1992|hi e|Tajikistan|1991
+Which empire was Tajikistan part of until 1991?|Soviet Union|USSR;The Soviet Union;Soviet|Ottoman Empire|hi e|Tajikistan|Soviet
+Which conqueror founded a town near today's Khujand?|Alexander|Alexander the Great|Genghis Khan;Timur|hi h|Khujand|Alexander
+What is the capital?|Dushanbe|Stalinabad|Khujand|pl e|Dushanbe|capital
+What day of the week is the capital named after?|Monday||Sunday;Friday|pl m|Dushanbe|Monday
+Which mountains are called the "Roof of the World"?|Pamirs|Pamir;The Pamirs;Pamir Mountains|Alps;Himalayas|pl e|Pamir Mountains|(Roof|roof)
+Which northern city is the second largest?|Khujand|Leninabad;Khodjent|Kulob|pl m|Khujand|second
+Which highest peak was once called Communism?|Ismoil Somoni|Ismoil Somoni Peak;Somoni;Somoni Peak|Lenin Peak|pl m|Ismoil Somoni Peak|(Communism|highest)
+Which famous high road crosses the mountains?|Pamir Highway|The Pamir Highway;M41|Karakoram Highway|pl m|Pamir Highway|(road|highway)
+Which river forms the border with Afghanistan?|Panj|Pyandzh;Amu Darya|Vakhsh|pl m|Panj River|Afghanistan
+Which lake was made by a huge 1911 landslide?|Sarez|Sarez Lake;Lake Sarez|Karakul|pl h|Sarez Lake|(1911|landslide)
+Which mountain town is the centre of Badakhshan?|Khorugh|Khorog|Murghab|pl h|Khorugh|(capital|Gorno)
+Which blue lake lies in the Fann Mountains and is Alexander's?|Iskanderkul|Iskandarkul|Sarez|pl m|Iskanderkul|(Alexander|Fann)
+Which high lake was made by a space rock?|Karakul|Lake Karakul;Qarokul|Iskanderkul|pl h|Karakul (Tajikistan)|(impact|crater|meteor)
+Which mountain valley is shared with Afghanistan?|Wakhan|Wakhan Valley;Wakhan Corridor|Swat|pl h|Wakhan|Tajik
+What rice, carrot and meat dish is eaten by hand?|Plov|Osh;Oshi palov;Pilaf;Palov;Palav|Biryani|fo e|Pilaf|Tajik
+Which flatbread, yoghurt and onion dish is shared?|Qurutob|Kurutob|Plov|fo e|Qurutob|(bread|onion)
+Which round clay-oven bread must never be upside down?|Non|Naan;Nan|Baguette|fo e|Tajik cuisine|([Nn]on|bread|naan)
+Which baked meat pastry is sold on streets?|Sambusa|Samsa;Sanbusa;Samosa|Manti|fo m|Tajik cuisine|([Ss]ambus|[Ss]ams)
+Which milky tea with butter and salt is from the mountains?|Shir chai|Shirchoy;Shir choy;Sheer chai;Shir Chay|Masala chai|fo h|Tajik cuisine|([Ss]h[ie]+r)
+Which hot drink starts every meal?|Tea|Green tea;Choy;Chai|Coffee|fo e|Tajik cuisine|tea
+What currency is used?|Somoni||Som;Tenge|ev e|Tajikistani somoni|currency
+Which big language is Tajik very close to?|Persian|Farsi;Dari|Turkish;Russian|ev e|Tajik language|Persian
+Which alphabet is Tajik written in?|Cyrillic|Russian|Arabic;Latin|ev m|Tajik alphabet|Cyrillic
+What is above the white stripe's crown on the flag?|Stars|Seven stars;7 stars;Star|Moon;Sun|ev m|Flag of Tajikistan|star
+How many stars are on the flag?|7|Seven|5;12|ev m|Flag of Tajikistan|seven
+What headgear is on the flag?|Crown|A crown|Turban;Hat|ev e|Flag of Tajikistan|crown
+Which spring new year is on 21 March?|Navruz|Nowruz;Navrúz|Ramadan|ev e|Nowruz|Tajik
+Which giant wild sheep lives in the mountains?|Marco Polo|Marco Polo sheep;Argali|Merino|ev h|Marco Polo sheep|Pamir
+Which record did the capital's pole hold in 2011?|Tallest flag|Tallest flagpole;Flagpole;Highest flagpole;Tallest||ev h|Dushanbe Flagpole|(tallest|flagpole)
+Which metal made at Tursunzoda is a big export?|Aluminium|Aluminum|Gold;Steel|ev m|TALCO|alumin
+Which dam on the Vakhsh was the world's tallest?|Nurek|Nurek Dam|Aswan;Rogun|ev m|Nurek Dam|(tallest|high)
+Which poet is called the father of Persian poetry?|Rudaki||Hafez;Rumi|cu m|Rudaki|(poet|Persian)
+Which mix of poetry and song is on UNESCO's list?|Shashmaqam|Shashmakom;Shashmaqom|Maqam|cu h|Shashmaqam|(UNESCO|Tajik)
+What square cap do men wear?|Toki|Tubeteika;Doppa;Tupi;Toqi|Fez;Kalpak|cu m|Doppa|(Tajik|cap)
+Which giant reclining statue is in the capital's museum?|Buddha|The Buddha;Sleeping Buddha|Lenin|cu m|Ajina Tepe|Buddha
+Which hammer thrower won Olympic gold in Rio?|Nazarov|Dilshod Nazarov||sp m|Dilshod Nazarov|(gold|2016)
+Which sport is the most popular?|Football|Soccer|Rugby;Cricket|sp e|Football in Tajikistan|(popular|football)
+Which boxer Mavzuna won bronze in 2012?|Chorieva|Mavzuna Chorieva||sp h|Mavzuna Chorieva|2012
+What stage did they reach at their first Asian Cup in 2024?|Quarter-finals|Quarter-final;Quarterfinal;Quarterfinals;Quarter finals;Last eight|Final|sp h|Tajikistan national football team|quarter

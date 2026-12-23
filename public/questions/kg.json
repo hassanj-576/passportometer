@@ -1,0 +1,655 @@
+[
+  {
+    "id": "kg-001",
+    "text": "Which hero of a huge poem united the Kyrgyz?",
+    "answer": "Manas",
+    "accept": [],
+    "reject": [
+      "Genghis Khan",
+      "Timur"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Epic_of_Manas",
+    "checked": true
+  },
+  {
+    "id": "kg-002",
+    "text": "In which year did Kyrgyzstan become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-003",
+    "text": "Which 2005 uprising was named after a flower?",
+    "answer": "Tulip",
+    "accept": [
+      "Tulip Revolution",
+      "Tulips"
+    ],
+    "reject": [
+      "Rose"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tulip_Revolution",
+    "checked": true
+  },
+  {
+    "id": "kg-004",
+    "text": "Which queen of the Alai led her people in the 1800s?",
+    "answer": "Kurmanjan Datka",
+    "accept": [
+      "Kurmanjan",
+      "Datka"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kurmanjan_Datka",
+    "checked": true
+  },
+  {
+    "id": "kg-005",
+    "text": "Who was the first president?",
+    "answer": "Akayev",
+    "accept": [
+      "Askar Akayev"
+    ],
+    "reject": [
+      "Bakiyev",
+      "Atambayev"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Askar_Akayev",
+    "checked": true
+  },
+  {
+    "id": "kg-006",
+    "text": "Which round stone tower stands near Tokmok?",
+    "answer": "Burana",
+    "accept": [
+      "Burana Tower"
+    ],
+    "reject": [
+      "Kalyan"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burana_Tower",
+    "checked": true
+  },
+  {
+    "id": "kg-007",
+    "text": "What is the capital?",
+    "answer": "Bishkek",
+    "accept": [
+      "Frunze"
+    ],
+    "reject": [
+      "Osh"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Bishkek",
+    "checked": true
+  },
+  {
+    "id": "kg-008",
+    "text": "Which huge lake never freezes?",
+    "answer": "Issyk-Kul",
+    "accept": [
+      "Issyk Kul",
+      "Ysyk-Köl",
+      "Issyk-Kol"
+    ],
+    "reject": [
+      "Baikal",
+      "Song-Kul"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Issyk-Kul",
+    "checked": true
+  },
+  {
+    "id": "kg-009",
+    "text": "Which southern city is the second largest?",
+    "answer": "Osh",
+    "accept": [],
+    "reject": [
+      "Karakol"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Osh",
+    "checked": true
+  },
+  {
+    "id": "kg-010",
+    "text": "Which mountains cover most of the country?",
+    "answer": "Tian Shan",
+    "accept": [
+      "Tien Shan"
+    ],
+    "reject": [
+      "Alps",
+      "Himalayas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-011",
+    "text": "Which high lake is ringed with summer yurts?",
+    "answer": "Song-Kul",
+    "accept": [
+      "Song Kul",
+      "Son-Kul",
+      "Song-Köl",
+      "Son Kul"
+    ],
+    "reject": [
+      "Issyk-Kul"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Song-K%C3%B6l",
+    "checked": true
+  },
+  {
+    "id": "kg-012",
+    "text": "Which highest peak has a name meaning victory?",
+    "answer": "Jengish Chokusu",
+    "accept": [
+      "Pobeda",
+      "Victory Peak",
+      "Peak Pobeda",
+      "Tomur"
+    ],
+    "reject": [
+      "Lenin Peak"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jengish_Chokusu",
+    "checked": true
+  },
+  {
+    "id": "kg-013",
+    "text": "Which holy mountain in Osh is on UNESCO's list?",
+    "answer": "Sulaiman-Too",
+    "accept": [
+      "Sulayman",
+      "Sulaiman Too",
+      "Sulayman Mountain",
+      "Solomon"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sulayman_Mountain",
+    "checked": true
+  },
+  {
+    "id": "kg-014",
+    "text": "Which stone inn stood on the old trade road near Naryn?",
+    "answer": "Tash Rabat",
+    "accept": [
+      "Tash-Rabat"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tash_Rabat",
+    "checked": true
+  },
+  {
+    "id": "kg-015",
+    "text": "Which walnut forest is one of the world's biggest?",
+    "answer": "Arslanbob",
+    "accept": [],
+    "reject": [
+      "Ala Archa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Arslanbob",
+    "checked": true
+  },
+  {
+    "id": "kg-016",
+    "text": "Which national park of gorges is close to the capital?",
+    "answer": "Ala Archa",
+    "accept": [
+      "Ala-Archa"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ala-Archa_Nature_Park",
+    "checked": true
+  },
+  {
+    "id": "kg-017",
+    "text": "Which ski town lies east of Issyk-Kul lake?",
+    "answer": "Karakol",
+    "accept": [],
+    "reject": [
+      "Osh"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karakol",
+    "checked": true
+  },
+  {
+    "id": "kg-018",
+    "text": "Which red cliffs near Karakol are like seven animals?",
+    "answer": "Jeti-Ögüz",
+    "accept": [
+      "Jeti Oguz",
+      "Jeti-Oguz",
+      "Seven Bulls",
+      "Bulls"
+    ],
+    "reject": [
+      "Charyn"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jeti-%C3%96g%C3%BCz_Rocks",
+    "checked": true
+  },
+  {
+    "id": "kg-019",
+    "text": "What is the \"five fingers\" noodle and meat dish?",
+    "answer": "Beshbarmak",
+    "accept": [
+      "Beshparmak",
+      "Besbarmak"
+    ],
+    "reject": [
+      "Plov"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Beshbarmak",
+    "checked": true
+  },
+  {
+    "id": "kg-020",
+    "text": "Which fermented mare's milk is a summer drink?",
+    "answer": "Kymyz",
+    "accept": [
+      "Kumis",
+      "Koumiss",
+      "Qymyz"
+    ],
+    "reject": [
+      "Ayran"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kumis",
+    "checked": true
+  },
+  {
+    "id": "kg-021",
+    "text": "Which fried dough pieces cover the table for guests?",
+    "answer": "Boorsok",
+    "accept": [
+      "Borsok",
+      "Baursak",
+      "Boortsog"
+    ],
+    "reject": [
+      "Samsa"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boortsog",
+    "checked": true
+  },
+  {
+    "id": "kg-022",
+    "text": "Which dried yoghurt balls are a salty snack?",
+    "answer": "Kurut",
+    "accept": [
+      "Qurut",
+      "Kurt",
+      "Qurt"
+    ],
+    "reject": [
+      "Halva"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kashk",
+    "checked": true
+  },
+  {
+    "id": "kg-023",
+    "text": "Which tandoor-baked pastry has lamb and onion?",
+    "answer": "Samsa",
+    "accept": [
+      "Somsa",
+      "Samosa"
+    ],
+    "reject": [
+      "Manti"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyz_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kg-024",
+    "text": "Which pulled noodles came with Uyghurs and Dungans?",
+    "answer": "Lagman",
+    "accept": [
+      "Laghman"
+    ],
+    "reject": [
+      "Ramen"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyz_cuisine",
+    "checked": true
+  },
+  {
+    "id": "kg-025",
+    "text": "What is on the flag inside the sun?",
+    "answer": "Yurt roof",
+    "accept": [
+      "Tunduk",
+      "Yurt",
+      "Tündük",
+      "Roof of a yurt",
+      "Yurt crown"
+    ],
+    "reject": [
+      "Eagle",
+      "Star"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-026",
+    "text": "How many rays does the flag's sun have?",
+    "answer": "40",
+    "accept": [
+      "Forty"
+    ],
+    "reject": [
+      "12",
+      "24"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-027",
+    "text": "What currency is used?",
+    "answer": "Som",
+    "accept": [],
+    "reject": [
+      "Tenge",
+      "Ruble"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+    "checked": true
+  },
+  {
+    "id": "kg-028",
+    "text": "Which language is official alongside Kyrgyz?",
+    "answer": "Russian",
+    "accept": [],
+    "reject": [
+      "Uzbek"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-029",
+    "text": "What is the main colour of the flag?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+    "checked": true
+  },
+  {
+    "id": "kg-030",
+    "text": "Which spotted big cat lives in the mountains?",
+    "answer": "Snow leopard",
+    "accept": [
+      "Snow leopards"
+    ],
+    "reject": [
+      "Tiger",
+      "Lynx"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Snow_leopard",
+    "checked": true
+  },
+  {
+    "id": "kg-031",
+    "text": "Which shiny metal comes from the Kumtor mine?",
+    "answer": "Gold",
+    "accept": [],
+    "reject": [
+      "Silver",
+      "Copper"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kumtor_Gold_Mine",
+    "checked": true
+  },
+  {
+    "id": "kg-032",
+    "text": "What tall white felt hat do men wear?",
+    "answer": "Kalpak",
+    "accept": [
+      "Ak-kalpak",
+      "Ak kalpak",
+      "Qalpaq"
+    ],
+    "reject": [
+      "Doppa",
+      "Turban"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kalpak",
+    "checked": true
+  },
+  {
+    "id": "kg-033",
+    "text": "What are the storytellers of the great epic called?",
+    "answer": "Manaschi",
+    "accept": [
+      "Manaschis"
+    ],
+    "reject": [
+      "Bards",
+      "Akyn"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Epic_of_Manas",
+    "checked": true
+  },
+  {
+    "id": "kg-034",
+    "text": "Which writer gave the world \"Jamila\"?",
+    "answer": "Aitmatov",
+    "accept": [
+      "Chinghiz Aitmatov",
+      "Chingiz Aitmatov"
+    ],
+    "reject": [
+      "Tolstoy"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Chinghiz_Aitmatov",
+    "checked": true
+  },
+  {
+    "id": "kg-035",
+    "text": "Which three-stringed wooden lute is the national instrument?",
+    "answer": "Komuz",
+    "accept": [],
+    "reject": [
+      "Dombra"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Komuz",
+    "checked": true
+  },
+  {
+    "id": "kg-036",
+    "text": "Which felt carpet with cut-out patterns is made by hand?",
+    "answer": "Shyrdak",
+    "accept": [
+      "Shyrdaks"
+    ],
+    "reject": [
+      "Kilim"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shyrdak",
+    "checked": true
+  },
+  {
+    "id": "kg-037",
+    "text": "Which trained bird hunts from a rider's arm?",
+    "answer": "Eagle",
+    "accept": [
+      "Golden eagle",
+      "Eagles"
+    ],
+    "reject": [
+      "Falcon",
+      "Owl"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Hunting_with_eagles",
+    "checked": true
+  },
+  {
+    "id": "kg-038",
+    "text": "Which Games of wild steppe sports began here in 2014?",
+    "answer": "Nomad Games",
+    "accept": [
+      "World Nomad Games",
+      "The World Nomad Games"
+    ],
+    "reject": [
+      "Olympics"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/World_Nomad_Games",
+    "checked": true
+  },
+  {
+    "id": "kg-039",
+    "text": "Which horseback game is played with a goat carcass?",
+    "answer": "Kok boru",
+    "accept": [
+      "Kok-boru",
+      "Ulak tartysh",
+      "Buzkashi",
+      "Kokpar",
+      "Ulak"
+    ],
+    "reject": [
+      "Polo"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Buzkashi",
+    "checked": true
+  },
+  {
+    "id": "kg-040",
+    "text": "Which UFC champion Valentina was born in Bishkek?",
+    "answer": "Shevchenko",
+    "accept": [
+      "Valentina Shevchenko"
+    ],
+    "reject": [
+      "Nunes"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Valentina_Shevchenko",
+    "checked": true
+  },
+  {
+    "id": "kg-041",
+    "text": "Which woman wrestler won Olympic silver in Tokyo?",
+    "answer": "Tynybekova",
+    "accept": [
+      "Aisuluu Tynybekova"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Aisuluu_Tynybekova",
+    "checked": true
+  },
+  {
+    "id": "kg-042",
+    "text": "What is horseback wrestling called?",
+    "answer": "Er enish",
+    "accept": [
+      "Oodarysh",
+      "Er-enish",
+      "Audaryspak"
+    ],
+    "reject": [
+      "Kurash"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/World_Nomad_Games",
+    "checked": true
+  }
+]

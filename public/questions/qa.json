@@ -1,0 +1,740 @@
+[
+  {
+    "id": "qa-001",
+    "text": "What did divers look for before oil?",
+    "answer": "Pearls",
+    "accept": [
+      "Pearl"
+    ],
+    "reject": [
+      "Gold",
+      "Coral"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-002",
+    "text": "Which country protected Qatar until independence?",
+    "answer": "Britain",
+    "accept": [
+      "UK",
+      "United Kingdom",
+      "Great Britain",
+      "England"
+    ],
+    "reject": [
+      "France"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-003",
+    "text": "In which year did Qatar become independent?",
+    "answer": "1971",
+    "accept": [],
+    "reject": [
+      "1961",
+      "1981"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-004",
+    "text": "Which family rules Qatar?",
+    "answer": "Al Thani",
+    "accept": [
+      "Thani",
+      "Al-Thani"
+    ],
+    "reject": [
+      "Al Saud",
+      "Al Sabah"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/House_of_Thani",
+    "checked": true
+  },
+  {
+    "id": "qa-005",
+    "text": "Which ruler founded modern Qatar in 1878?",
+    "answer": "Jassim",
+    "accept": [
+      "Jassim bin Mohammed",
+      "Sheikh Jassim",
+      "Jassim bin Mohammed Al Thani"
+    ],
+    "reject": [
+      "Hamad"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani",
+    "checked": true
+  },
+  {
+    "id": "qa-006",
+    "text": "Which emir took over from his father in 2013?",
+    "answer": "Tamim",
+    "accept": [
+      "Sheikh Tamim",
+      "Tamim bin Hamad",
+      "Tamim bin Hamad Al Thani"
+    ],
+    "reject": [
+      "Hamad"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani",
+    "checked": true
+  },
+  {
+    "id": "qa-007",
+    "text": "What is the capital?",
+    "answer": "Doha",
+    "accept": [],
+    "reject": [
+      "Dubai",
+      "Al Wakrah"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Doha",
+    "checked": true
+  },
+  {
+    "id": "qa-008",
+    "text": "Which man-made island has a jewel's name?",
+    "answer": "The Pearl",
+    "accept": [
+      "Pearl",
+      "Pearl Island",
+      "The Pearl Island"
+    ],
+    "reject": [
+      "The Palm"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/The_Pearl_Island",
+    "checked": true
+  },
+  {
+    "id": "qa-009",
+    "text": "Which one country shares a land border?",
+    "answer": "Saudi Arabia",
+    "accept": [
+      "KSA",
+      "Saudi"
+    ],
+    "reject": [
+      "UAE",
+      "Bahrain"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-010",
+    "text": "Which old market is rebuilt in the capital?",
+    "answer": "Souq Waqif",
+    "accept": [
+      "Waqif",
+      "Souk Waqif"
+    ],
+    "reject": [
+      "Gold Souk"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Souq_Waqif",
+    "checked": true
+  },
+  {
+    "id": "qa-011",
+    "text": "Which seaside walk curves round the bay?",
+    "answer": "Corniche",
+    "accept": [
+      "The Corniche",
+      "Doha Corniche"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doha_Corniche",
+    "checked": true
+  },
+  {
+    "id": "qa-012",
+    "text": "Which old pearling town is on UNESCO's list?",
+    "answer": "Al Zubarah",
+    "accept": [
+      "Zubarah",
+      "Al-Zubarah",
+      "Zubara"
+    ],
+    "reject": [
+      "Al Khor"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Zubarah",
+    "checked": true
+  },
+  {
+    "id": "qa-013",
+    "text": "Which new city hosted the World Cup final?",
+    "answer": "Lusail",
+    "accept": [],
+    "reject": [
+      "Doha"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lusail",
+    "checked": true
+  },
+  {
+    "id": "qa-014",
+    "text": "Which southern inlet is called the Inland Sea?",
+    "answer": "Khor Al Adaid",
+    "accept": [
+      "Khor al-Udeid",
+      "Khor Al Udaid",
+      "Khor al Adaid"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khor_Al_Adaid",
+    "checked": true
+  },
+  {
+    "id": "qa-015",
+    "text": "Which western city was built for oil workers?",
+    "answer": "Dukhan",
+    "accept": [],
+    "reject": [
+      "Mesaieed"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dukhan",
+    "checked": true
+  },
+  {
+    "id": "qa-016",
+    "text": "Which university campus area has many US colleges?",
+    "answer": "Education City",
+    "accept": [],
+    "reject": [
+      "Knowledge Village"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Education_City",
+    "checked": true
+  },
+  {
+    "id": "qa-017",
+    "text": "What spiced rice and meat dish is the national one?",
+    "answer": "Machboos",
+    "accept": [
+      "Majboos",
+      "Kabsa",
+      "Makbous"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kabsa",
+    "checked": true
+  },
+  {
+    "id": "qa-018",
+    "text": "Which sweet milky tea is loved on the street?",
+    "answer": "Karak",
+    "accept": [
+      "Karak tea",
+      "Chai karak",
+      "Karak chai"
+    ],
+    "reject": [
+      "Matcha"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Masala_chai",
+    "checked": true
+  },
+  {
+    "id": "qa-019",
+    "text": "Which wheat and meat porridge is for Ramadan?",
+    "answer": "Harees",
+    "accept": [
+      "Haris",
+      "Jareesh"
+    ],
+    "reject": [
+      "Oats"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harees",
+    "checked": true
+  },
+  {
+    "id": "qa-020",
+    "text": "Which small sweet fried dough balls come with syrup?",
+    "answer": "Luqaimat",
+    "accept": [
+      "Lugaimat",
+      "Lgeimat",
+      "Awameh"
+    ],
+    "reject": [
+      "Churros"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lokma",
+    "checked": true
+  },
+  {
+    "id": "qa-021",
+    "text": "Which hot drink with cardamom is for guests?",
+    "answer": "Coffee",
+    "accept": [
+      "Gahwa",
+      "Qahwa",
+      "Arabic coffee"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Arabic_coffee",
+    "checked": true
+  },
+  {
+    "id": "qa-022",
+    "text": "Which bread stew is soaked in broth?",
+    "answer": "Thareed",
+    "accept": [
+      "Tharid",
+      "Margoog",
+      "Tharīd"
+    ],
+    "reject": [
+      "Lasagne"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tharid",
+    "checked": true
+  },
+  {
+    "id": "qa-023",
+    "text": "Which thin bread is cooked on a hot plate for Ramadan?",
+    "answer": "Regag",
+    "accept": [
+      "Rgag",
+      "Khubz ragag",
+      "Raqaq"
+    ],
+    "reject": [
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Qatari_cuisine",
+    "checked": true
+  },
+  {
+    "id": "qa-024",
+    "text": "What currency is used?",
+    "answer": "Riyal",
+    "accept": [
+      "Qatari riyal",
+      "Rial"
+    ],
+    "reject": [
+      "Dirham",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qatari_riyal",
+    "checked": true
+  },
+  {
+    "id": "qa-025",
+    "text": "Which dark colour is on the flag with white?",
+    "answer": "Maroon",
+    "accept": [
+      "Burgundy",
+      "Dark red"
+    ],
+    "reject": [
+      "Blue",
+      "Green"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-026",
+    "text": "How many white points are on the flag's edge?",
+    "answer": "9",
+    "accept": [
+      "Nine"
+    ],
+    "reject": [
+      "5",
+      "7"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-027",
+    "text": "Which fuel makes the country very rich?",
+    "answer": "Natural gas",
+    "accept": [
+      "Gas",
+      "LNG"
+    ],
+    "reject": [
+      "Coal"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-028",
+    "text": "What is the airline called?",
+    "answer": "Qatar Airways",
+    "accept": [],
+    "reject": [
+      "Etihad",
+      "Emirates"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qatar_Airways",
+    "checked": true
+  },
+  {
+    "id": "qa-029",
+    "text": "Which news channel started here in 1996?",
+    "answer": "Al Jazeera",
+    "accept": [
+      "Aljazeera",
+      "Al-Jazeera"
+    ],
+    "reject": [
+      "CNN",
+      "Al Arabiya"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Al_Jazeera_Arabic",
+    "checked": true
+  },
+  {
+    "id": "qa-030",
+    "text": "Which white antelope is the national animal?",
+    "answer": "Oryx",
+    "accept": [
+      "Arabian oryx"
+    ],
+    "reject": [
+      "Gazelle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arabian_oryx",
+    "checked": true
+  },
+  {
+    "id": "qa-031",
+    "text": "On what day in December is National Day?",
+    "answer": "18",
+    "accept": [
+      "18 December",
+      "18th",
+      "December 18",
+      "The 18th"
+    ],
+    "reject": [
+      "2",
+      "16"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/National_Day_(Qatar)",
+    "checked": true
+  },
+  {
+    "id": "qa-032",
+    "text": "Which museum of religious art stands on its own island?",
+    "answer": "Islamic Art",
+    "accept": [
+      "Museum of Islamic Art",
+      "MIA"
+    ],
+    "reject": [
+      "Louvre"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Doha",
+    "checked": true
+  },
+  {
+    "id": "qa-033",
+    "text": "Which desert crystal shape is the National Museum like?",
+    "answer": "Desert rose",
+    "accept": [
+      "Rose",
+      "Sand rose"
+    ],
+    "reject": [
+      "Diamond"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-034",
+    "text": "Which French architect designed the National Museum?",
+    "answer": "Jean Nouvel",
+    "accept": [
+      "Nouvel"
+    ],
+    "reject": [
+      "Zaha Hadid"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Qatar",
+    "checked": true
+  },
+  {
+    "id": "qa-035",
+    "text": "Which children's night comes mid-Ramadan with sweets and nuts?",
+    "answer": "Garangao",
+    "accept": [
+      "Garangaou",
+      "Gerga'oon",
+      "Qarqe'an",
+      "Karangao"
+    ],
+    "reject": [
+      "Halloween"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Gargee'an",
+    "checked": true
+  },
+  {
+    "id": "qa-036",
+    "text": "Which bird of prey is trained for hunting?",
+    "answer": "Falcon",
+    "accept": [
+      "Falcons"
+    ],
+    "reject": [
+      "Eagle",
+      "Owl"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Falconry",
+    "checked": true
+  },
+  {
+    "id": "qa-037",
+    "text": "What was the 2022 World Cup mascot, a floating headdress?",
+    "answer": "La'eeb",
+    "accept": [
+      "Laeeb"
+    ],
+    "reject": [
+      "Zakumi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/La'eeb",
+    "checked": true
+  },
+  {
+    "id": "qa-038",
+    "text": "Which tournament was held here in winter 2022?",
+    "answer": "World Cup",
+    "accept": [
+      "FIFA World Cup",
+      "Football World Cup",
+      "The World Cup"
+    ],
+    "reject": [
+      "Olympics",
+      "Asian Games"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "qa-039",
+    "text": "Which country won the final held here in 2022?",
+    "answer": "Argentina",
+    "accept": [],
+    "reject": [
+      "France",
+      "Brazil"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+    "checked": true
+  },
+  {
+    "id": "qa-040",
+    "text": "Which football cup did Qatar win in 2019 and 2023?",
+    "answer": "Asian Cup",
+    "accept": [
+      "AFC Asian Cup",
+      "The Asian Cup"
+    ],
+    "reject": [
+      "World Cup",
+      "Gulf Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qatar_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "qa-041",
+    "text": "Which high jumper shared Olympic gold in Tokyo?",
+    "answer": "Barshim",
+    "accept": [
+      "Mutaz Barshim",
+      "Mutaz Essa Barshim"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Mutaz_Barsham",
+    "checked": true
+  },
+  {
+    "id": "qa-042",
+    "text": "Which striker scored nine goals at one Asian Cup?",
+    "answer": "Almoez Ali",
+    "accept": [
+      "Ali"
+    ],
+    "reject": [
+      "Akram Afif"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Almoez_Ali",
+    "checked": true
+  },
+  {
+    "id": "qa-043",
+    "text": "Which winger was Asia's best player in 2019 and 2023?",
+    "answer": "Akram Afif",
+    "accept": [
+      "Afif"
+    ],
+    "reject": [
+      "Almoez Ali"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Akram_Afif",
+    "checked": true
+  },
+  {
+    "id": "qa-044",
+    "text": "Which weightlifter won the country's first Olympic gold?",
+    "answer": "Meso Hassouna",
+    "accept": [
+      "Fares El-Bakh",
+      "Fares Elbakh",
+      "Fares Ibrahim",
+      "Elbakh",
+      "Hassouna"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Fares_El-Bakh",
+    "checked": true
+  },
+  {
+    "id": "qa-045",
+    "text": "Which race track hosts Formula One and MotoGP?",
+    "answer": "Losail",
+    "accept": [
+      "Lusail",
+      "Losail Circuit",
+      "Lusail International Circuit",
+      "Losail International Circuit"
+    ],
+    "reject": [
+      "Yas Marina"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
+    "checked": true
+  },
+  {
+    "id": "qa-046",
+    "text": "Small robots ride in races of which animal?",
+    "answer": "Camel",
+    "accept": [
+      "Camels",
+      "Camel racing"
+    ],
+    "reject": [
+      "Horse",
+      "Dog"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Camel_racing",
+    "checked": true
+  }
+]

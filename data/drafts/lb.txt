@@ -1,0 +1,46 @@
+Which ancient sea traders lived here?|Phoenicians|Phoenician;The Phoenicians|Romans;Vikings|hi e|Phoenicia|Leban
+Which European country ran Lebanon until 1943?|France||Britain;Italy|hi e|Greater Lebanon|French
+In which year did Lebanon become independent?|1943||1946;1920|hi m|Lebanon|1943
+What did ancient seafarers here give the world for writing?|Alphabet|The alphabet;Letters|Paper;Ink|hi m|Phoenician alphabet|alphabet
+Which colour dye made Tyre famous?|Purple|Tyrian purple|Blue;Green|hi m|Tyrian purple|Tyre
+Which queen from Tyre founded Carthage in legend?|Dido|Elissa|Cleopatra|hi h|Dido|(Tyre|Carthage)
+In which year did the civil war start?|1975||1982;1990|hi m|Lebanese Civil War|1975
+What is the capital?|Beirut||Tripoli;Byblos|pl e|Beirut|capital
+Which ancient town gave its name to the Bible?|Byblos|Jbeil|Tyre;Sidon|pl m|Byblos|(Bible|papyrus)
+Which giant Roman temples stand in the Bekaa?|Baalbek|Heliopolis|Anjar|pl e|Baalbek|(Roman|temple)
+Which cave system has two huge limestone levels?|Jeita|Jeita Grotto|Harissa|pl m|Jeita Grotto|(cave|limestone)
+What are the capital's sea stacks called?|Pigeon Rocks|Raouche;Pigeons' Rock;Raouché;Raouche Rocks;Pigeon Rock||pl m|Raouché|(Pigeon|rock)
+Which hill has a giant white Lady of Lebanon?|Harissa||Jounieh|pl h|Our Lady of Lebanon|Harissa
+Which northern city is the second largest?|Tripoli||Sidon;Zahle|pl m|Tripoli, Lebanon|second
+Which southern city has a sea castle and soap?|Sidon|Saida|Tyre|pl m|Sidon|(castle|soap)
+Which valley makes most of the wine?|Bekaa|Beqaa;Bekaa Valley;Beqaa Valley|Qadisha|pl m|Beqaa Valley|(wine|agricult)
+Which holy valley hides old monasteries?|Qadisha|Kadisha;Kadisha Valley;Qadisha Valley|Bekaa|pl h|Kadisha Valley|(monaster|valley)
+Which highest peak is snowy in winter?|Qurnat as Sawda|Qurnat as Sawda';Qornet el Sawda;Kornet el Sawda|Hermon|pl h|Qurnat as Sawda'|highest
+Which parsley and bulgur salad is the national one?|Tabbouleh|Tabouli;Tabouleh;Tabbouli|Fattoush|fo e|Tabbouleh|(parsley|bulgur)
+Which salad has pieces of fried bread?|Fattoush|Fatoush;Fattoosh|Tabbouleh|fo m|Fattoush|bread
+Which chickpea and sesame dip is argued over?|Hummus|Houmous;Humus|Baba ganoush|fo e|Hummus|Leban
+Which meat and bulgur mix is the national dish?|Kibbeh|Kibbe;Kebbeh|Falafel|fo e|Kibbeh|(bulgur|Leban)
+Which flatbread with za'atar is for breakfast?|Manakish|Man'oushe;Manoushe;Manaeesh;Manousheh;Mana'ish|Pita|fo e|Manakish|(za'atar|Leban)
+Which aniseed spirit turns white with water?|Arak||Ouzo;Raki|fo m|Arak (drink)|(anise|Leban)
+Which garlic sauce goes with chicken?|Toum|Garlic|Tahini|fo m|Toum|(garlic|Leban)
+What are the many small shared starters called?|Mezze|Meze;Mezza|Tapas|fo e|Meze|Leban
+Which famous wine house is Château ...?|Musar|Ksara;Kefraya|Margaux|fo h|Chateau Musar|(wine|winery)
+Which tree is on the flag?|Cedar|Cedar tree;Lebanon cedar;Cedar of Lebanon|Olive;Palm|ev e|Flag of Lebanon|cedar
+What currency is used?|Pound|Lebanese pound;Lira;Lebanese lira|Dinar|ev e|Lebanese pound|currency
+Which European language do many Lebanese also speak?|French||German;Spanish|ev e|Lebanon|French
+What greeting mixes three languages: "Hi, kifak, ..."?|Ça va|Ca va;Sava;Cava|Bonjour|ev m|Lebanese Arabic|(ça va|Ça va|French)
+Which two colours are on the flag beside the green tree: red and ...?|White||Black;Blue|ev e|Flag of Lebanon|white
+What sport can you do in the mountains, an hour from the beach?|Skiing|Ski;Snowboarding|Surfing|ev m|Mzaar Kfardebian|[Ss]ki
+Which month has Independence Day?|November||May;July|ev h|Lebanese Independence Day|November
+Which singer is the country's voice at breakfast radio?|Fairuz|Fayrouz;Fairouz|Nancy Ajram|cu e|Fairuz|(sing|Leban)
+Who wrote "The Prophet"?|Khalil Gibran|Gibran;Kahlil Gibran|Rumi|cu e|The Prophet (book)|Gibran
+Which pop star sang "Ah W Noss"?|Nancy Ajram|Ajram;Nancy|Haifa Wehbe;Elissa|cu m|Nancy Ajram|Ah W
+Which Nadine Labaki film won the jury prize at Cannes?|Capernaum|Capharnaüm;Capharnaum|Caramel|cu m|Capernaum (film)|(Jury Prize|Cannes)
+In which city was pop star Mika born?|Beirut||Paris;London|cu h|Mika (singer)|Beirut
+Which designer dresses stars in glittering gowns?|Elie Saab|Saab;Zuhair Murad;Murad|Versace|cu h|Elie Saab|(design|Leban)
+Which Lebanese-born essayist wrote "The Black Swan"?|Taleb|Nassim Nicholas Taleb;Nassim Taleb||cu h|Nassim Nicholas Taleb|Black Swan
+Which line dance is done at weddings?|Dabke|Dabkeh|Salsa|cu m|Dabke|Leban
+Which hoop sport is hugely popular?|Basketball||Volleyball|sp e|Lebanon national basketball team|basketball
+Which basketball star is called the "Lebanese Tiger"?|Fadi El Khatib|El Khatib;Fadi Khatib;Khatib||sp h|Fadi El Khatib|(Tiger|basketball)
+Which Beirut club won the AFC Cup in 2019?|Al Ahed|Ahed;Al-Ahed|Nejmeh;Ansar|sp h|Al Ahed FC|(AFC Cup|won)
+Which Olympic sport has brought most of Lebanon's medals?|Wrestling|Greco-Roman wrestling|Swimming;Judo|sp m|Lebanon at the Olympics|[Ww]restling

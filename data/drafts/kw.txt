@@ -1,0 +1,38 @@
+Which country invaded Kuwait in 1990?|Iraq||Iran;Saudi Arabia|hi e|Iraqi invasion of Kuwait|1990
+Which war freed Kuwait in 1991?|Gulf War|The Gulf War;Desert Storm;First Gulf War|Iraq War|hi e|Gulf War|1991
+Which country protected Kuwait until 1961?|Britain|UK;United Kingdom;Great Britain;England|France|hi m|Kuwait|Brit
+In which year did Kuwait become independent?|1961||1971;1951|hi m|Kuwait|1961
+Which family rules Kuwait?|Al Sabah|Sabah;Al-Sabah|Al Thani;Al Khalifa|hi m|House of Sabah|Kuwait
+What did retreating soldiers set on fire in 1991?|Oil wells|Oil;Oil fields|Forests;Boats|hi m|Kuwaiti oil fires|(1991|oil)
+Which emir's reign ended in 2020, "leader of humanitarian action"?|Sabah|Sabah Al-Ahmad;Sabah Al-Ahmad Al-Jaber Al-Sabah;Sheikh Sabah|Jaber|hi h|Sabah Al-Ahmad Al-Jaber Al-Sabah|2020
+What is the capital?|Kuwait City|Kuwait|Doha;Salmiya|pl e|Kuwait City|capital
+Which three seaside landmarks have blue sequined balls?|Kuwait Towers|The Kuwait Towers;Towers;Water towers||pl e|Kuwait Towers|(tower|water)
+Which country lies to the south?|Saudi Arabia|KSA;Saudi|Iran;Qatar|pl e|Kuwait|Saudi Arabia
+Which sea arm is Kuwait at the tip of?|Persian Gulf|Gulf;The Gulf;Arabian Gulf|Red Sea|pl e|Kuwait|Persian Gulf
+Which island has ruins from Alexander the Great's time?|Failaka|Failaka Island|Bubiyan|pl m|Failaka Island|(Greek|Alexander|Hellenistic)
+Which is the largest island?|Bubiyan||Failaka|pl h|Bubiyan Island|largest
+Which causeway across the bay opened in 2019?|Sheikh Jaber|Jaber;Jaber Al-Ahmad;Sheikh Jaber Causeway|King Fahd|pl h|Sheikh Jaber Al-Ahmad Al-Sabah Causeway|(2019|causeway)
+Which natural feature does the country completely lack?|Rivers|River;Permanent rivers|Desert;Beaches|pl m|Geography of Kuwait|river
+Which huge oil field is one of the world's largest?|Burgan||Ghawar|pl h|Burgan field|(largest|oil)
+Which tallest skyscraper has a twisted robe-like look?|Al Hamra|Al Hamra Tower;Alhamra;Al-Hamra|Burj Khalifa|pl h|Al Hamra Tower|tallest
+What spiced rice and meat dish is the national one?|Machboos|Majboos;Kabsa;Makbous|Biryani|fo e|Kuwaiti cuisine|([Mm]achb|[Mm]ajb)
+Which grape-juice-like drink is bought in Ramadan?|Vimto||Coca-Cola|fo m|Vimto|(Ramadan|Gulf|Arab)
+Which hot spiced drink is offered to guests?|Coffee|Gahwa;Qahwa;Arabic coffee|Soup|fo e|Arabic coffee|(Kuwait|Gulf|Arab)
+Which sweet cardamom and saffron cake goes with tea?|Gers ogaily|Gers ogaily cake;Qors ogaily|Cheesecake|fo h|Kuwaiti cuisine|([Oo]gail|[Gg]ers)
+What currency is used, the world's most valuable?|Dinar|Kuwaiti dinar|Riyal;Pound|ev e|Kuwaiti dinar|(currency|highest)
+Which month has National and Liberation Day?|February||December;May|ev m|Public holidays in Kuwait|February
+What four-sided shape on the flag is black?|Trapezium|Trapezoid|Triangle;Circle|ev m|Flag of Kuwait|trap
+What fuel gives most of the income?|Oil|Petroleum|Coal;Solar|ev e|Economy of Kuwait|(oil|petroleum)
+What is an evening men's gathering room called?|Diwaniya|Diwaniyah;Diwan;Dewaniya|Majlis;Souq|ev e|Diwaniya|(Kuwait|gather)
+What wooden ship is on the coat of arms?|Dhow|Boom;Baghlah|Galleon|ev m|Emblem of Kuwait|dhow
+What long white robe do men wear?|Dishdasha|Dishdashah;Thobe;Thawb|Kilt;Toga|ev e|Thawb|(Kuwait|dishdasha)
+Which bird is on the coat of arms?|Falcon|Hawk;Hawk of Quraish|Eagle;Dove|ev h|Emblem of Kuwait|(falcon|hawk|Hawk)
+Which TV genre is Kuwait famous for in Ramadan?|Soap operas|Soap opera;Drama;Dramas;Series;Soaps|News|cu e|Kuwait|(soap|drama)
+Which comic heroes with 99 powers came from Kuwait?|The 99|99|The Avengers|cu h|The 99|(Kuwait|comic)
+Which weaving of Bedouin tents is kept alive?|Sadu|Al Sadu;Al-Sadu;Sadu weaving|Batik|cu m|Sadu House|(weav|Bedouin)
+Which animals race with small robots as riders?|Camels|Camel|Horses;Dogs|sp e|Camel racing|(Kuwait|robot)
+In which year did Kuwait first play at the football World Cup?|1982||1990;1978|sp m|Kuwait national football team|1982
+Which regional football cup has Kuwait won ten times?|Gulf Cup|Arabian Gulf Cup;The Gulf Cup|Asian Cup|sp e|Kuwait national football team|Gulf Cup
+Which continental cup did Kuwait win at home in 1980?|Asian Cup|AFC Asian Cup;The Asian Cup|Gulf Cup|sp m|1980 AFC Asian Cup|Kuwait
+Which sport did Fehaid Al-Deehani win Olympic medals in?|Shooting|Trap;Double trap;Trap shooting|Swimming|sp h|Fehaid Al-Deehani|(shoot|trap)
+Which striker scored over 75 goals for the country?|Bashar Abdullah|Bashar;Abdullah|Al-Mutawa;Bader Al-Mutawa|sp h|Bashar Abdullah|(goals|Kuwait)

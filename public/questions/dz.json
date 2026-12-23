@@ -1,0 +1,722 @@
+[
+  {
+    "id": "dz-001",
+    "text": "Which country ruled Algeria from 1830?",
+    "answer": "France",
+    "accept": [],
+    "reject": [
+      "Spain",
+      "Italy"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/French_Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-002",
+    "text": "In which year did Algeria become independent?",
+    "answer": "1962",
+    "accept": [],
+    "reject": [
+      "1956",
+      "1954"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-003",
+    "text": "In which year did the war of independence begin?",
+    "answer": "1954",
+    "accept": [],
+    "reject": [
+      "1962",
+      "1945"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Algerian_War",
+    "checked": true
+  },
+  {
+    "id": "dz-004",
+    "text": "Which emir fought the French in the 1830s?",
+    "answer": "Abdelkader",
+    "accept": [
+      "Emir Abdelkader",
+      "Abd el-Kader",
+      "Abd al-Qadir"
+    ],
+    "reject": [
+      "Omar Mukhtar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Emir_Abdelkader",
+    "checked": true
+  },
+  {
+    "id": "dz-005",
+    "text": "Who was the first president?",
+    "answer": "Ben Bella",
+    "accept": [
+      "Ahmed Ben Bella"
+    ],
+    "reject": [
+      "Boumediene",
+      "Bouteflika"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+    "checked": true
+  },
+  {
+    "id": "dz-006",
+    "text": "Which ancient Berber kingdom was here?",
+    "answer": "Numidia",
+    "accept": [],
+    "reject": [
+      "Carthage",
+      "Nubia"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Numidia",
+    "checked": true
+  },
+  {
+    "id": "dz-007",
+    "text": "What is the capital?",
+    "answer": "Algiers",
+    "accept": [
+      "Alger"
+    ],
+    "reject": [
+      "Oran",
+      "Constantine"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algiers",
+    "checked": true
+  },
+  {
+    "id": "dz-008",
+    "text": "Which desert covers most of the country?",
+    "answer": "Sahara",
+    "accept": [
+      "The Sahara",
+      "Sahara Desert"
+    ],
+    "reject": [
+      "Gobi",
+      "Namib"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-009",
+    "text": "Which record does it hold among African countries?",
+    "answer": "Largest",
+    "accept": [
+      "The largest",
+      "Biggest",
+      "Largest area"
+    ],
+    "reject": [
+      "Smallest"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-010",
+    "text": "Which old hillside quarter of the capital is on UNESCO's list?",
+    "answer": "Casbah",
+    "accept": [
+      "Kasbah",
+      "The Casbah"
+    ],
+    "reject": [
+      "Medina"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Casbah_of_Algiers",
+    "checked": true
+  },
+  {
+    "id": "dz-011",
+    "text": "Which city is known for its bridges over a gorge?",
+    "answer": "Constantine",
+    "accept": [],
+    "reject": [
+      "Oran",
+      "Annaba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Constantine%2C_Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-012",
+    "text": "Which western port is the second largest city?",
+    "answer": "Oran",
+    "accept": [
+      "Wahran"
+    ],
+    "reject": [
+      "Annaba"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oran",
+    "checked": true
+  },
+  {
+    "id": "dz-013",
+    "text": "Which plateau has prehistoric rock art?",
+    "answer": "Tassili n'Ajjer",
+    "accept": [
+      "Tassili",
+      "Tassili n Ajjer"
+    ],
+    "reject": [
+      "Hoggar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tassili_n'Ajjer",
+    "checked": true
+  },
+  {
+    "id": "dz-014",
+    "text": "Which southern desert city is the Tuareg centre?",
+    "answer": "Tamanrasset",
+    "accept": [],
+    "reject": [
+      "Ouargla"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tamanrasset",
+    "checked": true
+  },
+  {
+    "id": "dz-015",
+    "text": "Which highest mountain is in the Hoggar?",
+    "answer": "Mount Tahat",
+    "accept": [
+      "Tahat"
+    ],
+    "reject": [
+      "Toubkal"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mount_Tahat",
+    "checked": true
+  },
+  {
+    "id": "dz-016",
+    "text": "Which desert valley has five old fortified towns?",
+    "answer": "M'zab",
+    "accept": [
+      "Mzab",
+      "M'Zab Valley",
+      "Ghardaia",
+      "Ghardaïa"
+    ],
+    "reject": [
+      "Draa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/M'zab",
+    "checked": true
+  },
+  {
+    "id": "dz-017",
+    "text": "Which Roman city was laid out like a chessboard by Trajan?",
+    "answer": "Timgad",
+    "accept": [],
+    "reject": [
+      "Djémila",
+      "Tipasa"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Timgad",
+    "checked": true
+  },
+  {
+    "id": "dz-018",
+    "text": "Which northern mountains run along the coast?",
+    "answer": "Atlas",
+    "accept": [
+      "Atlas Mountains",
+      "Tell Atlas"
+    ],
+    "reject": [
+      "Alps"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tell_Atlas",
+    "checked": true
+  },
+  {
+    "id": "dz-019",
+    "text": "Which steamed grain dish is the national one?",
+    "answer": "Couscous",
+    "accept": [],
+    "reject": [
+      "Rice",
+      "Pasta"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Couscous",
+    "checked": true
+  },
+  {
+    "id": "dz-020",
+    "text": "Which chilli paste adds heat?",
+    "answer": "Harissa",
+    "accept": [],
+    "reject": [
+      "Wasabi"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Harissa",
+    "checked": true
+  },
+  {
+    "id": "dz-021",
+    "text": "Which spicy lamb sausage is grilled?",
+    "answer": "Merguez",
+    "accept": [],
+    "reject": [
+      "Chorizo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Merguez",
+    "checked": true
+  },
+  {
+    "id": "dz-022",
+    "text": "Which soup breaks the fast in Ramadan?",
+    "answer": "Chorba",
+    "accept": [
+      "Chorba frik",
+      "Harira",
+      "Shorba"
+    ],
+    "reject": [
+      "Borscht"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dz-023",
+    "text": "Which filled thin pastry roll is a Ramadan starter?",
+    "answer": "Bourek",
+    "accept": [
+      "Borek",
+      "Burek",
+      "Brik"
+    ],
+    "reject": [
+      "Sushi"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dz-024",
+    "text": "Which famous date is from the oasis of Tolga?",
+    "answer": "Deglet Nour",
+    "accept": [
+      "Deglet Noor",
+      "Deglet nur",
+      "Deglet"
+    ],
+    "reject": [
+      "Medjool"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Deglet_Nour",
+    "checked": true
+  },
+  {
+    "id": "dz-025",
+    "text": "Which apple soda is a national favourite?",
+    "answer": "Hamoud",
+    "accept": [
+      "Hamoud Boualem",
+      "Selecto"
+    ],
+    "reject": [
+      "Fanta"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hamoud_Boualem",
+    "checked": true
+  },
+  {
+    "id": "dz-026",
+    "text": "Which diamond-shaped almond pastry has orange water?",
+    "answer": "Makroudh",
+    "accept": [
+      "Baklawa",
+      "Baklava",
+      "Makrout",
+      "Makrout el louz",
+      "Dziriate"
+    ],
+    "reject": [
+      "Croissant"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "checked": true
+  },
+  {
+    "id": "dz-027",
+    "text": "What currency is used?",
+    "answer": "Dinar",
+    "accept": [
+      "Algerian dinar"
+    ],
+    "reject": [
+      "Dirham",
+      "Franc"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algerian_dinar",
+    "checked": true
+  },
+  {
+    "id": "dz-028",
+    "text": "Which shape sits with the star on the flag?",
+    "answer": "Crescent",
+    "accept": [
+      "Crescent moon",
+      "Moon"
+    ],
+    "reject": [
+      "Sun",
+      "Cross"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-029",
+    "text": "Which two colours fill the flag's halves: green and ...?",
+    "answer": "White",
+    "accept": [],
+    "reject": [
+      "Red",
+      "Blue"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-030",
+    "text": "Which language is official with Arabic since 2016?",
+    "answer": "Tamazight",
+    "accept": [
+      "Berber",
+      "Amazigh"
+    ],
+    "reject": [
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-031",
+    "text": "Which small big-eared fox is the football team's symbol?",
+    "answer": "Fennec",
+    "accept": [
+      "Fennec fox",
+      "Desert fox",
+      "Fennecs"
+    ],
+    "reject": [
+      "Red fox",
+      "Wolf"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Fennec_fox",
+    "checked": true
+  },
+  {
+    "id": "dz-032",
+    "text": "What long hooded cloak do men wear in winter?",
+    "answer": "Burnous",
+    "accept": [
+      "Burnus",
+      "Djellaba",
+      "Kachabia"
+    ],
+    "reject": [
+      "Kimono"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Burnous",
+    "checked": true
+  },
+  {
+    "id": "dz-033",
+    "text": "What fuel does Algeria pipe to Europe?",
+    "answer": "Natural gas",
+    "accept": [
+      "Gas"
+    ],
+    "reject": [
+      "Coal"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Algeria",
+    "checked": true
+  },
+  {
+    "id": "dz-034",
+    "text": "On which November day do they mark the revolution?",
+    "answer": "1",
+    "accept": [
+      "1st",
+      "1 November",
+      "November 1",
+      "First"
+    ],
+    "reject": [
+      "11",
+      "5"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Algerian_War",
+    "checked": true
+  },
+  {
+    "id": "dz-035",
+    "text": "Which music from Oran took over the world?",
+    "answer": "Raï",
+    "accept": [
+      "Rai",
+      "Rai music"
+    ],
+    "reject": [
+      "Jazz",
+      "Reggae"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ra%C3%AF",
+    "checked": true
+  },
+  {
+    "id": "dz-036",
+    "text": "Which singer sang \"Didi\" and \"Aïcha\"?",
+    "answer": "Khaled",
+    "accept": [
+      "Cheb Khaled"
+    ],
+    "reject": [
+      "Cheb Mami",
+      "Faudel"
+    ],
+    "subject": "culture",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Khaled_(musician)",
+    "checked": true
+  },
+  {
+    "id": "dz-037",
+    "text": "Which 1966 film is about the fight against the French: \"The Battle of ...\"?",
+    "answer": "Algiers",
+    "accept": [],
+    "reject": [
+      "Oran"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/The_Battle_of_Algiers",
+    "checked": true
+  },
+  {
+    "id": "dz-038",
+    "text": "Which Nobel writer was born in French Algeria?",
+    "answer": "Camus",
+    "accept": [
+      "Albert Camus"
+    ],
+    "reject": [
+      "Sartre"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "checked": true
+  },
+  {
+    "id": "dz-039",
+    "text": "Which woman writer joined the French Academy in 2005?",
+    "answer": "Assia Djebar",
+    "accept": [
+      "Djebar"
+    ],
+    "reject": [
+      "Leïla Slimani"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Assia_Djebar",
+    "checked": true
+  },
+  {
+    "id": "dz-040",
+    "text": "Which runner won Olympic 1500 m gold in 1992 for women?",
+    "answer": "Boulmerka",
+    "accept": [
+      "Hassiba Boulmerka"
+    ],
+    "reject": [
+      "Nawal El Moutawakel"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Hassiba_Boulmerka",
+    "checked": true
+  },
+  {
+    "id": "dz-041",
+    "text": "Which winger won the Premier League with Leicester and Manchester City?",
+    "answer": "Mahrez",
+    "accept": [
+      "Riyad Mahrez"
+    ],
+    "reject": [
+      "Slimani"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Riyad_Mahrez",
+    "checked": true
+  },
+  {
+    "id": "dz-042",
+    "text": "Which European giants did Algeria beat at the 1982 World Cup?",
+    "answer": "West Germany",
+    "accept": [
+      "Germany"
+    ],
+    "reject": [
+      "France",
+      "Spain"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "dz-043",
+    "text": "Which cup did they win in 2019?",
+    "answer": "Africa Cup",
+    "accept": [
+      "Africa Cup of Nations",
+      "AFCON",
+      "African Cup",
+      "African Cup of Nations"
+    ],
+    "reject": [
+      "World Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Algeria_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "dz-044",
+    "text": "Which gymnast won gold on the uneven bars in Paris?",
+    "answer": "Kaylia Nemour",
+    "accept": [
+      "Nemour"
+    ],
+    "reject": [
+      "Simone Biles"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kaylia_Nemour",
+    "checked": true
+  },
+  {
+    "id": "dz-045",
+    "text": "Which Algerian won Olympic 1500 m gold in 1996?",
+    "answer": "Morceli",
+    "accept": [
+      "Noureddine Morceli"
+    ],
+    "reject": [
+      "El Guerrouj",
+      "Makhloufi"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Noureddine_Morceli",
+    "checked": true
+  },
+  {
+    "id": "dz-046",
+    "text": "Which runner won Olympic 1500 m gold in London?",
+    "answer": "Makhloufi",
+    "accept": [
+      "Taoufik Makhloufi"
+    ],
+    "reject": [
+      "Morceli"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Taoufik_Makhloufi",
+    "checked": true
+  }
+]

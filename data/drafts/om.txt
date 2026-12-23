@@ -1,0 +1,43 @@
+Which African island did Oman's sultans once rule from?|Zanzibar||Madagascar;Mauritius|hi e|Omani Empire|Zanzibar
+Which European country was driven out of Muscat in 1650?|Portugal||Britain;Spain|hi m|Muscat, Oman|Portug
+Which sultan ruled from 1970 to 2020?|Qaboos|Sultan Qaboos;Qaboos bin Said|Haitham|hi e|Qaboos bin Said|1970
+Which sultan came to the throne in 2020?|Haitham|Haitham bin Tariq;Sultan Haitham|Qaboos|hi m|Haitham bin Tariq|2020
+Which fragrant tree resin made ancient Dhofar rich?|Frankincense|Luban;Incense|Myrrh;Rubber|hi e|Frankincense|Oman
+Which legendary sailor is said to be from Sohar?|Sinbad|Sindbad;Sinbad the Sailor|Ali Baba;Aladdin|hi m|Sohar|Sin
+What is the capital?|Muscat|Masqat|Salalah;Dubai|pl e|Muscat, Oman|capital
+Which southern city turns green in the monsoon?|Salalah||Sur;Nizwa|pl e|Salalah|(monsoon|khareef)
+What is Salalah's misty monsoon season called?|Khareef|Kharif||pl m|Khareef|(monsoon|Dhofar)
+Which old inland capital has a round fort?|Nizwa||Sohar|pl m|Nizwa|(fort|capital)
+Which mountain is known as the "Green Mountain"?|Jebel Akhdar|Jabal Akhdar;Jabal al Akhdar;Al Jabal Al Akhdar|Jebel Shams|pl m|Jebel Akhdar (Oman)|(Green|green)
+Which highest mountain has a grand canyon beside it?|Jebel Shams|Jabal Shams|Jebel Akhdar|pl m|Jebel Shams|(canyon|highest)
+Which cut-off northern tip looks over the Strait of Hormuz?|Musandam|Musandam Peninsula|Dhofar|pl m|Musandam Governorate|Hormuz
+Which giant desert lies on the Saudi border?|Empty Quarter|Rub al Khali;The Empty Quarter;Rub' al Khali|Sahara|pl m|Rub' al Khali|Oman
+Which eastern town builds wooden ships?|Sur||Sohar|pl h|Sur, Oman|(ship|dhow)
+Which cape has beaches where green turtles nest?|Ras al-Jinz|Ras al Jinz;Ras Al Hadd;Ras al-Hadd||pl h|Ras al Hadd|turtle
+Which island in the Arabian Sea is good for kite surfing?|Masirah|Masirah Island|Socotra|pl h|Masirah Island|(island|Island)
+Which 2,000-year-old irrigation channels are on UNESCO's list?|Aflaj|Falaj;Aflaj irrigation systems|Aqueducts|pl m|Aflaj Irrigation Systems of Oman|(UNESCO|World Heritage)
+Which meat is cooked in an underground oven for Eid?|Shuwa|Shua|Mandi|fo e|Shuwa|(meat|Oman)
+Which sticky sweet of ghee and rose water goes with coffee?|Halwa|Omani halwa;Halva|Baklava;Kunafa|fo e|Halva|Oman
+Which spiced hot drink is offered to guests?|Coffee|Kahwa;Qahwa;Omani coffee|Tea|fo e|Omani cuisine|coffee
+Which sweet brown fruit is offered to guests?|Dates|Date|Figs|fo e|Omani cuisine|date
+Which wheat and chicken porridge is for feasts?|Harees|Arsia;Haris;Arseeyah|Biryani|fo h|Harees|Oman
+Which spiced rice and meat dish is eaten across the Gulf?|Majboos|Machboos;Makbous;Kabsa|Paella|fo m|Kabsa|(Oman|machb|majb)
+Which dried citrus from here is black and sour?|Lime|Black lime;Loomi;Dried lime;Limes|Lemon|fo m|Black lime|(Oman|lime)
+What curved dagger is on the flag?|Khanjar|Khanjar dagger|Sword;Kris|ev e|Flag of Oman|(khanjar|dagger)
+What currency is used?|Rial|Omani rial;Riyal|Dirham;Dinar|ev e|Omani rial|currency
+What long white robe do men wear?|Dishdasha|Dishdashah;Thobe;Thawb|Kilt;Sari|ev e|Thawb|(dishdasha|Oman)
+What embroidered cap do men wear?|Kumma|Kuma;Kummah|Fez|ev m|Kummah|(cap|Oman)
+What three colours are on the flag: white, green and ...?|Red||Blue;Black|ev e|Flag of Oman|red
+Which white antelope is a national symbol?|Arabian oryx|Oryx|Gazelle|ev m|Arabian oryx|Oman
+Which school of Islam do many Omanis follow?|Ibadi|Ibadism;Ibadi Islam|Sunni;Shia|ev h|Ibadism|Oman
+Which perfume house is named after a feeling of wonder?|Amouage||Chanel|ev h|Amouage|(perfume|Oman)
+Which Omani writer won the International Booker Prize in 2019?|Jokha Alharthi|Alharthi;Jokha al-Harthi;Al-Harthi||cu m|Jokha Alharthi|2019
+What was the prize-winning Omani novel called: "Celestial ..."?|Bodies||Stars|cu h|Celestial Bodies|(novel|Oman)
+Which grand music house opened in Muscat in 2011?|Opera House|Royal Opera House;Royal Opera House Muscat;Opera|Philharmonic|cu m|Royal Opera House Muscat|2011
+The Grand Mosque's giant carpet was made in which country?|Iran|Persia|Turkey;India|cu h|Sultan Qaboos Grand Mosque|Iran
+Which line dance with swords and poetry is on UNESCO's list?|Razha|Al-Razha;Al Razha;Al-Bar'ah;Razfa|Haka|cu h|Music of Oman|([Rr]azha|[Bb]ar)
+Which animals race at desert festivals?|Camels|Camel;Horses|Dogs|sp e|Camel racing|Oman
+Which regional football cup did Oman win in 2009 and 2017?|Gulf Cup|Arabian Gulf Cup;The Gulf Cup|Asian Cup|sp m|Oman national football team|Gulf Cup
+Which goalkeeper played for Bolton and Wigan?|Al-Habsi|Ali Al-Habsi;Ali Al Habsi;Al Habsi;Habsi||sp m|Ali Al-Habsi|Wigan
+Which bat and ball World Cup did they co-host in 2021?|T20|T20 World Cup;Cricket;Men's T20 World Cup|Baseball|sp m|2021 ICC Men's T20 World Cup|Oman
+Which gentle bull sport is held near Barka?|Bull butting|Bullfighting;Bull fighting;Bull wrestling;Bull-butting|Rodeo|sp h|Barka, Oman|[Bb]ull

@@ -1,0 +1,43 @@
+Which ancient trading civilisation was based here?|Dilmun||Sumer;Babylon|hi e|Dilmun|Bahrain
+What did divers look for in the sea for centuries?|Pearls|Pearl|Coral;Gold|hi e|Bahrain|pearl
+Which country protected Bahrain until 1971?|Britain|UK;United Kingdom;Great Britain;England|France|hi m|Bahrain|Brit
+In which year did Bahrain become independent?|1971||1961;1981|hi m|Bahrain|1971
+Which family rules Bahrain?|Al Khalifa|Khalifa;Al-Khalifa|Al Thani;Al Sabah|hi m|House of Khalifa|Bahrain
+What was found here in 1932, first on the Arab side of the Gulf?|Oil||Gas;Gold|hi e|First Oil Well, Bahrain|(1932|1931)
+What is the capital?|Manama||Muharraq;Doha|pl e|Manama|capital
+Which bridge links Bahrain with Saudi Arabia?|King Fahd|King Fahd Causeway;Causeway|Bosphorus|pl e|King Fahd Causeway|Saudi
+What do the words in the name mean: two ...?|Seas||Rivers;Islands|pl m|Bahrain|[Tt]wo [Ss]eas
+Which lone old plant stands in the desert?|Tree of Life|The Tree of Life||pl e|Tree of Life (Bahrain)|(tree|desert)
+Which old fort is on UNESCO's list?|Bahrain Fort|Qal'at al-Bahrain;Qalat al-Bahrain;Qalat al Bahrain;Portuguese Fort|Riffa Fort|pl m|Qal'at al-Bahrain|(UNESCO|World Heritage)
+Which old capital is on the airport island?|Muharraq||Riffa|pl m|Muharraq|(airport|capital)
+Which highest hill's name means "mountain of smoke"?|Jebel ad Dukhan|Mountain of Smoke;Jabal ad Dukhan;Jabal al Dukhan;Dukhan||pl h|Mountain of Smoke|highest
+Which twin towers have wind turbines between them?|World Trade|World Trade Center;Bahrain World Trade Center;Trade Center|Petronas|pl m|Bahrain World Trade Center|wind
+Which southern islands were claimed by Qatar until 2001?|Hawar|Hawar Islands||pl h|Hawar Islands|Qatar
+What ancient mounds are found in their thousands?|Burial mounds|Burial;Graves;Tombs;Dilmun Burial Mounds|Temples|pl h|Dilmun Burial Mounds|(burial|tumul)
+What is the country made of: about 30 natural ...?|Islands|Island|Lakes;Valleys|pl e|Bahrain|island
+What spiced rice and meat or fish dish is the national one?|Machboos|Majboos;Kabsa;Makbous|Biryani|fo e|Kabsa|(Bahrain|machb|majb)
+Which sticky saffron and nut sweet is given in bowls?|Halwa|Halwa Showaiter;Bahraini halwa;Halva|Baklava|fo m|Bahraini cuisine|[Hh]al[wv]a
+Which sweet brown rice goes with fried fish?|Muhammar|Mohammar|Risotto|fo h|Bahraini cuisine|([Mm]uhammar|sweet)
+Which hot drink is poured for guests?|Coffee|Gahwa;Qahwa;Arabic coffee|Tea|fo e|Bahraini cuisine|(coffee|[Qq]ahwa)
+Which fruit of a palm was the main crop?|Dates|Date|Coconut|fo e|Bahraini cuisine|date
+Which chickpea snack has a special large Bahraini kind?|Falafel||Hummus|fo m|Falafel|(chickpea|falafel)
+What currency is used?|Dinar|Bahraini dinar|Riyal;Dirham|ev e|Bahraini dinar|currency
+Which two colours are on the flag: white and ...?|Red||Maroon;Blue|ev e|Flag of Bahrain|red
+How many white points are on the flag's edge?|5|Five|9;7|ev m|Flag of Bahrain|five
+How many pillars of Islam do the flag's points stand for?|5|Five|4;6|ev m|Flag of Bahrain|(pillar|five)
+Which title does the ruler hold since 2002?|King||Emir;Sultan|ev m|Hamad bin Isa Al Khalifa|[Kk]ing
+Which country's navy has its Fifth Fleet here?|USA|United States;America;US|Britain;France|ev m|United States Fifth Fleet|Bahrain
+What is the airline called?|Gulf Air||Etihad;Emirates|ev m|Gulf Air|Bahrain
+Which metal does the giant Alba plant make?|Aluminium|Aluminum|Steel;Copper|ev h|Aluminium Bahrain|[Aa]lumin
+On what day in December is National Day?|16|16 December;16th;December 16;The 16th|18;2|ev h|National Day (Bahrain)|16
+Which pearl divers' music is on UNESCO's list?|Fijiri|Fidjeri;Fidjeri music|Jazz|cu h|Fijiri|(pearl|UNESCO)
+Which pop superstar had a home here in 2005?|Michael Jackson|Jackson|Prince|cu m|Michael Jackson|Bahrain
+Which pottery village is known for its clay?|A'ali|Aali;A'Ali||cu h|A'ali|pottery
+Which traditional wooden boat is raced and built?|Dhow|Dhows|Gondola;Canoe|cu m|Dhow|(Bahrain|Gulf|Arab)
+Which motor race is held at Sakhir?|Grand Prix|Bahrain Grand Prix;Formula One;Formula 1;F1|Le Mans|sp e|Bahrain Grand Prix|Sakhir
+What was special about the 2014 race's time of day?|Night|At night;Night race;Floodlights|Morning|sp m|Bahrain Grand Prix|(night|floodlit)
+Which driver escaped a huge fire here in 2020?|Grosjean|Romain Grosjean|Hamilton;Leclerc|sp h|2020 Bahrain Grand Prix|Grosjean
+Which runner won steeplechase gold in Rio?|Ruth Jebet|Jebet|Yavi|sp h|Ruth Jebet|(steeplechase|gold)
+Which runner won steeplechase gold in Paris?|Winfred Yavi|Yavi|Jebet|sp h|Winfred Yavi|(steeplechase|2024)
+Which regional football cup did Bahrain win in 2019?|Gulf Cup|Arabian Gulf Cup;The Gulf Cup|Asian Cup|sp m|Bahrain national football team|Gulf Cup
+Which cycling team carries the country's name?|Victorious|Bahrain Victorious;Bahrain-Merida;Bahrain McLaren|Astana|sp h|Bahrain Victorious|(cycling|team)

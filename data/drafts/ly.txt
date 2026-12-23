@@ -1,0 +1,43 @@
+Which country ruled Libya from 1911?|Italy||France;Britain|hi e|Italian Libya|(Ital)
+Which teacher led the fight against the Italians?|Omar Mukhtar|Mukhtar;Omar al-Mukhtar|Gaddafi|hi m|Omar al-Mukhtar|Ital
+In which year did Libya become independent?|1951||1962;1969|hi m|Libya|1951
+Which king was overthrown in 1969?|Idris|King Idris;Idris I|Farouk|hi m|Idris of Libya|1969
+Which colonel ruled for 42 years?|Gaddafi|Muammar Gaddafi;Qaddafi;Gadhafi;Gadaffi;Kadhafi;Khadafi|Haftar|hi e|Muammar Gaddafi|(1969|Colonel)
+Which Roman emperor was born at Leptis Magna?|Severus|Septimius Severus|Trajan;Nero|hi h|Septimius Severus|Leptis
+What is the capital?|Tripoli||Benghazi;Misrata|pl e|Tripoli, Libya|capital
+Which eastern city is the second largest?|Benghazi||Sirte|pl e|Benghazi|second
+Which desert covers most of the country?|Sahara|The Sahara;Libyan Desert;Sahara Desert|Gobi|pl e|Libya|(Sahara|desert)
+Which sea lies to the north?|Mediterranean|Mediterranean Sea|Red Sea|pl e|Libya|Mediterranean
+Which great Roman city stands by the sea near Khoms?|Leptis Magna|Lepcis Magna;Leptis|Petra|pl m|Leptis Magna|Roman
+Which Roman ruin has a three-storey theatre?|Sabratha||Cyrene|pl m|Sabratha|theatre
+Which ancient Greek city is in the green east?|Cyrene||Sabratha|pl h|Cyrene, Libya|Greek
+Which white-walled oasis is the "pearl of the desert"?|Ghadames|Ghadamis|Sabha|pl m|Ghadames|(pearl|desert)
+Which mountains have prehistoric rock art in the south-west?|Acacus|Tadrart Acacus;Akakus|Atlas|pl h|Tadrart Acacus|(rock art|paint)
+Which historic eastern region has Benghazi?|Cyrenaica|Barqa|Fezzan;Tripolitania|pl h|Cyrenaica|(Benghazi|east)
+Which south-western desert region has Sabha?|Fezzan|Fazzan|Cyrenaica|pl h|Fezzan|(Sabha|southwest)
+Which arch in the capital honours a Roman philosopher emperor?|Marcus Aurelius|Arch of Marcus Aurelius;Aurelius|Trajan|pl h|Arch of Marcus Aurelius|Tripoli
+Which town's 1942 desert battle fell to Rommel?|Tobruk||El Alamein|pl m|Tobruk|(1942|1941|siege)
+Which steamed grain dish is eaten on Fridays?|Couscous||Rice|fo e|Libyan cuisine|[Cc]ouscous
+Which barley dough ball is eaten by hand with sauce?|Bazin|Bazeen|Fufu|fo e|Bazin (bread)|(barley|dough)
+Which spicy tomato and lamb soup starts Ramadan meals?|Shorba|Sharba;Chorba;Sharba libiya|Borscht|fo m|Libyan cuisine|([Ss]horba|[Ss]harba|soup)
+Which soft dough with syrup is for the Prophet's birthday?|Asida|Aseeda;Asseeda;Asidah|Crepe|fo m|Asida|(Libya|dough)
+Which pasta habit came from the colonisers?|Macaroni|Makaruna;Pasta;Spaghetti;Mbakbaka;Imbakbaka|Pizza|fo m|Libyan cuisine|([Pp]asta|[Mm]acaroni)
+Which strong hot drink is poured with foam and peanuts?|Tea|Green tea;Shahi|Coffee|fo e|Libyan cuisine|tea
+Which fruit grows in every oasis?|Dates|Date|Mango;Banana|fo e|Libyan cuisine|date
+Which wild herb honey comes from the Green Mountain?|Arbutus|Hannon;Strawberry tree;Hanoon|Manuka|fo h|Jebel Akhdar (Libya)|(honey|arbutus)
+What currency is used?|Dinar|Libyan dinar|Dirham;Lira|ev e|Libyan dinar|currency
+What are the flag's three stripe colours: red, black and ...?|Green||Blue;Yellow|ev e|Flag of Libya|green
+From 1977 to 2011 the flag was which single colour?|Green||Red;White|ev e|Flag of Libya|green
+What shape is beside the star on the flag?|Crescent|Moon;Crescent moon|Sun;Eagle|ev m|Flag of Libya|crescent
+What liquid brings almost all export money?|Oil|Petroleum;Crude oil|Water;Wine|ev e|Economy of Libya|oil
+What does the Great Man-Made River carry?|Water|Fresh water;Groundwater|Oil;Gas|ev m|Great Man-Made River|water
+Which desert people live in the south-west with blue veils?|Tuareg|Touareg;The Tuareg|Maasai|ev m|Tuareg people|Libya
+On which December day is Independence Day?|24|24 December;24th;December 24|1;17|ev h|Public holidays in Libya|24 December
+Which coloured book held the colonel's ideas?|Green|Green Book;The Green Book|Red|cu m|The Green Book (Gaddafi)|Green
+"Lion of the ...": which 1980 film starred Anthony Quinn here?|Desert|Lion of the Desert;The Desert|Lawrence of Arabia|cu m|Lion of the Desert|Quinn
+Which novelist wrote "In the Country of Men"?|Hisham Matar|Matar|Ibrahim al-Koni|cu m|Hisham Matar|(In the Country of Men|novel)
+Which Tuareg novelist writes about the desert?|Ibrahim al-Koni|Al-Koni;Koni;Ibrahim Al-Koni|Hisham Matar|cu h|Ibrahim al-Koni|(desert|Tuareg)
+What wind from the desert brings hot dust?|Ghibli|Gibli;Qibli;Sirocco|Mistral|cu h|Sirocco|(ghibli|Libya)
+Which big sport is the national passion?|Football|Soccer|Rugby|sp e|Football in Libya|(popular|football)
+What are the footballers called: Mediterranean ...?|Knights|The Knights|Lions;Sharks|sp m|Libya national football team|Knights
+Which cup did they win on penalties in 2014 for home-based players?|CHAN|African Nations Championship;African Nations Cup;Nations Championship|World Cup|sp h|Libya national football team|(2014|Nations Championship)

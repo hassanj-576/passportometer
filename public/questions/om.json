@@ -1,0 +1,679 @@
+[
+  {
+    "id": "om-001",
+    "text": "Which African island did Oman's sultans once rule from?",
+    "answer": "Zanzibar",
+    "accept": [],
+    "reject": [
+      "Madagascar",
+      "Mauritius"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Omani_Empire",
+    "checked": true
+  },
+  {
+    "id": "om-002",
+    "text": "Which European country was driven out of Muscat in 1650?",
+    "answer": "Portugal",
+    "accept": [],
+    "reject": [
+      "Britain",
+      "Spain"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Muscat",
+    "checked": true
+  },
+  {
+    "id": "om-003",
+    "text": "Which sultan ruled from 1970 to 2020?",
+    "answer": "Qaboos",
+    "accept": [
+      "Sultan Qaboos",
+      "Qaboos bin Said"
+    ],
+    "reject": [
+      "Haitham"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+    "checked": true
+  },
+  {
+    "id": "om-004",
+    "text": "Which sultan came to the throne in 2020?",
+    "answer": "Haitham",
+    "accept": [
+      "Haitham bin Tariq",
+      "Sultan Haitham"
+    ],
+    "reject": [
+      "Qaboos"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Haitham_bin_Tariq",
+    "checked": true
+  },
+  {
+    "id": "om-005",
+    "text": "Which fragrant tree resin made ancient Dhofar rich?",
+    "answer": "Frankincense",
+    "accept": [
+      "Luban",
+      "Incense"
+    ],
+    "reject": [
+      "Myrrh",
+      "Rubber"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Frankincense",
+    "checked": true
+  },
+  {
+    "id": "om-006",
+    "text": "Which legendary sailor is said to be from Sohar?",
+    "answer": "Sinbad",
+    "accept": [
+      "Sindbad",
+      "Sinbad the Sailor"
+    ],
+    "reject": [
+      "Ali Baba",
+      "Aladdin"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sohar",
+    "checked": true
+  },
+  {
+    "id": "om-007",
+    "text": "What is the capital?",
+    "answer": "Muscat",
+    "accept": [
+      "Masqat"
+    ],
+    "reject": [
+      "Salalah",
+      "Dubai"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Muscat",
+    "checked": true
+  },
+  {
+    "id": "om-008",
+    "text": "Which southern city turns green in the monsoon?",
+    "answer": "Salalah",
+    "accept": [],
+    "reject": [
+      "Sur",
+      "Nizwa"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Salalah",
+    "checked": true
+  },
+  {
+    "id": "om-009",
+    "text": "What is Salalah's misty monsoon season called?",
+    "answer": "Khareef",
+    "accept": [
+      "Kharif"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khareef",
+    "checked": true
+  },
+  {
+    "id": "om-010",
+    "text": "Which old inland capital has a round fort?",
+    "answer": "Nizwa",
+    "accept": [],
+    "reject": [
+      "Sohar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nizwa",
+    "checked": true
+  },
+  {
+    "id": "om-011",
+    "text": "Which mountain is known as the \"Green Mountain\"?",
+    "answer": "Jebel Akhdar",
+    "accept": [
+      "Jabal Akhdar",
+      "Jabal al Akhdar",
+      "Al Jabal Al Akhdar"
+    ],
+    "reject": [
+      "Jebel Shams"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Akhdar_(Oman)",
+    "checked": true
+  },
+  {
+    "id": "om-012",
+    "text": "Which highest mountain has a grand canyon beside it?",
+    "answer": "Jebel Shams",
+    "accept": [
+      "Jabal Shams"
+    ],
+    "reject": [
+      "Jebel Akhdar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jebel_Shams",
+    "checked": true
+  },
+  {
+    "id": "om-013",
+    "text": "Which cut-off northern tip looks over the Strait of Hormuz?",
+    "answer": "Musandam",
+    "accept": [
+      "Musandam Peninsula"
+    ],
+    "reject": [
+      "Dhofar"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Musandam_Governorate",
+    "checked": true
+  },
+  {
+    "id": "om-014",
+    "text": "Which giant desert lies on the Saudi border?",
+    "answer": "Empty Quarter",
+    "accept": [
+      "Rub al Khali",
+      "The Empty Quarter",
+      "Rub' al Khali"
+    ],
+    "reject": [
+      "Sahara"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rub'_al_Khali",
+    "checked": true
+  },
+  {
+    "id": "om-015",
+    "text": "Which eastern town builds wooden ships?",
+    "answer": "Sur",
+    "accept": [],
+    "reject": [
+      "Sohar"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sur%2C_Oman",
+    "checked": true
+  },
+  {
+    "id": "om-016",
+    "text": "Which cape has beaches where green turtles nest?",
+    "answer": "Ras al-Jinz",
+    "accept": [
+      "Ras al Jinz",
+      "Ras Al Hadd",
+      "Ras al-Hadd"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ras_al_Hadd",
+    "checked": true
+  },
+  {
+    "id": "om-017",
+    "text": "Which island in the Arabian Sea is good for kite surfing?",
+    "answer": "Masirah",
+    "accept": [
+      "Masirah Island"
+    ],
+    "reject": [
+      "Socotra"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Masirah_Island",
+    "checked": true
+  },
+  {
+    "id": "om-018",
+    "text": "Which 2,000-year-old irrigation channels are on UNESCO's list?",
+    "answer": "Aflaj",
+    "accept": [
+      "Falaj",
+      "Aflaj irrigation systems"
+    ],
+    "reject": [
+      "Aqueducts"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Aflaj_Irrigation_Systems_of_Oman",
+    "checked": true
+  },
+  {
+    "id": "om-019",
+    "text": "Which meat is cooked in an underground oven for Eid?",
+    "answer": "Shuwa",
+    "accept": [
+      "Shua"
+    ],
+    "reject": [
+      "Mandi"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Shuwa",
+    "checked": true
+  },
+  {
+    "id": "om-020",
+    "text": "Which sticky sweet of ghee and rose water goes with coffee?",
+    "answer": "Halwa",
+    "accept": [
+      "Omani halwa",
+      "Halva"
+    ],
+    "reject": [
+      "Baklava",
+      "Kunafa"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Halva",
+    "checked": true
+  },
+  {
+    "id": "om-021",
+    "text": "Which spiced hot drink is offered to guests?",
+    "answer": "Coffee",
+    "accept": [
+      "Kahwa",
+      "Qahwa",
+      "Omani coffee"
+    ],
+    "reject": [
+      "Tea"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Omani_cuisine",
+    "checked": true
+  },
+  {
+    "id": "om-022",
+    "text": "Which sweet brown fruit is offered to guests?",
+    "answer": "Dates",
+    "accept": [
+      "Date"
+    ],
+    "reject": [
+      "Figs"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Omani_cuisine",
+    "checked": true
+  },
+  {
+    "id": "om-023",
+    "text": "Which wheat and chicken porridge is for feasts?",
+    "answer": "Harees",
+    "accept": [
+      "Arsia",
+      "Haris",
+      "Arseeyah"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Harees",
+    "checked": true
+  },
+  {
+    "id": "om-024",
+    "text": "Which spiced rice and meat dish is eaten across the Gulf?",
+    "answer": "Majboos",
+    "accept": [
+      "Machboos",
+      "Makbous",
+      "Kabsa"
+    ],
+    "reject": [
+      "Paella"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kabsa",
+    "checked": true
+  },
+  {
+    "id": "om-025",
+    "text": "Which dried citrus from here is black and sour?",
+    "answer": "Lime",
+    "accept": [
+      "Black lime",
+      "Loomi",
+      "Dried lime",
+      "Limes"
+    ],
+    "reject": [
+      "Lemon"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dried_lime",
+    "checked": true
+  },
+  {
+    "id": "om-026",
+    "text": "What curved dagger is on the flag?",
+    "answer": "Khanjar",
+    "accept": [
+      "Khanjar dagger"
+    ],
+    "reject": [
+      "Sword",
+      "Kris"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Oman",
+    "checked": true
+  },
+  {
+    "id": "om-027",
+    "text": "What currency is used?",
+    "answer": "Rial",
+    "accept": [
+      "Omani rial",
+      "Riyal"
+    ],
+    "reject": [
+      "Dirham",
+      "Dinar"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Omani_rial",
+    "checked": true
+  },
+  {
+    "id": "om-028",
+    "text": "What long white robe do men wear?",
+    "answer": "Dishdasha",
+    "accept": [
+      "Dishdashah",
+      "Thobe",
+      "Thawb"
+    ],
+    "reject": [
+      "Kilt",
+      "Sari"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Thawb",
+    "checked": true
+  },
+  {
+    "id": "om-029",
+    "text": "What embroidered cap do men wear?",
+    "answer": "Kumma",
+    "accept": [
+      "Kuma",
+      "Kummah"
+    ],
+    "reject": [
+      "Fez"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kummah",
+    "checked": true
+  },
+  {
+    "id": "om-030",
+    "text": "What three colours are on the flag: white, green and ...?",
+    "answer": "Red",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Black"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Oman",
+    "checked": true
+  },
+  {
+    "id": "om-031",
+    "text": "Which white antelope is a national symbol?",
+    "answer": "Arabian oryx",
+    "accept": [
+      "Oryx"
+    ],
+    "reject": [
+      "Gazelle"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Arabian_oryx",
+    "checked": true
+  },
+  {
+    "id": "om-032",
+    "text": "Which school of Islam do many Omanis follow?",
+    "answer": "Ibadi",
+    "accept": [
+      "Ibadism",
+      "Ibadi Islam"
+    ],
+    "reject": [
+      "Sunni",
+      "Shia"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ibadism",
+    "checked": true
+  },
+  {
+    "id": "om-033",
+    "text": "Which perfume house is named after a feeling of wonder?",
+    "answer": "Amouage",
+    "accept": [],
+    "reject": [
+      "Chanel"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Amouage",
+    "checked": true
+  },
+  {
+    "id": "om-034",
+    "text": "Which Omani writer won the International Booker Prize in 2019?",
+    "answer": "Jokha Alharthi",
+    "accept": [
+      "Alharthi",
+      "Jokha al-Harthi",
+      "Al-Harthi"
+    ],
+    "reject": [],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Jokha_Alharthi",
+    "checked": true
+  },
+  {
+    "id": "om-035",
+    "text": "What was the prize-winning Omani novel called: \"Celestial ...\"?",
+    "answer": "Bodies",
+    "accept": [],
+    "reject": [
+      "Stars"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Celestial_Bodies",
+    "checked": true
+  },
+  {
+    "id": "om-036",
+    "text": "Which grand music house opened in Muscat in 2011?",
+    "answer": "Opera House",
+    "accept": [
+      "Royal Opera House",
+      "Royal Opera House Muscat",
+      "Opera"
+    ],
+    "reject": [
+      "Philharmonic"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Royal_Opera_House_Muscat",
+    "checked": true
+  },
+  {
+    "id": "om-037",
+    "text": "The Grand Mosque's giant carpet was made in which country?",
+    "answer": "Iran",
+    "accept": [
+      "Persia"
+    ],
+    "reject": [
+      "Turkey",
+      "India"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+    "checked": true
+  },
+  {
+    "id": "om-038",
+    "text": "Which line dance with swords and poetry is on UNESCO's list?",
+    "answer": "Razha",
+    "accept": [
+      "Al-Razha",
+      "Al Razha",
+      "Al-Bar'ah",
+      "Razfa"
+    ],
+    "reject": [
+      "Haka"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Oman",
+    "checked": true
+  },
+  {
+    "id": "om-039",
+    "text": "Which animals race at desert festivals?",
+    "answer": "Camels",
+    "accept": [
+      "Camel",
+      "Horses"
+    ],
+    "reject": [
+      "Dogs"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Camel_racing",
+    "checked": true
+  },
+  {
+    "id": "om-040",
+    "text": "Which regional football cup did Oman win in 2009 and 2017?",
+    "answer": "Gulf Cup",
+    "accept": [
+      "Arabian Gulf Cup",
+      "The Gulf Cup"
+    ],
+    "reject": [
+      "Asian Cup"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Oman_national_football_team",
+    "checked": true
+  },
+  {
+    "id": "om-041",
+    "text": "Which goalkeeper played for Bolton and Wigan?",
+    "answer": "Al-Habsi",
+    "accept": [
+      "Ali Al-Habsi",
+      "Ali Al Habsi",
+      "Al Habsi",
+      "Habsi"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ali_Al-Habsi",
+    "checked": true
+  },
+  {
+    "id": "om-042",
+    "text": "Which bat and ball World Cup did they co-host in 2021?",
+    "answer": "T20",
+    "accept": [
+      "T20 World Cup",
+      "Cricket",
+      "Men's T20 World Cup"
+    ],
+    "reject": [
+      "Baseball"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/2021_Men's_T20_World_Cup",
+    "checked": true
+  },
+  {
+    "id": "om-043",
+    "text": "Which gentle bull sport is held near Barka?",
+    "answer": "Bull butting",
+    "accept": [
+      "Bullfighting",
+      "Bull fighting",
+      "Bull wrestling",
+      "Bull-butting"
+    ],
+    "reject": [
+      "Rodeo"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Barka%2C_Oman",
+    "checked": true
+  }
+]

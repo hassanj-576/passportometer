@@ -1,0 +1,710 @@
+[
+  {
+    "id": "tm-001",
+    "text": "Which ancient Silk Road city lies in ruins near Mary?",
+    "answer": "Merv",
+    "accept": [],
+    "reject": [
+      "Nisa"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Merv",
+    "checked": true
+  },
+  {
+    "id": "tm-002",
+    "text": "In which year did Turkmenistan become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-003",
+    "text": "Which empire did Nisa belong to?",
+    "answer": "Parthian",
+    "accept": [
+      "Parthia",
+      "Parthian Empire",
+      "Parthians"
+    ],
+    "reject": [
+      "Roman"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nisa%2C_Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-004",
+    "text": "Which natural disaster destroyed the capital in 1948?",
+    "answer": "Earthquake",
+    "accept": [
+      "An earthquake"
+    ],
+    "reject": [
+      "Flood",
+      "Fire"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/1948_Ashgabat_earthquake",
+    "checked": true
+  },
+  {
+    "id": "tm-005",
+    "text": "Which title did the first president take, \"Father of Turkmens\"?",
+    "answer": "Turkmenbashi",
+    "accept": [
+      "Türkmenbaşy"
+    ],
+    "reject": [
+      "Arkadag"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+    "checked": true
+  },
+  {
+    "id": "tm-006",
+    "text": "Which Turkic people did the Turkmens come from?",
+    "answer": "Oghuz",
+    "accept": [
+      "Oghuz Turks",
+      "Oguz"
+    ],
+    "reject": [
+      "Kipchak"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Oghuz_Turks",
+    "checked": true
+  },
+  {
+    "id": "tm-007",
+    "text": "Which Seljuk sultan has a famous domed tomb here?",
+    "answer": "Ahmad Sanjar",
+    "accept": [
+      "Sanjar",
+      "Sultan Sanjar"
+    ],
+    "reject": [],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tomb_of_Ahmad_Sanjar",
+    "checked": true
+  },
+  {
+    "id": "tm-008",
+    "text": "What is the capital?",
+    "answer": "Ashgabat",
+    "accept": [
+      "Ashkhabad",
+      "Aşgabat"
+    ],
+    "reject": [
+      "Mary"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ashgabat",
+    "checked": true
+  },
+  {
+    "id": "tm-009",
+    "text": "What pale stone covers the capital's buildings?",
+    "answer": "Marble",
+    "accept": [
+      "White marble"
+    ],
+    "reject": [
+      "Granite"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ashgabat",
+    "checked": true
+  },
+  {
+    "id": "tm-010",
+    "text": "What burns in the desert at Darvaza?",
+    "answer": "Gas",
+    "accept": [
+      "Gas crater",
+      "Natural gas",
+      "Methane",
+      "Crater"
+    ],
+    "reject": [
+      "Oil",
+      "Coal"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+    "checked": true
+  },
+  {
+    "id": "tm-011",
+    "text": "What nickname does the burning crater have?",
+    "answer": "Door to Hell",
+    "accept": [
+      "Gates of Hell",
+      "Gate to Hell",
+      "Hell's gate",
+      "Gate of Hell",
+      "Doorway to Hell"
+    ],
+    "reject": [],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+    "checked": true
+  },
+  {
+    "id": "tm-012",
+    "text": "Which desert covers most of the country?",
+    "answer": "Karakum",
+    "accept": [
+      "Kara Kum",
+      "Karakum Desert",
+      "Garagum"
+    ],
+    "reject": [
+      "Gobi",
+      "Kyzylkum"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Karakum_Desert",
+    "checked": true
+  },
+  {
+    "id": "tm-013",
+    "text": "Which sea lies to the west?",
+    "answer": "Caspian",
+    "accept": [
+      "Caspian Sea"
+    ],
+    "reject": [
+      "Aral",
+      "Black Sea"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-014",
+    "text": "Which mountains stand on the border with Iran?",
+    "answer": "Kopet Dag",
+    "accept": [
+      "Kopetdag",
+      "Köpet Dag",
+      "Kopet-Dag"
+    ],
+    "reject": [
+      "Pamir"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Kopet_Dag",
+    "checked": true
+  },
+  {
+    "id": "tm-015",
+    "text": "Which long Soviet channel carries river water west?",
+    "answer": "Karakum Canal",
+    "accept": [
+      "Karakum",
+      "Garagum Canal"
+    ],
+    "reject": [
+      "Suez"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karakum_Canal",
+    "checked": true
+  },
+  {
+    "id": "tm-016",
+    "text": "Which warm lake lies inside a cave?",
+    "answer": "Kow Ata",
+    "accept": [
+      "Köw Ata",
+      "Kov Ata"
+    ],
+    "reject": [
+      "Karakul"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/B%C3%A4herden",
+    "checked": true
+  },
+  {
+    "id": "tm-017",
+    "text": "Which port city is on the western sea?",
+    "answer": "Turkmenbashi",
+    "accept": [
+      "Türkmenbaşy",
+      "Krasnovodsk"
+    ],
+    "reject": [
+      "Baku"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+    "checked": true
+  },
+  {
+    "id": "tm-018",
+    "text": "Which coloured layered canyon is in the north-west?",
+    "answer": "Yangykala",
+    "accept": [
+      "Yangykala Canyon",
+      "Yangikala"
+    ],
+    "reject": [
+      "Charyn"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Yangykala_Canyon",
+    "checked": true
+  },
+  {
+    "id": "tm-019",
+    "text": "Which old northern city has a very tall minaret?",
+    "answer": "Konye-Urgench",
+    "accept": [
+      "Köneürgenç",
+      "Kunya Urgench",
+      "Kunya-Urgench",
+      "Konye Urgench"
+    ],
+    "reject": [
+      "Khiva"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Konye-Urgench",
+    "checked": true
+  },
+  {
+    "id": "tm-020",
+    "text": "Which ferris wheel record does the capital hold?",
+    "answer": "Largest indoor",
+    "accept": [
+      "Indoor",
+      "Biggest indoor",
+      "Largest enclosed",
+      "Enclosed"
+    ],
+    "reject": [
+      "Tallest"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ashgabat",
+    "checked": true
+  },
+  {
+    "id": "tm-021",
+    "text": "What rice, carrot and lamb dish is eaten here?",
+    "answer": "Plov",
+    "accept": [
+      "Pilaf",
+      "Palov",
+      "Palaw"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tm-022",
+    "text": "Which bread is baked in a clay tamdyr?",
+    "answer": "Çörek",
+    "accept": [
+      "Chorek",
+      "Churek",
+      "Corek",
+      "Çorek"
+    ],
+    "reject": [
+      "Pita"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tm-023",
+    "text": "Which fermented camel milk drink is called chal?",
+    "answer": "Shubat",
+    "accept": [
+      "Chal",
+      "Agaran"
+    ],
+    "reject": [
+      "Kumis"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Chal",
+    "checked": true
+  },
+  {
+    "id": "tm-024",
+    "text": "Which sweet juicy fruit has its own holiday?",
+    "answer": "Melon",
+    "accept": [
+      "Melons",
+      "Muskmelon"
+    ],
+    "reject": [
+      "Watermelon",
+      "Grape"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Melon_Day",
+    "checked": true
+  },
+  {
+    "id": "tm-025",
+    "text": "Which big steamed dumplings are eaten?",
+    "answer": "Manti",
+    "accept": [
+      "Manty"
+    ],
+    "reject": [
+      "Momo"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tm-026",
+    "text": "Which meat and onion pie was baked in hot sand?",
+    "answer": "Ichlekli",
+    "accept": [
+      "İçlekli",
+      "Ishlekli",
+      "Gutap"
+    ],
+    "reject": [],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tm-027",
+    "text": "Which hot green drink is in every home?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea",
+      "Çay",
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tm-028",
+    "text": "Which shiny golden horse breed is the pride of the country?",
+    "answer": "Akhal-Teke",
+    "accept": [
+      "Akhal Teke",
+      "Ahal-Teke",
+      "Akhalteke"
+    ],
+    "reject": [
+      "Arabian",
+      "Mustang"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Akhal-Teke",
+    "checked": true
+  },
+  {
+    "id": "tm-029",
+    "text": "What handmade item's patterns are on the flag?",
+    "answer": "Carpet",
+    "accept": [
+      "Carpets",
+      "Rug",
+      "Rugs"
+    ],
+    "reject": [
+      "Hat",
+      "Scarf"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-030",
+    "text": "What is the main colour of the flag?",
+    "answer": "Green",
+    "accept": [],
+    "reject": [
+      "Blue",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-031",
+    "text": "What currency is used?",
+    "answer": "Manat",
+    "accept": [
+      "Turkmen manat"
+    ],
+    "reject": [
+      "Som",
+      "Tenge"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_manat",
+    "checked": true
+  },
+  {
+    "id": "tm-032",
+    "text": "Which fuel makes up most of its exports?",
+    "answer": "Natural gas",
+    "accept": [
+      "Gas"
+    ],
+    "reject": [
+      "Coal",
+      "Oil"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-033",
+    "text": "How many carpet patterns, or guls, are on the flag?",
+    "answer": "5",
+    "accept": [
+      "Five"
+    ],
+    "reject": [
+      "7",
+      "12"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan",
+    "checked": true
+  },
+  {
+    "id": "tm-034",
+    "text": "Which big herding dog breed is national heritage?",
+    "answer": "Alabay",
+    "accept": [
+      "Alabai",
+      "Alabaý",
+      "Central Asian Shepherd"
+    ],
+    "reject": [
+      "Husky"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Central_Asian_Shepherd_Dog",
+    "checked": true
+  },
+  {
+    "id": "tm-035",
+    "text": "Which spring new year is on 21 March?",
+    "answer": "Nowruz",
+    "accept": [
+      "Novruz",
+      "Nowruz Bayram"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "tm-036",
+    "text": "Which book by the first president was read in schools?",
+    "answer": "Ruhnama",
+    "accept": [
+      "The Ruhnama"
+    ],
+    "reject": [
+      "Little Red Book"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ruhnama",
+    "checked": true
+  },
+  {
+    "id": "tm-037",
+    "text": "Which woolly tall hat do men wear?",
+    "answer": "Telpek",
+    "accept": [
+      "Papakha"
+    ],
+    "reject": [
+      "Doppa",
+      "Fez"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Papakha",
+    "checked": true
+  },
+  {
+    "id": "tm-038",
+    "text": "Which poet of the 1700s is the national one?",
+    "answer": "Magtymguly",
+    "accept": [
+      "Makhtumkuli",
+      "Magtymguly Pyragy",
+      "Makhtumquli"
+    ],
+    "reject": [
+      "Rumi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Magtymguly_Pyragy",
+    "checked": true
+  },
+  {
+    "id": "tm-039",
+    "text": "Which hand-knotted red carpets carry which foreign city's name?",
+    "answer": "Bukhara",
+    "accept": [
+      "Bokhara"
+    ],
+    "reject": [
+      "Tehran"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_rug",
+    "checked": true
+  },
+  {
+    "id": "tm-040",
+    "text": "Which carpet record hangs in a museum: the world's largest ...?",
+    "answer": "Handmade",
+    "accept": [
+      "Hand-woven",
+      "Handwoven",
+      "Hand-made",
+      "Hand woven"
+    ],
+    "reject": [
+      "Machine"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Turkmen_Carpet_Museum",
+    "checked": true
+  },
+  {
+    "id": "tm-041",
+    "text": "Which two-stringed lute is played?",
+    "answer": "Dutar",
+    "accept": [],
+    "reject": [
+      "Dombra"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dutar",
+    "checked": true
+  },
+  {
+    "id": "tm-042",
+    "text": "Which animals race on national holidays?",
+    "answer": "Horses",
+    "accept": [
+      "Horse"
+    ],
+    "reject": [
+      "Camels",
+      "Dogs"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Ashgabat",
+    "checked": true
+  },
+  {
+    "id": "tm-043",
+    "text": "Which strength sport gave the first Olympic medal?",
+    "answer": "Weightlifting",
+    "accept": [
+      "Weight lifting"
+    ],
+    "reject": [
+      "Boxing",
+      "Wrestling"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Turkmenistan_at_the_2020_Summer_Olympics",
+    "checked": true
+  },
+  {
+    "id": "tm-044",
+    "text": "Which weightlifter won Olympic silver in Tokyo?",
+    "answer": "Guryeva",
+    "accept": [
+      "Polina Guryeva"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Polina_Guryeva",
+    "checked": true
+  }
+]

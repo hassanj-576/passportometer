@@ -1,0 +1,46 @@
+Which country ruled Algeria from 1830?|France||Spain;Italy|hi e|French Algeria|1830
+In which year did Algeria become independent?|1962||1956;1954|hi e|Algeria|1962
+In which year did the war of independence begin?|1954||1962;1945|hi m|Algerian War|1954
+Which emir fought the French in the 1830s?|Abdelkader|Emir Abdelkader;Abd el-Kader;Abd al-Qadir|Omar Mukhtar|hi m|Emir Abdelkader|French
+Who was the first president?|Ben Bella|Ahmed Ben Bella|Boumediene;Bouteflika|hi h|Ahmed Ben Bella|(first|president)
+Which ancient Berber kingdom was here?|Numidia||Carthage;Nubia|hi h|Numidia|Algeria
+What is the capital?|Algiers|Alger|Oran;Constantine|pl e|Algiers|capital
+Which desert covers most of the country?|Sahara|The Sahara;Sahara Desert|Gobi;Namib|pl e|Algeria|Sahara
+Which record does it hold among African countries?|Largest|The largest;Biggest;Largest area|Smallest|pl e|Algeria|largest
+Which old hillside quarter of the capital is on UNESCO's list?|Casbah|Kasbah;The Casbah|Medina|pl m|Casbah of Algiers|(UNESCO|World Heritage)
+Which city is known for its bridges over a gorge?|Constantine||Oran;Annaba|pl m|Constantine, Algeria|bridge
+Which western port is the second largest city?|Oran|Wahran|Annaba|pl m|Oran|second
+Which plateau has prehistoric rock art?|Tassili n'Ajjer|Tassili;Tassili n Ajjer|Hoggar|pl m|Tassili n'Ajjer|(rock art|cave art|prehistoric)
+Which southern desert city is the Tuareg centre?|Tamanrasset||Ouargla|pl h|Tamanrasset|Tuareg
+Which highest mountain is in the Hoggar?|Mount Tahat|Tahat|Toubkal|pl h|Mount Tahat|highest
+Which desert valley has five old fortified towns?|M'zab|Mzab;M'Zab Valley;Ghardaia;Ghardaïa|Draa|pl h|M'zab|(five|Ghardaïa)
+Which Roman city was laid out like a chessboard by Trajan?|Timgad||Djémila;Tipasa|pl h|Timgad|Trajan
+Which northern mountains run along the coast?|Atlas|Atlas Mountains;Tell Atlas|Alps|pl m|Tell Atlas|Algeria
+Which steamed grain dish is the national one?|Couscous||Rice;Pasta|fo e|Couscous|Algeria
+Which chilli paste adds heat?|Harissa||Wasabi|fo m|Harissa|Algeria
+Which spicy lamb sausage is grilled?|Merguez||Chorizo|fo m|Merguez|(Algeria|Maghreb|sausage)
+Which soup breaks the fast in Ramadan?|Chorba|Chorba frik;Harira;Shorba|Borscht|fo m|Algerian cuisine|([Cc]horba|[Hh]arira)
+Which filled thin pastry roll is a Ramadan starter?|Bourek|Borek;Burek;Brik|Sushi|fo h|Algerian cuisine|([Bb]ourek|[Bb]orek)
+Which famous date is from the oasis of Tolga?|Deglet Nour|Deglet Noor;Deglet nur;Deglet|Medjool|fo m|Deglet Nour|(Algeria|date)
+Which apple soda is a national favourite?|Hamoud|Hamoud Boualem;Selecto|Fanta|fo m|Hamoud Boualem|(soft drink|soda|Algeria)
+Which diamond-shaped almond pastry has orange water?|Makroudh|Baklawa;Baklava;Makrout;Makrout el louz;Dziriate|Croissant|fo h|Algerian cuisine|([Mm]akrou|[Bb]akla)
+What currency is used?|Dinar|Algerian dinar|Dirham;Franc|ev e|Algerian dinar|currency
+Which shape sits with the star on the flag?|Crescent|Crescent moon;Moon|Sun;Cross|ev e|Flag of Algeria|crescent
+Which two colours fill the flag's halves: green and ...?|White||Red;Blue|ev e|Flag of Algeria|white
+Which language is official with Arabic since 2016?|Tamazight|Berber;Amazigh|French|ev m|Algeria|(Tamazight|Berber)
+Which small big-eared fox is the football team's symbol?|Fennec|Fennec fox;Desert fox;Fennecs|Red fox;Wolf|ev e|Fennec fox|(Algeria|ears)
+What long hooded cloak do men wear in winter?|Burnous|Burnus;Djellaba;Kachabia|Kimono|ev h|Burnous|(cloak|hood)
+What fuel does Algeria pipe to Europe?|Natural gas|Gas|Coal|ev m|Economy of Algeria|gas
+On which November day do they mark the revolution?|1|1st;1 November;November 1;First|11;5|ev h|Algerian War|1 November
+Which music from Oran took over the world?|Raï|Rai;Rai music|Jazz;Reggae|cu e|Raï|Oran
+Which singer sang "Didi" and "Aïcha"?|Khaled|Cheb Khaled|Cheb Mami;Faudel|cu e|Khaled (musician)|(Didi|Aïcha)
+Which 1966 film is about the fight against the French: "The Battle of ..."?|Algiers||Oran|cu m|The Battle of Algiers|1966
+Which Nobel writer was born in French Algeria?|Camus|Albert Camus|Sartre|cu m|Albert Camus|Algeria
+Which woman writer joined the French Academy in 2005?|Assia Djebar|Djebar|Leïla Slimani|cu h|Assia Djebar|(Académie|2005)
+Which runner won Olympic 1500 m gold in 1992 for women?|Boulmerka|Hassiba Boulmerka|Nawal El Moutawakel|sp m|Hassiba Boulmerka|1992
+Which winger won the Premier League with Leicester and Manchester City?|Mahrez|Riyad Mahrez|Slimani|sp e|Riyad Mahrez|Leicester
+Which European giants did Algeria beat at the 1982 World Cup?|West Germany|Germany|France;Spain|sp m|1982 FIFA World Cup|(West Germany|Algeria)
+Which cup did they win in 2019?|Africa Cup|Africa Cup of Nations;AFCON;African Cup;African Cup of Nations|World Cup|sp e|Algeria national football team|2019
+Which gymnast won gold on the uneven bars in Paris?|Kaylia Nemour|Nemour|Simone Biles|sp m|Kaylia Nemour|(gold|uneven)
+Which Algerian won Olympic 1500 m gold in 1996?|Morceli|Noureddine Morceli|El Guerrouj;Makhloufi|sp h|Noureddine Morceli|1996
+Which runner won Olympic 1500 m gold in London?|Makhloufi|Taoufik Makhloufi|Morceli|sp h|Taoufik Makhloufi|2012

@@ -1,0 +1,46 @@
+What did divers look for before oil?|Pearls|Pearl|Gold;Coral|hi e|Qatar|pearl
+Which country protected Qatar until independence?|Britain|UK;United Kingdom;Great Britain;England|France|hi m|Qatar|Brit
+In which year did Qatar become independent?|1971||1961;1981|hi m|Qatar|1971
+Which family rules Qatar?|Al Thani|Thani;Al-Thani|Al Saud;Al Sabah|hi e|House of Thani|Qatar
+Which ruler founded modern Qatar in 1878?|Jassim|Jassim bin Mohammed;Sheikh Jassim;Jassim bin Mohammed Al Thani|Hamad|hi h|Jassim bin Mohammed Al Thani|(1878|founder)
+Which emir took over from his father in 2013?|Tamim|Sheikh Tamim;Tamim bin Hamad;Tamim bin Hamad Al Thani|Hamad|hi m|Tamim bin Hamad Al Thani|2013
+What is the capital?|Doha||Dubai;Al Wakrah|pl e|Doha|capital
+Which man-made island has a jewel's name?|The Pearl|Pearl;Pearl Island;The Pearl Island|The Palm|pl e|The Pearl Island|(artificial|island)
+Which one country shares a land border?|Saudi Arabia|KSA;Saudi|UAE;Bahrain|pl e|Qatar|Saudi Arabia
+Which old market is rebuilt in the capital?|Souq Waqif|Waqif;Souk Waqif|Gold Souk|pl m|Souq Waqif|(market|souq)
+Which seaside walk curves round the bay?|Corniche|The Corniche;Doha Corniche||pl m|Doha Corniche|(waterfront|promenade)
+Which old pearling town is on UNESCO's list?|Al Zubarah|Zubarah;Al-Zubarah;Zubara|Al Khor|pl m|Zubarah|(UNESCO|World Heritage)
+Which new city hosted the World Cup final?|Lusail||Doha|pl m|Lusail|(final|World Cup)
+Which southern inlet is called the Inland Sea?|Khor Al Adaid|Khor al-Udeid;Khor Al Udaid;Khor al Adaid||pl h|Khawr al Udayd|([Ii]nland [Ss]ea|Saudi)
+Which western city was built for oil workers?|Dukhan||Mesaieed|pl h|Dukhan|oil
+Which university campus area has many US colleges?|Education City||Knowledge Village|pl h|Education City|universit
+What spiced rice and meat dish is the national one?|Machboos|Majboos;Kabsa;Makbous|Biryani|fo e|Kabsa|(Qatar|machb|majb)
+Which sweet milky tea is loved on the street?|Karak|Karak tea;Chai karak;Karak chai|Matcha|fo e|Karak chai|(karak|Karak)
+Which wheat and meat porridge is for Ramadan?|Harees|Haris;Jareesh|Oats|fo m|Harees|Qatar
+Which small sweet fried dough balls come with syrup?|Luqaimat|Lugaimat;Lgeimat;Awameh|Churros|fo m|Luqaimat|(Qatar|[Ll]uqaimat|Gulf)
+Which hot drink with cardamom is for guests?|Coffee|Gahwa;Qahwa;Arabic coffee|Tea|fo e|Arabic coffee|Qatar
+Which bread stew is soaked in broth?|Thareed|Tharid;Margoog;Tharīd|Lasagne|fo h|Tharid|(bread|broth)
+Which thin bread is cooked on a hot plate for Ramadan?|Regag|Rgag;Khubz ragag;Raqaq|Pita|fo h|Qatari cuisine|([Rr][ae]?gag|[Rr]aqaq)
+What currency is used?|Riyal|Qatari riyal;Rial|Dirham;Dinar|ev e|Qatari riyal|currency
+Which dark colour is on the flag with white?|Maroon|Burgundy;Dark red|Blue;Green|ev e|Flag of Qatar|maroon
+How many white points are on the flag's edge?|9|Nine|5;7|ev m|Flag of Qatar|nine
+Which fuel makes the country very rich?|Natural gas|Gas;LNG|Coal|ev e|Economy of Qatar|gas
+What is the airline called?|Qatar Airways||Etihad;Emirates|ev e|Qatar Airways|(airline|flag carrier)
+Which news channel started here in 1996?|Al Jazeera|Aljazeera;Al-Jazeera|CNN;Al Arabiya|ev e|Al Jazeera Arabic|1996
+Which white antelope is the national animal?|Oryx|Arabian oryx|Gazelle|ev m|Arabian oryx|Qatar
+On what day in December is National Day?|18|18 December;18th;December 18;The 18th|2;16|ev h|Qatar National Day|18 December
+Which museum of religious art stands on its own island?|Islamic Art|Museum of Islamic Art;MIA|Louvre|cu m|Museum of Islamic Art, Doha|(island|I. M. Pei)
+Which desert crystal shape is the National Museum like?|Desert rose|Rose;Sand rose|Diamond|cu m|National Museum of Qatar|[Rr]ose
+Which French architect designed the National Museum?|Jean Nouvel|Nouvel|Zaha Hadid|cu h|National Museum of Qatar|Nouvel
+Which children's night comes mid-Ramadan with sweets and nuts?|Garangao|Garangaou;Gerga'oon;Qarqe'an;Karangao|Halloween|cu h|Qarqe'an|(Qatar|Ramadan)
+Which bird of prey is trained for hunting?|Falcon|Falcons|Eagle;Owl|cu e|Falconry|Qatar
+What was the 2022 World Cup mascot, a floating headdress?|La'eeb|Laeeb|Zakumi|cu m|La'eeb|(mascot|2022)
+Which tournament was held here in winter 2022?|World Cup|FIFA World Cup;Football World Cup;The World Cup|Olympics;Asian Games|sp e|2022 FIFA World Cup|Qatar
+Which country won the final held here in 2022?|Argentina||France;Brazil|sp e|2022 FIFA World Cup final|Argentina
+Which football cup did Qatar win in 2019 and 2023?|Asian Cup|AFC Asian Cup;The Asian Cup|World Cup;Gulf Cup|sp e|Qatar national football team|Asian Cup
+Which high jumper shared Olympic gold in Tokyo?|Barshim|Mutaz Barshim;Mutaz Essa Barshim||sp e|Mutaz Barshim|(shared|gold)
+Which striker scored nine goals at one Asian Cup?|Almoez Ali|Ali|Akram Afif|sp m|Almoez Ali|nine
+Which winger was Asia's best player in 2019 and 2023?|Akram Afif|Afif|Almoez Ali|sp h|Akram Afif|(Player of the Year|Asian)
+Which weightlifter won the country's first Olympic gold?|Meso Hassouna|Fares El-Bakh;Fares Elbakh;Fares Ibrahim;Elbakh;Hassouna||sp h|Fares El-Bakh|gold
+Which race track hosts Formula One and MotoGP?|Losail|Lusail;Losail Circuit;Lusail International Circuit;Losail International Circuit|Yas Marina|sp m|Lusail International Circuit|(MotoGP|Formula One)
+Small robots ride in races of which animal?|Camel|Camels;Camel racing|Horse;Dog|sp m|Camel racing|robot

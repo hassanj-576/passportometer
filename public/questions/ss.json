@@ -1,0 +1,635 @@
+[
+  {
+    "id": "ss-001",
+    "text": "In which year did South Sudan become independent?",
+    "answer": "2011",
+    "accept": [],
+    "reject": [
+      "2005",
+      "1956"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-002",
+    "text": "Who became the first president?",
+    "answer": "Salva Kiir",
+    "accept": [
+      "Kiir",
+      "Salva Kiir Mayardit"
+    ],
+    "reject": [
+      "Riek Machar"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Salva_Kiir",
+    "checked": true
+  },
+  {
+    "id": "ss-003",
+    "text": "Which leader of the freedom fight died in a 2005 crash?",
+    "answer": "John Garang",
+    "accept": [
+      "Garang"
+    ],
+    "reject": [
+      "Salva Kiir"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/John_Garang",
+    "checked": true
+  },
+  {
+    "id": "ss-004",
+    "text": "How many percent voted to leave: 51, 75 or 99?",
+    "answer": "99",
+    "accept": [
+      "98.83",
+      "98.8",
+      "99%"
+    ],
+    "reject": [
+      "51",
+      "75"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/2011_South_Sudanese_independence_referendum",
+    "checked": true
+  },
+  {
+    "id": "ss-005",
+    "text": "What record does it hold among the world's countries?",
+    "answer": "Youngest",
+    "accept": [
+      "Newest",
+      "The youngest",
+      "The newest"
+    ],
+    "reject": [
+      "Oldest",
+      "Largest"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-006",
+    "text": "What is the capital?",
+    "answer": "Juba",
+    "accept": [],
+    "reject": [
+      "Malakal",
+      "Wau"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Juba",
+    "checked": true
+  },
+  {
+    "id": "ss-007",
+    "text": "Which great river crosses the country?",
+    "answer": "White Nile",
+    "accept": [
+      "Nile",
+      "The Nile"
+    ],
+    "reject": [
+      "Congo",
+      "Niger"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/White_Nile",
+    "checked": true
+  },
+  {
+    "id": "ss-008",
+    "text": "What is the giant swamp called?",
+    "answer": "Sudd",
+    "accept": [
+      "The Sudd"
+    ],
+    "reject": [
+      "Okavango"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Sudd",
+    "checked": true
+  },
+  {
+    "id": "ss-009",
+    "text": "Which eastern park has a giant antelope migration?",
+    "answer": "Boma",
+    "accept": [
+      "Boma National Park"
+    ],
+    "reject": [
+      "Serengeti"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Boma_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ss-010",
+    "text": "Which highest mountain is on the Ugandan border?",
+    "answer": "Kinyeti",
+    "accept": [
+      "Mount Kinyeti"
+    ],
+    "reject": [
+      "Elgon"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Kinyeti",
+    "checked": true
+  },
+  {
+    "id": "ss-011",
+    "text": "Which second city lies in the west?",
+    "answer": "Wau",
+    "accept": [],
+    "reject": [
+      "Bor"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wau%2C_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-012",
+    "text": "Which southern border park shares wildlife with Uganda?",
+    "answer": "Nimule",
+    "accept": [
+      "Nimule National Park"
+    ],
+    "reject": [
+      "Boma"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nimule_National_Park",
+    "checked": true
+  },
+  {
+    "id": "ss-013",
+    "text": "Which country lies to the east?",
+    "answer": "Ethiopia",
+    "accept": [],
+    "reject": [
+      "Chad",
+      "Congo"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-014",
+    "text": "How many seas does South Sudan touch?",
+    "answer": "None",
+    "accept": [
+      "Zero",
+      "0"
+    ],
+    "reject": [
+      "One",
+      "Two"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-015",
+    "text": "Which 2012-planned city was to be the new capital?",
+    "answer": "Ramciel",
+    "accept": [],
+    "reject": [
+      "Rumbek"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Ramciel",
+    "checked": true
+  },
+  {
+    "id": "ss-016",
+    "text": "Which thin sorghum bread is eaten with stew?",
+    "answer": "Kisra",
+    "accept": [
+      "Kissra"
+    ],
+    "reject": [
+      "Injera"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Kisra",
+    "checked": true
+  },
+  {
+    "id": "ss-017",
+    "text": "Which grain is the main crop?",
+    "answer": "Sorghum",
+    "accept": [
+      "Durra"
+    ],
+    "reject": [
+      "Rice",
+      "Wheat"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-018",
+    "text": "Which big freshwater fish is caught in the river?",
+    "answer": "Nile perch",
+    "accept": [
+      "Perch",
+      "Tilapia"
+    ],
+    "reject": [
+      "Salmon",
+      "Cod"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-019",
+    "text": "Which nut paste thickens the stews?",
+    "answer": "Peanut",
+    "accept": [
+      "Peanut butter",
+      "Groundnut"
+    ],
+    "reject": [
+      "Almond",
+      "Cashew"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Sudanese_cuisine",
+    "checked": true
+  },
+  {
+    "id": "ss-020",
+    "text": "Which stiff porridge is shared?",
+    "answer": "Asida",
+    "accept": [
+      "Aseeda",
+      "Asseeda",
+      "Ugali"
+    ],
+    "reject": [
+      "Risotto"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Asida",
+    "checked": true
+  },
+  {
+    "id": "ss-021",
+    "text": "Which tree's nuts make a rich skin and food oil?",
+    "answer": "Shea",
+    "accept": [
+      "Shea tree",
+      "Lulu",
+      "Shea nut"
+    ],
+    "reject": [
+      "Olive",
+      "Palm"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Vitellaria",
+    "checked": true
+  },
+  {
+    "id": "ss-022",
+    "text": "What currency is used?",
+    "answer": "Pound",
+    "accept": [
+      "South Sudanese pound"
+    ],
+    "reject": [
+      "Dinar",
+      "Shilling"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudanese_pound",
+    "checked": true
+  },
+  {
+    "id": "ss-023",
+    "text": "What colour is the triangle on the flag?",
+    "answer": "Blue",
+    "accept": [],
+    "reject": [
+      "Green",
+      "Red"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-024",
+    "text": "What is in the flag's triangle?",
+    "answer": "Star",
+    "accept": [
+      "A star",
+      "Gold star",
+      "Yellow star",
+      "Star of Bethlehem"
+    ],
+    "reject": [
+      "Crescent",
+      "Moon"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-025",
+    "text": "What is the official language?",
+    "answer": "English",
+    "accept": [],
+    "reject": [
+      "Arabic",
+      "French"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-026",
+    "text": "Which bird is on the coat of arms?",
+    "answer": "Fish eagle",
+    "accept": [
+      "African fish eagle",
+      "Eagle"
+    ],
+    "reject": [
+      "Crane",
+      "Falcon"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-027",
+    "text": "Which animal is wealth and a wedding gift?",
+    "answer": "Cow",
+    "accept": [
+      "Cattle",
+      "Cows"
+    ],
+    "reject": [
+      "Camel",
+      "Goat"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dinka_people",
+    "checked": true
+  },
+  {
+    "id": "ss-028",
+    "text": "What liquid is almost the only export?",
+    "answer": "Oil",
+    "accept": [
+      "Petroleum",
+      "Crude oil"
+    ],
+    "reject": [
+      "Water"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Economy_of_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-029",
+    "text": "Which is the largest people?",
+    "answer": "Dinka",
+    "accept": [],
+    "reject": [
+      "Nuer",
+      "Shilluk"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dinka_people",
+    "checked": true
+  },
+  {
+    "id": "ss-030",
+    "text": "Which second largest people did Evans-Pritchard study?",
+    "answer": "Nuer",
+    "accept": [],
+    "reject": [
+      "Dinka"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Nuer_people",
+    "checked": true
+  },
+  {
+    "id": "ss-031",
+    "text": "In which month is Independence Day?",
+    "answer": "July",
+    "accept": [],
+    "reject": [
+      "January",
+      "March"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Public_holidays_in_South_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-032",
+    "text": "Which rival leader has been vice president?",
+    "answer": "Riek Machar",
+    "accept": [
+      "Machar"
+    ],
+    "reject": [
+      "John Garang"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Riek_Machar",
+    "checked": true
+  },
+  {
+    "id": "ss-033",
+    "text": "What do men sing songs about to praise?",
+    "answer": "Oxen",
+    "accept": [
+      "Ox",
+      "Bulls",
+      "Cattle",
+      "Bull",
+      "Cows"
+    ],
+    "reject": [
+      "Lions"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dinka_people",
+    "checked": true
+  },
+  {
+    "id": "ss-034",
+    "text": "Which supermodel born in Wau changed fashion?",
+    "answer": "Alek Wek",
+    "accept": [
+      "Wek"
+    ],
+    "reject": [
+      "Naomi Campbell"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Alek_Wek",
+    "checked": true
+  },
+  {
+    "id": "ss-035",
+    "text": "Which group fled on foot as children: the Lost ...?",
+    "answer": "Boys",
+    "accept": [
+      "Boys of Sudan"
+    ],
+    "reject": [
+      "Girls"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Lost_Boys_of_Sudan",
+    "checked": true
+  },
+  {
+    "id": "ss-036",
+    "text": "Which rapper was a child soldier first?",
+    "answer": "Emmanuel Jal",
+    "accept": [
+      "Jal"
+    ],
+    "reject": [
+      "Akon"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Emmanuel_Jal",
+    "checked": true
+  },
+  {
+    "id": "ss-037",
+    "text": "Which sport saw them almost beat the USA in 2024?",
+    "answer": "Basketball",
+    "accept": [],
+    "reject": [
+      "Football"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "ss-038",
+    "text": "What are the basketball players called: Bright ...?",
+    "answer": "Stars",
+    "accept": [],
+    "reject": [
+      "Lights"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/South_Sudan_men's_national_basketball_team",
+    "checked": true
+  },
+  {
+    "id": "ss-039",
+    "text": "Which ex-NBA star led the basketball federation?",
+    "answer": "Luol Deng",
+    "accept": [
+      "Deng"
+    ],
+    "reject": [
+      "Manute Bol"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Luol_Deng",
+    "checked": true
+  },
+  {
+    "id": "ss-040",
+    "text": "Which 2.31 m tall shot-blocker played in the NBA?",
+    "answer": "Manute Bol",
+    "accept": [
+      "Bol"
+    ],
+    "reject": [
+      "Yao Ming",
+      "Luol Deng"
+    ],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Manute_Bol",
+    "checked": true
+  },
+  {
+    "id": "ss-041",
+    "text": "Which refugee marathon runner competed at the 2012 Olympics with no country?",
+    "answer": "Guor Marial",
+    "accept": [
+      "Guor Mading Maker",
+      "Marial"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Guor_Marial",
+    "checked": true
+  }
+]

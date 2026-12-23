@@ -1,0 +1,46 @@
+Which ancient power did Hannibal come from?|Carthage||Rome;Egypt|hi e|Hannibal|Carthag
+Which animals did Hannibal take over the Alps?|Elephants|Elephant;War elephants|Horses;Camels|hi e|Hannibal|elephant
+Which country ran Tunisia until 1956?|France||Italy;Britain|hi m|French protectorate of Tunisia|1956
+In which year did Tunisia become independent?|1956||1962;1960|hi m|Tunisia|1956
+Who was the first president?|Bourguiba|Habib Bourguiba|Ben Ali|hi m|Habib Bourguiba|(first|president)
+Which 2011 uprisings started here?|Arab Spring|The Arab Spring;Jasmine Revolution|Orange Revolution|hi e|Tunisian Revolution|Arab Spring
+Which street seller's protest began the revolution?|Bouazizi|Mohamed Bouazizi||hi h|Mohamed Bouazizi|(vendor|2010|2011)
+What is the capital?|Tunis||Sfax;Sousse|pl e|Tunis|capital
+Which blue and white village sits above the sea?|Sidi Bou Said|Sidi Bou Saïd|Hammamet|pl e|Sidi Bou Said|(blue|white)
+Which town has a giant Roman amphitheatre?|El Jem|El Djem;Thysdrus|Dougga|pl m|Amphitheatre of El Jem|(Roman|amphitheat)
+Which holy city has the oldest great mosque in the west?|Kairouan|Kairuan;Qayrawan|Mahdia|pl m|Kairouan|(mosque|Mosque)
+Which southern island has beaches and an ancient synagogue?|Djerba|Jerba|Kerkennah|pl m|Djerba|(island|synagogue)
+Which second city is an olive oil port?|Sfax||Bizerte|pl m|Sfax|second
+Which village has homes dug in the ground, seen in Star Wars?|Matmata||Tataouine|pl m|Matmata, Tunisia|(underground|Star Wars)
+Which giant salt lake is crossed by a road?|Chott el Djerid|Chott el Jerid;Chott Djerid||pl h|Chott el Djerid|salt
+Which desert oasis city is known for dates and brickwork?|Tozeur||Gabès|pl h|Tozeur|(date|brick|oasis)
+Which northern city is Africa's northernmost?|Bizerte||Tabarka|pl h|Bizerte|(north|city)
+Which highest mountain is near Kasserine?|Chaambi|Jebel ech Chambi;Mount Chaambi;Jebel Chambi;Chambi|Toubkal|pl h|Jebel ech Chambi|highest
+Which steamed grain dish is the national one?|Couscous||Rice|fo e|Couscous|Tunisia
+Which red chilli paste is on every table?|Harissa||Wasabi|fo e|Harissa|Tunisia
+Which crisp pastry hides a runny egg?|Brik|Brick;Bourek|Samosa|fo e|Brik|(egg|Tunisia)
+Which chickpea and bread soup is for breakfast?|Lablabi|Lablebi|Shakshuka|fo m|Lablabi|chickpea
+Which dish has eggs cooked in tomato and peppers?|Shakshuka|Chakchouka;Shakshouka|Omelette|fo m|Shakshouka|(egg|Tunisia)
+Which date-filled semolina cookie is from Kairouan?|Makroudh|Makroud;Makrout|Baklava|fo m|Makroudh|(date|Kairouan)
+Which nuts float in the mint tea?|Pine nuts|Pine nut;Pine|Walnuts;Cashews|fo h|Tunisian cuisine|pine nut
+Which oil from groves is a giant export?|Olive oil|Olive|Palm;Argan|fo e|Economy of Tunisia|olive
+What currency is used?|Dinar|Tunisian dinar|Dirham;Franc|ev e|Tunisian dinar|currency
+What is the main colour of the flag?|Red||Green;Blue|ev e|Flag of Tunisia|red
+Which white flower do men tuck behind an ear?|Jasmine|Mashmoum;Machmoum|Rose|ev m|Jasmine|Tunisia
+Which European language is widely used?|French||Italian;Spanish|ev e|Tunisia|French
+What red felt cap is worn?|Chechia|Fez;Shashia;Chéchia|Beret|ev m|Chechia|(cap|hat|Tunisia)
+Which prize did the National Dialogue Quartet win in 2015?|Nobel Peace|Nobel Peace Prize;Nobel;Peace Prize|Oscar|ev m|Tunisian National Dialogue Quartet|Nobel
+Which month has Independence Day?|March||July;January|ev h|Public holidays in Tunisia|March
+Which sci-fi film series built its desert planet here?|Star Wars||Star Trek;Dune|cu e|Tataouine|Tunisia
+Which desert town's name inspired a Star Wars planet?|Tataouine|Tatooine|Tozeur|cu m|Tataouine|(Tatooine|Star Wars)
+Which museum has a huge Roman mosaic collection?|Bardo|Bardo Museum;Bardo National Museum;The Bardo|Louvre|cu m|Bardo National Museum (Tunis)|mosaic
+Which summer festival is held in Roman ruins by the capital?|Carthage|Carthage Festival;Festival of Carthage;International Festival of Carthage|Jerash|cu m|Carthage Film Festival|[Ff]estival
+Which craft are the women of Sejnane known for?|Pottery|Clay;Clay dolls;Dolls|Glass|cu h|Sejnane|(potter|ceramic)
+Which kind of soft Andalusian music is loved?|Malouf|Ma'luf;Maluf|Flamenco|cu h|Ma'luf|(Andalusi|Tunisia)
+Which tennis player reached two Wimbledon finals?|Ons Jabeur|Jabeur||sp e|Ons Jabeur|Wimbledon
+Which swimmer won Olympic gold in the pool and open water?|Mellouli|Oussama Mellouli;Ous Mellouli|Hafnaoui|sp m|Oussama Mellouli|(gold|open water)
+Which young swimmer won 400 m gold in Tokyo?|Hafnaoui|Ahmed Hafnaoui;Ayoub Hafnaoui|Mellouli|sp m|Ahmed Ayoub Hafnaoui|(gold|2020)
+What are the footballers called: Eagles of ...?|Carthage||Mali;Rome|sp e|Tunisia national football team|Carthage
+Which cup did they win at home in 2004?|Africa Cup|Africa Cup of Nations;African Cup of Nations;AFCON|World Cup|sp m|2004 African Cup of Nations|Tunisia
+Which first did Tunisia do at the 1978 World Cup for Africa?|Won a match|Win;First win;Won;A win;Won a game|Lost;Hosted|sp h|Tunisia national football team|1978
+Which club from the capital has red and yellow shirts?|Espérance|Esperance;Espérance de Tunis;Esperance de Tunis;EST|Club Africain|sp h|Espérance Sportive de Tunis|(yellow|red)

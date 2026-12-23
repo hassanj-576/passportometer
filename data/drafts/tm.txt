@@ -1,0 +1,44 @@
+Which ancient Silk Road city lies in ruins near Mary?|Merv||Nisa|hi e|Merv|(Mary|oasis)
+In which year did Turkmenistan become independent?|1991||1990;1992|hi e|Turkmenistan|1991
+Which empire did Nisa belong to?|Parthian|Parthia;Parthian Empire;Parthians|Roman|hi m|Nisa, Turkmenistan|Parthian
+Which natural disaster destroyed the capital in 1948?|Earthquake|An earthquake|Flood;Fire|hi m|1948 Ashgabat earthquake|1948
+Which title did the first president take, "Father of Turkmens"?|Turkmenbashi|Türkmenbaşy|Arkadag|hi m|Saparmurat Niyazov|T[uü]rkmenb
+Which Turkic people did the Turkmens come from?|Oghuz|Oghuz Turks;Oguz|Kipchak|hi h|Oghuz Turks|Turkmen
+Which Seljuk sultan has a famous domed tomb here?|Ahmad Sanjar|Sanjar;Sultan Sanjar||hi h|Tomb of Ahmad Sanjar|(Merv|Sanjar)
+What is the capital?|Ashgabat|Ashkhabad;Aşgabat|Mary|pl e|Ashgabat|capital
+What pale stone covers the capital's buildings?|Marble|White marble|Granite|pl e|Ashgabat|marble
+What burns in the desert at Darvaza?|Gas|Gas crater;Natural gas;Methane;Crater|Oil;Coal|pl e|Darvaza gas crater|gas
+What nickname does the burning crater have?|Door to Hell|Gates of Hell;Gate to Hell;Hell's gate;Gate of Hell;Doorway to Hell||pl e|Darvaza gas crater|Hell
+Which desert covers most of the country?|Karakum|Kara Kum;Karakum Desert;Garagum|Gobi;Kyzylkum|pl m|Karakum Desert|Turkmenistan
+Which sea lies to the west?|Caspian|Caspian Sea|Aral;Black Sea|pl m|Turkmenistan|Caspian
+Which mountains stand on the border with Iran?|Kopet Dag|Kopetdag;Köpet Dag;Kopet-Dag|Pamir|pl m|Kopet Dag|Turkmenistan
+Which long Soviet channel carries river water west?|Karakum Canal|Karakum;Garagum Canal|Suez|pl h|Karakum Canal|(canal|irrigation)
+Which warm lake lies inside a cave?|Kow Ata|Köw Ata;Kov Ata|Karakul|pl h|Bäherden|(cave|lake)
+Which port city is on the western sea?|Turkmenbashi|Türkmenbaşy;Krasnovodsk|Baku|pl h|Türkmenbaşy|(Caspian|Krasnovodsk)
+Which coloured layered canyon is in the north-west?|Yangykala|Yangykala Canyon;Yangikala|Charyn|pl h|Yangykala Canyon|canyon
+Which old northern city has a very tall minaret?|Konye-Urgench|Köneürgenç;Kunya Urgench;Kunya-Urgench;Konye Urgench|Khiva|pl m|Konye-Urgench|(minaret|Kutlug)
+Which ferris wheel record does the capital hold?|Largest indoor|Indoor;Biggest indoor;Largest enclosed;Enclosed|Tallest|pl m|Ashgabat|(Ferris|enclosed|indoor)
+What rice, carrot and lamb dish is eaten here?|Plov|Pilaf;Palov;Palaw|Biryani|fo e|Turkmen cuisine|([Pp]lov|[Pp]ilaf)
+Which bread is baked in a clay tamdyr?|Çörek|Chorek;Churek;Corek;Çorek|Pita|fo m|Turkmen cuisine|([Çç]örek|[Cc]horek|[Cc]hurek)
+Which fermented camel milk drink is called chal?|Shubat|Chal;Agaran|Kumis|fo h|Shubat|(Turkmen|camel)
+Which sweet juicy fruit has its own holiday?|Melon|Melons;Muskmelon|Watermelon;Grape|fo e|Melon Day|melon
+Which big steamed dumplings are eaten?|Manti|Manty|Momo|fo m|Turkmen cuisine|[Mm]ant
+Which meat and onion pie was baked in hot sand?|Ichlekli|İçlekli;Ishlekli;Gutap||fo h|Turkmen cuisine|([Ii]shlekli|[Ii]chlekli|[Ii]şlekli|İşlekli)
+Which hot green drink is in every home?|Tea|Green tea;Çay;Chai|Coffee|fo e|Turkmen cuisine|tea
+Which shiny golden horse breed is the pride of the country?|Akhal-Teke|Akhal Teke;Ahal-Teke;Akhalteke|Arabian;Mustang|ev e|Akhal-Teke|Turkmen
+What handmade item's patterns are on the flag?|Carpet|Carpets;Rug;Rugs|Hat;Scarf|ev e|Flag of Turkmenistan|(carpet|rug)
+What is the main colour of the flag?|Green||Blue;Red|ev e|Flag of Turkmenistan|green
+What currency is used?|Manat|Turkmen manat|Som;Tenge|ev e|Turkmenistan manat|currency
+Which fuel makes up most of its exports?|Natural gas|Gas|Coal;Oil|ev e|Economy of Turkmenistan|gas
+How many carpet patterns, or guls, are on the flag?|5|Five|7;12|ev h|Flag of Turkmenistan|five
+Which big herding dog breed is national heritage?|Alabay|Alabai;Alabaý;Central Asian Shepherd|Husky|ev m|Central Asian Shepherd Dog|(Alabai|Alabay|Turkmen)
+Which spring new year is on 21 March?|Nowruz|Novruz;Nowruz Bayram|Ramadan|ev m|Nowruz|Turkmen
+Which book by the first president was read in schools?|Ruhnama|The Ruhnama|Little Red Book|cu m|Ruhnama|(book|Niyazov)
+Which woolly tall hat do men wear?|Telpek|Papakha|Doppa;Fez|cu m|Papakha|(Turkmen|hat)
+Which poet of the 1700s is the national one?|Magtymguly|Makhtumkuli;Magtymguly Pyragy;Makhtumquli|Rumi|cu m|Magtymguly Pyragy|poet
+Which hand-knotted red carpets carry which foreign city's name?|Bukhara|Bokhara|Tehran|cu h|Turkmen rug|(Bukhara|Bokhara)
+Which carpet record hangs in a museum: the world's largest ...?|Handmade|Hand-woven;Handwoven;Hand-made;Hand woven|Machine|cu h|Turkmen Carpet Museum|(largest|biggest)
+Which two-stringed lute is played?|Dutar||Dombra|cu h|Dutar|(Turkmen|string)
+Which animals race on national holidays?|Horses|Horse|Camels;Dogs|sp e|Ashgabat|(hippodrome|Hippodrome|horse)
+Which strength sport gave the first Olympic medal?|Weightlifting|Weight lifting|Boxing;Wrestling|sp m|Turkmenistan at the 2020 Summer Olympics|[Ww]eightlifting
+Which weightlifter won Olympic silver in Tokyo?|Guryeva|Polina Guryeva||sp h|Polina Guryeva|silver

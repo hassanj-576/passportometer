@@ -1,0 +1,677 @@
+[
+  {
+    "id": "tj-001",
+    "text": "Which ancient people of Bukhara and Samarkand traded silk here?",
+    "answer": "Sogdians",
+    "accept": [
+      "Sogdian",
+      "The Sogdians"
+    ],
+    "reject": [
+      "Romans"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Sogdia",
+    "checked": true
+  },
+  {
+    "id": "tj-002",
+    "text": "Which dynasty is honoured in the currency's name?",
+    "answer": "Samanid",
+    "accept": [
+      "Samanids",
+      "Samanid Empire"
+    ],
+    "reject": [
+      "Ottoman",
+      "Mughal"
+    ],
+    "subject": "history",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Samanid_Empire",
+    "checked": true
+  },
+  {
+    "id": "tj-003",
+    "text": "In which year did Tajikistan become independent?",
+    "answer": "1991",
+    "accept": [],
+    "reject": [
+      "1990",
+      "1992"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-004",
+    "text": "Which empire was Tajikistan part of until 1991?",
+    "answer": "Soviet Union",
+    "accept": [
+      "USSR",
+      "The Soviet Union",
+      "Soviet"
+    ],
+    "reject": [
+      "Ottoman Empire"
+    ],
+    "subject": "history",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-005",
+    "text": "Which conqueror founded a town near today's Khujand?",
+    "answer": "Alexander",
+    "accept": [
+      "Alexander the Great"
+    ],
+    "reject": [
+      "Genghis Khan",
+      "Timur"
+    ],
+    "subject": "history",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khujand",
+    "checked": true
+  },
+  {
+    "id": "tj-006",
+    "text": "What is the capital?",
+    "answer": "Dushanbe",
+    "accept": [
+      "Stalinabad"
+    ],
+    "reject": [
+      "Khujand"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Dushanbe",
+    "checked": true
+  },
+  {
+    "id": "tj-007",
+    "text": "What day of the week is the capital named after?",
+    "answer": "Monday",
+    "accept": [],
+    "reject": [
+      "Sunday",
+      "Friday"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dushanbe",
+    "checked": true
+  },
+  {
+    "id": "tj-008",
+    "text": "Which mountains are called the \"Roof of the World\"?",
+    "answer": "Pamirs",
+    "accept": [
+      "Pamir",
+      "The Pamirs",
+      "Pamir Mountains"
+    ],
+    "reject": [
+      "Alps",
+      "Himalayas"
+    ],
+    "subject": "places",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pamir_Mountains",
+    "checked": true
+  },
+  {
+    "id": "tj-009",
+    "text": "Which northern city is the second largest?",
+    "answer": "Khujand",
+    "accept": [
+      "Leninabad",
+      "Khodjent"
+    ],
+    "reject": [
+      "Kulob"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Khujand",
+    "checked": true
+  },
+  {
+    "id": "tj-010",
+    "text": "Which highest peak was once called Communism?",
+    "answer": "Ismoil Somoni",
+    "accept": [
+      "Ismoil Somoni Peak",
+      "Somoni",
+      "Somoni Peak"
+    ],
+    "reject": [
+      "Lenin Peak"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "checked": true
+  },
+  {
+    "id": "tj-011",
+    "text": "Which famous high road crosses the mountains?",
+    "answer": "Pamir Highway",
+    "accept": [
+      "The Pamir Highway",
+      "M41"
+    ],
+    "reject": [
+      "Karakoram Highway"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/M41_highway",
+    "checked": true
+  },
+  {
+    "id": "tj-012",
+    "text": "Which river forms the border with Afghanistan?",
+    "answer": "Panj",
+    "accept": [
+      "Pyandzh",
+      "Amu Darya"
+    ],
+    "reject": [
+      "Vakhsh"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Panj_(river)",
+    "checked": true
+  },
+  {
+    "id": "tj-013",
+    "text": "Which lake was made by a huge 1911 landslide?",
+    "answer": "Sarez",
+    "accept": [
+      "Sarez Lake",
+      "Lake Sarez"
+    ],
+    "reject": [
+      "Karakul"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Sarez_Lake",
+    "checked": true
+  },
+  {
+    "id": "tj-014",
+    "text": "Which mountain town is the centre of Badakhshan?",
+    "answer": "Khorugh",
+    "accept": [
+      "Khorog"
+    ],
+    "reject": [
+      "Murghab"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Khorog",
+    "checked": true
+  },
+  {
+    "id": "tj-015",
+    "text": "Which blue lake lies in the Fann Mountains and is Alexander's?",
+    "answer": "Iskanderkul",
+    "accept": [
+      "Iskandarkul"
+    ],
+    "reject": [
+      "Sarez"
+    ],
+    "subject": "places",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Iskanderkul",
+    "checked": true
+  },
+  {
+    "id": "tj-016",
+    "text": "Which high lake was made by a space rock?",
+    "answer": "Karakul",
+    "accept": [
+      "Lake Karakul",
+      "Qarokul"
+    ],
+    "reject": [
+      "Iskanderkul"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Karakul_(Tajikistan)",
+    "checked": true
+  },
+  {
+    "id": "tj-017",
+    "text": "Which mountain valley is shared with Afghanistan?",
+    "answer": "Wakhan",
+    "accept": [
+      "Wakhan Valley",
+      "Wakhan Corridor"
+    ],
+    "reject": [
+      "Swat"
+    ],
+    "subject": "places",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Wakhan",
+    "checked": true
+  },
+  {
+    "id": "tj-018",
+    "text": "What rice, carrot and meat dish is eaten by hand?",
+    "answer": "Plov",
+    "accept": [
+      "Osh",
+      "Oshi palov",
+      "Pilaf",
+      "Palov",
+      "Palav"
+    ],
+    "reject": [
+      "Biryani"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Pilaf",
+    "checked": true
+  },
+  {
+    "id": "tj-019",
+    "text": "Which flatbread, yoghurt and onion dish is shared?",
+    "answer": "Qurutob",
+    "accept": [
+      "Kurutob"
+    ],
+    "reject": [
+      "Plov"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Qurutob",
+    "checked": true
+  },
+  {
+    "id": "tj-020",
+    "text": "Which round clay-oven bread must never be upside down?",
+    "answer": "Non",
+    "accept": [
+      "Naan",
+      "Nan"
+    ],
+    "reject": [
+      "Baguette"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tj-021",
+    "text": "Which baked meat pastry is sold on streets?",
+    "answer": "Sambusa",
+    "accept": [
+      "Samsa",
+      "Sanbusa",
+      "Samosa"
+    ],
+    "reject": [
+      "Manti"
+    ],
+    "subject": "food",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tj-022",
+    "text": "Which milky tea with butter and salt is from the mountains?",
+    "answer": "Shir chai",
+    "accept": [
+      "Shirchoy",
+      "Shir choy",
+      "Sheer chai",
+      "Shir Chay"
+    ],
+    "reject": [
+      "Masala chai"
+    ],
+    "subject": "food",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tj-023",
+    "text": "Which hot drink starts every meal?",
+    "answer": "Tea",
+    "accept": [
+      "Green tea",
+      "Choy",
+      "Chai"
+    ],
+    "reject": [
+      "Coffee"
+    ],
+    "subject": "food",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "checked": true
+  },
+  {
+    "id": "tj-024",
+    "text": "What currency is used?",
+    "answer": "Somoni",
+    "accept": [],
+    "reject": [
+      "Som",
+      "Tenge"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajikistani_somoni",
+    "checked": true
+  },
+  {
+    "id": "tj-025",
+    "text": "Which big language is Tajik very close to?",
+    "answer": "Persian",
+    "accept": [
+      "Farsi",
+      "Dari"
+    ],
+    "reject": [
+      "Turkish",
+      "Russian"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Tajik_language",
+    "checked": true
+  },
+  {
+    "id": "tj-026",
+    "text": "Which alphabet is Tajik written in?",
+    "answer": "Cyrillic",
+    "accept": [
+      "Russian"
+    ],
+    "reject": [
+      "Arabic",
+      "Latin"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tajik_alphabets",
+    "checked": true
+  },
+  {
+    "id": "tj-027",
+    "text": "What is above the white stripe's crown on the flag?",
+    "answer": "Stars",
+    "accept": [
+      "Seven stars",
+      "7 stars",
+      "Star"
+    ],
+    "reject": [
+      "Moon",
+      "Sun"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-028",
+    "text": "How many stars are on the flag?",
+    "answer": "7",
+    "accept": [
+      "Seven"
+    ],
+    "reject": [
+      "5",
+      "12"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-029",
+    "text": "What headgear is on the flag?",
+    "answer": "Crown",
+    "accept": [
+      "A crown"
+    ],
+    "reject": [
+      "Turban",
+      "Hat"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-030",
+    "text": "Which spring new year is on 21 March?",
+    "answer": "Navruz",
+    "accept": [
+      "Nowruz",
+      "Navrúz"
+    ],
+    "reject": [
+      "Ramadan"
+    ],
+    "subject": "everyday",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Nowruz",
+    "checked": true
+  },
+  {
+    "id": "tj-031",
+    "text": "Which giant wild sheep lives in the mountains?",
+    "answer": "Marco Polo",
+    "accept": [
+      "Marco Polo sheep",
+      "Argali"
+    ],
+    "reject": [
+      "Merino"
+    ],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Marco_Polo_sheep",
+    "checked": true
+  },
+  {
+    "id": "tj-032",
+    "text": "Which record did the capital's pole hold in 2011?",
+    "answer": "Tallest flag",
+    "accept": [
+      "Tallest flagpole",
+      "Flagpole",
+      "Highest flagpole",
+      "Tallest"
+    ],
+    "reject": [],
+    "subject": "everyday",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Dushanbe_Flagpole",
+    "checked": true
+  },
+  {
+    "id": "tj-033",
+    "text": "Which metal made at Tursunzoda is a big export?",
+    "answer": "Aluminium",
+    "accept": [
+      "Aluminum"
+    ],
+    "reject": [
+      "Gold",
+      "Steel"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Tajik_Aluminium_Company",
+    "checked": true
+  },
+  {
+    "id": "tj-034",
+    "text": "Which dam on the Vakhsh was the world's tallest?",
+    "answer": "Nurek",
+    "accept": [
+      "Nurek Dam"
+    ],
+    "reject": [
+      "Aswan",
+      "Rogun"
+    ],
+    "subject": "everyday",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Nurek_Dam",
+    "checked": true
+  },
+  {
+    "id": "tj-035",
+    "text": "Which poet is called the father of Persian poetry?",
+    "answer": "Rudaki",
+    "accept": [],
+    "reject": [
+      "Hafez",
+      "Rumi"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Rudaki",
+    "checked": true
+  },
+  {
+    "id": "tj-036",
+    "text": "Which mix of poetry and song is on UNESCO's list?",
+    "answer": "Shashmaqam",
+    "accept": [
+      "Shashmakom",
+      "Shashmaqom"
+    ],
+    "reject": [
+      "Maqam"
+    ],
+    "subject": "culture",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Shashmaqam",
+    "checked": true
+  },
+  {
+    "id": "tj-037",
+    "text": "What square cap do men wear?",
+    "answer": "Toki",
+    "accept": [
+      "Tubeteika",
+      "Doppa",
+      "Tupi",
+      "Toqi"
+    ],
+    "reject": [
+      "Fez",
+      "Kalpak"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Doppa",
+    "checked": true
+  },
+  {
+    "id": "tj-038",
+    "text": "Which giant reclining statue is in the capital's museum?",
+    "answer": "Buddha",
+    "accept": [
+      "The Buddha",
+      "Sleeping Buddha"
+    ],
+    "reject": [
+      "Lenin"
+    ],
+    "subject": "culture",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Ajinateppa",
+    "checked": true
+  },
+  {
+    "id": "tj-039",
+    "text": "Which hammer thrower won Olympic gold in Rio?",
+    "answer": "Nazarov",
+    "accept": [
+      "Dilshod Nazarov"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "medium",
+    "source": "https://en.wikipedia.org/wiki/Dilshod_Nazarov",
+    "checked": true
+  },
+  {
+    "id": "tj-040",
+    "text": "Which sport is the most popular?",
+    "answer": "Football",
+    "accept": [
+      "Soccer"
+    ],
+    "reject": [
+      "Rugby",
+      "Cricket"
+    ],
+    "subject": "sport",
+    "difficulty": "easy",
+    "source": "https://en.wikipedia.org/wiki/Football_in_Tajikistan",
+    "checked": true
+  },
+  {
+    "id": "tj-041",
+    "text": "Which boxer Mavzuna won bronze in 2012?",
+    "answer": "Chorieva",
+    "accept": [
+      "Mavzuna Chorieva"
+    ],
+    "reject": [],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Mavzuna_Chorieva",
+    "checked": true
+  },
+  {
+    "id": "tj-042",
+    "text": "What stage did they reach at their first Asian Cup in 2024?",
+    "answer": "Quarter-finals",
+    "accept": [
+      "Quarter-final",
+      "Quarterfinal",
+      "Quarterfinals",
+      "Quarter finals",
+      "Last eight"
+    ],
+    "reject": [
+      "Final"
+    ],
+    "subject": "sport",
+    "difficulty": "hard",
+    "source": "https://en.wikipedia.org/wiki/Tajikistan_national_football_team",
+    "checked": true
+  }
+]

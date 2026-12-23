@@ -1,0 +1,41 @@
+In which year did South Sudan become independent?|2011||2005;1956|hi e|South Sudan|2011
+Who became the first president?|Salva Kiir|Kiir;Salva Kiir Mayardit|Riek Machar|hi m|Salva Kiir Mayardit|(first|President)
+Which leader of the freedom fight died in a 2005 crash?|John Garang|Garang|Salva Kiir|hi m|John Garang|2005
+How many percent voted to leave: 51, 75 or 99?|99|98.83;98.8;99%|51;75|hi h|2011 South Sudanese independence referendum|98
+What record does it hold among the world's countries?|Youngest|Newest;The youngest;The newest|Oldest;Largest|hi e|South Sudan|(most recent|youngest|newest)
+What is the capital?|Juba||Malakal;Wau|pl e|Juba|capital
+Which great river crosses the country?|White Nile|Nile;The Nile|Congo;Niger|pl e|White Nile|South Sudan
+What is the giant swamp called?|Sudd|The Sudd|Okavango|pl e|Sudd|(swamp|wetland)
+Which eastern park has a giant antelope migration?|Boma|Boma National Park|Serengeti|pl m|Boma National Park|(migrat|antelope|kob)
+Which highest mountain is on the Ugandan border?|Kinyeti|Mount Kinyeti|Elgon|pl h|Mount Kinyeti|highest
+Which second city lies in the west?|Wau||Bor|pl h|Wau, South Sudan|(city|west)
+Which southern border park shares wildlife with Uganda?|Nimule|Nimule National Park|Boma|pl h|Nimule National Park|(Uganda|park)
+Which country lies to the east?|Ethiopia||Chad;Congo|pl m|South Sudan|Ethiopia
+How many seas does South Sudan touch?|None|Zero;0|One;Two|pl m|South Sudan|landlocked
+Which 2012-planned city was to be the new capital?|Ramciel||Rumbek|pl h|Ramciel|capital
+Which thin sorghum bread is eaten with stew?|Kisra|Kissra|Injera|fo e|Kisra|(South Sudan|sorghum)
+Which grain is the main crop?|Sorghum|Durra|Rice;Wheat|fo e|Economy of South Sudan|sorghum
+Which big freshwater fish is caught in the river?|Nile perch|Perch;Tilapia|Salmon;Cod|fo m|Economy of South Sudan|(Nile|fish)
+Which nut paste thickens the stews?|Peanut|Peanut butter;Groundnut|Almond;Cashew|fo m|South Sudanese cuisine|(peanut|groundnut)
+Which stiff porridge is shared?|Asida|Aseeda;Asseeda;Ugali|Risotto|fo m|Asida|Sudan
+Which tree's nuts make a rich skin and food oil?|Shea|Shea tree;Lulu;Shea nut|Olive;Palm|fo h|Vitellaria|South Sudan
+What currency is used?|Pound|South Sudanese pound|Dinar;Shilling|ev e|South Sudanese pound|currency
+What colour is the triangle on the flag?|Blue||Green;Red|ev e|Flag of South Sudan|blue
+What is in the flag's triangle?|Star|A star;Gold star;Yellow star;Star of Bethlehem|Crescent;Moon|ev e|Flag of South Sudan|star
+What is the official language?|English||Arabic;French|ev m|South Sudan|English
+Which bird is on the coat of arms?|Fish eagle|African fish eagle;Eagle|Crane;Falcon|ev m|Coat of arms of South Sudan|eagle
+Which animal is wealth and a wedding gift?|Cow|Cattle;Cows|Camel;Goat|ev e|Dinka people|cattle
+What liquid is almost the only export?|Oil|Petroleum;Crude oil|Water|ev m|Economy of South Sudan|oil
+Which is the largest people?|Dinka||Nuer;Shilluk|ev m|Dinka people|largest
+Which second largest people did Evans-Pritchard study?|Nuer||Dinka|ev h|Nuer people|(second|Evans-Pritchard)
+In which month is Independence Day?|July||January;March|ev h|Public holidays in South Sudan|July
+Which rival leader has been vice president?|Riek Machar|Machar|John Garang|ev h|Riek Machar|[Vv]ice
+What do men sing songs about to praise?|Oxen|Ox;Bulls;Cattle;Bull;Cows|Lions|cu m|Dinka people|(ox|bull)
+Which supermodel born in Wau changed fashion?|Alek Wek|Wek|Naomi Campbell|cu m|Alek Wek|Wau
+Which group fled on foot as children: the Lost ...?|Boys|Boys of Sudan|Girls|cu m|Lost Boys of Sudan|Boys
+Which rapper was a child soldier first?|Emmanuel Jal|Jal|Akon|cu h|Emmanuel Jal|child soldier
+Which sport saw them almost beat the USA in 2024?|Basketball||Football|sp e|South Sudan national basketball team|(basketball|2024)
+What are the basketball players called: Bright ...?|Stars||Lights|sp e|South Sudan national basketball team|Bright Stars
+Which ex-NBA star led the basketball federation?|Luol Deng|Deng|Manute Bol|sp m|Luol Deng|South Sud
+Which 2.31 m tall shot-blocker played in the NBA?|Manute Bol|Bol|Yao Ming;Luol Deng|sp m|Manute Bol|(tallest|7)
+Which refugee marathon runner competed at the 2012 Olympics with no country?|Guor Marial|Guor Mading Maker;Marial||sp h|Guor Maker|2012
