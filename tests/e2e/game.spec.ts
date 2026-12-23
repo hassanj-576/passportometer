@@ -176,3 +176,16 @@ test("on a phone the quiz sits at the top, clear of the keyboard", async ({ page
   const button = await page.getByRole("button", { name: "Stamp it" }).boundingBox();
   expect(button!.y + button!.height).toBeLessThan(400);
 });
+
+test("animations never make the page wider than the screen", async ({ page }) => {
+  await visit(page, "pk", "/pk/3");
+  const widest = await page.evaluate(async () => {
+    let most = 0;
+    for (const end = performance.now() + 1500; performance.now() < end; ) {
+      most = Math.max(most, innerWidth, document.documentElement.scrollWidth);
+      await new Promise(requestAnimationFrame);
+    }
+    return most;
+  });
+  expect(widest).toBeLessThanOrEqual(page.viewportSize()!.width);
+});

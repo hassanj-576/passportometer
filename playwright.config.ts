@@ -9,6 +9,7 @@ export default defineConfig({
   webServer: { command: "npm run dev -- --port 5174 --strictPort", port: 5174, reuseExistingServer: true },
   projects: [
     { name: "phone", use: { ...devices["iPhone 13"], defaultBrowserType: "chromium", browserName: "chromium" } },
+    { name: "iphone", use: { ...devices["iPhone 13"] } },
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
   ],
 });

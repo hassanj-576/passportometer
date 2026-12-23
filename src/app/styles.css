@@ -13,7 +13,7 @@
 [hidden] { display: none !important; }
 html { background: var(--tint); transition: background .4s; }
 body { color: var(--ink); font: 500 18px/1.4 Fredoka, "Arial Rounded MT Bold", system-ui, sans-serif; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
-#app { min-height: 100dvh; display: grid; }
+#app { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); overflow-x: clip; }
 h1 { font-weight: 600; line-height: 1.15; text-wrap: balance; }
 h1:focus { outline: none; }
 button, input, .main { font: inherit; color: inherit; }
@@ -93,6 +93,9 @@ button, a { cursor: pointer; touch-action: manipulation; }
 @keyframes open { from { transform: rotate(-1.5deg) scaleY(.5); opacity: 0; } }
 @keyframes slam { from { transform: rotate(-28deg) scale(2.4); opacity: 0; } }
 .after { display: grid; gap: 8px; justify-items: center; animation: appear .4s 1.05s both; }
+.share { width: 100%; max-width: 460px; }
+.main:disabled { opacity: .7; cursor: default; transform: none; }
+.row { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
 @keyframes appear { from { opacity: 0; transform: translateY(10px); } }
 
 @media (min-width: 760px) {

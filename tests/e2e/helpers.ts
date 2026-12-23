@@ -25,6 +25,8 @@ export async function play(page: Page, reply: (q: Question) => string | null) {
       await page.getByRole("button", { name: "Stamp it" }).click();
     }
     await page.waitForTimeout(650);
-    await page.getByRole("button", { name: "Next" }).click();
+    // A right answer moves on by itself, so on a busy machine "Next" may already be gone.
+    const next = page.getByRole("button", { name: "Next" }).click({ timeout: 1500 });
+    await (answer === null ? next : next.catch(() => {}));
   }
 }
